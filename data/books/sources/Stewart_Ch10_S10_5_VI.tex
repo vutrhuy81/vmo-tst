@@ -1,0 +1,257 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 10 — Phương trình tham số và tọa độ cực; §10.5}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 10. Phương trình tham số và tọa độ cực}\fancyhead[R]{\small §10.5}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Chương 10 — Phương trình tham số và tọa độ cực}\\[6pt]{\LARGE\bfseries §10.5 — Các đường conic}\end{center}
+Trong mục này, ta đưa ra định nghĩa hình học của parabol, elip và hyperbol, rồi suy ra phương trình chính tắc của chúng. Chúng được gọi là các \textbf{đường conic}, hay \textbf{thiết diện conic}, vì thu được khi cắt một mặt nón bằng một mặt phẳng, như Hình 1.
+\fig[.85]{f01}{Hình 1. Các đường conic: elip, parabol và hyperbol.}
+\section*{Parabol}
+\textbf{Parabol} là tập hợp các điểm trong mặt phẳng cách đều một điểm cố định $F$ (gọi là \textbf{tiêu điểm}) và một đường thẳng cố định (gọi là \textbf{đường chuẩn}). Định nghĩa này được minh họa trong Hình 2. Chú ý rằng điểm nằm chính giữa tiêu điểm và đường chuẩn thuộc parabol; điểm đó được gọi là \textbf{đỉnh}. Đường thẳng qua tiêu điểm và vuông góc với đường chuẩn được gọi là \textbf{trục} của parabol.
+\fig[.45]{f02}{Hình 2. Parabol. “axis”: trục; “focus”: tiêu điểm; “vertex”: đỉnh; “directrix”: đường chuẩn.}
+Vào thế kỷ XVI, Galileo chỉ ra rằng quỹ đạo của một vật được phóng vào không trung theo phương hợp với mặt đất một góc là một parabol. Từ đó, dạng parabol được dùng để thiết kế đèn pha ô tô, kính thiên văn phản xạ và cầu treo. (Xem Bài 22 trong phần Bài toán nâng cao sau Chương 3 về tính chất phản xạ khiến parabol có nhiều ứng dụng như vậy.)
+Ta thu được phương trình đặc biệt đơn giản của parabol nếu đặt đỉnh tại gốc tọa độ $O$ và đường chuẩn song song với trục $x$, như Hình 3. Nếu tiêu điểm là $(0,p)$ thì đường chuẩn có phương trình $y=-p$. Nếu $P(x,y)$ là một điểm bất kỳ trên parabol thì khoảng cách từ $P$ đến tiêu điểm là
+\[|PF|=\sqrt{x^2+(y-p)^2},\]
+và khoảng cách từ $P$ đến đường chuẩn là $|y+p|$. (Hình 3 minh họa trường hợp $p>0$.) Theo tính chất xác định parabol, hai khoảng cách này bằng nhau:
+\[\sqrt{x^2+(y-p)^2}=|y+p|.\]
+\fig[.44]{f03}{Hình 3. Parabol có tiêu điểm $F(0,p)$ và đường chuẩn $y=-p$.}
+Bình phương và rút gọn, ta thu được phương trình tương đương:
+\[x^2+(y-p)^2=|y+p|^2=(y+p)^2,\]
+\[x^2+y^2-2py+p^2=y^2+2py+p^2,\]
+\[x^2=4py.\]
+
+\textbf{(1)} Parabol có tiêu điểm $(0,p)$ và đường chuẩn $y=-p$ có phương trình
+\begin{equation}x^2=4py.\tag{1}\end{equation}
+Nếu đặt $a=1/(4p)$ thì phương trình chính tắc (1) trở thành $y=ax^2$. Parabol mở lên trên nếu $p>0$ và mở xuống dưới nếu $p<0$ [xem Hình 4(a), (b)]. Đồ thị đối xứng qua trục $y$ vì (1) không đổi khi thay $x$ bằng $-x$.
+\fig[1.0]{f04}{Hình 4. Bốn hướng mở của parabol, tùy theo phương trình và dấu của $p$.}
+Đổi chỗ $x$ và $y$ trong (1), ta được kết quả sau.
+
+\textbf{(2)} Parabol có tiêu điểm $(p,0)$ và đường chuẩn $x=-p$ có phương trình
+\begin{equation}y^2=4px.\tag{2}\end{equation}
+(Đổi chỗ $x$ và $y$ tương đương với phép đối xứng qua đường chéo $y=x$.) Parabol mở sang phải nếu $p>0$ và sang trái nếu $p<0$ [xem Hình 4(c), (d)]. Trong cả hai trường hợp, đồ thị đối xứng qua trục $x$, cũng chính là trục của parabol.
+\ex{1} Tìm tiêu điểm, đường chuẩn của parabol $y^2+10x=0$ và phác họa đồ thị.
+\sol Viết phương trình thành $y^2=-10x$ và so sánh với (2), ta thấy $4p=-10$, nên $p=-5/2$. Do đó tiêu điểm là $(p,0)=(-5/2,0)$ và đường chuẩn là $x=5/2$. Đồ thị được phác họa trong Hình 5.
+\fig[.40]{f05}{Hình 5. Parabol $y^2+10x=0$.}
+\section*{Elip}
+\textbf{Elip} là tập hợp các điểm trong mặt phẳng có tổng khoảng cách đến hai điểm cố định $F_1,F_2$ bằng một hằng số (xem Hình 6). Hai điểm cố định này được gọi là các \textbf{tiêu điểm}. Một trong các định luật Kepler khẳng định quỹ đạo của các hành tinh trong hệ Mặt Trời là những elip có Mặt Trời tại một tiêu điểm.
+\fig[.42]{f06}{Hình 6. Tổng khoảng cách từ một điểm trên elip đến hai tiêu điểm không đổi.}
+Để thu được phương trình đơn giản nhất của elip, ta đặt hai tiêu điểm trên trục $x$ tại $(-c,0)$ và $(c,0)$, như Hình 7, sao cho gốc tọa độ nằm chính giữa hai tiêu điểm. Gọi tổng khoảng cách từ một điểm trên elip đến hai tiêu điểm là $2a>0$. Khi đó $P(x,y)$ thuộc elip nếu
+\[|PF_1|+|PF_2|=2a,\]
+tức là
+\[\sqrt{(x+c)^2+y^2}+\sqrt{(x-c)^2+y^2}=2a,\]
+hay
+\[\sqrt{(x-c)^2+y^2}=2a-\sqrt{(x+c)^2+y^2}.\]
+\fig[.46]{f07}{Hình 7. $P$ thuộc elip khi $|PF_1|+|PF_2|=2a$.}
+Bình phương hai vế, ta có
+\[x^2-2cx+c^2+y^2=4a^2-4a\sqrt{(x+c)^2+y^2}+x^2+2cx+c^2+y^2,\]
+rút gọn thành
+\[a\sqrt{(x+c)^2+y^2}=a^2+cx.\]
+Bình phương lần nữa:
+\[a^2(x^2+2cx+c^2+y^2)=a^4+2a^2cx+c^2x^2,\]
+suy ra
+\[(a^2-c^2)x^2+a^2y^2=a^2(a^2-c^2).\]
+Từ tam giác $F_1F_2P$ trong Hình 7, ta thấy $2c<2a$, nên $c<a$ và $a^2-c^2>0$. Để thuận tiện, đặt $b^2=a^2-c^2$. Phương trình elip trở thành $b^2x^2+a^2y^2=a^2b^2$; chia hai vế cho $a^2b^2$, ta được
+\begin{equation}\frac{x^2}{a^2}+\frac{y^2}{b^2}=1.\tag{3}\end{equation}
+Vì $b^2=a^2-c^2<a^2$ nên $b<a$. Để tìm giao điểm với trục $x$, đặt $y=0$, khi đó $x^2/a^2=1$, hay $x^2=a^2$, nên $x=\pm a$. Các điểm tương ứng $(a,0)$, $(-a,0)$ được gọi là các \textbf{đỉnh} của elip; đoạn thẳng nối hai đỉnh được gọi là \textbf{trục lớn}. Để tìm giao điểm với trục $y$, đặt $x=0$ và được $y^2=b^2$, nên $y=\pm b$. Đoạn thẳng nối $(0,b)$ và $(0,-b)$ là \textbf{trục nhỏ}. Phương trình (3) không đổi khi thay $x$ bằng $-x$ hoặc $y$ bằng $-y$, do đó elip đối xứng qua cả hai trục tọa độ. Chú ý rằng nếu hai tiêu điểm trùng nhau thì $c=0$, nên $a=b$ và elip trở thành đường tròn bán kính $r=a=b$.
+Ta tóm tắt như sau (xem thêm Hình 8).
+
+\textbf{(4)} Elip
+\begin{equation}\frac{x^2}{a^2}+\frac{y^2}{b^2}=1,\qquad a\ge b>0,\tag{4}\end{equation}
+có các tiêu điểm $(\pm c,0)$, với $c^2=a^2-b^2$, và các đỉnh $(\pm a,0)$.
+\fig[.48]{f08}{Hình 8. Elip có trục lớn nằm trên trục $x$.}
+Nếu các tiêu điểm nằm trên trục $y$ tại $(0,\pm c)$ thì đổi chỗ $x$ và $y$ trong (4) để tìm phương trình của elip. (Xem Hình 9.)
+
+\textbf{(5)} Elip
+\begin{equation}\frac{x^2}{b^2}+\frac{y^2}{a^2}=1,\qquad a\ge b>0,\tag{5}\end{equation}
+có các tiêu điểm $(0,\pm c)$, với $c^2=a^2-b^2$, và các đỉnh $(0,\pm a)$.
+\fig[.45]{f09}{Hình 9. Elip có trục lớn nằm trên trục $y$.}
+\ex{2} Phác họa đồ thị $9x^2+16y^2=144$ và xác định các tiêu điểm.
+\sol Chia hai vế cho 144:
+\[\frac{x^2}{16}+\frac{y^2}{9}=1.\]
+Phương trình có dạng chính tắc của elip, nên $a^2=16$, $b^2=9$, $a=4$, $b=3$. Các hoành độ giao điểm với trục $x$ là $\pm4$ và các tung độ giao điểm với trục $y$ là $\pm3$. Ngoài ra, $c^2=a^2-b^2=7$, nên $c=\sqrt7$ và các tiêu điểm là $(\pm\sqrt7,0)$. Đồ thị được phác họa trong Hình 10.
+\fig[.47]{f10}{Hình 10. Elip $9x^2+16y^2=144$.}
+\ex{3} Tìm phương trình elip có các tiêu điểm $(0,\pm2)$ và các đỉnh $(0,\pm3)$.
+\sol Theo ký hiệu trong (5), $c=2$, $a=3$. Khi đó $b^2=a^2-c^2=9-4=5$, nên một phương trình của elip là
+\[\frac{x^2}{5}+\frac{y^2}{9}=1.\]
+Một cách viết khác là $9x^2+5y^2=45$.
+
+Tương tự parabol, elip có tính chất phản xạ thú vị với nhiều ứng dụng thực tế. Nếu đặt nguồn sáng hoặc nguồn âm tại một tiêu điểm của một bề mặt có các thiết diện elip, thì toàn bộ ánh sáng hoặc âm thanh phản xạ trên bề mặt sẽ đi tới tiêu điểm còn lại (xem Bài 67). Nguyên lý này được dùng trong phương pháp tán sỏi điều trị sỏi thận. Một bộ phản xạ có thiết diện elip được đặt sao cho viên sỏi nằm tại một tiêu điểm. Các sóng âm cường độ cao phát ra từ tiêu điểm kia được phản xạ tới viên sỏi và phá vỡ nó mà không làm tổn thương mô xung quanh. Bệnh nhân tránh được chấn thương do phẫu thuật và hồi phục trong vài ngày.
+\section*{Hyperbol}
+\textbf{Hyperbol} là tập hợp các điểm trong mặt phẳng có hiệu khoảng cách đến hai điểm cố định $F_1,F_2$ (các \textbf{tiêu điểm}) bằng một hằng số. Định nghĩa này được minh họa trong Hình 11.
+\fig[.47]{f11}{Hình 11. $P$ thuộc hyperbol khi $|PF_1|-|PF_2|=\pm2a$.}
+Hyperbol thường xuất hiện dưới dạng đồ thị của các phương trình trong hóa học, vật lý, sinh học và kinh tế học (định luật Boyle, định luật Ohm, các đường cung và cầu). Một ứng dụng đặc biệt quan trọng là trong các hệ thống dẫn đường tầm xa được phát triển trong hai cuộc Chiến tranh thế giới (xem Bài 53).
+Chú ý rằng định nghĩa hyperbol tương tự định nghĩa elip; chỉ thay tổng khoảng cách bằng hiệu khoảng cách. Thực tế, cách suy ra phương trình hyperbol cũng tương tự cách làm với elip. Bài 54 yêu cầu chứng minh rằng khi các tiêu điểm trên trục $x$ là $(\pm c,0)$ và hiệu khoảng cách là $|PF_1|-|PF_2|=\pm2a$ thì phương trình hyperbol là
+\begin{equation}\frac{x^2}{a^2}-\frac{y^2}{b^2}=1,\tag{6}\end{equation}
+trong đó $c^2=a^2+b^2$. Các hoành độ giao điểm với trục $x$ vẫn là $\pm a$, và các điểm $(a,0)$, $(-a,0)$ là các \textbf{đỉnh} của hyperbol. Tuy nhiên, đặt $x=0$ trong (6) cho $y^2=-b^2$, vô lý, nên đồ thị không cắt trục $y$. Hyperbol đối xứng qua cả hai trục tọa độ.
+Để khảo sát thêm, từ (6) ta có
+\[\frac{x^2}{a^2}=1+\frac{y^2}{b^2}\ge1.\]
+Do đó $x^2\ge a^2$, nên $|x|=\sqrt{x^2}\ge a$. Vì vậy $x\ge a$ hoặc $x\le-a$. Điều này có nghĩa hyperbol gồm hai phần, gọi là hai \textbf{nhánh}.
+Khi vẽ hyperbol, nên vẽ trước các \textbf{đường tiệm cận}, là các đường nét đứt $y=(b/a)x$ và $y=-(b/a)x$ trong Hình 12. Cả hai nhánh tiến gần tùy ý đến các đường tiệm cận. (Xem Bài 4.5.77, trong đó chứng minh đây là những tiệm cận xiên.)
+
+\textbf{(7)} Hyperbol
+\begin{equation}\frac{x^2}{a^2}-\frac{y^2}{b^2}=1\tag{7}\end{equation}
+có các tiêu điểm $(\pm c,0)$, với $c^2=a^2+b^2$, các đỉnh $(\pm a,0)$ và các tiệm cận $y=\pm(b/a)x$.
+\fig[.47]{f12}{Hình 12. Hyperbol có các tiêu điểm trên trục $x$.}
+Nếu các tiêu điểm nằm trên trục $y$, đổi vai trò $x$ và $y$ cho kết quả sau, được minh họa trong Hình 13.
+
+\textbf{(8)} Hyperbol
+\begin{equation}\frac{y^2}{a^2}-\frac{x^2}{b^2}=1\tag{8}\end{equation}
+có các tiêu điểm $(0,\pm c)$, với $c^2=a^2+b^2$, các đỉnh $(0,\pm a)$ và các tiệm cận $y=\pm(a/b)x$.
+\fig[.47]{f13}{Hình 13. Hyperbol có các tiêu điểm trên trục $y$.}
+\ex{4} Tìm các tiêu điểm, tiệm cận của hyperbol $9x^2-16y^2=144$ và phác họa đồ thị.
+\sol Chia hai vế cho 144, ta được
+\[\frac{x^2}{16}-\frac{y^2}{9}=1,\]
+có dạng (7) với $a=4$, $b=3$. Vì $c^2=16+9=25$, các tiêu điểm là $(\pm5,0)$. Các tiệm cận là $y=\tfrac34x$ và $y=-\tfrac34x$. Đồ thị được cho trong Hình 14.
+\fig[.47]{f14}{Hình 14. Hyperbol $9x^2-16y^2=144$.}
+\ex{5} Tìm các tiêu điểm và phương trình hyperbol có các đỉnh $(0,\pm1)$ và tiệm cận $y=2x$.
+\sol Từ (8) và dữ kiện, $a=1$, $a/b=2$. Do đó $b=a/2=1/2$ và $c^2=a^2+b^2=5/4$. Các tiêu điểm là $(0,\pm\sqrt5/2)$ và phương trình hyperbol là
+\[y^2-4x^2=1.\]
+\section*{Các đường conic được tịnh tiến}
+Như đã trình bày trong Phụ lục C, ta tịnh tiến các đường conic bằng cách lấy các phương trình chính tắc (1), (2), (4), (5), (7), (8), rồi thay $x,y$ bằng $x-h,y-k$.
+\ex{6} Tìm phương trình elip có các tiêu điểm $(2,-2)$, $(4,-2)$ và các đỉnh $(1,-2)$, $(5,-2)$.
+\sol Trục lớn là đoạn thẳng nối hai đỉnh $(1,-2)$, $(5,-2)$, dài 4, nên $a=2$. Khoảng cách giữa hai tiêu điểm là 2, nên $c=1$. Do đó $b^2=a^2-c^2=3$. Vì tâm elip là $(3,-2)$, thay $x,y$ trong (4) bằng $x-3,y+2$, ta được phương trình elip
+\[\frac{(x-3)^2}{4}+\frac{(y+2)^2}{3}=1.\]
+\ex{7} Phác họa đường conic $9x^2-4y^2-72x+8y+176=0$ và tìm các tiêu điểm.
+\sol Hoàn thành bình phương:
+\[4(y^2-2y)-9(x^2-8x)=176,\]
+\[4(y^2-2y+1)-9(x^2-8x+16)=176+4-144,\]
+\[4(y-1)^2-9(x-4)^2=36,\]
+\[\frac{(y-1)^2}{9}-\frac{(x-4)^2}{4}=1.\]
+Đây là dạng (8), với $x,y$ lần lượt được thay bằng $x-4,y-1$. Do đó $a^2=9$, $b^2=4$, $c^2=13$. Hyperbol được tịnh tiến sang phải 4 đơn vị và lên trên 1 đơn vị. Các tiêu điểm là $(4,1+\sqrt{13})$, $(4,1-\sqrt{13})$; các đỉnh là $(4,4)$, $(4,-2)$. Các tiệm cận là $y-1=\pm\tfrac32(x-4)$. Đồ thị được phác họa trong Hình 15.
+\fig[.40]{f15}{Hình 15. Hyperbol $9x^2-4y^2-72x+8y+176=0$.}
+\clearpage
+\section*{§10.5 — Bài tập}
+\group{1–8.} Tìm đỉnh, tiêu điểm và đường chuẩn của parabol, rồi phác họa đồ thị.
+\bt{1} $x^2=8y$.
+\bt{2} $9x=y^2$.
+\bt{3} $5x+3y^2=0$.
+\bt{4} $x^2+12y=0$.
+\bt{5} $(y+1)^2=16(x-3)$.
+\bt{6} $(x-3)^2=8(y+1)$.
+\bt{7} $y^2+6y+2x+1=0$.
+\bt{8} $2x^2-16x-3y+38=0$.
+\group{9–10.} Tìm phương trình parabol, rồi tìm tiêu điểm và đường chuẩn.
+\bt{9} Parabol được cho trong hình.
+\fig[.34]{ex09}{Đồ thị trong Bài 9.}
+\bt{10} Parabol được cho trong hình.
+\fig[.37]{ex10}{Đồ thị trong Bài 10.}
+\group{11–16.} Tìm các đỉnh, tiêu điểm của elip và phác họa đồ thị.
+\bt{11} $\dfrac{x^2}{16}+\dfrac{y^2}{25}=1$.
+\bt{12} $\dfrac{x^2}{4}+\dfrac{y^2}{3}=1$.
+\bt{13} $x^2+3y^2=9$.
+\bt{14} $x^2=4-2y^2$.
+\bt{15} $4x^2+25y^2-50y=75$.
+\bt{16} $9x^2-54x+y^2+2y+46=0$.
+\group{17–18.} Tìm phương trình elip, rồi tìm các tiêu điểm.
+\bt{17} Elip được cho trong hình.
+\fig[.32]{ex17}{Đồ thị trong Bài 17.}
+\bt{18} Elip được cho trong hình.
+\fig[.38]{ex18}{Đồ thị trong Bài 18.}
+\group{19–24.} Tìm các đỉnh, tiêu điểm và tiệm cận của hyperbol, rồi phác họa đồ thị.
+\bt{19} $\dfrac{y^2}{25}-\dfrac{x^2}{9}=1$.
+\bt{20} $\dfrac{x^2}{36}-\dfrac{y^2}{64}=1$.
+\bt{21} $x^2-y^2=100$.
+\bt{22} $y^2-16x^2=16$.
+\bt{23} $x^2-y^2+2y=2$.
+\bt{24} $9y^2-4x^2-36y-8x=4$.
+\group{25–26.} Tìm phương trình hyperbol, rồi tìm các tiêu điểm và tiệm cận.
+\bt{25} Hyperbol được cho trong hình.
+\fig[.44]{ex25}{Đồ thị trong Bài 25.}
+\bt{26} Hyperbol được cho trong hình.
+\fig[.44]{ex26}{Đồ thị trong Bài 26.}
+\group{27–32.} Xác định loại đường conic có phương trình đã cho và tìm các đỉnh, tiêu điểm.
+\bt{27} $4x^2=y^2+4$.
+\bt{28} $4x^2=y+4$.
+\bt{29} $x^2=4y-2y^2$.
+\bt{30} $y^2-2=x^2-2x$.
+\bt{31} $3x^2-6x-2y=1$.
+\bt{32} $x^2-2x+2y^2-8y+7=0$.
+\group{33–50.} Tìm phương trình đường conic thỏa mãn các điều kiện đã cho.
+\bt{33} Parabol có đỉnh $(0,0)$, tiêu điểm $(1,0)$.
+\bt{34} Parabol có tiêu điểm $(0,0)$, đường chuẩn $y=6$.
+\bt{35} Parabol có tiêu điểm $(-4,0)$, đường chuẩn $x=2$.
+\bt{36} Parabol có tiêu điểm $(2,-1)$, đỉnh $(2,3)$.
+\bt{37} Parabol có đỉnh $(3,-1)$, trục nằm ngang và đi qua $(-15,2)$.
+\bt{38} Parabol có trục thẳng đứng và đi qua $(0,4)$, $(1,3)$, $(-2,-6)$.
+\bt{39} Elip có các tiêu điểm $(\pm2,0)$, các đỉnh $(\pm5,0)$.
+\bt{40} Elip có các tiêu điểm $(0,\pm\sqrt2)$, các đỉnh $(0,\pm2)$.
+\bt{41} Elip có các tiêu điểm $(0,2)$, $(0,6)$, các đỉnh $(0,0)$, $(0,8)$.
+\bt{42} Elip có các tiêu điểm $(0,-1)$, $(8,-1)$ và một đỉnh $(9,-1)$.
+\bt{43} Elip có tâm $(-1,4)$, một đỉnh $(-1,0)$ và một tiêu điểm $(-1,6)$.
+\bt{44} Elip có các tiêu điểm $(\pm4,0)$ và đi qua $(-4,1{,}8)$.
+\bt{45} Hyperbol có các đỉnh $(\pm3,0)$, các tiêu điểm $(\pm5,0)$.
+\bt{46} Hyperbol có các đỉnh $(0,\pm2)$, các tiêu điểm $(0,\pm5)$.
+\bt{47} Hyperbol có các đỉnh $(-3,-4)$, $(-3,6)$, các tiêu điểm $(-3,-7)$, $(-3,9)$.
+\bt{48} Hyperbol có các đỉnh $(-1,2)$, $(7,2)$, các tiêu điểm $(-2,2)$, $(8,2)$.
+\bt{49} Hyperbol có các đỉnh $(\pm3,0)$ và các tiệm cận $y=\pm2x$.
+\bt{50} Hyperbol có các tiêu điểm $(2,0)$, $(2,8)$ và các tiệm cận $y=3+\tfrac12x$, $y=5-\tfrac12x$.
+\bt{51} Điểm trên quỹ đạo quanh Mặt Trăng gần bề mặt Mặt Trăng nhất được gọi là điểm cận nguyệt; điểm xa bề mặt nhất được gọi là điểm viễn nguyệt. Tàu Apollo 11 được đưa vào một quỹ đạo elip quanh Mặt Trăng, với độ cao cận nguyệt 110 km và độ cao viễn nguyệt 314 km (tính từ bề mặt). Tìm phương trình elip này nếu bán kính Mặt Trăng là 1728 km và tâm Mặt Trăng nằm tại một tiêu điểm.
+\bt{52} Hình vẽ cho một thiết diện của bộ phản xạ parabol. Bóng đèn đặt tại tiêu điểm và bề rộng tại tiêu điểm là 10 cm.
+
+(a) Tìm phương trình parabol.
+
+(b) Tìm đường kính miệng mở $|CD|$, cách đỉnh 11 cm.
+\fig[.36]{ex52}{Bộ phản xạ parabol trong Bài 52.}
+\bt{53} Hệ thống dẫn đường vô tuyến LORAN (LOng RAnge Navigation, dẫn đường tầm xa) được dùng rộng rãi cho đến những năm 1990, khi được thay thế bằng GPS. Trong hệ thống LORAN, hai trạm vô tuyến tại $A,B$ phát tín hiệu đồng thời đến một tàu thủy hoặc máy bay tại $P$. Máy tính trên phương tiện chuyển chênh lệch thời gian nhận tín hiệu thành hiệu khoảng cách $|PA|-|PB|$; theo định nghĩa hyperbol, điều này xác định tàu hoặc máy bay nằm trên một nhánh hyperbol (xem hình). Giả sử trạm $B$ nằm cách trạm $A$ 400 dặm về phía chính đông trên một đường bờ biển. Tàu nhận tín hiệu từ $B$ sớm hơn tín hiệu từ $A$ là $1200\,\mu\mathrm{s}$ (microgiây).
+
+(a) Giả sử tín hiệu vô tuyến truyền với tốc độ $980\,\mathrm{ft}/\mu\mathrm{s}$, tìm phương trình hyperbol chứa vị trí tàu.
+
+(b) Nếu tàu nằm về phía chính bắc của $B$, tàu cách đường bờ biển bao xa?
+\fig[.64]{ex53}{Bài 53. “coastline”: đường bờ biển; “transmitting stations”: các trạm phát; $400\,\mathrm{mi}$: 400 dặm.}
+\bt{54} Dùng định nghĩa hyperbol để suy ra phương trình (6) cho hyperbol có các tiêu điểm $(\pm c,0)$ và các đỉnh $(\pm a,0)$.
+\bt{55} Chứng minh hàm số được xác định bởi nhánh trên của hyperbol $y^2/a^2-x^2/b^2=1$ lõm lên.
+\bt{56} Tìm phương trình elip có các tiêu điểm $(1,1)$, $(-1,-1)$ và trục lớn dài 4.
+\bt{57} Xác định loại đường cong được biểu diễn bởi phương trình
+\[\frac{x^2}{k}+\frac{y^2}{k-16}=1\]
+trong mỗi trường hợp:
+
+(a) $k>16$. \qquad (b) $0<k<16$. \qquad (c) $k<0$.
+
+(d) Chứng minh tất cả các đường cong trong (a), (b) có cùng các tiêu điểm, bất kể giá trị của $k$.
+\bt{58} (a) Chứng minh phương trình tiếp tuyến của parabol $y^2=4px$ tại $(x_0,y_0)$ có thể viết dưới dạng
+\[y_0y=2p(x+x_0).\]
+(b) Hoành độ giao điểm của tiếp tuyến này với trục $x$ là bao nhiêu? Dùng kết quả đó để vẽ tiếp tuyến.
+\bt{59} Chứng minh hai tiếp tuyến của parabol $x^2=4py$ kẻ từ một điểm bất kỳ trên đường chuẩn vuông góc với nhau.
+\bt{60} Chứng minh nếu một elip và một hyperbol có cùng các tiêu điểm thì các tiếp tuyến của chúng tại mỗi giao điểm vuông góc với nhau.
+\bt{61} Dùng phương trình tham số và quy tắc Simpson với $n=8$ để ước lượng chu vi elip $9x^2+4y^2=36$.
+\bt{62} Hành tinh lùn Diêm Vương chuyển động quanh Mặt Trời (nằm tại một tiêu điểm) theo quỹ đạo elip. Trục lớn dài $1{,}18\times10^{10}$ km và trục nhỏ dài $1{,}14\times10^{10}$ km. Dùng quy tắc Simpson với $n=10$ để ước lượng quãng đường hành tinh đi được trong một vòng quỹ đạo quanh Mặt Trời.
+\bt{63} Tìm diện tích miền giới hạn bởi hyperbol $x^2/a^2-y^2/b^2=1$ và đường thẳng đứng đi qua một tiêu điểm.
+\bt{64} (a) Nếu quay một elip quanh trục lớn, tìm thể tích khối tạo thành.
+
+(b) Nếu quay quanh trục nhỏ, tìm thể tích khối tạo thành.
+\bt{65} Tìm trọng tâm của miền giới hạn bởi trục $x$ và nửa trên của elip $9x^2+4y^2=36$.
+\bt{66} (a) Tính diện tích mặt ellipsoid tạo thành khi quay một elip quanh trục lớn.
+
+(b) Diện tích mặt là bao nhiêu nếu quay elip quanh trục nhỏ?
+\group{67–68. Tính chất phản xạ của các đường conic.} Ta đã xét tính chất phản xạ của parabol trong Bài 22 thuộc phần Bài toán nâng cao sau Chương 3. Ở đây, ta khảo sát tính chất phản xạ của elip và hyperbol.
+\bt{67} Cho $P(x_1,y_1)$ thuộc elip $x^2/a^2+y^2/b^2=1$ có các tiêu điểm $F_1,F_2$. Gọi $\alpha,\beta$ là các góc giữa các đường thẳng $PF_1,PF_2$ và elip, như hình vẽ. Chứng minh $\alpha=\beta$. Điều này giải thích hoạt động của phòng truyền âm thì thầm và phương pháp tán sỏi. Âm thanh phát từ một tiêu điểm được phản xạ và đi qua tiêu điểm kia. [Gợi ý: Dùng công thức trong Bài 21 thuộc phần Bài toán nâng cao sau Chương 3 để chứng minh $\tan\alpha=\tan\beta$.]
+\fig[.50]{ex67}{Tính chất phản xạ của elip trong Bài 67.}
+\Needspace{.65\textheight}
+\bt{68} Cho $P(x_1,y_1)$ thuộc hyperbol $x^2/a^2-y^2/b^2=1$ có các tiêu điểm $F_1,F_2$. Gọi $\alpha,\beta$ là các góc giữa các đường thẳng $PF_1,PF_2$ và hyperbol, như hình vẽ. Chứng minh $\alpha=\beta$. Điều này cho thấy ánh sáng hướng tới tiêu điểm $F_2$ của gương hyperbol được phản xạ về tiêu điểm còn lại $F_1$.
+\fig[.49]{ex68}{Tính chất phản xạ của hyperbol trong Bài 68.}
+\Needspace{.62\textheight}
+\bt{69} Đồ thị cho hai đường tròn màu đỏ có tâm $(-1,0)$, $(1,0)$ và bán kính tương ứng là 3, 5. Xét họ các đường tròn tiếp xúc với cả hai đường tròn này. (Một số đường tròn được vẽ màu xanh lam.) Chứng minh tâm của tất cả các đường tròn như vậy nằm trên một elip có các tiêu điểm $(\pm1,0)$. Tìm phương trình elip này.
+\fig[.63]{ex69}{Họ đường tròn trong Bài 69.}
+
+\end{document}
