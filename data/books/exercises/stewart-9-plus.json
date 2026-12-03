@@ -1,0 +1,64 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Tìm tất cả các hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(f&#39;\\)</span> liên tục và <span class=\"math display\">\\[[f(x)]^2=100+\\int_0^x\\bigl\\{[f(t)]^2+[f&#39;(t)]^2\\bigr\\}\\,dt\\]</span> với mọi số thực <span class=\"math inline\">\\(x\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Một sinh viên quên quy tắc đạo hàm tích và nhầm rằng <span class=\"math inline\">\\((fg)&#39;=f&#39;g&#39;\\)</span>. Tuy nhiên, anh ta may mắn thu được đáp số đúng. Hàm <span class=\"math inline\">\\(f\\)</span> mà anh ta dùng là <span class=\"math inline\">\\(f(x)=e^{x^2}\\)</span>, và miền xác định của bài toán là khoảng <span class=\"math inline\">\\((\\tfrac12,\\infty)\\)</span>. Hàm <span class=\"math inline\">\\(g\\)</span> là gì?</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Cho hàm <span class=\"math inline\">\\(f\\)</span> có các tính chất <span class=\"math inline\">\\(f(0)=1\\)</span>, <span class=\"math inline\">\\(f&#39;(0)=1\\)</span> và <span class=\"math inline\">\\(f(a+b)=f(a)f(b)\\)</span> với mọi số thực <span class=\"math inline\">\\(a,b\\)</span>. Chứng minh rằng <span class=\"math inline\">\\(f&#39;(x)=f(x)\\)</span> với mọi <span class=\"math inline\">\\(x\\)</span>, rồi suy ra <span class=\"math inline\">\\(f(x)=e^x\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>Tìm tất cả các hàm <span class=\"math inline\">\\(f\\)</span> thỏa mãn phương trình <span class=\"math display\">\\[\\left(\\int f(x)\\,dx\\right)\\left(\\int\\frac1{f(x)}\\,dx\\right)=-1.\\]</span></p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>Tìm đường cong <span class=\"math inline\">\\(y=f(x)\\)</span> sao cho <span class=\"math inline\">\\(f(x)\\ge0\\)</span>, <span class=\"math inline\">\\(f(0)=0\\)</span>, <span class=\"math inline\">\\(f(1)=1\\)</span> và diện tích dưới đồ thị của <span class=\"math inline\">\\(f\\)</span> từ 0 đến <span class=\"math inline\">\\(x\\)</span> tỉ lệ với lũy thừa bậc <span class=\"math inline\">\\(n+1\\)</span> của <span class=\"math inline\">\\(f(x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>Một <strong>đoạn dưới tiếp tuyến</strong> (<em>subtangent</em>) là phần của trục <span class=\"math inline\">\\(x\\)</span> nằm ngay bên dưới đoạn tiếp tuyến từ tiếp điểm đến giao điểm với trục <span class=\"math inline\">\\(x\\)</span>. Tìm các đường cong đi qua điểm <span class=\"math inline\">\\((c,1)\\)</span> và có mọi đoạn dưới tiếp tuyến đều dài <span class=\"math inline\">\\(c\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p>Một chiếc bánh nướng nhân đào được lấy ra khỏi lò lúc 17 giờ. Khi đó bánh còn rất nóng, ở 100°C. Lúc 17 giờ 10 phút, nhiệt độ của bánh là 80°C; lúc 17 giờ 20 phút, nhiệt độ là 65°C. Nhiệt độ trong phòng là bao nhiêu?</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p>Tuyết bắt đầu rơi vào buổi sáng ngày 2 tháng 2 và tiếp tục rơi đều đến buổi chiều. Lúc 12 giờ trưa, một xe ủi tuyết bắt đầu dọn tuyết trên một con đường với tốc độ dọn tuyết không đổi. Xe đi được 6 km từ 12 giờ đến 13 giờ, nhưng chỉ đi được 3 km từ 13 giờ đến 14 giờ. Tuyết bắt đầu rơi lúc nào?</p>\n<p>[Gợi ý: Để bắt đầu, gọi <span class=\"math inline\">\\(t\\)</span> là thời gian tính bằng giờ kể từ 12 giờ trưa; <span class=\"math inline\">\\(x(t)\\)</span> là quãng đường xe đã đi tại thời điểm <span class=\"math inline\">\\(t\\)</span>; khi đó vận tốc của xe là <span class=\"math inline\">\\(dx/dt\\)</span>. Gọi <span class=\"math inline\">\\(b\\)</span> là số giờ từ lúc tuyết bắt đầu rơi đến 12 giờ trưa. Tìm biểu thức độ dày lớp tuyết tại thời điểm <span class=\"math inline\">\\(t\\)</span>. Sau đó dùng thông tin đã cho rằng tốc độ dọn tuyết <span class=\"math inline\">\\(R\\)</span> (tính bằng <span class=\"math inline\">\\(\\mathrm{m}^3\\)</span>/giờ) không đổi.]</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p>Một con chó nhìn thấy một con thỏ chạy theo đường thẳng qua một cánh đồng trống và đuổi theo. Trong một hệ tọa độ vuông góc (như hình vẽ), giả sử:</p>\n<p>(i) Thỏ ở gốc tọa độ và chó ở điểm <span class=\"math inline\">\\((L,0)\\)</span> tại thời điểm chó vừa nhìn thấy thỏ.</p>\n<p>(ii) Thỏ chạy dọc theo chiều dương của trục <span class=\"math inline\">\\(y\\)</span>, còn chó luôn chạy thẳng về phía thỏ.</p>\n<p>(iii) Chó chạy cùng tốc độ với thỏ.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-9-plus-bb7bf2c3/ex09.png\" alt=\"image\" /><br />\nHình cho Bài 9. Thỏ chạy dọc trục <span class=\"math inline\">\\(y\\)</span>; chó bắt đầu tại <span class=\"math inline\">\\((L,0)\\)</span> và đi qua điểm <span class=\"math inline\">\\((x,y)\\)</span>.</p>\n</div>\n<p>(a) Chứng minh rằng đường đi của chó là đồ thị của hàm <span class=\"math inline\">\\(y=f(x)\\)</span>, trong đó <span class=\"math inline\">\\(y\\)</span> thỏa mãn phương trình vi phân <span class=\"math display\">\\[x\\frac{d^2y}{dx^2}=\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^2}.\\]</span></p>\n<p>(b) Xác định nghiệm của phương trình ở phần (a) thỏa mãn các điều kiện ban đầu <span class=\"math inline\">\\(y=y&#39;=0\\)</span> khi <span class=\"math inline\">\\(x=L\\)</span>. [Gợi ý: Đặt <span class=\"math inline\">\\(z=dy/dx\\)</span> trong phương trình vi phân và giải phương trình cấp một thu được để tìm <span class=\"math inline\">\\(z\\)</span>; sau đó lấy tích phân của <span class=\"math inline\">\\(z\\)</span> để tìm <span class=\"math inline\">\\(y\\)</span>.]</p>\n<p>(c) Chó có bao giờ bắt được thỏ không?</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Dữ kiện Bài 9 (thay điều kiện tốc độ theo Bài 10):</em> Một con chó nhìn thấy một con thỏ chạy theo đường thẳng qua một cánh đồng trống và đuổi theo. Trong một hệ tọa độ vuông góc (như hình vẽ), giả sử:</p>\n<p>(i) Thỏ ở gốc tọa độ và chó ở điểm <span class=\"math inline\">\\((L,0)\\)</span> tại thời điểm chó vừa nhìn thấy thỏ.</p>\n<p>(ii) Thỏ chạy dọc theo chiều dương của trục <span class=\"math inline\">\\(y\\)</span>, còn chó luôn chạy thẳng về phía thỏ.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-9-plus-bb7bf2c3/ex09.png\" alt=\"image\" /><br />\nHình cho Bài 9. Thỏ chạy dọc trục <span class=\"math inline\">\\(y\\)</span>; chó bắt đầu tại <span class=\"math inline\">\\((L,0)\\)</span> và đi qua điểm <span class=\"math inline\">\\((x,y)\\)</span>.</p>\n</div>\n<p>(a) Giả sử chó ở Bài 9 chạy nhanh gấp đôi thỏ. Tìm một phương trình vi phân cho đường đi của chó. Sau đó giải phương trình để tìm điểm chó bắt được thỏ.</p>\n<p>(b) Giả sử chó chạy với tốc độ bằng một nửa tốc độ của thỏ. Khoảng cách gần nhất giữa chó và thỏ là bao nhiêu? Khi gần nhau nhất, chúng ở những vị trí nào?</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p>Một kỹ sư lập kế hoạch cho một nhà máy sản xuất phèn (alum) mới phải trình cho công ty một số ước tính về sức chứa của một xilô được thiết kế để chứa quặng bôxit cho đến khi quặng được chế biến thành phèn. Quặng có dạng giống bột talc màu hồng và được đổ từ một băng tải ở đỉnh xilô. Xilô là một hình trụ cao 100 ft, bán kính 200 ft. Băng tải đưa quặng vào với lưu lượng 60 000 <span class=\"math inline\">\\(\\mathrm{ft}^3\\)</span>/giờ; đống quặng luôn giữ dạng hình nón có bán kính bằng <span class=\"math inline\">\\(1.5\\)</span> lần chiều cao.</p>\n<p>(a) Nếu tại một thời điểm <span class=\"math inline\">\\(t\\)</span> đống quặng cao 60 ft, cần bao lâu nữa để đống quặng chạm đỉnh xilô?</p>\n<p>(b) Khi đống quặng cao 60 ft, phần diện tích sàn còn trống trong xilô là bao nhiêu? Tại độ cao đó, diện tích đáy của đống quặng tăng nhanh đến mức nào?</p>\n<p>(c) Giả sử một máy xúc bắt đầu lấy quặng ra với lưu lượng 20 000 <span class=\"math inline\">\\(\\mathrm{ft}^3\\)</span>/giờ khi đống quặng cao 90 ft. Giả sử đống quặng vẫn tiếp tục giữ nguyên dạng hình học. Trong các điều kiện đó, cần bao lâu để đống quặng chạm đỉnh xilô?</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p>Tìm đường cong đi qua điểm <span class=\"math inline\">\\((3,2)\\)</span> và có tính chất: nếu vẽ tiếp tuyến tại một điểm <span class=\"math inline\">\\(P\\)</span> bất kỳ trên đường cong thì phần tiếp tuyến nằm trong góc phần tư thứ nhất có trung điểm là <span class=\"math inline\">\\(P\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>Nhớ rằng pháp tuyến của một đường cong tại điểm <span class=\"math inline\">\\(P\\)</span> trên đường cong là đường thẳng đi qua <span class=\"math inline\">\\(P\\)</span> và vuông góc với tiếp tuyến tại <span class=\"math inline\">\\(P\\)</span>. Tìm đường cong đi qua điểm <span class=\"math inline\">\\((3,2)\\)</span> và có tính chất: nếu vẽ pháp tuyến tại một điểm bất kỳ trên đường cong thì tung độ giao điểm của pháp tuyến với trục <span class=\"math inline\">\\(y\\)</span> luôn bằng 6.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p>Tìm tất cả các đường cong có tính chất: nếu vẽ pháp tuyến tại một điểm <span class=\"math inline\">\\(P\\)</span> bất kỳ trên đường cong thì trục <span class=\"math inline\">\\(y\\)</span> chia đôi đoạn pháp tuyến nằm giữa <span class=\"math inline\">\\(P\\)</span> và trục <span class=\"math inline\">\\(x\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p>Tìm tất cả các đường cong có tính chất sau: nếu nối gốc tọa độ với một điểm <span class=\"math inline\">\\((x,y)\\)</span> bất kỳ trên đường cong, rồi vẽ tiếp tuyến tại điểm đó và kéo dài đến khi gặp trục <span class=\"math inline\">\\(x\\)</span>, thì thu được một tam giác cân có hai cạnh bằng nhau gặp nhau tại <span class=\"math inline\">\\((x,y)\\)</span>.</p>\n"
+    }
+  ]
+}
