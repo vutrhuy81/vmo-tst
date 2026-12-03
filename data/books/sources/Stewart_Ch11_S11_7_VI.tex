@@ -1,0 +1,138 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; §11.7}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small §11.7}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §11.7 — Chiến lược xét sự hội tụ của chuỗi}\end{center}
+Ta đã có nhiều cách để xét một chuỗi hội tụ hay phân kỳ; vấn đề là quyết định nên dùng tiêu chuẩn nào cho từng chuỗi. Về phương diện này, việc xét chuỗi tương tự việc tính tích phân. Một lần nữa, không có quy tắc cứng nhắc để chọn tiêu chuẩn cho một chuỗi đã cho, nhưng những lời khuyên sau có thể hữu ích.
+
+Không nên lần lượt áp dụng một danh sách các tiêu chuẩn theo thứ tự cố định cho đến khi có một tiêu chuẩn dùng được. Làm như vậy sẽ tốn thời gian và công sức. Thay vào đó, cũng như khi tính tích phân, chiến lược chính là phân loại chuỗi theo dạng của nó.
+
+\textbf{1. Tiêu chuẩn phân kỳ.} Nếu nhận thấy $\lim_{n\to\infty}a_n$ có thể khác 0, hãy áp dụng Tiêu chuẩn phân kỳ.
+
+\textbf{2. Chuỗi $p$.} Nếu chuỗi có dạng $\sum1/n^p$, thì đó là chuỗi $p$, đã biết hội tụ khi $p>1$ và phân kỳ khi $p\le1$.
+
+\textbf{3. Chuỗi hình học.} Nếu chuỗi có dạng $\sum ar^{n-1}$ hoặc $\sum ar^n$, thì đó là chuỗi hình học, hội tụ khi $|r|<1$ và phân kỳ khi $|r|\ge1$. Có thể cần biến đổi đại số sơ bộ để đưa chuỗi về dạng này.
+
+\textbf{4. Các tiêu chuẩn so sánh.} Nếu chuỗi có dạng tương tự chuỗi $p$ hoặc chuỗi hình học, nên cân nhắc một trong các tiêu chuẩn so sánh. Đặc biệt, nếu $a_n$ là hàm hữu tỉ hoặc hàm đại số của $n$ (có chứa căn của đa thức), nên so sánh chuỗi với một chuỗi $p$. Chú ý phần lớn các chuỗi trong Bài tập §11.4 có dạng này. (Chọn $p$ như ở §11.4, bằng cách chỉ giữ các lũy thừa cao nhất của $n$ trong tử số và mẫu số.) Các tiêu chuẩn so sánh chỉ áp dụng cho chuỗi số hạng dương; tuy nhiên, nếu $\sum a_n$ có một số số hạng âm, có thể áp dụng tiêu chuẩn so sánh cho $\sum|a_n|$ để xét hội tụ tuyệt đối.
+
+\textbf{5. Tiêu chuẩn chuỗi đan dấu.} Nếu chuỗi có dạng $\sum(-1)^{n-1}b_n$ hoặc $\sum(-1)^nb_n$, thì Tiêu chuẩn chuỗi đan dấu là một lựa chọn hiển nhiên. Chú ý, nếu $\sum b_n$ hội tụ thì chuỗi đã cho hội tụ tuyệt đối, và do đó hội tụ.
+
+\textbf{6. Tiêu chuẩn tỷ số.} Những chuỗi có giai thừa hoặc các tích khác (kể cả một hằng số được nâng lên lũy thừa bậc $n$) thường có thể xét thuận tiện bằng Tiêu chuẩn tỷ số. Cần nhớ $|a_{n+1}/a_n|\to1$ khi $n\to\infty$ đối với mọi chuỗi $p$, và tương tự đối với các số hạng là hàm hữu tỉ hoặc hàm đại số của $n$. Vì thế, không nên dùng Tiêu chuẩn tỷ số cho các chuỗi như vậy.
+
+\textbf{7. Tiêu chuẩn căn.} Nếu $a_n$ có dạng $(b_n)^n$, Tiêu chuẩn căn có thể hữu ích.
+
+\textbf{8. Tiêu chuẩn tích phân.} Nếu $a_n=f(n)$, trong đó $\int_1^{\infty}f(x)\,dx$ dễ tính, thì Tiêu chuẩn tích phân có hiệu quả (với giả thiết các điều kiện của tiêu chuẩn được thỏa mãn).
+
+Trong các ví dụ sau, ta không trình bày mọi chi tiết mà chỉ nêu những tiêu chuẩn nên dùng.
+\ex{1} $\displaystyle\sum_{n=1}^{\infty}\frac{n-1}{2n+1}$.
+
+Vì $a_n\to1/2\ne0$ khi $n\to\infty$, nên dùng Tiêu chuẩn phân kỳ.
+\ex{2} $\displaystyle\sum_{n=1}^{\infty}\frac{\sqrt{n^3+1}}{3n^3+4n^2+2}$.
+
+Vì $a_n$ là hàm đại số của $n$, ta so sánh chuỗi đã cho với một chuỗi $p$. Chuỗi so sánh trong Tiêu chuẩn so sánh giới hạn là $\sum b_n$, với
+\[b_n=\frac{\sqrt{n^3}}{3n^3}=\frac{n^{3/2}}{3n^3}=\frac1{3n^{3/2}}.\]
+\ex{3} $\displaystyle\sum_{n=1}^{\infty}ne^{-n^2}$.
+
+Vì tích phân $\int_1^{\infty}xe^{-x^2}\,dx$ dễ tính, ta dùng Tiêu chuẩn tích phân. Tiêu chuẩn tỷ số cũng dùng được.
+\ex{4} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n^2}{n^4+1}$.
+
+Vì chuỗi đan dấu, ta dùng Tiêu chuẩn chuỗi đan dấu. Cũng có thể nhận thấy $\sum|a_n|$ hội tụ (so sánh với $\sum1/n^2$), nên chuỗi đã cho hội tụ tuyệt đối và do đó hội tụ.
+\ex{5} $\displaystyle\sum_{k=1}^{\infty}\frac{2^k}{k!}$.
+
+Vì chuỗi chứa $k!$, ta dùng Tiêu chuẩn tỷ số.
+\ex{6} $\displaystyle\sum_{n=1}^{\infty}\frac1{2+3^n}$.
+
+Vì chuỗi có liên hệ gần với chuỗi hình học $\sum1/3^n$, ta dùng Tiêu chuẩn so sánh trực tiếp hoặc Tiêu chuẩn so sánh giới hạn.
+\clearpage
+\section*{§11.7 — Bài tập}
+\textit{Giữ nguyên các yêu cầu của nguồn; không bổ sung lời giải bài tập.}
+\group{1–8} Cho hai chuỗi có dạng gần giống nhau. Xét sự hội tụ hay phân kỳ của từng chuỗi.
+\bt{1} (a) $\displaystyle\sum_{n=1}^{\infty}\frac1{5^n}$.
+
+(b) $\displaystyle\sum_{n=1}^{\infty}\frac1{5^n+n}$.
+\bt{2} (a) $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{n^{3/2}}$.
+
+(b) $\displaystyle\sum_{n=1}^{\infty}\frac1{n^{3/2}}$.
+\bt{3} (a) $\displaystyle\sum_{n=1}^{\infty}\frac n{3^n}$.
+
+(b) $\displaystyle\sum_{n=1}^{\infty}\frac{3^n}n$.
+\bt{4} (a) $\displaystyle\sum_{n=1}^{\infty}\frac{n+1}n$.
+
+(b) $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n+1}n$.
+\bt{5} (a) $\displaystyle\sum_{n=1}^{\infty}\frac n{n^2+1}$.
+
+(b) $\displaystyle\sum_{n=1}^{\infty}\left(\frac n{n^2+1}\right)^n$.
+\bt{6} (a) $\displaystyle\sum_{n=1}^{\infty}\frac{\ln n}n$.
+
+(b) $\displaystyle\sum_{n=10}^{\infty}\frac1{n\ln n}$.
+\bt{7} (a) $\displaystyle\sum_{n=1}^{\infty}\frac1{n+n!}$.
+
+(b) $\displaystyle\sum_{n=1}^{\infty}\left(\frac1n+\frac1{n!}\right)$.
+\bt{8} (a) $\displaystyle\sum_{n=1}^{\infty}\frac1{\sqrt{n^2+1}}$.
+
+(b) $\displaystyle\sum_{n=1}^{\infty}\frac1{n\sqrt{n^2+1}}$.
+\group{9–48} Xét sự hội tụ hay phân kỳ của chuỗi.
+\bt{9} $\displaystyle\sum_{n=1}^{\infty}\frac{n^2-1}{n^3+1}$.
+\bt{10} $\displaystyle\sum_{n=1}^{\infty}\frac{n-1}{n^3+1}$.
+\bt{11} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n^2-1}{n^3+1}$.
+\bt{12} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n^2-1}{n^2+1}$.
+\bt{13} $\displaystyle\sum_{n=1}^{\infty}\frac{e^n}{n^2}$.
+\bt{14} $\displaystyle\sum_{n=1}^{\infty}\frac{n2^n}{(1+n)^{3n}}$.
+\bt{15} $\displaystyle\sum_{n=2}^{\infty}\frac1{n\sqrt{\ln n}}$.
+\bt{16} $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}\frac{n^4}{4^n}$.
+\bt{17} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n\pi^{2n}}{(2n)!}$.
+\bt{18} $\displaystyle\sum_{n=1}^{\infty}n^2e^{-n^3}$.
+\bt{19} $\displaystyle\sum_{n=1}^{\infty}\left(\frac1{n^3}+\frac1{3^n}\right)$.
+\bt{20} $\displaystyle\sum_{k=1}^{\infty}\frac1{k\sqrt{k^2+1}}$.
+\bt{21} $\displaystyle\sum_{n=1}^{\infty}\frac{3^nn^2}{n!}$.
+\bt{22} $\displaystyle\sum_{n=1}^{\infty}\frac{\sin2n}{1+2^n}$.
+\bt{23} $\displaystyle\sum_{k=1}^{\infty}\frac{2^{k-1}3^{k+1}}{k^k}$.
+\bt{24} $\displaystyle\sum_{n=1}^{\infty}\frac{\sqrt{n^4+1}}{n^3+n}$.
+\bt{25} $\displaystyle\sum_{n=1}^{\infty}\frac{1\cdot3\cdot5\cdots(2n-1)}{2\cdot5\cdot8\cdots(3n-1)}$.
+\bt{26} $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^{n-1}}{\sqrt n-1}$.
+\bt{27} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{\ln n}{\sqrt n}$.
+\bt{28} $\displaystyle\sum_{k=1}^{\infty}\frac{\sqrt[3]k-1}{k(\sqrt k+1)}$.
+\bt{29} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\cos(1/n^2)$.
+\bt{30} $\displaystyle\sum_{k=1}^{\infty}\frac1{2+\sin k}$.
+\bt{31} $\displaystyle\sum_{n=1}^{\infty}\tan(1/n)$.
+\bt{32} $\displaystyle\sum_{n=1}^{\infty}n\sin(1/n)$.
+\bt{33} $\displaystyle\sum_{n=1}^{\infty}\frac{4-\cos n}{\sqrt n}$.
+\bt{34} $\displaystyle\sum_{n=1}^{\infty}\frac{8+(-1)^nn}n$.
+\bt{35} $\displaystyle\sum_{n=1}^{\infty}\frac{n!}{e^{n^2}}$.
+\bt{36} $\displaystyle\sum_{n=1}^{\infty}\frac{n^2+1}{5^n}$.
+\bt{37} $\displaystyle\sum_{k=1}^{\infty}\frac{k\ln k}{(k+1)^3}$.
+\bt{38} $\displaystyle\sum_{n=1}^{\infty}\frac{e^{1/n}}{n^2}$.
+\bt{39} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{\cosh n}$.
+\bt{40} $\displaystyle\sum_{j=1}^{\infty}(-1)^j\frac{\sqrt j}{j+5}$.
+\bt{41} $\displaystyle\sum_{k=1}^{\infty}\frac{5^k}{3^k+4^k}$.
+\bt{42} $\displaystyle\sum_{n=1}^{\infty}\frac{(n!)^n}{n^{4n}}$.
+\bt{43} $\displaystyle\sum_{n=1}^{\infty}\left(\frac n{n+1}\right)^{n^2}$.
+\bt{44} $\displaystyle\sum_{n=1}^{\infty}\frac1{n+n\cos^2n}$.
+\bt{45} $\displaystyle\sum_{n=1}^{\infty}\frac1{n^{1+1/n}}$.
+\bt{46} $\displaystyle\sum_{n=2}^{\infty}\frac1{(\ln n)^{\ln n}}$.
+\bt{47} $\displaystyle\sum_{n=1}^{\infty}(\sqrt[n]2-1)^n$.
+\bt{48} $\displaystyle\sum_{n=1}^{\infty}(\sqrt[n]2-1)$.
+
+\end{document}
