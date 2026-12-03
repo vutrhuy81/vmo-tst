@@ -1,0 +1,290 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Với các phương trình tham số đã cho, tìm những điểm <span class=\"math inline\">\\((x,y)\\)</span> ứng với <span class=\"math inline\">\\(t=-2,-1,0,1,2\\)</span>.</p>\n<p><span class=\"math inline\">\\(x=t^2+t\\)</span>, <span class=\"math inline\">\\(y=3^{t+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Với các phương trình tham số đã cho, tìm những điểm <span class=\"math inline\">\\((x,y)\\)</span> ứng với <span class=\"math inline\">\\(t=-2,-1,0,1,2\\)</span>.</p>\n<p><span class=\"math inline\">\\(x=\\ln(t^2+1)\\)</span>, <span class=\"math inline\">\\(y=t/(t+4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong. Dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(x=1-t^2\\)</span>, <span class=\"math inline\">\\(y=2t-t^2\\)</span>, <span class=\"math inline\">\\(-1\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong. Dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(x=t^3+t\\)</span>, <span class=\"math inline\">\\(y=t^2+2\\)</span>, <span class=\"math inline\">\\(-2\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong. Dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(x=2^t-t\\)</span>, <span class=\"math inline\">\\(y=2^{-t}+t\\)</span>, <span class=\"math inline\">\\(-3\\le t\\le3\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong. Dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(x=\\cos^2t\\)</span>, <span class=\"math inline\">\\(y=1+\\cos t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> (a) Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong; dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng. (b) Khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=2t-1\\)</span>, <span class=\"math inline\">\\(y=\\tfrac12t+1\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> (a) Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong; dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng. (b) Khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=3t+2\\)</span>, <span class=\"math inline\">\\(y=2t+3\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> (a) Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong; dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng. (b) Khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=t^2-3\\)</span>, <span class=\"math inline\">\\(y=t+2\\)</span>, <span class=\"math inline\">\\(-3\\le t\\le3\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> (a) Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong; dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng. (b) Khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=\\sin t\\)</span>, <span class=\"math inline\">\\(y=1-\\cos t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> (a) Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong; dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng. (b) Khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=\\sqrt t\\)</span>, <span class=\"math inline\">\\(y=1-t\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> (a) Dùng phương trình tham số để xác định một số điểm rồi phác họa đường cong; dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng. (b) Khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=t^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=3\\cos t\\)</span>, <span class=\"math inline\">\\(y=3\\sin t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=\\sin4\\theta\\)</span>, <span class=\"math inline\">\\(y=\\cos4\\theta\\)</span>, <span class=\"math inline\">\\(0\\le\\theta\\le\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=\\cos\\theta\\)</span>, <span class=\"math inline\">\\(y=\\sec^2\\theta\\)</span>, <span class=\"math inline\">\\(0\\le\\theta&lt;\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=\\csc t\\)</span>, <span class=\"math inline\">\\(y=\\cot t\\)</span>, <span class=\"math inline\">\\(0&lt;t&lt;\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=e^{-t}\\)</span>, <span class=\"math inline\">\\(y=e^t\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=t+2\\)</span>, <span class=\"math inline\">\\(y=1/t\\)</span>, <span class=\"math inline\">\\(t&gt;0\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=\\ln t\\)</span>, <span class=\"math inline\">\\(y=\\sqrt t\\)</span>, <span class=\"math inline\">\\(t\\ge1\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=|t|\\)</span>, <span class=\"math inline\">\\(y=|1-|t||\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=\\sin^2t\\)</span>, <span class=\"math inline\">\\(y=\\cos^2t\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (13–22):</em> (a) Khử tham số để tìm phương trình Descartes của đường cong. (b) Phác họa đường cong và dùng mũi tên chỉ chiều vạch đường cong khi tham số tăng.</p>\n<p><span class=\"math inline\">\\(x=\\sinh t\\)</span>, <span class=\"math inline\">\\(y=\\cosh t\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–24):</em> Vị trí của một vật chuyển động tròn được mô hình hóa bằng các phương trình tham số đã cho, trong đó <span class=\"math inline\">\\(t\\)</span> tính bằng giây. Vật mất bao lâu để đi hết một vòng? Chuyển động theo chiều kim đồng hồ hay ngược chiều kim đồng hồ?</p>\n<p><span class=\"math inline\">\\(x=5\\cos t\\)</span>, <span class=\"math inline\">\\(y=-5\\sin t\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–24):</em> Vị trí của một vật chuyển động tròn được mô hình hóa bằng các phương trình tham số đã cho, trong đó <span class=\"math inline\">\\(t\\)</span> tính bằng giây. Vật mất bao lâu để đi hết một vòng? Chuyển động theo chiều kim đồng hồ hay ngược chiều kim đồng hồ?</p>\n<p><span class=\"math inline\">\\(x=3\\sin(\\pi t/4)\\)</span>, <span class=\"math inline\">\\(y=3\\cos(\\pi t/4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Mô tả chuyển động của chất điểm có vị trí <span class=\"math inline\">\\((x,y)\\)</span> khi <span class=\"math inline\">\\(t\\)</span> thay đổi trong khoảng đã cho.</p>\n<p><span class=\"math inline\">\\(x=5+2\\cos\\pi t\\)</span>, <span class=\"math inline\">\\(y=3+2\\sin\\pi t\\)</span>, <span class=\"math inline\">\\(1\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Mô tả chuyển động của chất điểm có vị trí <span class=\"math inline\">\\((x,y)\\)</span> khi <span class=\"math inline\">\\(t\\)</span> thay đổi trong khoảng đã cho.</p>\n<p><span class=\"math inline\">\\(x=2+\\sin t\\)</span>, <span class=\"math inline\">\\(y=1+3\\cos t\\)</span>, <span class=\"math inline\">\\(\\pi/2\\le t\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Mô tả chuyển động của chất điểm có vị trí <span class=\"math inline\">\\((x,y)\\)</span> khi <span class=\"math inline\">\\(t\\)</span> thay đổi trong khoảng đã cho.</p>\n<p><span class=\"math inline\">\\(x=5\\sin t\\)</span>, <span class=\"math inline\">\\(y=2\\cos t\\)</span>, <span class=\"math inline\">\\(-\\pi\\le t\\le5\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Mô tả chuyển động của chất điểm có vị trí <span class=\"math inline\">\\((x,y)\\)</span> khi <span class=\"math inline\">\\(t\\)</span> thay đổi trong khoảng đã cho.</p>\n<p><span class=\"math inline\">\\(x=\\sin t\\)</span>, <span class=\"math inline\">\\(y=\\cos^2t\\)</span>, <span class=\"math inline\">\\(-2\\pi\\le t\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p>Giả sử một đường cong được cho bởi <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span>, trong đó tập giá trị của <span class=\"math inline\">\\(f\\)</span> là <span class=\"math inline\">\\([1,4]\\)</span> và tập giá trị của <span class=\"math inline\">\\(g\\)</span> là <span class=\"math inline\">\\([2,3]\\)</span>. Có thể nói gì về đường cong này?</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p>Ghép mỗi cặp đồ thị của <span class=\"math inline\">\\(x=f(t)\\)</span> và <span class=\"math inline\">\\(y=g(t)\\)</span> trong (a)–(d) với một đường cong tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span> được đánh số I–IV. Giải thích lựa chọn.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex30ab.png\" alt=\"image\" /><br />\nBài 30. Các cặp đồ thị (a), (b) và các đường cong I, II.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex30cd.png\" alt=\"image\" /><br />\nBài 30 (tiếp). Các cặp đồ thị (c), (d) và các đường cong III, IV.</p>\n</div>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Dùng đồ thị của <span class=\"math inline\">\\(x=f(t)\\)</span> và <span class=\"math inline\">\\(y=g(t)\\)</span> để phác họa đường cong tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span>. Dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex31.png\" alt=\"image\" /><br />\nĐồ thị cho Bài 31.</p>\n</div>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Dùng đồ thị của <span class=\"math inline\">\\(x=f(t)\\)</span> và <span class=\"math inline\">\\(y=g(t)\\)</span> để phác họa đường cong tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span>. Dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex32.png\" alt=\"image\" /><br />\nĐồ thị cho Bài 32.</p>\n</div>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Dùng đồ thị của <span class=\"math inline\">\\(x=f(t)\\)</span> và <span class=\"math inline\">\\(y=g(t)\\)</span> để phác họa đường cong tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span>. Dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex33.png\" alt=\"image\" /><br />\nĐồ thị cho Bài 33.</p>\n</div>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Ghép các phương trình tham số với các đồ thị I–VI. Giải thích lựa chọn.</p>\n<p>(a) <span class=\"math inline\">\\(x=t^4-t+1\\)</span>, <span class=\"math inline\">\\(y=t^2\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(x=t^2-2t\\)</span>, <span class=\"math inline\">\\(y=\\sqrt t\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(x=t^3-2t\\)</span>, <span class=\"math inline\">\\(y=t^2-t\\)</span>.</p>\n<p>(d) <span class=\"math inline\">\\(x=\\cos5t\\)</span>, <span class=\"math inline\">\\(y=\\sin2t\\)</span>.</p>\n<p>(e) <span class=\"math inline\">\\(x=t+\\sin4t\\)</span>, <span class=\"math inline\">\\(y=t^2+\\cos3t\\)</span>.</p>\n<p>(f) <span class=\"math inline\">\\(x=t+\\sin2t\\)</span>, <span class=\"math inline\">\\(y=t+\\sin3t\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex34.png\" alt=\"image\" /><br />\nCác đồ thị I–VI cho Bài 34.</p>\n</div>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Vẽ đường cong <span class=\"math inline\">\\(x=y^2-\\sin\\pi y\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Vẽ các đường cong <span class=\"math inline\">\\(y=x^3-4x\\)</span> và <span class=\"math inline\">\\(x=y^3-4y\\)</span>, rồi tìm các giao điểm chính xác đến một chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p>(a) Chứng minh rằng các phương trình tham số <span class=\"math display\">\\[x=x_1+(x_2-x_1)t,\\qquad y=y_1+(y_2-y_1)t,\\qquad0\\le t\\le1\\]</span> mô tả đoạn thẳng nối <span class=\"math inline\">\\(P_1(x_1,y_1)\\)</span> với <span class=\"math inline\">\\(P_2(x_2,y_2)\\)</span>.</p>\n<p>(b) Tìm phương trình tham số biểu diễn đoạn thẳng từ <span class=\"math inline\">\\((-2,7)\\)</span> đến <span class=\"math inline\">\\((3,-1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Dùng máy tính đồ thị hoặc máy tính và kết quả Bài 37(a) để vẽ tam giác có các đỉnh <span class=\"math inline\">\\(A(1,1)\\)</span>, <span class=\"math inline\">\\(B(4,2)\\)</span>, <span class=\"math inline\">\\(C(1,5)\\)</span>.</p>\n<p><em>Công thức Bài 37(a).</em> <span class=\"math inline\">\\(x=x_1+(x_2-x_1)t\\)</span>, <span class=\"math inline\">\\(y=y_1+(y_2-y_1)t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (39–40):</em> Tìm phương trình tham số cho vị trí của chất điểm chuyển động dọc đường tròn theo mô tả.</p>\n<p>Chất điểm chuyển động theo chiều kim đồng hồ trên đường tròn tâm tại gốc tọa độ, bán kính 5, và hoàn thành một vòng trong <span class=\"math inline\">\\(4\\pi\\)</span> giây.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (39–40):</em> Tìm phương trình tham số cho vị trí của chất điểm chuyển động dọc đường tròn theo mô tả.</p>\n<p>Chất điểm chuyển động ngược chiều kim đồng hồ trên đường tròn tâm <span class=\"math inline\">\\((1,3)\\)</span>, bán kính 1, và hoàn thành một vòng trong 3 giây.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Tìm phương trình tham số cho đường đi của một chất điểm chuyển động trên đường tròn <span class=\"math inline\">\\(x^2+(y-1)^2=4\\)</span> theo từng mô tả sau.</p>\n<p>(a) Một vòng theo chiều kim đồng hồ, bắt đầu tại <span class=\"math inline\">\\((2,1)\\)</span>.</p>\n<p>(b) Ba vòng ngược chiều kim đồng hồ, bắt đầu tại <span class=\"math inline\">\\((2,1)\\)</span>.</p>\n<p>(c) Nửa vòng ngược chiều kim đồng hồ, bắt đầu tại <span class=\"math inline\">\\((0,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>(a) Tìm phương trình tham số cho elip <span class=\"math inline\">\\(x^2/a^2+y^2/b^2=1\\)</span>. [Gợi ý: Điều chỉnh các phương trình của đường tròn trong Ví dụ 2.]</p>\n<p>(b) Dùng các phương trình tham số này để vẽ elip khi <span class=\"math inline\">\\(a=3\\)</span> và <span class=\"math inline\">\\(b=1,2,4,8\\)</span>.</p>\n<p>(c) Hình dạng elip thay đổi thế nào khi <span class=\"math inline\">\\(b\\)</span> thay đổi?</p>\n<p><em>Dữ kiện Ví dụ 2.</em> Đường tròn bán kính <span class=\"math inline\">\\(r\\)</span> có <span class=\"math inline\">\\(x=r\\cos t\\)</span>, <span class=\"math inline\">\\(y=r\\sin t\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (43–44):</em> Dùng máy tính đồ thị hoặc máy tính để vẽ lại hình đã cho.</p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex43.png\" alt=\"image\" /><br />\nHình cho Bài 43.</p>\n</div>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (43–44):</em> Dùng máy tính đồ thị hoặc máy tính để vẽ lại hình đã cho.</p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex44.png\" alt=\"image\" /><br />\nHình cho Bài 44.</p>\n</div>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>(a) Chứng minh rằng các điểm trên cả bốn đường cong tham số sau đều thỏa mãn cùng một phương trình Descartes.</p>\n<p>(i) <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=t\\)</span>. (ii) <span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=\\sqrt t\\)</span>.</p>\n<p>(iii) <span class=\"math inline\">\\(x=\\cos^2t\\)</span>, <span class=\"math inline\">\\(y=\\cos t\\)</span>. (iv) <span class=\"math inline\">\\(x=3^{2t}\\)</span>, <span class=\"math inline\">\\(y=3^t\\)</span>.</p>\n<p>(b) Phác họa đồ thị mỗi đường cong ở phần (a) và giải thích chúng khác nhau như thế nào.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (46–47):</em> So sánh các đường cong biểu diễn bởi những phương trình tham số sau. Chúng khác nhau như thế nào?</p>\n<p>(a) <span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=t^{-2}\\)</span>. (b) <span class=\"math inline\">\\(x=\\cos t\\)</span>, <span class=\"math inline\">\\(y=\\sec^2t\\)</span>. (c) <span class=\"math inline\">\\(x=e^t\\)</span>, <span class=\"math inline\">\\(y=e^{-2t}\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (46–47):</em> So sánh các đường cong biểu diễn bởi những phương trình tham số sau. Chúng khác nhau như thế nào?</p>\n<p>(a) <span class=\"math inline\">\\(x=t^3\\)</span>, <span class=\"math inline\">\\(y=t^2\\)</span>. (b) <span class=\"math inline\">\\(x=t^6\\)</span>, <span class=\"math inline\">\\(y=t^4\\)</span>. (c) <span class=\"math inline\">\\(x=e^{-3t}\\)</span>, <span class=\"math inline\">\\(y=e^{-2t}\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Suy ra các phương trình (1) cho trường hợp <span class=\"math inline\">\\(\\pi/2&lt;\\theta&lt;\\pi\\)</span>.</p>\n<p><em>Công thức (1).</em> <span class=\"math inline\">\\(x=r(\\theta-\\sin\\theta)\\)</span>, <span class=\"math inline\">\\(y=r(1-\\cos\\theta)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/f16.png\" alt=\"image\" /><br />\nHình 16. Dựng các tọa độ của điểm <span class=\"math inline\">\\(P\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Gọi <span class=\"math inline\">\\(P\\)</span> là điểm cách tâm của một đường tròn bán kính <span class=\"math inline\">\\(r\\)</span> một khoảng <span class=\"math inline\">\\(d\\)</span>. Đường cong do <span class=\"math inline\">\\(P\\)</span> vạch ra khi đường tròn lăn dọc một đường thẳng được gọi là <strong>đường trochoid</strong>. (Hãy hình dung chuyển động của một điểm trên nan hoa bánh xe đạp.) Cycloid là trường hợp đặc biệt của trochoid với <span class=\"math inline\">\\(d=r\\)</span>. Dùng cùng tham số <span class=\"math inline\">\\(\\theta\\)</span> như đối với cycloid, giả sử đường thẳng là trục <span class=\"math inline\">\\(x\\)</span> và <span class=\"math inline\">\\(\\theta=0\\)</span> khi <span class=\"math inline\">\\(P\\)</span> ở một vị trí thấp nhất, hãy chứng minh các phương trình tham số của trochoid là <span class=\"math display\">\\[x=r\\theta-d\\sin\\theta,\\qquad y=r-d\\cos\\theta.\\]</span> Phác họa trochoid trong hai trường hợp <span class=\"math inline\">\\(d&lt;r\\)</span> và <span class=\"math inline\">\\(d&gt;r\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Trong hình, đường tròn bán kính <span class=\"math inline\">\\(a\\)</span> đứng yên; với mỗi <span class=\"math inline\">\\(\\theta\\)</span>, điểm <span class=\"math inline\">\\(P\\)</span> là trung điểm của đoạn <span class=\"math inline\">\\(QR\\)</span>. Đường cong do <span class=\"math inline\">\\(P\\)</span> vạch ra với <span class=\"math inline\">\\(0&lt;\\theta&lt;\\pi\\)</span> gọi là <strong>đường cong cánh cung (longbow curve)</strong>. Tìm phương trình tham số của đường cong này.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex50.png\" alt=\"image\" /><br />\nHình cho Bài 50.</p>\n</div>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Với <span class=\"math inline\">\\(a,b\\)</span> là các số cố định, tìm phương trình tham số của đường cong gồm mọi vị trí có thể của điểm <span class=\"math inline\">\\(P\\)</span> trong hình, dùng góc <span class=\"math inline\">\\(\\theta\\)</span> làm tham số. Sau đó khử tham số và nhận dạng đường cong.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex51.png\" alt=\"image\" /><br />\nHình cho Bài 51.</p>\n</div>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p>Với <span class=\"math inline\">\\(a,b\\)</span> là các số cố định, tìm phương trình tham số của đường cong gồm mọi vị trí có thể của điểm <span class=\"math inline\">\\(P\\)</span> trong hình, dùng góc <span class=\"math inline\">\\(\\theta\\)</span> làm tham số. Đoạn thẳng <span class=\"math inline\">\\(AB\\)</span> tiếp xúc với đường tròn lớn.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex52.png\" alt=\"image\" /><br />\nHình cho Bài 52.</p>\n</div>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p>Đường cong gọi là <strong>đường phù thủy của Maria Agnesi</strong> gồm mọi vị trí có thể của điểm <span class=\"math inline\">\\(P\\)</span> trong hình. Chứng minh có thể viết các phương trình tham số của nó dưới dạng <span class=\"math display\">\\[x=2a\\cot\\theta,\\qquad y=2a\\sin^2\\theta.\\]</span> Phác họa đường cong.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex53.png\" alt=\"image\" /><br />\nHình cho Bài 53.</p>\n</div>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p>(a) Tìm phương trình tham số của tập hợp các điểm <span class=\"math inline\">\\(P\\)</span> trong hình sao cho <span class=\"math inline\">\\(|OP|=|AB|\\)</span>. (Đường cong này gọi là <strong>đường cissoid của Diocles</strong>, theo tên học giả Hy Lạp Diocles. Ông đưa ra đường cissoid như một phương pháp hình học để dựng cạnh của hình lập phương có thể tích gấp đôi thể tích một hình lập phương cho trước.)</p>\n<p>(b) Dùng mô tả hình học để phác họa đường cong bằng tay. Kiểm tra bằng cách dùng các phương trình tham số để vẽ đường cong.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex54.png\" alt=\"image\" /><br />\nHình cho Bài 54.</p>\n</div>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p><em>Yêu cầu chung (55–57):</em> Giả sử vị trí của mỗi trong hai chất điểm được cho bởi các phương trình tham số. <strong>Điểm va chạm</strong> là điểm mà các chất điểm cùng có mặt tại cùng một thời điểm. Nếu hai chất điểm đi qua cùng một điểm nhưng tại các thời điểm khác nhau thì các đường đi giao nhau, nhưng các chất điểm không va chạm.</p>\n<p>Vị trí của một chất điểm màu đỏ tại thời điểm <span class=\"math inline\">\\(t\\)</span> là <span class=\"math display\">\\[x=t+5,\\qquad y=t^2+4t+6,\\]</span> còn vị trí của một chất điểm màu xanh lam là <span class=\"math display\">\\[x=2t+1,\\qquad y=2t+6.\\]</span> Các đường đi được cho trong hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex55.png\" alt=\"image\" /><br />\nCác đường đi trong Bài 55.</p>\n</div>\n<p>(a) Kiểm tra rằng các đường đi giao nhau tại <span class=\"math inline\">\\((1,6)\\)</span> và <span class=\"math inline\">\\((6,11)\\)</span>. Có điểm nào trong hai điểm này là điểm va chạm không? Nếu có, các chất điểm va chạm vào thời điểm nào?</p>\n<p>(b) Giả sử vị trí của một chất điểm màu xanh lục là <span class=\"math display\">\\[x=2t+4,\\qquad y=2t+9.\\]</span> Chứng minh chất điểm này chuyển động trên cùng đường đi với chất điểm màu xanh lam. Chất điểm đỏ và chất điểm xanh lục có va chạm không? Nếu có, ở điểm nào và vào thời điểm nào?</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p><em>Yêu cầu chung (55–57):</em> Giả sử vị trí của mỗi trong hai chất điểm được cho bởi các phương trình tham số. <strong>Điểm va chạm</strong> là điểm mà các chất điểm cùng có mặt tại cùng một thời điểm. Nếu hai chất điểm đi qua cùng một điểm nhưng tại các thời điểm khác nhau thì các đường đi giao nhau, nhưng các chất điểm không va chạm.</p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Vị trí của một chất điểm tại thời điểm <span class=\"math inline\">\\(t\\)</span> là <span class=\"math display\">\\[x=3\\sin t,\\qquad y=2\\cos t,\\qquad0\\le t\\le2\\pi,\\]</span> còn vị trí của chất điểm thứ hai là <span class=\"math display\">\\[x=-3+\\cos t,\\qquad y=1+\\sin t,\\qquad0\\le t\\le2\\pi.\\]</span> (a) Vẽ đường đi của cả hai chất điểm. Các đồ thị giao nhau tại bao nhiêu điểm?</p>\n<p>(b) Hai chất điểm có va chạm không? Nếu có, hãy tìm các điểm va chạm.</p>\n<p>(c) Mô tả điều xảy ra nếu đường đi của chất điểm thứ hai được cho bởi <span class=\"math display\">\\[x=3+\\cos t,\\qquad y=1+\\sin t,\\qquad0\\le t\\le2\\pi.\\]</span></p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p><em>Yêu cầu chung (55–57):</em> Giả sử vị trí của mỗi trong hai chất điểm được cho bởi các phương trình tham số. <strong>Điểm va chạm</strong> là điểm mà các chất điểm cùng có mặt tại cùng một thời điểm. Nếu hai chất điểm đi qua cùng một điểm nhưng tại các thời điểm khác nhau thì các đường đi giao nhau, nhưng các chất điểm không va chạm.</p>\n<p>Tìm điểm mà đường cong tham số tự cắt và các giá trị tương ứng của <span class=\"math inline\">\\(t\\)</span>.</p>\n<p>(a) <span class=\"math inline\">\\(x=1-t^2\\)</span>, <span class=\"math inline\">\\(y=t-t^3\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex57a.png\" alt=\"image\" /><br />\nBài 57(a).</p>\n</div>\n<p>(b) <span class=\"math inline\">\\(x=2t-t^3\\)</span>, <span class=\"math inline\">\\(y=t-t^2\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/ex57b.png\" alt=\"image\" /><br />\nBài 57(b).</p>\n</div>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Nếu một vật được phóng từ gốc tọa độ với vận tốc ban đầu <span class=\"math inline\">\\(v_0\\)</span> mét/giây theo góc <span class=\"math inline\">\\(\\alpha\\)</span> phía trên phương ngang, và giả sử lực cản không khí không đáng kể, thì vị trí sau <span class=\"math inline\">\\(t\\)</span> giây được cho bởi <span class=\"math display\">\\[x=(v_0\\cos\\alpha)t,\\qquad y=(v_0\\sin\\alpha)t-\\tfrac12gt^2,\\]</span> trong đó <span class=\"math inline\">\\(g\\)</span> là gia tốc trọng trường (<span class=\"math inline\">\\(9.8\\,\\mathrm{m/s^2}\\)</span>).</p>\n<p>(a) Nếu súng được bắn với <span class=\"math inline\">\\(\\alpha=30^\\circ\\)</span> và <span class=\"math inline\">\\(v_0=500\\,\\mathrm{m/s}\\)</span>, khi nào viên đạn chạm đất? Nó chạm đất cách súng bao xa? Độ cao lớn nhất đạt được là bao nhiêu?</p>\n<p>(b) Dùng đồ thị để kiểm tra các kết quả ở phần (a). Sau đó vẽ đường đi của vật với một số góc <span class=\"math inline\">\\(\\alpha\\)</span> khác nhau để xem vị trí chạm đất thay đổi thế nào. Tóm tắt các nhận xét.</p>\n<p>(c) Khử tham số để chứng minh đường đi có dạng parabol.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Khảo sát họ đường cong <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=t^3-ct\\)</span>. Hình dạng thay đổi thế nào khi <span class=\"math inline\">\\(c\\)</span> tăng? Minh họa bằng đồ thị của một số đường cong trong họ.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Các <strong>đường cong thảm họa đuôi én (swallowtail catastrophe curves)</strong> được xác định bởi <span class=\"math display\">\\[x=2ct-4t^3,\\qquad y=-ct^2+3t^4.\\]</span> Vẽ một số đường cong này. Chúng có những đặc điểm gì chung? Chúng thay đổi thế nào khi <span class=\"math inline\">\\(c\\)</span> tăng?</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Vẽ một số đường cong trong họ <span class=\"math inline\">\\(x=t+a\\cos t\\)</span>, <span class=\"math inline\">\\(y=t+a\\sin t\\)</span>, với <span class=\"math inline\">\\(a&gt;0\\)</span>. Hình dạng thay đổi thế nào khi <span class=\"math inline\">\\(a\\)</span> tăng? Với những giá trị nào của <span class=\"math inline\">\\(a\\)</span> thì đường cong có một vòng kín?</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Vẽ một số đường cong trong họ <span class=\"math inline\">\\(x=\\sin t+\\sin nt\\)</span>, <span class=\"math inline\">\\(y=\\cos t+\\cos nt\\)</span>, trong đó <span class=\"math inline\">\\(n\\)</span> là số nguyên dương. Chúng có những đặc điểm gì chung? Điều gì xảy ra khi <span class=\"math inline\">\\(n\\)</span> tăng?</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Các đường cong <span class=\"math inline\">\\(x=a\\sin nt\\)</span>, <span class=\"math inline\">\\(y=b\\cos t\\)</span> được gọi là <strong>hình Lissajous</strong>. Khảo sát sự thay đổi của chúng khi <span class=\"math inline\">\\(a,b,n\\)</span> thay đổi. (Lấy <span class=\"math inline\">\\(n\\)</span> là số nguyên dương.)</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Khảo sát họ đường cong <span class=\"math inline\">\\(x=\\cos t\\)</span>, <span class=\"math inline\">\\(y=\\sin t-\\sin ct\\)</span>, với <span class=\"math inline\">\\(c&gt;0\\)</span>. Trước hết lấy <span class=\"math inline\">\\(c\\)</span> là số nguyên dương và xem hình dạng thay đổi thế nào khi <span class=\"math inline\">\\(c\\)</span> tăng. Sau đó khảo sát một số trường hợp <span class=\"math inline\">\\(c\\)</span> là phân số.</p>\n"
+    },
+    {
+      "number": 65,
+      "title": "Dự án khám phá — Bài 1",
+      "content": "<p><strong>Dự án khám phá — Đường tròn lăn quanh đường tròn — Bài 1</strong></p>\n<p>Trong dự án này, ta khảo sát các họ đường cong gọi là <strong>hypocycloid</strong> và <strong>epicycloid</strong>, được tạo bởi chuyển động của một điểm trên một đường tròn lăn bên trong hoặc bên ngoài một đường tròn khác.</p>\n<p>Một <strong>hypocycloid</strong> là đường cong do một điểm cố định <span class=\"math inline\">\\(P\\)</span> trên đường tròn <span class=\"math inline\">\\(C\\)</span> bán kính <span class=\"math inline\">\\(b\\)</span> vạch ra khi <span class=\"math inline\">\\(C\\)</span> lăn bên trong một đường tròn tâm <span class=\"math inline\">\\(O\\)</span>, bán kính <span class=\"math inline\">\\(a\\)</span>. Chứng minh rằng nếu vị trí ban đầu của <span class=\"math inline\">\\(P\\)</span> là <span class=\"math inline\">\\((a,0)\\)</span> và tham số <span class=\"math inline\">\\(\\theta\\)</span> được chọn như trong hình thì các phương trình tham số của hypocycloid là <span class=\"math display\">\\[x=(a-b)\\cos\\theta+b\\cos\\left(\\frac{a-b}{b}\\theta\\right),\\]</span> <span class=\"math display\">\\[y=(a-b)\\sin\\theta-b\\sin\\left(\\frac{a-b}{b}\\theta\\right).\\]</span></p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/project.png\" alt=\"image\" /><br />\nĐường tròn <span class=\"math inline\">\\(C\\)</span> lăn bên trong đường tròn tâm <span class=\"math inline\">\\(O\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 66,
+      "title": "Dự án khám phá — Bài 2",
+      "content": "<p><strong>Dự án khám phá — Đường tròn lăn quanh đường tròn — Bài 2</strong></p>\n<p>Trong dự án này, ta khảo sát các họ đường cong gọi là <strong>hypocycloid</strong> và <strong>epicycloid</strong>, được tạo bởi chuyển động của một điểm trên một đường tròn lăn bên trong hoặc bên ngoài một đường tròn khác.</p>\n<p>Dùng máy tính đồ thị hoặc máy tính để vẽ các hypocycloid với <span class=\"math inline\">\\(a\\)</span> là số nguyên dương và <span class=\"math inline\">\\(b=1\\)</span>. Giá trị của <span class=\"math inline\">\\(a\\)</span> ảnh hưởng thế nào đến đồ thị? Chứng minh nếu <span class=\"math inline\">\\(a=4\\)</span> thì các phương trình tham số rút gọn thành <span class=\"math display\">\\[x=4\\cos^3\\theta,\\qquad y=4\\sin^3\\theta.\\]</span> Đường cong này gọi là <strong>hypocycloid bốn điểm nhọn</strong>, hay <strong>đường astroid</strong>.</p>\n<p><em>Dữ kiện dự án.</em> Với hypocycloid: <span class=\"math inline\">\\(x=(a-b)\\cos\\theta+b\\cos((a-b)\\theta/b)\\)</span>, <span class=\"math inline\">\\(y=(a-b)\\sin\\theta-b\\sin((a-b)\\theta/b)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/project.png\" alt=\"image\" /><br />\nĐường tròn <span class=\"math inline\">\\(C\\)</span> lăn bên trong đường tròn tâm <span class=\"math inline\">\\(O\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 67,
+      "title": "Dự án khám phá — Bài 3",
+      "content": "<p><strong>Dự án khám phá — Đường tròn lăn quanh đường tròn — Bài 3</strong></p>\n<p>Trong dự án này, ta khảo sát các họ đường cong gọi là <strong>hypocycloid</strong> và <strong>epicycloid</strong>, được tạo bởi chuyển động của một điểm trên một đường tròn lăn bên trong hoặc bên ngoài một đường tròn khác.</p>\n<p>Bây giờ thử <span class=\"math inline\">\\(b=1\\)</span> và <span class=\"math inline\">\\(a=n/d\\)</span>, trong đó <span class=\"math inline\">\\(n,d\\)</span> không có ước chung lớn hơn 1. Trước tiên, lấy <span class=\"math inline\">\\(n=1\\)</span> và thử xác định bằng đồ thị ảnh hưởng của mẫu số <span class=\"math inline\">\\(d\\)</span> đến hình dạng đường cong. Sau đó cho <span class=\"math inline\">\\(n\\)</span> thay đổi trong khi giữ <span class=\"math inline\">\\(d\\)</span> cố định. Điều gì xảy ra khi <span class=\"math inline\">\\(n=d+1\\)</span>?</p>\n<p><em>Dữ kiện dự án.</em> Với hypocycloid: <span class=\"math inline\">\\(x=(a-b)\\cos\\theta+b\\cos((a-b)\\theta/b)\\)</span>, <span class=\"math inline\">\\(y=(a-b)\\sin\\theta-b\\sin((a-b)\\theta/b)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/project.png\" alt=\"image\" /><br />\nĐường tròn <span class=\"math inline\">\\(C\\)</span> lăn bên trong đường tròn tâm <span class=\"math inline\">\\(O\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 68,
+      "title": "Dự án khám phá — Bài 4",
+      "content": "<p><strong>Dự án khám phá — Đường tròn lăn quanh đường tròn — Bài 4</strong></p>\n<p>Trong dự án này, ta khảo sát các họ đường cong gọi là <strong>hypocycloid</strong> và <strong>epicycloid</strong>, được tạo bởi chuyển động của một điểm trên một đường tròn lăn bên trong hoặc bên ngoài một đường tròn khác.</p>\n<p>Điều gì xảy ra nếu <span class=\"math inline\">\\(b=1\\)</span> và <span class=\"math inline\">\\(a\\)</span> là số vô tỉ? Thử với một số vô tỉ như <span class=\"math inline\">\\(\\sqrt2\\)</span> hoặc <span class=\"math inline\">\\(e-2\\)</span>. Lấy các giá trị ngày càng lớn của <span class=\"math inline\">\\(\\theta\\)</span> và dự đoán điều gì xảy ra nếu vẽ hypocycloid với mọi giá trị thực của <span class=\"math inline\">\\(\\theta\\)</span>.</p>\n<p><em>Dữ kiện dự án.</em> Với hypocycloid: <span class=\"math inline\">\\(x=(a-b)\\cos\\theta+b\\cos((a-b)\\theta/b)\\)</span>, <span class=\"math inline\">\\(y=(a-b)\\sin\\theta-b\\sin((a-b)\\theta/b)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/project.png\" alt=\"image\" /><br />\nĐường tròn <span class=\"math inline\">\\(C\\)</span> lăn bên trong đường tròn tâm <span class=\"math inline\">\\(O\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 69,
+      "title": "Dự án khám phá — Bài 5",
+      "content": "<p><strong>Dự án khám phá — Đường tròn lăn quanh đường tròn — Bài 5</strong></p>\n<p>Trong dự án này, ta khảo sát các họ đường cong gọi là <strong>hypocycloid</strong> và <strong>epicycloid</strong>, được tạo bởi chuyển động của một điểm trên một đường tròn lăn bên trong hoặc bên ngoài một đường tròn khác.</p>\n<p>Nếu đường tròn <span class=\"math inline\">\\(C\\)</span> lăn bên ngoài đường tròn cố định thì đường cong do <span class=\"math inline\">\\(P\\)</span> vạch ra gọi là <strong>epicycloid</strong>. Tìm phương trình tham số của epicycloid.</p>\n<p><em>Dữ kiện dự án.</em> Với hypocycloid: <span class=\"math inline\">\\(x=(a-b)\\cos\\theta+b\\cos((a-b)\\theta/b)\\)</span>, <span class=\"math inline\">\\(y=(a-b)\\sin\\theta-b\\sin((a-b)\\theta/b)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/project.png\" alt=\"image\" /><br />\nĐường tròn <span class=\"math inline\">\\(C\\)</span> lăn bên trong đường tròn tâm <span class=\"math inline\">\\(O\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 70,
+      "title": "Dự án khám phá — Bài 6",
+      "content": "<p><strong>Dự án khám phá — Đường tròn lăn quanh đường tròn — Bài 6</strong></p>\n<p>Trong dự án này, ta khảo sát các họ đường cong gọi là <strong>hypocycloid</strong> và <strong>epicycloid</strong>, được tạo bởi chuyển động của một điểm trên một đường tròn lăn bên trong hoặc bên ngoài một đường tròn khác.</p>\n<p>Khảo sát những hình dạng có thể có của epicycloid. Dùng các phương pháp tương tự Bài 2–4.</p>\n<p><em>Dữ kiện dự án.</em> Với hypocycloid: <span class=\"math inline\">\\(x=(a-b)\\cos\\theta+b\\cos((a-b)\\theta/b)\\)</span>, <span class=\"math inline\">\\(y=(a-b)\\sin\\theta-b\\sin((a-b)\\theta/b)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-1-0acfdde1/project.png\" alt=\"image\" /><br />\nĐường tròn <span class=\"math inline\">\\(C\\)</span> lăn bên trong đường tròn tâm <span class=\"math inline\">\\(O\\)</span>.</p>\n</div>\n"
+    }
+  ]
+}

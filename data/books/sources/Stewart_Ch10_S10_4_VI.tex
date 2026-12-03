@@ -1,0 +1,274 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 10 — Phương trình tham số và tọa độ cực; §10.4}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 10. Phương trình tham số và tọa độ cực}\fancyhead[R]{\small §10.4}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Chương 10 — Phương trình tham số và tọa độ cực}\\[6pt]{\LARGE\bfseries §10.4 — Giải tích trong tọa độ cực}\end{center}
+Trong mục này, ta áp dụng các phương pháp của giải tích để tìm diện tích, độ dài cung và tiếp tuyến liên quan đến đường cong cực.
+\section*{Diện tích}
+Để xây dựng công thức diện tích một miền có biên được cho bằng phương trình cực, ta cần công thức diện tích hình quạt tròn:
+\begin{equation}A=\tfrac12r^2\theta.\tag{1}\end{equation}
+Ở đây, như Hình 1, $r$ là bán kính và $\theta$ là số đo radian của góc ở tâm. Công thức (1) suy ra từ việc diện tích hình quạt tỉ lệ với góc ở tâm:
+\[A=\frac\theta{2\pi}\pi r^2=\tfrac12r^2\theta.\]
+(Xem thêm Bài 7.3.41.)
+\fig[.34]{f01}{Hình 1. Hình quạt tròn có bán kính $r$ và góc ở tâm $\theta$.}
+Gọi $\mathcal R$ là miền trong Hình 2, giới hạn bởi đường cong cực $r=f(\theta)$ và các tia $\theta=a$, $\theta=b$, trong đó $f$ là hàm liên tục dương và $0<b-a\le2\pi$. Chia $[a,b]$ thành các khoảng con có đầu mút $\theta_0,\theta_1,\theta_2,\ldots,\theta_n$ và cùng độ rộng $\Delta\theta$. Các tia $\theta=\theta_i$ chia $\mathcal R$ thành $n$ miền nhỏ có góc ở tâm $\Delta\theta=\theta_i-\theta_{i-1}$. Chọn $\theta_i^*$ trong khoảng con thứ $i$, $[\theta_{i-1},\theta_i]$. Diện tích $\Delta A_i$ của miền thứ $i$ được xấp xỉ bằng diện tích hình quạt tròn có góc ở tâm $\Delta\theta$ và bán kính $f(\theta_i^*)$ (Hình 3).
+\fig[.48]{f02}{Hình 2. Miền cực $\mathcal R$.}
+\fig[.48]{f03}{Hình 3. Xấp xỉ một miền nhỏ bằng hình quạt.}
+Theo công thức (1),
+\[\Delta A_i\approx\tfrac12[f(\theta_i^*)]^2\Delta\theta,\]
+nên một xấp xỉ cho tổng diện tích $A$ của $\mathcal R$ là
+\begin{equation}A\approx\sum_{i=1}^n\tfrac12[f(\theta_i^*)]^2\Delta\theta.\tag{2}\end{equation}
+Từ Hình 3, có vẻ xấp xỉ trong (2) tốt dần khi $n\to\infty$. Các tổng trong (2) là tổng Riemann của hàm $g(\theta)=\tfrac12[f(\theta)]^2$, do đó
+\[\lim_{n\to\infty}\sum_{i=1}^n\tfrac12[f(\theta_i^*)]^2\Delta\theta=\int_a^b\tfrac12[f(\theta)]^2\,d\theta.\]
+Vì vậy, có cơ sở để dự đoán, và thực tế có thể chứng minh, công thức diện tích $A$ của miền cực $\mathcal R$ là
+\begin{equation}A=\int_a^b\tfrac12[f(\theta)]^2\,d\theta.\tag{3}\end{equation}
+Công thức (3) thường được viết thành
+\begin{equation}A=\int_a^b\tfrac12r^2\,d\theta,\tag{4}\end{equation}
+với ngầm hiểu $r=f(\theta)$. Chú ý sự tương tự giữa (1) và (4).
+
+Khi áp dụng (3) hoặc (4), nên hình dung diện tích được quét bởi một tia quay qua $O$, bắt đầu ở góc $a$ và kết thúc ở góc $b$.
+\ex{1} Tìm diện tích miền giới hạn bởi một cánh của đường hoa hồng bốn cánh $r=\cos2\theta$.
+\sol Đường cong $r=\cos2\theta$ đã được phác họa trong Ví dụ 10.3.8. Từ Hình 4, miền giới hạn bởi cánh bên phải được quét bởi một tia quay từ $\theta=-\pi/4$ đến $\theta=\pi/4$. Theo (4),
+\[A=\int_{-\pi/4}^{\pi/4}\tfrac12r^2\,d\theta=\tfrac12\int_{-\pi/4}^{\pi/4}\cos^22\theta\,d\theta.\]
+Vì miền đối xứng qua trục cực $\theta=0$, ta có thể viết
+\[A=2\cdot\tfrac12\int_0^{\pi/4}\cos^22\theta\,d\theta=\int_0^{\pi/4}\tfrac12(1+\cos4\theta)\,d\theta\]
+\[=\tfrac12\left[\theta+\tfrac14\sin4\theta\right]_0^{\pi/4}=\frac\pi8.\]
+Ở đây đã dùng $\cos^2u=\tfrac12(1+\cos2u)$.
+\fig[.46]{f04}{Hình 4. Miền giới hạn bởi cánh bên phải của $r=\cos2\theta$.}
+\ex{2} Tìm diện tích miền nằm trong đường tròn $r=3\sin\theta$ và ngoài cardioid $r=1+\sin\theta$.
+\sol Cardioid, xem Ví dụ 10.3.7, và đường tròn được phác họa trong Hình 5; miền cần tìm được tô màu. Các giá trị $a,b$ trong (4) được xác định bằng cách tìm giao điểm của hai đường cong. Chúng giao nhau khi $3\sin\theta=1+\sin\theta$, suy ra $\sin\theta=1/2$, nên $\theta=\pi/6$, $5\pi/6$. Diện tích cần tìm bằng diện tích trong đường tròn từ $\pi/6$ đến $5\pi/6$ trừ diện tích trong cardioid giữa hai góc đó. Do vậy
+\[A=\tfrac12\int_{\pi/6}^{5\pi/6}(3\sin\theta)^2\,d\theta-\tfrac12\int_{\pi/6}^{5\pi/6}(1+\sin\theta)^2\,d\theta.\]
+\fig[.47]{f05}{Hình 5. Miền trong đường tròn và ngoài cardioid.}
+Vì miền đối xứng qua trục đứng $\theta=\pi/2$, ta viết
+\[A=2\left[\tfrac12\int_{\pi/6}^{\pi/2}9\sin^2\theta\,d\theta-\tfrac12\int_{\pi/6}^{\pi/2}(1+2\sin\theta+\sin^2\theta)\,d\theta\right]\]
+\[=\int_{\pi/6}^{\pi/2}(8\sin^2\theta-1-2\sin\theta)\,d\theta=\int_{\pi/6}^{\pi/2}(3-4\cos2\theta-2\sin\theta)\,d\theta\]
+\[=[3\theta-2\sin2\theta+2\cos\theta]_{\pi/6}^{\pi/2}=\pi,\]
+vì $\sin^2\theta=\tfrac12(1-\cos2\theta)$.
+
+Ví dụ 2 minh họa cách tìm diện tích miền giới hạn bởi hai đường cong cực. Tổng quát, gọi $\mathcal R$ là miền trong Hình 6, giới hạn bởi $r=f(\theta)$, $r=g(\theta)$, $\theta=a$, $\theta=b$, trong đó $f(\theta)\ge g(\theta)\ge0$ và $0<b-a\le2\pi$. Diện tích $A$ của $\mathcal R$ bằng diện tích bên trong $r=f(\theta)$ trừ diện tích bên trong $r=g(\theta)$. Theo (3),
+\[A=\int_a^b\tfrac12[f(\theta)]^2\,d\theta-\int_a^b\tfrac12[g(\theta)]^2\,d\theta\]
+\[=\tfrac12\int_a^b\bigl([f(\theta)]^2-[g(\theta)]^2\bigr)\,d\theta.\]
+\fig[.48]{f06}{Hình 6. Miền giữa hai đường cong cực.}
+\textbf{Lưu ý.} Việc một điểm có nhiều biểu diễn trong tọa độ cực đôi khi khiến việc tìm tất cả giao điểm của hai đường cong cực trở nên khó khăn. Chẳng hạn, từ Hình 5, rõ ràng đường tròn và cardioid có ba giao điểm; tuy nhiên, trong Ví dụ 2, khi giải đồng thời $r=3\sin\theta$ và $r=1+\sin\theta$, ta chỉ tìm được hai điểm $(\tfrac32,\pi/6)$, $(\tfrac32,5\pi/6)$. Gốc tọa độ cũng là một giao điểm, nhưng không thể tìm thấy bằng cách giải hệ phương trình của hai đường cong, vì không có một biểu diễn tọa độ cực duy nhất của gốc đồng thời thỏa cả hai phương trình.
+
+Chú ý khi biểu diễn dưới dạng $(0,0)$ hoặc $(0,\pi)$, gốc tọa độ thỏa $r=3\sin\theta$ nên thuộc đường tròn; khi biểu diễn dưới dạng $(0,3\pi/2)$, nó thỏa $r=1+\sin\theta$ nên thuộc cardioid. Hãy hình dung hai điểm chuyển động dọc hai đường cong khi tham số $\theta$ tăng từ 0 đến $2\pi$. Trên một đường, điểm đến gốc khi $\theta=0$ và $\theta=\pi$; trên đường kia, điểm đến gốc khi $\theta=3\pi/2$. Hai điểm không va chạm tại gốc vì đến đó vào những thời điểm khác nhau, nhưng hai đường cong vẫn giao nhau tại đó. (Xem thêm Bài 10.1.55–57.)
+
+Vì vậy, để tìm tất cả giao điểm của hai đường cong cực, nên vẽ đồ thị cả hai đường cong. Máy tính đồ thị hoặc máy tính đặc biệt thuận tiện cho công việc này.
+\ex{3} Tìm tất cả giao điểm của $r=\cos2\theta$ và $r=1/2$.
+\sol Giải đồng thời $r=\cos2\theta$ và $r=1/2$, được $\cos2\theta=1/2$, do đó $2\theta=\pi/3$, $5\pi/3$, $7\pi/3$, $11\pi/3$. Các giá trị $\theta$ giữa 0 và $2\pi$ thỏa cả hai phương trình là $\pi/6$, $5\pi/6$, $7\pi/6$, $11\pi/6$. Ta tìm được bốn giao điểm:
+\[(\tfrac12,\pi/6),\quad(\tfrac12,5\pi/6),\quad(\tfrac12,7\pi/6),\quad(\tfrac12,11\pi/6).\]
+Tuy nhiên, từ Hình 7 còn có bốn giao điểm khác:
+\[(\tfrac12,\pi/3),\quad(\tfrac12,2\pi/3),\quad(\tfrac12,4\pi/3),\quad(\tfrac12,5\pi/3).\]
+Có thể tìm chúng bằng tính đối xứng, hoặc nhận thấy đường tròn còn có phương trình $r=-1/2$, rồi giải đồng thời $r=\cos2\theta$ và $r=-1/2$.
+\fig[.47]{f07}{Hình 7. Tám giao điểm của đường hoa hồng và đường tròn.}
+\section*{Độ dài cung}
+Nhắc lại từ §10.3, tọa độ vuông góc $(x,y)$ và tọa độ cực $(r,\theta)$ liên hệ bởi $x=r\cos\theta$, $y=r\sin\theta$. Xem $\theta$ là tham số, ta viết được phương trình tham số của đường cong cực $r=f(\theta)$:
+\begin{equation}x=r\cos\theta=f(\theta)\cos\theta,\qquad y=r\sin\theta=f(\theta)\sin\theta.\tag{5}\end{equation}
+Để tìm độ dài đường cong cực $r=f(\theta)$, $a\le\theta\le b$, ta bắt đầu với (5) và lấy đạo hàm theo $\theta$, dùng quy tắc đạo hàm tích:
+\[\frac{dx}{d\theta}=\frac{dr}{d\theta}\cos\theta-r\sin\theta,\qquad\frac{dy}{d\theta}=\frac{dr}{d\theta}\sin\theta+r\cos\theta.\]
+Dùng $\cos^2\theta+\sin^2\theta=1$, ta có
+\[\left(\frac{dx}{d\theta}\right)^2+\left(\frac{dy}{d\theta}\right)^2=\left(\frac{dr}{d\theta}\right)^2\cos^2\theta-2r\frac{dr}{d\theta}\cos\theta\sin\theta+r^2\sin^2\theta\]
+\[\hspace{5em}+\left(\frac{dr}{d\theta}\right)^2\sin^2\theta+2r\frac{dr}{d\theta}\sin\theta\cos\theta+r^2\cos^2\theta=\left(\frac{dr}{d\theta}\right)^2+r^2.\]
+Giả sử $f'$ liên tục, ta dùng Định lý 10.2.5 để viết độ dài cung:
+\[L=\int_a^b\sqrt{\left(\frac{dx}{d\theta}\right)^2+\left(\frac{dy}{d\theta}\right)^2}\,d\theta.\]
+Vậy độ dài đường cong có phương trình cực $r=f(\theta)$, $a\le\theta\le b$, là
+\begin{equation}L=\int_a^b\sqrt{r^2+\left(\frac{dr}{d\theta}\right)^2}\,d\theta.\tag{6}\end{equation}
+\ex{4} Tìm độ dài cardioid $r=1+\sin\theta$.
+\sol Cardioid được cho trong Hình 8; ta đã phác họa nó trong Ví dụ 10.3.7. Toàn bộ đường cong được vạch với $0\le\theta\le2\pi$, nên (6) cho
+\[L=\int_0^{2\pi}\sqrt{r^2+\left(\frac{dr}{d\theta}\right)^2}\,d\theta=\int_0^{2\pi}\sqrt{(1+\sin\theta)^2+\cos^2\theta}\,d\theta\]
+\[=\int_0^{2\pi}\sqrt{2+2\sin\theta}\,d\theta.\]
+Có thể tính tích phân bằng cách nhân và chia hàm dưới dấu tích phân cho $\sqrt{2-2\sin\theta}$, hoặc dùng phần mềm toán học. Dù theo cách nào, ta cũng tìm được độ dài cardioid $L=8$.
+\fig[.41]{f08}{Hình 8. Cardioid $r=1+\sin\theta$.}
+\section*{Tiếp tuyến}
+Để tìm tiếp tuyến của đường cong cực $r=f(\theta)$, một lần nữa xem $\theta$ là tham số và viết như (5):
+\[x=r\cos\theta=f(\theta)\cos\theta,\qquad y=r\sin\theta=f(\theta)\sin\theta.\]
+Dùng phương pháp tìm hệ số góc đường cong tham số, phương trình 10.2.1, và quy tắc đạo hàm tích:
+\begin{equation}\frac{dy}{dx}=\frac{dy/d\theta}{dx/d\theta}=\frac{\dfrac{dr}{d\theta}\sin\theta+r\cos\theta}{\dfrac{dr}{d\theta}\cos\theta-r\sin\theta}.\tag{7}\end{equation}
+Ta xác định các tiếp tuyến ngang bằng cách tìm những điểm có $dy/d\theta=0$, với điều kiện $dx/d\theta\ne0$. Tương tự, tiếp tuyến đứng xuất hiện tại các điểm có $dx/d\theta=0$, với điều kiện $dy/d\theta\ne0$.
+
+Nếu tìm tiếp tuyến tại cực thì $r=0$, và (7) rút gọn thành
+\[\frac{dy}{dx}=\tan\theta,\qquad\text{nếu }\frac{dr}{d\theta}\ne0.\]
+Chẳng hạn, trong Ví dụ 10.3.8, ta thấy $r=\cos2\theta=0$ khi $\theta=\pi/4$ hoặc $3\pi/4$. Vì vậy, các đường thẳng $\theta=\pi/4$ và $\theta=3\pi/4$, hay $y=x$ và $y=-x$, là các tiếp tuyến của $r=\cos2\theta$ tại gốc tọa độ.
+\ex{5} (a) Với cardioid $r=1+\sin\theta$ ở Ví dụ 4, tìm hệ số góc tiếp tuyến khi $\theta=\pi/3$.
+
+(b) Tìm các điểm trên cardioid mà tại đó tiếp tuyến nằm ngang hoặc thẳng đứng.
+\sol Dùng (7) với $r=1+\sin\theta$, ta có
+\[\frac{dy}{dx}=\frac{\dfrac{dr}{d\theta}\sin\theta+r\cos\theta}{\dfrac{dr}{d\theta}\cos\theta-r\sin\theta}=\frac{\cos\theta\sin\theta+(1+\sin\theta)\cos\theta}{\cos\theta\cos\theta-(1+\sin\theta)\sin\theta}\]
+\[=\frac{\cos\theta(1+2\sin\theta)}{1-2\sin^2\theta-\sin\theta}=\frac{\cos\theta(1+2\sin\theta)}{(1+\sin\theta)(1-2\sin\theta)}.\]
+(a) Hệ số góc tại điểm có $\theta=\pi/3$ là
+\[\left.\frac{dy}{dx}\right|_{\theta=\pi/3}=\frac{\cos(\pi/3)[1+2\sin(\pi/3)]}{[1+\sin(\pi/3)][1-2\sin(\pi/3)]}=\frac{\tfrac12(1+\sqrt3)}{(1+\sqrt3/2)(1-\sqrt3)}\]
+\[=\frac{1+\sqrt3}{(2+\sqrt3)(1-\sqrt3)}=\frac{1+\sqrt3}{-1-\sqrt3}=-1.\]
+(b) Chú ý rằng
+\[\frac{dy}{d\theta}=\cos\theta(1+2\sin\theta)=0\quad\text{khi }\theta=\frac\pi2,\frac{3\pi}2,\frac{7\pi}6,\frac{11\pi}6,\]
+\[\frac{dx}{d\theta}=(1+\sin\theta)(1-2\sin\theta)=0\quad\text{khi }\theta=\frac{3\pi}2,\frac\pi6,\frac{5\pi}6.\]
+Do đó có tiếp tuyến ngang tại $(2,\pi/2)$, $(\tfrac12,7\pi/6)$, $(\tfrac12,11\pi/6)$; có tiếp tuyến đứng tại $(\tfrac32,\pi/6)$ và $(\tfrac32,5\pi/6)$. Khi $\theta=3\pi/2$, cả $dy/d\theta$ và $dx/d\theta$ đều bằng 0 nên cần thận trọng. Dùng quy tắc l’Hospital,
+\[\lim_{\theta\to(3\pi/2)^-}\frac{dy}{dx}=\left(\lim_{\theta\to(3\pi/2)^-}\frac{1+2\sin\theta}{1-2\sin\theta}\right)\left(\lim_{\theta\to(3\pi/2)^-}\frac{\cos\theta}{1+\sin\theta}\right)\]
+\[=-\tfrac13\lim_{\theta\to(3\pi/2)^-}\frac{\cos\theta}{1+\sin\theta}=-\tfrac13\lim_{\theta\to(3\pi/2)^-}\frac{-\sin\theta}{\cos\theta}=\infty.\]
+Do tính đối xứng,
+\[\lim_{\theta\to(3\pi/2)^+}\frac{dy}{dx}=-\infty.\]
+Vậy có tiếp tuyến đứng tại cực (Hình 9).
+\fig[.61]{f09}{Hình 9. Các tiếp tuyến của $r=1+\sin\theta$.}
+\textbf{Chú ý.} Thay vì phải nhớ (7), ta có thể dùng chính phương pháp đã suy ra công thức đó. Chẳng hạn, trong Ví dụ 5, có thể viết các phương trình tham số
+\[x=r\cos\theta=(1+\sin\theta)\cos\theta=\cos\theta+\tfrac12\sin2\theta,\]
+\[y=r\sin\theta=(1+\sin\theta)\sin\theta=\sin\theta+\sin^2\theta.\]
+Khi đó
+\[\frac{dy}{dx}=\frac{dy/d\theta}{dx/d\theta}=\frac{\cos\theta+2\sin\theta\cos\theta}{-\sin\theta+\cos2\theta}=\frac{\cos\theta+\sin2\theta}{-\sin\theta+\cos2\theta},\]
+tương đương với biểu thức trước.
+\section*{§10.4 — Bài tập}
+\textit{Ký hiệu công cụ trong bản gốc: công cụ vẽ đồ thị ở Bài 13–16, 47, 55–56, 74(b); máy tính hoặc máy tính có khả năng tính toán ở Bài 59–62.}
+\group{1–4.} Tìm diện tích miền giới hạn bởi đường cong đã cho và nằm trong hình quạt được chỉ định.
+\bt{1} $r=\sqrt{2\theta}$, $0\le\theta\le\pi/2$.
+\bt{2} $r=e^\theta$, $3\pi/4\le\theta\le3\pi/2$.
+\bt{3} $r=\sin\theta+\cos\theta$, $0\le\theta\le\pi$.
+\bt{4} $r=1/\theta$, $\pi/2\le\theta\le2\pi$.
+\group{5–8.} Tìm diện tích miền tô màu.
+\Needspace{.35\textheight}
+\bt{5} $r^2=\sin2\theta$.
+\fig[.39]{ex05}{Miền tô màu trong Bài 5.}
+\Needspace{.35\textheight}
+\bt{6} $r=2+\cos\theta$.
+\fig[.39]{ex06}{Miền tô màu trong Bài 6.}
+\Needspace{.35\textheight}
+\bt{7} $r=4+3\sin\theta$.
+\fig[.39]{ex07}{Miền tô màu trong Bài 7.}
+\Needspace{.35\textheight}
+\bt{8} $r=\sqrt{\ln\theta}$, $1\le\theta\le2\pi$.
+\fig[.39]{ex08}{Miền tô màu trong Bài 8.}
+\group{9–12.} Phác họa đường cong và tìm diện tích miền bên trong nó.
+\bt{9} $r=4\cos\theta$.
+\bt{10} $r=2+2\cos\theta$.
+\bt{11} $r=3-2\sin\theta$.
+\bt{12} $r=2\sin3\theta$.
+\group{13–16.} Vẽ đồ thị đường cong và tìm diện tích miền bên trong nó.
+\bt{13} $r=2+\sin4\theta$.
+\bt{14} $r=3-2\cos4\theta$.
+\bt{15} $r=\sqrt{1+\cos^2(5\theta)}$.
+\bt{16} $r=1+5\sin6\theta$.
+\group{17–21.} Tìm diện tích miền giới hạn bởi một vòng kín của đường cong.
+\bt{17} $r=4\cos3\theta$.
+\bt{18} $r^2=4\cos2\theta$.
+\bt{19} $r=\sin4\theta$.
+\bt{20} $r=2\sin5\theta$.
+\bt{21} $r=1+2\sin\theta$ — vòng trong.
+\bt{22} Tìm diện tích miền giới hạn bởi vòng kín của đường strophoid $r=2\cos\theta-\sec\theta$.
+\group{23–28.} Tìm diện tích miền nằm trong đường cong thứ nhất và ngoài đường cong thứ hai.
+\bt{23} $r=4\sin\theta$, $r=2$.
+\bt{24} $r=1-\sin\theta$, $r=1$.
+\bt{25} $r^2=8\cos2\theta$, $r=2$.
+\bt{26} $r=1+\cos\theta$, $r=2-\cos\theta$.
+\bt{27} $r=3\cos\theta$, $r=1+\cos\theta$.
+\bt{28} $r=3\sin\theta$, $r=2-\sin\theta$.
+\group{29–34.} Tìm diện tích miền nằm trong cả hai đường cong.
+\bt{29} $r=3\sin\theta$, $r=3\cos\theta$.
+\bt{30} $r=1+\cos\theta$, $r=1-\cos\theta$.
+\bt{31} $r=\sin2\theta$, $r=\cos2\theta$.
+\bt{32} $r=3+2\cos\theta$, $r=3+2\sin\theta$.
+\bt{33} $r^2=2\sin2\theta$, $r=1$.
+\bt{34} $r=a\sin\theta$, $r=b\cos\theta$, $a>0$, $b>0$.
+\bt{35} Tìm diện tích miền nằm trong vòng lớn và ngoài vòng nhỏ của limaçon $r=\tfrac12+\cos\theta$.
+\bt{36} Tìm diện tích giữa một vòng lớn và vòng nhỏ nằm trong nó của đường cong $r=1+2\cos3\theta$.
+\group{37–42.} Tìm tất cả giao điểm của các đường cong đã cho.
+\bt{37} $r=\sin\theta$, $r=1-\sin\theta$.
+\bt{38} $r=1+\cos\theta$, $r=1-\sin\theta$.
+\bt{39} $r=2\sin2\theta$, $r=1$.
+\bt{40} $r=\cos\theta$, $r=\sin2\theta$.
+\bt{41} $r^2=2\cos2\theta$, $r=1$.
+\bt{42} $r^2=\sin2\theta$, $r^2=\cos2\theta$.
+\Needspace{.48\textheight}
+\group{43–46.} Tìm diện tích miền tô màu.
+\bt{43} $r=3+2\cos\theta$, $r=\sin2\theta$.
+\fig[.49]{ex43}{Miền tô màu trong Bài 43.}
+\Needspace{.43\textheight}
+\bt{44} $r=\sqrt2\cos\theta$, $r^2=\sqrt3\sin2\theta$.
+\fig[.49]{ex44}{Miền tô màu trong Bài 44.}
+\Needspace{.43\textheight}
+\bt{45} $r=3\cos\theta$, $r=1+\cos\theta$.
+\fig[.49]{ex45}{Miền tô màu trong Bài 45.}
+\Needspace{.43\textheight}
+\bt{46} $r=1-2\sin\theta$.
+\fig[.45]{ex46}{Miền tô màu trong Bài 46.}
+\bt{47} Không thể tìm chính xác các giao điểm của cardioid $r=1+\sin\theta$ và vòng xoắn $r=2\theta$, $-\pi/2\le\theta\le\pi/2$. Dùng đồ thị để tìm gần đúng các giá trị $\theta$ tại giao điểm. Sau đó dùng các giá trị ấy để ước lượng diện tích miền nằm trong cả hai đường cong.
+\Needspace{.46\textheight}
+\bt{48} Khi thu âm các buổi biểu diễn trực tiếp, kỹ sư âm thanh thường dùng micrô có đặc tính thu âm dạng cardioid vì nó hạn chế tiếng ồn từ khán giả. Giả sử micrô được đặt cách mép trước sân khấu 4 m như hình; biên của vùng thu âm tối ưu được cho bởi cardioid $r=8+8\sin\theta$, trong đó $r$ tính bằng mét và micrô ở cực. Các nhạc công muốn biết diện tích phần sân khấu nằm trong phạm vi thu âm tối ưu của micrô. Hãy trả lời câu hỏi đó.
+\fig[.62]{ex48}{Bài 48. “stage”: sân khấu; “audience”: khán giả; “microphone”: micrô.}
+\group{49–52.} Tìm độ dài chính xác của đường cong cực.
+\bt{49} $r=2\cos\theta$, $0\le\theta\le\pi$.
+\bt{50} $r=e^{\theta/2}$, $0\le\theta\le\pi/2$.
+\bt{51} $r=\theta^2$, $0\le\theta\le2\pi$.
+\bt{52} $r=2(1+\cos\theta)$.
+\Needspace{.45\textheight}
+\group{53–54.} Tìm độ dài chính xác của phần đường cong được vẽ màu xanh lam.
+\bt{53} $r=3+3\sin\theta$.
+\fig[.53]{ex53}{Phần màu xanh lam trong Bài 53.}
+\Needspace{.38\textheight}
+\bt{54} $r=\theta+2$.
+\fig[.43]{ex54}{Phần màu xanh lam trong Bài 54.}
+\group{55–56.} Tìm độ dài chính xác của đường cong. Dùng đồ thị để xác định khoảng tham số.
+\bt{55} $r=\cos^4(\theta/4)$.
+\bt{56} $r=\cos^2(\theta/2)$.
+\Needspace{.43\textheight}
+\group{57–58.} Lập tích phân, nhưng không tính, để tìm độ dài phần đường cong được vẽ màu xanh lam.
+\bt{57} $r=\cos(\theta/5)$.
+\fig[.46]{ex57}{Phần màu xanh lam trong Bài 57.}
+\Needspace{.35\textheight}
+\bt{58} $r=\sin\theta/\theta$.
+\fig[.36]{ex58}{Phần màu xanh lam trong Bài 58.}
+\group{59–62.} Dùng máy tính bỏ túi hoặc máy tính để tìm độ dài đường cong chính xác đến bốn chữ số thập phân. Nếu cần, vẽ đường cong để xác định khoảng tham số.
+\bt{59} Một cánh của đường cong $r=\cos2\theta$.
+\bt{60} $r=\tan\theta$, $\pi/6\le\theta\le\pi/3$.
+\bt{61} $r=\sin(6\sin\theta)$.
+\bt{62} $r=\sin(\theta/4)$.
+\group{63–68.} Tìm hệ số góc tiếp tuyến của đường cong cực tại điểm ứng với giá trị $\theta$ đã chỉ ra.
+\bt{63} $r=2\cos\theta$, $\theta=\pi/3$.
+\bt{64} $r=2+\sin3\theta$, $\theta=\pi/4$.
+\bt{65} $r=1/\theta$, $\theta=\pi$.
+\bt{66} $r=\sin\theta+2\cos\theta$, $\theta=\pi/2$.
+\bt{67} $r=\cos2\theta$, $\theta=\pi/4$.
+\bt{68} $r=1+2\cos\theta$, $\theta=\pi/3$.
+\group{69–72.} Tìm các điểm trên đường cong mà tại đó tiếp tuyến nằm ngang hoặc thẳng đứng.
+\bt{69} $r=\sin\theta$.
+\bt{70} $r=1-\sin\theta$.
+\bt{71} $r=1+\cos\theta$.
+\bt{72} $r=e^\theta$.
+\Needspace{.45\textheight}
+\bt{73} Gọi $P$ là một điểm bất kỳ, khác gốc tọa độ, trên đường cong $r=f(\theta)$. Nếu $\psi$ là góc giữa tiếp tuyến tại $P$ và đường bán kính $OP$, chứng minh
+\[\tan\psi=\frac{r}{dr/d\theta}.\]
+[Gợi ý: Chú ý $\psi=\phi-\theta$ trong hình.]
+\fig[.55]{ex73}{Hình cho Bài 73.}
+\bt{74} (a) Dùng Bài 73 để chứng minh góc giữa tiếp tuyến và đường bán kính là $\psi=\pi/4$ tại mọi điểm trên đường cong $r=e^\theta$.
+
+(b) Minh họa phần (a) bằng cách vẽ đường cong và các tiếp tuyến tại những điểm có $\theta=0$ và $\theta=\pi/2$.
+
+(c) Chứng minh mọi đường cong cực $r=f(\theta)$ có góc $\psi$ giữa đường bán kính và tiếp tuyến không đổi đều phải có dạng $r=Ce^{k\theta}$, trong đó $C,k$ là các hằng số.
+\bt{75} (a) Dùng công thức 10.2.9 để chứng minh diện tích mặt sinh ra khi quay đường cong cực
+\[r=f(\theta),\qquad a\le\theta\le b,\]
+trong đó $f'$ liên tục và $0\le a<b\le\pi$, quanh trục cực là
+\[S=\int_a^b2\pi r\sin\theta\sqrt{r^2+\left(\frac{dr}{d\theta}\right)^2}\,d\theta.\]
+(b) Dùng công thức ở phần (a) để tìm diện tích mặt sinh ra khi quay lemniscate $r^2=\cos2\theta$ quanh trục cực.
+\bt{76} (a) Tìm công thức diện tích mặt sinh ra khi quay đường cong cực $r=f(\theta)$, $a\le\theta\le b$, trong đó $f'$ liên tục và $0\le a<b\le\pi$, quanh đường thẳng $\theta=\pi/2$.
+
+(b) Tìm diện tích mặt sinh ra khi quay lemniscate $r^2=\cos2\theta$ quanh đường thẳng $\theta=\pi/2$.
+
+\end{document}

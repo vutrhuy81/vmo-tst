@@ -1,0 +1,197 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 10 — Phương trình tham số và tọa độ cực; §10.6}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 10. Phương trình tham số và tọa độ cực}\fancyhead[R]{\small §10.6}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Chương 10 — Phương trình tham số và tọa độ cực}\\[6pt]{\LARGE\bfseries §10.6 — Các đường conic trong tọa độ cực}\end{center}
+Trong §10.5, ta định nghĩa parabol theo tiêu điểm và đường chuẩn, còn elip và hyperbol theo hai tiêu điểm. Trong mục này, ta trình bày thống nhất hơn cả ba loại đường conic dựa trên một tiêu điểm và một đường chuẩn.
+\section*{Mô tả thống nhất các đường conic}
+Nếu đặt tiêu điểm tại gốc tọa độ thì đường conic có phương trình cực đơn giản, thuận tiện để mô tả chuyển động của hành tinh, vệ tinh và sao chổi.
+
+\textbf{Định lý 1.} Cho $F$ là một điểm cố định (gọi là \textbf{tiêu điểm}) và $l$ là một đường thẳng cố định (gọi là \textbf{đường chuẩn}) trong mặt phẳng. Cho $e$ là một số dương cố định (gọi là \textbf{tâm sai}). Tập hợp các điểm $P$ trong mặt phẳng thỏa mãn
+\[\frac{|PF|}{|Pl|}=e\]
+(tức là tỉ số khoảng cách từ $P$ đến $F$ và từ $P$ đến $l$ bằng hằng số $e$) là một đường conic. Đường conic đó là:
+
+(a) elip nếu $e<1$;
+
+(b) parabol nếu $e=1$;
+
+(c) hyperbol nếu $e>1$.
+\paragraph{Chứng minh.} Nếu tâm sai $e=1$ thì $|PF|=|Pl|$, nên điều kiện đã cho chính là định nghĩa parabol trong §10.5.
+Đặt tiêu điểm $F$ tại gốc tọa độ và đường chuẩn song song với trục $y$, cách tiêu điểm $d$ đơn vị về phía phải. Khi đó đường chuẩn có phương trình $x=d$ và vuông góc với trục cực. Nếu $P$ có tọa độ cực $(r,\theta)$ thì từ Hình 1, ta thấy
+\[|PF|=r,\qquad |Pl|=d-r\cos\theta.\]
+\fig[.43]{f01}{Hình 1. Tiêu điểm $F$ và đường chuẩn $l$: $x=d$. “directrix”: đường chuẩn.}
+Vì vậy, điều kiện $|PF|/|Pl|=e$, hay $|PF|=e|Pl|$, trở thành
+\begin{equation}r=e(d-r\cos\theta).\tag{2}\end{equation}
+Bình phương hai vế và chuyển sang tọa độ vuông góc, ta được
+\[x^2+y^2=e^2(d-x)^2=e^2(d^2-2dx+x^2),\]
+hay
+\[(1-e^2)x^2+2de^2x+y^2=e^2d^2.\]
+Hoàn thành bình phương:
+\begin{equation}\left(x+\frac{e^2d}{1-e^2}\right)^2+\frac{y^2}{1-e^2}=\frac{e^2d^2}{(1-e^2)^2}.\tag{3}\end{equation}
+Nếu $e<1$, ta nhận ra (3) là phương trình elip. Thật vậy, nó có dạng
+\[\frac{(x-h)^2}{a^2}+\frac{y^2}{b^2}=1,\]
+trong đó
+\begin{equation}h=-\frac{e^2d}{1-e^2},\qquad a^2=\frac{e^2d^2}{(1-e^2)^2},\qquad b^2=\frac{e^2d^2}{1-e^2}.\tag{4}\end{equation}
+Trong §10.5, ta đã thấy các tiêu điểm của elip cách tâm một khoảng $c$, với
+\begin{equation}c^2=a^2-b^2=\frac{e^4d^2}{(1-e^2)^2}.\tag{5}\end{equation}
+Do đó
+\[c=\frac{e^2d}{1-e^2}=-h,\]
+xác nhận rằng tiêu điểm được định nghĩa trong Định lý 1 có cùng ý nghĩa với tiêu điểm trong §10.5. Từ (4), (5), tâm sai còn được cho bởi
+\[e=\frac ca.\]
+Nếu $e>1$ thì $1-e^2<0$, và (3) biểu diễn một hyperbol. Tương tự trên, ta có thể viết lại (3) thành
+\[\frac{(x-h)^2}{a^2}-\frac{y^2}{b^2}=1,\]
+và thấy rằng
+\[e=\frac ca,\qquad\text{trong đó }c^2=a^2+b^2.\qquad\square\]
+\section*{Phương trình cực của các đường conic}
+Trong Hình 1, tiêu điểm nằm tại gốc tọa độ và đường chuẩn có phương trình $x=d$. Giải (2) theo $r$, ta được phương trình cực
+\[r=\frac{ed}{1+e\cos\theta}.\]
+Nếu chọn đường chuẩn nằm bên trái tiêu điểm, $x=-d$, hoặc song song với trục cực, $y=\pm d$, thì phương trình cực được cho bởi định lý sau, minh họa trong Hình 2. (Xem Bài 27–29.)
+\fig[1.0]{f02}{Hình 2. Phương trình cực của các đường conic. “directrix”: đường chuẩn.}
+
+\textbf{Định lý 6.} Phương trình cực dạng
+\[r=\frac{ed}{1\pm e\cos\theta}\qquad\text{hoặc}\qquad r=\frac{ed}{1\pm e\sin\theta}\]
+biểu diễn một đường conic có tâm sai $e$. Đó là elip nếu $e<1$, parabol nếu $e=1$, hoặc hyperbol nếu $e>1$.
+\ex{1} Tìm phương trình cực của parabol có tiêu điểm tại gốc tọa độ và đường chuẩn $y=-6$.
+\sol Dùng Định lý 6 với $e=1$, $d=6$ và Hình 2(d), ta thấy phương trình parabol là
+\[r=\frac6{1-\sin\theta}.\]
+\ex{2} Một đường conic có phương trình cực
+\[r=\frac{10}{3-2\cos\theta}.\]
+Tìm tâm sai, xác định loại đường conic, vị trí đường chuẩn và phác họa đường conic.
+\sol Chia cả tử và mẫu cho 3:
+\[r=\frac{\tfrac{10}3}{1-\tfrac23\cos\theta}.\]
+Theo Định lý 6, đây là elip có $e=2/3$. Vì $ed=10/3$, ta có
+\[d=\frac{10/3}{e}=\frac{10/3}{2/3}=5.\]
+Do đó đường chuẩn có phương trình Descartes $x=-5$. Ta tìm các giá trị $r$ khi $\theta=0,\pi/2,\pi,3\pi/2$, như bảng sau. Elip được phác họa trong Hình 3.
+\begin{center}\begin{tabular}{cc}\toprule $\theta$ & $r$\\\midrule $0$ & $10$\\ $\pi/2$ & $10/3$\\ $\pi$ & $2$\\ $3\pi/2$ & $10/3$\\\bottomrule\end{tabular}\end{center}
+\fig[.56]{f03}{Hình 3. Elip $r=10/(3-2\cos\theta)$. “focus”: tiêu điểm; “directrix”: đường chuẩn.}
+\ex{3} Phác họa đường conic $r=\dfrac{12}{2+4\sin\theta}$.
+\sol Viết lại phương trình thành
+\[r=\frac6{1+2\sin\theta},\]
+ta thấy tâm sai $e=2$, nên phương trình biểu diễn một hyperbol. Vì $ed=6$, ta có $d=3$ và đường chuẩn là $y=3$. Các giá trị $r$ khi $\theta=0,\pi/2,\pi,3\pi/2$ được cho trong bảng sau.
+\begin{center}\begin{tabular}{cc}\toprule $\theta$ & $r$\\\midrule $0$ & $6$\\ $\pi/2$ & $2$\\ $\pi$ & $6$\\ $3\pi/2$ & $-6$\\\bottomrule\end{tabular}\end{center}
+Các đỉnh ứng với $\theta=\pi/2$ và $3\pi/2$, nên có tọa độ cực $(2,\pi/2)$ và $(-6,3\pi/2)=(6,\pi/2)$. Các giao điểm với trục $x$ ứng với $\theta=0,\pi$; cả hai trường hợp đều có $r=6$. Để chính xác hơn, ta vẽ các tiệm cận. Chú ý $r\to\pm\infty$ khi $1+2\sin\theta\to0^+$ hoặc $0^-$; còn $1+2\sin\theta=0$ khi $\sin\theta=-1/2$. Vì vậy, các tiệm cận song song với các tia $\theta=7\pi/6$ và $\theta=11\pi/6$. Hyperbol được phác họa trong Hình 4.
+\fig[.56]{f04}{Hình 4. Hyperbol $r=12/(2+4\sin\theta)$. “focus”: tiêu điểm; “directrix”: đường chuẩn.}
+Khi quay các đường conic, phương trình cực thuận tiện hơn nhiều so với phương trình Descartes. Ta chỉ cần dùng tính chất sau (xem Bài 10.3.65): đồ thị $r=f(\theta-\alpha)$ thu được bằng cách quay đồ thị $r=f(\theta)$ quanh gốc tọa độ một góc $\alpha$ ngược chiều kim đồng hồ.
+\ex{4} Nếu quay elip trong Ví dụ 2 quanh gốc tọa độ một góc $\pi/4$, hãy tìm phương trình cực và vẽ elip thu được.
+\sol Thay $\theta$ bằng $\theta-\pi/4$ trong phương trình ở Ví dụ 2. Phương trình mới là
+\[r=\frac{10}{3-2\cos(\theta-\pi/4)}.\]
+Ta dùng phương trình này để vẽ elip sau phép quay trong Hình 5. Chú ý elip được quay quanh tiêu điểm bên trái.
+\fig[.51]{f05}{Hình 5. Elip trước và sau khi quay quanh gốc tọa độ một góc $\pi/4$.}
+Trong Hình 6, ta dùng máy tính vẽ một số đường conic để minh họa ảnh hưởng của việc thay đổi tâm sai $e$. Khi $e$ gần 0, elip gần như tròn; elip kéo dài hơn khi $e\to1^-$. Khi $e=1$, đường conic là parabol.
+\fig[1.0]{f06}{Hình 6. Ảnh hưởng của tâm sai $e$ đến hình dạng đường conic.}
+\section*{Các định luật Kepler}
+Năm 1609, nhà toán học và thiên văn học người Đức Johannes Kepler, dựa trên lượng lớn dữ liệu thiên văn, công bố ba định luật sau về chuyển động hành tinh.
+
+\textbf{Các định luật Kepler}
+\begin{enumerate}[label=\arabic*.]
+\item Hành tinh chuyển động quanh Mặt Trời theo quỹ đạo elip, với Mặt Trời tại một tiêu điểm.
+\item Đường nối Mặt Trời với hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau.
+\item Bình phương chu kỳ chuyển động của một hành tinh tỉ lệ với lập phương độ dài trục lớn của quỹ đạo.
+\end{enumerate}
+Mặc dù Kepler phát biểu các định luật cho chuyển động của hành tinh quanh Mặt Trời, chúng cũng áp dụng cho chuyển động của các mặt trăng, sao chổi, vệ tinh và những thiên thể khác chuyển động trên quỹ đạo dưới tác dụng của một lực hấp dẫn duy nhất. Trong §13.4, ta sẽ suy ra các định luật Kepler từ các định luật Newton. Ở đây, ta dùng định luật Kepler thứ nhất cùng phương trình cực của elip để tính các đại lượng đáng quan tâm trong thiên văn học.
+Trong tính toán thiên văn, nên biểu diễn phương trình elip theo tâm sai $e$ và \textbf{bán trục lớn} $a$. Từ (4), ta biểu diễn khoảng cách $d$ từ tiêu điểm đến đường chuẩn theo $a$:
+\[a^2=\frac{e^2d^2}{(1-e^2)^2}\quad\Rightarrow\quad d^2=\frac{a^2(1-e^2)^2}{e^2}\quad\Rightarrow\quad d=\frac{a(1-e^2)}e.\]
+Vậy $ed=a(1-e^2)$. Nếu đường chuẩn là $x=d$, phương trình cực là
+\[r=\frac{ed}{1+e\cos\theta}=\frac{a(1-e^2)}{1+e\cos\theta}.\]
+
+\textbf{(7)} Phương trình cực của elip có tiêu điểm tại gốc tọa độ, bán trục lớn $a$, tâm sai $e$ và đường chuẩn $x=d$ có thể viết dưới dạng
+\begin{equation}r=\frac{a(1-e^2)}{1+e\cos\theta}.\tag{7}\end{equation}
+Các vị trí của hành tinh gần và xa Mặt Trời nhất lần lượt được gọi là \textbf{điểm cận nhật} và \textbf{điểm viễn nhật}, tương ứng với các đỉnh của elip (xem Hình 7). Khoảng cách từ Mặt Trời đến những điểm đó lần lượt được gọi là \textbf{khoảng cách cận nhật} và \textbf{khoảng cách viễn nhật}. Trong Hình 1, Mặt Trời tại tiêu điểm $F$, nên ở điểm cận nhật, $\theta=0$ và theo (7),
+\[r=\frac{a(1-e^2)}{1+e\cos0}=\frac{a(1-e)(1+e)}{1+e}=a(1-e).\]
+Tương tự, tại điểm viễn nhật, $\theta=\pi$ và $r=a(1+e)$.
+\fig[.43]{f07}{Hình 7. “sun”: Mặt Trời; “planet”: hành tinh; “perihelion”: điểm cận nhật; “aphelion”: điểm viễn nhật.}
+
+\textbf{(8)} Khoảng cách cận nhật từ hành tinh đến Mặt Trời là $a(1-e)$; khoảng cách viễn nhật là $a(1+e)$.
+\ex{5} (a) Tìm phương trình cực gần đúng cho quỹ đạo elip của Trái Đất quanh Mặt Trời (tại một tiêu điểm), biết tâm sai khoảng $0{,}017$ và trục lớn dài khoảng $2{,}99\times10^8$ km.
+
+(b) Tìm khoảng cách từ Trái Đất đến Mặt Trời tại điểm cận nhật và điểm viễn nhật.
+\sol (a) Độ dài trục lớn $2a=2{,}99\times10^8$, nên $a=1{,}495\times10^8$. Với $e=0{,}017$, theo (7), phương trình quỹ đạo là
+\[r=\frac{a(1-e^2)}{1+e\cos\theta}=\frac{(1{,}495\times10^8)[1-(0{,}017)^2]}{1+0{,}017\cos\theta},\]
+hay gần đúng,
+\[r=\frac{1{,}49\times10^8}{1+0{,}017\cos\theta}.\]
+(b) Theo (8), khoảng cách cận nhật là
+\[a(1-e)\approx(1{,}495\times10^8)(1-0{,}017)\approx1{,}47\times10^8\text{ km},\]
+và khoảng cách viễn nhật là
+\[a(1+e)\approx(1{,}495\times10^8)(1+0{,}017)\approx1{,}52\times10^8\text{ km}.\]
+\clearpage
+\section*{§10.6 — Bài tập}
+\textit{Ký hiệu công cụ trong bản gốc: công cụ vẽ đồ thị ở Bài 23–26.}
+\group{1–8.} Viết phương trình cực của đường conic có tiêu điểm tại gốc tọa độ và các dữ kiện đã cho.
+\bt{1} Parabol có đường chuẩn $x=2$.
+\bt{2} Elip có tâm sai $1/3$, đường chuẩn $y=6$.
+\bt{3} Hyperbol có tâm sai $2$, đường chuẩn $y=-4$.
+\bt{4} Hyperbol có tâm sai $5/2$, đường chuẩn $x=-3$.
+\bt{5} Elip có tâm sai $2/3$, đỉnh có tọa độ cực $(2,\pi)$.
+\bt{6} Elip có tâm sai $0{,}6$, đường chuẩn $r=4\csc\theta$.
+\bt{7} Parabol có đỉnh với tọa độ cực $(3,\pi/2)$.
+\bt{8} Hyperbol có tâm sai $2$, đường chuẩn $r=-2\sec\theta$.
+\group{9–14.} Ghép các phương trình cực với các đồ thị ký hiệu I–VI. Giải thích lựa chọn.
+\bt{9} $r=\dfrac3{1-\sin\theta}$.
+\bt{10} $r=\dfrac9{1+2\cos\theta}$.
+\bt{11} $r=\dfrac{12}{8-7\cos\theta}$.
+\bt{12} $r=\dfrac{12}{4+3\sin\theta}$.
+\bt{13} $r=\dfrac5{2+3\sin\theta}$.
+\bt{14} $r=\dfrac3{2-2\cos\theta}$.
+\fig[.78]{ex09_14}{Các đồ thị I–VI dùng cho Bài 9–14.}
+\group{15–22.} (a) Tìm tâm sai; (b) xác định loại đường conic; (c) cho phương trình đường chuẩn; (d) phác họa đường conic.
+\bt{15} $r=\dfrac4{5-4\sin\theta}$.
+\bt{16} $r=\dfrac1{2+\sin\theta}$.
+\bt{17} $r=\dfrac2{3+3\sin\theta}$.
+\bt{18} $r=\dfrac5{2-4\cos\theta}$.
+\bt{19} $r=\dfrac9{6+2\cos\theta}$.
+\bt{20} $r=\dfrac1{3-3\sin\theta}$.
+\bt{21} $r=\dfrac3{4-8\cos\theta}$.
+\bt{22} $r=\dfrac4{2+3\cos\theta}$.
+\bt{23} (a) Tìm tâm sai, đường chuẩn của đường conic $r=1/(1-2\sin\theta)$; vẽ đường conic và đường chuẩn.
+
+(b) Nếu quay đường conic ngược chiều kim đồng hồ quanh gốc tọa độ một góc $3\pi/4$, viết phương trình thu được và vẽ đồ thị.
+\bt{24} Vẽ đường conic
+\[r=\frac4{5+6\cos\theta}\]
+và đường chuẩn. Đồng thời vẽ đường conic thu được khi quay đường cong này quanh gốc tọa độ một góc $\pi/3$.
+\bt{25} Vẽ trên cùng màn hình các đường conic
+\[r=\frac e{1-e\cos\theta}\]
+với $e=0{,}4;\ 0{,}6;\ 0{,}8;\ 1{,}0$. Giá trị $e$ ảnh hưởng thế nào đến hình dạng đường cong?
+\bt{26} (a) Vẽ các đường conic
+\[r=\frac{ed}{1+e\sin\theta}\]
+với $e=1$ và các giá trị khác nhau của $d$. Giá trị $d$ ảnh hưởng thế nào đến hình dạng đường conic?
+
+(b) Vẽ các đường conic này với $d=1$ và các giá trị khác nhau của $e$. Giá trị $e$ ảnh hưởng thế nào đến hình dạng đường conic?
+\bt{27} Chứng minh đường conic có tiêu điểm tại gốc tọa độ, tâm sai $e$ và đường chuẩn $x=-d$ có phương trình cực
+\[r=\frac{ed}{1-e\cos\theta}.\]
+\bt{28} Chứng minh đường conic có tiêu điểm tại gốc tọa độ, tâm sai $e$ và đường chuẩn $y=d$ có phương trình cực
+\[r=\frac{ed}{1+e\sin\theta}.\]
+\bt{29} Chứng minh đường conic có tiêu điểm tại gốc tọa độ, tâm sai $e$ và đường chuẩn $y=-d$ có phương trình cực
+\[r=\frac{ed}{1-e\sin\theta}.\]
+\bt{30} Chứng minh các parabol $r=c/(1+\cos\theta)$ và $r=d/(1-\cos\theta)$ cắt nhau vuông góc.
+\bt{31} Quỹ đạo của Sao Hỏa quanh Mặt Trời là một elip có tâm sai $0{,}093$ và bán trục lớn $2{,}28\times10^8$ km. Tìm phương trình cực của quỹ đạo.
+\bt{32} Quỹ đạo Sao Mộc có tâm sai $0{,}048$ và trục lớn dài $1{,}56\times10^9$ km. Tìm phương trình cực của quỹ đạo.
+\bt{33} Quỹ đạo sao chổi Halley, được quan sát lần gần nhất vào năm 1986 và dự kiến trở lại năm 2061, là một elip có tâm sai $0{,}97$ và một tiêu điểm tại Mặt Trời. Trục lớn dài $36{,}18$ AU. [Một đơn vị thiên văn (AU) là khoảng cách trung bình giữa Trái Đất và Mặt Trời, khoảng 93 triệu dặm.] Tìm phương trình cực của quỹ đạo sao chổi Halley. Khoảng cách lớn nhất từ sao chổi đến Mặt Trời là bao nhiêu?
+\bt{34} Sao chổi Hale–Bopp, được phát hiện năm 1995, có quỹ đạo elip với tâm sai $0{,}9951$. Trục lớn của quỹ đạo dài $356{,}5$ AU. Tìm phương trình cực của quỹ đạo sao chổi này. Nó đến gần Mặt Trời nhất ở khoảng cách bao nhiêu?
+\fig[.60]{ex34}{Sao chổi Hale–Bopp trong Bài 34. Ảnh: © Dean Ketelsen.}
+\bt{35} Sao Thủy chuyển động theo quỹ đạo elip có tâm sai $0{,}206$. Khoảng cách nhỏ nhất đến Mặt Trời là $4{,}6\times10^7$ km. Tìm khoảng cách lớn nhất đến Mặt Trời.
+\bt{36} Khoảng cách từ hành tinh lùn Diêm Vương đến Mặt Trời là $4{,}43\times10^9$ km tại điểm cận nhật và $7{,}37\times10^9$ km tại điểm viễn nhật. Tìm tâm sai của quỹ đạo Diêm Vương.
+\bt{37} Dùng dữ kiện trong Bài 35, tìm quãng đường Sao Thủy đi được trong một vòng quỹ đạo quanh Mặt Trời. (Tính gần đúng tích phân xác định thu được bằng máy tính bỏ túi hoặc máy tính, hoặc dùng quy tắc Simpson.)
+
+\end{document}

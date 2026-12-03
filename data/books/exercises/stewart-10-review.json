@@ -1,0 +1,414 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Kiểm tra khái niệm — Câu 1",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 1.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> (a) Đường cong tham số là gì?</p>\n<p>(b) Phác họa một đường cong tham số như thế nào?</p>\n"
+    },
+    {
+      "number": 2,
+      "title": "Kiểm tra khái niệm — Câu 2",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 2.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> (a) Tìm hệ số góc tiếp tuyến của đường cong tham số như thế nào?</p>\n<p>(b) Tìm diện tích dưới đường cong tham số như thế nào?</p>\n"
+    },
+    {
+      "number": 3,
+      "title": "Kiểm tra khái niệm — Câu 3",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 3.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> Viết biểu thức cho mỗi đại lượng sau:</p>\n<p>(a) Độ dài một đường cong tham số.</p>\n<p>(b) Diện tích mặt sinh ra khi quay một đường cong tham số quanh trục <span class=\"math inline\">\\(x\\)</span>.</p>\n<p>(c) Tốc độ của một chất điểm chuyển động dọc theo đường cong tham số.</p>\n"
+    },
+    {
+      "number": 4,
+      "title": "Kiểm tra khái niệm — Câu 4",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 4.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> (a) Dùng hình vẽ giải thích ý nghĩa tọa độ cực <span class=\"math inline\">\\((r,\\theta)\\)</span> của một điểm.</p>\n<p>(b) Viết các phương trình biểu diễn tọa độ Descartes <span class=\"math inline\">\\((x,y)\\)</span> của một điểm theo tọa độ cực.</p>\n<p>(c) Dùng những phương trình nào để tìm tọa độ cực của một điểm khi biết tọa độ Descartes?</p>\n"
+    },
+    {
+      "number": 5,
+      "title": "Kiểm tra khái niệm — Câu 5",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 5.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> (a) Tìm diện tích miền giới hạn bởi một đường cong cực như thế nào?</p>\n<p>(b) Tìm độ dài một đường cong cực như thế nào?</p>\n<p>(c) Tìm hệ số góc tiếp tuyến của một đường cong cực như thế nào?</p>\n"
+    },
+    {
+      "number": 6,
+      "title": "Kiểm tra khái niệm — Câu 6",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 6.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> (a) Nêu định nghĩa hình học của parabol.</p>\n<p>(b) Viết phương trình parabol có tiêu điểm <span class=\"math inline\">\\((0,p)\\)</span> và đường chuẩn <span class=\"math inline\">\\(y=-p\\)</span>. Nếu tiêu điểm là <span class=\"math inline\">\\((p,0)\\)</span> và đường chuẩn là <span class=\"math inline\">\\(x=-p\\)</span> thì sao?</p>\n"
+    },
+    {
+      "number": 7,
+      "title": "Kiểm tra khái niệm — Câu 7",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 7.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> (a) Nêu định nghĩa elip theo các tiêu điểm.</p>\n<p>(b) Viết phương trình elip có các tiêu điểm <span class=\"math inline\">\\((\\pm c,0)\\)</span> và các đỉnh <span class=\"math inline\">\\((\\pm a,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "title": "Kiểm tra khái niệm — Câu 8",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 8.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> (a) Nêu định nghĩa hyperbol theo các tiêu điểm.</p>\n<p>(b) Viết phương trình hyperbol có các tiêu điểm <span class=\"math inline\">\\((\\pm c,0)\\)</span> và các đỉnh <span class=\"math inline\">\\((\\pm a,0)\\)</span>.</p>\n<p>(c) Viết phương trình các tiệm cận của hyperbol trong (b).</p>\n"
+    },
+    {
+      "number": 9,
+      "title": "Kiểm tra khái niệm — Câu 9",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 9.</strong> <em>Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em> (a) Tâm sai của một đường conic là gì?</p>\n<p>(b) Có thể nói gì về tâm sai nếu đường conic là elip? Hyperbol? Parabol?</p>\n<p>(c) Viết phương trình cực của đường conic có tâm sai <span class=\"math inline\">\\(e\\)</span> và đường chuẩn <span class=\"math inline\">\\(x=d\\)</span>. Nếu đường chuẩn là <span class=\"math inline\">\\(x=-d\\)</span> thì sao? Nếu là <span class=\"math inline\">\\(y=d\\)</span>? <span class=\"math inline\">\\(y=-d\\)</span>?</p>\n"
+    },
+    {
+      "number": 10,
+      "title": "Đúng–sai — Câu 1",
+      "content": "<p><strong>Đúng–sai — Câu 1.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Nếu đường cong tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span> thỏa mãn <span class=\"math inline\">\\(g&#39;(1)=0\\)</span> thì đường cong có tiếp tuyến nằm ngang khi <span class=\"math inline\">\\(t=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "title": "Đúng–sai — Câu 2",
+      "content": "<p><strong>Đúng–sai — Câu 2.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(x=f(t)\\)</span> và <span class=\"math inline\">\\(y=g(t)\\)</span> khả vi hai lần thì <span class=\"math display\">\\[\\frac{d^2y}{dx^2}=\\frac{d^2y/dt^2}{d^2x/dt^2}.\\]</span></p>\n"
+    },
+    {
+      "number": 12,
+      "title": "Đúng–sai — Câu 3",
+      "content": "<p><strong>Đúng–sai — Câu 3.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Độ dài đường cong <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span>, <span class=\"math inline\">\\(a\\le t\\le b\\)</span>, là <span class=\"math display\">\\[\\int_a^b\\sqrt{[f&#39;(t)]^2+[g&#39;(t)]^2}\\,dt.\\]</span></p>\n"
+    },
+    {
+      "number": 13,
+      "title": "Đúng–sai — Câu 4",
+      "content": "<p><strong>Đúng–sai — Câu 4.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Nếu vị trí của chất điểm tại thời điểm <span class=\"math inline\">\\(t\\)</span> được cho bởi <span class=\"math inline\">\\(x=3t+1\\)</span>, <span class=\"math inline\">\\(y=2t^2+1\\)</span> thì tốc độ của chất điểm tại <span class=\"math inline\">\\(t=3\\)</span> bằng giá trị <span class=\"math inline\">\\(dy/dx\\)</span> khi <span class=\"math inline\">\\(t=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "title": "Đúng–sai — Câu 5",
+      "content": "<p><strong>Đúng–sai — Câu 5.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Nếu một điểm có tọa độ Descartes <span class=\"math inline\">\\((x,y)\\)</span>, với <span class=\"math inline\">\\(x\\ne0\\)</span>, và tọa độ cực <span class=\"math inline\">\\((r,\\theta)\\)</span> thì <span class=\"math inline\">\\(\\theta=\\tan^{-1}(y/x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "title": "Đúng–sai — Câu 6",
+      "content": "<p><strong>Đúng–sai — Câu 6.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Hai đường cong cực <span class=\"math display\">\\[r=1-\\sin2\\theta,\\qquad r=\\sin2\\theta-1\\]</span> có cùng đồ thị.</p>\n"
+    },
+    {
+      "number": 16,
+      "title": "Đúng–sai — Câu 7",
+      "content": "<p><strong>Đúng–sai — Câu 7.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Các phương trình <span class=\"math inline\">\\(r=2\\)</span>, <span class=\"math inline\">\\(x^2+y^2=4\\)</span> và <span class=\"math inline\">\\(x=2\\sin3t\\)</span>, <span class=\"math inline\">\\(y=2\\cos3t\\)</span> (<span class=\"math inline\">\\(0\\le t\\le2\\pi\\)</span>) đều có cùng đồ thị.</p>\n"
+    },
+    {
+      "number": 17,
+      "title": "Đúng–sai — Câu 8",
+      "content": "<p><strong>Đúng–sai — Câu 8.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Các phương trình tham số <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=t^4\\)</span> có cùng đồ thị với <span class=\"math inline\">\\(x=t^3\\)</span>, <span class=\"math inline\">\\(y=t^6\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "title": "Đúng–sai — Câu 9",
+      "content": "<p><strong>Đúng–sai — Câu 9.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Đồ thị <span class=\"math inline\">\\(y^2=2y+3x\\)</span> là một parabol.</p>\n"
+    },
+    {
+      "number": 19,
+      "title": "Đúng–sai — Câu 10",
+      "content": "<p><strong>Đúng–sai — Câu 10.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Một tiếp tuyến của parabol chỉ giao với parabol một lần.</p>\n"
+    },
+    {
+      "number": 20,
+      "title": "Đúng–sai — Câu 11",
+      "content": "<p><strong>Đúng–sai — Câu 11.</strong> Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ. Hyperbol không bao giờ cắt đường chuẩn của nó.</p>\n"
+    },
+    {
+      "number": 21,
+      "title": "Bài tập 1",
+      "content": "<p><strong>Bài tập 1.</strong> <em>Yêu cầu chung (1–5):</em> Phác họa đường cong tham số và khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=t^2+4t\\)</span>, <span class=\"math inline\">\\(y=2-t\\)</span>, <span class=\"math inline\">\\(-4\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "title": "Bài tập 2",
+      "content": "<p><strong>Bài tập 2.</strong> <em>Yêu cầu chung (1–5):</em> Phác họa đường cong tham số và khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=1+e^{2t}\\)</span>, <span class=\"math inline\">\\(y=e^t\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "title": "Bài tập 3",
+      "content": "<p><strong>Bài tập 3.</strong> <em>Yêu cầu chung (1–5):</em> Phác họa đường cong tham số và khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=\\ln t\\)</span>, <span class=\"math inline\">\\(y=t^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "title": "Bài tập 4",
+      "content": "<p><strong>Bài tập 4.</strong> <em>Yêu cầu chung (1–5):</em> Phác họa đường cong tham số và khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=2\\cos\\theta\\)</span>, <span class=\"math inline\">\\(y=1+\\sin\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "title": "Bài tập 5",
+      "content": "<p><strong>Bài tập 5.</strong> <em>Yêu cầu chung (1–5):</em> Phác họa đường cong tham số và khử tham số để tìm phương trình Descartes của đường cong.</p>\n<p><span class=\"math inline\">\\(x=\\cos\\theta\\)</span>, <span class=\"math inline\">\\(y=\\sec\\theta\\)</span>, <span class=\"math inline\">\\(0\\le\\theta&lt;\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "title": "Bài tập 6",
+      "content": "<p><strong>Bài tập 6.</strong> Mô tả chuyển động của một chất điểm có vị trí <span class=\"math inline\">\\((x,y)\\)</span>, với <span class=\"math inline\">\\(x=2+4\\cos\\pi t\\)</span>, <span class=\"math inline\">\\(y=-3+4\\sin\\pi t\\)</span>, khi <span class=\"math inline\">\\(t\\)</span> tăng từ 0 đến 4.</p>\n"
+    },
+    {
+      "number": 27,
+      "title": "Bài tập 7",
+      "content": "<p><strong>Bài tập 7.</strong> Viết ba hệ phương trình tham số khác nhau cho đường cong <span class=\"math inline\">\\(y=\\sqrt x\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "title": "Bài tập 8",
+      "content": "<p><strong>Bài tập 8.</strong> Dùng đồ thị của <span class=\"math inline\">\\(x=f(t)\\)</span> và <span class=\"math inline\">\\(y=g(t)\\)</span> để phác họa đường cong tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span>. Dùng mũi tên chỉ chiều vạch đường cong khi <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-review-d0708d9b/ex08.png\" alt=\"image\" /><br />\nCác đồ thị thành phần trong Bài 8.</p>\n</div>\n"
+    },
+    {
+      "number": 29,
+      "title": "Bài tập 9",
+      "content": "<p><strong>Bài tập 9.</strong> (a) Biểu diễn điểm có tọa độ cực <span class=\"math inline\">\\((4,2\\pi/3)\\)</span>, rồi tìm tọa độ Descartes của nó.</p>\n<p>(b) Một điểm có tọa độ Descartes <span class=\"math inline\">\\((-3,3)\\)</span>. Tìm hai cặp tọa độ cực của điểm đó.</p>\n"
+    },
+    {
+      "number": 30,
+      "title": "Bài tập 10",
+      "content": "<p><strong>Bài tập 10.</strong> Phác họa miền gồm các điểm có tọa độ cực thỏa mãn <span class=\"math inline\">\\(1\\le r&lt;2\\)</span> và <span class=\"math inline\">\\(\\pi/6\\le\\theta\\le5\\pi/6\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "title": "Bài tập 11",
+      "content": "<p><strong>Bài tập 11.</strong> <em>Yêu cầu chung (11–18):</em> Phác họa đường cong cực.</p>\n<p><span class=\"math inline\">\\(r=1+\\sin\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "title": "Bài tập 12",
+      "content": "<p><strong>Bài tập 12.</strong> <em>Yêu cầu chung (11–18):</em> Phác họa đường cong cực.</p>\n<p><span class=\"math inline\">\\(r=\\sin4\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "title": "Bài tập 13",
+      "content": "<p><strong>Bài tập 13.</strong> <em>Yêu cầu chung (11–18):</em> Phác họa đường cong cực.</p>\n<p><span class=\"math inline\">\\(r=\\cos3\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "title": "Bài tập 14",
+      "content": "<p><strong>Bài tập 14.</strong> <em>Yêu cầu chung (11–18):</em> Phác họa đường cong cực.</p>\n<p><span class=\"math inline\">\\(r=3+\\cos3\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "title": "Bài tập 15",
+      "content": "<p><strong>Bài tập 15.</strong> <em>Yêu cầu chung (11–18):</em> Phác họa đường cong cực.</p>\n<p><span class=\"math inline\">\\(r=1+\\cos2\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "title": "Bài tập 16",
+      "content": "<p><strong>Bài tập 16.</strong> <em>Yêu cầu chung (11–18):</em> Phác họa đường cong cực.</p>\n<p><span class=\"math inline\">\\(r=2\\cos(\\theta/2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "title": "Bài tập 17",
+      "content": "<p><strong>Bài tập 17.</strong> <em>Yêu cầu chung (11–18):</em> Phác họa đường cong cực.</p>\n<p><span class=\"math inline\">\\(r=\\dfrac3{1+2\\sin\\theta}\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "title": "Bài tập 18",
+      "content": "<p><strong>Bài tập 18.</strong> <em>Yêu cầu chung (11–18):</em> Phác họa đường cong cực.</p>\n<p><span class=\"math inline\">\\(r=\\dfrac3{2-2\\cos\\theta}\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "title": "Bài tập 19",
+      "content": "<p><strong>Bài tập 19.</strong> <em>Yêu cầu chung (19–20):</em> Tìm phương trình cực của đường cong có phương trình Descartes đã cho.</p>\n<p><span class=\"math inline\">\\(x+y=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "title": "Bài tập 20",
+      "content": "<p><strong>Bài tập 20.</strong> <em>Yêu cầu chung (19–20):</em> Tìm phương trình cực của đường cong có phương trình Descartes đã cho.</p>\n<p><span class=\"math inline\">\\(x^2+y^2=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "title": "Bài tập 21",
+      "content": "<p><strong>Bài tập 21.</strong> <em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Đường cong có phương trình cực <span class=\"math inline\">\\(r=(\\sin\\theta)/\\theta\\)</span> được gọi là đường cochleoid. Dùng đồ thị của <span class=\"math inline\">\\(r\\)</span> theo <span class=\"math inline\">\\(\\theta\\)</span> trong hệ tọa độ Descartes để phác họa đường cochleoid bằng tay. Sau đó dùng máy tính bỏ túi hoặc máy tính vẽ đồ thị để kiểm tra.</p>\n"
+    },
+    {
+      "number": 42,
+      "title": "Bài tập 22",
+      "content": "<p><strong>Bài tập 22.</strong> Hình vẽ cho đồ thị của <span class=\"math inline\">\\(r\\)</span> theo <span class=\"math inline\">\\(\\theta\\)</span> trong hệ tọa độ Descartes. Dùng nó để phác họa đường cong cực tương ứng.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-review-d0708d9b/ex22.png\" alt=\"image\" /><br />\nĐồ thị <span class=\"math inline\">\\(r\\)</span> theo <span class=\"math inline\">\\(\\theta\\)</span> trong Bài 22.</p>\n</div>\n"
+    },
+    {
+      "number": 43,
+      "title": "Bài tập 23",
+      "content": "<p><strong>Bài tập 23.</strong> <em>Yêu cầu chung (23–26):</em> Tìm hệ số góc tiếp tuyến của đường cong tại điểm ứng với giá trị tham số đã chỉ ra.</p>\n<p><span class=\"math inline\">\\(x=\\ln t\\)</span>, <span class=\"math inline\">\\(y=1+t^2\\)</span>; <span class=\"math inline\">\\(t=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "title": "Bài tập 24",
+      "content": "<p><strong>Bài tập 24.</strong> <em>Yêu cầu chung (23–26):</em> Tìm hệ số góc tiếp tuyến của đường cong tại điểm ứng với giá trị tham số đã chỉ ra.</p>\n<p><span class=\"math inline\">\\(x=t^3+6t+1\\)</span>, <span class=\"math inline\">\\(y=2t-t^2\\)</span>; <span class=\"math inline\">\\(t=-1\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "title": "Bài tập 25",
+      "content": "<p><strong>Bài tập 25.</strong> <em>Yêu cầu chung (23–26):</em> Tìm hệ số góc tiếp tuyến của đường cong tại điểm ứng với giá trị tham số đã chỉ ra.</p>\n<p><span class=\"math inline\">\\(r=e^{-\\theta}\\)</span>; <span class=\"math inline\">\\(\\theta=\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "title": "Bài tập 26",
+      "content": "<p><strong>Bài tập 26.</strong> <em>Yêu cầu chung (23–26):</em> Tìm hệ số góc tiếp tuyến của đường cong tại điểm ứng với giá trị tham số đã chỉ ra.</p>\n<p><span class=\"math inline\">\\(r=3+\\cos3\\theta\\)</span>; <span class=\"math inline\">\\(\\theta=\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "title": "Bài tập 27",
+      "content": "<p><strong>Bài tập 27.</strong> <em>Yêu cầu chung (27–28):</em> Tìm <span class=\"math inline\">\\(dy/dx\\)</span> và <span class=\"math inline\">\\(d^2y/dx^2\\)</span>.</p>\n<p><span class=\"math inline\">\\(x=t+\\sin t\\)</span>, <span class=\"math inline\">\\(y=t-\\cos t\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "title": "Bài tập 28",
+      "content": "<p><strong>Bài tập 28.</strong> <em>Yêu cầu chung (27–28):</em> Tìm <span class=\"math inline\">\\(dy/dx\\)</span> và <span class=\"math inline\">\\(d^2y/dx^2\\)</span>.</p>\n<p><span class=\"math inline\">\\(x=1+t^2\\)</span>, <span class=\"math inline\">\\(y=t-t^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "title": "Bài tập 29",
+      "content": "<p><strong>Bài tập 29.</strong> <em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Dùng đồ thị để ước lượng tọa độ điểm thấp nhất trên đường cong <span class=\"math inline\">\\(x=t^3-3t\\)</span>, <span class=\"math inline\">\\(y=t^2+t+1\\)</span>. Sau đó dùng giải tích để tìm tọa độ chính xác.</p>\n"
+    },
+    {
+      "number": 50,
+      "title": "Bài tập 30",
+      "content": "<p><strong>Bài tập 30.</strong> Tìm diện tích miền giới hạn bởi vòng kín của đường cong trong Bài 29.</p>\n<p><em>Dữ kiện Bài 29.</em> <span class=\"math inline\">\\(x=t^3-3t\\)</span>, <span class=\"math inline\">\\(y=t^2+t+1\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "title": "Bài tập 31",
+      "content": "<p><strong>Bài tập 31.</strong> Tại những điểm nào đường cong <span class=\"math display\">\\[x=2a\\cos t-a\\cos2t,\\qquad y=2a\\sin t-a\\sin2t\\]</span> có tiếp tuyến thẳng đứng hoặc nằm ngang? Dùng thông tin đó để hỗ trợ phác họa đường cong.</p>\n"
+    },
+    {
+      "number": 52,
+      "title": "Bài tập 32",
+      "content": "<p><strong>Bài tập 32.</strong> Tìm diện tích miền giới hạn bởi đường cong trong Bài 31.</p>\n<p><em>Dữ kiện Bài 31.</em> <span class=\"math inline\">\\(x=2a\\cos t-a\\cos2t\\)</span>, <span class=\"math inline\">\\(y=2a\\sin t-a\\sin2t\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "title": "Bài tập 33",
+      "content": "<p><strong>Bài tập 33.</strong> Tìm diện tích miền giới hạn bởi đường cong <span class=\"math inline\">\\(r^2=9\\cos5\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "title": "Bài tập 34",
+      "content": "<p><strong>Bài tập 34.</strong> Tìm diện tích miền giới hạn bởi vòng trong của đường cong <span class=\"math inline\">\\(r=1-3\\sin\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "title": "Bài tập 35",
+      "content": "<p><strong>Bài tập 35.</strong> Tìm các giao điểm của hai đường cong <span class=\"math inline\">\\(r=2\\)</span> và <span class=\"math inline\">\\(r=4\\cos\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 56,
+      "title": "Bài tập 36",
+      "content": "<p><strong>Bài tập 36.</strong> Tìm các giao điểm của hai đường cong <span class=\"math inline\">\\(r=\\cot\\theta\\)</span> và <span class=\"math inline\">\\(r=2\\cos\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "title": "Bài tập 37",
+      "content": "<p><strong>Bài tập 37.</strong> Tìm diện tích miền nằm trong cả hai đường tròn <span class=\"math inline\">\\(r=2\\sin\\theta\\)</span> và <span class=\"math inline\">\\(r=\\sin\\theta+\\cos\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "title": "Bài tập 38",
+      "content": "<p><strong>Bài tập 38.</strong> Tìm diện tích miền nằm trong đường cong <span class=\"math inline\">\\(r=2+\\cos2\\theta\\)</span> nhưng ngoài đường cong <span class=\"math inline\">\\(r=2+\\sin\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "title": "Bài tập 39",
+      "content": "<p><strong>Bài tập 39.</strong> <em>Yêu cầu chung (39–42):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(x=3t^2\\)</span>, <span class=\"math inline\">\\(y=2t^3\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "title": "Bài tập 40",
+      "content": "<p><strong>Bài tập 40.</strong> <em>Yêu cầu chung (39–42):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(x=2+3t\\)</span>, <span class=\"math inline\">\\(y=\\cosh3t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "title": "Bài tập 41",
+      "content": "<p><strong>Bài tập 41.</strong> <em>Yêu cầu chung (39–42):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(r=1/\\theta\\)</span>, <span class=\"math inline\">\\(\\pi\\le\\theta\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "title": "Bài tập 42",
+      "content": "<p><strong>Bài tập 42.</strong> <em>Yêu cầu chung (39–42):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(r=\\sin^3(\\theta/3)\\)</span>, <span class=\"math inline\">\\(0\\le\\theta\\le\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 63,
+      "title": "Bài tập 43",
+      "content": "<p><strong>Bài tập 43.</strong> Vị trí (tính bằng mét) của một chất điểm tại thời điểm <span class=\"math inline\">\\(t\\)</span> giây được cho bởi <span class=\"math display\">\\[x=\\tfrac12(t^2+3),\\qquad y=5-\\tfrac13t^3.\\]</span> (a) Tìm tốc độ của chất điểm tại điểm <span class=\"math inline\">\\((6,-4)\\)</span>.</p>\n<p>(b) Tốc độ trung bình của chất điểm trên khoảng <span class=\"math inline\">\\(0\\le t\\le8\\)</span> là bao nhiêu?</p>\n"
+    },
+    {
+      "number": 64,
+      "title": "Bài tập 44",
+      "content": "<p><strong>Bài tập 44.</strong> (a) Tìm độ dài chính xác của phần đường cong được vẽ màu xanh lam.</p>\n<p>(b) Tìm diện tích miền tô màu.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-review-d0708d9b/ex44.png\" alt=\"image\" /><br />\nĐường cong <span class=\"math inline\">\\(r=2\\cos^2(\\theta/2)\\)</span> trong Bài 44.</p>\n</div>\n"
+    },
+    {
+      "number": 65,
+      "title": "Bài tập 45",
+      "content": "<p><strong>Bài tập 45.</strong> <em>Yêu cầu chung (45–46):</em> Tìm diện tích mặt sinh ra khi quay đường cong quanh trục <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(x=4\\sqrt t\\)</span>, <span class=\"math inline\">\\(y=\\dfrac{t^3}3+\\dfrac1{2t^2}\\)</span>, <span class=\"math inline\">\\(1\\le t\\le4\\)</span>.</p>\n"
+    },
+    {
+      "number": 66,
+      "title": "Bài tập 46",
+      "content": "<p><strong>Bài tập 46.</strong> <em>Yêu cầu chung (45–46):</em> Tìm diện tích mặt sinh ra khi quay đường cong quanh trục <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(x=2+3t\\)</span>, <span class=\"math inline\">\\(y=\\cosh3t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 67,
+      "title": "Bài tập 47",
+      "content": "<p><strong>Bài tập 47.</strong> <em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Các đường cong xác định bởi phương trình tham số <span class=\"math display\">\\[x=\\frac{t^2-c}{t^2+1},\\qquad y=\\frac{t(t^2-c)}{t^2+1}\\]</span> được gọi là các đường strophoid (từ một từ Hy Lạp có nghĩa là “quay hoặc xoắn”). Khảo sát sự thay đổi của các đường cong khi <span class=\"math inline\">\\(c\\)</span> thay đổi.</p>\n"
+    },
+    {
+      "number": 68,
+      "title": "Bài tập 48",
+      "content": "<p><strong>Bài tập 48.</strong> <em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Một họ đường cong có phương trình cực <span class=\"math inline\">\\(r^a=|\\sin2\\theta|\\)</span>, trong đó <span class=\"math inline\">\\(a\\)</span> là số dương. Khảo sát sự thay đổi của các đường cong khi <span class=\"math inline\">\\(a\\)</span> thay đổi.</p>\n"
+    },
+    {
+      "number": 69,
+      "title": "Bài tập 49",
+      "content": "<p><strong>Bài tập 49.</strong> <em>Yêu cầu chung (49–52):</em> Tìm các tiêu điểm, đỉnh và phác họa đồ thị.</p>\n<p><span class=\"math inline\">\\(\\dfrac{x^2}9+\\dfrac{y^2}8=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 70,
+      "title": "Bài tập 50",
+      "content": "<p><strong>Bài tập 50.</strong> <em>Yêu cầu chung (49–52):</em> Tìm các tiêu điểm, đỉnh và phác họa đồ thị.</p>\n<p><span class=\"math inline\">\\(4x^2-y^2=16\\)</span>.</p>\n"
+    },
+    {
+      "number": 71,
+      "title": "Bài tập 51",
+      "content": "<p><strong>Bài tập 51.</strong> <em>Yêu cầu chung (49–52):</em> Tìm các tiêu điểm, đỉnh và phác họa đồ thị.</p>\n<p><span class=\"math inline\">\\(6y^2+x-36y+55=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 72,
+      "title": "Bài tập 52",
+      "content": "<p><strong>Bài tập 52.</strong> <em>Yêu cầu chung (49–52):</em> Tìm các tiêu điểm, đỉnh và phác họa đồ thị.</p>\n<p><span class=\"math inline\">\\(25x^2+4y^2+50x-16y=59\\)</span>.</p>\n"
+    },
+    {
+      "number": 73,
+      "title": "Bài tập 53",
+      "content": "<p><strong>Bài tập 53.</strong> Tìm phương trình elip có các tiêu điểm <span class=\"math inline\">\\((\\pm4,0)\\)</span> và các đỉnh <span class=\"math inline\">\\((\\pm5,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 74,
+      "title": "Bài tập 54",
+      "content": "<p><strong>Bài tập 54.</strong> Tìm phương trình parabol có tiêu điểm <span class=\"math inline\">\\((2,1)\\)</span> và đường chuẩn <span class=\"math inline\">\\(x=-4\\)</span>.</p>\n"
+    },
+    {
+      "number": 75,
+      "title": "Bài tập 55",
+      "content": "<p><strong>Bài tập 55.</strong> Tìm phương trình hyperbol có các tiêu điểm <span class=\"math inline\">\\((0,\\pm4)\\)</span> và các tiệm cận <span class=\"math inline\">\\(y=\\pm3x\\)</span>.</p>\n"
+    },
+    {
+      "number": 76,
+      "title": "Bài tập 56",
+      "content": "<p><strong>Bài tập 56.</strong> Tìm phương trình elip có các tiêu điểm <span class=\"math inline\">\\((3,\\pm2)\\)</span> và trục lớn dài 8.</p>\n"
+    },
+    {
+      "number": 77,
+      "title": "Bài tập 57",
+      "content": "<p><strong>Bài tập 57.</strong> Tìm phương trình elip có chung một đỉnh và một tiêu điểm với parabol <span class=\"math inline\">\\(x^2+y=100\\)</span>, đồng thời có tiêu điểm còn lại tại gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 78,
+      "title": "Bài tập 58",
+      "content": "<p><strong>Bài tập 58.</strong> Chứng minh với mọi số thực <span class=\"math inline\">\\(m\\)</span>, có đúng hai đường thẳng hệ số góc <span class=\"math inline\">\\(m\\)</span> tiếp xúc với elip <span class=\"math inline\">\\(x^2/a^2+y^2/b^2=1\\)</span>, và phương trình của chúng là <span class=\"math display\">\\[y=mx\\pm\\sqrt{a^2m^2+b^2}.\\]</span></p>\n"
+    },
+    {
+      "number": 79,
+      "title": "Bài tập 59",
+      "content": "<p><strong>Bài tập 59.</strong> Tìm phương trình cực của elip có tiêu điểm tại gốc tọa độ, tâm sai <span class=\"math inline\">\\(1/3\\)</span> và đường chuẩn <span class=\"math inline\">\\(r=4\\sec\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 80,
+      "title": "Bài tập 60",
+      "content": "<p><strong>Bài tập 60.</strong> <em>Dùng công cụ vẽ đồ thị.</em></p>\n<p>Vẽ elip <span class=\"math inline\">\\(r=2/(4-3\\cos\\theta)\\)</span> và đường chuẩn. Đồng thời vẽ elip thu được bằng cách quay quanh gốc tọa độ một góc <span class=\"math inline\">\\(2\\pi/3\\)</span>.</p>\n"
+    },
+    {
+      "number": 81,
+      "title": "Bài tập 61",
+      "content": "<p><strong>Bài tập 61.</strong> Chứng minh các góc giữa trục cực và các tiệm cận của hyperbol <span class=\"math inline\">\\(r=ed/(1-e\\cos\\theta)\\)</span>, <span class=\"math inline\">\\(e&gt;1\\)</span>, được cho bởi <span class=\"math inline\">\\(\\cos^{-1}(\\pm1/e)\\)</span>.</p>\n"
+    },
+    {
+      "number": 82,
+      "title": "Bài tập 62",
+      "content": "<p><strong>Bài tập 62.</strong> Đường cong gọi là <strong>đường lá Descartes</strong> được xác định bởi các phương trình tham số <span class=\"math display\">\\[x=\\frac{3t}{1+t^3},\\qquad y=\\frac{3t^2}{1+t^3}.\\]</span> (a) Chứng minh nếu <span class=\"math inline\">\\((a,b)\\)</span> thuộc đường cong thì <span class=\"math inline\">\\((b,a)\\)</span> cũng thuộc đường cong; tức là đường cong đối xứng qua đường thẳng <span class=\"math inline\">\\(y=x\\)</span>. Đường cong cắt đường thẳng này ở đâu?</p>\n<p>(b) Tìm các điểm trên đường cong có tiếp tuyến nằm ngang hoặc thẳng đứng.</p>\n<p>(c) Chứng minh <span class=\"math inline\">\\(y=-x-1\\)</span> là một tiệm cận xiên.</p>\n<p>(d) Phác họa đường cong.</p>\n<p>(e) Chứng minh phương trình Descartes của đường cong là <span class=\"math inline\">\\(x^3+y^3=3xy\\)</span>.</p>\n<p>(f) Chứng minh phương trình cực có thể viết dưới dạng <span class=\"math display\">\\[r=\\frac{3\\sec\\theta\\tan\\theta}{1+\\tan^3\\theta}.\\]</span> (g) Tìm diện tích miền giới hạn bởi vòng kín của đường cong.</p>\n<p>(h) Chứng minh diện tích vòng kín bằng diện tích miền nằm giữa tiệm cận và các nhánh vô hạn của đường cong. (Dùng hệ đại số máy tính để tính tích phân.)</p>\n"
+    }
+  ]
+}

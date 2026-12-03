@@ -1,0 +1,194 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 10 — Phương trình tham số và tọa độ cực; Ôn tập Chương 10}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 10. Phương trình tham số và tọa độ cực}\fancyhead[R]{\small Ôn tập Chương 10}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Chương 10 — Phương trình tham số và tọa độ cực}\\[6pt]{\LARGE\bfseries Ôn tập Chương 10}\end{center}
+\section*{Kiểm tra khái niệm}
+\textit{Bản gốc cho biết đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.}
+\kn{1} (a) Đường cong tham số là gì?
+
+(b) Phác họa một đường cong tham số như thế nào?
+\kn{2} (a) Tìm hệ số góc tiếp tuyến của đường cong tham số như thế nào?
+
+(b) Tìm diện tích dưới đường cong tham số như thế nào?
+\kn{3} Viết biểu thức cho mỗi đại lượng sau:
+
+(a) Độ dài một đường cong tham số.
+
+(b) Diện tích mặt sinh ra khi quay một đường cong tham số quanh trục $x$.
+
+(c) Tốc độ của một chất điểm chuyển động dọc theo đường cong tham số.
+\kn{4} (a) Dùng hình vẽ giải thích ý nghĩa tọa độ cực $(r,\theta)$ của một điểm.
+
+(b) Viết các phương trình biểu diễn tọa độ Descartes $(x,y)$ của một điểm theo tọa độ cực.
+
+(c) Dùng những phương trình nào để tìm tọa độ cực của một điểm khi biết tọa độ Descartes?
+\kn{5} (a) Tìm diện tích miền giới hạn bởi một đường cong cực như thế nào?
+
+(b) Tìm độ dài một đường cong cực như thế nào?
+
+(c) Tìm hệ số góc tiếp tuyến của một đường cong cực như thế nào?
+\kn{6} (a) Nêu định nghĩa hình học của parabol.
+
+(b) Viết phương trình parabol có tiêu điểm $(0,p)$ và đường chuẩn $y=-p$. Nếu tiêu điểm là $(p,0)$ và đường chuẩn là $x=-p$ thì sao?
+\kn{7} (a) Nêu định nghĩa elip theo các tiêu điểm.
+
+(b) Viết phương trình elip có các tiêu điểm $(\pm c,0)$ và các đỉnh $(\pm a,0)$.
+\kn{8} (a) Nêu định nghĩa hyperbol theo các tiêu điểm.
+
+(b) Viết phương trình hyperbol có các tiêu điểm $(\pm c,0)$ và các đỉnh $(\pm a,0)$.
+
+(c) Viết phương trình các tiệm cận của hyperbol trong (b).
+\kn{9} (a) Tâm sai của một đường conic là gì?
+
+(b) Có thể nói gì về tâm sai nếu đường conic là elip? Hyperbol? Parabol?
+
+(c) Viết phương trình cực của đường conic có tâm sai $e$ và đường chuẩn $x=d$. Nếu đường chuẩn là $x=-d$ thì sao? Nếu là $y=d$? $y=-d$?
+\clearpage
+\section*{Câu hỏi đúng–sai}
+Xác định mỗi phát biểu sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một phản ví dụ.
+\ds{1} Nếu đường cong tham số $x=f(t)$, $y=g(t)$ thỏa mãn $g'(1)=0$ thì đường cong có tiếp tuyến nằm ngang khi $t=1$.
+\ds{2} Nếu $x=f(t)$ và $y=g(t)$ khả vi hai lần thì
+\[\frac{d^2y}{dx^2}=\frac{d^2y/dt^2}{d^2x/dt^2}.\]
+\ds{3} Độ dài đường cong $x=f(t)$, $y=g(t)$, $a\le t\le b$, là
+\[\int_a^b\sqrt{[f'(t)]^2+[g'(t)]^2}\,dt.\]
+\ds{4} Nếu vị trí của chất điểm tại thời điểm $t$ được cho bởi $x=3t+1$, $y=2t^2+1$ thì tốc độ của chất điểm tại $t=3$ bằng giá trị $dy/dx$ khi $t=3$.
+\ds{5} Nếu một điểm có tọa độ Descartes $(x,y)$, với $x\ne0$, và tọa độ cực $(r,\theta)$ thì $\theta=\tan^{-1}(y/x)$.
+\ds{6} Hai đường cong cực
+\[r=1-\sin2\theta,\qquad r=\sin2\theta-1\]
+có cùng đồ thị.
+\ds{7} Các phương trình $r=2$, $x^2+y^2=4$ và $x=2\sin3t$, $y=2\cos3t$ ($0\le t\le2\pi$) đều có cùng đồ thị.
+\ds{8} Các phương trình tham số $x=t^2$, $y=t^4$ có cùng đồ thị với $x=t^3$, $y=t^6$.
+\ds{9} Đồ thị $y^2=2y+3x$ là một parabol.
+\ds{10} Một tiếp tuyến của parabol chỉ giao với parabol một lần.
+\ds{11} Hyperbol không bao giờ cắt đường chuẩn của nó.
+\clearpage
+\section*{Bài tập}
+\textit{Ký hiệu công cụ trong bản gốc: công cụ vẽ đồ thị ở Bài 21, 29, 47, 48, 60; công cụ công nghệ ở Bài 62(h), trong đó đề yêu cầu dùng hệ đại số máy tính.}
+\group{1–5.} Phác họa đường cong tham số và khử tham số để tìm phương trình Descartes của đường cong.
+\bt{1} $x=t^2+4t$, $y=2-t$, $-4\le t\le1$.
+\bt{2} $x=1+e^{2t}$, $y=e^t$.
+\bt{3} $x=\ln t$, $y=t^2$.
+\bt{4} $x=2\cos\theta$, $y=1+\sin\theta$.
+\bt{5} $x=\cos\theta$, $y=\sec\theta$, $0\le\theta<\pi/2$.
+\bt{6} Mô tả chuyển động của một chất điểm có vị trí $(x,y)$, với $x=2+4\cos\pi t$, $y=-3+4\sin\pi t$, khi $t$ tăng từ 0 đến 4.
+\bt{7} Viết ba hệ phương trình tham số khác nhau cho đường cong $y=\sqrt x$.
+\bt{8} Dùng đồ thị của $x=f(t)$ và $y=g(t)$ để phác họa đường cong tham số $x=f(t)$, $y=g(t)$. Dùng mũi tên chỉ chiều vạch đường cong khi $t$ tăng.
+\fig[.62]{ex08}{Các đồ thị thành phần trong Bài 8.}
+\bt{9} (a) Biểu diễn điểm có tọa độ cực $(4,2\pi/3)$, rồi tìm tọa độ Descartes của nó.
+
+(b) Một điểm có tọa độ Descartes $(-3,3)$. Tìm hai cặp tọa độ cực của điểm đó.
+\bt{10} Phác họa miền gồm các điểm có tọa độ cực thỏa mãn $1\le r<2$ và $\pi/6\le\theta\le5\pi/6$.
+\group{11–18.} Phác họa đường cong cực.
+\bt{11} $r=1+\sin\theta$.
+\bt{12} $r=\sin4\theta$.
+\bt{13} $r=\cos3\theta$.
+\bt{14} $r=3+\cos3\theta$.
+\bt{15} $r=1+\cos2\theta$.
+\bt{16} $r=2\cos(\theta/2)$.
+\bt{17} $r=\dfrac3{1+2\sin\theta}$.
+\bt{18} $r=\dfrac3{2-2\cos\theta}$.
+\group{19–20.} Tìm phương trình cực của đường cong có phương trình Descartes đã cho.
+\bt{19} $x+y=2$.
+\bt{20} $x^2+y^2=2$.
+\bt{21} Đường cong có phương trình cực $r=(\sin\theta)/\theta$ được gọi là đường cochleoid. Dùng đồ thị của $r$ theo $\theta$ trong hệ tọa độ Descartes để phác họa đường cochleoid bằng tay. Sau đó dùng máy tính bỏ túi hoặc máy tính vẽ đồ thị để kiểm tra.
+\bt{22} Hình vẽ cho đồ thị của $r$ theo $\theta$ trong hệ tọa độ Descartes. Dùng nó để phác họa đường cong cực tương ứng.
+\fig[.60]{ex22}{Đồ thị $r$ theo $\theta$ trong Bài 22.}
+\group{23–26.} Tìm hệ số góc tiếp tuyến của đường cong tại điểm ứng với giá trị tham số đã chỉ ra.
+\bt{23} $x=\ln t$, $y=1+t^2$; $t=1$.
+\bt{24} $x=t^3+6t+1$, $y=2t-t^2$; $t=-1$.
+\bt{25} $r=e^{-\theta}$; $\theta=\pi$.
+\bt{26} $r=3+\cos3\theta$; $\theta=\pi/2$.
+\group{27–28.} Tìm $dy/dx$ và $d^2y/dx^2$.
+\bt{27} $x=t+\sin t$, $y=t-\cos t$.
+\bt{28} $x=1+t^2$, $y=t-t^3$.
+\bt{29} Dùng đồ thị để ước lượng tọa độ điểm thấp nhất trên đường cong $x=t^3-3t$, $y=t^2+t+1$. Sau đó dùng giải tích để tìm tọa độ chính xác.
+\bt{30} Tìm diện tích miền giới hạn bởi vòng kín của đường cong trong Bài 29.
+\bt{31} Tại những điểm nào đường cong
+\[x=2a\cos t-a\cos2t,\qquad y=2a\sin t-a\sin2t\]
+có tiếp tuyến thẳng đứng hoặc nằm ngang? Dùng thông tin đó để hỗ trợ phác họa đường cong.
+\bt{32} Tìm diện tích miền giới hạn bởi đường cong trong Bài 31.
+\bt{33} Tìm diện tích miền giới hạn bởi đường cong $r^2=9\cos5\theta$.
+\bt{34} Tìm diện tích miền giới hạn bởi vòng trong của đường cong $r=1-3\sin\theta$.
+\bt{35} Tìm các giao điểm của hai đường cong $r=2$ và $r=4\cos\theta$.
+\bt{36} Tìm các giao điểm của hai đường cong $r=\cot\theta$ và $r=2\cos\theta$.
+\bt{37} Tìm diện tích miền nằm trong cả hai đường tròn $r=2\sin\theta$ và $r=\sin\theta+\cos\theta$.
+\bt{38} Tìm diện tích miền nằm trong đường cong $r=2+\cos2\theta$ nhưng ngoài đường cong $r=2+\sin\theta$.
+\group{39–42.} Tìm độ dài đường cong.
+\bt{39} $x=3t^2$, $y=2t^3$, $0\le t\le2$.
+\bt{40} $x=2+3t$, $y=\cosh3t$, $0\le t\le1$.
+\bt{41} $r=1/\theta$, $\pi\le\theta\le2\pi$.
+\bt{42} $r=\sin^3(\theta/3)$, $0\le\theta\le\pi$.
+\bt{43} Vị trí (tính bằng mét) của một chất điểm tại thời điểm $t$ giây được cho bởi
+\[x=\tfrac12(t^2+3),\qquad y=5-\tfrac13t^3.\]
+(a) Tìm tốc độ của chất điểm tại điểm $(6,-4)$.
+
+(b) Tốc độ trung bình của chất điểm trên khoảng $0\le t\le8$ là bao nhiêu?
+\Needspace{.42\textheight}
+\bt{44} (a) Tìm độ dài chính xác của phần đường cong được vẽ màu xanh lam.
+
+(b) Tìm diện tích miền tô màu.
+\fig[.42]{ex44}{Đường cong $r=2\cos^2(\theta/2)$ trong Bài 44.}
+\group{45–46.} Tìm diện tích mặt sinh ra khi quay đường cong quanh trục $x$.
+\bt{45} $x=4\sqrt t$, $y=\dfrac{t^3}3+\dfrac1{2t^2}$, $1\le t\le4$.
+\bt{46} $x=2+3t$, $y=\cosh3t$, $0\le t\le1$.
+\bt{47} Các đường cong xác định bởi phương trình tham số
+\[x=\frac{t^2-c}{t^2+1},\qquad y=\frac{t(t^2-c)}{t^2+1}\]
+được gọi là các đường strophoid (từ một từ Hy Lạp có nghĩa là “quay hoặc xoắn”). Khảo sát sự thay đổi của các đường cong khi $c$ thay đổi.
+\bt{48} Một họ đường cong có phương trình cực $r^a=|\sin2\theta|$, trong đó $a$ là số dương. Khảo sát sự thay đổi của các đường cong khi $a$ thay đổi.
+\group{49–52.} Tìm các tiêu điểm, đỉnh và phác họa đồ thị.
+\bt{49} $\dfrac{x^2}9+\dfrac{y^2}8=1$.
+\bt{50} $4x^2-y^2=16$.
+\bt{51} $6y^2+x-36y+55=0$.
+\bt{52} $25x^2+4y^2+50x-16y=59$.
+\bt{53} Tìm phương trình elip có các tiêu điểm $(\pm4,0)$ và các đỉnh $(\pm5,0)$.
+\bt{54} Tìm phương trình parabol có tiêu điểm $(2,1)$ và đường chuẩn $x=-4$.
+\bt{55} Tìm phương trình hyperbol có các tiêu điểm $(0,\pm4)$ và các tiệm cận $y=\pm3x$.
+\bt{56} Tìm phương trình elip có các tiêu điểm $(3,\pm2)$ và trục lớn dài 8.
+\bt{57} Tìm phương trình elip có chung một đỉnh và một tiêu điểm với parabol $x^2+y=100$, đồng thời có tiêu điểm còn lại tại gốc tọa độ.
+\bt{58} Chứng minh với mọi số thực $m$, có đúng hai đường thẳng hệ số góc $m$ tiếp xúc với elip $x^2/a^2+y^2/b^2=1$, và phương trình của chúng là
+\[y=mx\pm\sqrt{a^2m^2+b^2}.\]
+\bt{59} Tìm phương trình cực của elip có tiêu điểm tại gốc tọa độ, tâm sai $1/3$ và đường chuẩn $r=4\sec\theta$.
+\bt{60} Vẽ elip $r=2/(4-3\cos\theta)$ và đường chuẩn. Đồng thời vẽ elip thu được bằng cách quay quanh gốc tọa độ một góc $2\pi/3$.
+\bt{61} Chứng minh các góc giữa trục cực và các tiệm cận của hyperbol $r=ed/(1-e\cos\theta)$, $e>1$, được cho bởi $\cos^{-1}(\pm1/e)$.
+\bt{62} Đường cong gọi là \textbf{đường lá Descartes} được xác định bởi các phương trình tham số
+\[x=\frac{3t}{1+t^3},\qquad y=\frac{3t^2}{1+t^3}.\]
+(a) Chứng minh nếu $(a,b)$ thuộc đường cong thì $(b,a)$ cũng thuộc đường cong; tức là đường cong đối xứng qua đường thẳng $y=x$. Đường cong cắt đường thẳng này ở đâu?
+
+(b) Tìm các điểm trên đường cong có tiếp tuyến nằm ngang hoặc thẳng đứng.
+
+(c) Chứng minh $y=-x-1$ là một tiệm cận xiên.
+
+(d) Phác họa đường cong.
+
+(e) Chứng minh phương trình Descartes của đường cong là $x^3+y^3=3xy$.
+
+(f) Chứng minh phương trình cực có thể viết dưới dạng
+\[r=\frac{3\sec\theta\tan\theta}{1+\tan^3\theta}.\]
+(g) Tìm diện tích miền giới hạn bởi vòng kín của đường cong.
+
+(h) Chứng minh diện tích vòng kín bằng diện tích miền nằm giữa tiệm cận và các nhánh vô hạn của đường cong. (Dùng hệ đại số máy tính để tính tích phân.)
+
+\end{document}

@@ -1,0 +1,357 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 10 — Phương trình tham số và tọa độ cực; §10.2}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 10. Phương trình tham số và tọa độ cực}\fancyhead[R]{\small §10.2}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Chương 10 — Phương trình tham số và tọa độ cực}\\[6pt]{\LARGE\bfseries §10.2 — Giải tích với đường cong tham số}\end{center}
+Sau khi đã biết cách biểu diễn đường cong bằng phương trình tham số, bây giờ ta áp dụng các phương pháp của giải tích cho những đường cong này. Cụ thể, ta giải các bài toán về tiếp tuyến, diện tích, độ dài cung, tốc độ và diện tích mặt.
+\section*{Tiếp tuyến}
+Giả sử $f$ và $g$ là các hàm khả vi và ta muốn tìm tiếp tuyến tại một điểm trên đường cong tham số $x=f(t)$, $y=g(t)$, trong đó $y$ cũng là một hàm khả vi của $x$. Quy tắc dây chuyền cho
+\[\frac{dy}{dt}=\frac{dy}{dx}\cdot\frac{dx}{dt}.\]
+Nếu $dx/dt\ne0$, ta có thể giải theo $dy/dx$:
+\begin{equation}\frac{dy}{dx}=\frac{dy/dt}{dx/dt},\qquad\text{nếu }\frac{dx}{dt}\ne0.\tag{1}\end{equation}
+Phương trình (1), có thể ghi nhớ bằng cách nghĩ đến việc giản ước các $dt$, cho phép tìm hệ số góc $dy/dx$ của tiếp tuyến với đường cong tham số mà không cần khử tham số $t$. Từ (1), đường cong có tiếp tuyến ngang khi $dy/dt=0$, với điều kiện $dx/dt\ne0$; nó có tiếp tuyến đứng khi $dx/dt=0$, với điều kiện $dy/dt\ne0$. Nếu cả $dx/dt$ và $dy/dt$ đều bằng 0, cần dùng phương pháp khác để xác định hệ số góc tiếp tuyến. Những thông tin này hữu ích khi phác họa đường cong tham số.
+
+\textit{Chú ý.} Nếu xem đường cong là quỹ đạo của một chất điểm chuyển động thì $dy/dt$ và $dx/dt$ là các thành phần vận tốc theo phương đứng và phương ngang. Công thức (1) nói rằng hệ số góc tiếp tuyến là tỉ số của hai thành phần vận tốc đó.
+
+Như đã biết, việc xét $d^2y/dx^2$ cũng thường hữu ích. Thay $y$ bằng $dy/dx$ trong phương trình (1), ta được
+\[\frac{d^2y}{dx^2}=\frac{d}{dx}\left(\frac{dy}{dx}\right)=\frac{\dfrac{d}{dt}\left(\dfrac{dy}{dx}\right)}{dx/dt}.\]
+\textbf{Lưu ý:}
+\[\frac{d^2y}{dx^2}\ne\frac{d^2y/dt^2}{d^2x/dt^2}.\]
+\ex{1} Đường cong $C$ được xác định bởi $x=t^2$, $y=t^3-3t$.
+
+(a) Chứng minh $C$ có hai tiếp tuyến tại $(3,0)$ và tìm phương trình của chúng.
+
+(b) Tìm các điểm trên $C$ mà tại đó tiếp tuyến nằm ngang hoặc thẳng đứng.
+
+(c) Xác định khi nào đường cong lõm lên hoặc lõm xuống.
+
+(d) Phác họa đường cong.
+\sol (a) Chú ý rằng $x=3$ khi $t=\pm\sqrt3$ và trong cả hai trường hợp $y=t(t^2-3)=0$. Do đó điểm $(3,0)$ trên $C$ ứng với hai giá trị tham số $t=\sqrt3$ và $t=-\sqrt3$. Điều này cho thấy $C$ tự cắt tại $(3,0)$. Vì
+\[\frac{dy}{dx}=\frac{dy/dt}{dx/dt}=\frac{3t^2-3}{2t},\]
+hệ số góc tiếp tuyến khi $t=\sqrt3$ là $6/(2\sqrt3)=\sqrt3$, còn khi $t=-\sqrt3$ là $-6/(2\sqrt3)=-\sqrt3$. Vậy có hai tiếp tuyến khác nhau tại $(3,0)$:
+\[y=\sqrt3(x-3),\qquad y=-\sqrt3(x-3).\]
+(b) $C$ có tiếp tuyến ngang khi $dy/dx=0$, tức $dy/dt=0$ và $dx/dt\ne0$. Vì $dy/dt=3t^2-3$, điều này xảy ra khi $t^2=1$, tức $t=\pm1$. Các điểm tương ứng là $(1,-2)$ và $(1,2)$. $C$ có tiếp tuyến đứng khi $dx/dt=2t=0$, tức $t=0$; tại đó $dy/dt\ne0$. Điểm tương ứng là $(0,0)$.
+
+(c) Để xác định tính lõm, ta tính đạo hàm cấp hai:
+\[\frac{d^2y}{dx^2}=\frac{\dfrac{d}{dt}\left(\dfrac{3t^2-3}{2t}\right)}{2t}=\frac{(6t^2+6)/(4t^2)}{2t}=\frac{3t^2+3}{4t^3}.\]
+Vậy đường cong lõm lên khi $t>0$ và lõm xuống khi $t<0$.
+
+(d) Dùng thông tin ở (b), (c), ta phác họa $C$ như Hình 1.
+\fig[.48]{f01}{Hình 1. Đường cong $x=t^2$, $y=t^3-3t$ và hai tiếp tuyến tại $(3,0)$.}
+\ex{2} (a) Tìm tiếp tuyến với cycloid $x=r(\theta-\sin\theta)$, $y=r(1-\cos\theta)$ tại điểm ứng với $\theta=\pi/3$. (Xem Ví dụ 10.1.9.)
+
+(b) Tại những điểm nào tiếp tuyến nằm ngang? Khi nào tiếp tuyến thẳng đứng?
+\sol (a) Hệ số góc tiếp tuyến là
+\[\frac{dy}{dx}=\frac{dy/d\theta}{dx/d\theta}=\frac{r\sin\theta}{r(1-\cos\theta)}=\frac{\sin\theta}{1-\cos\theta}.\]
+Khi $\theta=\pi/3$, ta có
+\[x=r\left(\frac\pi3-\sin\frac\pi3\right)=r\left(\frac\pi3-\frac{\sqrt3}{2}\right),\qquad y=r\left(1-\cos\frac\pi3\right)=\frac r2,\]
+và
+\[\frac{dy}{dx}=\frac{\sin(\pi/3)}{1-\cos(\pi/3)}=\frac{\sqrt3/2}{1-1/2}=\sqrt3.\]
+Do đó hệ số góc tiếp tuyến bằng $\sqrt3$, và phương trình của nó là
+\[y-\frac r2=\sqrt3\left(x-\frac{r\pi}{3}+\frac{r\sqrt3}{2}\right),\]
+hay
+\[\sqrt3x-y=r\left(\frac\pi{\sqrt3}-2\right).\]
+Tiếp tuyến được phác họa trong Hình 2.
+\fig[.96]{f02}{Hình 2. Tiếp tuyến của cycloid; các tiếp tuyến ngang ở đỉnh cung và tiếp tuyến đứng tại điểm nhọn.}
+(b) Tiếp tuyến ngang khi $dy/dx=0$, tức $\sin\theta=0$ và $1-\cos\theta\ne0$. Điều này xảy ra khi $\theta=(2n-1)\pi$, với $n$ nguyên. Điểm tương ứng trên cycloid là $((2n-1)\pi r,2r)$.
+
+Khi $\theta=2n\pi$, cả $dx/d\theta$ và $dy/d\theta$ đều bằng 0. Đồ thị gợi ý có tiếp tuyến đứng tại những điểm đó. Có thể kiểm tra bằng quy tắc l’Hospital:
+\[\lim_{\theta\to2n\pi^+}\frac{dy}{dx}=\lim_{\theta\to2n\pi^+}\frac{\sin\theta}{1-\cos\theta}=\lim_{\theta\to2n\pi^+}\frac{\cos\theta}{\sin\theta}=\infty.\]
+Tương tự, $dy/dx\to-\infty$ khi $\theta\to2n\pi^-$. Vì vậy thực sự có tiếp tuyến đứng khi $\theta=2n\pi$, tức $x=2n\pi r$ (xem Hình 2).
+\section*{Diện tích}
+Ta biết diện tích dưới đường cong $y=F(x)$ từ $a$ đến $b$ là $A=\int_a^bF(x)\,dx$, trong đó $F(x)\ge0$. Nếu đường cong được vạch đúng một lần bởi $x=f(t)$, $y=g(t)$, $\alpha\le t\le\beta$, thì quy tắc đổi biến cho tích phân xác định cho
+\[A=\int_a^by\,dx=\int_\alpha^\beta g(t)f'(t)\,dt\qquad\left[\text{hoặc }\int_\beta^\alpha g(t)f'(t)\,dt\right].\]
+\textit{Chú ý.} Các cận theo $t$ được xác định như thường lệ trong quy tắc đổi biến. Khi $x=a$, $t$ bằng $\alpha$ hoặc $\beta$; khi $x=b$, $t$ bằng giá trị còn lại.
+\ex{3} Tìm diện tích dưới một cung của cycloid
+\[x=r(\theta-\sin\theta),\qquad y=r(1-\cos\theta).\]
+\sol Một cung cycloid trong Hình 3 được mô tả bởi $0\le\theta\le2\pi$. Dùng quy tắc đổi biến với $y=r(1-\cos\theta)$ và $dx=r(1-\cos\theta)\,d\theta$, ta có
+\[A=\int_0^{2\pi r}y\,dx=\int_0^{2\pi}r(1-\cos\theta)r(1-\cos\theta)\,d\theta\]
+\[=r^2\int_0^{2\pi}(1-\cos\theta)^2\,d\theta=r^2\int_0^{2\pi}(1-2\cos\theta+\cos^2\theta)\,d\theta\]
+\[=r^2\int_0^{2\pi}\left[1-2\cos\theta+\tfrac12(1+\cos2\theta)\right]d\theta\]
+\[=r^2\left[\tfrac32\theta-2\sin\theta+\tfrac14\sin2\theta\right]_0^{2\pi}=r^2\left(\tfrac32\cdot2\pi\right)=3\pi r^2.\]
+\fig[.45]{f03}{Hình 3. Miền dưới một cung cycloid.}
+Kết quả Ví dụ 3 cho biết diện tích dưới một cung cycloid bằng ba lần diện tích hình tròn lăn sinh ra cycloid (xem Ví dụ 10.1.9). Galileo đã phỏng đoán kết quả này, nhưng những người đầu tiên chứng minh là nhà toán học Pháp Roberval và nhà toán học Ý Torricelli.
+\section*{Độ dài cung}
+Ta đã biết cách tìm độ dài $L$ của đường cong $C$ có dạng $y=F(x)$, $a\le x\le b$. Theo công thức 8.1.3, nếu $F'$ liên tục thì
+\begin{equation}L=\int_a^b\sqrt{1+\left(\frac{dy}{dx}\right)^2}\,dx.\tag{2}\end{equation}
+Giả sử $C$ cũng được mô tả bởi các phương trình tham số $x=f(t)$, $y=g(t)$, $\alpha\le t\le\beta$, trong đó $dx/dt=f'(t)>0$. Điều này có nghĩa $C$ được đi qua một lần từ trái sang phải khi $t$ tăng từ $\alpha$ đến $\beta$, và $f(\alpha)=a$, $f(\beta)=b$. Thay công thức (1) vào (2) và dùng quy tắc đổi biến, ta được
+\[L=\int_a^b\sqrt{1+\left(\frac{dy}{dx}\right)^2}\,dx=\int_\alpha^\beta\sqrt{1+\left(\frac{dy/dt}{dx/dt}\right)^2}\,\frac{dx}{dt}\,dt.\]
+Vì $dx/dt>0$, ta có
+\begin{equation}L=\int_\alpha^\beta\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.\tag{3}\end{equation}
+Ngay cả khi $C$ không thể biểu diễn dưới dạng $y=F(x)$, công thức (3) vẫn đúng; ta suy ra nó bằng các xấp xỉ đa giác. Chia khoảng tham số $[\alpha,\beta]$ thành $n$ khoảng con có cùng độ rộng $\Delta t$. Nếu $t_0,t_1,t_2,\ldots,t_n$ là các đầu mút của những khoảng con, thì $x_i=f(t_i)$ và $y_i=g(t_i)$ là tọa độ các điểm $P_i(x_i,y_i)$ trên $C$. Đường gấp khúc có các đỉnh $P_0,P_1,\ldots,P_n$ xấp xỉ $C$ (Hình 4).
+\fig[.45]{f04}{Hình 4. Xấp xỉ đường cong $C$ bằng đường gấp khúc.}
+Như trong §8.1, ta định nghĩa độ dài $L$ của $C$ là giới hạn độ dài các đường gấp khúc xấp xỉ khi $n\to\infty$:
+\[L=\lim_{n\to\infty}\sum_{i=1}^n|P_{i-1}P_i|.\]
+Áp dụng định lý giá trị trung bình cho $f$ trên $[t_{i-1},t_i]$, tồn tại $t_i^*\in(t_{i-1},t_i)$ sao cho
+\[f(t_i)-f(t_{i-1})=f'(t_i^*)(t_i-t_{i-1}).\]
+Đặt $\Delta x_i=x_i-x_{i-1}$ và $\Delta y_i=y_i-y_{i-1}$. Phương trình trên trở thành
+\[\Delta x_i=f'(t_i^*)\Delta t.\]
+Tương tự, áp dụng định lý giá trị trung bình cho $g$, tồn tại $t_i^{**}\in(t_{i-1},t_i)$ sao cho
+\[\Delta y_i=g'(t_i^{**})\Delta t.\]
+Do đó
+\[|P_{i-1}P_i|=\sqrt{(\Delta x_i)^2+(\Delta y_i)^2}=\sqrt{[f'(t_i^*)\Delta t]^2+[g'(t_i^{**})\Delta t]^2}\]
+\[=\sqrt{[f'(t_i^*)]^2+[g'(t_i^{**})]^2}\,\Delta t,\]
+và vì thế
+\begin{equation}L=\lim_{n\to\infty}\sum_{i=1}^n\sqrt{[f'(t_i^*)]^2+[g'(t_i^{**})]^2}\,\Delta t.\tag{4}\end{equation}
+Tổng trong (4) giống một tổng Riemann của hàm $\sqrt{[f'(t)]^2+[g'(t)]^2}$, nhưng không hoàn toàn là tổng Riemann vì nói chung $t_i^*\ne t_i^{**}$. Tuy nhiên, nếu $f'$ và $g'$ liên tục, có thể chứng minh giới hạn trong (4) vẫn bằng giới hạn khi $t_i^*$ và $t_i^{**}$ bằng nhau, tức
+\[L=\int_\alpha^\beta\sqrt{[f'(t)]^2+[g'(t)]^2}\,dt.\]
+Dùng ký hiệu Leibniz, ta có kết quả sau, cùng dạng với công thức (3).
+\group{Định lý 5.} Nếu đường cong $C$ được mô tả bởi các phương trình tham số $x=f(t)$, $y=g(t)$, $\alpha\le t\le\beta$, trong đó $f'$ và $g'$ liên tục trên $[\alpha,\beta]$, và $C$ được đi qua đúng một lần khi $t$ tăng từ $\alpha$ đến $\beta$, thì độ dài của $C$ là
+\[L=\int_\alpha^\beta\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.\]
+Chú ý công thức trong Định lý 5 phù hợp với công thức tổng quát $L=\int ds$ của §8.1, trong đó
+\begin{equation}ds=\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.\tag{6}\end{equation}
+\ex{4} Nếu dùng biểu diễn đường tròn đơn vị trong Ví dụ 10.1.2,
+\[x=\cos t,\qquad y=\sin t,\qquad0\le t\le2\pi,\]
+thì $dx/dt=-\sin t$, $dy/dt=\cos t$. Định lý 5 cho
+\[L=\int_0^{2\pi}\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt=\int_0^{2\pi}\sqrt{\sin^2t+\cos^2t}\,dt=\int_0^{2\pi}dt=2\pi,\]
+đúng như dự kiến. Ngược lại, nếu dùng biểu diễn ở Ví dụ 10.1.3,
+\[x=\sin2t,\qquad y=\cos2t,\qquad0\le t\le2\pi,\]
+thì $dx/dt=2\cos2t$, $dy/dt=-2\sin2t$, và tích phân trong Định lý 5 cho
+\[\int_0^{2\pi}\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt=\int_0^{2\pi}\sqrt{4\cos^2(2t)+4\sin^2(2t)}\,dt\]
+\[=\int_0^{2\pi}2\,dt=4\pi.\]
+\textbf{Chú ý:} Tích phân cho giá trị bằng hai lần độ dài đường tròn vì khi $t$ tăng từ 0 đến $2\pi$, điểm $(\sin2t,\cos2t)$ đi qua đường tròn hai lần. Nói chung, khi tìm độ dài một đường cong $C$ từ biểu diễn tham số, phải bảo đảm $C$ chỉ được đi qua một lần khi $t$ tăng từ $\alpha$ đến $\beta$.
+\ex{5} Tìm độ dài một cung cycloid $x=r(\theta-\sin\theta)$, $y=r(1-\cos\theta)$.
+\sol Theo Ví dụ 3, một cung được mô tả bởi khoảng tham số $0\le\theta\le2\pi$. Vì
+\[\frac{dx}{d\theta}=r(1-\cos\theta),\qquad\frac{dy}{d\theta}=r\sin\theta,\]
+ta có
+\[L=\int_0^{2\pi}\sqrt{\left(\frac{dx}{d\theta}\right)^2+\left(\frac{dy}{d\theta}\right)^2}\,d\theta=\int_0^{2\pi}\sqrt{r^2(1-\cos\theta)^2+r^2\sin^2\theta}\,d\theta\]
+\[=\int_0^{2\pi}\sqrt{r^2(1-2\cos\theta+\cos^2\theta+\sin^2\theta)}\,d\theta=r\int_0^{2\pi}\sqrt{2(1-\cos\theta)}\,d\theta.\]
+Để tính tích phân này, dùng đồng nhất thức $\sin^2x=\tfrac12(1-\cos2x)$ với $\theta=2x$, được $1-\cos\theta=2\sin^2(\theta/2)$. Vì $0\le\theta\le2\pi$ nên $0\le\theta/2\le\pi$, do đó $\sin(\theta/2)\ge0$. Vậy
+\[\sqrt{2(1-\cos\theta)}=\sqrt{4\sin^2(\theta/2)}=2|\sin(\theta/2)|=2\sin(\theta/2),\]
+và
+\[L=2r\int_0^{2\pi}\sin(\theta/2)\,d\theta=2r[-2\cos(\theta/2)]_0^{2\pi}=2r[2+2]=8r.\]
+\fig[.47]{f05}{Hình 5. Độ dài một cung cycloid bằng $8r$.}
+Kết quả Ví dụ 5 cho biết độ dài một cung cycloid bằng tám lần bán kính của đường tròn sinh (Hình 5). Sir Christopher Wren chứng minh điều này lần đầu vào năm 1658; về sau ông trở thành kiến trúc sư của Nhà thờ St. Paul tại Luân Đôn.
+\subsection*{Hàm độ dài cung và tốc độ}
+Nhắc lại rằng hàm độ dài cung (công thức 8.1.5) cho độ dài đường cong từ một điểm đầu đến một điểm bất kỳ trên đường cong. Với đường cong tham số $C$ cho bởi $x=f(t)$, $y=g(t)$, trong đó $f',g'$ liên tục, gọi $s(t)$ là độ dài cung dọc $C$ từ điểm đầu $(f(\alpha),g(\alpha))$ đến $(f(t),g(t))$. Theo Định lý 5, hàm độ dài cung của đường cong tham số là
+\begin{equation}s(t)=\int_\alpha^t\sqrt{\left(\frac{dx}{du}\right)^2+\left(\frac{dy}{du}\right)^2}\,du.\tag{7}\end{equation}
+Ta đã thay biến lấy tích phân bằng $u$ để $t$ không mang hai ý nghĩa. Nếu các phương trình tham số mô tả vị trí của một chất điểm chuyển động, với $t$ biểu thị thời gian, thì tốc độ $v(t)$ tại thời điểm $t$ là tốc độ biến thiên của quãng đường đã đi, tức độ dài cung, theo thời gian: $s'(t)$. Theo (7) và phần 1 của định lý cơ bản của giải tích,
+\begin{equation}v(t)=s'(t)=\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}.\tag{8}\end{equation}
+\ex{6} Vị trí một chất điểm tại thời điểm $t$ được cho bởi $x=2t+3$, $y=4t^2$, $t\ge0$. Tìm tốc độ khi chất điểm ở $(5,4)$.
+\sol Theo (8), tốc độ tại thời điểm bất kỳ $t$ là
+\[v(t)=\sqrt{2^2+(8t)^2}=2\sqrt{1+16t^2}.\]
+Chất điểm ở $(5,4)$ khi $t=1$, nên tốc độ tại đó là $v(1)=2\sqrt{17}\approx8.25$. Nếu khoảng cách tính bằng mét và thời gian tính bằng giây, tốc độ xấp xỉ $8.25\,\mathrm{m/s}$.
+\section*{Diện tích mặt}
+Tương tự như đối với độ dài cung, ta có thể điều chỉnh công thức 8.2.5 để có công thức diện tích mặt. Giả sử đường cong $C$ được cho bởi $x=f(t)$, $y=g(t)$, $\alpha\le t\le\beta$, trong đó $f',g'$ liên tục, $g(t)\ge0$, và $C$ được đi qua đúng một lần khi $t$ tăng từ $\alpha$ đến $\beta$. Nếu quay $C$ quanh trục $x$, diện tích mặt thu được là
+\begin{equation}S=\int_\alpha^\beta2\pi y\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.\tag{9}\end{equation}
+Các công thức ký hiệu tổng quát $S=\int2\pi y\,ds$ và $S=\int2\pi x\,ds$ (công thức 8.2.7 và 8.2.8) vẫn đúng, trong đó $ds$ được cho bởi (6).
+\ex{7} Chứng minh diện tích mặt cầu bán kính $r$ là $4\pi r^2$.
+\sol Mặt cầu được tạo bằng cách quay nửa đường tròn
+\[x=r\cos t,\qquad y=r\sin t,\qquad0\le t\le\pi\]
+quanh trục $x$. Theo (9),
+\[S=\int_0^\pi2\pi r\sin t\sqrt{(-r\sin t)^2+(r\cos t)^2}\,dt\]
+\[=2\pi\int_0^\pi r\sin t\sqrt{r^2(\sin^2t+\cos^2t)}\,dt=2\pi\int_0^\pi r\sin t\cdot r\,dt\]
+\[=2\pi r^2\int_0^\pi\sin t\,dt=2\pi r^2[-\cos t]_0^\pi=4\pi r^2.\]
+\section*{§10.2 — Bài tập}
+\textit{Ký hiệu công cụ trong bản gốc: công cụ vẽ đồ thị ở Bài 13–14, 25–30, 51–53, 74; máy tính hoặc máy tính có khả năng tính toán ở Bài 43–46, 63–64, 67–70. Dự án khám phá cũng có ký hiệu công cụ vẽ đồ thị.}
+\group{1–4.} Tìm $dx/dt$, $dy/dt$ và $dy/dx$.
+\bt{1} $x=2t^3+3t$, $y=4t-5t^2$.
+\bt{2} $x=t-\ln t$, $y=t^2-t^{-2}$.
+\bt{3} $x=te^t$, $y=t+\sin t$.
+\bt{4} $x=t+\sin(t^2+2)$, $y=\tan(t^2+2)$.
+\group{5–6.} Tìm hệ số góc của tiếp tuyến với đường cong tham số tại điểm được chỉ ra.
+\Needspace{.38\textheight}
+\bt{5} $x=t^2+2t$, $y=2^t-2t$; điểm $(15,2)$.
+\fig[.43]{ex05}{Hình cho Bài 5.}
+\Needspace{.38\textheight}
+\bt{6} $x=t+\cos\pi t$, $y=-t+\sin\pi t$; điểm $(3,-2)$.
+\fig[.42]{ex06}{Hình cho Bài 6.}
+\group{7–10.} Tìm phương trình tiếp tuyến tại điểm ứng với giá trị tham số đã cho.
+\bt{7} $x=t^3+1$, $y=t^4+t$; $t=-1$.
+\bt{8} $x=\sqrt t$, $y=t^2-2t$; $t=4$.
+\bt{9} $x=\sin2t+\cos t$, $y=\cos2t-\sin t$; $t=\pi$.
+\bt{10} $x=e^t\sin\pi t$, $y=e^{2t}$; $t=0$.
+\group{11–12.} Tìm phương trình tiếp tuyến tại điểm đã cho bằng hai cách: (a) không khử tham số; (b) khử tham số trước.
+\bt{11} $x=\sin t$, $y=\cos^2t$; $(\tfrac12,\tfrac34)$.
+\bt{12} $x=\sqrt{t+4}$, $y=1/(t+4)$; $(2,\tfrac14)$.
+\group{13–14.} Tìm phương trình tiếp tuyến tại điểm đã cho. Sau đó vẽ đường cong và tiếp tuyến.
+\bt{13} $x=t^2-t$, $y=t^2+t+1$; $(0,3)$.
+\bt{14} $x=\sin\pi t$, $y=t^2+t$; $(0,2)$.
+\group{15–20.} Tìm $dy/dx$ và $d^2y/dx^2$. Với những giá trị nào của $t$ thì đường cong lõm lên?
+\bt{15} $x=t^2+1$, $y=t^2+t$.
+\bt{16} $x=t^3+1$, $y=t^2-t$.
+\bt{17} $x=e^t$, $y=te^{-t}$.
+\bt{18} $x=t^2+1$, $y=e^t-1$.
+\bt{19} $x=t-\ln t$, $y=t+\ln t$.
+\bt{20} $x=\cos t$, $y=\sin2t$, $0<t<\pi$.
+\group{21–24.} Tìm các điểm trên đường cong mà tại đó tiếp tuyến nằm ngang hoặc thẳng đứng. Có thể dùng đồ thị từ máy tính đồ thị hoặc máy tính để kiểm tra.
+\bt{21} $x=t^3-3t$, $y=t^2-3$.
+\bt{22} $x=t^3-3t$, $y=t^3-3t^2$.
+\bt{23} $x=\cos\theta$, $y=\cos3\theta$.
+\bt{24} $x=e^{\sin\theta}$, $y=e^{\cos\theta}$.
+\bt{25} Dùng đồ thị để ước lượng tọa độ điểm ngoài cùng bên phải trên đường cong $x=t-t^6$, $y=e^t$. Sau đó dùng giải tích để tìm tọa độ chính xác.
+\bt{26} Dùng đồ thị để ước lượng tọa độ điểm thấp nhất và điểm ngoài cùng bên trái trên đường cong $x=t^4-2t$, $y=t+t^4$. Sau đó tìm tọa độ chính xác.
+\group{27–28.} Vẽ đường cong trong một cửa sổ hiển thị được tất cả các đặc điểm quan trọng của nó.
+\bt{27} $x=t^4-2t^3-2t^2$, $y=t^3-t$.
+\bt{28} $x=t^4+4t^3-8t^2$, $y=2t^2-t$.
+\bt{29} Chứng minh đường cong $x=\cos t$, $y=\sin t\cos t$ có hai tiếp tuyến tại $(0,0)$ và tìm phương trình của chúng. Vẽ đường cong.
+\bt{30} Vẽ đường cong $x=-2\cos t$, $y=\sin t+\sin2t$ để xác định nơi nó tự cắt. Sau đó tìm phương trình của cả hai tiếp tuyến tại điểm đó.
+\bt{31} (a) Tìm hệ số góc tiếp tuyến của trochoid $x=r\theta-d\sin\theta$, $y=r-d\cos\theta$ theo $\theta$. (Xem Bài 10.1.49.)
+
+(b) Chứng minh nếu $d<r$ thì trochoid không có tiếp tuyến đứng.
+\bt{32} (a) Tìm hệ số góc tiếp tuyến của astroid $x=a\cos^3\theta$, $y=a\sin^3\theta$ theo $\theta$. (Astroid được khảo sát trong Dự án khám phá sau §10.1.)
+
+(b) Tại những điểm nào tiếp tuyến nằm ngang hoặc thẳng đứng?
+
+(c) Tại những điểm nào tiếp tuyến có hệ số góc 1 hoặc $-1$?
+\bt{33} Tại điểm hoặc những điểm nào trên đường cong $x=3t^2+1$, $y=t^3-1$ thì tiếp tuyến có hệ số góc $1/2$?
+\bt{34} Tìm phương trình các tiếp tuyến của đường cong $x=3t^2+1$, $y=2t^3+1$ đi qua điểm $(4,3)$.
+\group{35–36.} Tìm diện tích miền giới hạn bởi đường cong tham số đã cho và trục $x$.
+\Needspace{.38\textheight}
+\bt{35} $x=t^3+1$, $y=2t-t^2$.
+\fig[.43]{ex35}{Hình cho Bài 35.}
+\Needspace{.38\textheight}
+\bt{36} $x=\sin t$, $y=\sin t\cos t$, $0\le t\le\pi/2$.
+\fig[.43]{ex36}{Hình cho Bài 36.}
+\group{37–38.} Tìm diện tích miền giới hạn bởi đường cong tham số đã cho và trục $y$.
+\Needspace{.38\textheight}
+\bt{37} $x=\sin^2t$, $y=\cos t$.
+\fig[.36]{ex37}{Hình cho Bài 37.}
+\Needspace{.38\textheight}
+\bt{38} $x=t^2-2t$, $y=\sqrt t$.
+\fig[.40]{ex38}{Hình cho Bài 38.}
+\bt{39} Dùng phương trình tham số của elip $x=a\cos\theta$, $y=b\sin\theta$, $0\le\theta\le2\pi$, để tìm diện tích miền bên trong nó.
+\Needspace{.38\textheight}
+\bt{40} Tìm diện tích miền giới hạn bởi vòng kín của đường cong $x=1-t^2$, $y=t-t^3$.
+\fig[.45]{ex40}{Hình cho Bài 40.}
+\bt{41} Tìm diện tích dưới một cung trochoid ở Bài 10.1.49 trong trường hợp $d<r$.
+\bt{42} Gọi $\mathcal R$ là miền giới hạn bởi vòng kín của đường cong trong Ví dụ 1.
+
+(a) Tìm diện tích của $\mathcal R$.
+
+(b) Nếu quay $\mathcal R$ quanh trục $x$, tìm thể tích khối thu được.
+
+(c) Tìm trọng tâm của $\mathcal R$.
+\group{43–46.} Lập tích phân biểu diễn độ dài phần đường cong tham số được cho trong hình. Sau đó dùng máy tính bỏ túi hoặc máy tính để tìm độ dài chính xác đến bốn chữ số thập phân.
+\Needspace{.38\textheight}
+\bt{43} $x=3t^2-t^3$, $y=t^2-2t$.
+\fig[.47]{ex43}{Hình cho Bài 43.}
+\Needspace{.38\textheight}
+\bt{44} $x=t+e^{-t}$, $y=t^2+t$.
+\fig[.43]{ex44}{Hình cho Bài 44.}
+\Needspace{.38\textheight}
+\bt{45} $x=t-2\sin t$, $y=1-2\cos t$, $0\le t\le4\pi$.
+\fig[.61]{ex45}{Hình cho Bài 45.}
+\Needspace{.38\textheight}
+\bt{46} $x=t\cos t$, $y=t-5\sin t$.
+\fig[.47]{ex46}{Hình cho Bài 46.}
+\group{47–50.} Tìm độ dài chính xác của đường cong.
+\bt{47} $x=\tfrac23t^3$, $y=t^2-2$, $0\le t\le3$.
+\bt{48} $x=e^t-t$, $y=4e^{t/2}$, $0\le t\le2$.
+\bt{49} $x=t\sin t$, $y=t\cos t$, $0\le t\le1$.
+\bt{50} $x=3\cos t-\cos3t$, $y=3\sin t-\sin3t$, $0\le t\le\pi$.
+\group{51–52.} Vẽ đường cong và tìm độ dài chính xác của nó.
+\bt{51} $x=e^t\cos t$, $y=e^t\sin t$, $0\le t\le\pi$.
+\bt{52} $x=\cos t+\ln(\tan\tfrac12t)$, $y=\sin t$, $\pi/4\le t\le3\pi/4$.
+\bt{53} Vẽ đường cong $x=\sin t+\sin1.5t$, $y=\cos t$, và tìm độ dài chính xác đến bốn chữ số thập phân.
+\bt{54} Tìm độ dài vòng kín của đường cong $x=3t-t^3$, $y=3t^2$.
+\group{55–56.} Tìm quãng đường đi được của chất điểm có vị trí $(x,y)$ khi $t$ thay đổi trong khoảng thời gian đã cho. So sánh với độ dài đường cong.
+\bt{55} $x=\sin^2t$, $y=\cos^2t$, $0\le t\le3\pi$.
+\bt{56} $x=\cos^2t$, $y=\cos t$, $0\le t\le4\pi$.
+\group{57–60.} Các phương trình tham số cho vị trí, tính bằng mét, của chất điểm chuyển động tại thời điểm $t$, tính bằng giây. Tìm tốc độ chất điểm tại thời điểm hoặc điểm đã chỉ ra.
+\bt{57} $x=2t-3$, $y=2t^2-3t+6$; $t=5$.
+\bt{58} $x=2+5\cos(\pi t/3)$, $y=-2+7\sin(\pi t/3)$; $t=3$.
+\bt{59} $x=e^t$, $y=te^t$; $(e,e)$.
+\bt{60} $x=t^2+1$, $y=t^4+2t^2+1$; $(2,4)$.
+\bt{61} Một vật được phóng từ $(0,0)$ với vận tốc ban đầu $v_0\,\mathrm{m/s}$ theo góc $\alpha$ phía trên phương ngang. (Xem Bài 10.1.58.) Giả sử lực cản không khí không đáng kể; vị trí của vật, tính bằng mét, sau $t$ giây được cho bởi
+\[x=(v_0\cos\alpha)t,\qquad y=(v_0\sin\alpha)t-\tfrac12gt^2,\]
+trong đó $g=9.8\,\mathrm{m/s^2}$ là gia tốc trọng trường.
+
+(a) Tìm tốc độ của vật khi chạm đất.
+
+(b) Tìm tốc độ của vật tại điểm cao nhất.
+\bt{62} Chứng minh tổng độ dài của elip $x=a\sin\theta$, $y=b\cos\theta$, $a>b>0$, là
+\[L=4a\int_0^{\pi/2}\sqrt{1-e^2\sin^2\theta}\,d\theta,\]
+trong đó $e$ là tâm sai của elip: $e=c/a$, với $c=\sqrt{a^2-b^2}$.
+\bt{63} (a) Vẽ đường epitrochoid có các phương trình
+\[x=11\cos t-4\cos(11t/2),\qquad y=11\sin t-4\sin(11t/2).\]
+Khoảng tham số nào cho toàn bộ đường cong?
+
+(b) Dùng máy tính bỏ túi hoặc máy tính để tìm độ dài gần đúng của đường cong này.
+\bt{64} Đường cong gọi là \textbf{đường xoắn Cornu} được xác định bởi
+\[x=C(t)=\int_0^t\cos(\pi u^2/2)\,du,\qquad y=S(t)=\int_0^t\sin(\pi u^2/2)\,du,\]
+trong đó $C,S$ là các hàm Fresnel được giới thiệu trong Chương 5.
+
+(a) Vẽ đường cong. Điều gì xảy ra khi $t\to\infty$ và khi $t\to-\infty$?
+
+(b) Tìm độ dài đường xoắn Cornu từ gốc tọa độ đến điểm có giá trị tham số $t$.
+\group{65–66.} Đường cong trong hình là astroid $x=a\cos^3\theta$, $y=a\sin^3\theta$. (Astroid được khảo sát trong Dự án khám phá sau §10.1.)
+\fig[.48]{ex65_66}{Astroid trong Bài 65–66.}
+\bt{65} Tìm diện tích miền giới hạn bởi astroid.
+\bt{66} Tìm chu vi của astroid.
+\group{67–70.} Lập tích phân biểu diễn diện tích mặt thu được khi quay đường cong đã cho quanh trục $x$. Sau đó dùng máy tính bỏ túi hoặc máy tính để tìm diện tích mặt chính xác đến bốn chữ số thập phân.
+\bt{67} $x=t\sin t$, $y=t\cos t$, $0\le t\le\pi/2$.
+\bt{68} $x=\sin t$, $y=\sin2t$, $0\le t\le\pi/2$.
+\bt{69} $x=t+e^t$, $y=e^{-t}$, $0\le t\le1$.
+\bt{70} $x=t^2-t^3$, $y=t+t^4$, $0\le t\le1$.
+\group{71–73.} Tìm diện tích chính xác của mặt thu được khi quay đường cong đã cho quanh trục $x$.
+\bt{71} $x=t^3$, $y=t^2$, $0\le t\le1$.
+\bt{72} $x=2t^2+1/t$, $y=8\sqrt t$, $1\le t\le3$.
+\bt{73} $x=a\cos^3\theta$, $y=a\sin^3\theta$, $0\le\theta\le\pi/2$.
+\bt{74} Vẽ đường cong
+\[x=2\cos\theta-\cos2\theta,\qquad y=2\sin\theta-\sin2\theta.\]
+Nếu quay đường cong quanh trục $x$, tìm diện tích chính xác của mặt thu được. (Dùng đồ thị để xác định khoảng tham số thích hợp.)
+\group{75–76.} Tìm diện tích mặt sinh ra khi quay đường cong đã cho quanh trục $y$.
+\bt{75} $x=3t^2$, $y=2t^3$, $0\le t\le5$.
+\bt{76} $x=e^t-t$, $y=4e^{t/2}$, $0\le t\le1$.
+\bt{77} Nếu $f'$ liên tục và $f'(t)\ne0$ với $a\le t\le b$, chứng minh đường cong tham số $x=f(t)$, $y=g(t)$, $a\le t\le b$, có thể viết dưới dạng $y=F(x)$. [Gợi ý: Chứng minh tồn tại $f^{-1}$.]
+\bt{78} Dùng công thức (1) để suy ra công thức (9) từ công thức 8.2.5 trong trường hợp đường cong có thể biểu diễn dưới dạng $y=F(x)$, $a\le x\le b$.
+\group{79–83. Độ cong.} Độ cong tại điểm $P$ của một đường cong được định nghĩa là
+\[\kappa=\left|\frac{d\phi}{ds}\right|,\]
+trong đó $\phi$ là góc nghiêng của tiếp tuyến tại $P$, như hình. Vậy độ cong là giá trị tuyệt đối của tốc độ biến thiên của $\phi$ theo độ dài cung. Có thể xem nó là thước đo tốc độ thay đổi hướng của đường cong tại $P$; khái niệm này sẽ được nghiên cứu chi tiết hơn trong Chương 13.
+\fig[.53]{curvature}{Góc nghiêng $\phi$ của tiếp tuyến tại $P$.}
+\bt{79} Với đường cong tham số $x=x(t)$, $y=y(t)$, hãy suy ra công thức
+\[\kappa=\frac{|\dot x\ddot y-\ddot x\dot y|}{[\dot x^2+\dot y^2]^{3/2}},\]
+trong đó dấu chấm chỉ đạo hàm theo $t$, chẳng hạn $\dot x=dx/dt$. [Gợi ý: Dùng $\phi=\tan^{-1}(dy/dx)$ và công thức (2) để tìm $d\phi/dt$. Sau đó dùng quy tắc dây chuyền để tìm $d\phi/ds$.]
+\bt{80} Xem đường cong $y=f(x)$ là đường cong tham số $x=x$, $y=f(x)$ với tham số $x$, hãy chứng minh công thức ở Bài 79 trở thành
+\[\kappa=\frac{|d^2y/dx^2|}{[1+(dy/dx)^2]^{3/2}}.\]
+\bt{81} Dùng công thức ở Bài 79 để tìm độ cong của cycloid $x=\theta-\sin\theta$, $y=1-\cos\theta$ tại đỉnh của một cung.
+\bt{82} (a) Dùng công thức ở Bài 80 để tìm độ cong của parabol $y=x^2$ tại $(1,1)$.
+
+(b) Parabol này có độ cong lớn nhất tại điểm nào?
+\bt{83} (a) Chứng minh tại mỗi điểm của một đường thẳng, độ cong bằng $\kappa=0$.
+
+(b) Chứng minh tại mỗi điểm của đường tròn bán kính $r$, độ cong bằng $\kappa=1/r$.
+\Needspace{.38\textheight}
+\bt{84} Một con bò được buộc vào một tháp chứa hình trụ có bán kính $r$, bằng một sợi dây vừa đủ dài để tới phía đối diện của tháp. Tìm diện tích vùng cỏ mà con bò có thể ăn.
+\fig[.47]{ex84}{Hình cho Bài 84.}
+\Needspace{.38\textheight}
+\bt{85} Một sợi dây được quấn quanh đường tròn rồi tháo ra trong khi luôn giữ căng. Đường cong do điểm $P$ ở đầu dây vạch ra được gọi là \textbf{đường thân khai của đường tròn}. Nếu đường tròn có bán kính $r$, tâm $O$, vị trí ban đầu của $P$ là $(r,0)$, và tham số $\theta$ được chọn như trong hình, hãy chứng minh các phương trình tham số của đường thân khai là
+\[x=r(\cos\theta+\theta\sin\theta),\qquad y=r(\sin\theta-\theta\cos\theta).\]
+\fig[.48]{ex85}{Hình cho Bài 85.}
+\clearpage
+\section*{Dự án khám phá — Đường cong Bézier}
+\textbf{Đường cong Bézier} được dùng trong thiết kế có sự hỗ trợ của máy tính (CAD) và được đặt theo tên nhà toán học Pháp Pierre Bézier (1910–1999), người làm việc trong công nghiệp ô tô. Một đường cong Bézier bậc ba được xác định bởi bốn \textbf{điểm điều khiển} $P_0(x_0,y_0)$, $P_1(x_1,y_1)$, $P_2(x_2,y_2)$, $P_3(x_3,y_3)$, và có các phương trình tham số
+\[x=x_0(1-t)^3+3x_1t(1-t)^2+3x_2t^2(1-t)+x_3t^3,\]
+\[y=y_0(1-t)^3+3y_1t(1-t)^2+3y_2t^2(1-t)+y_3t^3,\]
+với $0\le t\le1$. Chú ý khi $t=0$, ta có $(x,y)=(x_0,y_0)$; khi $t=1$, ta có $(x,y)=(x_3,y_3)$. Vậy đường cong bắt đầu tại $P_0$ và kết thúc tại $P_3$.
+\bt{1} Vẽ đường cong Bézier có các điểm điều khiển $P_0(4,1)$, $P_1(28,48)$, $P_2(50,42)$, $P_3(40,5)$. Sau đó, trên cùng màn hình, vẽ các đoạn thẳng $P_0P_1$, $P_1P_2$, $P_2P_3$. (Bài 10.1.37 hướng dẫn cách làm.) Chú ý hai điểm điều khiển ở giữa $P_1,P_2$ không nằm trên đường cong; đường cong bắt đầu tại $P_0$, hướng tới $P_1,P_2$ nhưng không đi qua chúng, rồi kết thúc tại $P_3$.
+\bt{2} Từ đồ thị ở Bài 1, có vẻ tiếp tuyến tại $P_0$ đi qua $P_1$ và tiếp tuyến tại $P_3$ đi qua $P_2$. Hãy chứng minh.
+\bt{3} Thử tạo một đường cong Bézier có vòng kín bằng cách thay đổi điểm điều khiển thứ hai trong Bài 1.
+\bt{4} Một số máy in laser dùng đường cong Bézier để biểu diễn chữ cái và các ký hiệu khác. Thử thay đổi các điểm điều khiển cho đến khi tìm được một đường cong Bézier biểu diễn hợp lý chữ C.
+\Needspace{.38\textheight}
+\bt{5} Có thể biểu diễn những hình dạng phức tạp hơn bằng cách ghép hai hoặc nhiều đường cong Bézier. Giả sử đường cong thứ nhất có các điểm điều khiển $P_0,P_1,P_2,P_3$, còn đường cong thứ hai có các điểm điều khiển $P_3,P_4,P_5,P_6$. Để hai phần nối với nhau một cách trơn, các tiếp tuyến tại $P_3$ phải trùng nhau; do đó $P_2,P_3,P_4$ phải cùng nằm trên tiếp tuyến chung này. Dùng nguyên tắc đó, tìm các điểm điều khiển cho một cặp đường cong Bézier biểu diễn chữ S.
+
+\end{document}
