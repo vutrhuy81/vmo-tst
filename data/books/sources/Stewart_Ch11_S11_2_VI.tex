@@ -1,0 +1,475 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; §11.2}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small §11.2}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §11.2 — Chuỗi số}\end{center}
+Nhắc lại ở §11.1: trong một nghịch lý, Zeno nhận xét rằng muốn đi từ chỗ đứng trong phòng đến bức tường, trước hết một người phải đi nửa khoảng cách đến tường, rồi nửa khoảng cách còn lại ($1/4$ khoảng cách ban đầu), sau đó lại đi nửa khoảng cách còn lại ($1/8$), v.v. (xem Hình 1). Vì quá trình này luôn có thể tiếp tục, Zeno lập luận rằng người đó không bao giờ có thể đến tường.
+\fig[.85]{f01}{Hình 1. Sau bước thứ $n$, người đó đã đi tổng quãng đường $\frac12+\frac14+\frac18+\cdots+\frac1{2^n}$.}
+Dĩ nhiên, ta biết người đó thực sự có thể đến tường. Điều này gợi ý rằng tổng quãng đường có thể biểu diễn bằng tổng của vô hạn quãng đường nhỏ hơn:
+\[1=\frac12+\frac14+\frac18+\frac1{16}+\cdots+\frac1{2^n}+\cdots.\]
+Zeno cho rằng việc cộng vô hạn số với nhau là vô nghĩa. Nhưng có những tình huống khác mà ta ngầm sử dụng tổng vô hạn. Chẳng hạn, trong cách viết thập phân, giá trị của $\pi$ là
+\[\pi=3.14159\,26535\,89793\,23846\,26433\,83279\,50288\ldots.\]
+Quy ước của cách viết thập phân là có thể biểu diễn số này dưới dạng tổng vô hạn
+\[\pi=3+\frac1{10}+\frac4{10^2}+\frac1{10^3}+\frac5{10^4}+\frac9{10^5}+\frac2{10^6}+\frac6{10^7}+\frac5{10^8}+\cdots.\]
+Ta không thể thực hiện theo nghĩa đen phép cộng vô hạn số hạng; tuy nhiên, càng cộng nhiều số hạng thì kết quả càng gần giá trị thực của $\pi$.
+
+\textit{Ghi chú bên lề.} Nhờ máy tính, các nhà nghiên cứu đã tìm được các giá trị gần đúng của $\pi$ chính xác đến hàng chục nghìn tỷ chữ số thập phân.
+\section*{Chuỗi vô hạn}
+Nếu cộng các số hạng của một dãy vô hạn $\{a_n\}_{n=1}^{\infty}$, ta được biểu thức dạng
+\[a_1+a_2+a_3+\cdots+a_n+\cdots,\tag{1}\]
+được gọi là một \textbf{chuỗi vô hạn} (hay đơn giản là \textbf{chuỗi}), ký hiệu
+\[\sum_{n=1}^{\infty}a_n\qquad\text{hoặc}\qquad\sum a_n.\]
+Nói chung, việc nói đến tổng của vô hạn số có ý nghĩa không? Chẳng hạn, không thể tìm được tổng hữu hạn cho chuỗi
+\[1+2+3+4+5+\cdots+n+\cdots\]
+vì khi cộng dần các số hạng, các tổng tích lũy ngày càng lớn.
+
+Tuy nhiên, hãy xét chuỗi các khoảng cách trong nghịch lý Zeno:
+\[\frac12+\frac14+\frac18+\frac1{16}+\frac1{32}+\frac1{64}+\cdots+\frac1{2^n}+\cdots.\]
+Nếu cộng các số hạng và ghi lại tổng sau mỗi bước, ta được $1/2$, $3/4$ (tổng hai số hạng đầu), $7/8$ (tổng ba số hạng đầu), $15/16$, $31/32$, $63/64$, v.v. Bảng dưới cho thấy khi cộng ngày càng nhiều số hạng, các \textbf{tổng riêng} này ngày càng gần 1. Thật vậy, có thể kiểm tra tổng riêng thứ $n$ là
+\[\frac{2^n-1}{2^n}=1-\frac1{2^n}.\]
+\begin{center}\begin{tabular}{rr}\toprule
+$n$ & Tổng $n$ số hạng đầu\\\midrule
+1 & 0.50000000\\2 & 0.75000000\\3 & 0.87500000\\4 & 0.93750000\\5 & 0.96875000\\6 & 0.98437500\\7 & 0.99218750\\10 & 0.99902344\\15 & 0.99996948\\20 & 0.99999905\\25 & 0.99999997\\\bottomrule\end{tabular}\end{center}
+Như vậy, bằng cách cộng đủ nhiều số hạng (lấy $n$ đủ lớn), ta có thể làm cho các tổng riêng gần 1 tùy ý. Vì thế, có cơ sở để nói tổng của chuỗi vô hạn là 1 và viết
+\[\sum_{n=1}^{\infty}\frac1{2^n}=\frac12+\frac14+\frac18+\frac1{16}+\cdots+\frac1{2^n}+\cdots=1.\]
+Ta dùng ý tưởng tương tự để xác định một chuỗi tổng quát $\sum a_n$ có tổng hay không. Xét các \textbf{tổng riêng}
+\[\begin{aligned}
+s_1&=a_1,\\s_2&=a_1+a_2,\\s_3&=a_1+a_2+a_3,\\s_4&=a_1+a_2+a_3+a_4,
+\end{aligned}\]
+và nói chung,
+\[s_n=a_1+a_2+a_3+\cdots+a_n=\sum_{i=1}^{n}a_i.\]
+Các tổng riêng tạo thành một dãy mới $\{s_n\}$; dãy này có thể có hoặc không có giới hạn. Nếu $\lim_{n\to\infty}s_n$ tồn tại như một số hữu hạn, ta gọi nó là tổng của chuỗi vô hạn $\sum a_n$.
+
+\textbf{2. Định nghĩa.} Với chuỗi $\sum_{n=1}^{\infty}a_n=a_1+a_2+a_3+\cdots$, gọi $s_n$ là tổng riêng thứ $n$:
+\[s_n=\sum_{i=1}^{n}a_i=a_1+a_2+\cdots+a_n.\]
+Nếu dãy $\{s_n\}$ hội tụ và $\lim_{n\to\infty}s_n=s$ tồn tại như một số thực, thì chuỗi $\sum a_n$ được gọi là \textbf{hội tụ}, và ta viết
+\[a_1+a_2+\cdots+a_n+\cdots=s\qquad\text{hoặc}\qquad\sum_{n=1}^{\infty}a_n=s.\]
+Số $s$ được gọi là \textbf{tổng} của chuỗi. Nếu dãy $\{s_n\}$ phân kỳ thì chuỗi được gọi là \textbf{phân kỳ}.
+
+Vậy tổng của một chuỗi là giới hạn của dãy các tổng riêng. Khi viết $\sum_{n=1}^{\infty}a_n=s$, ta muốn nói rằng bằng cách cộng đủ nhiều số hạng, ta có thể tiến gần số $s$ tùy ý. Lưu ý
+\[\sum_{n=1}^{\infty}a_n=\lim_{n\to\infty}\sum_{i=1}^{n}a_i.\]
+\textit{So sánh với tích phân suy rộng}
+\[\int_1^{\infty}f(x)\,dx=\lim_{t\to\infty}\int_1^t f(x)\,dx.\]
+Để tính tích phân này, trước hết lấy tích phân từ 1 đến $t$, rồi cho $t\to\infty$. Để tính tổng một chuỗi, trước hết cộng từ 1 đến $n$, rồi cho $n\to\infty$.
+\ex{1} Giả sử biết tổng $n$ số hạng đầu của chuỗi $\sum_{n=1}^{\infty}a_n$ là
+\[s_n=a_1+a_2+\cdots+a_n=\frac{2n}{3n+5}.\]
+Khi đó tổng của chuỗi là giới hạn của dãy $\{s_n\}$:
+\[\sum_{n=1}^{\infty}a_n=\lim_{n\to\infty}s_n=\lim_{n\to\infty}\frac{2n}{3n+5}=\lim_{n\to\infty}\frac2{3+5/n}=\frac23.\]
+Trong Ví dụ 1, biểu thức tổng $n$ số hạng đầu đã được cho sẵn. Ở ví dụ sau, ta sẽ tìm biểu thức cho tổng riêng thứ $n$.
+\ex{2} Chứng minh chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac1{n(n+1)}$ hội tụ và tìm tổng của nó.
+\sol Dùng định nghĩa chuỗi hội tụ, ta tính các tổng riêng:
+\[s_n=\sum_{i=1}^{n}\frac1{i(i+1)}=\frac1{1\cdot2}+\frac1{2\cdot3}+\frac1{3\cdot4}+\cdots+\frac1{n(n+1)}.\]
+Ta có thể rút gọn bằng cách phân tích thành phân thức đơn giản (xem §7.4)
+\[\frac1{i(i+1)}=\frac1i-\frac1{i+1}.\]
+Do đó
+\[\begin{aligned}
+s_n&=\sum_{i=1}^{n}\frac1{i(i+1)}=\sum_{i=1}^{n}\left(\frac1i-\frac1{i+1}\right)\\
+&=\left(1-\frac12\right)+\left(\frac12-\frac13\right)+\left(\frac13-\frac14\right)+\cdots+\left(\frac1n-\frac1{n+1}\right)\\
+&=1-\frac1{n+1}.
+\end{aligned}\]
+Suy ra
+\[\lim_{n\to\infty}s_n=\lim_{n\to\infty}\left(1-\frac1{n+1}\right)=1-0=1.\]
+Vậy chuỗi đã cho hội tụ và
+\[\sum_{n=1}^{\infty}\frac1{n(n+1)}=1.\]
+\textit{Ghi chú bên lề.} Các số hạng triệt tiêu từng cặp. Đây là ví dụ về một \textbf{tổng khử liên tiếp}: do các phép triệt tiêu, tổng co lại như ống kính viễn vọng của cướp biển, chỉ còn hai số hạng.
+\fig[.53]{f02}{Hình 2. Đồ thị dãy số hạng $a_n=1/[n(n+1)]$ và dãy tổng riêng $\{s_n\}$ trong Ví dụ 2. Chú ý $a_n\to0$ và $s_n\to1$. Bài tập 82 và 83 cho hai cách diễn giải hình học của ví dụ này.}
+\section*{Tổng của chuỗi hình học}
+Một ví dụ quan trọng về chuỗi vô hạn là \textbf{chuỗi hình học}
+\[a+ar+ar^2+ar^3+\cdots+ar^{n-1}+\cdots=\sum_{n=1}^{\infty}ar^{n-1},\qquad a\ne0.\]
+Mỗi số hạng nhận được từ số hạng đứng trước bằng cách nhân với \textbf{công bội} $r$. (Chuỗi xuất hiện trong nghịch lý Zeno là trường hợp riêng $a=1/2$, $r=1/2$.)
+
+Nếu $r=1$, thì $s_n=a+a+\cdots+a=na\to\pm\infty$. Vì $\lim_{n\to\infty}s_n$ không tồn tại, chuỗi hình học phân kỳ trong trường hợp này.
+
+Nếu $r\ne1$, ta có
+\[\begin{aligned}
+s_n&=a+ar+ar^2+\cdots+ar^{n-1},\\
+rs_n&=\phantom{a+{}}ar+ar^2+\cdots+ar^{n-1}+ar^n.
+\end{aligned}\]
+Trừ hai phương trình, được $s_n-rs_n=a-ar^n$, hay
+\[s_n=\frac{a(1-r^n)}{1-r}.\tag{3}\]
+Nếu $-1<r<1$, theo (11.1.9), $r^n\to0$ khi $n\to\infty$, nên
+\[\lim_{n\to\infty}s_n=\lim_{n\to\infty}\frac{a(1-r^n)}{1-r}=\frac{a}{1-r}-\frac{a}{1-r}\lim_{n\to\infty}r^n=\frac{a}{1-r}.\]
+Do đó, khi $|r|<1$, chuỗi hình học hội tụ và có tổng $a/(1-r)$. Nếu $r\le-1$ hoặc $r>1$, dãy $\{r^n\}$ phân kỳ theo (11.1.9), nên từ (3), $\lim_{n\to\infty}s_n$ không tồn tại. Chuỗi hình học phân kỳ trong các trường hợp này. Ta tổng kết:
+
+\textbf{4. Chuỗi hình học}
+\[\sum_{n=1}^{\infty}ar^{n-1}=a+ar+ar^2+\cdots\]
+hội tụ nếu $|r|<1$, và tổng là
+\[\sum_{n=1}^{\infty}ar^{n-1}=\frac{a}{1-r},\qquad |r|<1.\]
+Nếu $|r|\ge1$, chuỗi hình học phân kỳ.
+
+Nói bằng lời, tổng của một chuỗi hình học hội tụ là
+\[\frac{\text{số hạng đầu}}{1-\text{công bội}}.\]
+\fig[.35]{f03}{Hình 3. Minh họa hình học công thức tổng chuỗi hình học. Nếu dựng các tam giác như hình và $s$ là tổng của chuỗi, tính đồng dạng cho $s/a=a/(a-ar)$, suy ra $s=a/(1-r)$.}
+\ex{3} Tìm tổng của chuỗi hình học
+\[5-\frac{10}3+\frac{20}9-\frac{40}{27}+\cdots.\]
+\sol Số hạng đầu $a=5$, công bội $r=-2/3$. Vì $|r|=2/3<1$, chuỗi hội tụ và theo (4), tổng bằng
+\[\frac5{1-(-2/3)}=\frac5{5/3}=3.\]
+Khẳng định tổng chuỗi ở Ví dụ 3 bằng 3 thực sự có nghĩa gì? Dĩ nhiên, không thể lần lượt cộng vô hạn số hạng. Nhưng theo Định nghĩa 2, tổng là giới hạn của dãy các tổng riêng. Vì thế, khi cộng đủ nhiều số hạng, ta có thể tiến gần số 3 tùy ý. Bảng sau cho 10 tổng riêng đầu tiên $s_n$, còn đồ thị Hình 4 cho thấy dãy tổng riêng tiến đến 3.
+\begin{center}\begin{tabular}{rr}\toprule$n$ & $s_n$\\\midrule
+1 & 5.000000\\2 & 1.666667\\3 & 3.888889\\4 & 2.407407\\5 & 3.395062\\6 & 2.736626\\7 & 3.175583\\8 & 2.882945\\9 & 3.078037\\10 & 2.947975\\\bottomrule\end{tabular}\end{center}
+\fig[.58]{f04}{Hình 4. Dãy tổng riêng trong Ví dụ 3 tiến đến 3.}
+\ex{4} Chuỗi $\displaystyle\sum_{n=1}^{\infty}2^{2n}3^{1-n}$ hội tụ hay phân kỳ?
+\sol Viết lại số hạng thứ $n$ dưới dạng $ar^{n-1}$:
+\[\sum_{n=1}^{\infty}2^{2n}3^{1-n}=\sum_{n=1}^{\infty}(2^2)^n3^{-(n-1)}=\sum_{n=1}^{\infty}\frac{4^n}{3^{n-1}}=\sum_{n=1}^{\infty}4\left(\frac43\right)^{n-1}.\]
+Đây là chuỗi hình học với $a=4$, $r=4/3$. Vì $r>1$, theo (4), chuỗi phân kỳ.
+
+\textit{Ghi chú bên lề.} Một cách khác để xác định $a$ và $r$ là viết vài số hạng đầu:
+\[4+\frac{16}3+\frac{64}9+\cdots.\]
+\ex{5} Một bệnh nhân được dùng thuốc vào cùng một thời điểm mỗi ngày. Giả sử nồng độ thuốc trong máu sau khi tiêm vào ngày thứ $n$ là $C_n$ (đơn vị mg/mL). Trước lần tiêm ngày hôm sau, chỉ còn 30\% lượng thuốc của ngày trước trong máu; liều thuốc mới làm tăng nồng độ thêm $0.2$ mg/mL.
+
+(a) Tìm nồng độ sau lần tiêm thứ ba.
+
+(b) Nồng độ sau liều thứ $n$ là bao nhiêu?
+
+(c) Nồng độ giới hạn là bao nhiêu?
+\sol (a) Ngay trước khi dùng liều thuốc hằng ngày, nồng độ giảm còn 30\% nồng độ của ngày trước, tức $0.3C_n$. Liều mới làm nồng độ tăng thêm $0.2$ mg/mL, nên
+\[C_{n+1}=0.2+0.3C_n.\]
+Bắt đầu với $C_0=0$, thay lần lượt $n=0,1,2$, ta được
+\[\begin{aligned}
+C_1&=0.2+0.3C_0=0.2,\\
+C_2&=0.2+0.3C_1=0.2+0.2(0.3)=0.26,\\
+C_3&=0.2+0.3C_2=0.2+0.2(0.3)+0.2(0.3)^2=0.278.
+\end{aligned}\]
+Nồng độ sau ba ngày là $0.278$ mg/mL.
+
+(b) Sau liều thứ $n$, nồng độ là
+\[C_n=0.2+0.2(0.3)+0.2(0.3)^2+\cdots+0.2(0.3)^{n-1}.\]
+Đây là một tổng hình học hữu hạn với $a=0.2$, $r=0.3$. Theo Công thức 3,
+\[C_n=\frac{0.2[1-(0.3)^n]}{1-0.3}=\frac27[1-(0.3)^n]\ \text{mg/mL}.\]
+(c) Vì $0.3<1$, ta biết $\lim_{n\to\infty}(0.3)^n=0$. Vậy nồng độ giới hạn là
+\[\lim_{n\to\infty}C_n=\lim_{n\to\infty}\frac27[1-(0.3)^n]=\frac27(1-0)=\frac27\ \text{mg/mL}.\]
+\ex{6} Viết số $2.3\overline{17}=2.3171717\ldots$ dưới dạng tỷ số hai số nguyên.
+\sol
+\[2.3171717\ldots=2.3+\frac{17}{10^3}+\frac{17}{10^5}+\frac{17}{10^7}+\cdots.\]
+Sau số hạng đầu, ta có chuỗi hình học với $a=17/10^3$, $r=1/10^2$. Do đó
+\[\begin{aligned}
+2.3\overline{17}&=2.3+\frac{17/10^3}{1-1/10^2}=2.3+\frac{17/1000}{99/100}\\
+&=\frac{23}{10}+\frac{17}{990}=\frac{1147}{495}.
+\end{aligned}\]
+\ex{7} Tìm tổng chuỗi $\displaystyle\sum_{n=0}^{\infty}x^n$, với $|x|<1$.
+\sol Chú ý chuỗi bắt đầu từ $n=0$, nên số hạng đầu là $x^0=1$. (Đối với chuỗi này, ta dùng quy ước $x^0=1$ ngay cả khi $x=0$.) Do đó
+\[\sum_{n=0}^{\infty}x^n=1+x+x^2+x^3+x^4+\cdots.\]
+Đây là chuỗi hình học với $a=1$, $r=x$. Vì $|r|=|x|<1$, chuỗi hội tụ và theo (4),
+\[\sum_{n=0}^{\infty}x^n=\frac1{1-x}.\tag{5}\]
+\section*{Tiêu chuẩn phân kỳ}
+Nhắc lại: một chuỗi phân kỳ nếu dãy các tổng riêng của nó phân kỳ.
+\ex{8} Chứng minh \textbf{chuỗi điều hòa}
+\[\sum_{n=1}^{\infty}\frac1n=1+\frac12+\frac13+\frac14+\cdots\]
+phân kỳ.
+\sol Với chuỗi này, thuận tiện nhất là xét các tổng riêng $s_2,s_4,s_8,s_{16},s_{32},\ldots$ và chứng minh chúng tăng lớn không bị chặn:
+\[s_2=1+\frac12,\]
+\[s_4=1+\frac12+\left(\frac13+\frac14\right)>1+\frac12+\left(\frac14+\frac14\right)=1+\frac22,\]
+\[\begin{aligned}
+s_8&=1+\frac12+\left(\frac13+\frac14\right)+\left(\frac15+\frac16+\frac17+\frac18\right)\\
+&>1+\frac12+\left(\frac14+\frac14\right)+\left(\frac18+\frac18+\frac18+\frac18\right)\\
+&=1+\frac12+\frac12+\frac12=1+\frac32,
+\end{aligned}\]
+\[\begin{aligned}
+s_{16}&=1+\frac12+\left(\frac13+\frac14\right)+\left(\frac15+\cdots+\frac18\right)+\left(\frac19+\cdots+\frac1{16}\right)\\
+&>1+\frac12+\left(\frac14+\frac14\right)+\left(\frac18+\cdots+\frac18\right)+\left(\frac1{16}+\cdots+\frac1{16}\right)\\
+&=1+\frac12+\frac12+\frac12+\frac12=1+\frac42.
+\end{aligned}\]
+Tương tự, $s_{32}>1+5/2$, $s_{64}>1+6/2$, và nói chung
+\[s_{2^n}>1+\frac n2.\]
+Điều này cho thấy $s_{2^n}\to\infty$ khi $n\to\infty$, nên $\{s_n\}$ phân kỳ. Vậy chuỗi điều hòa phân kỳ.
+
+\textit{Ghi chú bên lề.} Phương pháp ở Ví dụ 8 để chứng minh chuỗi điều hòa phân kỳ do học giả Pháp Nicole Oresme (1323–1382) xây dựng.
+
+\textbf{6. Định lý.} Nếu chuỗi $\displaystyle\sum_{n=1}^{\infty}a_n$ hội tụ thì $\displaystyle\lim_{n\to\infty}a_n=0$.
+
+\textit{Chứng minh.} Đặt $s_n=a_1+a_2+\cdots+a_n$. Khi đó $a_n=s_n-s_{n-1}$. Vì $\sum a_n$ hội tụ, dãy $\{s_n\}$ hội tụ. Đặt $\lim_{n\to\infty}s_n=s$. Vì $n-1\to\infty$ khi $n\to\infty$, ta cũng có $\lim_{n\to\infty}s_{n-1}=s$. Do đó
+\[\lim_{n\to\infty}a_n=\lim_{n\to\infty}(s_n-s_{n-1})=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}=s-s=0.\]
+\textbf{Lưu ý.} Mỗi chuỗi $\sum a_n$ gắn với hai dãy: dãy tổng riêng $\{s_n\}$ và dãy số hạng $\{a_n\}$. Nếu $\sum a_n$ hội tụ, giới hạn của $\{s_n\}$ là $s$ (tổng chuỗi), còn theo Định lý 6, giới hạn của $\{a_n\}$ là 0.
+
+\textbf{Cảnh báo.} Mệnh đề đảo của Định lý 6 nói chung không đúng. Nếu $\lim_{n\to\infty}a_n=0$, ta \textit{không thể} kết luận $\sum a_n$ hội tụ. Đối với chuỗi điều hòa $\sum 1/n$, ta có $a_n=1/n\to0$ khi $n\to\infty$, nhưng Ví dụ 8 đã chứng minh chuỗi này phân kỳ.
+
+\textbf{7. Tiêu chuẩn phân kỳ.} Nếu $\lim_{n\to\infty}a_n$ không tồn tại hoặc $\lim_{n\to\infty}a_n\ne0$, thì chuỗi $\displaystyle\sum_{n=1}^{\infty}a_n$ phân kỳ.
+
+Tiêu chuẩn phân kỳ suy ra từ Định lý 6: nếu chuỗi không phân kỳ thì nó hội tụ, và do đó $\lim_{n\to\infty}a_n=0$.
+\ex{9} Chứng minh chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac{n^2}{5n^2+4}$ phân kỳ.
+\sol
+\[\lim_{n\to\infty}a_n=\lim_{n\to\infty}\frac{n^2}{5n^2+4}=\lim_{n\to\infty}\frac1{5+4/n^2}=\frac15\ne0.\]
+Vậy chuỗi phân kỳ theo Tiêu chuẩn phân kỳ.
+
+\textbf{Lưu ý.} Nếu thấy $\lim_{n\to\infty}a_n\ne0$, ta biết $\sum a_n$ phân kỳ. Nếu thấy $\lim_{n\to\infty}a_n=0$, điều này không cho biết gì về sự hội tụ hay phân kỳ của $\sum a_n$. Nhớ cảnh báo sau Định lý 6: khi $\lim_{n\to\infty}a_n=0$, chuỗi $\sum a_n$ có thể hội tụ hoặc phân kỳ.
+\section*{Tính chất của chuỗi hội tụ}
+Các tính chất sau của chuỗi hội tụ suy ra từ những quy tắc giới hạn tương ứng cho dãy số ở §11.1.
+
+\textbf{8. Định lý.} Nếu $\sum a_n$ và $\sum b_n$ là các chuỗi hội tụ, thì các chuỗi $\sum ca_n$ (với $c$ là hằng số), $\sum(a_n+b_n)$ và $\sum(a_n-b_n)$ cũng hội tụ, và
+\[\begin{aligned}
+\text{(i)}\quad&\sum_{n=1}^{\infty}ca_n=c\sum_{n=1}^{\infty}a_n,\\
+\text{(ii)}\quad&\sum_{n=1}^{\infty}(a_n+b_n)=\sum_{n=1}^{\infty}a_n+\sum_{n=1}^{\infty}b_n,\\
+\text{(iii)}\quad&\sum_{n=1}^{\infty}(a_n-b_n)=\sum_{n=1}^{\infty}a_n-\sum_{n=1}^{\infty}b_n.
+\end{aligned}\]
+Ta chứng minh phần (ii); các phần còn lại dành làm bài tập.
+
+\textit{Chứng minh phần (ii).} Đặt
+\[s_n=\sum_{i=1}^{n}a_i,\qquad s=\sum_{n=1}^{\infty}a_n,\qquad t_n=\sum_{i=1}^{n}b_i,\qquad t=\sum_{n=1}^{\infty}b_n.\]
+Tổng riêng thứ $n$ của chuỗi $\sum(a_n+b_n)$ là
+\[u_n=\sum_{i=1}^{n}(a_i+b_i).\]
+Dùng Công thức 5.2.10, ta có
+\[\begin{aligned}
+\lim_{n\to\infty}u_n&=\lim_{n\to\infty}\sum_{i=1}^{n}(a_i+b_i)=\lim_{n\to\infty}\left(\sum_{i=1}^{n}a_i+\sum_{i=1}^{n}b_i\right)\\
+&=\lim_{n\to\infty}\sum_{i=1}^{n}a_i+\lim_{n\to\infty}\sum_{i=1}^{n}b_i\\
+&=\lim_{n\to\infty}s_n+\lim_{n\to\infty}t_n=s+t.
+\end{aligned}\]
+Vậy $\sum(a_n+b_n)$ hội tụ và có tổng
+\[\sum_{n=1}^{\infty}(a_n+b_n)=s+t=\sum_{n=1}^{\infty}a_n+\sum_{n=1}^{\infty}b_n.\]
+\ex{10} Tìm tổng chuỗi $\displaystyle\sum_{n=1}^{\infty}\left(\frac3{n(n+1)}+\frac1{2^n}\right)$.
+\sol Chuỗi $\sum1/2^n$ là chuỗi hình học với $a=1/2$, $r=1/2$, nên
+\[\sum_{n=1}^{\infty}\frac1{2^n}=\frac{1/2}{1-1/2}=1.\]
+Trong Ví dụ 2, ta đã tìm được
+\[\sum_{n=1}^{\infty}\frac1{n(n+1)}=1.\]
+Do đó, theo Định lý 8, chuỗi đã cho hội tụ và
+\[\begin{aligned}
+\sum_{n=1}^{\infty}\left(\frac3{n(n+1)}+\frac1{2^n}\right)&=3\sum_{n=1}^{\infty}\frac1{n(n+1)}+\sum_{n=1}^{\infty}\frac1{2^n}\\
+&=3\cdot1+1=4.
+\end{aligned}\]
+\textbf{Lưu ý.} Một số hữu hạn số hạng không ảnh hưởng đến sự hội tụ hay phân kỳ của chuỗi. Chẳng hạn, giả sử đã chứng minh được chuỗi
+\[\sum_{n=4}^{\infty}\frac n{n^3+1}\]
+hội tụ. Vì
+\[\sum_{n=1}^{\infty}\frac n{n^3+1}=\frac12+\frac29+\frac3{28}+\sum_{n=4}^{\infty}\frac n{n^3+1},\]
+suy ra toàn bộ chuỗi $\sum_{n=1}^{\infty}n/(n^3+1)$ cũng hội tụ. Tương tự, nếu biết chuỗi $\sum_{n=N+1}^{\infty}a_n$ hội tụ, thì toàn bộ chuỗi
+\[\sum_{n=1}^{\infty}a_n=\sum_{n=1}^{N}a_n+\sum_{n=N+1}^{\infty}a_n\]
+cũng hội tụ.
+\clearpage
+\section*{§11.2 — Bài tập}
+\textit{Ký hiệu công cụ: [Đồ thị] yêu cầu dùng thiết bị vẽ đồ thị; [CAS] yêu cầu dùng hệ đại số máy tính. Giữ nguyên các gợi ý trong nguồn; không bổ sung lời giải bài tập.}
+\bt{1} (a) Dãy số và chuỗi số khác nhau như thế nào?
+
+(b) Thế nào là một chuỗi hội tụ? Thế nào là một chuỗi phân kỳ?
+\bt{2} Giải thích ý nghĩa của đẳng thức $\displaystyle\sum_{n=1}^{\infty}a_n=5$.
+\group{3–4} Tính tổng của chuỗi $\sum_{n=1}^{\infty}a_n$ khi biết tổng riêng sau.
+\bt{3} $s_n=2-3(0.8)^n$.
+\bt{4} $s_n=\dfrac{n^2-1}{4n^2+1}$.
+\group{5–10} Tính tám số hạng đầu của dãy tổng riêng, chính xác đến bốn chữ số thập phân. Chuỗi có vẻ hội tụ hay phân kỳ?
+\bt{5} $\displaystyle\sum_{n=1}^{\infty}\frac1{n^3}$.
+\bt{6} $\displaystyle\sum_{n=1}^{\infty}\frac1{\sqrt[3]n}$.
+\bt{7} $\displaystyle\sum_{n=1}^{\infty}\sin n$.
+\bt{8} $\displaystyle\sum_{n=1}^{\infty}(-1)^n n$.
+\bt{9} $\displaystyle\sum_{n=1}^{\infty}\frac1{n^4+n^2}$.
+\bt{10} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n!}$.
+\group{11–14 [Đồ thị]} Tìm ít nhất 10 tổng riêng của chuỗi. Vẽ dãy các số hạng và dãy các tổng riêng trên cùng một màn hình. Chuỗi có vẻ hội tụ hay phân kỳ? Nếu hội tụ, tìm tổng. Nếu phân kỳ, giải thích tại sao.
+\bt{11} $\displaystyle\sum_{n=1}^{\infty}\frac6{(-3)^n}$.
+\bt{12} $\displaystyle\sum_{n=1}^{\infty}\cos n$.
+\bt{13} $\displaystyle\sum_{n=1}^{\infty}\frac n{\sqrt{n^2+4}}$.
+\bt{14} $\displaystyle\sum_{n=1}^{\infty}\frac{7^{n+1}}{10^n}$.
+\bt{15} Cho $a_n=\dfrac{2n}{3n+1}$.
+
+(a) Xác định dãy $\{a_n\}$ có hội tụ hay không.
+
+(b) Xác định chuỗi $\sum_{n=1}^{\infty}a_n$ có hội tụ hay không.
+\bt{16} (a) Giải thích sự khác nhau giữa $\displaystyle\sum_{i=1}^{n}a_i$ và $\displaystyle\sum_{j=1}^{n}a_j$.
+
+(b) Giải thích sự khác nhau giữa $\displaystyle\sum_{i=1}^{n}a_i$ và $\displaystyle\sum_{i=1}^{n}a_j$.
+\group{17–22} Xác định chuỗi hội tụ hay phân kỳ bằng cách biểu diễn $s_n$ thành tổng khử liên tiếp như trong Ví dụ 2. Nếu hội tụ, tìm tổng.
+\bt{17} $\displaystyle\sum_{n=1}^{\infty}\left(\frac1{n+2}-\frac1n\right)$.
+\bt{18} $\displaystyle\sum_{n=4}^{\infty}\left(\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\right)$.
+\bt{19} $\displaystyle\sum_{n=1}^{\infty}\frac3{n(n+3)}$.
+\bt{20} $\displaystyle\sum_{n=1}^{\infty}\ln\frac n{n+1}$.
+\bt{21} $\displaystyle\sum_{n=1}^{\infty}\left(e^{1/n}-e^{1/(n+1)}\right)$.
+\bt{22} $\displaystyle\sum_{n=2}^{\infty}\frac1{n^3-n}$.
+\group{23–32} Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.
+\bt{23} $3-4+\dfrac{16}3-\dfrac{64}9+\cdots$.
+\bt{24} $4+3+\dfrac94+\dfrac{27}{16}+\cdots$.
+\bt{25} $10-2+0.4-0.08+\cdots$.
+\bt{26} $2+0.5+0.125+0.03125+\cdots$.
+\bt{27} $\displaystyle\sum_{n=1}^{\infty}12(0.73)^{n-1}$.
+\bt{28} $\displaystyle\sum_{n=1}^{\infty}\frac5{\pi^n}$.
+\bt{29} $\displaystyle\sum_{n=1}^{\infty}\frac{(-3)^{n-1}}{4^n}$.
+\bt{30} $\displaystyle\sum_{n=0}^{\infty}\frac{3^{n+1}}{(-2)^n}$.
+\bt{31} $\displaystyle\sum_{n=1}^{\infty}\frac{e^{2n}}{6^{n-1}}$.
+\bt{32} $\displaystyle\sum_{n=1}^{\infty}\frac{6\cdot2^{2n-1}}{3^n}$.
+\group{33–50} Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.
+\bt{33} $\dfrac13+\dfrac16+\dfrac19+\dfrac1{12}+\dfrac1{15}+\cdots$.
+\bt{34} $\dfrac12+\dfrac23+\dfrac34+\dfrac45+\dfrac56+\dfrac67+\cdots$.
+\bt{35} $\dfrac25+\dfrac4{25}+\dfrac8{125}+\dfrac{16}{625}+\dfrac{32}{3125}+\cdots$.
+\bt{36} $\dfrac13+\dfrac29+\dfrac1{27}+\dfrac2{81}+\dfrac1{243}+\dfrac2{729}+\cdots$.
+\bt{37} $\displaystyle\sum_{n=1}^{\infty}\frac{2+n}{1-2n}$.
+\bt{38} $\displaystyle\sum_{k=1}^{\infty}\frac{k^2}{k^2-2k+5}$.
+\bt{39} $\displaystyle\sum_{n=1}^{\infty}3^{n+1}4^{-n}$.
+\bt{40} $\displaystyle\sum_{n=1}^{\infty}[(-0.2)^n+(0.6)^{n-1}]$.
+\bt{41} $\displaystyle\sum_{n=1}^{\infty}\frac1{4+e^{-n}}$.
+\bt{42} $\displaystyle\sum_{n=1}^{\infty}\frac{2^n+4^n}{e^n}$.
+\bt{43} $\displaystyle\sum_{k=1}^{\infty}(\sin100)^k$.
+\bt{44} $\displaystyle\sum_{n=1}^{\infty}\frac1{1+(2/3)^n}$.
+\bt{45} $\displaystyle\sum_{n=1}^{\infty}\ln\left(\frac{n^2+1}{2n^2+1}\right)$.
+\bt{46} $\displaystyle\sum_{k=0}^{\infty}(\sqrt2)^{-k}$.
+\bt{47} $\displaystyle\sum_{n=1}^{\infty}\arctan n$.
+\bt{48} $\displaystyle\sum_{n=1}^{\infty}\left(\frac3{5^n}+\frac2n\right)$.
+\bt{49} $\displaystyle\sum_{n=1}^{\infty}\left(\frac1{e^n}+\frac1{n(n+1)}\right)$.
+\bt{50} $\displaystyle\sum_{n=1}^{\infty}\frac{e^n}{n^2}$.
+\bt{51} Cho $x=0.99999\ldots$.
+
+(a) Bạn cho rằng $x<1$ hay $x=1$?
+
+(b) Cộng một chuỗi hình học để tìm giá trị của $x$.
+
+(c) Số 1 có bao nhiêu biểu diễn thập phân?
+
+(d) Những số nào có nhiều hơn một biểu diễn thập phân?
+\bt{52} Dãy các số hạng được xác định bởi
+\[a_1=1,\qquad a_n=(5-n)a_{n-1}.\]
+Tính $\displaystyle\sum_{n=1}^{\infty}a_n$.
+\group{53–58} Biểu diễn số đã cho dưới dạng tỷ số hai số nguyên.
+\bt{53} $0.\overline8=0.8888\ldots$.
+\bt{54} $0.\overline{46}=0.46464646\ldots$.
+\bt{55} $2.\overline{516}=2.516516516\ldots$.
+\bt{56} $10.1\overline{35}=10.135353535\ldots$.
+\bt{57} $1.234\overline{567}$.
+\bt{58} $5.\overline{71358}$.
+\group{59–66} Tìm các giá trị của $x$ để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của $x$.
+\bt{59} $\displaystyle\sum_{n=1}^{\infty}(-5)^n x^n$.
+\bt{60} $\displaystyle\sum_{n=1}^{\infty}(x+2)^n$.
+\bt{61} $\displaystyle\sum_{n=0}^{\infty}\frac{(x-2)^n}{3^n}$.
+\bt{62} $\displaystyle\sum_{n=0}^{\infty}(-4)^n(x-5)^n$.
+\bt{63} $\displaystyle\sum_{n=0}^{\infty}\frac{2^n}{x^n}$.
+\bt{64} $\displaystyle\sum_{n=0}^{\infty}\frac{x^n}{2^n}$.
+\bt{65} $\displaystyle\sum_{n=0}^{\infty}e^{nx}$.
+\bt{66} $\displaystyle\sum_{n=0}^{\infty}\frac{\sin^n x}{3^n}$.
+\group{67–68 [CAS]} Dùng lệnh phân tích thành phân thức đơn giản của một hệ đại số máy tính để tìm biểu thức thuận tiện cho tổng riêng; sau đó dùng biểu thức này tìm tổng của chuỗi. Kiểm tra bằng cách dùng CAS tính tổng trực tiếp.
+\bt{67} $\displaystyle\sum_{n=1}^{\infty}\frac{3n^2+3n+1}{(n^2+n)^3}$.
+\bt{68} $\displaystyle\sum_{n=3}^{\infty}\frac1{n^5-5n^3+4n}$.
+\bt{69} Nếu tổng riêng thứ $n$ của chuỗi $\sum_{n=1}^{\infty}a_n$ là
+\[s_n=\frac{n-1}{n+1},\]
+hãy tìm $a_n$ và $\displaystyle\sum_{n=1}^{\infty}a_n$.
+\bt{70} Nếu tổng riêng thứ $n$ của chuỗi $\sum_{n=1}^{\infty}a_n$ là $s_n=3-n2^{-n}$, hãy tìm $a_n$ và $\displaystyle\sum_{n=1}^{\infty}a_n$.
+\bt{71} Bác sĩ kê thuốc kháng sinh 100 mg, uống mỗi tám giờ. Biết cơ thể đào thải 75\% lượng thuốc trong tám giờ.
+
+(a) Ngay sau khi uống viên thứ hai, cơ thể có bao nhiêu thuốc? Sau viên thứ ba thì sao?
+
+(b) Nếu $Q_n$ là lượng kháng sinh trong cơ thể ngay sau khi uống viên thứ $n$, hãy lập phương trình biểu diễn $Q_{n+1}$ theo $Q_n$.
+
+(c) Về lâu dài, lượng kháng sinh còn lại trong cơ thể là bao nhiêu?
+\bt{72} Một bệnh nhân được tiêm thuốc mỗi 12 giờ. Ngay trước mỗi lần tiêm, nồng độ thuốc đã giảm 90\%; liều mới làm nồng độ tăng thêm $1.5$ mg/L.
+
+(a) Nồng độ sau ba liều là bao nhiêu?
+
+(b) Nếu $C_n$ là nồng độ sau liều thứ $n$, tìm công thức của $C_n$ theo $n$.
+
+(c) Nồng độ giới hạn là bao nhiêu?
+\bt{73} Một bệnh nhân uống 150 mg thuốc vào cùng thời điểm mỗi ngày. Biết cơ thể đào thải 95\% lượng thuốc trong 24 giờ.
+
+(a) Sau viên thứ ba, cơ thể có bao nhiêu thuốc? Sau viên thứ $n$ thì sao?
+
+(b) Về lâu dài, lượng thuốc còn lại trong cơ thể là bao nhiêu?
+\bt{74} Sau khi tiêm một liều insulin $D$, nồng độ insulin trong cơ thể bệnh nhân suy giảm theo hàm mũ và có thể viết là $De^{-at}$, trong đó $t$ tính bằng giờ, $a$ là hằng số dương.
+
+(a) Nếu cứ mỗi $T$ giờ lại tiêm liều $D$, hãy viết biểu thức tính tổng các nồng độ tồn dư ngay trước lần tiêm thứ $(n+1)$.
+
+(b) Xác định nồng độ giới hạn ngay trước lần tiêm.
+
+(c) Nếu nồng độ insulin phải luôn lớn hơn hoặc bằng giá trị tới hạn $C$, hãy xác định liều nhỏ nhất $D$ theo $C$, $a$ và $T$.
+\bt{75} Khi tiền được chi để mua hàng hóa và dịch vụ, người nhận tiền cũng chi tiêu một phần số tiền đó. Những người nhận khoản chi tiếp theo lại chi một phần, v.v. Các nhà kinh tế gọi phản ứng dây chuyền này là \textit{hiệu ứng số nhân}. Trong một cộng đồng giả định biệt lập, chính quyền địa phương khởi đầu bằng việc chi $D$ đô la. Giả sử mỗi người nhận tiền chi $100c\%$ và tiết kiệm $100s\%$ số tiền nhận được. Các giá trị $c$ và $s$ lần lượt được gọi là \textit{xu hướng tiêu dùng cận biên} và \textit{xu hướng tiết kiệm cận biên}; dĩ nhiên, $c+s=1$.
+
+(a) Gọi $S_n$ là tổng chi tiêu phát sinh sau $n$ giao dịch. Tìm phương trình cho $S_n$.
+
+(b) Chứng minh $\lim_{n\to\infty}S_n=kD$, trong đó $k=1/s$. Số $k$ được gọi là \textit{số nhân}. Số nhân bằng bao nhiêu nếu xu hướng tiêu dùng cận biên là 80\%?
+
+\textit{Ghi chú.} Chính phủ liên bang dùng nguyên lý này để biện minh cho chi tiêu thâm hụt. Các ngân hàng dùng nguyên lý này để biện minh cho việc cho vay một tỷ lệ lớn số tiền nhận được dưới dạng tiền gửi.
+\bt{76} Một quả bóng có tính chất: mỗi khi rơi từ độ cao $h$ xuống một mặt phẳng cứng, nằm ngang, nó nảy lên đến độ cao $rh$, trong đó $0<r<1$. Giả sử thả bóng từ độ cao ban đầu $H$ mét.
+
+(a) Giả sử bóng tiếp tục nảy vô hạn lần, tìm tổng quãng đường bóng đi được.
+
+(b) Tính tổng thời gian bóng chuyển động. (Dùng tính chất: bóng rơi được $\frac12gt^2$ mét trong $t$ giây.)
+
+(c) Giả sử mỗi lần bóng chạm mặt phẳng với vận tốc $v$, nó nảy lên với vận tốc $-kv$, trong đó $0<k<1$. Sau bao lâu bóng dừng lại?
+\bt{77} Tìm $c$ nếu $\displaystyle\sum_{n=2}^{\infty}(1+c)^{-n}=2$.
+\bt{78} Tìm $c$ sao cho $\displaystyle\sum_{n=0}^{\infty}e^{nc}=10$.
+\group{79–81. Chuỗi điều hòa phân kỳ} Trong Ví dụ 8, ta đã chứng minh chuỗi điều hòa phân kỳ. Sau đây là phác thảo các cách chứng minh khác. Trong mỗi trường hợp, giả sử chuỗi hội tụ với tổng $S$, rồi chỉ ra giả thiết này dẫn đến mâu thuẫn.
+\bt{79}
+\[\begin{aligned}
+S&=\left(1+\frac12\right)+\left(\frac13+\frac14\right)+\left(\frac15+\frac16\right)+\cdots\\
+&>\left(\frac12+\frac12\right)+\left(\frac14+\frac14\right)+\left(\frac16+\frac16\right)+\cdots=S.
+\end{aligned}\]
+\bt{80}
+\[\begin{aligned}
+S&=1+\left(\frac12+\frac13+\frac14\right)+\left(\frac15+\frac16+\frac17\right)\\
+&\quad+\left(\frac18+\frac19+\frac1{10}\right)+\cdots\\
+&>1+\frac33+\frac36+\frac39+\cdots=1+S.
+\end{aligned}\]
+\textit{Gợi ý:} Trước hết chứng minh $\dfrac1{n-1}+\dfrac1{n+1}>\dfrac2n$.
+\bt{81}
+\[\begin{aligned}
+e^{1+1/2+1/3+\cdots+1/n}&=e^1e^{1/2}e^{1/3}\cdots e^{1/n}\\
+&> (1+1)\left(1+\frac12\right)\left(1+\frac13\right)\cdots\left(1+\frac1n\right)=n+1.
+\end{aligned}\]
+\textit{Gợi ý:} Trước hết chứng minh $e^x>1+x$.
+\bt{82 [Đồ thị]} Vẽ các đường cong $y=x^n$, $0\le x\le1$, với $n=0,1,2,3,4,\ldots$ trên cùng màn hình. Bằng cách tính diện tích giữa các đường cong liên tiếp, hãy minh họa bằng hình học kết quả trong Ví dụ 2:
+\[\sum_{n=1}^{\infty}\frac1{n(n+1)}=1.\]
+\bt{83} Hình vẽ cho hai đường tròn $C$ và $D$ bán kính 1, tiếp xúc nhau tại $P$. Đường thẳng $T$ là tiếp tuyến chung; $C_1$ là đường tròn tiếp xúc với $C$, $D$ và $T$; $C_2$ tiếp xúc với $C$, $D$ và $C_1$; $C_3$ tiếp xúc với $C$, $D$ và $C_2$. Tiếp tục quy trình này vô hạn lần, ta được dãy vô hạn các đường tròn $\{C_n\}$. Tìm biểu thức đường kính của $C_n$, qua đó cho một minh họa hình học khác của Ví dụ 2.
+\fig[.7]{b83}{Hình cho Bài tập 83.}
+\bt{84} Cho tam giác vuông $ABC$ có $\angle A=\theta$ và $|AC|=b$. Kẻ $CD\perp AB$, $DE\perp BC$, $EF\perp AB$, rồi tiếp tục vô hạn lần như hình. Tìm tổng độ dài tất cả các đoạn vuông góc
+\[|CD|+|DE|+|EF|+|FG|+\cdots\]
+theo $b$ và $\theta$.
+\fig[.54]{b84}{Hình cho Bài tập 84.}
+\bt{85} Phép tính sau sai ở đâu?
+\[\begin{aligned}
+0&=0+0+0+\cdots\\
+&=(1-1)+(1-1)+(1-1)+\cdots\\
+&=1-1+1-1+1-1+\cdots\\
+&=1+(-1+1)+(-1+1)+(-1+1)+\cdots\\
+&=1+0+0+0+\cdots=1.
+\end{aligned}\]
+(Guido Ubaldus cho rằng điều này chứng minh sự tồn tại của Thượng đế vì ``một cái gì đó đã được tạo ra từ hư vô''.)
+\bt{86} Giả sử $\sum_{n=1}^{\infty}a_n$ (với $a_n\ne0$) là một chuỗi hội tụ. Chứng minh $\sum_{n=1}^{\infty}1/a_n$ phân kỳ.
+\bt{87} (a) Chứng minh phần (i) của Định lý 8.
+
+(b) Chứng minh phần (iii) của Định lý 8.
+\bt{88} Nếu $\sum a_n$ phân kỳ và $c\ne0$, chứng minh $\sum ca_n$ phân kỳ.
+\bt{89} Nếu $\sum a_n$ hội tụ và $\sum b_n$ phân kỳ, chứng minh $\sum(a_n+b_n)$ phân kỳ. [\textit{Gợi ý:} Chứng minh bằng phản chứng.]
+\bt{90} Nếu $\sum a_n$ và $\sum b_n$ đều phân kỳ, thì $\sum(a_n+b_n)$ có nhất thiết phân kỳ không?
+\bt{91} Giả sử chuỗi $\sum a_n$ có các số hạng dương và mọi tổng riêng $s_n$ đều thỏa $s_n\le1000$. Giải thích tại sao $\sum a_n$ phải hội tụ.
+\bt{92} Dãy Fibonacci đã được định nghĩa ở §11.1 bởi
+\[f_1=1,\qquad f_2=1,\qquad f_n=f_{n-1}+f_{n-2},\qquad n\ge3.\]
+Chứng minh từng khẳng định sau đúng:
+
+(a) $\displaystyle\frac1{f_{n-1}f_{n+1}}=\frac1{f_{n-1}f_n}-\frac1{f_nf_{n+1}}$.
+
+(b) $\displaystyle\sum_{n=2}^{\infty}\frac1{f_{n-1}f_{n+1}}=1$.
+
+(c) $\displaystyle\sum_{n=2}^{\infty}\frac{f_n}{f_{n-1}f_{n+1}}=2$.
+\bt{93} \textbf{Tập Cantor}, đặt theo tên nhà toán học Đức Georg Cantor (1845–1918), được xây dựng như sau. Bắt đầu với đoạn đóng $[0,1]$, bỏ khoảng mở $(1/3,2/3)$. Còn lại hai đoạn $[0,1/3]$ và $[2/3,1]$; ta bỏ khoảng mở ở một phần ba chính giữa của mỗi đoạn. Còn lại bốn đoạn, và lại bỏ khoảng mở ở một phần ba chính giữa của mỗi đoạn ấy. Tiếp tục quy trình vô hạn lần: ở mỗi bước, bỏ khoảng mở ở một phần ba chính giữa của mọi đoạn còn lại từ bước trước. Tập Cantor gồm những số còn lại trong $[0,1]$ sau khi đã bỏ tất cả các khoảng nói trên.
+
+(a) Chứng minh tổng độ dài tất cả các khoảng bị bỏ đi bằng 1. Mặc dù vậy, tập Cantor chứa vô hạn số. Hãy cho ví dụ một số số thuộc tập Cantor.
+
+(b) \textbf{Thảm Sierpiński} là đối tượng hai chiều tương ứng với tập Cantor. Nó được xây dựng bằng cách bỏ hình vuông ở chính giữa, chiếm một phần chín diện tích của hình vuông cạnh 1, rồi bỏ phần chính giữa của tám hình vuông nhỏ hơn còn lại, v.v. (Hình vẽ cho ba bước đầu của quá trình.) Chứng minh tổng diện tích các hình vuông bị bỏ đi bằng 1. Điều này suy ra thảm Sierpiński có diện tích bằng 0.
+\fig[.8]{b93}{Hình cho Bài tập 93. Ba bước đầu của quá trình xây dựng thảm Sierpiński.}
+\bt{94} (a) Dãy $\{a_n\}$ được xác định truy hồi bởi
+\[a_n=\frac12(a_{n-1}+a_{n-2}),\qquad n\ge3,\]
+trong đó $a_1$, $a_2$ là các số thực tùy ý. Thử các giá trị khác nhau của $a_1$, $a_2$ và dùng máy tính để phỏng đoán giới hạn của dãy.
+
+(b) Tìm $\lim_{n\to\infty}a_n$ theo $a_1$, $a_2$ bằng cách biểu diễn $a_{n+1}-a_n$ theo $a_2-a_1$, rồi tính tổng một chuỗi.
+\bt{95} Xét chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac n{(n+1)!}$.
+
+(a) Tìm các tổng riêng $s_1,s_2,s_3,s_4$. Bạn có nhận ra các mẫu số không? Dùng quy luật để phỏng đoán công thức cho $s_n$.
+
+(b) Dùng quy nạp toán học để chứng minh phỏng đoán của bạn.
+
+(c) Chứng minh chuỗi vô hạn đã cho hội tụ và tìm tổng.
+\bt{96} Hình vẽ có vô hạn đường tròn tiến đến các đỉnh của một tam giác đều; mỗi đường tròn tiếp xúc với những đường tròn khác và các cạnh của tam giác. Nếu tam giác có cạnh dài 1, hãy tìm tổng diện tích các hình tròn.
+\fig[.59]{b96}{Hình cho Bài tập 96.}
+
+\end{document}

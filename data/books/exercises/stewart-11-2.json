@@ -1,0 +1,388 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>(a) Dãy số và chuỗi số khác nhau như thế nào?</p>\n<p>(b) Thế nào là một chuỗi hội tụ? Thế nào là một chuỗi phân kỳ?</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Giải thích ý nghĩa của đẳng thức <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}a_n=5\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–4):</em> Tính tổng của chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}a_n\\)</span> khi biết tổng riêng sau.</p>\n<p><span class=\"math inline\">\\(s_n=2-3(0.8)^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–4):</em> Tính tổng của chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}a_n\\)</span> khi biết tổng riêng sau.</p>\n<p><span class=\"math inline\">\\(s_n=\\dfrac{n^2-1}{4n^2+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Tính tám số hạng đầu của dãy tổng riêng, chính xác đến bốn chữ số thập phân. Chuỗi có vẻ hội tụ hay phân kỳ?</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Tính tám số hạng đầu của dãy tổng riêng, chính xác đến bốn chữ số thập phân. Chuỗi có vẻ hội tụ hay phân kỳ?</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{\\sqrt[3]n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Tính tám số hạng đầu của dãy tổng riêng, chính xác đến bốn chữ số thập phân. Chuỗi có vẻ hội tụ hay phân kỳ?</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\sin n\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Tính tám số hạng đầu của dãy tổng riêng, chính xác đến bốn chữ số thập phân. Chuỗi có vẻ hội tụ hay phân kỳ?</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n n\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Tính tám số hạng đầu của dãy tổng riêng, chính xác đến bốn chữ số thập phân. Chuỗi có vẻ hội tụ hay phân kỳ?</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^4+n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Tính tám số hạng đầu của dãy tổng riêng, chính xác đến bốn chữ số thập phân. Chuỗi có vẻ hội tụ hay phân kỳ?</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-1)^{n-1}}{n!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (11–14):</em> Tìm ít nhất 10 tổng riêng của chuỗi. Vẽ dãy các số hạng và dãy các tổng riêng trên cùng một màn hình. Chuỗi có vẻ hội tụ hay phân kỳ? Nếu hội tụ, tìm tổng. Nếu phân kỳ, giải thích tại sao.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac6{(-3)^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (11–14):</em> Tìm ít nhất 10 tổng riêng của chuỗi. Vẽ dãy các số hạng và dãy các tổng riêng trên cùng một màn hình. Chuỗi có vẻ hội tụ hay phân kỳ? Nếu hội tụ, tìm tổng. Nếu phân kỳ, giải thích tại sao.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\cos n\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (11–14):</em> Tìm ít nhất 10 tổng riêng của chuỗi. Vẽ dãy các số hạng và dãy các tổng riêng trên cùng một màn hình. Chuỗi có vẻ hội tụ hay phân kỳ? Nếu hội tụ, tìm tổng. Nếu phân kỳ, giải thích tại sao.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac n{\\sqrt{n^2+4}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (11–14):</em> Tìm ít nhất 10 tổng riêng của chuỗi. Vẽ dãy các số hạng và dãy các tổng riêng trên cùng một màn hình. Chuỗi có vẻ hội tụ hay phân kỳ? Nếu hội tụ, tìm tổng. Nếu phân kỳ, giải thích tại sao.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{7^{n+1}}{10^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p>Cho <span class=\"math inline\">\\(a_n=\\dfrac{2n}{3n+1}\\)</span>.</p>\n<p>(a) Xác định dãy <span class=\"math inline\">\\(\\{a_n\\}\\)</span> có hội tụ hay không.</p>\n<p>(b) Xác định chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}a_n\\)</span> có hội tụ hay không.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p>(a) Giải thích sự khác nhau giữa <span class=\"math inline\">\\(\\displaystyle\\sum_{i=1}^{n}a_i\\)</span> và <span class=\"math inline\">\\(\\displaystyle\\sum_{j=1}^{n}a_j\\)</span>.</p>\n<p>(b) Giải thích sự khác nhau giữa <span class=\"math inline\">\\(\\displaystyle\\sum_{i=1}^{n}a_i\\)</span> và <span class=\"math inline\">\\(\\displaystyle\\sum_{i=1}^{n}a_j\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Xác định chuỗi hội tụ hay phân kỳ bằng cách biểu diễn <span class=\"math inline\">\\(s_n\\)</span> thành tổng khử liên tiếp như trong Ví dụ 2. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac1{n+2}-\\frac1n\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Xác định chuỗi hội tụ hay phân kỳ bằng cách biểu diễn <span class=\"math inline\">\\(s_n\\)</span> thành tổng khử liên tiếp như trong Ví dụ 2. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=4}^{\\infty}\\left(\\frac1{\\sqrt n}-\\frac1{\\sqrt{n+1}}\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Xác định chuỗi hội tụ hay phân kỳ bằng cách biểu diễn <span class=\"math inline\">\\(s_n\\)</span> thành tổng khử liên tiếp như trong Ví dụ 2. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac3{n(n+3)}\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Xác định chuỗi hội tụ hay phân kỳ bằng cách biểu diễn <span class=\"math inline\">\\(s_n\\)</span> thành tổng khử liên tiếp như trong Ví dụ 2. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\ln\\frac n{n+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Xác định chuỗi hội tụ hay phân kỳ bằng cách biểu diễn <span class=\"math inline\">\\(s_n\\)</span> thành tổng khử liên tiếp như trong Ví dụ 2. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(e^{1/n}-e^{1/(n+1)}\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Xác định chuỗi hội tụ hay phân kỳ bằng cách biểu diễn <span class=\"math inline\">\\(s_n\\)</span> thành tổng khử liên tiếp như trong Ví dụ 2. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{n^3-n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(3-4+\\dfrac{16}3-\\dfrac{64}9+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(4+3+\\dfrac94+\\dfrac{27}{16}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(10-2+0.4-0.08+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(2+0.5+0.125+0.03125+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}12(0.73)^{n-1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac5{\\pi^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-3)^{n-1}}{4^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}\\frac{3^{n+1}}{(-2)^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{e^{2n}}{6^{n-1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (23–32):</em> Xác định chuỗi hình học hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{6\\cdot2^{2n-1}}{3^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\dfrac13+\\dfrac16+\\dfrac19+\\dfrac1{12}+\\dfrac1{15}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\dfrac12+\\dfrac23+\\dfrac34+\\dfrac45+\\dfrac56+\\dfrac67+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\dfrac25+\\dfrac4{25}+\\dfrac8{125}+\\dfrac{16}{625}+\\dfrac{32}{3125}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\dfrac13+\\dfrac29+\\dfrac1{27}+\\dfrac2{81}+\\dfrac1{243}+\\dfrac2{729}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{2+n}{1-2n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}\\frac{k^2}{k^2-2k+5}\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}3^{n+1}4^{-n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}[(-0.2)^n+(0.6)^{n-1}]\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{4+e^{-n}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{2^n+4^n}{e^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}(\\sin100)^k\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{1+(2/3)^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\ln\\left(\\frac{n^2+1}{2n^2+1}\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=0}^{\\infty}(\\sqrt2)^{-k}\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\arctan n\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac3{5^n}+\\frac2n\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac1{e^n}+\\frac1{n(n+1)}\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (33–50):</em> Xác định chuỗi hội tụ hay phân kỳ. Nếu hội tụ, tìm tổng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{e^n}{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Cho <span class=\"math inline\">\\(x=0.99999\\ldots\\)</span>.</p>\n<p>(a) Bạn cho rằng <span class=\"math inline\">\\(x&lt;1\\)</span> hay <span class=\"math inline\">\\(x=1\\)</span>?</p>\n<p>(b) Cộng một chuỗi hình học để tìm giá trị của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p>(c) Số 1 có bao nhiêu biểu diễn thập phân?</p>\n<p>(d) Những số nào có nhiều hơn một biểu diễn thập phân?</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p>Dãy các số hạng được xác định bởi <span class=\"math display\">\\[a_1=1,\\qquad a_n=(5-n)a_{n-1}.\\]</span> Tính <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}a_n\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (53–58):</em> Biểu diễn số đã cho dưới dạng tỷ số hai số nguyên.</p>\n<p><span class=\"math inline\">\\(0.\\overline8=0.8888\\ldots\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (53–58):</em> Biểu diễn số đã cho dưới dạng tỷ số hai số nguyên.</p>\n<p><span class=\"math inline\">\\(0.\\overline{46}=0.46464646\\ldots\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p><em>Yêu cầu chung (53–58):</em> Biểu diễn số đã cho dưới dạng tỷ số hai số nguyên.</p>\n<p><span class=\"math inline\">\\(2.\\overline{516}=2.516516516\\ldots\\)</span>.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p><em>Yêu cầu chung (53–58):</em> Biểu diễn số đã cho dưới dạng tỷ số hai số nguyên.</p>\n<p><span class=\"math inline\">\\(10.1\\overline{35}=10.135353535\\ldots\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p><em>Yêu cầu chung (53–58):</em> Biểu diễn số đã cho dưới dạng tỷ số hai số nguyên.</p>\n<p><span class=\"math inline\">\\(1.234\\overline{567}\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p><em>Yêu cầu chung (53–58):</em> Biểu diễn số đã cho dưới dạng tỷ số hai số nguyên.</p>\n<p><span class=\"math inline\">\\(5.\\overline{71358}\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p><em>Yêu cầu chung (59–66):</em> Tìm các giá trị của <span class=\"math inline\">\\(x\\)</span> để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}(-5)^n x^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p><em>Yêu cầu chung (59–66):</em> Tìm các giá trị của <span class=\"math inline\">\\(x\\)</span> để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}(x+2)^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p><em>Yêu cầu chung (59–66):</em> Tìm các giá trị của <span class=\"math inline\">\\(x\\)</span> để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}\\frac{(x-2)^n}{3^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p><em>Yêu cầu chung (59–66):</em> Tìm các giá trị của <span class=\"math inline\">\\(x\\)</span> để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}(-4)^n(x-5)^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p><em>Yêu cầu chung (59–66):</em> Tìm các giá trị của <span class=\"math inline\">\\(x\\)</span> để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}\\frac{2^n}{x^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p><em>Yêu cầu chung (59–66):</em> Tìm các giá trị của <span class=\"math inline\">\\(x\\)</span> để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}\\frac{x^n}{2^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p><em>Yêu cầu chung (59–66):</em> Tìm các giá trị của <span class=\"math inline\">\\(x\\)</span> để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}e^{nx}\\)</span>.</p>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p><em>Yêu cầu chung (59–66):</em> Tìm các giá trị của <span class=\"math inline\">\\(x\\)</span> để chuỗi hội tụ. Tìm tổng của chuỗi ứng với những giá trị đó của <span class=\"math inline\">\\(x\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}\\frac{\\sin^n x}{3^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 67,
+      "content": "<p><strong>67.</strong></p>\n<p><em>Yêu cầu chung (67–68):</em> Dùng lệnh phân tích thành phân thức đơn giản của một hệ đại số máy tính để tìm biểu thức thuận tiện cho tổng riêng; sau đó dùng biểu thức này tìm tổng của chuỗi. Kiểm tra bằng cách dùng CAS tính tổng trực tiếp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{3n^2+3n+1}{(n^2+n)^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 68,
+      "content": "<p><strong>68.</strong></p>\n<p><em>Yêu cầu chung (67–68):</em> Dùng lệnh phân tích thành phân thức đơn giản của một hệ đại số máy tính để tìm biểu thức thuận tiện cho tổng riêng; sau đó dùng biểu thức này tìm tổng của chuỗi. Kiểm tra bằng cách dùng CAS tính tổng trực tiếp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=3}^{\\infty}\\frac1{n^5-5n^3+4n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 69,
+      "content": "<p><strong>69.</strong></p>\n<p>Nếu tổng riêng thứ <span class=\"math inline\">\\(n\\)</span> của chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}a_n\\)</span> là <span class=\"math display\">\\[s_n=\\frac{n-1}{n+1},\\]</span> hãy tìm <span class=\"math inline\">\\(a_n\\)</span> và <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}a_n\\)</span>.</p>\n"
+    },
+    {
+      "number": 70,
+      "content": "<p><strong>70.</strong></p>\n<p>Nếu tổng riêng thứ <span class=\"math inline\">\\(n\\)</span> của chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}a_n\\)</span> là <span class=\"math inline\">\\(s_n=3-n2^{-n}\\)</span>, hãy tìm <span class=\"math inline\">\\(a_n\\)</span> và <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}a_n\\)</span>.</p>\n"
+    },
+    {
+      "number": 71,
+      "content": "<p><strong>71.</strong></p>\n<p>Bác sĩ kê thuốc kháng sinh 100 mg, uống mỗi tám giờ. Biết cơ thể đào thải 75% lượng thuốc trong tám giờ.</p>\n<p>(a) Ngay sau khi uống viên thứ hai, cơ thể có bao nhiêu thuốc? Sau viên thứ ba thì sao?</p>\n<p>(b) Nếu <span class=\"math inline\">\\(Q_n\\)</span> là lượng kháng sinh trong cơ thể ngay sau khi uống viên thứ <span class=\"math inline\">\\(n\\)</span>, hãy lập phương trình biểu diễn <span class=\"math inline\">\\(Q_{n+1}\\)</span> theo <span class=\"math inline\">\\(Q_n\\)</span>.</p>\n<p>(c) Về lâu dài, lượng kháng sinh còn lại trong cơ thể là bao nhiêu?</p>\n"
+    },
+    {
+      "number": 72,
+      "content": "<p><strong>72.</strong></p>\n<p>Một bệnh nhân được tiêm thuốc mỗi 12 giờ. Ngay trước mỗi lần tiêm, nồng độ thuốc đã giảm 90%; liều mới làm nồng độ tăng thêm <span class=\"math inline\">\\(1.5\\)</span> mg/L.</p>\n<p>(a) Nồng độ sau ba liều là bao nhiêu?</p>\n<p>(b) Nếu <span class=\"math inline\">\\(C_n\\)</span> là nồng độ sau liều thứ <span class=\"math inline\">\\(n\\)</span>, tìm công thức của <span class=\"math inline\">\\(C_n\\)</span> theo <span class=\"math inline\">\\(n\\)</span>.</p>\n<p>(c) Nồng độ giới hạn là bao nhiêu?</p>\n"
+    },
+    {
+      "number": 73,
+      "content": "<p><strong>73.</strong></p>\n<p>Một bệnh nhân uống 150 mg thuốc vào cùng thời điểm mỗi ngày. Biết cơ thể đào thải 95% lượng thuốc trong 24 giờ.</p>\n<p>(a) Sau viên thứ ba, cơ thể có bao nhiêu thuốc? Sau viên thứ <span class=\"math inline\">\\(n\\)</span> thì sao?</p>\n<p>(b) Về lâu dài, lượng thuốc còn lại trong cơ thể là bao nhiêu?</p>\n"
+    },
+    {
+      "number": 74,
+      "content": "<p><strong>74.</strong></p>\n<p>Sau khi tiêm một liều insulin <span class=\"math inline\">\\(D\\)</span>, nồng độ insulin trong cơ thể bệnh nhân suy giảm theo hàm mũ và có thể viết là <span class=\"math inline\">\\(De^{-at}\\)</span>, trong đó <span class=\"math inline\">\\(t\\)</span> tính bằng giờ, <span class=\"math inline\">\\(a\\)</span> là hằng số dương.</p>\n<p>(a) Nếu cứ mỗi <span class=\"math inline\">\\(T\\)</span> giờ lại tiêm liều <span class=\"math inline\">\\(D\\)</span>, hãy viết biểu thức tính tổng các nồng độ tồn dư ngay trước lần tiêm thứ <span class=\"math inline\">\\((n+1)\\)</span>.</p>\n<p>(b) Xác định nồng độ giới hạn ngay trước lần tiêm.</p>\n<p>(c) Nếu nồng độ insulin phải luôn lớn hơn hoặc bằng giá trị tới hạn <span class=\"math inline\">\\(C\\)</span>, hãy xác định liều nhỏ nhất <span class=\"math inline\">\\(D\\)</span> theo <span class=\"math inline\">\\(C\\)</span>, <span class=\"math inline\">\\(a\\)</span> và <span class=\"math inline\">\\(T\\)</span>.</p>\n"
+    },
+    {
+      "number": 75,
+      "content": "<p><strong>75.</strong></p>\n<p>Khi tiền được chi để mua hàng hóa và dịch vụ, người nhận tiền cũng chi tiêu một phần số tiền đó. Những người nhận khoản chi tiếp theo lại chi một phần, v.v. Các nhà kinh tế gọi phản ứng dây chuyền này là <em>hiệu ứng số nhân</em>. Trong một cộng đồng giả định biệt lập, chính quyền địa phương khởi đầu bằng việc chi <span class=\"math inline\">\\(D\\)</span> đô la. Giả sử mỗi người nhận tiền chi <span class=\"math inline\">\\(100c\\%\\)</span> và tiết kiệm <span class=\"math inline\">\\(100s\\%\\)</span> số tiền nhận được. Các giá trị <span class=\"math inline\">\\(c\\)</span> và <span class=\"math inline\">\\(s\\)</span> lần lượt được gọi là <em>xu hướng tiêu dùng cận biên</em> và <em>xu hướng tiết kiệm cận biên</em>; dĩ nhiên, <span class=\"math inline\">\\(c+s=1\\)</span>.</p>\n<p>(a) Gọi <span class=\"math inline\">\\(S_n\\)</span> là tổng chi tiêu phát sinh sau <span class=\"math inline\">\\(n\\)</span> giao dịch. Tìm phương trình cho <span class=\"math inline\">\\(S_n\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(\\lim_{n\\to\\infty}S_n=kD\\)</span>, trong đó <span class=\"math inline\">\\(k=1/s\\)</span>. Số <span class=\"math inline\">\\(k\\)</span> được gọi là <em>số nhân</em>. Số nhân bằng bao nhiêu nếu xu hướng tiêu dùng cận biên là 80%?</p>\n<p><em>Ghi chú.</em> Chính phủ liên bang dùng nguyên lý này để biện minh cho chi tiêu thâm hụt. Các ngân hàng dùng nguyên lý này để biện minh cho việc cho vay một tỷ lệ lớn số tiền nhận được dưới dạng tiền gửi.</p>\n"
+    },
+    {
+      "number": 76,
+      "content": "<p><strong>76.</strong></p>\n<p>Một quả bóng có tính chất: mỗi khi rơi từ độ cao <span class=\"math inline\">\\(h\\)</span> xuống một mặt phẳng cứng, nằm ngang, nó nảy lên đến độ cao <span class=\"math inline\">\\(rh\\)</span>, trong đó <span class=\"math inline\">\\(0&lt;r&lt;1\\)</span>. Giả sử thả bóng từ độ cao ban đầu <span class=\"math inline\">\\(H\\)</span> mét.</p>\n<p>(a) Giả sử bóng tiếp tục nảy vô hạn lần, tìm tổng quãng đường bóng đi được.</p>\n<p>(b) Tính tổng thời gian bóng chuyển động. (Dùng tính chất: bóng rơi được <span class=\"math inline\">\\(\\frac12gt^2\\)</span> mét trong <span class=\"math inline\">\\(t\\)</span> giây.)</p>\n<p>(c) Giả sử mỗi lần bóng chạm mặt phẳng với vận tốc <span class=\"math inline\">\\(v\\)</span>, nó nảy lên với vận tốc <span class=\"math inline\">\\(-kv\\)</span>, trong đó <span class=\"math inline\">\\(0&lt;k&lt;1\\)</span>. Sau bao lâu bóng dừng lại?</p>\n"
+    },
+    {
+      "number": 77,
+      "content": "<p><strong>77.</strong></p>\n<p>Tìm <span class=\"math inline\">\\(c\\)</span> nếu <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}(1+c)^{-n}=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 78,
+      "content": "<p><strong>78.</strong></p>\n<p>Tìm <span class=\"math inline\">\\(c\\)</span> sao cho <span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}e^{nc}=10\\)</span>.</p>\n"
+    },
+    {
+      "number": 79,
+      "content": "<p><strong>79.</strong></p>\n<p><em>Yêu cầu chung (79–81):</em> Trong Ví dụ 8, ta đã chứng minh chuỗi điều hòa phân kỳ. Sau đây là phác thảo các cách chứng minh khác. Trong mỗi trường hợp, giả sử chuỗi hội tụ với tổng <span class=\"math inline\">\\(S\\)</span>, rồi chỉ ra giả thiết này dẫn đến mâu thuẫn.</p>\n<p><span class=\"math display\">\\[\\begin{aligned}\nS&amp;=\\left(1+\\frac12\\right)+\\left(\\frac13+\\frac14\\right)+\\left(\\frac15+\\frac16\\right)+\\cdots\\\\\n&amp;&gt;\\left(\\frac12+\\frac12\\right)+\\left(\\frac14+\\frac14\\right)+\\left(\\frac16+\\frac16\\right)+\\cdots=S.\n\\end{aligned}\\]</span></p>\n"
+    },
+    {
+      "number": 80,
+      "content": "<p><strong>80.</strong></p>\n<p><em>Yêu cầu chung (79–81):</em> Trong Ví dụ 8, ta đã chứng minh chuỗi điều hòa phân kỳ. Sau đây là phác thảo các cách chứng minh khác. Trong mỗi trường hợp, giả sử chuỗi hội tụ với tổng <span class=\"math inline\">\\(S\\)</span>, rồi chỉ ra giả thiết này dẫn đến mâu thuẫn.</p>\n<p><span class=\"math display\">\\[\\begin{aligned}\nS&amp;=1+\\left(\\frac12+\\frac13+\\frac14\\right)+\\left(\\frac15+\\frac16+\\frac17\\right)\\\\\n&amp;\\quad+\\left(\\frac18+\\frac19+\\frac1{10}\\right)+\\cdots\\\\\n&amp;&gt;1+\\frac33+\\frac36+\\frac39+\\cdots=1+S.\n\\end{aligned}\\]</span> <em>Gợi ý:</em> Trước hết chứng minh <span class=\"math inline\">\\(\\dfrac1{n-1}+\\dfrac1{n+1}&gt;\\dfrac2n\\)</span>.</p>\n"
+    },
+    {
+      "number": 81,
+      "content": "<p><strong>81.</strong></p>\n<p><em>Yêu cầu chung (79–81):</em> Trong Ví dụ 8, ta đã chứng minh chuỗi điều hòa phân kỳ. Sau đây là phác thảo các cách chứng minh khác. Trong mỗi trường hợp, giả sử chuỗi hội tụ với tổng <span class=\"math inline\">\\(S\\)</span>, rồi chỉ ra giả thiết này dẫn đến mâu thuẫn.</p>\n<p><span class=\"math display\">\\[\\begin{aligned}\ne^{1+1/2+1/3+\\cdots+1/n}&amp;=e^1e^{1/2}e^{1/3}\\cdots e^{1/n}\\\\\n&amp;&gt; (1+1)\\left(1+\\frac12\\right)\\left(1+\\frac13\\right)\\cdots\\left(1+\\frac1n\\right)=n+1.\n\\end{aligned}\\]</span> <em>Gợi ý:</em> Trước hết chứng minh <span class=\"math inline\">\\(e^x&gt;1+x\\)</span>.</p>\n"
+    },
+    {
+      "number": 82,
+      "content": "<p><strong>82.</strong></p>\n<p>Vẽ các đường cong <span class=\"math inline\">\\(y=x^n\\)</span>, <span class=\"math inline\">\\(0\\le x\\le1\\)</span>, với <span class=\"math inline\">\\(n=0,1,2,3,4,\\ldots\\)</span> trên cùng màn hình. Bằng cách tính diện tích giữa các đường cong liên tiếp, hãy minh họa bằng hình học kết quả trong Ví dụ 2: <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}\\frac1{n(n+1)}=1.\\]</span></p>\n<p><em>Dùng công cụ vẽ đồ thị.</em></p>\n"
+    },
+    {
+      "number": 83,
+      "content": "<p><strong>83.</strong></p>\n<p>Hình vẽ cho hai đường tròn <span class=\"math inline\">\\(C\\)</span> và <span class=\"math inline\">\\(D\\)</span> bán kính 1, tiếp xúc nhau tại <span class=\"math inline\">\\(P\\)</span>. Đường thẳng <span class=\"math inline\">\\(T\\)</span> là tiếp tuyến chung; <span class=\"math inline\">\\(C_1\\)</span> là đường tròn tiếp xúc với <span class=\"math inline\">\\(C\\)</span>, <span class=\"math inline\">\\(D\\)</span> và <span class=\"math inline\">\\(T\\)</span>; <span class=\"math inline\">\\(C_2\\)</span> tiếp xúc với <span class=\"math inline\">\\(C\\)</span>, <span class=\"math inline\">\\(D\\)</span> và <span class=\"math inline\">\\(C_1\\)</span>; <span class=\"math inline\">\\(C_3\\)</span> tiếp xúc với <span class=\"math inline\">\\(C\\)</span>, <span class=\"math inline\">\\(D\\)</span> và <span class=\"math inline\">\\(C_2\\)</span>. Tiếp tục quy trình này vô hạn lần, ta được dãy vô hạn các đường tròn <span class=\"math inline\">\\(\\{C_n\\}\\)</span>. Tìm biểu thức đường kính của <span class=\"math inline\">\\(C_n\\)</span>, qua đó cho một minh họa hình học khác của Ví dụ 2.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-2-34b4518a/b83.png\" alt=\"image\" /><br />\nHình cho Bài tập 83.</p>\n</div>\n<p><em>Kết quả Ví dụ 2:</em> <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}1/[n(n+1)]=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 84,
+      "content": "<p><strong>84.</strong></p>\n<p>Cho tam giác vuông <span class=\"math inline\">\\(ABC\\)</span> có <span class=\"math inline\">\\(\\angle A=\\theta\\)</span> và <span class=\"math inline\">\\(|AC|=b\\)</span>. Kẻ <span class=\"math inline\">\\(CD\\perp AB\\)</span>, <span class=\"math inline\">\\(DE\\perp BC\\)</span>, <span class=\"math inline\">\\(EF\\perp AB\\)</span>, rồi tiếp tục vô hạn lần như hình. Tìm tổng độ dài tất cả các đoạn vuông góc <span class=\"math display\">\\[|CD|+|DE|+|EF|+|FG|+\\cdots\\]</span> theo <span class=\"math inline\">\\(b\\)</span> và <span class=\"math inline\">\\(\\theta\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-2-34b4518a/b84.png\" alt=\"image\" /><br />\nHình cho Bài tập 84.</p>\n</div>\n"
+    },
+    {
+      "number": 85,
+      "content": "<p><strong>85.</strong></p>\n<p>Phép tính sau sai ở đâu? <span class=\"math display\">\\[\\begin{aligned}\n0&amp;=0+0+0+\\cdots\\\\\n&amp;=(1-1)+(1-1)+(1-1)+\\cdots\\\\\n&amp;=1-1+1-1+1-1+\\cdots\\\\\n&amp;=1+(-1+1)+(-1+1)+(-1+1)+\\cdots\\\\\n&amp;=1+0+0+0+\\cdots=1.\n\\end{aligned}\\]</span> (Guido Ubaldus cho rằng điều này chứng minh sự tồn tại của Thượng đế vì “một cái gì đó đã được tạo ra từ hư vô”.)</p>\n"
+    },
+    {
+      "number": 86,
+      "content": "<p><strong>86.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}a_n\\)</span> (với <span class=\"math inline\">\\(a_n\\ne0\\)</span>) là một chuỗi hội tụ. Chứng minh <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}1/a_n\\)</span> phân kỳ.</p>\n"
+    },
+    {
+      "number": 87,
+      "content": "<p><strong>87.</strong></p>\n<p>(a) Chứng minh phần (i) của Định lý 8.</p>\n<p>(b) Chứng minh phần (iii) của Định lý 8.</p>\n<p>Nếu <span class=\"math inline\">\\(\\sum a_n\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> là các chuỗi hội tụ, thì các chuỗi <span class=\"math inline\">\\(\\sum ca_n\\)</span> (với <span class=\"math inline\">\\(c\\)</span> là hằng số), <span class=\"math inline\">\\(\\sum(a_n+b_n)\\)</span> và <span class=\"math inline\">\\(\\sum(a_n-b_n)\\)</span> cũng hội tụ, và <span class=\"math display\">\\[\\begin{aligned}\n\\text{(i)}\\quad&amp;\\sum_{n=1}^{\\infty}ca_n=c\\sum_{n=1}^{\\infty}a_n,\\\\\n\\text{(ii)}\\quad&amp;\\sum_{n=1}^{\\infty}(a_n+b_n)=\\sum_{n=1}^{\\infty}a_n+\\sum_{n=1}^{\\infty}b_n,\\\\\n\\text{(iii)}\\quad&amp;\\sum_{n=1}^{\\infty}(a_n-b_n)=\\sum_{n=1}^{\\infty}a_n-\\sum_{n=1}^{\\infty}b_n.\n\\end{aligned}\\]</span></p>\n"
+    },
+    {
+      "number": 88,
+      "content": "<p><strong>88.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\sum a_n\\)</span> phân kỳ và <span class=\"math inline\">\\(c\\ne0\\)</span>, chứng minh <span class=\"math inline\">\\(\\sum ca_n\\)</span> phân kỳ.</p>\n"
+    },
+    {
+      "number": 89,
+      "content": "<p><strong>89.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\sum a_n\\)</span> hội tụ và <span class=\"math inline\">\\(\\sum b_n\\)</span> phân kỳ, chứng minh <span class=\"math inline\">\\(\\sum(a_n+b_n)\\)</span> phân kỳ. [<em>Gợi ý:</em> Chứng minh bằng phản chứng.]</p>\n"
+    },
+    {
+      "number": 90,
+      "content": "<p><strong>90.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\sum a_n\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> đều phân kỳ, thì <span class=\"math inline\">\\(\\sum(a_n+b_n)\\)</span> có nhất thiết phân kỳ không?</p>\n"
+    },
+    {
+      "number": 91,
+      "content": "<p><strong>91.</strong></p>\n<p>Giả sử chuỗi <span class=\"math inline\">\\(\\sum a_n\\)</span> có các số hạng dương và mọi tổng riêng <span class=\"math inline\">\\(s_n\\)</span> đều thỏa <span class=\"math inline\">\\(s_n\\le1000\\)</span>. Giải thích tại sao <span class=\"math inline\">\\(\\sum a_n\\)</span> phải hội tụ.</p>\n"
+    },
+    {
+      "number": 92,
+      "content": "<p><strong>92.</strong></p>\n<p>Dãy Fibonacci đã được định nghĩa ở §11.1 bởi <span class=\"math display\">\\[f_1=1,\\qquad f_2=1,\\qquad f_n=f_{n-1}+f_{n-2},\\qquad n\\ge3.\\]</span> Chứng minh từng khẳng định sau đúng:</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\frac1{f_{n-1}f_{n+1}}=\\frac1{f_{n-1}f_n}-\\frac1{f_nf_{n+1}}\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{f_{n-1}f_{n+1}}=1\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac{f_n}{f_{n-1}f_{n+1}}=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 93,
+      "content": "<p><strong>93.</strong></p>\n<p><strong>Tập Cantor</strong>, đặt theo tên nhà toán học Đức Georg Cantor (1845–1918), được xây dựng như sau. Bắt đầu với đoạn đóng <span class=\"math inline\">\\([0,1]\\)</span>, bỏ khoảng mở <span class=\"math inline\">\\((1/3,2/3)\\)</span>. Còn lại hai đoạn <span class=\"math inline\">\\([0,1/3]\\)</span> và <span class=\"math inline\">\\([2/3,1]\\)</span>; ta bỏ khoảng mở ở một phần ba chính giữa của mỗi đoạn. Còn lại bốn đoạn, và lại bỏ khoảng mở ở một phần ba chính giữa của mỗi đoạn ấy. Tiếp tục quy trình vô hạn lần: ở mỗi bước, bỏ khoảng mở ở một phần ba chính giữa của mọi đoạn còn lại từ bước trước. Tập Cantor gồm những số còn lại trong <span class=\"math inline\">\\([0,1]\\)</span> sau khi đã bỏ tất cả các khoảng nói trên.</p>\n<p>(a) Chứng minh tổng độ dài tất cả các khoảng bị bỏ đi bằng 1. Mặc dù vậy, tập Cantor chứa vô hạn số. Hãy cho ví dụ một số số thuộc tập Cantor.</p>\n<p>(b) <strong>Thảm Sierpiński</strong> là đối tượng hai chiều tương ứng với tập Cantor. Nó được xây dựng bằng cách bỏ hình vuông ở chính giữa, chiếm một phần chín diện tích của hình vuông cạnh 1, rồi bỏ phần chính giữa của tám hình vuông nhỏ hơn còn lại, v.v. (Hình vẽ cho ba bước đầu của quá trình.) Chứng minh tổng diện tích các hình vuông bị bỏ đi bằng 1. Điều này suy ra thảm Sierpiński có diện tích bằng 0.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-2-34b4518a/b93.png\" alt=\"image\" /><br />\nHình cho Bài tập 93. Ba bước đầu của quá trình xây dựng thảm Sierpiński.</p>\n</div>\n"
+    },
+    {
+      "number": 94,
+      "content": "<p><strong>94.</strong></p>\n<p>(a) Dãy <span class=\"math inline\">\\(\\{a_n\\}\\)</span> được xác định truy hồi bởi <span class=\"math display\">\\[a_n=\\frac12(a_{n-1}+a_{n-2}),\\qquad n\\ge3,\\]</span> trong đó <span class=\"math inline\">\\(a_1\\)</span>, <span class=\"math inline\">\\(a_2\\)</span> là các số thực tùy ý. Thử các giá trị khác nhau của <span class=\"math inline\">\\(a_1\\)</span>, <span class=\"math inline\">\\(a_2\\)</span> và dùng máy tính để phỏng đoán giới hạn của dãy.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(\\lim_{n\\to\\infty}a_n\\)</span> theo <span class=\"math inline\">\\(a_1\\)</span>, <span class=\"math inline\">\\(a_2\\)</span> bằng cách biểu diễn <span class=\"math inline\">\\(a_{n+1}-a_n\\)</span> theo <span class=\"math inline\">\\(a_2-a_1\\)</span>, rồi tính tổng một chuỗi.</p>\n"
+    },
+    {
+      "number": 95,
+      "content": "<p><strong>95.</strong></p>\n<p>Xét chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac n{(n+1)!}\\)</span>.</p>\n<p>(a) Tìm các tổng riêng <span class=\"math inline\">\\(s_1,s_2,s_3,s_4\\)</span>. Bạn có nhận ra các mẫu số không? Dùng quy luật để phỏng đoán công thức cho <span class=\"math inline\">\\(s_n\\)</span>.</p>\n<p>(b) Dùng quy nạp toán học để chứng minh phỏng đoán của bạn.</p>\n<p>(c) Chứng minh chuỗi vô hạn đã cho hội tụ và tìm tổng.</p>\n"
+    },
+    {
+      "number": 96,
+      "content": "<p><strong>96.</strong></p>\n<p>Hình vẽ có vô hạn đường tròn tiến đến các đỉnh của một tam giác đều; mỗi đường tròn tiếp xúc với những đường tròn khác và các cạnh của tam giác. Nếu tam giác có cạnh dài 1, hãy tìm tổng diện tích các hình tròn.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-2-34b4518a/b96.png\" alt=\"image\" /><br />\nHình cho Bài tập 96.</p>\n</div>\n"
+    }
+  ]
+}
