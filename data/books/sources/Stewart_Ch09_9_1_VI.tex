@@ -1,0 +1,252 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Giải tích §9.1 — Mô hình hóa bằng phương trình vi phân}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 9. Phương trình vi phân}\fancyhead[R]{\small §9.1}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{5\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Chương 9 — Phương trình vi phân}\end{center}
+\fig[1]{chapter}{Băng biển là một thành phần quan trọng của hệ sinh thái Trái Đất. Trong Bài tập 9.3.56, bạn sẽ thiết lập một phương trình vi phân mô hình hóa sự thay đổi độ dày của băng biển theo thời gian. Ảnh: © Alexey Seafarer / Shutterstock.com.}
+Có lẽ ứng dụng quan trọng nhất của giải tích là ứng dụng vào phương trình vi phân. Khi các nhà khoa học tự nhiên hoặc khoa học xã hội sử dụng giải tích, phần lớn là để phân tích một phương trình vi phân nảy sinh trong quá trình mô hình hóa một hiện tượng mà họ đang nghiên cứu. Mặc dù thường không thể tìm được một công thức tường minh cho nghiệm của phương trình vi phân, ta sẽ thấy rằng các phương pháp đồ thị và phương pháp số vẫn cung cấp những thông tin cần thiết.
+
+\section*{9.1 — Mô hình hóa bằng phương trình vi phân}
+Khi mô tả quá trình mô hình hóa trong Chương 1, ta đã nói đến việc xây dựng mô hình toán học cho một bài toán thực tế bằng suy luận trực giác về hiện tượng hoặc từ một định luật vật lý dựa trên bằng chứng thực nghiệm. Mô hình toán học thường có dạng một \textit{phương trình vi phân}, nghĩa là một phương trình chứa một hàm chưa biết và một số đạo hàm của hàm đó. Điều này không có gì đáng ngạc nhiên, vì trong một tình huống thực tế, ta thường nhận thấy có những thay đổi xảy ra và muốn dự đoán diễn biến tương lai dựa trên sự biến thiên của các giá trị hiện tại. Trước hết, ta xét một số ví dụ về cách phương trình vi phân xuất hiện khi mô hình hóa các hiện tượng vật lý.
+
+\textit{Ghi chú.} Đây là lúc thích hợp để đọc (hoặc đọc lại) phần bàn luận về mô hình hóa toán học ở Mục 1.2.
+
+\subsection*{Các mô hình tăng trưởng dân số}
+Một mô hình tăng trưởng dân số dựa trên giả thiết rằng dân số tăng với tốc độ tỉ lệ với quy mô dân số. Giả thiết này hợp lý đối với một quần thể vi khuẩn hoặc động vật trong những điều kiện lý tưởng: môi trường không bị giới hạn, dinh dưỡng đầy đủ, không có loài săn mồi và miễn nhiễm với bệnh tật.
+
+Ta xác định và đặt tên cho các biến trong mô hình như sau:
+\[t=\text{thời gian}\qquad\text{(biến độc lập)},\]
+\[P=\text{số cá thể trong quần thể}\qquad\text{(biến phụ thuộc)}.\]
+Tốc độ tăng dân số là đạo hàm $dP/dt$. Vì vậy, giả thiết tốc độ tăng dân số tỉ lệ với quy mô dân số được viết thành phương trình
+\[\frac{dP}{dt}=kP,\tag{1}\]
+trong đó $k$ là hằng số tỉ lệ. Phương trình (1) là mô hình tăng trưởng dân số đầu tiên của ta; đây là một phương trình vi phân vì nó chứa hàm chưa biết $P$ và đạo hàm $dP/dt$ của hàm đó.
+
+Sau khi xây dựng mô hình, ta xem xét những hệ quả của nó. Nếu loại trừ quần thể có số cá thể bằng không thì $P(t)>0$ với mọi $t$. Do đó, nếu $k>0$, Phương trình (1) cho thấy $P'(t)>0$ với mọi $t$. Nghĩa là dân số luôn tăng. Thực ra, khi $P(t)$ tăng, Phương trình (1) cho thấy $dP/dt$ cũng tăng. Nói cách khác, tốc độ tăng dân số tăng lên khi dân số tăng.
+
+Bây giờ ta tìm nghiệm của Phương trình (1). Phương trình này yêu cầu tìm một hàm có đạo hàm bằng một hằng số nhân với chính hàm đó. Từ Chương 3, ta biết các hàm mũ có tính chất này. Thật vậy, nếu $P(t)=Ce^{kt}$ thì
+\[P'(t)=C(ke^{kt})=k(Ce^{kt})=kP(t).\]
+Vậy mọi hàm mũ có dạng $P(t)=Ce^{kt}$ đều là nghiệm của Phương trình (1). Ở Mục 9.4, ta sẽ thấy không có nghiệm nào khác.
+
+Cho $C$ thay đổi trên toàn bộ các số thực, ta thu được \textit{họ nghiệm} $P(t)=Ce^{kt}$ với đồ thị như Hình 1. Nhưng dân số chỉ nhận các giá trị dương nên ta chỉ quan tâm đến những nghiệm có $C>0$.
+\fig[.42]{fig01}{Hình 1. Họ nghiệm của $dP/dt=kP$.}
+Nếu chỉ xét các giá trị $t$ lớn hơn thời điểm ban đầu $t=0$, Hình 2 biểu diễn các nghiệm có ý nghĩa vật lý. Cho $t=0$, ta được $P(0)=Ce^{k\cdot0}=C$, nên hằng số $C$ chính là dân số ban đầu $P(0)$.
+\fig[.42]{fig02}{Hình 2. Họ nghiệm $P(t)=Ce^{kt}$ với $C>0$ và $t\ge0$.}
+Phương trình (1) thích hợp để mô hình hóa sự tăng trưởng dân số trong điều kiện lý tưởng, nhưng một mô hình thực tế hơn phải phản ánh việc mỗi môi trường đều có nguồn tài nguyên hữu hạn. Nhiều quần thể ban đầu tăng trưởng theo hàm mũ, sau đó dần ổn định khi tiến gần đến \textit{sức chứa của môi trường} $M$ (hoặc giảm về $M$ nếu từng vượt quá $M$). Để xét được cả hai xu hướng, mô hình cần thỏa mãn hai giả thiết sau:
+\begin{itemize}
+\item $dP/dt\approx kP$ nếu $P$ nhỏ: ban đầu, tốc độ tăng tỉ lệ với $P$.
+\item $dP/dt<0$ nếu $P>M$: dân số giảm nếu vượt quá $M$.
+\end{itemize}
+Một cách kết hợp cả hai giả thiết là giả sử tốc độ tăng dân số tỉ lệ với dân số và với hiệu giữa sức chứa của môi trường và dân số. Phương trình vi phân tương ứng là $dP/dt=cP(M-P)$, trong đó $c$ là hằng số tỉ lệ; tương đương,
+\[\frac{dP}{dt}=kP\left(1-\frac{P}{M}\right),\qquad k=cM.\tag{2}\]
+Chú ý rằng nếu $P$ nhỏ so với $M$ thì $P/M$ gần bằng 0 và do đó $dP/dt\approx kP$. Nếu $P>M$ thì $1-P/M$ âm nên $dP/dt<0$.
+
+Phương trình (2) được gọi là \textit{phương trình vi phân logistic}; nhà sinh học toán học người Hà Lan Pierre-François Verhulst đề xuất phương trình này vào những năm 1840 để mô hình hóa tăng trưởng dân số thế giới. Ta sẽ xây dựng các kỹ thuật tìm nghiệm tường minh của phương trình logistic ở Mục 9.4. Tuy nhiên, ngay lúc này, ta đã có thể suy ra các đặc trưng định tính của nghiệm trực tiếp từ Phương trình (2). Trước hết, các hàm hằng $P(t)=0$ và $P(t)=M$ là nghiệm, vì trong mỗi trường hợp một trong các thừa số ở vế phải của Phương trình (2) bằng 0. Điều này có ý nghĩa vật lý rõ ràng: nếu dân số bằng 0 hoặc bằng sức chứa của môi trường thì nó giữ nguyên giá trị ấy. Nói chung, các nghiệm hằng của phương trình vi phân, như hai nghiệm này, được gọi là \textbf{nghiệm cân bằng}.
+
+Nếu dân số ban đầu $P(0)$ nằm giữa 0 và $M$ thì vế phải của Phương trình (2) dương, nên $dP/dt>0$ và dân số tăng. Nếu dân số vượt quá sức chứa của môi trường ($P>M$) thì $1-P/M$ âm, nên $dP/dt<0$ và dân số giảm. Trong cả hai trường hợp, khi dân số tiến gần đến sức chứa ($P\to M$), ta có $dP/dt\to0$; nghĩa là dân số dần ổn định. Vì vậy, ta dự đoán các nghiệm của phương trình logistic có đồ thị giống Hình 3. Chú ý rằng các đồ thị rời xa nghiệm cân bằng $P=0$ và tiến về nghiệm cân bằng $P=M$.
+\fig[.5]{fig03}{Hình 3. Các nghiệm của phương trình logistic. Nhãn “equilibrium solutions” chỉ các nghiệm cân bằng $P=0$ và $P=M$.}
+
+\subsection*{Mô hình chuyển động của lò xo}
+Xét một ví dụ về mô hình trong khoa học tự nhiên: chuyển động của một vật có khối lượng $m$ gắn ở đầu một lò xo thẳng đứng (Hình 4). Ở Mục 6.4, ta đã xét định luật Hooke: nếu lò xo bị kéo giãn (hoặc nén) một đoạn $x$ so với chiều dài tự nhiên thì nó tác dụng một lực tỉ lệ với $x$:
+\[\text{lực hồi phục}=-kx,\]
+trong đó $k$ là một hằng số dương, được gọi là \textit{độ cứng lò xo}.
+\fig[.45]{fig04}{Hình 4. Vật khối lượng $m$ gắn vào lò xo thẳng đứng. “Equilibrium position”: vị trí cân bằng; $x$: li độ.}
+Nếu bỏ qua mọi lực cản bên ngoài (do sức cản không khí hoặc ma sát) thì theo định luật II Newton (lực bằng khối lượng nhân với gia tốc), ta có
+\[m\frac{d^2x}{dt^2}=-kx.\tag{3}\]
+\Needspace{7\baselineskip} Đây là một ví dụ về \textit{phương trình vi phân cấp hai}, vì nó chứa đạo hàm cấp hai. Ta thử suy ra dạng của nghiệm trực tiếp từ phương trình. Có thể viết lại Phương trình (3) thành
+\[\frac{d^2x}{dt^2}=-\frac{k}{m}x.\]
+Phương trình này cho biết đạo hàm cấp hai của $x$ tỉ lệ với $x$ nhưng trái dấu với $x$. Ta biết hai hàm có tính chất này: hàm sin và hàm cos. Thật vậy, mọi nghiệm của Phương trình (3) đều có thể viết dưới dạng tổ hợp của những hàm sin và cos thích hợp (xem Bài tập 16). Điều này không có gì đáng ngạc nhiên: lò xo phải dao động quanh vị trí cân bằng, nên sự xuất hiện của các hàm lượng giác là tự nhiên.
+
+\subsection*{Khái quát về phương trình vi phân}
+Nói chung, một \textbf{phương trình vi phân} là một phương trình chứa một hàm chưa biết và một hoặc nhiều đạo hàm của hàm đó. \textbf{Cấp} của phương trình vi phân là cấp của đạo hàm cao nhất xuất hiện trong phương trình. Vì vậy, các Phương trình (1), (2) là phương trình cấp một, còn Phương trình (3) là phương trình cấp hai. Trong cả ba phương trình này, biến độc lập được ký hiệu là $t$ và biểu thị thời gian, nhưng nói chung biến độc lập không nhất thiết phải biểu thị thời gian. Chẳng hạn, khi xét phương trình vi phân
+\[y'=xy,\tag{4}\]
+ta hiểu $y$ là một hàm chưa biết của $x$.
+
+Một hàm $f$ được gọi là một \textbf{nghiệm} của phương trình vi phân nếu phương trình được thỏa mãn khi thay $y=f(x)$ và các đạo hàm của nó vào phương trình. Vì vậy, $f$ là nghiệm của Phương trình (4) nếu
+\[f'(x)=xf(x)\]
+với mọi $x$ trong một khoảng nào đó.
+
+Khi được yêu cầu \textit{giải} một phương trình vi phân, ta cần tìm tất cả các nghiệm của phương trình. Ta đã giải một số phương trình vi phân đặc biệt đơn giản, cụ thể là những phương trình có dạng
+\[y'=f(x).\]
+Chẳng hạn, ta biết nghiệm tổng quát của phương trình vi phân
+\[y'=x^3\]
+là
+\[y=\frac{x^4}{4}+C,\]
+trong đó $C$ là một hằng số tùy ý.
+
+Tuy nhiên, nói chung việc giải phương trình vi phân không dễ dàng. Không có một kỹ thuật có hệ thống nào cho phép giải mọi phương trình vi phân. Dẫu vậy, ở Mục 9.2, ta sẽ biết cách phác họa đồ thị của nghiệm ngay cả khi chưa có công thức tường minh. Ta cũng sẽ học cách tìm các xấp xỉ số của nghiệm.
+
+\ex{1} Xác định xem hàm $y=x+1/x$ có phải là nghiệm của phương trình vi phân đã cho hay không.
+
+(a) $xy'+y=2x$. \qquad (b) $xy''+2y'=0$.
+\sol Đạo hàm cấp một và cấp hai của $y=x+1/x$ theo $x$ là $y'=1-1/x^2$ và $y''=2/x^3$.
+
+(a) Thay các biểu thức của $y$ và $y'$ vào vế trái của phương trình vi phân, ta được
+\[xy'+y=x\left(1-\frac1{x^2}\right)+\left(x+\frac1x\right)\]
+\[\phantom{xy'+y}=x-\frac1x+x+\frac1x=2x.\]
+Vì $2x$ bằng vế phải của phương trình vi phân nên $y=x+1/x$ là một nghiệm.
+
+(b) Thay $y'$ và $y''$ vào, vế trái trở thành
+\[xy''+2y'=x\left(\frac2{x^3}\right)+2\left(1-\frac1{x^2}\right)\]
+\[\phantom{xy''+2y'}=\frac2{x^2}+2-\frac2{x^2}=2,\]
+không bằng vế phải của phương trình vi phân. Do đó $y=x+1/x$ không phải là nghiệm.
+
+\ex{2} Chứng minh rằng mọi hàm thuộc họ
+\[y=\frac{1+ce^t}{1-ce^t}\]
+đều là nghiệm của phương trình vi phân $y'=\tfrac12(y^2-1)$.
+\sol Dùng quy tắc đạo hàm của thương để lấy đạo hàm biểu thức của $y$:
+\[y'=\frac{(1-ce^t)(ce^t)-(1+ce^t)(-ce^t)}{(1-ce^t)^2}\]
+\[\phantom{y'}=\frac{ce^t-c^2e^{2t}+ce^t+c^2e^{2t}}{(1-ce^t)^2}=\frac{2ce^t}{(1-ce^t)^2}.\]
+Vế phải của phương trình vi phân trở thành
+\[\frac12(y^2-1)=\frac12\left[\left(\frac{1+ce^t}{1-ce^t}\right)^2-1\right]\]
+\[\phantom{\frac12(y^2-1)}=\frac12\left[\frac{(1+ce^t)^2-(1-ce^t)^2}{(1-ce^t)^2}\right]\]
+\[\phantom{\frac12(y^2-1)}=\frac12\,\frac{4ce^t}{(1-ce^t)^2}=\frac{2ce^t}{(1-ce^t)^2}.\]
+Như vậy, hai vế của phương trình vi phân bằng nhau. Do đó, với mọi giá trị của $c$, hàm đã cho là một nghiệm của phương trình vi phân.
+
+Hình 5 biểu diễn đồ thị của bảy hàm thuộc họ nghiệm trong Ví dụ 2. Phương trình vi phân cho biết nếu $y\approx\pm1$ thì $y'\approx0$. Điều này thể hiện ở chỗ các đồ thị gần như nằm ngang ở gần các đường thẳng $y=1$ và $y=-1$.
+\fig[.42]{fig05}{Hình 5. Bảy đồ thị thuộc họ nghiệm trong Ví dụ 2.}
+Khi ứng dụng phương trình vi phân, ta thường quan tâm đến việc tìm một nghiệm thỏa mãn thêm một yêu cầu nào đó hơn là tìm một họ nghiệm (\textit{nghiệm tổng quát}). Trong nhiều bài toán vật lý, ta cần tìm một \textit{nghiệm riêng} thỏa mãn điều kiện có dạng $y(t_0)=y_0$. Đây được gọi là một \textbf{điều kiện ban đầu}; bài toán tìm một nghiệm của phương trình vi phân thỏa mãn điều kiện ban đầu được gọi là \textbf{bài toán giá trị ban đầu}.
+
+Về hình học, khi đặt một điều kiện ban đầu, ta xét họ các đường cong nghiệm và chọn đường đi qua điểm $(t_0,y_0)$. Về vật lý, điều này tương ứng với việc đo trạng thái của hệ tại thời điểm $t_0$, rồi dùng nghiệm của bài toán giá trị ban đầu để dự đoán diễn biến tương lai của hệ.
+
+\ex{3} Tìm một nghiệm của phương trình vi phân $y'=\tfrac12(y^2-1)$ thỏa mãn điều kiện ban đầu $y(0)=2$.
+\sol Từ Ví dụ 2, ta biết rằng với mọi giá trị của $c$, hàm
+\[y=\frac{1+ce^t}{1-ce^t}\]
+là một nghiệm của phương trình vi phân. Thay $t=0$ và $y=2$, ta được
+\[2=\frac{1+ce^0}{1-ce^0}=\frac{1+c}{1-c}.\]
+Giải phương trình này theo $c$, ta được $2-2c=1+c$, suy ra $c=\tfrac13$. Vậy nghiệm của bài toán giá trị ban đầu là
+\[y=\frac{1+\tfrac13e^t}{1-\tfrac13e^t}=\frac{3+e^t}{3-e^t}.\]
+Đồ thị của nghiệm được biểu diễn trong Hình 6. Đường cong này là đường duy nhất trong họ đường cong nghiệm ở Hình 5 đi qua điểm $(0,2)$.
+\fig[.42]{fig06}{Hình 6. Đồ thị của nghiệm thỏa mãn $y(0)=2$.}
+
+\section*{9.1 — Bài tập}
+\group{1–5}
+Viết phương trình vi phân mô hình hóa tình huống đã cho. Trong mỗi trường hợp, tốc độ biến thiên được nêu là theo thời gian $t$.
+\bt{1} Tốc độ biến thiên của bán kính $r$ của thân cây tỉ lệ nghịch với bán kính.
+\bt{2} Tốc độ biến thiên của vận tốc $v$ của một vật đang rơi là hằng số.
+\bt{3} Đối với một ô tô có vận tốc tối đa $M$, tốc độ biến thiên của vận tốc $v$ tỉ lệ với hiệu giữa $M$ và $v$.
+\bt{4} Khi một bệnh truyền nhiễm xuất hiện trong một thành phố có dân số cố định $N$, tốc độ biến thiên của số người nhiễm bệnh $y$ tỉ lệ với tích của số người nhiễm bệnh và số người chưa nhiễm bệnh.
+\bt{5} Khi triển khai một chiến dịch quảng cáo sản phẩm mới trong một thành phố có dân số cố định $N$, tốc độ biến thiên của số người $y$ đã nghe nói đến sản phẩm tại thời điểm $t$ tỉ lệ với số người trong thành phố chưa nghe nói đến sản phẩm.
+\group{6–12}
+Kiểm tra xem hàm đã cho có phải là nghiệm của phương trình vi phân hay không.
+\bt{6} $y=\sin x-\cos x;\qquad y'+y=2\sin x$.
+\bt{7} $y=\tfrac23e^x+e^{-2x};\qquad y'+2y=2e^x$.
+\bt{8} $y=\tan x;\qquad y'-y^2=1$.
+\bt{9} $y=\sqrt{x};\qquad xy'-y=0$.
+\bt{10} $y=\sqrt{1-x^2};\qquad yy'-x=0$.
+\bt{11} $y=x^3;\qquad x^2y''-6y=0$.
+\bt{12} $y=\ln x;\qquad xy''-y'=0$.
+\group{13–14}
+Chứng minh rằng hàm đã cho là nghiệm của bài toán giá trị ban đầu.
+\bt{13} $y=-t\cos t-t;\qquad t\,dy/dt=y+t^2\sin t,\quad y(\pi)=0$.
+\bt{14} $y=5e^{2x}+x;\qquad dy/dx-2y=1-2x,\quad y(0)=5$.
+\bt{15} (a) Với những giá trị nào của $r$, hàm $y=e^{rx}$ thỏa mãn phương trình vi phân $2y''+y'-y=0$?
+
+(b) Nếu $r_1,r_2$ là các giá trị của $r$ tìm được ở phần (a), hãy chứng minh mọi hàm thuộc họ $y=ae^{r_1x}+be^{r_2x}$ cũng là nghiệm.
+\bt{16} (a) Với những giá trị nào của $k$, hàm $y=\cos kt$ thỏa mãn phương trình vi phân $4y''=-25y$?
+
+(b) Với các giá trị $k$ đó, hãy kiểm tra rằng mọi hàm thuộc họ $y=A\sin kt+B\cos kt$ cũng là nghiệm.
+\bt{17} Những hàm nào sau đây là nghiệm của phương trình vi phân $y''+y=\sin x$?
+
+(a) $y=\sin x$.\qquad (b) $y=\cos x$.
+
+(c) $y=\tfrac12x\sin x$.\qquad (d) $y=-\tfrac12x\cos x$.
+\bt{18} (a) Chứng minh rằng mọi hàm thuộc họ $y=(\ln x+C)/x$ là nghiệm của phương trình vi phân $x^2y'+xy=1$.
+
+(b) Minh họa phần (a) bằng cách vẽ đồ thị một số hàm thuộc họ nghiệm trên cùng một màn hình. [Dùng công cụ vẽ đồ thị.]
+
+(c) Tìm một nghiệm của phương trình vi phân thỏa mãn điều kiện ban đầu $y(1)=2$.
+
+(d) Tìm một nghiệm của phương trình vi phân thỏa mãn điều kiện ban đầu $y(2)=1$.
+\bt{19} (a) Chỉ từ phương trình vi phân $y'=-y^2$, bạn có thể nói gì về một nghiệm của phương trình?
+
+(b) Kiểm tra rằng mọi hàm thuộc họ $y=1/(x+C)$ đều là nghiệm của phương trình ở phần (a).
+
+(c) Bạn có tìm được một nghiệm của phương trình vi phân $y'=-y^2$ không thuộc họ ở phần (b) hay không?
+
+(d) Tìm một nghiệm của bài toán giá trị ban đầu
+\[y'=-y^2,\qquad y(0)=0.5.\]
+\bt{20} (a) Bạn có thể nói gì về đồ thị một nghiệm của phương trình $y'=xy^3$ khi $x$ gần 0? Còn khi $x$ lớn thì sao?
+
+(b) Kiểm tra rằng mọi hàm thuộc họ $y=(c-x^2)^{-1/2}$ là nghiệm của phương trình vi phân $y'=xy^3$.
+
+(c) Vẽ đồ thị một số hàm thuộc họ nghiệm trên cùng một màn hình. Các đồ thị có xác nhận dự đoán của bạn ở phần (a) không? [Dùng công cụ vẽ đồ thị.]
+
+(d) Tìm một nghiệm của bài toán giá trị ban đầu
+\[y'=xy^3,\qquad y(0)=2.\]
+\bt{21} Một quần thể được mô hình hóa bằng phương trình vi phân
+\[\frac{dP}{dt}=1.2P\left(1-\frac{P}{4200}\right).\]
+(a) Với những giá trị nào của $P$, dân số tăng?
+
+(b) Với những giá trị nào của $P$, dân số giảm?
+
+(c) Các nghiệm cân bằng là gì?
+\bt{22} Mô hình Fitzhugh–Nagumo về xung điện trong tế bào thần kinh phát biểu rằng, khi không có các hiệu ứng hồi phục, điện thế $v(t)$ trong tế bào thần kinh tuân theo phương trình vi phân
+\[\frac{dv}{dt}=-v\bigl[v^2-(1+a)v+a\bigr],\]
+trong đó $a$ là một hằng số dương thỏa mãn $0<a<1$.
+
+(a) Với những giá trị nào của $v$, điện thế không đổi (nghĩa là $dv/dt=0$)?
+
+(b) Với những giá trị nào của $v$, điện thế tăng?
+
+(c) Với những giá trị nào của $v$, điện thế giảm?
+\bt{23} Giải thích vì sao các hàm có đồ thị dưới đây không thể là nghiệm của phương trình vi phân
+\[\frac{dy}{dt}=e^t(y-1)^2.\]
+\fig[.8]{ex23}{Bài 23. Các đồ thị (a) và (b).}
+\bt{24} Hàm có đồ thị dưới đây là nghiệm của một trong các phương trình vi phân sau. Hãy xác định phương trình đúng và giải thích câu trả lời.
+\fig[.38]{ex24}{Bài 24. Đồ thị của hàm đã cho.}
+A. $y'=1+xy$.\qquad B. $y'=-2xy$.\qquad C. $y'=1-2xy$.
+\Needspace{32\baselineskip}\bt{25} Ghép các phương trình vi phân với các đồ thị nghiệm được ký hiệu I–IV. Nêu lý do cho cách ghép của bạn.
+
+(a) $y'=1+x^2+y^2$.\qquad (b) $y'=xe^{-x^2-y^2}$.
+
+(c) $y'=\dfrac1{1+e^{x^2+y^2}}$.\qquad (d) $y'=\sin(xy)\cos(xy)$.
+\fig[.82]{ex25}{Bài 25. Các đồ thị nghiệm I–IV.}
+\bt{26} Giả sử bạn vừa rót một tách cà phê mới pha có nhiệt độ $95^\circ\mathrm C$ trong một căn phòng có nhiệt độ $20^\circ\mathrm C$.
+
+(a) Theo bạn, lúc nào cà phê nguội nhanh nhất? Tốc độ nguội thay đổi thế nào khi thời gian trôi qua? Giải thích.
+
+(b) Định luật làm nguội Newton phát biểu rằng tốc độ nguội của một vật tỉ lệ với độ chênh lệch nhiệt độ giữa vật và môi trường xung quanh, với điều kiện độ chênh lệch này không quá lớn. Viết một phương trình vi phân biểu diễn định luật làm nguội Newton trong tình huống cụ thể này. Điều kiện ban đầu là gì? Từ câu trả lời ở phần (a), bạn có cho rằng phương trình vi phân này là một mô hình thích hợp cho quá trình nguội không?
+
+(c) Phác họa đồ thị của nghiệm bài toán giá trị ban đầu ở phần (b).
+\bt{27} Các nhà tâm lý học quan tâm đến lý thuyết học tập nghiên cứu các \textit{đường cong học tập}. Đường cong học tập là đồ thị của hàm $P(t)$, biểu diễn mức độ thành thạo của một người đang học một kỹ năng theo thời gian luyện tập $t$. Đạo hàm $dP/dt$ biểu diễn tốc độ cải thiện mức độ thành thạo.
+
+(a) Theo bạn, lúc nào $P$ tăng nhanh nhất? Điều gì xảy ra với $dP/dt$ khi $t$ tăng? Giải thích.
+
+(b) Nếu $M$ là mức độ thành thạo tối đa mà người học có thể đạt tới, hãy giải thích vì sao phương trình vi phân
+\[\frac{dP}{dt}=k(M-P),\qquad k\text{ là hằng số dương},\]
+là một mô hình hợp lý cho việc học tập.
+
+(c) Phác họa đồ thị của một nghiệm có thể có của phương trình vi phân này.
+\bt{28} Phương trình von Bertalanffy phát biểu rằng tốc độ tăng chiều dài của một cá thể cá tỉ lệ với độ chênh lệch giữa chiều dài hiện tại $L$ và chiều dài tiệm cận $L_\infty$ (tính bằng centimét).
+
+(a) Viết một phương trình vi phân biểu diễn ý tưởng này.
+
+(b) Phác họa đồ thị của nghiệm một bài toán giá trị ban đầu điển hình đối với phương trình vi phân này.
+\bt{29} Phương trình vi phân được sử dụng rộng rãi trong nghiên cứu sự hòa tan thuốc ở bệnh nhân dùng thuốc đường uống. Một trong số đó là phương trình Weibull cho nồng độ thuốc $c(t)$:
+\[\frac{dc}{dt}=\frac{k}{t^b}(c_s-c),\]
+trong đó $k,c_s$ là các hằng số dương và $0<b<1$. Kiểm tra rằng
+\[c(t)=c_s\left(1-e^{-\alpha t^{1-b}}\right)\]
+là một nghiệm của phương trình Weibull với $t>0$, trong đó $\alpha=k/(1-b)$. Phương trình vi phân cho biết gì về diễn biến của sự hòa tan thuốc?
+
+\end{document}
