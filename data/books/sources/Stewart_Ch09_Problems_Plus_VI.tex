@@ -1,0 +1,85 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Giải tích Bài toán nâng cao — Problems Plus, Chương 9}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 9. Phương trình vi phân}\fancyhead[R]{\small Problems Plus}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{5\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Bài toán nâng cao — Problems Plus}\\[4pt]{\large Chương 9 — Phương trình vi phân}\end{center}
+\bt{1} Tìm tất cả các hàm $f$ sao cho $f'$ liên tục và
+\[[f(x)]^2=100+\int_0^x\bigl\{[f(t)]^2+[f'(t)]^2\bigr\}\,dt\]
+với mọi số thực $x$.
+
+\bt{2} Một sinh viên quên quy tắc đạo hàm tích và nhầm rằng $(fg)'=f'g'$. Tuy nhiên, anh ta may mắn thu được đáp số đúng. Hàm $f$ mà anh ta dùng là $f(x)=e^{x^2}$, và miền xác định của bài toán là khoảng $(\tfrac12,\infty)$. Hàm $g$ là gì?
+
+\bt{3} Cho hàm $f$ có các tính chất $f(0)=1$, $f'(0)=1$ và $f(a+b)=f(a)f(b)$ với mọi số thực $a,b$. Chứng minh rằng $f'(x)=f(x)$ với mọi $x$, rồi suy ra $f(x)=e^x$.
+
+\bt{4} Tìm tất cả các hàm $f$ thỏa mãn phương trình
+\[\left(\int f(x)\,dx\right)\left(\int\frac1{f(x)}\,dx\right)=-1.\]
+
+\bt{5} Tìm đường cong $y=f(x)$ sao cho $f(x)\ge0$, $f(0)=0$, $f(1)=1$ và diện tích dưới đồ thị của $f$ từ 0 đến $x$ tỉ lệ với lũy thừa bậc $n+1$ của $f(x)$.
+
+\bt{6} Một \textbf{đoạn dưới tiếp tuyến} (\textit{subtangent}) là phần của trục $x$ nằm ngay bên dưới đoạn tiếp tuyến từ tiếp điểm đến giao điểm với trục $x$. Tìm các đường cong đi qua điểm $(c,1)$ và có mọi đoạn dưới tiếp tuyến đều dài $c$.
+
+\bt{7} Một chiếc bánh nướng nhân đào được lấy ra khỏi lò lúc 17 giờ. Khi đó bánh còn rất nóng, ở 100°C. Lúc 17 giờ 10 phút, nhiệt độ của bánh là 80°C; lúc 17 giờ 20 phút, nhiệt độ là 65°C. Nhiệt độ trong phòng là bao nhiêu?
+
+\bt{8} Tuyết bắt đầu rơi vào buổi sáng ngày 2 tháng 2 và tiếp tục rơi đều đến buổi chiều. Lúc 12 giờ trưa, một xe ủi tuyết bắt đầu dọn tuyết trên một con đường với tốc độ dọn tuyết không đổi. Xe đi được 6 km từ 12 giờ đến 13 giờ, nhưng chỉ đi được 3 km từ 13 giờ đến 14 giờ. Tuyết bắt đầu rơi lúc nào?
+
+[Gợi ý: Để bắt đầu, gọi $t$ là thời gian tính bằng giờ kể từ 12 giờ trưa; $x(t)$ là quãng đường xe đã đi tại thời điểm $t$; khi đó vận tốc của xe là $dx/dt$. Gọi $b$ là số giờ từ lúc tuyết bắt đầu rơi đến 12 giờ trưa. Tìm biểu thức độ dày lớp tuyết tại thời điểm $t$. Sau đó dùng thông tin đã cho rằng tốc độ dọn tuyết $R$ (tính bằng $\mathrm{m}^3$/giờ) không đổi.]
+
+\bt{9} Một con chó nhìn thấy một con thỏ chạy theo đường thẳng qua một cánh đồng trống và đuổi theo. Trong một hệ tọa độ vuông góc (như hình vẽ), giả sử:
+
+(i) Thỏ ở gốc tọa độ và chó ở điểm $(L,0)$ tại thời điểm chó vừa nhìn thấy thỏ.
+
+(ii) Thỏ chạy dọc theo chiều dương của trục $y$, còn chó luôn chạy thẳng về phía thỏ.
+
+(iii) Chó chạy cùng tốc độ với thỏ.
+\fig[.48]{ex09}{Hình cho Bài 9. Thỏ chạy dọc trục $y$; chó bắt đầu tại $(L,0)$ và đi qua điểm $(x,y)$.}
+
+(a) Chứng minh rằng đường đi của chó là đồ thị của hàm $y=f(x)$, trong đó $y$ thỏa mãn phương trình vi phân
+\[x\frac{d^2y}{dx^2}=\sqrt{1+\left(\frac{dy}{dx}\right)^2}.\]
+
+(b) Xác định nghiệm của phương trình ở phần (a) thỏa mãn các điều kiện ban đầu $y=y'=0$ khi $x=L$. [Gợi ý: Đặt $z=dy/dx$ trong phương trình vi phân và giải phương trình cấp một thu được để tìm $z$; sau đó lấy tích phân của $z$ để tìm $y$.]
+
+(c) Chó có bao giờ bắt được thỏ không?
+
+\bt{10} (a) Giả sử chó ở Bài 9 chạy nhanh gấp đôi thỏ. Tìm một phương trình vi phân cho đường đi của chó. Sau đó giải phương trình để tìm điểm chó bắt được thỏ.
+
+(b) Giả sử chó chạy với tốc độ bằng một nửa tốc độ của thỏ. Khoảng cách gần nhất giữa chó và thỏ là bao nhiêu? Khi gần nhau nhất, chúng ở những vị trí nào?
+
+\bt{11} Một kỹ sư lập kế hoạch cho một nhà máy sản xuất phèn (alum) mới phải trình cho công ty một số ước tính về sức chứa của một xilô được thiết kế để chứa quặng bôxit cho đến khi quặng được chế biến thành phèn. Quặng có dạng giống bột talc màu hồng và được đổ từ một băng tải ở đỉnh xilô. Xilô là một hình trụ cao 100 ft, bán kính 200 ft. Băng tải đưa quặng vào với lưu lượng 60\,000 $\mathrm{ft}^3$/giờ; đống quặng luôn giữ dạng hình nón có bán kính bằng $1.5$ lần chiều cao.
+
+(a) Nếu tại một thời điểm $t$ đống quặng cao 60 ft, cần bao lâu nữa để đống quặng chạm đỉnh xilô?
+
+(b) Khi đống quặng cao 60 ft, phần diện tích sàn còn trống trong xilô là bao nhiêu? Tại độ cao đó, diện tích đáy của đống quặng tăng nhanh đến mức nào?
+
+(c) Giả sử một máy xúc bắt đầu lấy quặng ra với lưu lượng 20\,000 $\mathrm{ft}^3$/giờ khi đống quặng cao 90 ft. Giả sử đống quặng vẫn tiếp tục giữ nguyên dạng hình học. Trong các điều kiện đó, cần bao lâu để đống quặng chạm đỉnh xilô?
+
+\bt{12} Tìm đường cong đi qua điểm $(3,2)$ và có tính chất: nếu vẽ tiếp tuyến tại một điểm $P$ bất kỳ trên đường cong thì phần tiếp tuyến nằm trong góc phần tư thứ nhất có trung điểm là $P$.
+
+\bt{13} Nhớ rằng pháp tuyến của một đường cong tại điểm $P$ trên đường cong là đường thẳng đi qua $P$ và vuông góc với tiếp tuyến tại $P$. Tìm đường cong đi qua điểm $(3,2)$ và có tính chất: nếu vẽ pháp tuyến tại một điểm bất kỳ trên đường cong thì tung độ giao điểm của pháp tuyến với trục $y$ luôn bằng 6.
+
+\bt{14} Tìm tất cả các đường cong có tính chất: nếu vẽ pháp tuyến tại một điểm $P$ bất kỳ trên đường cong thì trục $y$ chia đôi đoạn pháp tuyến nằm giữa $P$ và trục $x$.
+
+\bt{15} Tìm tất cả các đường cong có tính chất sau: nếu nối gốc tọa độ với một điểm $(x,y)$ bất kỳ trên đường cong, rồi vẽ tiếp tuyến tại điểm đó và kéo dài đến khi gặp trục $x$, thì thu được một tam giác cân có hai cạnh bằng nhau gặp nhau tại $(x,y)$.
+
+\end{document}

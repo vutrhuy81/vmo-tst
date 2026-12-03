@@ -1,0 +1,189 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Giải tích Ôn tập Chương 9 — Phương trình vi phân}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 9. Phương trình vi phân}\fancyhead[R]{\small Ôn tập Chương 9}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{5\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Ôn tập Chương 9 — Phương trình vi phân}\end{center}
+\section*{Kiểm tra khái niệm}
+\kn{1} (a) Phương trình vi phân là gì?
+
+(b) Cấp của một phương trình vi phân là gì?
+
+(c) Điều kiện ban đầu là gì?
+
+\kn{2} Chỉ bằng cách quan sát phương trình vi phân $y'=x^2+y^2$, bạn có thể nói gì về các nghiệm của nó?
+
+\kn{3} Trường hướng của phương trình vi phân $y'=F(x,y)$ là gì?
+
+\kn{4} Giải thích cách thực hiện phương pháp Euler.
+
+\kn{5} Phương trình vi phân tách biến là gì? Giải phương trình đó như thế nào?
+
+\kn{6} Phương trình vi phân tuyến tính cấp một là gì? Giải phương trình đó như thế nào?
+
+\kn{7} (a) Viết một phương trình vi phân biểu thị quy luật tăng trưởng tự nhiên. Phương trình đó nói gì về tốc độ tăng trưởng tương đối?
+
+(b) Trong những điều kiện nào, đây là mô hình thích hợp cho tăng trưởng dân số?
+
+(c) Các nghiệm của phương trình này là gì?
+
+\kn{8} (a) Viết phương trình vi phân logistic.
+
+(b) Trong những điều kiện nào, đây là mô hình thích hợp cho tăng trưởng dân số?
+
+\kn{9} (a) Viết các phương trình Lotka–Volterra để mô hình hóa quần thể cá làm mồi ($F$) và cá mập ($S$).
+
+(b) Các phương trình đó nói gì về mỗi quần thể khi không có quần thể kia?
+
+\textit{Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.}
+
+\Needspace{14\baselineskip}\section*{Câu hỏi đúng–sai}
+Xác định mỗi mệnh đề đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề.
+\ds{1} Mọi nghiệm của phương trình vi phân $y'=-1-y^4$ đều là hàm nghịch biến.
+\ds{2} Hàm $f(x)=(\ln x)/x$ là một nghiệm của phương trình vi phân $x^2y'+xy=1$.
+\ds{3} Hàm $y=3e^{2x}-1$ là một nghiệm của bài toán giá trị ban đầu $y'-2y=1$, $y(0)=2$.
+\ds{4} Phương trình $y'=x+y$ tách biến được.
+\ds{5} Phương trình $y'=3y-2x+6xy-1$ tách biến được.
+\ds{6} Phương trình $e^xy'=y$ là tuyến tính.
+\ds{7} Phương trình $y'+xy=e^y$ là tuyến tính.
+\ds{8} Đường cong nghiệm của phương trình vi phân
+\[(2x-y)y'=x+2y\]
+đi qua điểm $(3,1)$ có hệ số góc bằng 1 tại điểm đó.
+\ds{9} Nếu $y$ là nghiệm của bài toán giá trị ban đầu
+\[\frac{dy}{dt}=2y\left(1-\frac y5\right),\qquad y(0)=1,\]
+thì $\lim_{t\to\infty}y=5$.
+
+\Needspace{14\baselineskip}\section*{Bài tập}
+\bt{1} (a) Hình vẽ cho trường hướng của phương trình vi phân $y'=y(y-2)(y-4)$. Phác họa đồ thị các nghiệm thỏa mãn những điều kiện ban đầu đã cho.
+
+(i) $y(0)=-0.3$; \qquad (ii) $y(0)=1$.
+
+(iii) $y(0)=3$; \qquad (iv) $y(0)=4.3$.
+\fig[.54]{ex01}{Bài 1. Trường hướng của $y'=y(y-2)(y-4)$.}
+
+(b) Nếu điều kiện ban đầu là $y(0)=c$, với những giá trị nào của $c$ thì $\lim_{t\to\infty}y(t)$ hữu hạn? Các nghiệm cân bằng là gì?
+
+\bt{2} (a) Phác họa trường hướng của phương trình vi phân $y'=x/y$. Sau đó dùng trường hướng để phác họa bốn nghiệm thỏa mãn các điều kiện ban đầu $y(0)=1$, $y(0)=-1$, $y(2)=1$ và $y(-2)=1$.
+
+(b) Kiểm tra kết quả ở phần (a) bằng cách giải tường minh phương trình vi phân. Mỗi đường cong nghiệm thuộc loại đường cong nào?
+
+\bt{3} (a) Hình vẽ cho trường hướng của phương trình vi phân $y'=x^2-y^2$. Phác họa nghiệm của bài toán giá trị ban đầu
+\[y'=x^2-y^2,\qquad y(0)=1.\]
+Dùng đồ thị để ước lượng giá trị $y(0.3)$.
+\fig[.54]{ex03}{Bài 3. Trường hướng của $y'=x^2-y^2$.}
+
+(b) Dùng phương pháp Euler với bước $0.1$ để ước lượng $y(0.3)$, trong đó $y(x)$ là nghiệm của bài toán giá trị ban đầu ở phần (a). So sánh với ước lượng ở phần (a).
+
+(c) Tâm của các đoạn thẳng nằm ngang trong trường hướng ở phần (a) nằm trên những đường thẳng nào? Điều gì xảy ra khi một đường cong nghiệm cắt các đường thẳng đó?
+
+\bt{4} (a) Dùng phương pháp Euler với bước $0.2$ để ước lượng $y(0.4)$, trong đó $y(x)$ là nghiệm của bài toán giá trị ban đầu
+\[y'=2xy^2,\qquad y(0)=1.\]
+
+(b) Làm lại phần (a) với bước $0.1$.
+
+(c) Tìm nghiệm chính xác của phương trình vi phân và so sánh giá trị tại $0.4$ với các giá trị gần đúng ở phần (a) và (b).
+
+\group{5–8}
+Giải phương trình vi phân.
+\bt{5} $y'=xe^{-\sin x}-y\cos x$.
+\bt{6} $\dfrac{dx}{dt}=1-t+x-tx$.
+\bt{7} $2ye^{y^2}y'=2x+3\sqrt x$.
+\bt{8} $x^2y'-y=2x^3e^{-1/x}$.
+
+\group{9–11}
+Giải bài toán giá trị ban đầu.
+\bt{9} $\dfrac{dr}{dt}+2tr=r$, $r(0)=5$.
+\bt{10} $(1+\cos x)y'=(1+e^{-y})\sin x$, $y(0)=0$.
+\bt{11} $xy'-y=x\ln x$, $y(1)=2$.
+
+\bt{12} Giải bài toán giá trị ban đầu $y'=3x^2e^y$, $y(0)=1$, và vẽ đồ thị nghiệm. [Dùng công cụ vẽ đồ thị.]
+
+\group{13–14}
+Tìm các quỹ đạo trực giao của họ đường cong.
+\bt{13} $y=ke^x$.
+\bt{14} $y=e^{kx}$.
+
+\bt{15} (a) Viết nghiệm của bài toán giá trị ban đầu
+\[\frac{dP}{dt}=0.1P\left(1-\frac{P}{2000}\right),\qquad P(0)=100,\]
+và dùng nghiệm đó để tìm quy mô quần thể $P$ khi $t=20$.
+
+(b) Khi nào quy mô quần thể đạt 1200?
+
+\bt{16} (a) Dân số thế giới là $6.08$ tỉ người vào năm 2000 và $7.35$ tỉ người vào năm 2015. Tìm một mô hình mũ cho các số liệu này và dùng mô hình để dự đoán dân số thế giới năm 2030.
+
+(b) Theo mô hình ở phần (a), vào năm nào dân số thế giới vượt 10 tỉ người?
+
+(c) Dùng số liệu ở phần (a) để tìm một mô hình logistic cho dân số. Giả sử sức chứa của môi trường là 20 tỉ người. Sau đó dùng mô hình logistic để dự đoán dân số năm 2030. So sánh với dự đoán từ mô hình mũ.
+
+(d) Theo mô hình logistic, vào năm nào dân số thế giới vượt 10 tỉ người? So sánh với dự đoán ở phần (b).
+
+\bt{17} Mô hình tăng trưởng von Bertalanffy được dùng để dự đoán chiều dài $L(t)$ của một con cá theo thời gian. Nếu $L_\infty$ là chiều dài lớn nhất của một loài, giả thuyết đặt ra là tốc độ tăng chiều dài tỉ lệ với $L_\infty-L$, tức phần chiều dài còn chưa đạt được.
+
+(a) Thiết lập và giải một phương trình vi phân để tìm biểu thức của $L(t)$.
+
+(b) Với cá tuyết chấm đen ở Biển Bắc, người ta xác định được $L_\infty=53$ cm, $L(0)=10$ cm và hằng số tỉ lệ là $0.2$. Với các số liệu đó, biểu thức của $L(t)$ trở thành gì?
+
+\bt{18} Một bể chứa 100 L nước tinh khiết. Nước muối chứa $0.1$ kg muối mỗi lít chảy vào bể với lưu lượng 10 L/phút. Dung dịch được khuấy đều và tháo khỏi bể với cùng lưu lượng. Sau 6 phút, trong bể có bao nhiêu muối?
+
+\bt{19} Một mô hình lan truyền dịch bệnh giả sử tốc độ lan truyền đồng thời tỉ lệ với số người nhiễm bệnh và số người chưa nhiễm bệnh. Trong một thị trấn biệt lập có 5000 cư dân, 160 người mắc bệnh vào đầu tuần và 1200 người mắc bệnh vào cuối tuần. Cần bao nhiêu ngày để 80\% dân số nhiễm bệnh?
+
+\bt{20} Định luật Brentano–Stevens trong tâm lý học mô hình hóa cách một đối tượng phản ứng với một kích thích. Định luật phát biểu rằng nếu $R$ biểu thị phản ứng đối với lượng kích thích $S$ thì các tốc độ tăng tương đối tỉ lệ với nhau:
+\[\frac{dR/dt}{R}=k\,\frac{dS/dt}{S},\]
+trong đó $k$ là hằng số dương. Tìm $R$ như một hàm theo $S$.
+
+\bt{21} Sự vận chuyển một chất qua thành mao mạch trong sinh lý học phổi được mô hình hóa bằng phương trình vi phân
+\[\frac{dh}{dt}=-\frac RV\left(\frac{h}{k+h}\right),\]
+trong đó $h$ là nồng độ hoóc-môn trong máu, $t$ là thời gian, $R$ là tốc độ vận chuyển cực đại, $V$ là thể tích mao mạch, còn $k$ là hằng số dương đo ái lực giữa các hoóc-môn và các enzym hỗ trợ quá trình. Giải phương trình vi phân này để tìm mối quan hệ giữa $h$ và $t$.
+
+\bt{22} Các quần thể chim và côn trùng được mô hình hóa bởi các phương trình
+\[\frac{dx}{dt}=0.4x-0.002xy,\]
+\[\frac{dy}{dt}=-0.2y+0.000008xy.\]
+
+(a) Biến nào trong hai biến $x,y$ biểu thị quần thể chim, và biến nào biểu thị quần thể côn trùng? Giải thích.
+
+(b) Tìm các nghiệm cân bằng và giải thích ý nghĩa của chúng.
+
+(c) Tìm biểu thức của $dy/dx$.
+
+(d) Hình vẽ cho trường hướng của phương trình vi phân ở phần (c). Dùng nó để phác họa quỹ đạo pha tương ứng với quần thể ban đầu gồm 100 con chim và 40\,000 con côn trùng. Sau đó dùng quỹ đạo pha để mô tả sự thay đổi của cả hai quần thể.
+\fig[.57]{ex22}{Bài 22. Trường hướng trong mặt phẳng $xy$ của mô hình chim và côn trùng.}
+
+(e) Dùng phần (d) để phác họa sơ bộ các quần thể chim và côn trùng như các hàm theo thời gian. Hai đồ thị này liên hệ với nhau như thế nào?
+
+\bt{23} Giả sử mô hình ở Bài tập 22 được thay bằng các phương trình
+\[\frac{dx}{dt}=0.4x(1-0.000005x)-0.002xy,\]
+\[\frac{dy}{dt}=-0.2y+0.000008xy.\]
+
+(a) Theo các phương trình này, điều gì xảy ra với quần thể côn trùng khi không có chim?
+
+(b) Tìm các nghiệm cân bằng và giải thích ý nghĩa của chúng.
+
+(c) Hình vẽ cho quỹ đạo pha bắt đầu với 100 con chim và 40\,000 con côn trùng. Mô tả điều cuối cùng xảy ra với các quần thể chim và côn trùng.
+\fig[.57]{ex23}{Bài 23. Quỹ đạo pha ứng với các quần thể ban đầu gồm 100 con chim và 40\,000 con côn trùng.}
+
+(d) Phác họa đồ thị của các quần thể chim và côn trùng như các hàm theo thời gian.
+
+\bt{24} Brett nặng 85 kg và có chế độ ăn 2200 calo mỗi ngày, trong đó 1200 calo được tự động tiêu hao do chuyển hóa cơ bản. Khi vận động, anh tiêu hao khoảng 15 cal/kg/ngày nhân với khối lượng cơ thể. Nếu 1 kg mỡ chứa 10\,000 cal và giả sử hiệu suất dự trữ calo dưới dạng mỡ là 100\%, hãy thiết lập một phương trình vi phân và giải để tìm khối lượng của anh theo thời gian. Cuối cùng, khối lượng của anh có tiến tới một giá trị cân bằng không?
+
+\end{document}

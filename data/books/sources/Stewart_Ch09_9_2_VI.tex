@@ -1,0 +1,256 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Giải tích §9.2 — Trường hướng và phương pháp Euler}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 9. Phương trình vi phân}\fancyhead[R]{\small §9.2}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{5\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries 9.2 — Trường hướng và phương pháp Euler}\end{center}
+Đáng tiếc là phần lớn phương trình vi phân không thể giải được theo nghĩa tìm một công thức tường minh cho nghiệm. Trong mục này, ta sẽ thấy rằng, ngay cả khi chưa có nghiệm tường minh, ta vẫn có thể biết được nhiều điều về nghiệm bằng phương pháp đồ thị (trường hướng) hoặc phương pháp số (phương pháp Euler).
+
+\section*{Trường hướng}
+Giả sử ta được yêu cầu phác họa đồ thị của nghiệm bài toán giá trị ban đầu
+\[y'=x+y,\qquad y(0)=1.\]
+Ta chưa biết công thức của nghiệm, vậy làm thế nào có thể phác họa đồ thị? Hãy xét ý nghĩa của phương trình vi phân. Phương trình $y'=x+y$ cho biết hệ số góc tại mỗi điểm $(x,y)$ trên đồ thị (gọi là \textit{đường cong nghiệm}) bằng tổng hoành độ và tung độ của điểm đó (xem Hình 1). Đặc biệt, vì đường cong đi qua điểm $(0,1)$ nên hệ số góc tại đây phải bằng $0+1=1$. Do đó, một phần nhỏ của đường cong nghiệm ở gần $(0,1)$ trông giống một đoạn thẳng ngắn đi qua $(0,1)$ với hệ số góc 1 (xem Hình 2).
+\fig[.42]{fig01}{Hình 1. Một nghiệm của $y'=x+y$. Hệ số góc tại $(x_1,y_1)$ là $x_1+y_1$, và tại $(x_2,y_2)$ là $x_2+y_2$.}
+\fig[.42]{fig02}{Hình 2. Phần đầu của đường cong nghiệm đi qua $(0,1)$. Hệ số góc tại $(0,1)$ bằng $0+1=1$.}
+Để định hướng phác họa phần còn lại của đường cong, ta vẽ các đoạn thẳng ngắn tại một số điểm $(x,y)$ với hệ số góc $x+y$. Kết quả được gọi là một \textit{trường hướng}, như Hình 3. Chẳng hạn, đoạn thẳng tại điểm $(1,2)$ có hệ số góc $1+2=3$. Trường hướng giúp ta hình dung dạng tổng thể của các đường cong nghiệm bằng cách chỉ ra hướng đi của đường cong tại mỗi điểm.
+\fig[.88]{fig03_04}{Hình 3 (trái). Trường hướng của $y'=x+y$. Hình 4 (phải). Đường cong nghiệm đi qua $(0,1)$.}
+Bây giờ ta có thể phác họa đường cong nghiệm đi qua $(0,1)$ bằng cách đi theo trường hướng như Hình 4. Chú ý rằng ta vẽ đường cong sao cho nó song song với các đoạn thẳng lân cận.
+
+Nói chung, giả sử ta có phương trình vi phân cấp một dạng
+\[y'=F(x,y),\]
+trong đó $F(x,y)$ là một biểu thức theo $x,y$. Phương trình vi phân cho biết hệ số góc của đường cong nghiệm tại điểm $(x,y)$ trên đường cong bằng $F(x,y)$. Nếu vẽ các đoạn thẳng ngắn có hệ số góc $F(x,y)$ tại một số điểm $(x,y)$, kết quả được gọi là một \textbf{trường hướng} (hay \textbf{trường hệ số góc}). Các đoạn thẳng này chỉ hướng đi của đường cong nghiệm, nhờ đó trường hướng giúp ta hình dung dạng tổng thể của các đường cong ấy.
+
+\ex{1} (a) Phác họa trường hướng của phương trình vi phân $y'=x^2+y^2-1$.
+
+(b) Dùng phần (a) để phác họa đường cong nghiệm đi qua gốc tọa độ.
+\sol (a) Trước hết, ta tính hệ số góc tại một số điểm trong bảng sau:
+\begin{center}\setlength{\tabcolsep}{5pt}\small
+\begin{tabular}{c|rrrrrrrrrrr}
+$x$ & $-2$ & $-1$ & $0$ & $1$ & $2$ & $-2$ & $-1$ & $0$ & $1$ & $2$ & $\cdots$\\
+$y$ & $0$ & $0$ & $0$ & $0$ & $0$ & $1$ & $1$ & $1$ & $1$ & $1$ & $\cdots$\\
+$y'=x^2+y^2-1$ & $3$ & $0$ & $-1$ & $0$ & $3$ & $4$ & $1$ & $0$ & $1$ & $4$ & $\cdots$\\
+\end{tabular}\end{center}
+Sau đó vẽ các đoạn thẳng ngắn tại những điểm này với các hệ số góc vừa tính. Kết quả là trường hướng ở Hình 5.
+\fig[.85]{fig05_06}{Hình 5 (trái). Trường hướng của $y'=x^2+y^2-1$. Hình 6 (phải). Đường cong nghiệm đi qua gốc tọa độ.}
+(b) Ta bắt đầu tại gốc tọa độ và đi sang phải theo hướng của đoạn thẳng (có hệ số góc $-1$). Tiếp tục vẽ đường cong nghiệm sao cho nó song song với các đoạn thẳng lân cận. Đường cong thu được được biểu diễn trong Hình 6. Trở lại gốc tọa độ, ta cũng vẽ đường cong nghiệm về phía trái.
+
+Càng vẽ nhiều đoạn thẳng trong trường hướng, hình ảnh càng rõ. Dĩ nhiên, việc tính hệ số góc và vẽ các đoạn thẳng bằng tay tại rất nhiều điểm khá tẻ nhạt, nhưng máy tính rất thích hợp với công việc này. Hình 7 là trường hướng chi tiết hơn, được vẽ bằng máy tính, cho phương trình vi phân trong Ví dụ 1. Nó cho phép ta vẽ tương đối chính xác các đường cong nghiệm có tung độ giao điểm với trục $y$ lần lượt là $-2,-1,0,1,2$.
+\fig[.43]{fig07}{Hình 7. Trường hướng chi tiết và các đường cong nghiệm có tung độ ban đầu $-2,-1,0,1,2$.}
+Bây giờ ta xét cách trường hướng giúp hiểu các tình huống vật lý. Mạch điện đơn giản trong Hình 8 chứa một nguồn suất điện động (thường là pin hoặc máy phát điện), tạo ra điện áp $E(t)$ vôn (V) và dòng điện $I(t)$ ampe (A) tại thời điểm $t$. Mạch còn chứa một điện trở có điện trở $R$ ôm ($\Omega$) và một cuộn cảm có độ tự cảm $L$ henry (H).
+\fig[.42]{fig08}{Hình 8. Mạch điện gồm nguồn $E$, điện trở $R$, cuộn cảm $L$ và khóa đóng ngắt (“switch”).}
+Theo định luật Ohm, sụt áp trên điện trở bằng $RI$. Sụt áp trên cuộn cảm bằng $L(dI/dt)$. Một trong các định luật Kirchhoff phát biểu rằng tổng các sụt áp bằng điện áp nguồn $E(t)$. Do đó,
+\[L\frac{dI}{dt}+RI=E(t),\tag{1}\]
+là phương trình vi phân cấp một mô hình hóa dòng điện $I$ tại thời điểm $t$.
+
+\ex{2} Giả sử trong mạch điện đơn giản ở Hình 8, điện trở bằng $12\,\Omega$, độ tự cảm bằng $4\,\mathrm H$ và pin cung cấp điện áp không đổi $60\,\mathrm V$.
+
+(a) Vẽ trường hướng của Phương trình (1) với các giá trị này.
+
+(b) Bạn có thể nói gì về giá trị giới hạn của cường độ dòng điện?
+
+(c) Xác định các nghiệm cân bằng, nếu có.
+
+(d) Nếu đóng khóa tại $t=0$, để dòng điện bắt đầu từ $I(0)=0$, hãy dùng trường hướng để phác họa đường cong nghiệm.
+\sol (a) Thay $L=4$, $R=12$ và $E(t)=60$ vào Phương trình (1), ta được
+\[4\frac{dI}{dt}+12I=60\qquad\text{hay}\qquad\frac{dI}{dt}=15-3I.\]
+Trường hướng của phương trình vi phân này được biểu diễn trong Hình 9.
+\fig[.65]{fig09}{Hình 9. Trường hướng của $dI/dt=15-3I$.}
+(b) Từ trường hướng, dường như mọi nghiệm đều tiến đến giá trị $5\,\mathrm A$, nghĩa là
+\[\lim_{t\to\infty}I(t)=5.\]
+(c) Từ trường hướng, ta thấy hàm hằng $I(t)=5$ là một nghiệm cân bằng. Thật vậy, có thể kiểm tra điều này trực tiếp từ phương trình $dI/dt=15-3I$. Nếu $I(t)=5$ thì vế trái là $dI/dt=0$, còn vế phải là $15-3(5)=0$.
+
+\textit{Nhắc lại.} Nghiệm cân bằng là một nghiệm hằng; đồ thị của nó là một đường thẳng nằm ngang.
+
+(d) Dùng trường hướng để phác họa đường cong nghiệm đi qua $(0,0)$, được vẽ màu đỏ trong Hình 10.
+\fig[.65]{fig10}{Hình 10. Nghiệm ứng với việc đóng khóa tại $t=0$ (đỏ), $t=1$ (cam) và $t=2$ (lục).}
+Từ Hình 9, chú ý rằng các đoạn thẳng nằm trên cùng một đường ngang thì song song. Đó là vì biến độc lập $t$ không xuất hiện ở vế phải của phương trình $I'=15-3I$. Nói chung, phương trình vi phân dạng
+\[y'=f(y),\]
+trong đó vế phải không chứa biến độc lập, được gọi là \textbf{phương trình tự trị}. Với phương trình như vậy, hệ số góc tại hai điểm khác nhau có cùng tung độ phải bằng nhau. Do đó, nếu biết một nghiệm của phương trình vi phân tự trị, ta có thể thu được vô số nghiệm khác chỉ bằng cách tịnh tiến đồ thị nghiệm đã biết sang phải hoặc sang trái. Trong Hình 10, ta đã biểu diễn các nghiệm thu được bằng cách tịnh tiến đường cong nghiệm ở Ví dụ 2 sang phải một và hai đơn vị thời gian (ở đây là giây). Chúng tương ứng với việc đóng khóa tại $t=1$ hoặc $t=2$.
+
+\section*{Phương pháp Euler}
+Ý tưởng cơ bản của trường hướng có thể dùng để tìm xấp xỉ số cho nghiệm của phương trình vi phân. Ta minh họa phương pháp bằng bài toán giá trị ban đầu đã dùng để giới thiệu trường hướng:
+\[y'=x+y,\qquad y(0)=1.\]
+Phương trình vi phân cho biết $y'(0)=0+1=1$, nên đường cong nghiệm có hệ số góc 1 tại điểm $(0,1)$. Để có xấp xỉ đầu tiên cho nghiệm, ta có thể dùng xấp xỉ tuyến tính $L(x)=x+1$. Nói cách khác, có thể dùng tiếp tuyến tại $(0,1)$ làm một xấp xỉ thô cho đường cong nghiệm (xem Hình 11).
+\fig[1]{fig11_13}{Hình 11 (trái). Xấp xỉ Euler đầu tiên: tiếp tuyến $y=L(x)$ so với đường cong nghiệm (“solution curve”). Hình 12 (giữa). Xấp xỉ Euler với bước $0.5$. Hình 13 (phải). Xấp xỉ Euler với bước $0.25$.}
+Ý tưởng của Euler là cải thiện xấp xỉ này bằng cách chỉ đi một đoạn ngắn dọc theo tiếp tuyến, rồi hiệu chỉnh giữa chừng bằng cách đổi hướng theo trường hướng. Hình 12 cho thấy điều xảy ra nếu ta bắt đầu đi dọc theo tiếp tuyến nhưng dừng khi $x=0.5$. Khoảng cách theo phương ngang này được gọi là \textit{bước}. Vì $L(0.5)=1.5$, ta có $y(0.5)\approx1.5$ và lấy $(0.5,1.5)$ làm điểm xuất phát của đoạn thẳng mới. Phương trình vi phân cho biết $y'(0.5)=0.5+1.5=2$, nên ta dùng hàm tuyến tính
+\[y=1.5+2(x-0.5)=2x+0.5\]
+để xấp xỉ nghiệm khi $x>0.5$ (đoạn màu tím trong Hình 12). Nếu giảm bước từ $0.5$ xuống $0.25$, ta được xấp xỉ Euler tốt hơn ở Hình 13.
+
+Nói chung, phương pháp Euler bắt đầu tại điểm cho bởi điều kiện ban đầu, rồi đi theo hướng do trường hướng chỉ ra. Sau một đoạn ngắn, ta dừng lại, xét hệ số góc tại vị trí mới và tiếp tục theo hướng đó. Cứ dừng và đổi hướng theo trường hướng như vậy. Phương pháp Euler không cho nghiệm chính xác của bài toán giá trị ban đầu mà cho các giá trị xấp xỉ. Tuy nhiên, khi giảm bước (và do đó tăng số lần hiệu chỉnh giữa chừng), ta thu được những xấp xỉ ngày càng tốt hơn cho nghiệm chính xác (so sánh các Hình 11, 12, 13).
+
+Đối với bài toán giá trị ban đầu cấp một tổng quát $y'=F(x,y)$, $y(x_0)=y_0$, mục tiêu là tìm các giá trị gần đúng của nghiệm tại những hoành độ cách đều $x_0$, $x_1=x_0+h$, $x_2=x_1+h$, $\ldots$, trong đó $h$ là bước. Phương trình vi phân cho biết hệ số góc tại $(x_0,y_0)$ là $y'=F(x_0,y_0)$, nên Hình 14 cho thấy giá trị gần đúng của nghiệm khi $x=x_1$ là
+\[y_1=y_0+hF(x_0,y_0).\]
+\fig[.48]{fig14}{Hình 14. Một bước Euler: hệ số góc (“slope”) bằng $F(x_0,y_0)$, độ tăng hoành độ bằng $h$ và độ tăng tung độ bằng $hF(x_0,y_0)$.}
+Tương tự,
+\[y_2=y_1+hF(x_1,y_1).\]
+Nói chung,
+\[y_n=y_{n-1}+hF(x_{n-1},y_{n-1}).\]
+\subsection*{Phương pháp Euler}
+Các giá trị gần đúng của nghiệm bài toán giá trị ban đầu $y'=F(x,y)$, $y(x_0)=y_0$, với bước $h$, tại $x_n=x_{n-1}+h$ được cho bởi
+\[y_n=y_{n-1}+hF(x_{n-1},y_{n-1}),\qquad n=1,2,3,\ldots\]
+
+\ex{3} Dùng phương pháp Euler với bước $0.1$ để lập bảng các giá trị gần đúng của nghiệm bài toán giá trị ban đầu
+\[y'=x+y,\qquad y(0)=1.\]
+\sol Ta có $h=0.1$, $x_0=0$, $y_0=1$ và $F(x,y)=x+y$. Do đó,
+\[y_1=y_0+hF(x_0,y_0)=1+0.1(0+1)=1.1,\]
+\[y_2=y_1+hF(x_1,y_1)=1.1+0.1(0.1+1.1)=1.22,\]
+\[y_3=y_2+hF(x_2,y_2)=1.22+0.1(0.2+1.22)=1.362.\]
+Điều này có nghĩa là nếu $y(x)$ là nghiệm chính xác thì $y(0.3)\approx1.362$.
+
+Tiếp tục tính tương tự, ta thu được các giá trị trong bảng:
+\begin{center}\begin{tabular}{rrr|rrr}
+$n$ & $x_n$ & $y_n$ & $n$ & $x_n$ & $y_n$\\\hline
+1 & 0.1 & 1.100000 & 6 & 0.6 & 1.943122\\
+2 & 0.2 & 1.220000 & 7 & 0.7 & 2.197434\\
+3 & 0.3 & 1.362000 & 8 & 0.8 & 2.487178\\
+4 & 0.4 & 1.528200 & 9 & 0.9 & 2.815895\\
+5 & 0.5 & 1.721020 & 10 & 1.0 & 3.187485\\
+\end{tabular}\end{center}
+\textit{Ghi chú về tính toán.} Các phần mềm tìm xấp xỉ số cho nghiệm phương trình vi phân sử dụng những phương pháp cải tiến từ phương pháp Euler. Mặc dù phương pháp Euler đơn giản và kém chính xác hơn, nó chứa ý tưởng cơ bản làm nền tảng cho những phương pháp chính xác hơn.
+
+Để có bảng giá trị chính xác hơn trong Ví dụ 3, ta có thể giảm bước. Tuy nhiên, với số lượng lớn các bước nhỏ, khối lượng tính toán khá đáng kể; vì vậy cần lập trình máy tính cầm tay hoặc máy tính để thực hiện các phép tính. Bảng sau cho biết kết quả áp dụng phương pháp Euler với bước giảm dần cho bài toán giá trị ban đầu ở Ví dụ 3.
+\begin{center}\begin{tabular}{rrr}
+Bước & Xấp xỉ Euler của $y(0.5)$ & Xấp xỉ Euler của $y(1)$\\\hline
+0.500 & 1.500000 & 2.500000\\
+0.250 & 1.625000 & 2.882813\\
+0.100 & 1.721020 & 3.187485\\
+0.050 & 1.757789 & 3.306595\\
+0.020 & 1.781212 & 3.383176\\
+0.010 & 1.789264 & 3.409628\\
+0.005 & 1.793337 & 3.423034\\
+0.001 & 1.796619 & 3.433848\\
+\end{tabular}\end{center}
+Chú ý rằng các xấp xỉ Euler trong bảng dường như đang tiến đến các giới hạn, cụ thể là các giá trị đúng của $y(0.5)$ và $y(1)$. Hình 15 biểu diễn các xấp xỉ Euler với các bước $0.5$, $0.25$, $0.1$, $0.05$, $0.02$, $0.01$, $0.005$. Chúng tiến đến đường cong nghiệm chính xác khi bước $h$ tiến đến 0.
+\fig[.8]{fig15}{Hình 15. Các xấp xỉ Euler tiến đến nghiệm chính xác.}
+
+\ex{4} Trong Ví dụ 2, ta đã xét một mạch điện đơn giản có điện trở $12\,\Omega$, độ tự cảm $4\,\mathrm H$ và pin có điện áp $60\,\mathrm V$. Nếu đóng khóa tại $t=0$, dòng điện $I$ tại thời điểm $t$ được mô hình hóa bởi bài toán giá trị ban đầu
+\[\frac{dI}{dt}=15-3I,\qquad I(0)=0.\]
+Ước lượng cường độ dòng điện trong mạch sau khi đóng khóa nửa giây.
+\sol Dùng phương pháp Euler với $F(t,I)=15-3I$, $t_0=0$, $I_0=0$ và bước $h=0.1$ giây:
+\[I_1=0+0.1(15-3\cdot0)=1.5,\]
+\[I_2=1.5+0.1(15-3\cdot1.5)=2.55,\]
+\[I_3=2.55+0.1(15-3\cdot2.55)=3.285,\]
+\[I_4=3.285+0.1(15-3\cdot3.285)=3.7995,\]
+\[I_5=3.7995+0.1(15-3\cdot3.7995)=4.15965.\]
+Vậy cường độ dòng điện sau $0.5\,\mathrm s$ là
+\[I(0.5)\approx4.16\,\mathrm A.\]
+
+\Needspace{21\baselineskip}\subsection*{Euler}
+Leonhard Euler (1707–1783) là nhà toán học hàng đầu vào giữa thế kỷ XVIII và là nhà toán học có khối lượng công trình đồ sộ nhất mọi thời đại. Ông sinh tại Thụy Sĩ nhưng dành phần lớn sự nghiệp tại các viện hàn lâm khoa học được Catherine Đại đế bảo trợ ở St. Petersburg và Friedrich Đại đế bảo trợ ở Berlin. Toàn tập các công trình của Euler (tên được phát âm gần như “Oi-lơ”) gồm khoảng 100 tập khổ lớn. Nhà vật lý người Pháp Arago từng nói: “Euler tính toán dường như không cần cố gắng, như người ta thở hay như đại bàng lượn trên không.” Việc nuôi dạy 13 người con, cũng như tình trạng mù hoàn toàn trong 17 năm cuối đời, không làm giảm các hoạt động tính toán và trước tác của Euler. Thật vậy, khi đã mù, nhờ trí nhớ và trí tưởng tượng phi thường, ông đọc cho những người trợ giúp ghi lại các phát hiện của mình. Các chuyên luận của ông về giải tích và phần lớn các lĩnh vực toán học khác đã trở thành chuẩn mực trong giảng dạy toán học; đẳng thức $e^{i\pi}+1=0$ do ông khám phá kết nối năm hằng số nổi tiếng nhất trong toán học.
+
+\section*{9.2 — Bài tập}
+\Needspace{26\baselineskip}\bt{1} Trường hướng của phương trình vi phân $y'=x\cos\pi y$ được cho trong hình.
+
+(a) Phác họa đồ thị các nghiệm thỏa mãn những điều kiện ban đầu sau:
+
+(i) $y(0)=0$;\quad (ii) $y(0)=0.5$;\quad (iii) $y(0)=1$;\quad (iv) $y(0)=1.6$.
+
+(b) Tìm tất cả các nghiệm cân bằng.
+\fig[.42]{ex01}{Bài 1. Trường hướng của $y'=x\cos\pi y$.}
+\Needspace{26\baselineskip}\bt{2} Trường hướng của phương trình vi phân $y'=\tan(\tfrac12\pi y)$ được cho trong hình.
+
+(a) Phác họa đồ thị các nghiệm thỏa mãn những điều kiện ban đầu sau:
+
+(i) $y(0)=1$;\quad (ii) $y(0)=0.2$;\quad (iii) $y(0)=2$;\quad (iv) $y(1)=3$.
+
+(b) Tìm tất cả các nghiệm cân bằng.
+\fig[.42]{ex02}{Bài 2. Trường hướng của $y'=\tan(\tfrac12\pi y)$.}
+\Needspace{40\baselineskip}\group{3–6}
+Ghép phương trình vi phân với trường hướng tương ứng (ký hiệu I–IV). Nêu lý do cho câu trả lời.
+\bt{3} $y'=2-y$.
+\bt{4} $y'=x(2-y)$.
+\bt{5} $y'=x+y-1$.
+\bt{6} $y'=\sin x\sin y$.
+\fig[.83]{ex03_06}{Bài 3–6. Các trường hướng I–IV; các trường I và III cũng được dùng trong Bài 7 và Bài 8.}
+\bt{7} Dùng trường hướng I ở trên để phác họa đồ thị các nghiệm thỏa mãn những điều kiện ban đầu sau:
+
+(a) $y(0)=1$;\quad (b) $y(0)=2.5$;\quad (c) $y(0)=3.5$.
+\bt{8} Dùng trường hướng III ở trên để phác họa đồ thị các nghiệm thỏa mãn những điều kiện ban đầu sau:
+
+(a) $y(0)=1$;\quad (b) $y(0)=2.5$;\quad (c) $y(0)=3.5$.
+\group{9–10}
+Phác họa trường hướng của phương trình vi phân, rồi dùng trường hướng đó để phác họa ba đường cong nghiệm.
+\bt{9} $y'=\tfrac12y$.
+\bt{10} $y'=x-y+1$.
+\group{11–14}
+Phác họa trường hướng của phương trình vi phân, rồi dùng trường hướng đó để phác họa một đường cong nghiệm đi qua điểm đã cho.
+\bt{11} $y'=y-2x,\qquad (1,0)$.
+\bt{12} $y'=xy-x^2,\qquad (0,1)$.
+\bt{13} $y'=y+xy,\qquad (0,1)$.
+\bt{14} $y'=x+y^2,\qquad (0,0)$.
+\group{15–16}
+Dùng máy tính để vẽ trường hướng của phương trình vi phân đã cho. In hình ra và phác họa trên đó đường cong nghiệm đi qua $(0,1)$. So sánh bản phác họa của bạn với đường cong nghiệm được vẽ bằng máy tính.
+\bt{15} $y'=x^2y-\tfrac12y^2$.
+\bt{16} $y'=\cos(x+y)$.
+\bt{17} Dùng máy tính để vẽ trường hướng của phương trình vi phân $y'=y^3-4y$. In hình ra và phác họa trên đó các nghiệm thỏa mãn điều kiện ban đầu $y(0)=c$ với những giá trị khác nhau của $c$. Với những giá trị nào của $c$, giới hạn $\lim_{t\to\infty}y(t)$ tồn tại? Giới hạn này có thể nhận những giá trị nào?
+\bt{18} Phác họa sơ bộ trường hướng của phương trình vi phân tự trị $y'=f(y)$, trong đó đồ thị của $f$ được cho trong hình. Dáng điệu giới hạn của các nghiệm phụ thuộc thế nào vào giá trị $y(0)$?
+\fig[.48]{ex18}{Bài 18. Đồ thị của $f$ theo $y$.}
+\bt{19} (a) Dùng phương pháp Euler với từng bước sau để ước lượng $y(0.4)$, trong đó $y$ là nghiệm của bài toán giá trị ban đầu $y'=y$, $y(0)=1$.
+
+(i) $h=0.4$;\quad (ii) $h=0.2$;\quad (iii) $h=0.1$.
+
+(b) Ta biết nghiệm chính xác của bài toán giá trị ban đầu ở phần (a) là $y=e^x$. Hãy vẽ chính xác nhất có thể đồ thị $y=e^x$, $0\le x\le0.4$, cùng với các xấp xỉ Euler ứng với những bước ở phần (a). Các hình phác họa của bạn phải tương tự các Hình 11, 12, 13. Dùng các hình đó để xác định các ước lượng ở phần (a) là ước lượng thiếu hay ước lượng thừa.
+
+(c) Sai số trong phương pháp Euler là hiệu giữa giá trị chính xác và giá trị gần đúng. Tìm các sai số ở phần (a) khi dùng phương pháp Euler để ước lượng giá trị đúng của $y(0.4)$, tức là $e^{0.4}$. Điều gì xảy ra với sai số mỗi khi bước giảm đi một nửa?
+\bt{20} Trường hướng của một phương trình vi phân được cho trong hình. Dùng thước kẻ để vẽ đồ thị các xấp xỉ Euler cho đường cong nghiệm đi qua gốc tọa độ. Dùng các bước $h=1$ và $h=0.5$. Các xấp xỉ Euler là ước lượng thiếu hay ước lượng thừa? Giải thích.
+\fig[.63]{ex20}{Bài 20. Trường hướng đã cho.}
+\bt{21} Dùng phương pháp Euler với bước $0.5$ để tính các tung độ gần đúng $y_1,y_2,y_3,y_4$ của nghiệm bài toán giá trị ban đầu $y'=y-2x$, $y(1)=0$.
+\bt{22} Dùng phương pháp Euler với bước $0.2$ để ước lượng $y(1)$, trong đó $y(x)$ là nghiệm của bài toán giá trị ban đầu $y'=x^2y-\tfrac12y^2$, $y(0)=1$.
+\bt{23} Dùng phương pháp Euler với bước $0.1$ để ước lượng $y(0.5)$, trong đó $y(x)$ là nghiệm của bài toán giá trị ban đầu $y'=y+xy$, $y(0)=1$.
+\bt{24} (a) Dùng phương pháp Euler với bước $0.2$ để ước lượng $y(0.6)$, trong đó $y(x)$ là nghiệm của bài toán giá trị ban đầu $y'=\cos(x+y)$, $y(0)=0$.
+
+(b) Lặp lại phần (a) với bước $0.1$.
+\bt{25} (a) Lập trình máy tính cầm tay hoặc máy tính để dùng phương pháp Euler tính $y(1)$, trong đó $y(x)$ là nghiệm của bài toán giá trị ban đầu
+\[\frac{dy}{dx}+3x^2y=6x^2,\qquad y(0)=3.\]
+(i) $h=1$;\quad (ii) $h=0.1$;\quad (iii) $h=0.01$;\quad (iv) $h=0.001$.
+
+(b) Kiểm tra rằng $y=2+e^{-x^3}$ là nghiệm chính xác của phương trình vi phân.
+
+(c) Tìm các sai số khi dùng phương pháp Euler tính $y(1)$ với các bước ở phần (a). Điều gì xảy ra với sai số khi bước chia cho 10?
+\bt{26} (a) Dùng phương pháp Euler với bước $0.01$ để tính $y(2)$, trong đó $y$ là nghiệm của bài toán giá trị ban đầu
+\[y'=x^3-y^3,\qquad y(0)=1.\]
+(b) So sánh câu trả lời ở phần (a) với giá trị $y(2)$ đọc được trên đường cong nghiệm được vẽ bằng máy tính.
+\bt{27} Hình vẽ biểu diễn một mạch điện gồm nguồn suất điện động, một tụ điện có điện dung $C$ fara (F) và một điện trở có điện trở $R$ ôm ($\Omega$). Sụt áp trên tụ điện là $Q/C$, trong đó $Q$ là điện tích (tính bằng culông, C), nên trong trường hợp này định luật Kirchhoff cho
+\[RI+\frac{Q}{C}=E(t).\]
+Nhưng $I=dQ/dt$, do đó
+\[R\frac{dQ}{dt}+\frac1C\,Q=E(t).\]
+Giả sử điện trở bằng $5\,\Omega$, điện dung bằng $0.05\,\mathrm F$ và pin cung cấp điện áp không đổi $60\,\mathrm V$.
+\fig[.42]{ex27}{Bài 27. Mạch điện gồm nguồn $E$, tụ điện $C$, điện trở $R$ và khóa đóng ngắt.}
+(a) Vẽ trường hướng của phương trình vi phân này.
+
+(b) Giá trị giới hạn của điện tích là bao nhiêu?
+
+(c) Có nghiệm cân bằng hay không?
+
+(d) Nếu điện tích ban đầu là $Q(0)=0\,\mathrm C$, hãy dùng trường hướng để phác họa đường cong nghiệm.
+
+(e) Nếu điện tích ban đầu là $Q(0)=0\,\mathrm C$, hãy dùng phương pháp Euler với bước $0.1$ để ước lượng điện tích sau nửa giây.
+\bt{28} Trong Bài tập 9.1.26, ta đã xét một tách cà phê có nhiệt độ $95^\circ\mathrm C$ trong phòng có nhiệt độ $20^\circ\mathrm C$. Giả sử biết rằng cà phê nguội với tốc độ $1^\circ\mathrm C$ mỗi phút khi nhiệt độ của nó bằng $70^\circ\mathrm C$.
+
+(a) Trong trường hợp này, phương trình vi phân có dạng thế nào?
+
+(b) Phác họa trường hướng và dùng nó để phác họa đường cong nghiệm của bài toán giá trị ban đầu. Giá trị giới hạn của nhiệt độ là bao nhiêu?
+
+(c) Dùng phương pháp Euler với bước $h=2$ phút để ước lượng nhiệt độ cà phê sau 10 phút.
+
+\end{document}

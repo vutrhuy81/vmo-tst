@@ -1,0 +1,308 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Giải tích §9.5 — Phương trình tuyến tính}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 9. Phương trình vi phân}\fancyhead[R]{\small §9.5}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{5\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries 9.5 — Phương trình tuyến tính}\end{center}
+Ở Mục 9.3, ta đã học cách giải các phương trình vi phân cấp một tách biến. Trong mục này, ta nghiên cứu phương pháp giải một lớp phương trình vi phân không nhất thiết tách biến được.
+
+\section*{Phương trình vi phân tuyến tính}
+Một \textbf{phương trình vi phân tuyến tính cấp một} là phương trình có thể đưa về dạng
+\[\frac{dy}{dx}+P(x)y=Q(x),\tag{1}\]
+trong đó $P$ và $Q$ là các hàm liên tục trên một khoảng cho trước. Như ta sẽ thấy, loại phương trình này thường xuất hiện trong nhiều ngành khoa học.
+
+Một ví dụ về phương trình tuyến tính là $xy'+y=2x$, vì với $x\ne0$, phương trình có thể viết dưới dạng
+\[y'+\frac1x y=2.\tag{2}\]
+Chú ý rằng phương trình vi phân này không tách biến được, vì không thể phân tích biểu thức của $y'$ thành tích của một hàm theo $x$ và một hàm theo $y$. Tuy nhiên, ta vẫn có thể giải phương trình $xy'+y=2x$ bằng cách nhận thấy, theo quy tắc đạo hàm tích,
+\[xy'+y=(xy)',\]
+nên có thể viết lại phương trình thành
+\[(xy)'=2x.\]
+Lấy tích phân hai vế, ta được
+\[xy=x^2+C\qquad\text{hay}\qquad y=x+\frac Cx.\]
+Nếu phương trình vi phân được cho dưới dạng (2), trước hết ta phải nhân hai vế với $x$.
+
+Hóa ra mọi phương trình vi phân tuyến tính cấp một đều có thể giải theo cách tương tự: nhân hai vế của Phương trình (1) với một hàm thích hợp $I(x)$, gọi là \textbf{nhân tử tích phân}. Ta tìm $I$ sao cho vế trái của Phương trình (1), sau khi nhân với $I(x)$, trở thành đạo hàm của tích $I(x)y$:
+\[I(x)\bigl(y'+P(x)y\bigr)=\bigl(I(x)y\bigr)'.\tag{3}\]
+Nếu tìm được một hàm $I$ như vậy thì Phương trình (1) trở thành
+\[\bigl(I(x)y\bigr)'=I(x)Q(x).\]
+Lấy tích phân hai vế, ta có
+\[I(x)y=\int I(x)Q(x)\,dx+C,\]
+nên nghiệm là
+\[y(x)=\frac1{I(x)}\left[\int I(x)Q(x)\,dx+C\right].\tag{4}\]
+Để tìm $I$, ta khai triển Phương trình (3) rồi khử các số hạng:
+\[I(x)y'+I(x)P(x)y=\bigl(I(x)y\bigr)'=I'(x)y+I(x)y',\]
+\[I(x)P(x)=I'(x).\]
+Đây là phương trình vi phân tách biến đối với $I$, được giải như sau:
+\[\int\frac{dI}{I}=\int P(x)\,dx,\]
+\[\ln|I|=\int P(x)\,dx,\]
+\[I=Ae^{\int P(x)\,dx},\]
+trong đó $A=\pm e^C$. Ta chỉ cần một nhân tử tích phân cụ thể, không cần dạng tổng quát nhất, nên lấy $A=1$ và dùng
+\[I(x)=e^{\int P(x)\,dx}.\tag{5}\]
+Như vậy, Phương trình (4) cho công thức nghiệm tổng quát của Phương trình (1), với $I$ được xác định bởi Phương trình (5). Tuy nhiên, thay vì ghi nhớ công thức nghiệm, ta chỉ cần nhớ dạng của nhân tử tích phân.
+
+\textbf{Phương pháp.} Để giải phương trình vi phân tuyến tính $y'+P(x)y=Q(x)$, nhân hai vế với \textbf{nhân tử tích phân} $I(x)=e^{\int P(x)\,dx}$, rồi lấy tích phân hai vế.
+
+\ex{1} Giải phương trình vi phân $\dfrac{dy}{dx}+3x^2y=6x^2$.
+\sol Phương trình đã cho là tuyến tính vì có dạng (1), với $P(x)=3x^2$ và $Q(x)=6x^2$. Một nhân tử tích phân là
+\[I(x)=e^{\int 3x^2\,dx}=e^{x^3}.\]
+Nhân hai vế của phương trình vi phân với $e^{x^3}$, ta được
+\[e^{x^3}\frac{dy}{dx}+3x^2e^{x^3}y=6x^2e^{x^3},\]
+hay, theo quy tắc đạo hàm tích,
+\[\frac{d}{dx}\bigl(e^{x^3}y\bigr)=6x^2e^{x^3}.\]
+Lấy tích phân hai vế:
+\[e^{x^3}y=\int 6x^2e^{x^3}\,dx=2e^{x^3}+C,\]
+\[y=2+Ce^{-x^3}.\]
+Hình 1 biểu diễn đồ thị của một số hàm thuộc họ nghiệm ở Ví dụ 1. Chú ý rằng tất cả đều tiến tới 2 khi $x\to\infty$.
+\fig[.45]{fig01}{Hình 1. Một số đường cong nghiệm $y=2+Ce^{-x^3}$.}
+
+\ex{2} Tìm nghiệm của bài toán giá trị ban đầu
+\[x^2y'+xy=1,\qquad x>0,\qquad y(1)=2.\]
+\sol Trước hết phải chia hai vế cho hệ số của $y'$ để đưa phương trình vi phân về dạng chuẩn (1):
+\[y'+\frac1x y=\frac1{x^2},\qquad x>0.\tag{6}\]
+Nhân tử tích phân là
+\[I(x)=e^{\int(1/x)\,dx}=e^{\ln x}=x.\]
+Nhân Phương trình (6) với $x$:
+\[xy'+y=\frac1x\qquad\text{hay}\qquad(xy)'=\frac1x.\]
+Khi đó
+\[xy=\int\frac1x\,dx=\ln x+C,\]
+suy ra
+\[y=\frac{\ln x+C}{x}.\]
+Vì $y(1)=2$ nên
+\[2=\frac{\ln1+C}{1}=C.\]
+Do đó, nghiệm của bài toán giá trị ban đầu là
+\[y=\frac{\ln x+2}{x}.\]
+Nghiệm này được biểu diễn trong Hình 2.
+\fig[.45]{fig02}{Hình 2. Đường cong nghiệm đi qua điểm $(1,2)$.}
+
+\ex{3} Giải phương trình $y'+2xy=1$.
+\sol Phương trình đã cho có dạng chuẩn của phương trình tuyến tính. Nhân với nhân tử tích phân
+\[e^{\int 2x\,dx}=e^{x^2},\]
+ta được
+\[e^{x^2}y'+2xe^{x^2}y=e^{x^2},\]
+hay
+\[\bigl(e^{x^2}y\bigr)'=e^{x^2}.\]
+Vì vậy,
+\[e^{x^2}y=\int e^{x^2}\,dx+C.\]
+Nhớ lại từ Mục 7.5 rằng $\int e^{x^2}\,dx$ không thể biểu diễn bằng các hàm sơ cấp. Tuy nhiên, tích phân đó vẫn xác định một hàm hoàn toàn hợp lệ, và ta có thể để đáp số dưới dạng
+\[y=e^{-x^2}\int e^{x^2}\,dx+Ce^{-x^2}.\]
+Dùng Phần 1 của Định lý cơ bản của giải tích, ta có một cách viết nghiệm khác:
+\[y=e^{-x^2}\int_0^x e^{t^2}\,dt+Ce^{-x^2}.\]
+(Có thể chọn bất kỳ số nào làm cận dưới của tích phân.)
+
+Mặc dù nghiệm của phương trình vi phân ở Ví dụ 3 được biểu diễn bằng một tích phân, ta vẫn có thể dùng máy tính để vẽ đồ thị của chúng (Hình 3).
+\fig[.45]{fig03}{Hình 3. Một số đường cong nghiệm của $y'+2xy=1$.}
+
+\section*{Ứng dụng vào mạch điện}
+Ở Mục 9.2, ta đã xét mạch điện đơn giản trong Hình 4: một nguồn suất điện động (thường là pin hoặc máy phát điện) tạo ra điện áp $E(t)$ vôn (V) và dòng điện có cường độ $I(t)$ ampe (A) tại thời điểm $t$. Mạch còn có một điện trở với trị số $R$ ôm ($\Omega$) và một cuộn cảm có độ tự cảm $L$ henry (H).
+\fig[.45]{fig04}{Hình 4. Mạch điện gồm nguồn $E$, điện trở $R$, cuộn cảm $L$ và công tắc (switch).}
+Theo định luật Ohm, độ sụt áp trên điện trở là $RI$. Độ sụt áp trên cuộn cảm là $L(dI/dt)$. Một định luật Kirchhoff phát biểu rằng tổng các độ sụt áp bằng điện áp nguồn $E(t)$. Vì vậy,
+\[L\frac{dI}{dt}+RI=E(t).\tag{7}\]
+Đây là phương trình vi phân tuyến tính cấp một. Nghiệm của nó cho cường độ dòng điện $I$ tại thời điểm $t$.
+
+\ex{4} Giả sử trong mạch điện đơn giản ở Hình 4, điện trở là $12\,\Omega$ và độ tự cảm là $4\,\mathrm H$. Một pin cung cấp điện áp không đổi $60\,\mathrm V$. Công tắc được đóng tại $t=0$, khi đó dòng điện bắt đầu với $I(0)=0$. Tìm (a) $I(t)$, (b) cường độ dòng điện sau 1 giây và (c) giá trị giới hạn của cường độ dòng điện.
+\sol
+(a) Thay $L=4$, $R=12$ và $E(t)=60$ vào Phương trình (7), ta được bài toán giá trị ban đầu
+\[4\frac{dI}{dt}+12I=60,\qquad I(0)=0,\]
+hay
+\[\frac{dI}{dt}+3I=15,\qquad I(0)=0.\]
+Nhân với nhân tử tích phân $e^{\int3\,dt}=e^{3t}$:
+\[e^{3t}\frac{dI}{dt}+3e^{3t}I=15e^{3t},\]
+\[\frac{d}{dt}\bigl(e^{3t}I\bigr)=15e^{3t},\]
+\[e^{3t}I=\int15e^{3t}\,dt=5e^{3t}+C,\]
+\[I(t)=5+Ce^{-3t}.\]
+Vì $I(0)=0$, ta có $5+C=0$, nên $C=-5$ và
+\[I(t)=5(1-e^{-3t}).\]
+
+(b) Sau 1 giây, cường độ dòng điện là
+\[I(1)=5(1-e^{-3})\approx4.75\,\mathrm A.\]
+
+(c) Giá trị giới hạn của cường độ dòng điện là
+\[\lim_{t\to\infty}I(t)=\lim_{t\to\infty}5(1-e^{-3t})\]
+\[=5-5\lim_{t\to\infty}e^{-3t}=5-0=5.\]
+Hình 5 cho thấy cường độ dòng điện ở Ví dụ 4 tiến tới giá trị giới hạn như thế nào.
+\fig[.45]{fig05}{Hình 5. Cường độ dòng điện $I(t)$ tiến tới $5\,\mathrm A$.}
+
+\textit{Ghi chú.} Phương trình vi phân ở Ví dụ 4 vừa tuyến tính vừa tách biến được, nên có thể giải bằng phương pháp tách biến (Ví dụ 9.3.4). Tuy nhiên, nếu thay pin bằng máy phát điện thì ta thu được một phương trình tuyến tính nhưng không tách biến được (Ví dụ 5).
+
+\ex{5} Giả sử điện trở và độ tự cảm vẫn như ở Ví dụ 4, nhưng thay pin bằng một máy phát điện tạo ra điện áp biến thiên $E(t)=60\sin30t$ vôn. Tìm $I(t)$.
+\sol Lần này, phương trình vi phân trở thành
+\[4\frac{dI}{dt}+12I=60\sin30t,\]
+hay
+\[\frac{dI}{dt}+3I=15\sin30t.\]
+Dùng cùng nhân tử tích phân $e^{3t}$, ta được
+\[\frac{d}{dt}\bigl(e^{3t}I\bigr)=e^{3t}\frac{dI}{dt}+3e^{3t}I=15e^{3t}\sin30t.\]
+Dùng công thức số 98 trong Bảng tích phân (hoặc dùng máy tính):
+\[e^{3t}I=\int15e^{3t}\sin30t\,dt\]
+\[=15\frac{e^{3t}}{909}(3\sin30t-30\cos30t)+C,\]
+\[I=\frac5{101}(\sin30t-10\cos30t)+Ce^{-3t}.\]
+Vì $I(0)=0$, ta có
+\[-\frac{50}{101}+C=0,\]
+nên
+\[I(t)=\frac5{101}(\sin30t-10\cos30t)+\frac{50}{101}e^{-3t}.\]
+Hình 6 biểu diễn đồ thị của cường độ dòng điện khi pin được thay bằng máy phát điện.
+\fig[.45]{fig06}{Hình 6. Đồ thị cường độ dòng điện trong Ví dụ 5.}
+
+\Needspace{15\baselineskip}\section*{9.5 — Bài tập}
+\group{1–4}
+Xác định phương trình vi phân có tuyến tính hay không. Nếu tuyến tính, hãy viết phương trình dưới dạng (1).
+\bt{1} $y'+x\sqrt y=x^2$.
+\bt{2} $y'-x=y\tan x$.
+\bt{3} $ue^t=t+\sqrt t\,\dfrac{du}{dt}$.
+\bt{4} $\dfrac{dR}{dt}+t\cos R=e^{-t}$.
+
+\group{5–16}
+Giải phương trình vi phân.
+\bt{5} $y'+y=1$.
+\bt{6} $y'-y=e^x$.
+\bt{7} $y'=x-y$.
+\bt{8} $4x^3y+x^4y'=\sin^3x$.
+\bt{9} $xy'+y=\sqrt x$.
+\bt{10} $2xy'+y=2\sqrt x$.
+\bt{11} $xy'-2y=x^2$, $x>0$.
+\bt{12} $y'-3x^2y=x^2$.
+\bt{13} $t^2\dfrac{dy}{dt}+3ty=\sqrt{1+t^2}$, $t>0$.
+\bt{14} $t\ln t\,\dfrac{dr}{dt}+r=te^t$.
+\bt{15} $y'+y\cos x=x$.
+\bt{16} $y'+2xy=x^3e^{x^2}$.
+
+\group{17–24}
+Giải bài toán giá trị ban đầu.
+\bt{17} $xy'+y=3x^2$, $y(1)=4$.
+\bt{18} $xy'-2y=2x$, $y(2)=0$.
+\bt{19} $x^2y'+2xy=\ln x$, $y(1)=2$.
+\bt{20} $t^3\dfrac{dy}{dt}+3t^2y=\cos t$, $y(\pi)=0$.
+\bt{21} $t\dfrac{du}{dt}=t^2+3u$, $t>0$, $u(2)=4$.
+\bt{22} $xy'+y=x\ln x$, $y(1)=0$.
+\bt{23} $xy'=y+x^2\sin x$, $y(\pi)=0$.
+\bt{24} $(x^2+1)\dfrac{dy}{dx}+3x(y-1)=0$, $y(0)=2$.
+
+\group{25–26}
+Giải phương trình vi phân và vẽ đồ thị của một số hàm thuộc họ nghiệm. Đường cong nghiệm thay đổi như thế nào khi $C$ thay đổi? [Dùng công cụ vẽ đồ thị.]
+\bt{25} $xy'+2y=e^x$.
+\bt{26} $xy'=x^2+2y$.
+
+\group{27–29 — Phương trình vi phân Bernoulli}
+Một \textbf{phương trình vi phân Bernoulli} (được đặt theo tên James Bernoulli) có dạng
+\[\frac{dy}{dx}+P(x)y=Q(x)y^n.\]
+\bt{27} Nhận thấy rằng nếu $n=0$ hoặc $n=1$ thì phương trình Bernoulli là tuyến tính. Với các giá trị khác của $n$, chứng minh phép đổi biến $u=y^{1-n}$ biến phương trình Bernoulli thành phương trình tuyến tính
+\[\frac{du}{dx}+(1-n)P(x)u=(1-n)Q(x).\]
+\bt{28} Giải phương trình vi phân $xy'+y=-xy^2$.
+\bt{29} Giải phương trình vi phân $y'+\dfrac2x y=\dfrac{y^3}{x^2}$.
+\bt{30} Giải phương trình cấp hai $xy''+2y'=12x^2$ bằng phép đổi biến $u=y'$.
+
+\bt{31} Trong mạch điện ở Hình 4, một pin cung cấp điện áp không đổi $40\,\mathrm V$, độ tự cảm là $2\,\mathrm H$, điện trở là $10\,\Omega$ và $I(0)=0$.
+
+(a) Tìm $I(t)$.
+
+(b) Tìm cường độ dòng điện sau $0.1$ giây.
+
+\bt{32} Trong mạch điện ở Hình 4, một máy phát điện cung cấp điện áp $E(t)=40\sin60t$ vôn, độ tự cảm là $1\,\mathrm H$, điện trở là $20\,\Omega$ và $I(0)=1\,\mathrm A$.
+
+(a) Tìm $I(t)$.
+
+(b) Tìm cường độ dòng điện sau $0.1$ giây.
+
+(c) Vẽ đồ thị hàm cường độ dòng điện. [Dùng công cụ vẽ đồ thị.]
+
+\bt{33} Hình vẽ cho thấy một mạch điện gồm nguồn suất điện động, một tụ điện có điện dung $C$ fara (F) và một điện trở có trị số $R$ ôm ($\Omega$). Độ sụt áp trên tụ điện là $Q/C$, trong đó $Q$ là điện tích (tính bằng culông), nên trong trường hợp này định luật Kirchhoff cho
+\[RI+\frac QC=E(t).\]
+Nhưng $I=dQ/dt$ (xem Ví dụ 3.7.3), nên
+\[R\frac{dQ}{dt}+\frac1C Q=E(t).\]
+Giả sử điện trở là $5\,\Omega$, điện dung là $0.05\,\mathrm F$, một pin cung cấp điện áp không đổi $60\,\mathrm V$, và điện tích ban đầu là $Q(0)=0\,\mathrm C$. Tìm điện tích và cường độ dòng điện tại thời điểm $t$.
+\fig[.40]{ex33}{Bài 33. Mạch điện gồm nguồn $E$, tụ điện $C$ và điện trở $R$.}
+
+\bt{34} Trong mạch điện ở Bài tập 33, $R=2\,\Omega$, $C=0.01\,\mathrm F$, $Q(0)=0$ và $E(t)=10\sin60t$. Tìm điện tích và cường độ dòng điện tại thời điểm $t$.
+
+\bt{35} Gọi $P(t)$ là mức độ thành thạo của một người học một kỹ năng, được xem là hàm của thời gian luyện tập $t$. Đồ thị của $P$ được gọi là \textbf{đường cong học tập}. Ở Bài tập 9.1.27, ta đã đề xuất phương trình vi phân
+\[\frac{dP}{dt}=k[M-P(t)]\]
+như một mô hình hợp lý cho quá trình học tập, trong đó $k$ là hằng số dương. Giải phương trình này như một phương trình vi phân tuyến tính và dùng nghiệm để vẽ đường cong học tập.
+
+\bt{36} Hai công nhân mới được tuyển vào một dây chuyền lắp ráp. Jim xử lý 25 sản phẩm trong giờ đầu và 45 sản phẩm trong giờ thứ hai. Mark xử lý 35 sản phẩm trong giờ đầu và 50 sản phẩm trong giờ thứ hai. Dùng mô hình ở Bài tập 35 và giả sử $P(0)=0$, hãy ước lượng số sản phẩm tối đa mỗi giờ mà từng công nhân có khả năng xử lý.
+
+\bt{37} Ở Mục 9.3, ta đã xét các bài toán pha trộn trong đó thể tích chất lỏng không đổi, và thấy rằng chúng dẫn đến các phương trình vi phân tách biến (xem Ví dụ 9.3.6). Nếu lưu lượng vào và ra khỏi hệ khác nhau thì thể tích không còn không đổi, và phương trình vi phân thu được là tuyến tính nhưng không tách biến được.
+
+Một bể chứa 100 L nước. Dung dịch có nồng độ muối $0.4\,\mathrm{kg/L}$ được đưa vào với lưu lượng $5\,\mathrm{L/phút}$. Dung dịch được khuấy đều và tháo khỏi bể với lưu lượng $3\,\mathrm{L/phút}$. Nếu $y(t)$ là lượng muối (kilôgam) sau $t$ phút, chứng minh rằng $y$ thỏa mãn phương trình vi phân
+\[\frac{dy}{dt}=2-\frac{3y}{100+2t}.\]
+Giải phương trình này và tìm nồng độ sau 20 phút.
+
+\bt{38} Một bể có dung tích 400 L chứa đầy hỗn hợp nước và clo với nồng độ $0.05$ g clo mỗi lít. Để giảm nồng độ clo, nước sạch được bơm vào bể với lưu lượng $4\,\mathrm{L/s}$. Hỗn hợp được khuấy đều và bơm ra với lưu lượng $10\,\mathrm{L/s}$. Tìm lượng clo trong bể theo thời gian.
+
+\bt{39} Một vật có khối lượng $m$ được thả rơi từ trạng thái nghỉ, và ta giả sử lực cản không khí tỉ lệ với tốc độ của vật. Nếu $s(t)$ là quãng đường rơi sau $t$ giây thì vận tốc là $v=s'(t)$ và gia tốc là $a=v'(t)$. Nếu $g$ là gia tốc trọng trường thì hợp lực hướng xuống tác dụng lên vật là $mg-cv$, trong đó $c$ là hằng số dương. Định luật II Newton cho
+\[m\frac{dv}{dt}=mg-cv.\]
+
+(a) Giải như một phương trình tuyến tính để chứng minh rằng
+\[v=\frac{mg}{c}(1-e^{-ct/m}).\]
+
+(b) Vận tốc giới hạn là bao nhiêu?
+
+(c) Tìm quãng đường vật đã rơi sau $t$ giây.
+
+\bt{40} Nếu bỏ qua lực cản không khí, ta có thể kết luận vật nặng không rơi nhanh hơn vật nhẹ. Nhưng nếu xét lực cản không khí thì kết luận thay đổi. Dùng biểu thức vận tốc của vật rơi ở Bài tập 39(a) để tìm $dv/dm$ và chứng minh rằng vật nặng quả thực rơi nhanh hơn vật nhẹ.
+
+\bt{41} (a) Chứng minh phép đổi biến $z=1/P$ biến phương trình vi phân logistic $P'=kP(1-P/M)$ thành phương trình vi phân tuyến tính
+\[z'+kz=\frac kM.\]
+
+(b) Giải phương trình vi phân tuyến tính ở phần (a), từ đó tìm biểu thức của $P(t)$. So sánh với Phương trình 9.4.7.
+
+\bt{42} Để xét biến thiên theo mùa trong phương trình vi phân logistic, ta có thể cho phép $k$ và $M$ là các hàm theo $t$:
+\[\frac{dP}{dt}=k(t)P\left(1-\frac{P}{M(t)}\right).\]
+
+(a) Kiểm tra rằng phép đổi biến $z=1/P$ biến phương trình này thành phương trình tuyến tính
+\[\frac{dz}{dt}+k(t)z=\frac{k(t)}{M(t)}.\]
+
+(b) Viết biểu thức nghiệm của phương trình tuyến tính ở phần (a) và dùng nó để chứng minh rằng nếu sức chứa $M$ của môi trường không đổi thì
+\[P(t)=\frac{M}{1+CMe^{-\int k(t)\,dt}}.\]
+Suy ra rằng nếu $\int_0^\infty k(t)\,dt=\infty$ thì $\lim_{t\to\infty}P(t)=M$. [Điều này đúng nếu $k(t)=k_0+a\cos bt$, với $k_0>0$, mô tả tốc độ tăng trưởng nội tại dương có biến thiên tuần hoàn theo mùa.]
+
+(c) Nếu $k$ không đổi nhưng $M$ thay đổi, chứng minh rằng
+\[z(t)=e^{-kt}\int_0^t\frac{ke^{ks}}{M(s)}\,ds+Ce^{-kt},\]
+rồi dùng quy tắc l’Hospital để suy ra rằng nếu $M(t)$ có giới hạn khi $t\to\infty$ thì $P(t)$ có cùng giới hạn đó.
+
+\Needspace{16\baselineskip}\section*{Dự án ứng dụng — Đi lên hay đi xuống nhanh hơn?}
+Giả sử bạn ném một quả bóng lên không trung. Theo bạn, thời gian để bóng đạt độ cao cực đại có dài hơn thời gian để bóng rơi từ độ cao cực đại trở lại mặt đất không? Ta sẽ giải bài toán trong dự án này, nhưng trước khi bắt đầu, hãy suy nghĩ về tình huống đó và đưa ra dự đoán dựa trên trực giác vật lý.
+
+\textit{Ghi chú về mô hình lực cản.} Để mô hình hóa lực cản không khí, người ta dùng những hàm khác nhau tùy theo đặc điểm vật lý và tốc độ của quả bóng. Ở đây ta dùng mô hình tuyến tính $-pv$, nhưng mô hình bậc hai ($-pv^2$ khi đi lên và $pv^2$ khi đi xuống) cũng là một khả năng ở tốc độ cao hơn (xem Bài tập 9.3.52). Với bóng gôn, thí nghiệm cho thấy một mô hình tốt là $-pv^{1.3}$ khi đi lên và $p|v|^{1.3}$ khi đi xuống. Tuy nhiên, dù dùng hàm lực nào $-f(v)$ [với $f(v)>0$ khi $v>0$ và $f(v)<0$ khi $v<0$], câu trả lời vẫn như nhau. Xem F. Brauer, “What Goes Up Must Come Down, Eventually,” \textit{American Mathematical Monthly} 108 (2001), tr. 437–440.
+
+\prj{1} Một quả bóng có khối lượng $m$ được phóng thẳng đứng lên từ mặt đất với vận tốc ban đầu dương $v_0$. Ta giả sử các lực tác dụng lên bóng gồm trọng lực và lực cản không khí, có hướng ngược chiều chuyển động và độ lớn $p|v(t)|$, trong đó $p$ là hằng số dương, còn $v(t)$ là vận tốc của bóng tại thời điểm $t$. Cả khi đi lên lẫn đi xuống, hợp lực tác dụng lên bóng là $-pv-mg$. [Khi đi lên, $v(t)$ dương và lực cản hướng xuống; khi đi xuống, $v(t)$ âm và lực cản hướng lên.] Vì vậy, theo định luật II Newton, phương trình chuyển động là
+\[mv'=-pv-mg.\]
+Giải phương trình vi phân tuyến tính này để chứng minh rằng vận tốc là
+\[v(t)=\left(v_0+\frac{mg}{p}\right)e^{-pt/m}-\frac{mg}{p}.\]
+(Chú ý rằng phương trình vi phân này cũng tách biến được.)
+
+\prj{2} Chứng minh rằng độ cao của bóng, cho đến khi chạm đất, là
+\[y(t)=\left(v_0+\frac{mg}{p}\right)\frac mp(1-e^{-pt/m})-\frac{mgt}{p}.\]
+
+\prj{3} Gọi $t_1$ là thời gian bóng cần để đạt độ cao cực đại. Chứng minh rằng
+\[t_1=\frac mp\ln\left(\frac{mg+pv_0}{mg}\right).\]
+Tìm thời gian này cho một quả bóng có khối lượng 1 kg và vận tốc ban đầu $20\,\mathrm{m/s}$. Giả sử độ lớn lực cản không khí bằng $1/10$ tốc độ.
+
+\prj{4} Gọi $t_2$ là thời điểm bóng rơi trở lại mặt đất. Với quả bóng cụ thể ở Câu 3, ước lượng $t_2$ bằng đồ thị hàm độ cao $y(t)$. Đi lên hay đi xuống nhanh hơn? [Dùng công cụ vẽ đồ thị.]
+
+\prj{5} Nói chung, không dễ tìm $t_2$ vì không thể giải tường minh phương trình $y(t)=0$. Tuy nhiên, ta có thể dùng phương pháp gián tiếp để xác định đi lên hay đi xuống nhanh hơn: xác định $y(2t_1)$ dương hay âm. Chứng minh rằng
+\[y(2t_1)=\frac{m^2g}{p^2}\left(x-\frac1x-2\ln x\right),\]
+trong đó $x=e^{pt_1/m}$. Sau đó, chứng minh $x>1$ và hàm
+\[f(x)=x-\frac1x-2\ln x\]
+tăng trên $x>1$. Dùng kết quả này để xác định $y(2t_1)$ dương hay âm. Bạn kết luận được điều gì? Đi lên hay đi xuống nhanh hơn?
+
+\end{document}
