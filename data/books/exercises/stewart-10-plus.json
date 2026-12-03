@@ -1,0 +1,28 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Đường tròn ngoài trong hình có bán kính 1; tâm của các cung tròn bên trong nằm trên đường tròn ngoài. Tìm diện tích miền tô màu.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-plus-252dcd19/ex01.png\" alt=\"image\" /><br />\nHình cho Bài 1.</p>\n</div>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>(a) Tìm các điểm cao nhất và thấp nhất trên đường cong <span class=\"math inline\">\\(x^4+y^4=x^2+y^2\\)</span>.</p>\n<p>(b) Phác họa đường cong. (Chú ý đường cong đối xứng qua cả hai trục tọa độ và cả hai đường thẳng <span class=\"math inline\">\\(y=\\pm x\\)</span>, nên ban đầu chỉ cần xét <span class=\"math inline\">\\(y\\ge x\\ge0\\)</span>.)</p>\n<p>(c) Dùng tọa độ cực và hệ đại số máy tính để tìm diện tích miền giới hạn bởi đường cong.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Hình chữ nhật quan sát nhỏ nhất chứa mọi đường cong của họ đường cong cực <span class=\"math inline\">\\(r=1+c\\sin\\theta\\)</span>, với <span class=\"math inline\">\\(0\\le c\\le1\\)</span>, là hình nào? Minh họa câu trả lời bằng cách vẽ một số đường cong của họ trong hình chữ nhật quan sát này.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>Bốn con bọ được đặt tại bốn đỉnh của một hình vuông cạnh <span class=\"math inline\">\\(a\\)</span>. Các con bọ bò ngược chiều kim đồng hồ với cùng tốc độ và tại mọi thời điểm, mỗi con đều bò thẳng về phía con kế tiếp. Chúng tiến đến tâm hình vuông theo những quỹ đạo xoắn ốc.</p>\n<p>(a) Tìm phương trình cực của quỹ đạo một con bọ, giả sử cực đặt tại tâm hình vuông. (Dùng tính chất: đường nối một con bọ với con kế tiếp là tiếp tuyến của quỹ đạo con bọ đó.)</p>\n<p>(b) Tìm quãng đường một con bọ đi được cho đến khi gặp các con còn lại tại tâm.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-plus-252dcd19/ex04.png\" alt=\"image\" /><br />\nHình cho Bài 4.</p>\n</div>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>Chứng minh mọi tiếp tuyến của một hyperbol tiếp xúc với hyperbol tại trung điểm của đoạn thẳng nối hai giao điểm của tiếp tuyến với hai đường tiệm cận.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>Đường tròn <span class=\"math inline\">\\(C\\)</span> bán kính <span class=\"math inline\">\\(2r\\)</span> có tâm tại gốc tọa độ. Một đường tròn bán kính <span class=\"math inline\">\\(r\\)</span> lăn không trượt ngược chiều kim đồng hồ quanh <span class=\"math inline\">\\(C\\)</span>. Điểm <span class=\"math inline\">\\(P\\)</span> nằm trên một bán kính cố định của đường tròn lăn, cách tâm nó một khoảng <span class=\"math inline\">\\(b\\)</span>, với <span class=\"math inline\">\\(0&lt;b&lt;r\\)</span>. [Xem Hình (i), (ii) bên dưới.] Gọi <span class=\"math inline\">\\(L\\)</span> là đường thẳng nối tâm <span class=\"math inline\">\\(C\\)</span> với tâm đường tròn lăn, và <span class=\"math inline\">\\(\\theta\\)</span> là góc mà <span class=\"math inline\">\\(L\\)</span> tạo với chiều dương trục <span class=\"math inline\">\\(x\\)</span>.</p>\n<p>(a) Dùng <span class=\"math inline\">\\(\\theta\\)</span> làm tham số, chứng minh các phương trình tham số của quỹ đạo do <span class=\"math inline\">\\(P\\)</span> vạch ra là <span class=\"math display\">\\[x=b\\cos3\\theta+3r\\cos\\theta,\\qquad y=b\\sin3\\theta+3r\\sin\\theta.\\]</span> <em>Chú ý:</em> Nếu <span class=\"math inline\">\\(b=0\\)</span>, quỹ đạo là đường tròn bán kính <span class=\"math inline\">\\(3r\\)</span>; nếu <span class=\"math inline\">\\(b=r\\)</span>, quỹ đạo là một đường epicycloid. Quỹ đạo do <span class=\"math inline\">\\(P\\)</span> vạch ra khi <span class=\"math inline\">\\(0&lt;b&lt;r\\)</span> được gọi là <strong>đường epitrochoid</strong>.</p>\n<p>(b) Vẽ đường cong với các giá trị khác nhau của <span class=\"math inline\">\\(b\\)</span> trong khoảng từ 0 đến <span class=\"math inline\">\\(r\\)</span>.</p>\n<p>(c) Chứng minh có thể nội tiếp một tam giác đều trong đường epitrochoid, và trọng tâm của tam giác nằm trên đường tròn bán kính <span class=\"math inline\">\\(b\\)</span>, tâm tại gốc tọa độ.</p>\n<p><em>Chú ý:</em> Đây là nguyên lý hoạt động của động cơ quay Wankel. Khi tam giác đều quay với các đỉnh nằm trên đường epitrochoid, trọng tâm của nó vạch ra một đường tròn có tâm trùng với tâm đường cong.</p>\n<p>(d) Trong phần lớn các động cơ quay, các cạnh của tam giác đều được thay bằng các cung tròn có tâm tại đỉnh đối diện, như Hình (iii). (Khi đó đường kính rôto không đổi.) Chứng minh rôto nằm vừa trong đường epitrochoid nếu <span class=\"math display\">\\[b\\le\\frac32(2-\\sqrt3)r.\\]</span></p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-10-plus-252dcd19/ex06.png\" alt=\"image\" /><br />\nHình cho Bài 6: (i), (ii) đường tròn lăn và điểm <span class=\"math inline\">\\(P\\)</span>; (iii) rôto của động cơ quay.</p>\n</div>\n"
+    }
+  ]
+}

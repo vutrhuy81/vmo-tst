@@ -1,0 +1,62 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 10 — Phương trình tham số và tọa độ cực; Problems Plus — Chương 10}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 10. Phương trình tham số và tọa độ cực}\fancyhead[R]{\small Problems Plus — Chương 10}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Chương 10 — Phương trình tham số và tọa độ cực}\\[6pt]{\LARGE\bfseries Bài toán nâng cao — Problems Plus}\end{center}
+\textit{Ký hiệu công cụ trong bản gốc: công cụ công nghệ ở Bài 2(c), trong đó đề yêu cầu dùng hệ đại số máy tính; công cụ vẽ đồ thị ở Bài 3 và 6(b).}
+\bt{1} Đường tròn ngoài trong hình có bán kính 1; tâm của các cung tròn bên trong nằm trên đường tròn ngoài. Tìm diện tích miền tô màu.
+\fig[.34]{ex01}{Hình cho Bài 1.}
+\bt{2} (a) Tìm các điểm cao nhất và thấp nhất trên đường cong $x^4+y^4=x^2+y^2$.
+
+(b) Phác họa đường cong. (Chú ý đường cong đối xứng qua cả hai trục tọa độ và cả hai đường thẳng $y=\pm x$, nên ban đầu chỉ cần xét $y\ge x\ge0$.)
+
+(c) Dùng tọa độ cực và hệ đại số máy tính để tìm diện tích miền giới hạn bởi đường cong.
+\bt{3} Hình chữ nhật quan sát nhỏ nhất chứa mọi đường cong của họ đường cong cực $r=1+c\sin\theta$, với $0\le c\le1$, là hình nào? Minh họa câu trả lời bằng cách vẽ một số đường cong của họ trong hình chữ nhật quan sát này.
+\Needspace{.43\textheight}
+\bt{4} Bốn con bọ được đặt tại bốn đỉnh của một hình vuông cạnh $a$. Các con bọ bò ngược chiều kim đồng hồ với cùng tốc độ và tại mọi thời điểm, mỗi con đều bò thẳng về phía con kế tiếp. Chúng tiến đến tâm hình vuông theo những quỹ đạo xoắn ốc.
+
+(a) Tìm phương trình cực của quỹ đạo một con bọ, giả sử cực đặt tại tâm hình vuông. (Dùng tính chất: đường nối một con bọ với con kế tiếp là tiếp tuyến của quỹ đạo con bọ đó.)
+
+(b) Tìm quãng đường một con bọ đi được cho đến khi gặp các con còn lại tại tâm.
+\fig[.49]{ex04}{Hình cho Bài 4.}
+\bt{5} Chứng minh mọi tiếp tuyến của một hyperbol tiếp xúc với hyperbol tại trung điểm của đoạn thẳng nối hai giao điểm của tiếp tuyến với hai đường tiệm cận.
+\bt{6} Đường tròn $C$ bán kính $2r$ có tâm tại gốc tọa độ. Một đường tròn bán kính $r$ lăn không trượt ngược chiều kim đồng hồ quanh $C$. Điểm $P$ nằm trên một bán kính cố định của đường tròn lăn, cách tâm nó một khoảng $b$, với $0<b<r$. [Xem Hình (i), (ii) bên dưới.] Gọi $L$ là đường thẳng nối tâm $C$ với tâm đường tròn lăn, và $\theta$ là góc mà $L$ tạo với chiều dương trục $x$.
+
+(a) Dùng $\theta$ làm tham số, chứng minh các phương trình tham số của quỹ đạo do $P$ vạch ra là
+\[x=b\cos3\theta+3r\cos\theta,\qquad y=b\sin3\theta+3r\sin\theta.\]
+\textit{Chú ý:} Nếu $b=0$, quỹ đạo là đường tròn bán kính $3r$; nếu $b=r$, quỹ đạo là một đường epicycloid. Quỹ đạo do $P$ vạch ra khi $0<b<r$ được gọi là \textbf{đường epitrochoid}.
+
+(b) Vẽ đường cong với các giá trị khác nhau của $b$ trong khoảng từ 0 đến $r$.
+
+(c) Chứng minh có thể nội tiếp một tam giác đều trong đường epitrochoid, và trọng tâm của tam giác nằm trên đường tròn bán kính $b$, tâm tại gốc tọa độ.
+
+\textit{Chú ý:} Đây là nguyên lý hoạt động của động cơ quay Wankel. Khi tam giác đều quay với các đỉnh nằm trên đường epitrochoid, trọng tâm của nó vạch ra một đường tròn có tâm trùng với tâm đường cong.
+
+\Needspace{.36\textheight}
+(d) Trong phần lớn các động cơ quay, các cạnh của tam giác đều được thay bằng các cung tròn có tâm tại đỉnh đối diện, như Hình (iii). (Khi đó đường kính rôto không đổi.) Chứng minh rôto nằm vừa trong đường epitrochoid nếu
+\[b\le\frac32(2-\sqrt3)r.\]
+\fig[1.0]{ex06}{Hình cho Bài 6: (i), (ii) đường tròn lăn và điểm $P$; (iii) rôto của động cơ quay.}
+
+\end{document}
