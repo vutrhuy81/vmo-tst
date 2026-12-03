@@ -1,0 +1,224 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(\\sum a_n\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> là các chuỗi có số hạng dương, và biết <span class=\"math inline\">\\(\\sum b_n\\)</span> hội tụ.</p>\n<p>(a) Nếu <span class=\"math inline\">\\(a_n&gt;b_n\\)</span> với mọi <span class=\"math inline\">\\(n\\)</span>, có thể nói gì về <span class=\"math inline\">\\(\\sum a_n\\)</span>? Vì sao?</p>\n<p>(b) Nếu <span class=\"math inline\">\\(a_n&lt;b_n\\)</span> với mọi <span class=\"math inline\">\\(n\\)</span>, có thể nói gì về <span class=\"math inline\">\\(\\sum a_n\\)</span>? Vì sao?</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(\\sum a_n\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> là các chuỗi có số hạng dương, và biết <span class=\"math inline\">\\(\\sum b_n\\)</span> phân kỳ.</p>\n<p>(a) Nếu <span class=\"math inline\">\\(a_n&gt;b_n\\)</span> với mọi <span class=\"math inline\">\\(n\\)</span>, có thể nói gì về <span class=\"math inline\">\\(\\sum a_n\\)</span>? Vì sao?</p>\n<p>(b) Nếu <span class=\"math inline\">\\(a_n&lt;b_n\\)</span> với mọi <span class=\"math inline\">\\(n\\)</span>, có thể nói gì về <span class=\"math inline\">\\(\\sum a_n\\)</span>? Vì sao?</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>(a) Dùng Tiêu chuẩn so sánh trực tiếp để chứng minh chuỗi thứ nhất hội tụ bằng cách so sánh với chuỗi thứ hai: <span class=\"math display\">\\[\\sum_{n=2}^{\\infty}\\frac n{n^3+5},\\qquad\\sum_{n=2}^{\\infty}\\frac1{n^2}.\\]</span> (b) Dùng Tiêu chuẩn so sánh giới hạn để chứng minh chuỗi thứ nhất hội tụ bằng cách so sánh với chuỗi thứ hai: <span class=\"math display\">\\[\\sum_{n=2}^{\\infty}\\frac n{n^3-5},\\qquad\\sum_{n=2}^{\\infty}\\frac1{n^2}.\\]</span></p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>(a) Dùng Tiêu chuẩn so sánh trực tiếp để chứng minh chuỗi thứ nhất phân kỳ bằng cách so sánh với chuỗi thứ hai: <span class=\"math display\">\\[\\sum_{n=2}^{\\infty}\\frac{n^2+n}{n^3-2},\\qquad\\sum_{n=2}^{\\infty}\\frac1n.\\]</span> (b) Dùng Tiêu chuẩn so sánh giới hạn để chứng minh chuỗi thứ nhất phân kỳ bằng cách so sánh với chuỗi thứ hai: <span class=\"math display\">\\[\\sum_{n=2}^{\\infty}\\frac{n^2-n}{n^3+2},\\qquad\\sum_{n=2}^{\\infty}\\frac1n.\\]</span></p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>Những bất đẳng thức nào sau đây có thể dùng để chứng minh <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}n/(n^3+1)\\)</span> hội tụ?</p>\n<p>(a) <span class=\"math inline\">\\(\\dfrac n{n^3+1}\\ge\\dfrac1{n^3+1}\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\dfrac n{n^3+1}\\le\\dfrac1n\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\dfrac n{n^3+1}\\le\\dfrac1{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>Những bất đẳng thức nào sau đây có thể dùng để chứng minh <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}n/(n^2+1)\\)</span> phân kỳ?</p>\n<p>(a) <span class=\"math inline\">\\(\\dfrac n{n^2+1}\\ge\\dfrac1{n^2+1}\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\dfrac n{n^2+1}\\le\\dfrac1n\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\dfrac n{n^2+1}\\ge\\dfrac1{2n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^3+8}\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{\\sqrt n-1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+1}{n\\sqrt n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n-1}{n^3+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{9^n}{3+10^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{6^n}{5^n-1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{\\ln n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}\\frac{k\\sin^2k}{1+k^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}\\frac{\\sqrt[3]k}{\\sqrt{k^3+4k+3}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}\\frac{(2k-1)(k^2-1)}{(k+1)(k^2+4)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1+\\cos n}{e^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{\\sqrt[3]{3n^4+1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{4^{n+1}}{3^n-2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{\\sqrt{n^2+1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac2{\\sqrt n+2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+1}{n^3+n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^2+n+1}{n^4+n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{1+n}}{2+n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=3}^{\\infty}\\frac{n+2}{(n+1)^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{5+2n}{(1+n^2)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+3^n}{n+2^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{e^n+1}{ne^n+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{n\\sqrt{n^2-1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{2+\\sin n}{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^2+\\cos^2n}{n^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(1+\\frac1n\\right)^2e^{-n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{e^{1/n}}n\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n!}{n^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\sin\\left(\\frac1n\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\sin^2\\left(\\frac1n\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1n\\tan\\frac1n\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (7–40):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^{1+1/n}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng tổng 10 số hạng đầu để xấp xỉ tổng chuỗi. Ước lượng sai số.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{5+n^5}\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng tổng 10 số hạng đầu để xấp xỉ tổng chuỗi. Ước lượng sai số.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{e^{1/n}}{n^4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng tổng 10 số hạng đầu để xấp xỉ tổng chuỗi. Ước lượng sai số.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}5^{-n}\\cos^2n\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng tổng 10 số hạng đầu để xấp xỉ tổng chuỗi. Ước lượng sai số.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{3^n+4^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Ý nghĩa của biểu diễn thập phân <span class=\"math inline\">\\(0.d_1d_2d_3\\ldots\\)</span> của một số (trong đó chữ số <span class=\"math inline\">\\(d_i\\)</span> là một trong các số <span class=\"math inline\">\\(0,1,2,\\ldots,9\\)</span>) là <span class=\"math display\">\\[0.d_1d_2d_3d_4\\ldots=\\frac{d_1}{10}+\\frac{d_2}{10^2}+\\frac{d_3}{10^3}+\\frac{d_4}{10^4}+\\cdots.\\]</span> Chứng minh chuỗi này hội tụ với mọi cách chọn <span class=\"math inline\">\\(d_1,d_2,\\ldots\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{n^p\\ln n}\\)</span> hội tụ với những giá trị nào của <span class=\"math inline\">\\(p\\)</span>?</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Chứng minh <span class=\"math display\">\\[\\sum_{n=2}^{\\infty}\\frac1{(\\ln n)^{\\ln\\ln n}}\\]</span> phân kỳ. [<em>Gợi ý:</em> Dùng Công thức 1.5.10 (<span class=\"math inline\">\\(x^r=e^{r\\ln x}\\)</span>) và tính chất <span class=\"math inline\">\\(\\ln x&lt;\\sqrt x\\)</span> với <span class=\"math inline\">\\(x\\ge1\\)</span>.]</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>(a) Giả sử <span class=\"math inline\">\\(\\sum a_n\\)</span>, <span class=\"math inline\">\\(\\sum b_n\\)</span> là các chuỗi có số hạng dương và <span class=\"math inline\">\\(\\sum b_n\\)</span> hội tụ. Chứng minh nếu <span class=\"math display\">\\[\\lim_{n\\to\\infty}\\frac{a_n}{b_n}=0\\]</span> thì <span class=\"math inline\">\\(\\sum a_n\\)</span> cũng hội tụ.</p>\n<p>(b) Dùng (a) để chứng minh các chuỗi sau hội tụ:</p>\n<p>(i) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\ln n}{n^3}\\)</span>.</p>\n<p>(ii) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(1-\\cos\\frac1{n^2}\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>(a) Giả sử <span class=\"math inline\">\\(\\sum a_n\\)</span>, <span class=\"math inline\">\\(\\sum b_n\\)</span> là các chuỗi có số hạng dương và <span class=\"math inline\">\\(\\sum b_n\\)</span> phân kỳ. Chứng minh nếu <span class=\"math display\">\\[\\lim_{n\\to\\infty}\\frac{a_n}{b_n}=\\infty\\]</span> thì <span class=\"math inline\">\\(\\sum a_n\\)</span> cũng phân kỳ.</p>\n<p>(b) Dùng (a) để chứng minh các chuỗi sau phân kỳ:</p>\n<p>(i) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{\\ln n}\\)</span>.</p>\n<p>(ii) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\ln n}{n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Cho ví dụ một cặp chuỗi <span class=\"math inline\">\\(\\sum a_n\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> có số hạng dương sao cho <span class=\"math inline\">\\(\\lim_{n\\to\\infty}(a_n/b_n)=0\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> phân kỳ, nhưng <span class=\"math inline\">\\(\\sum a_n\\)</span> hội tụ. (So sánh với Bài tập 48.)</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Chứng minh nếu <span class=\"math inline\">\\(a_n&gt;0\\)</span> và <span class=\"math inline\">\\(\\lim_{n\\to\\infty}na_n\\ne0\\)</span>, thì <span class=\"math inline\">\\(\\sum a_n\\)</span> phân kỳ.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p>Chứng minh nếu <span class=\"math inline\">\\(a_n&gt;0\\)</span> và <span class=\"math inline\">\\(\\sum a_n\\)</span> hội tụ, thì <span class=\"math inline\">\\(\\sum\\ln(1+a_n)\\)</span> hội tụ.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\sum a_n\\)</span> là một chuỗi hội tụ có số hạng dương, có đúng là <span class=\"math inline\">\\(\\sum\\sin(a_n)\\)</span> cũng hội tụ không?</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p>Chứng minh nếu <span class=\"math inline\">\\(a_n\\ge0\\)</span> và <span class=\"math inline\">\\(\\sum a_n\\)</span> hội tụ, thì <span class=\"math inline\">\\(\\sum a_n^2\\)</span> cũng hội tụ.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Cho <span class=\"math inline\">\\(\\sum a_n\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> là các chuỗi có số hạng dương. Mỗi khẳng định sau đúng hay sai? Nếu sai, cho một ví dụ bác bỏ khẳng định.</p>\n<p>(a) Nếu <span class=\"math inline\">\\(\\sum a_n\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> phân kỳ, thì <span class=\"math inline\">\\(\\sum a_nb_n\\)</span> phân kỳ.</p>\n<p>(b) Nếu <span class=\"math inline\">\\(\\sum a_n\\)</span> hội tụ và <span class=\"math inline\">\\(\\sum b_n\\)</span> phân kỳ, thì <span class=\"math inline\">\\(\\sum a_nb_n\\)</span> phân kỳ.</p>\n<p>(c) Nếu <span class=\"math inline\">\\(\\sum a_n\\)</span> và <span class=\"math inline\">\\(\\sum b_n\\)</span> hội tụ, thì <span class=\"math inline\">\\(\\sum a_nb_n\\)</span> hội tụ.</p>\n"
+    }
+  ]
+}

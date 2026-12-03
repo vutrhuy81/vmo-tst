@@ -1,0 +1,244 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; §11.4}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small §11.4}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §11.4 — Các tiêu chuẩn so sánh}\end{center}
+Trong các tiêu chuẩn so sánh, ý tưởng là so sánh một chuỗi đã cho với một chuỗi đã biết hội tụ hoặc phân kỳ. Nếu hai chuỗi chỉ có các số hạng dương, ta có thể so sánh trực tiếp các số hạng tương ứng để xem số hạng nào lớn hơn (Tiêu chuẩn so sánh trực tiếp), hoặc khảo sát giới hạn của tỷ số giữa các số hạng tương ứng (Tiêu chuẩn so sánh giới hạn).
+\section*{Tiêu chuẩn so sánh trực tiếp}
+Hãy xét hai chuỗi
+\[\sum_{n=1}^{\infty}\frac1{2^n+1}\qquad\text{và}\qquad\sum_{n=1}^{\infty}\frac1{2^n}.\]
+Chuỗi thứ hai $\sum_{n=1}^{\infty}1/2^n$ là chuỗi hình học với $a=1/2$, $r=1/2$, nên hội tụ. Vì hai chuỗi rất giống nhau, ta có thể cảm thấy chuỗi thứ nhất cũng phải hội tụ. Thật vậy, nó hội tụ. Bất đẳng thức
+\[\frac1{2^n+1}<\frac1{2^n}\]
+cho thấy các số hạng của chuỗi $\sum1/(2^n+1)$ nhỏ hơn các số hạng của chuỗi hình học $\sum1/2^n$. Vì vậy, mọi tổng riêng của nó cũng nhỏ hơn 1 (tổng của chuỗi hình học). Điều này có nghĩa là các tổng riêng tạo thành một dãy tăng, bị chặn, nên hội tụ. Ta còn suy ra tổng của chuỗi nhỏ hơn tổng của chuỗi hình học:
+\[\sum_{n=1}^{\infty}\frac1{2^n+1}<1.\]
+Lập luận tương tự có thể dùng để chứng minh tiêu chuẩn sau, chỉ áp dụng cho các chuỗi có số hạng dương. Phần thứ nhất nói rằng nếu các số hạng của một chuỗi nhỏ hơn các số hạng tương ứng của một chuỗi đã biết hội tụ, thì chuỗi đó cũng hội tụ. Phần thứ hai nói rằng nếu các số hạng của một chuỗi lớn hơn các số hạng tương ứng của một chuỗi đã biết phân kỳ, thì chuỗi đó cũng phân kỳ.
+
+\textbf{Tiêu chuẩn so sánh trực tiếp.} Giả sử $\sum a_n$ và $\sum b_n$ là các chuỗi có số hạng dương.
+
+(i) Nếu $\sum b_n$ hội tụ và $a_n\le b_n$ với mọi $n$, thì $\sum a_n$ cũng hội tụ.
+
+(ii) Nếu $\sum b_n$ phân kỳ và $a_n\ge b_n$ với mọi $n$, thì $\sum a_n$ cũng phân kỳ.
+
+\textit{Chứng minh.} (i) Đặt
+\[s_n=\sum_{i=1}^{n}a_i,\qquad t_n=\sum_{i=1}^{n}b_i,\qquad t=\sum_{n=1}^{\infty}b_n.\]
+Vì cả hai chuỗi đều có số hạng dương, các dãy $\{s_n\}$ và $\{t_n\}$ đều tăng ($s_{n+1}=s_n+a_{n+1}\ge s_n$). Hơn nữa, $t_n\to t$, nên $t_n\le t$ với mọi $n$. Vì $a_i\le b_i$, ta có $s_n\le t_n$. Do đó $s_n\le t$ với mọi $n$. Như vậy, $\{s_n\}$ tăng và bị chặn trên, nên hội tụ theo Định lý dãy đơn điệu. Suy ra $\sum a_n$ hội tụ.
+
+(ii) Nếu $\sum b_n$ phân kỳ thì $t_n\to\infty$ (vì $\{t_n\}$ tăng). Nhưng $a_i\ge b_i$, nên $s_n\ge t_n$. Do đó $s_n\to\infty$. Vậy $\sum a_n$ phân kỳ.
+
+\textit{Ghi chú bên lề.} Cần luôn phân biệt dãy số và chuỗi số. Dãy số là một danh sách các số, còn chuỗi số là một tổng. Mỗi chuỗi $\sum a_n$ gắn với hai dãy: dãy các số hạng $\{a_n\}$ và dãy các tổng riêng $\{s_n\}$.
+
+Khi dùng Tiêu chuẩn so sánh trực tiếp, dĩ nhiên ta cần một chuỗi $\sum b_n$ đã biết để so sánh. Phần lớn trường hợp, ta dùng một trong các chuỗi chuẩn sau:
+\begin{itemize}
+\item Chuỗi $p$: $\sum1/n^p$ hội tụ nếu $p>1$ và phân kỳ nếu $p\le1$; xem (11.3.1).
+\item Chuỗi hình học: $\sum ar^{n-1}$ hội tụ nếu $|r|<1$ và phân kỳ nếu $|r|\ge1$; xem (11.2.4).
+\end{itemize}
+\ex{1} Xác định chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac5{2n^2+4n+3}$ hội tụ hay phân kỳ.
+\sol Với $n$ lớn, số hạng trội trong mẫu số là $2n^2$, nên ta so sánh chuỗi đã cho với chuỗi $\sum5/(2n^2)$. Chú ý
+\[\frac5{2n^2+4n+3}<\frac5{2n^2}\]
+vì vế trái có mẫu số lớn hơn. (Theo ký hiệu của Tiêu chuẩn so sánh trực tiếp, $a_n$ là vế trái và $b_n$ là vế phải.) Ta biết
+\[\sum_{n=1}^{\infty}\frac5{2n^2}=\frac52\sum_{n=1}^{\infty}\frac1{n^2}\]
+hội tụ vì bằng một hằng số nhân với chuỗi $p$ có $p=2>1$. Do đó,
+\[\sum_{n=1}^{\infty}\frac5{2n^2+4n+3}\]
+hội tụ theo phần (i) của Tiêu chuẩn so sánh trực tiếp.
+
+\textbf{Lưu ý.} Mặc dù điều kiện $a_n\le b_n$ hoặc $a_n\ge b_n$ trong Tiêu chuẩn so sánh trực tiếp được phát biểu với mọi $n$, ta chỉ cần kiểm tra nó đúng khi $n\ge N$, trong đó $N$ là một số nguyên cố định, vì một số hữu hạn số hạng không ảnh hưởng đến sự hội tụ của chuỗi. Ví dụ tiếp theo minh họa điều này.
+\ex{2} Xét sự hội tụ hay phân kỳ của chuỗi $\displaystyle\sum_{k=1}^{\infty}\frac{\ln k}{k}$.
+\sol Trong Ví dụ 11.3.4, ta đã dùng Tiêu chuẩn tích phân để xét chuỗi này; cũng có thể so sánh nó với chuỗi điều hòa. Chú ý $\ln k>1$ khi $k\ge3$, nên
+\[\frac{\ln k}{k}>\frac1k,\qquad k\ge3.\]
+Ta biết $\sum1/k$ phân kỳ (chuỗi $p$ với $p=1$). Vậy chuỗi đã cho phân kỳ theo Tiêu chuẩn so sánh trực tiếp.
+\section*{Tiêu chuẩn so sánh giới hạn}
+Tiêu chuẩn so sánh trực tiếp chỉ cho kết luận khi các số hạng của chuỗi cần xét nhỏ hơn các số hạng của một chuỗi hội tụ hoặc lớn hơn các số hạng của một chuỗi phân kỳ. Nếu các số hạng lớn hơn số hạng của một chuỗi hội tụ, hoặc nhỏ hơn số hạng của một chuỗi phân kỳ, thì phép so sánh trực tiếp đó không áp dụng được. Chẳng hạn, xét chuỗi
+\[\sum_{n=1}^{\infty}\frac1{2^n-1}.\]
+Bất đẳng thức
+\[\frac1{2^n-1}>\frac1{2^n}\]
+không có ích cho Tiêu chuẩn so sánh trực tiếp, vì $\sum b_n=\sum(1/2)^n$ hội tụ, trong khi $a_n>b_n$. Tuy vậy, ta cảm thấy $\sum1/(2^n-1)$ phải hội tụ vì rất giống chuỗi hình học hội tụ $\sum(1/2)^n$. Trong những trường hợp như vậy, có thể dùng tiêu chuẩn sau.
+
+\textbf{Tiêu chuẩn so sánh giới hạn.} Giả sử $\sum a_n$ và $\sum b_n$ là các chuỗi có số hạng dương. Nếu
+\[\lim_{n\to\infty}\frac{a_n}{b_n}=c,\]
+trong đó $c$ hữu hạn và $c>0$, thì hai chuỗi hoặc cùng hội tụ, hoặc cùng phân kỳ.
+
+\textit{Ghi chú bên lề.} Bài tập 48 và 49 xét các trường hợp $c=0$ và $c=\infty$.
+
+\textit{Chứng minh.} Chọn các số dương $m$, $M$ sao cho $m<c<M$. Vì $a_n/b_n$ gần $c$ khi $n$ lớn, tồn tại số nguyên $N$ sao cho
+\[m<\frac{a_n}{b_n}<M\qquad\text{khi }n>N,\]
+và do đó
+\[mb_n<a_n<Mb_n\qquad\text{khi }n>N.\]
+Nếu $\sum b_n$ hội tụ thì $\sum Mb_n$ cũng hội tụ. Suy ra $\sum a_n$ hội tụ theo phần (i) của Tiêu chuẩn so sánh trực tiếp. Nếu $\sum b_n$ phân kỳ thì $\sum mb_n$ cũng phân kỳ; phần (ii) của Tiêu chuẩn so sánh trực tiếp cho thấy $\sum a_n$ phân kỳ.
+\ex{3} Xét sự hội tụ hay phân kỳ của chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac1{2^n-1}$.
+\sol Dùng Tiêu chuẩn so sánh giới hạn với
+\[a_n=\frac1{2^n-1},\qquad b_n=\frac1{2^n},\]
+ta được
+\[\begin{aligned}
+\lim_{n\to\infty}\frac{a_n}{b_n}
+&=\lim_{n\to\infty}\frac{1/(2^n-1)}{1/2^n}
+=\lim_{n\to\infty}\frac{2^n}{2^n-1}\\
+&=\lim_{n\to\infty}\frac1{1-1/2^n}=1>0.
+\end{aligned}\]
+Vì giới hạn này tồn tại và $\sum1/2^n$ là chuỗi hình học hội tụ, chuỗi đã cho hội tụ theo Tiêu chuẩn so sánh giới hạn.
+\ex{4} Xác định chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac{2n^2+3n}{\sqrt{5+n^5}}$ hội tụ hay phân kỳ.
+\sol Phần trội của tử số là $2n^2$ và phần trội của mẫu số là $\sqrt{n^5}=n^{5/2}$. Điều này gợi ý chọn
+\[a_n=\frac{2n^2+3n}{\sqrt{5+n^5}},\qquad b_n=\frac{2n^2}{n^{5/2}}=\frac2{n^{1/2}}.\]
+\[\begin{aligned}
+\lim_{n\to\infty}\frac{a_n}{b_n}
+&=\lim_{n\to\infty}\frac{2n^2+3n}{\sqrt{5+n^5}}\cdot\frac{n^{1/2}}2\\
+&=\lim_{n\to\infty}\frac{2n^{5/2}+3n^{3/2}}{2\sqrt{5+n^5}}\\
+&=\lim_{n\to\infty}\frac{2+3/n}{2\sqrt{5/n^5+1}}
+=\frac{2+0}{2\sqrt{0+1}}=1.
+\end{aligned}\]
+Vì $\sum b_n=2\sum1/n^{1/2}$ phân kỳ (chuỗi $p$ với $p=1/2<1$), chuỗi đã cho phân kỳ theo Tiêu chuẩn so sánh giới hạn.
+
+Chú ý rằng khi xét nhiều chuỗi, ta tìm được chuỗi so sánh thích hợp $\sum b_n$ bằng cách chỉ giữ các lũy thừa cao nhất ở tử và mẫu.
+\section*{Ước lượng tổng}
+Nếu đã dùng Tiêu chuẩn so sánh trực tiếp để chứng minh chuỗi $\sum a_n$ hội tụ bằng cách so sánh với chuỗi $\sum b_n$, thì có thể ước lượng tổng $\sum a_n$ bằng cách so sánh các phần dư. Như ở §11.3, xét phần dư
+\[R_n=s-s_n=a_{n+1}+a_{n+2}+\cdots.\]
+Đối với chuỗi so sánh $\sum b_n$, xét phần dư tương ứng
+\[T_n=t-t_n=b_{n+1}+b_{n+2}+\cdots.\]
+Vì $a_n\le b_n$ với mọi $n$, ta có $R_n\le T_n$. Nếu $\sum b_n$ là chuỗi $p$, ta có thể ước lượng phần dư $T_n$ như ở §11.3. Nếu $\sum b_n$ là chuỗi hình học, thì $T_n$ là tổng của một chuỗi hình học và có thể tính chính xác (xem Bài tập 43 và 44). Trong cả hai trường hợp, ta biết $R_n$ không lớn hơn $T_n$.
+\ex{5} Dùng tổng 100 số hạng đầu để xấp xỉ tổng chuỗi $\sum1/(n^3+1)$. Ước lượng sai số của phép xấp xỉ.
+\sol Vì
+\[\frac1{n^3+1}<\frac1{n^3},\]
+chuỗi đã cho hội tụ theo Tiêu chuẩn so sánh trực tiếp. Phần dư $T_n$ của chuỗi so sánh $\sum1/n^3$ đã được ước lượng trong Ví dụ 11.3.5 bằng Ước lượng phần dư trong Tiêu chuẩn tích phân. Ở đó, ta tìm được
+\[T_n\le\int_n^{\infty}\frac1{x^3}\,dx=\frac1{2n^2}.\]
+Do đó, phần dư $R_n$ của chuỗi đã cho thỏa mãn
+\[R_n\le T_n\le\frac1{2n^2}.\]
+Với $n=100$, ta có
+\[R_{100}\le\frac1{2(100)^2}=0.00005.\]
+Dùng máy tính cầm tay hoặc máy tính, ta tìm được
+\[\sum_{n=1}^{\infty}\frac1{n^3+1}\approx\sum_{n=1}^{100}\frac1{n^3+1}\approx0.6864538,\]
+với sai số nhỏ hơn $0.00005$.
+\clearpage
+\section*{§11.4 — Bài tập}
+\textit{Giữ nguyên các gợi ý của nguồn; không bổ sung lời giải bài tập.}
+\bt{1} Giả sử $\sum a_n$ và $\sum b_n$ là các chuỗi có số hạng dương, và biết $\sum b_n$ hội tụ.
+
+(a) Nếu $a_n>b_n$ với mọi $n$, có thể nói gì về $\sum a_n$? Vì sao?
+
+(b) Nếu $a_n<b_n$ với mọi $n$, có thể nói gì về $\sum a_n$? Vì sao?
+\bt{2} Giả sử $\sum a_n$ và $\sum b_n$ là các chuỗi có số hạng dương, và biết $\sum b_n$ phân kỳ.
+
+(a) Nếu $a_n>b_n$ với mọi $n$, có thể nói gì về $\sum a_n$? Vì sao?
+
+(b) Nếu $a_n<b_n$ với mọi $n$, có thể nói gì về $\sum a_n$? Vì sao?
+\bt{3} (a) Dùng Tiêu chuẩn so sánh trực tiếp để chứng minh chuỗi thứ nhất hội tụ bằng cách so sánh với chuỗi thứ hai:
+\[\sum_{n=2}^{\infty}\frac n{n^3+5},\qquad\sum_{n=2}^{\infty}\frac1{n^2}.\]
+(b) Dùng Tiêu chuẩn so sánh giới hạn để chứng minh chuỗi thứ nhất hội tụ bằng cách so sánh với chuỗi thứ hai:
+\[\sum_{n=2}^{\infty}\frac n{n^3-5},\qquad\sum_{n=2}^{\infty}\frac1{n^2}.\]
+\bt{4} (a) Dùng Tiêu chuẩn so sánh trực tiếp để chứng minh chuỗi thứ nhất phân kỳ bằng cách so sánh với chuỗi thứ hai:
+\[\sum_{n=2}^{\infty}\frac{n^2+n}{n^3-2},\qquad\sum_{n=2}^{\infty}\frac1n.\]
+(b) Dùng Tiêu chuẩn so sánh giới hạn để chứng minh chuỗi thứ nhất phân kỳ bằng cách so sánh với chuỗi thứ hai:
+\[\sum_{n=2}^{\infty}\frac{n^2-n}{n^3+2},\qquad\sum_{n=2}^{\infty}\frac1n.\]
+\bt{5} Những bất đẳng thức nào sau đây có thể dùng để chứng minh $\sum_{n=1}^{\infty}n/(n^3+1)$ hội tụ?
+
+(a) $\dfrac n{n^3+1}\ge\dfrac1{n^3+1}$.
+
+(b) $\dfrac n{n^3+1}\le\dfrac1n$.
+
+(c) $\dfrac n{n^3+1}\le\dfrac1{n^2}$.
+\bt{6} Những bất đẳng thức nào sau đây có thể dùng để chứng minh $\sum_{n=1}^{\infty}n/(n^2+1)$ phân kỳ?
+
+(a) $\dfrac n{n^2+1}\ge\dfrac1{n^2+1}$.
+
+(b) $\dfrac n{n^2+1}\le\dfrac1n$.
+
+(c) $\dfrac n{n^2+1}\ge\dfrac1{2n}$.
+\group{7–40} Xác định chuỗi hội tụ hay phân kỳ.
+\bt{7} $\displaystyle\sum_{n=1}^{\infty}\frac1{n^3+8}$.
+\bt{8} $\displaystyle\sum_{n=2}^{\infty}\frac1{\sqrt n-1}$.
+\bt{9} $\displaystyle\sum_{n=1}^{\infty}\frac{n+1}{n\sqrt n}$.
+\bt{10} $\displaystyle\sum_{n=1}^{\infty}\frac{n-1}{n^3+1}$.
+\bt{11} $\displaystyle\sum_{n=1}^{\infty}\frac{9^n}{3+10^n}$.
+\bt{12} $\displaystyle\sum_{n=1}^{\infty}\frac{6^n}{5^n-1}$.
+\bt{13} $\displaystyle\sum_{n=2}^{\infty}\frac1{\ln n}$.
+\bt{14} $\displaystyle\sum_{k=1}^{\infty}\frac{k\sin^2k}{1+k^3}$.
+\bt{15} $\displaystyle\sum_{k=1}^{\infty}\frac{\sqrt[3]k}{\sqrt{k^3+4k+3}}$.
+\bt{16} $\displaystyle\sum_{k=1}^{\infty}\frac{(2k-1)(k^2-1)}{(k+1)(k^2+4)^2}$.
+\bt{17} $\displaystyle\sum_{n=1}^{\infty}\frac{1+\cos n}{e^n}$.
+\bt{18} $\displaystyle\sum_{n=1}^{\infty}\frac1{\sqrt[3]{3n^4+1}}$.
+\bt{19} $\displaystyle\sum_{n=1}^{\infty}\frac{4^{n+1}}{3^n-2}$.
+\bt{20} $\displaystyle\sum_{n=1}^{\infty}\frac1{n^n}$.
+\bt{21} $\displaystyle\sum_{n=1}^{\infty}\frac1{\sqrt{n^2+1}}$.
+\bt{22} $\displaystyle\sum_{n=1}^{\infty}\frac2{\sqrt n+2}$.
+\bt{23} $\displaystyle\sum_{n=1}^{\infty}\frac{n+1}{n^3+n}$.
+\bt{24} $\displaystyle\sum_{n=1}^{\infty}\frac{n^2+n+1}{n^4+n^2}$.
+\bt{25} $\displaystyle\sum_{n=1}^{\infty}\frac{\sqrt{1+n}}{2+n}$.
+\bt{26} $\displaystyle\sum_{n=3}^{\infty}\frac{n+2}{(n+1)^3}$.
+\bt{27} $\displaystyle\sum_{n=1}^{\infty}\frac{5+2n}{(1+n^2)^2}$.
+\bt{28} $\displaystyle\sum_{n=1}^{\infty}\frac{n+3^n}{n+2^n}$.
+\bt{29} $\displaystyle\sum_{n=1}^{\infty}\frac{e^n+1}{ne^n+1}$.
+\bt{30} $\displaystyle\sum_{n=2}^{\infty}\frac1{n\sqrt{n^2-1}}$.
+\bt{31} $\displaystyle\sum_{n=1}^{\infty}\frac{2+\sin n}{n^2}$.
+\bt{32} $\displaystyle\sum_{n=1}^{\infty}\frac{n^2+\cos^2n}{n^3}$.
+\bt{33} $\displaystyle\sum_{n=1}^{\infty}\left(1+\frac1n\right)^2e^{-n}$.
+\bt{34} $\displaystyle\sum_{n=1}^{\infty}\frac{e^{1/n}}n$.
+\bt{35} $\displaystyle\sum_{n=1}^{\infty}\frac1{n!}$.
+\bt{36} $\displaystyle\sum_{n=1}^{\infty}\frac{n!}{n^n}$.
+\bt{37} $\displaystyle\sum_{n=1}^{\infty}\sin\left(\frac1n\right)$.
+\bt{38} $\displaystyle\sum_{n=1}^{\infty}\sin^2\left(\frac1n\right)$.
+\bt{39} $\displaystyle\sum_{n=1}^{\infty}\frac1n\tan\frac1n$.
+\bt{40} $\displaystyle\sum_{n=1}^{\infty}\frac1{n^{1+1/n}}$.
+\group{41–44} Dùng tổng 10 số hạng đầu để xấp xỉ tổng chuỗi. Ước lượng sai số.
+\bt{41} $\displaystyle\sum_{n=1}^{\infty}\frac1{5+n^5}$.
+\bt{42} $\displaystyle\sum_{n=1}^{\infty}\frac{e^{1/n}}{n^4}$.
+\bt{43} $\displaystyle\sum_{n=1}^{\infty}5^{-n}\cos^2n$.
+\bt{44} $\displaystyle\sum_{n=1}^{\infty}\frac1{3^n+4^n}$.
+\bt{45} Ý nghĩa của biểu diễn thập phân $0.d_1d_2d_3\ldots$ của một số (trong đó chữ số $d_i$ là một trong các số $0,1,2,\ldots,9$) là
+\[0.d_1d_2d_3d_4\ldots=\frac{d_1}{10}+\frac{d_2}{10^2}+\frac{d_3}{10^3}+\frac{d_4}{10^4}+\cdots.\]
+Chứng minh chuỗi này hội tụ với mọi cách chọn $d_1,d_2,\ldots$.
+\bt{46} Chuỗi $\displaystyle\sum_{n=2}^{\infty}\frac1{n^p\ln n}$ hội tụ với những giá trị nào của $p$?
+\bt{47} Chứng minh
+\[\sum_{n=2}^{\infty}\frac1{(\ln n)^{\ln\ln n}}\]
+phân kỳ. [\textit{Gợi ý:} Dùng Công thức 1.5.10 ($x^r=e^{r\ln x}$) và tính chất $\ln x<\sqrt x$ với $x\ge1$.]
+\bt{48} (a) Giả sử $\sum a_n$, $\sum b_n$ là các chuỗi có số hạng dương và $\sum b_n$ hội tụ. Chứng minh nếu
+\[\lim_{n\to\infty}\frac{a_n}{b_n}=0\]
+thì $\sum a_n$ cũng hội tụ.
+
+(b) Dùng (a) để chứng minh các chuỗi sau hội tụ:
+
+(i) $\displaystyle\sum_{n=1}^{\infty}\frac{\ln n}{n^3}$.
+
+(ii) $\displaystyle\sum_{n=1}^{\infty}\left(1-\cos\frac1{n^2}\right)$.
+\bt{49} (a) Giả sử $\sum a_n$, $\sum b_n$ là các chuỗi có số hạng dương và $\sum b_n$ phân kỳ. Chứng minh nếu
+\[\lim_{n\to\infty}\frac{a_n}{b_n}=\infty\]
+thì $\sum a_n$ cũng phân kỳ.
+
+(b) Dùng (a) để chứng minh các chuỗi sau phân kỳ:
+
+(i) $\displaystyle\sum_{n=2}^{\infty}\frac1{\ln n}$.
+
+(ii) $\displaystyle\sum_{n=1}^{\infty}\frac{\ln n}{n}$.
+\bt{50} Cho ví dụ một cặp chuỗi $\sum a_n$ và $\sum b_n$ có số hạng dương sao cho $\lim_{n\to\infty}(a_n/b_n)=0$ và $\sum b_n$ phân kỳ, nhưng $\sum a_n$ hội tụ. (So sánh với Bài tập 48.)
+\bt{51} Chứng minh nếu $a_n>0$ và $\lim_{n\to\infty}na_n\ne0$, thì $\sum a_n$ phân kỳ.
+\bt{52} Chứng minh nếu $a_n>0$ và $\sum a_n$ hội tụ, thì $\sum\ln(1+a_n)$ hội tụ.
+\bt{53} Nếu $\sum a_n$ là một chuỗi hội tụ có số hạng dương, có đúng là $\sum\sin(a_n)$ cũng hội tụ không?
+\bt{54} Chứng minh nếu $a_n\ge0$ và $\sum a_n$ hội tụ, thì $\sum a_n^2$ cũng hội tụ.
+\bt{55} Cho $\sum a_n$ và $\sum b_n$ là các chuỗi có số hạng dương. Mỗi khẳng định sau đúng hay sai? Nếu sai, cho một ví dụ bác bỏ khẳng định.
+
+(a) Nếu $\sum a_n$ và $\sum b_n$ phân kỳ, thì $\sum a_nb_n$ phân kỳ.
+
+(b) Nếu $\sum a_n$ hội tụ và $\sum b_n$ phân kỳ, thì $\sum a_nb_n$ phân kỳ.
+
+(c) Nếu $\sum a_n$ và $\sum b_n$ hội tụ, thì $\sum a_nb_n$ hội tụ.
+
+\end{document}
