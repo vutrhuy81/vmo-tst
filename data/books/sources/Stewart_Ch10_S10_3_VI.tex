@@ -1,0 +1,279 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 10 — Phương trình tham số và tọa độ cực; §10.3}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 10. Phương trình tham số và tọa độ cực}\fancyhead[R]{\small §10.3}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries Chương 10 — Phương trình tham số và tọa độ cực}\\[6pt]{\LARGE\bfseries §10.3 — Tọa độ cực}\end{center}
+Một hệ tọa độ biểu diễn một điểm trong mặt phẳng bằng một cặp số có thứ tự, gọi là các tọa độ. Thông thường ta dùng tọa độ Descartes, tức các khoảng cách có hướng tới hai trục vuông góc. Ở đây ta mô tả một hệ tọa độ do Newton đưa ra, gọi là \textbf{hệ tọa độ cực}, thuận tiện hơn cho nhiều mục đích.
+\section*{Hệ tọa độ cực}
+Chọn một điểm trong mặt phẳng, gọi là \textbf{cực} hay \textbf{gốc tọa độ}, ký hiệu $O$. Sau đó vẽ một tia xuất phát từ $O$, gọi là \textbf{trục cực}. Trục này thường được vẽ nằm ngang hướng sang phải và tương ứng với nửa trục $x$ dương trong tọa độ Descartes.
+
+Với điểm $P$ khác $O$, gọi $r$ là khoảng cách từ $O$ đến $P$ và $\theta$ là góc, thường đo bằng radian, giữa trục cực và đường thẳng $OP$, như Hình 1. Điểm $P$ được biểu diễn bằng cặp có thứ tự $(r,\theta)$, và $r,\theta$ gọi là \textbf{tọa độ cực} của $P$. Ta quy ước góc dương được đo ngược chiều kim đồng hồ từ trục cực, còn góc âm được đo theo chiều kim đồng hồ. Nếu $P=O$, thì $r=0$ và ta quy ước $(0,\theta)$ biểu diễn cực với mọi giá trị của $\theta$.
+\fig[.48]{f01}{Hình 1. Điểm $P(r,\theta)$; “polar axis” là trục cực.}
+Ta mở rộng ý nghĩa của tọa độ cực $(r,\theta)$ sang trường hợp $r$ âm bằng quy ước: như Hình 2, các điểm $(-r,\theta)$ và $(r,\theta)$ nằm trên cùng một đường thẳng qua $O$, cùng cách $O$ một khoảng $|r|$, nhưng ở hai phía đối nhau của $O$. Nếu $r>0$, điểm $(r,\theta)$ nằm trong cùng góc phần tư với $\theta$; nếu $r<0$, điểm nằm trong góc phần tư ở phía đối diện qua cực. Chú ý rằng $(-r,\theta)$ biểu diễn cùng một điểm với $(r,\theta+\pi)$.
+\fig[.48]{f02}{Hình 2. Ý nghĩa của bán kính âm.}
+\ex{1} Biểu diễn các điểm có tọa độ cực sau.
+
+(a) $(1,5\pi/4)$. \quad (b) $(2,3\pi)$. \quad (c) $(2,-2\pi/3)$. \quad (d) $(-3,3\pi/4)$.
+\sol Các điểm được biểu diễn trong Hình 3. Ở phần (d), điểm $(-3,3\pi/4)$ cách cực ba đơn vị và nằm trong góc phần tư thứ tư vì góc $3\pi/4$ thuộc góc phần tư thứ hai, còn $r=-3$ âm.
+\fig[.96]{f03}{Hình 3. Các điểm ở Ví dụ 1, theo thứ tự (a)–(d).}
+Trong hệ tọa độ Descartes, mỗi điểm chỉ có một biểu diễn; trong hệ tọa độ cực, mỗi điểm có nhiều biểu diễn. Chẳng hạn, điểm $(1,5\pi/4)$ ở Ví dụ 1(a) cũng có thể viết thành $(1,-3\pi/4)$, $(1,13\pi/4)$ hoặc $(-1,\pi/4)$ (Hình 4).
+\fig[.96]{f04}{Hình 4. Bốn biểu diễn tọa độ cực của cùng một điểm.}
+Thật vậy, vì một vòng quay đầy đủ ngược chiều kim đồng hồ ứng với góc $2\pi$, điểm có tọa độ cực $(r,\theta)$ cũng được biểu diễn bởi
+\[(r,\theta+2n\pi)\qquad\text{và}\qquad(-r,\theta+(2n+1)\pi),\]
+trong đó $n$ là số nguyên bất kỳ.
+\section*{Liên hệ giữa tọa độ cực và tọa độ Descartes}
+Mối liên hệ được thể hiện trong Hình 5: cực tương ứng với gốc tọa độ và trục cực trùng với nửa trục $x$ dương. Nếu $P$ có tọa độ Descartes $(x,y)$ và tọa độ cực $(r,\theta)$, từ hình vẽ ta có $\cos\theta=x/r$ và $\sin\theta=y/r$. Vì vậy, khi biết tọa độ cực $(r,\theta)$, ta tìm tọa độ Descartes bằng
+\begin{equation}x=r\cos\theta,\qquad y=r\sin\theta.\tag{1}\end{equation}
+\fig[.46]{f05}{Hình 5. Tọa độ cực và tọa độ Descartes của cùng điểm $P$.}
+Để tìm tọa độ cực $(r,\theta)$ khi biết tọa độ Descartes $(x,y)$, ta dùng
+\begin{equation}r^2=x^2+y^2,\qquad\tan\theta=\frac yx.\tag{2}\end{equation}
+Các hệ thức này có thể suy ra từ (1) hoặc đọc trực tiếp từ Hình 5.
+
+Mặc dù (1), (2) được suy ra từ Hình 5, minh họa trường hợp $r>0$, $0<\theta<\pi/2$, chúng vẫn đúng với mọi giá trị của $r$ và $\theta$. (Xem định nghĩa tổng quát của $\sin\theta$, $\cos\theta$ trong Phụ lục D.)
+\ex{2} Đổi điểm $(2,\pi/3)$ từ tọa độ cực sang tọa độ Descartes.
+\sol Vì $r=2$, $\theta=\pi/3$, các phương trình (1) cho
+\[x=r\cos\theta=2\cos\frac\pi3=2\cdot\frac12=1,\]
+\[y=r\sin\theta=2\sin\frac\pi3=2\cdot\frac{\sqrt3}{2}=\sqrt3.\]
+Vậy tọa độ Descartes của điểm là $(1,\sqrt3)$.
+\ex{3} Biểu diễn điểm có tọa độ Descartes $(1,-1)$ bằng tọa độ cực.
+\sol Nếu chọn $r$ dương, các phương trình (2) cho
+\[r=\sqrt{x^2+y^2}=\sqrt{1^2+(-1)^2}=\sqrt2,\qquad\tan\theta=\frac yx=-1.\]
+Vì $(1,-1)$ thuộc góc phần tư thứ tư, ta có thể chọn $\theta=-\pi/4$ hoặc $\theta=7\pi/4$. Do đó một đáp án là $(\sqrt2,-\pi/4)$; một đáp án khác là $(\sqrt2,7\pi/4)$.
+
+\textbf{Chú ý.} Các phương trình (2) không xác định duy nhất $\theta$ khi biết $x,y$, vì khi $\theta$ tăng trong khoảng $0\le\theta<2\pi$, mỗi giá trị của $\tan\theta$ xuất hiện hai lần. Do đó, khi đổi từ tọa độ Descartes sang tọa độ cực, chỉ tìm $r,\theta$ thỏa (2) là chưa đủ. Như Ví dụ 3, phải chọn $\theta$ sao cho điểm $(r,\theta)$ nằm trong góc phần tư thích hợp.
+\section*{Đường cong cực}
+\textbf{Đồ thị của phương trình cực} $r=f(\theta)$, hoặc tổng quát hơn $F(r,\theta)=0$, gồm tất cả những điểm $P$ có ít nhất một biểu diễn tọa độ cực $(r,\theta)$ thỏa mãn phương trình.
+\ex{4} Phương trình cực $r=2$ biểu diễn đường cong nào?
+\sol Đường cong gồm mọi điểm $(r,\theta)$ với $r=2$. Vì $r$ biểu thị khoảng cách từ điểm đến cực, $r=2$ biểu diễn đường tròn tâm $O$, bán kính 2. Tổng quát, phương trình $r=a$ biểu diễn đường tròn tâm $O$, bán kính $|a|$ (Hình 6).
+\fig[.46]{f06}{Hình 6. Các đường tròn $r=\tfrac12$, $r=1$, $r=2$, $r=4$.}
+\ex{5} Phác họa đường cong cực $\theta=1$.
+\sol Đường cong gồm mọi điểm $(r,\theta)$ có góc cực $\theta$ bằng 1 radian. Đó là đường thẳng qua $O$, tạo với trục cực một góc 1 radian (Hình 7). Chú ý các điểm $(r,1)$ với $r>0$ thuộc góc phần tư thứ nhất, còn các điểm với $r<0$ thuộc góc phần tư thứ ba.
+\fig[.43]{f07}{Hình 7. Đường thẳng $\theta=1$.}
+\ex{6} (a) Phác họa đường cong có phương trình cực $r=2\cos\theta$.
+
+(b) Tìm phương trình Descartes của đường cong.
+\sol (a) Trong Hình 8, ta tìm $r$ ứng với một số giá trị thuận tiện của $\theta$ và biểu diễn những điểm $(r,\theta)$ tương ứng. Sau đó nối các điểm để phác họa đường cong, có vẻ là một đường tròn. Ta chỉ dùng $\theta$ từ 0 đến $\pi$, vì khi cho $\theta$ tăng vượt $\pi$ thì lại nhận được các điểm cũ.
+\begin{center}\begin{tabular}{cc}\toprule $\theta$&$r=2\cos\theta$\\\midrule 0&2\\$\pi/6$&$\sqrt3$\\$\pi/4$&$\sqrt2$\\$\pi/3$&1\\$\pi/2$&0\\$2\pi/3$&$-1$\\$3\pi/4$&$-\sqrt2$\\$5\pi/6$&$-\sqrt3$\\$\pi$&$-2$\\\bottomrule\end{tabular}\end{center}
+\fig[.62]{f08}{Hình 8. Bảng giá trị và đồ thị của $r=2\cos\theta$.}
+(b) Để chuyển phương trình đã cho sang tọa độ Descartes, dùng (1), (2). Từ $x=r\cos\theta$ ta có $\cos\theta=x/r$, nên $r=2\cos\theta$ trở thành $r=2x/r$, suy ra
+\[2x=r^2=x^2+y^2,\qquad\text{hay}\qquad x^2+y^2-2x=0.\]
+Hoàn thành bình phương, được
+\[(x-1)^2+y^2=1,\]
+là phương trình đường tròn tâm $(1,0)$, bán kính 1.
+
+Hình 9 minh họa hình học vì sao đường tròn trong Ví dụ 6 có phương trình $r=2\cos\theta$. Góc $OPQ$ là góc vuông (vì sao?), nên $r/2=\cos\theta$.
+\fig[.46]{f09}{Hình 9. Minh họa hình học của phương trình $r=2\cos\theta$.}
+\ex{7} Phác họa đường cong $r=1+\sin\theta$.
+\sol Thay vì biểu diễn các điểm như Ví dụ 6, trước hết ta vẽ đồ thị $r=1+\sin\theta$ trong hệ tọa độ Descartes ở Hình 10 bằng cách tịnh tiến đồ thị hàm sin lên một đơn vị. Nhờ đó có thể nhanh chóng đọc các giá trị của $r$ ứng với những giá trị tăng dần của $\theta$.
+\fig[.55]{f10}{Hình 10. Đồ thị Descartes của $r=1+\sin\theta$, $0\le\theta\le2\pi$.}
+Chẳng hạn, khi $\theta$ tăng từ 0 đến $\pi/2$, $r$, tức khoảng cách từ $O$, tăng từ 1 đến 2. Xem các mũi tên xanh lục tương ứng trong Hình 10, 11. Ta phác họa phần tương ứng của đường cong cực trong Hình 11(a). Khi $\theta$ tăng từ $\pi/2$ đến $\pi$, Hình 10 cho thấy $r$ giảm từ 2 xuống 1, nên ta vẽ phần tiếp theo như Hình 11(b). Khi $\theta$ tăng từ $\pi$ đến $3\pi/2$, $r$ giảm từ 1 xuống 0, như phần (c). Cuối cùng, khi $\theta$ tăng từ $3\pi/2$ đến $2\pi$, $r$ tăng từ 0 đến 1, như phần (d). Nếu cho $\theta$ tăng vượt $2\pi$ hoặc giảm xuống dưới 0, ta chỉ vạch lại đường đi này. Ghép các phần ở Hình 11(a)–(d), ta được đường cong hoàn chỉnh ở phần (e). Nó được gọi là \textbf{đường cardioid} vì có hình trái tim.
+\fig[.96]{f11}{Hình 11. Các bước phác họa cardioid $r=1+\sin\theta$.}
+\ex{8} Phác họa đường cong $r=\cos2\theta$.
+\sol Như Ví dụ 7, trước hết vẽ $r=\cos2\theta$, $0\le\theta\le2\pi$, trong hệ tọa độ Descartes ở Hình 12. Khi $\theta$ tăng từ 0 đến $\pi/4$, Hình 12 cho thấy $r$ giảm từ 1 xuống 0; ta vẽ phần tương ứng của đường cong cực trong Hình 13, đánh số 1. Khi $\theta$ tăng từ $\pi/4$ đến $\pi/2$, $r$ giảm từ 0 xuống $-1$. Điều này có nghĩa khoảng cách từ $O$ tăng từ 0 đến 1, nhưng thay vì ở góc phần tư thứ nhất, phần đường cong cực này, đánh số 2, nằm ở phía đối diện qua cực trong góc phần tư thứ ba. Phần còn lại được vẽ tương tự; các mũi tên và số chỉ thứ tự vạch các phần của đường cong. Đường cong thu được có bốn vòng kín, gọi là \textbf{đường hoa hồng bốn cánh}.
+\fig[.78]{f12}{Hình 12. Đồ thị Descartes của $r=\cos2\theta$.}
+\fig[.57]{f13}{Hình 13. Đường hoa hồng bốn cánh $r=\cos2\theta$.}
+\section*{Tính đối xứng}
+Khi phác họa đường cong cực, đôi khi có thể tận dụng tính đối xứng. Ba quy tắc sau được giải thích bằng Hình 14.
+
+(a) Nếu phương trình cực không đổi khi thay $\theta$ bằng $-\theta$, đường cong đối xứng qua trục cực.
+
+(b) Nếu phương trình không đổi khi thay $r$ bằng $-r$, hoặc thay $\theta$ bằng $\theta+\pi$, đường cong đối xứng qua cực. Nghĩa là quay đường cong $180^\circ$ quanh gốc tọa độ thì đường cong không đổi.
+
+(c) Nếu phương trình không đổi khi thay $\theta$ bằng $\pi-\theta$, đường cong đối xứng qua đường thẳng đứng $\theta=\pi/2$.
+\fig[.96]{f14}{Hình 14. Đối xứng qua (a) trục cực, (b) cực, (c) đường thẳng $\theta=\pi/2$.}
+Các đường cong trong Ví dụ 6, 8 đối xứng qua trục cực vì $\cos(-\theta)=\cos\theta$. Các đường cong trong Ví dụ 7, 8 đối xứng qua $\theta=\pi/2$ vì $\sin(\pi-\theta)=\sin\theta$ và $\cos[2(\pi-\theta)]=\cos2\theta$. Đường hoa hồng bốn cánh còn đối xứng qua cực. Ta có thể dùng các tính chất đó khi phác họa. Chẳng hạn, trong Ví dụ 6, chỉ cần biểu diễn các điểm với $0\le\theta\le\pi/2$, rồi lấy đối xứng qua trục cực để được toàn bộ đường tròn.
+\section*{Vẽ đường cong cực bằng công nghệ}
+Mặc dù khả năng phác họa bằng tay những đường cong cực đơn giản là hữu ích, khi gặp các đường cong phức tạp như Hình 15, 16, ta cần dùng máy tính đồ thị hoặc máy tính.
+\fig[.43]{f15}{Hình 15. $r=\sin^3(2.5\theta)+\cos^3(2.5\theta)$.}
+\fig[.43]{f16}{Hình 16. $r=\sin^2(3\theta/2)+\cos^2(2\theta/3)$.}
+\ex{9} Vẽ đường cong $r=\sin(8\theta/5)$.
+\sol Trước hết cần xác định miền giá trị của $\theta$. Ta tự hỏi: cần bao nhiêu vòng quay đầy đủ trước khi đường cong bắt đầu lặp lại? Nếu đáp án là $n$ thì
+\[\sin\frac{8(\theta+2n\pi)}5=\sin\left(\frac{8\theta}5+\frac{16n\pi}5\right)=\sin\frac{8\theta}5.\]
+Vì vậy, $16n\pi/5$ phải là một bội chẵn của $\pi$. Điều này xảy ra lần đầu khi $n=5$. Do đó, ta vẽ được toàn bộ đường cong nếu chọn $0\le\theta\le10\pi$. Hình 17 cho đường cong thu được. Chú ý nó có 16 vòng kín.
+\fig[.49]{f17}{Hình 17. Đường cong $r=\sin(8\theta/5)$.}
+\ex{10} Khảo sát họ đường cong cực $r=1+c\sin\theta$. Hình dạng thay đổi thế nào khi $c$ thay đổi? Các đường cong này gọi là \textbf{limaçon}, theo một từ tiếng Pháp nghĩa là ốc sên, do hình dạng của chúng ứng với một số giá trị của $c$.
+\sol Hình 18 cho các đồ thị được vẽ bằng máy tính với nhiều giá trị của $c$. Chú ý ta nhận được toàn bộ đồ thị khi $0\le\theta\le2\pi$. Với $c>1$, đường cong có một vòng kín nhỏ dần khi $c$ giảm. Khi $c=1$, vòng kín biến mất và đường cong trở thành cardioid đã vẽ trong Ví dụ 7. Với $c$ nằm giữa 1 và $1/2$, điểm nhọn của cardioid được làm trơn và trở thành một “chỗ lõm”. Khi $c$ giảm từ $1/2$ xuống 0, limaçon có dạng bầu dục. Hình bầu dục này ngày càng tròn khi $c\to0$; khi $c=0$, đường cong chính là đường tròn $r=1$.
+\fig[.96]{f18}{Hình 18. Các đường cong của họ limaçon $r=1+c\sin\theta$.}
+Các phần còn lại của Hình 18 cho thấy khi $c$ trở nên âm, hình dạng thay đổi theo thứ tự ngược lại. Thật vậy, các đường cong này là ảnh đối xứng qua trục nằm ngang của những đường cong tương ứng với $c$ dương.
+
+Limaçon xuất hiện khi nghiên cứu chuyển động hành tinh. Cụ thể, quỹ đạo của Sao Hỏa nhìn từ Trái Đất từng được mô hình hóa bằng một limaçon có vòng kín, như các phần của Hình 18 với $|c|>1$.
+
+Trong Bài 55, bạn được yêu cầu chứng minh bằng giải tích những điều đã nhận thấy từ các đồ thị trong Hình 18. Bảng 1 tóm tắt một số đường cong cực thường gặp.
+\clearpage
+\section*{Bảng 1 — Các đường cong cực thường gặp}
+\begingroup\small
+\subsection*{Đường tròn và đường xoắn}
+\begin{center}\begin{tabular}{cccc}
+\includegraphics[width=26mm]{assets/tab_circle1.png}&\includegraphics[width=26mm]{assets/tab_circle2.png}&\includegraphics[width=26mm]{assets/tab_circle3.png}&\includegraphics[width=26mm]{assets/tab_circle4.png}\\
+$r=a$&$r=a\sin\theta$&$r=a\cos\theta$&$r=a\theta$\\
+Đường tròn&Đường tròn&Đường tròn&Đường xoắn
+\end{tabular}\end{center}
+\subsection*{Limaçon}
+\[r=a\pm b\sin\theta,\qquad r=a\pm b\cos\theta,\qquad a>0,\ b>0.\]
+Hướng của đường cong phụ thuộc vào hàm lượng giác (sin hay cos) và dấu của số hạng chứa $b$.
+\begin{center}\begin{tabular}{cccc}
+\includegraphics[width=26mm]{assets/tab_limacon1.png}&\includegraphics[width=26mm]{assets/tab_limacon2.png}&\includegraphics[width=26mm]{assets/tab_limacon3.png}&\includegraphics[width=26mm]{assets/tab_limacon4.png}\\
+$a<b$&$a=b$&$a>b$&$a\ge2b$\\
+Có vòng trong&Cardioid&Có chỗ lõm&Lồi
+\end{tabular}\end{center}
+\subsection*{Đường hoa hồng}
+\[r=a\sin n\theta,\qquad r=a\cos n\theta.\]
+Có $n$ cánh nếu $n$ lẻ, có $2n$ cánh nếu $n$ chẵn.
+\begin{center}\begin{tabular}{cccc}
+\includegraphics[width=26mm]{assets/tab_rose1.png}&\includegraphics[width=26mm]{assets/tab_rose2.png}&\includegraphics[width=26mm]{assets/tab_rose3.png}&\includegraphics[width=26mm]{assets/tab_rose4.png}\\
+$r=a\cos2\theta$&$r=a\cos3\theta$&$r=a\cos4\theta$&$r=a\cos5\theta$\\
+4 cánh&3 cánh&8 cánh&5 cánh
+\end{tabular}\end{center}
+\subsection*{Lemniscate}
+Các đường cong có dạng hình số tám.
+\begin{center}\begin{tabular}{cc}
+\includegraphics[width=26mm]{assets/tab_lemniscate1.png}&\includegraphics[width=26mm]{assets/tab_lemniscate2.png}\\
+$r^2=a^2\sin2\theta$&$r^2=a^2\cos2\theta$\\
+Lemniscate&Lemniscate
+\end{tabular}\end{center}
+\endgroup
+\clearpage
+\section*{§10.3 — Bài tập}
+\textit{Các bài có ký hiệu công cụ vẽ đồ thị trong bản gốc: 59–64, 65–68. Dự án khám phá cũng có ký hiệu công cụ vẽ đồ thị.}
+\group{1–2.} Biểu diễn điểm có tọa độ cực đã cho. Sau đó tìm hai cặp tọa độ cực khác của điểm đó, một cặp với $r>0$ và một cặp với $r<0$.
+\bt{1} (a) $(1,\pi/4)$. \quad (b) $(-2,3\pi/2)$. \quad (c) $(3,-\pi/3)$.
+\bt{2} (a) $(2,5\pi/6)$. \quad (b) $(1,-2\pi/3)$. \quad (c) $(-1,5\pi/4)$.
+\group{3–4.} Biểu diễn điểm có tọa độ cực đã cho, rồi tìm tọa độ Descartes của điểm.
+\bt{3} (a) $(2,3\pi/2)$. \quad (b) $(\sqrt2,\pi/4)$. \quad (c) $(-1,-\pi/6)$.
+\bt{4} (a) $(4,4\pi/3)$. \quad (b) $(-2,3\pi/4)$. \quad (c) $(-3,-\pi/3)$.
+\group{5–6.} Cho tọa độ Descartes của một điểm.
+
+(i) Tìm tọa độ cực $(r,\theta)$ với $r>0$, $0\le\theta<2\pi$.
+
+(ii) Tìm tọa độ cực $(r,\theta)$ với $r<0$, $0\le\theta<2\pi$.
+\bt{5} (a) $(-4,4)$. \qquad (b) $(3,3\sqrt3)$.
+\bt{6} (a) $(\sqrt3,-1)$. \qquad (b) $(-6,0)$.
+\group{7–12.} Phác họa miền trong mặt phẳng gồm các điểm có tọa độ cực thỏa những điều kiện đã cho.
+\bt{7} $1<r\le3$.
+\bt{8} $r\ge2$, $0\le\theta\le\pi$.
+\bt{9} $0\le r\le1$, $-\pi/2\le\theta\le\pi/2$.
+\bt{10} $3<r<5$, $2\pi/3\le\theta\le4\pi/3$.
+\bt{11} $2\le r<4$, $3\pi/4\le\theta\le7\pi/4$.
+\bt{12} $r\ge0$, $\pi\le\theta\le5\pi/2$.
+\bt{13} Tìm khoảng cách giữa hai điểm có tọa độ cực $(4,4\pi/3)$ và $(6,5\pi/3)$.
+\bt{14} Tìm công thức khoảng cách giữa hai điểm có tọa độ cực $(r_1,\theta_1)$ và $(r_2,\theta_2)$.
+\group{15–20.} Nhận dạng đường cong bằng cách tìm phương trình Descartes của nó.
+\bt{15} $r^2=5$.
+\bt{16} $r=4\sec\theta$.
+\bt{17} $r=5\cos\theta$.
+\bt{18} $\theta=\pi/3$.
+\bt{19} $r^2\cos2\theta=1$.
+\bt{20} $r^2\sin2\theta=1$.
+\group{21–26.} Tìm phương trình cực của đường cong được biểu diễn bởi phương trình Descartes đã cho.
+\bt{21} $x^2+y^2=7$.
+\bt{22} $x=-1$.
+\bt{23} $y=\sqrt3x$.
+\bt{24} $y=-2x^2$.
+\bt{25} $x^2+y^2=4y$.
+\bt{26} $x^2-y^2=4$.
+\group{27–28.} Với mỗi đường cong được mô tả, quyết định nên dùng phương trình cực hay phương trình Descartes để biểu diễn thuận tiện hơn. Sau đó viết phương trình của đường cong.
+\bt{27} (a) Đường thẳng qua gốc tọa độ, tạo góc $\pi/6$ với nửa trục $x$ dương.
+
+(b) Đường thẳng đứng qua $(3,3)$.
+\bt{28} (a) Đường tròn bán kính 5, tâm $(2,3)$.
+
+(b) Đường tròn tâm tại gốc tọa độ, bán kính 4.
+\Needspace{.45\textheight}
+\group{29–32.} Hình vẽ cho đồ thị của $r$ như một hàm của $\theta$ trong hệ tọa độ Descartes. Dùng đồ thị đó để phác họa đường cong cực tương ứng.
+\Needspace{.30\textheight}
+\bt{29}\fig[.66]{ex29}{Đồ thị cho Bài 29.}
+\Needspace{.35\textheight}
+\bt{30}\fig[.66]{ex30}{Đồ thị cho Bài 30.}
+\Needspace{.35\textheight}
+\bt{31}\fig[.66]{ex31}{Đồ thị cho Bài 31.}
+\Needspace{.30\textheight}
+\bt{32}\fig[.66]{ex32}{Đồ thị cho Bài 32.}
+\group{33–50.} Phác họa đường cong có phương trình cực đã cho bằng cách trước hết phác họa đồ thị của $r$ như một hàm của $\theta$ trong hệ tọa độ Descartes.
+\bt{33} $r=-2\sin\theta$.
+\bt{34} $r=1-\cos\theta$.
+\bt{35} $r=2(1+\cos\theta)$.
+\bt{36} $r=1+2\cos\theta$.
+\bt{37} $r=\theta$, $\theta\ge0$.
+\bt{38} $r=\theta^2$, $-2\pi\le\theta\le2\pi$.
+\bt{39} $r=3\cos3\theta$.
+\bt{40} $r=-\sin5\theta$.
+\bt{41} $r=2\cos4\theta$.
+\bt{42} $r=2\sin6\theta$.
+\bt{43} $r=1+3\cos\theta$.
+\bt{44} $r=1+5\sin\theta$.
+\bt{45} $r^2=9\sin2\theta$.
+\bt{46} $r^2=\cos4\theta$.
+\bt{47} $r=2+\sin3\theta$.
+\bt{48} $r^2\theta=1$.
+\bt{49} $r=\sin(\theta/2)$.
+\bt{50} $r=\cos(\theta/3)$.
+\bt{51} Chứng minh đường cong cực $r=4+2\sec\theta$, gọi là conchoid, có đường thẳng $x=2$ làm tiệm cận đứng bằng cách chỉ ra $\lim_{r\to\pm\infty}x=2$. Dùng điều đó để phác họa conchoid.
+\bt{52} Chứng minh đường cong $r=2-\csc\theta$, một conchoid, có đường thẳng $y=-1$ làm tiệm cận ngang bằng cách chỉ ra $\lim_{r\to\pm\infty}y=-1$. Dùng điều đó để phác họa conchoid.
+\bt{53} Chứng minh đường cong $r=\sin\theta\tan\theta$, gọi là cissoid của Diocles, có đường thẳng $x=1$ làm tiệm cận đứng. Đồng thời chứng minh đường cong nằm hoàn toàn trong dải đứng $0\le x<1$. Dùng các tính chất đó để phác họa cissoid.
+\bt{54} Phác họa đường cong $(x^2+y^2)^3=4x^2y^2$.
+\bt{55} (a) Trong Ví dụ 10, các đồ thị gợi ý limaçon $r=1+c\sin\theta$ có vòng trong khi $|c|>1$. Chứng minh điều này và tìm các giá trị của $\theta$ tương ứng với vòng trong.
+
+(b) Từ Hình 18, có vẻ limaçon mất chỗ lõm khi $c=1/2$. Hãy chứng minh.
+\Needspace{.85\textheight}
+\bt{56} Ghép các phương trình cực với các đồ thị I–IX. Giải thích lựa chọn.
+
+(a) $r=\cos3\theta$. \qquad (b) $r=\ln\theta$, $1\le\theta\le6\pi$.
+
+(c) $r=\cos(\theta/2)$. \qquad (d) $r=\cos(\theta/3)$.
+
+(e) $r=\sec(\theta/3)$. \qquad (f) $r=\sec\theta$.
+
+(g) $r=\theta^2$, $0\le\theta\le8\pi$. \qquad (h) $r=2+\cos3\theta$.
+
+(i) $r=2+\cos(3\theta/2)$.
+\fig[.89]{ex56}{Các đồ thị I–IX cho Bài 56.}
+\bt{57} Chứng minh phương trình cực $r=a\sin\theta+b\cos\theta$, với $ab\ne0$, biểu diễn một đường tròn. Tìm tâm và bán kính.
+\bt{58} Chứng minh các đường cong $r=a\sin\theta$ và $r=a\cos\theta$ cắt nhau theo góc vuông.
+\group{59–64.} Vẽ đường cong cực. Chọn khoảng tham số cho toàn bộ đường cong.
+\bt{59} $r=1+2\sin(\theta/2)$ — đường nephroid của Freeth.
+\bt{60} $r=\sqrt{1-0.8\sin^2\theta}$ — đường hippopede.
+\bt{61} $r=e^{\sin\theta}-2\cos(4\theta)$ — đường cong con bướm.
+\bt{62} $r=|\tan\theta|^{|\cot\theta|}$ — đường cong Valentine.
+\bt{63} $r=1+\cos^{999}\theta$ — đường cong Pac-Man.
+\bt{64} $r=2+\cos(9\theta/4)$.
+\bt{65} Đồ thị của $r=1+\sin(\theta-\pi/6)$ và $r=1+\sin(\theta-\pi/3)$ liên hệ thế nào với đồ thị của $r=1+\sin\theta$? Tổng quát, đồ thị của $r=f(\theta-\alpha)$ liên hệ thế nào với đồ thị của $r=f(\theta)$?
+\bt{66} Dùng đồ thị để ước lượng tung độ của các điểm cao nhất trên đường cong $r=\sin2\theta$. Sau đó dùng giải tích để tìm giá trị chính xác.
+\bt{67} Khảo sát họ đường cong có phương trình cực $r=1+c\cos\theta$, trong đó $c$ là số thực. Hình dạng thay đổi thế nào khi $c$ thay đổi?
+\bt{68} Khảo sát họ đường cong cực $r=1+\cos^n\theta$, trong đó $n$ là số nguyên dương. Hình dạng thay đổi thế nào khi $n$ tăng? Điều gì xảy ra khi $n$ lớn? Giải thích hình dạng ứng với $n$ lớn bằng cách xét đồ thị của $r$ như một hàm của $\theta$ trong hệ tọa độ Descartes.
+\clearpage
+\section*{Dự án khám phá — Các họ đường cong cực}
+Trong dự án này, bạn sẽ khám phá những hình dạng thú vị và đẹp mắt mà các đường cong thuộc những họ đường cong cực có thể có. Bạn cũng sẽ thấy hình dạng đường cong thay đổi thế nào khi thay đổi các hằng số.
+\bt{1} (a) Khảo sát họ đường cong được xác định bởi phương trình cực $r=\sin n\theta$, trong đó $n$ là số nguyên dương. Số vòng kín liên hệ thế nào với $n$?
+
+(b) Điều gì xảy ra nếu thay phương trình ở phần (a) bằng $r=|\sin n\theta|$?
+\bt{2} Một họ đường cong được cho bởi $r=1+c\sin n\theta$, trong đó $c$ là số thực và $n$ là số nguyên dương. Đồ thị thay đổi thế nào khi $n$ tăng? Nó thay đổi thế nào khi $c$ thay đổi? Minh họa bằng cách vẽ đủ số đường cong trong họ để củng cố kết luận.
+\bt{3} Một họ đường cong có phương trình cực
+\[r=\frac{1-a\cos\theta}{1+a\cos\theta}.\]
+Khảo sát sự thay đổi của đồ thị khi $a$ thay đổi. Đặc biệt, hãy xác định các giá trị chuyển tiếp của $a$ mà tại đó dạng cơ bản của đường cong thay đổi.
+\bt{4} Nhà thiên văn Giovanni Cassini (1625–1712) nghiên cứu họ đường cong có phương trình cực
+\[r^4-2c^2r^2\cos2\theta+c^4-a^4=0,\]
+trong đó $a,c$ là các số thực dương. Các đường cong này được gọi là \textbf{các đường oval Cassini}, mặc dù chỉ có dạng bầu dục với một số giá trị của $a,c$. Cassini cho rằng chúng có thể biểu diễn quỹ đạo hành tinh tốt hơn các elip của Kepler. Khảo sát những hình dạng khác nhau mà các đường cong có thể có. Đặc biệt, $a$ và $c$ liên hệ thế nào khi đường cong tách thành hai phần?
+
+\end{document}
