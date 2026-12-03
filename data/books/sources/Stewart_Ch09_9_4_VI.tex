@@ -1,0 +1,420 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Giải tích §9.4 — Các mô hình tăng trưởng dân số}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 9. Phương trình vi phân}\fancyhead[R]{\small §9.4}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{5\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\Large\bfseries 9.4 — Các mô hình tăng trưởng dân số}\end{center}
+Ở Mục 9.1, ta đã xây dựng hai phương trình vi phân mô tả tăng trưởng dân số. Trong mục này, ta nghiên cứu sâu hơn các phương trình ấy và dùng những kỹ thuật ở Mục 9.3 để thu được các mô hình tường minh cho dân số.
+
+\section*{Quy luật tăng trưởng tự nhiên}
+Một mô hình tăng trưởng dân số đã xét ở Mục 9.1 dựa trên giả thiết rằng dân số tăng với tốc độ tỉ lệ với quy mô dân số:
+\[\frac{dP}{dt}=kP.\]
+Giả thiết này có hợp lý không? Giả sử một quần thể, chẳng hạn vi khuẩn, có số cá thể $P=1000$ và tại một thời điểm đang tăng với tốc độ $P'=300$ vi khuẩn mỗi giờ. Bây giờ lấy thêm 1000 vi khuẩn cùng loại và ghép với quần thể ban đầu. Trước đó, mỗi nửa của quần thể kết hợp đều tăng với tốc độ 300 vi khuẩn mỗi giờ. Ta dự đoán tổng quần thể 2000 vi khuẩn ban đầu sẽ tăng với tốc độ 600 vi khuẩn mỗi giờ, miễn là đủ không gian và dinh dưỡng. Vậy khi tăng gấp đôi quy mô, tốc độ tăng cũng gấp đôi. Do đó, giả thiết tốc độ tăng tỉ lệ với quy mô có vẻ hợp lý.
+
+Nói chung, nếu $P(t)$ là giá trị của một đại lượng $y$ tại thời điểm $t$ và tốc độ biến thiên của $P$ theo $t$ tỉ lệ với giá trị $P(t)$ tại mọi thời điểm thì
+\[\frac{dP}{dt}=kP,\tag{1}\]
+trong đó $k$ là hằng số. Phương trình (1) đôi khi được gọi là \textbf{quy luật tăng trưởng tự nhiên}. Nếu $k>0$, dân số tăng; nếu $k<0$, dân số giảm.
+
+Vì Phương trình (1) là một phương trình vi phân tách biến nên ta có thể giải bằng phương pháp ở Mục 9.3:
+\[\int\frac{dP}{P}=\int k\,dt,\]
+\[\ln|P|=kt+C,\]
+\[|P|=e^{kt+C}=e^Ce^{kt},\]
+\[P=Ae^{kt},\]
+trong đó $A$ (bằng $\pm e^C$ hoặc 0) là hằng số tùy ý. Để hiểu ý nghĩa của $A$, ta nhận thấy
+\[P(0)=Ae^{k\cdot0}=A.\]
+Vậy $A$ là giá trị ban đầu của hàm.
+
+\Needspace{11\baselineskip}\subsection*{2. Nghiệm của bài toán giá trị ban đầu}
+Nghiệm của bài toán
+\[\frac{dP}{dt}=kP,\qquad P(0)=P_0\]
+là
+\[P(t)=P_0e^{kt}.\tag{2}\]
+\textit{Ghi chú.} Các ví dụ và bài tập về việc sử dụng công thức (2) được trình bày ở Mục 3.8.
+
+Một cách viết khác của Phương trình (1) là
+\[\frac{dP/dt}{P}=k,\]
+nghĩa là \textit{tốc độ tăng trưởng tương đối}, tức tốc độ tăng chia cho quy mô dân số (xem Mục 3.8), là hằng số. Khi đó, công thức (2) cho biết một quần thể có tốc độ tăng trưởng tương đối không đổi phải tăng theo hàm mũ.
+
+Có thể xét đến sự di cư ra ngoài, hoặc việc “khai thác” quần thể, bằng cách sửa đổi Phương trình (1): nếu tốc độ di cư ra ngoài là hằng số $m$ thì tốc độ biến thiên dân số được mô hình hóa bởi phương trình vi phân
+\[\frac{dP}{dt}=kP-m.\tag{3}\]
+Xem Bài tập 17 về nghiệm và các hệ quả của Phương trình (3).
+
+\section*{Mô hình logistic}
+Như đã bàn ở Mục 9.1, dân số thường tăng theo hàm mũ ở giai đoạn đầu, nhưng cuối cùng dần ổn định và tiến đến sức chứa của môi trường do nguồn tài nguyên hữu hạn. Nếu $P(t)$ là quy mô dân số tại thời điểm $t$, ta giả sử
+\[\frac{dP}{dt}\approx kP\qquad\text{khi }P\text{ nhỏ}.\]
+Điều này có nghĩa là tốc độ tăng ban đầu gần như tỉ lệ với quy mô. Nói cách khác, tốc độ tăng trưởng tương đối gần như không đổi khi dân số còn nhỏ. Tuy nhiên, ta cũng muốn phản ánh việc tốc độ tăng trưởng tương đối giảm khi dân số $P$ tăng và trở thành âm nếu $P$ vượt quá sức chứa $M$, tức quy mô dân số lớn nhất mà môi trường có thể duy trì lâu dài. Biểu thức đơn giản nhất cho tốc độ tăng trưởng tương đối đáp ứng các giả thiết ấy là
+\[\frac{dP/dt}{P}=k\left(1-\frac{P}{M}\right).\]
+Nhân hai vế với $P$, ta thu được mô hình tăng trưởng dân số được gọi là \textbf{phương trình vi phân logistic}, đã gặp ở Mục 9.1:
+\[\frac{dP}{dt}=kP\left(1-\frac{P}{M}\right).\tag{4}\]
+Từ Phương trình (4), nếu $P$ nhỏ so với $M$ thì $P/M$ gần 0, nên $dP/dt\approx kP$. Ngược lại, nếu $P\to M$, tức dân số tiến đến sức chứa của môi trường, thì $P/M\to1$, nên $dP/dt\to0$. Ta có thể suy ra nghiệm tăng hay giảm trực tiếp từ Phương trình (4). Nếu $P$ nằm giữa 0 và $M$ thì vế phải dương, do đó $dP/dt>0$ và dân số tăng. Nếu dân số vượt quá sức chứa, $P>M$, thì $1-P/M<0$, nên $dP/dt<0$ và dân số giảm.
+
+Ta bắt đầu phân tích chi tiết hơn phương trình logistic bằng cách xét trường hướng.
+
+\ex{1} Vẽ trường hướng của phương trình logistic với $k=0.08$ và sức chứa $M=1000$. Bạn có thể suy ra điều gì về các nghiệm?
+\sol Trong trường hợp này, phương trình vi phân logistic là
+\[\frac{dP}{dt}=0.08P\left(1-\frac{P}{1000}\right).\]
+Trường hướng của phương trình được biểu diễn trong Hình 1. Ta chỉ vẽ góc phần tư thứ nhất vì dân số âm không có ý nghĩa và ở đây chỉ quan tâm đến diễn biến sau $t=0$.
+\fig[.68]{fig01}{Hình 1. Trường hướng của phương trình logistic trong Ví dụ 1.}
+Phương trình logistic là phương trình tự trị: $dP/dt$ chỉ phụ thuộc vào $P$, không phụ thuộc vào $t$, nên hệ số góc không đổi trên mỗi đường ngang. Đúng như dự đoán, hệ số góc dương khi $0<P<1000$ và âm khi $P>1000$.
+
+Hệ số góc nhỏ khi $P$ gần 0 hoặc gần sức chứa 1000. Chú ý các nghiệm rời xa nghiệm cân bằng $P=0$ và tiến về nghiệm cân bằng $P=1000$.
+
+Trong Hình 2, ta dùng trường hướng để phác họa các đường cong nghiệm với dân số ban đầu $P(0)=100$, $P(0)=400$ và $P(0)=1300$. Các đường bắt đầu dưới $P=1000$ thì tăng, còn các đường bắt đầu trên $P=1000$ thì giảm. Hệ số góc lớn nhất khi $P\approx500$, nên các đường cong nghiệm bắt đầu dưới $P=1000$ có điểm uốn khi $P\approx500$. Thực ra, ta có thể chứng minh mọi đường cong nghiệm bắt đầu dưới $P=500$ có điểm uốn khi $P$ đúng bằng 500 (xem Bài tập 13).
+\fig[.68]{fig02}{Hình 2. Các đường cong nghiệm của phương trình logistic trong Ví dụ 1.}
+Phương trình logistic (4) tách biến được nên ta có thể giải tường minh bằng phương pháp ở Mục 9.3. Vì
+\[\frac{dP}{dt}=kP\left(1-\frac{P}{M}\right),\]
+ta có
+\[\int\frac{dP}{P(1-P/M)}=\int k\,dt.\tag{5}\]
+Để tính tích phân ở vế trái, ta viết
+\[\frac1{P(1-P/M)}=\frac{M}{P(M-P)}.\]
+Phân tích thành phân thức đơn giản (xem Mục 7.4), ta được
+\[\frac{M}{P(M-P)}=\frac1P+\frac1{M-P}.\]
+Nhờ đó, Phương trình (5) được viết lại thành
+\[\int\left(\frac1P+\frac1{M-P}\right)dP=\int k\,dt,\]
+\[\ln|P|-\ln|M-P|=kt+C,\]
+\[\ln\left|\frac{M-P}{P}\right|=-kt-C,\]
+\[\left|\frac{M-P}{P}\right|=e^{-kt-C}=e^{-C}e^{-kt},\]
+\[\frac{M-P}{P}=Ae^{-kt},\tag{6}\]
+trong đó $A=\pm e^{-C}$. Giải Phương trình (6) theo $P$, ta có
+\[\frac{M}{P}-1=Ae^{-kt}\qquad\Longrightarrow\qquad\frac{P}{M}=\frac1{1+Ae^{-kt}},\]
+suy ra
+\[P=\frac{M}{1+Ae^{-kt}}.\]
+Ta tìm $A$ bằng cách cho $t=0$ trong Phương trình (6). Khi $t=0$, ta có $P=P_0$, là dân số ban đầu, nên
+\[\frac{M-P_0}{P_0}=Ae^0=A.\]
+Vậy nghiệm của phương trình logistic là
+\[P(t)=\frac{M}{1+Ae^{-kt}},\qquad A=\frac{M-P_0}{P_0}.\tag{7}\]
+Từ biểu thức $P(t)$ trong công thức (7), ta thấy
+\[\lim_{t\to\infty}P(t)=M,\]
+đúng như dự đoán.
+
+\ex{2} Viết nghiệm của bài toán giá trị ban đầu
+\[\frac{dP}{dt}=0.08P\left(1-\frac{P}{1000}\right),\qquad P(0)=100,\]
+rồi dùng nghiệm đó để tìm các quy mô dân số $P(40)$ và $P(80)$. Dân số đạt 900 tại thời điểm nào?
+\sol Đây là phương trình logistic với $k=0.08$, sức chứa $M=1000$ và dân số ban đầu $P_0=100$. Công thức (7) cho dân số tại thời điểm $t$:
+\[P(t)=\frac{1000}{1+Ae^{-0.08t}},\qquad A=\frac{1000-100}{100}=9.\]
+Do đó,
+\[P(t)=\frac{1000}{1+9e^{-0.08t}}.\]
+Dân số tại $t=40$ và $t=80$ là
+\[P(40)=\frac{1000}{1+9e^{-3.2}}\approx731.6,\]
+\[P(80)=\frac{1000}{1+9e^{-6.4}}\approx985.3.\]
+Dân số đạt 900 khi
+\[\frac{1000}{1+9e^{-0.08t}}=900.\]
+Giải phương trình này theo $t$, ta được
+\[1+9e^{-0.08t}=\frac{10}{9},\]
+\[e^{-0.08t}=\frac1{81},\]
+\[-0.08t=\ln\frac1{81}=-\ln81,\]
+\[t=\frac{\ln81}{0.08}\approx54.9.\]
+Vậy dân số đạt 900 khi $t$ xấp xỉ 55. Để kiểm tra, ta vẽ đường cong dân số trong Hình 3 và nhận thấy nó cắt đường thẳng $P=900$ tại $t\approx55$.
+\fig[.47]{fig03}{Hình 3. Đường cong $P(t)=1000/(1+9e^{-0.08t})$ cắt $P=900$ khi $t\approx55$.}
+So sánh đường cong nghiệm trong Hình 3 với đường cong nghiệm thấp nhất đã vẽ từ trường hướng ở Hình 2.
+
+\section*{So sánh mô hình tăng trưởng tự nhiên và mô hình logistic}
+Vào những năm 1930, nhà sinh học G. F. Gause tiến hành thí nghiệm với động vật nguyên sinh \textit{Paramecium} và dùng phương trình logistic để mô hình hóa số liệu. Bảng sau cho biết số cá thể được đếm mỗi ngày. Ông ước lượng tốc độ tăng trưởng tương đối ban đầu là $0.7944$ và sức chứa của môi trường là 64.
+\begin{center}\begin{tabular}{rrrr}
+$t$ (ngày) & $P$ quan sát & $t$ (ngày) & $P$ quan sát\\\hline
+0 & 2 & 9 & 76\\
+1 & 3 & 10 & 69\\
+2 & 22 & 11 & 51\\
+3 & 16 & 12 & 57\\
+4 & 39 & 13 & 70\\
+5 & 52 & 14 & 53\\
+6 & 54 & 15 & 59\\
+7 & 47 & 16 & 57\\
+8 & 50 &  & \\
+\end{tabular}\end{center}
+\ex{3} Tìm mô hình mũ và mô hình logistic cho số liệu của Gause. So sánh các giá trị dự đoán với các giá trị quan sát và nhận xét mức độ phù hợp của mỗi mô hình.
+\sol Với tốc độ tăng trưởng tương đối $k=0.7944$ và dân số ban đầu $P_0=2$, mô hình mũ là
+\[P(t)=P_0e^{kt}=2e^{0.7944t}.\]
+Gause dùng cùng giá trị $k$ cho mô hình logistic. Điều này hợp lý vì $P_0=2$ nhỏ so với sức chứa $M=64$. Đẳng thức
+\[\left.\frac1{P_0}\frac{dP}{dt}\right|_{t=0}=k\left(1-\frac2{64}\right)\approx k\]
+cho thấy giá trị $k$ của mô hình logistic rất gần giá trị tương ứng của mô hình mũ.
+
+Nghiệm của phương trình logistic cho bởi công thức (7) là
+\[P(t)=\frac{M}{1+Ae^{-kt}}=\frac{64}{1+Ae^{-0.7944t}},\]
+trong đó
+\[A=\frac{M-P_0}{P_0}=\frac{64-2}{2}=31.\]
+Vậy
+\[P(t)=\frac{64}{1+31e^{-0.7944t}}.\]
+Dùng các phương trình này, ta tính những giá trị dự đoán, làm tròn đến số nguyên gần nhất, rồi so sánh trong bảng sau.
+\begin{center}\begin{tabular}{rrrr}
+$t$ (ngày) & $P$ quan sát & $P$ (logistic) & $P$ (mũ)\\\hline
+0 & 2 & 2 & 2\\
+1 & 3 & 4 & 4\\
+2 & 22 & 9 & 10\\
+3 & 16 & 17 & 22\\
+4 & 39 & 28 & 48\\
+5 & 52 & 40 & 106\\
+6 & 54 & 51 & $\cdots$\\
+7 & 47 & 57 & \\
+8 & 50 & 61 & \\
+9 & 76 & 62 & \\
+10 & 69 & 63 & \\
+11 & 51 & 64 & \\
+12 & 57 & 64 & \\
+13 & 70 & 64 & \\
+14 & 53 & 64 & \\
+15 & 59 & 64 & \\
+16 & 57 & 64 & \\
+\end{tabular}\end{center}
+Từ bảng và đồ thị ở Hình 4, ta thấy trong ba hoặc bốn ngày đầu, mô hình mũ cho kết quả tương đương mô hình logistic phức tạp hơn. Tuy nhiên, từ khoảng ngày thứ năm trở đi, mô hình mũ hoàn toàn không còn chính xác, trong khi mô hình logistic phù hợp tương đối tốt với các quan sát.
+\fig[.72]{fig04}{Hình 4. Mô hình mũ và mô hình logistic cho số liệu \textit{Paramecium}.}
+Nhiều quốc gia từng trải qua tăng trưởng theo hàm mũ đang nhận thấy tốc độ tăng dân số giảm dần, và mô hình logistic thích hợp hơn. Bảng dưới đây cho biết dân số giữa năm của Nhật Bản, tính bằng nghìn người, từ năm 1960 đến 2015. Hình 5 biểu diễn các điểm số liệu với $t=0$ ứng với năm 1960, cùng một hàm logistic tịnh tiến, thu được bằng máy tính cầm tay có khả năng khớp hàm logistic với số liệu bằng hồi quy (xem Bài tập 15). Ban đầu, các điểm số liệu dường như đi theo một đường cong mũ; nhưng xét toàn bộ, hàm logistic cho mô hình chính xác hơn nhiều.
+\begin{center}\begin{tabular}{rr}
+Năm & Dân số (nghìn người)\\\hline
+1960 & 94\,092\\
+1965 & 98\,883\\
+1970 & 104\,345\\
+1975 & 111\,573\\
+1980 & 116\,807\\
+1985 & 120\,754\\
+1990 & 123\,537\\
+1995 & 125\,327\\
+2000 & 126\,776\\
+2005 & 127\,715\\
+2010 & 127\,579\\
+2015 & 126\,920\\
+\end{tabular}\end{center}
+\begingroup\raggedright\textit{Nguồn:} U.S. Census Bureau / International Programs / International Data Base. Hiệu chỉnh ngày 18 tháng 9 năm 2018. Phiên bản dữ liệu 18.0822. Mã 12.0321.\par\endgroup
+\fig[.9]{fig05}{Hình 5. Mô hình logistic cho dân số Nhật Bản: $P=90\,000+37\,419/(1+6.56e^{-0.14t})$. $P$ tính bằng nghìn người; $t$ là số năm kể từ 1960.}
+
+\section*{Các mô hình tăng trưởng dân số khác}
+Quy luật tăng trưởng tự nhiên và phương trình logistic không phải là những phương trình duy nhất được đề xuất để mô hình hóa tăng trưởng dân số. Trong Bài tập 22, ta xét hàm tăng trưởng Gompertz; trong các Bài tập 23, 24, ta nghiên cứu các mô hình tăng trưởng theo mùa.
+
+Hai mô hình khác là những biến thể của mô hình logistic. Phương trình vi phân
+\[\frac{dP}{dt}=kP\left(1-\frac{P}{M}\right)-c\]
+được dùng để mô hình hóa các quần thể chịu một dạng khai thác nào đó. Có thể hình dung một quần thể cá bị đánh bắt với tốc độ không đổi. Phương trình này được nghiên cứu trong các Bài tập 19, 20.
+
+Đối với một số loài, tồn tại quy mô quần thể tối thiểu $m$; nếu giảm xuống dưới mức đó, loài có xu hướng tuyệt chủng, chẳng hạn do các cá thể trưởng thành không tìm được bạn ghép đôi thích hợp. Những quần thể này được mô hình hóa bằng phương trình vi phân
+\[\frac{dP}{dt}=kP\left(1-\frac{P}{M}\right)\left(1-\frac{m}{P}\right),\]
+trong đó thừa số bổ sung $1-m/P$ xét đến những hệ quả của mật độ quần thể thưa thớt (xem Bài tập 21).
+
+\Needspace{15\baselineskip}\section*{9.4 — Bài tập}
+\group{1–2}
+Một quần thể tăng trưởng theo phương trình logistic đã cho, trong đó $t$ tính bằng tuần.
+
+(a) Sức chứa của môi trường là bao nhiêu? Giá trị của $k$ là gì?
+
+(b) Viết nghiệm của phương trình.
+
+(c) Sau 10 tuần, quy mô quần thể là bao nhiêu?
+\bt{1} $\displaystyle\frac{dP}{dt}=0.04P\left(1-\frac{P}{1200}\right),\qquad P(0)=60$.
+\bt{2} $\displaystyle\frac{dP}{dt}=0.02P-0.0004P^2,\qquad P(0)=40$.
+\bt{3} Giả sử một quần thể phát triển theo phương trình logistic
+\[\frac{dP}{dt}=0.05P-0.0005P^2,\]
+trong đó $t$ tính bằng tuần.
+
+(a) Sức chứa của môi trường là bao nhiêu? Giá trị của $k$ là gì?
+
+(b) Trường hướng của phương trình được cho trong hình. Ở đâu hệ số góc gần 0? Ở đâu hệ số góc lớn nhất? Những nghiệm nào tăng? Những nghiệm nào giảm?
+\fig[.64]{ex03}{Bài 3. Trường hướng của $dP/dt=0.05P-0.0005P^2$.}
+(c) Dùng trường hướng để phác họa các nghiệm với quy mô quần thể ban đầu là 20, 40, 60, 80, 120 và 140. Những nghiệm này có điểm gì chung? Chúng khác nhau thế nào? Những nghiệm nào có điểm uốn? Các điểm uốn xảy ra ở những quy mô quần thể nào?
+
+(d) Các nghiệm cân bằng là gì? Những nghiệm khác có quan hệ thế nào với các nghiệm cân bằng?
+\bt{4} Giả sử dân số tăng trưởng theo mô hình logistic với sức chứa 6000 và $k=0.0015$ mỗi năm.
+
+(a) Viết phương trình vi phân logistic ứng với các giá trị này.
+
+(b) Vẽ trường hướng bằng tay hoặc bằng máy tính. Trường hướng cho biết điều gì về các đường cong nghiệm?
+
+(c) Dùng trường hướng để phác họa các đường cong nghiệm với dân số ban đầu là 1000, 2000, 4000 và 8000. Bạn có thể nói gì về tính lồi, lõm của các đường cong? Các điểm uốn có ý nghĩa gì?
+
+(d) Lập trình máy tính cầm tay hoặc máy tính để dùng phương pháp Euler với bước $h=1$ nhằm ước lượng dân số sau 50 năm nếu dân số ban đầu là 1000.
+
+(e) Nếu dân số ban đầu là 1000, hãy viết công thức dân số sau $t$ năm. Dùng công thức đó để tìm dân số sau 50 năm và so sánh với ước lượng ở phần (d).
+
+(f) Vẽ đồ thị nghiệm ở phần (e), rồi so sánh với đường cong nghiệm đã phác họa ở phần (c).
+\bt{5} Nguồn lợi cá bơn Thái Bình Dương được mô hình hóa bằng phương trình vi phân
+\[\frac{dy}{dt}=ky\left(1-\frac{y}{M}\right),\]
+trong đó $y(t)$ là sinh khối, tức tổng khối lượng các cá thể trong quần thể, tính bằng kilôgam tại thời điểm $t$ tính bằng năm. Sức chứa được ước lượng là $M=8\times10^7\,\mathrm{kg}$ và $k=0.71$ mỗi năm.
+
+(a) Nếu $y(0)=2\times10^7\,\mathrm{kg}$, hãy tìm sinh khối sau một năm.
+
+(b) Cần bao lâu để sinh khối đạt $4\times10^7\,\mathrm{kg}$?
+\bt{6} Giả sử dân số $P(t)$ thỏa mãn
+\[\frac{dP}{dt}=0.4P-0.001P^2,\qquad P(0)=50,\]
+trong đó $t$ tính bằng năm.
+
+(a) Sức chứa của môi trường là bao nhiêu?
+
+(b) $P'(0)$ bằng bao nhiêu?
+
+(c) Khi nào dân số đạt 50\% sức chứa của môi trường?
+\bt{7} Giả sử dân số tăng trưởng theo mô hình logistic với dân số ban đầu 1000 và sức chứa 10\,000. Nếu sau một năm dân số tăng lên 2500 thì sau ba năm tiếp theo, dân số là bao nhiêu?
+\bt{8} Bảng cho biết số tế bào nấm men trong một mẫu nuôi cấy mới ở phòng thí nghiệm.
+\begin{center}\begin{tabular}{rrrr}
+Thời gian (giờ) & Tế bào nấm men & Thời gian (giờ) & Tế bào nấm men\\\hline
+0 & 18 & 10 & 509\\
+2 & 39 & 12 & 597\\
+4 & 80 & 14 & 640\\
+6 & 171 & 16 & 664\\
+8 & 336 & 18 & 672\\
+\end{tabular}\end{center}
+(a) Biểu diễn số liệu trên đồ thị và dùng đồ thị để ước lượng sức chứa đối với quần thể nấm men.
+
+(b) Dùng số liệu để ước lượng tốc độ tăng trưởng tương đối ban đầu.
+
+(c) Tìm cả mô hình mũ và mô hình logistic cho số liệu này.
+
+(d) Với mỗi mô hình, so sánh các giá trị dự đoán và các giá trị quan sát bằng cả bảng và đồ thị. Nhận xét mức độ phù hợp của các mô hình với số liệu.
+
+(e) Dùng mô hình logistic để ước lượng số tế bào nấm men sau 7 giờ.
+\bt{9} Dân số thế giới vào năm 2000 khoảng 6.1 tỉ người. Vào khoảng thời gian đó, số người sinh ra hằng năm từ 35 đến 40 triệu và số người chết hằng năm từ 15 đến 20 triệu. Giả sử sức chứa đối với dân số thế giới là 20 tỉ người.
+
+(a) Viết phương trình vi phân logistic cho các số liệu này. Vì dân số ban đầu nhỏ so với sức chứa, có thể lấy $k$ là một ước lượng của tốc độ tăng trưởng tương đối ban đầu.
+
+(b) Dùng mô hình logistic để ước lượng dân số thế giới năm 2010 và so sánh với dân số thực tế 6.9 tỉ người.
+
+(c) Dùng mô hình logistic để dự đoán dân số thế giới vào các năm 2100 và 2500.
+\bt{10} (a) Giả sử sức chứa đối với dân số Hoa Kỳ là 800 triệu người. Dùng giá trị này và dữ kiện dân số năm 2000 là 282 triệu người để lập mô hình logistic cho dân số Hoa Kỳ.
+
+(b) Xác định $k$ trong mô hình bằng dữ kiện dân số năm 2010 là 309 triệu người.
+
+(c) Dùng mô hình để dự đoán dân số Hoa Kỳ vào các năm 2100 và 2200.
+
+(d) Dùng mô hình để dự đoán năm dân số Hoa Kỳ vượt 500 triệu người.
+\bt{11} Một mô hình lan truyền tin đồn giả sử tốc độ lan truyền tỉ lệ với tích của tỉ lệ dân số $y$ đã nghe tin đồn và tỉ lệ dân số chưa nghe tin đồn.
+
+(a) Viết phương trình vi phân được thỏa mãn bởi $y$.
+
+(b) Giải phương trình vi phân.
+
+(c) Một thị trấn nhỏ có 1000 cư dân. Lúc 8 giờ sáng, 80 người đã nghe một tin đồn. Đến trưa, một nửa thị trấn đã nghe tin. Vào lúc nào 90\% dân số sẽ nghe tin đồn?
+\bt{12} Các nhà sinh học thả 400 con cá vào một hồ và ước lượng sức chứa, tức số cá tối đa của loài đó mà hồ có thể duy trì, là 10\,000. Số cá tăng gấp ba trong năm đầu tiên.
+
+(a) Giả sử quy mô quần thể cá thỏa mãn phương trình logistic, hãy tìm biểu thức quy mô quần thể sau $t$ năm.
+
+(b) Cần bao lâu để số cá tăng lên 5000?
+\bt{13} (a) Chứng minh rằng nếu $P$ thỏa mãn phương trình logistic (4) thì
+\[\frac{d^2P}{dt^2}=k^2P\left(1-\frac{P}{M}\right)\left(1-\frac{2P}{M}\right).\]
+(b) Suy ra quần thể tăng trưởng nhanh nhất khi đạt một nửa sức chứa của môi trường.
+\bt{14} Với $M$ cố định, chẳng hạn $M=10$, họ hàm logistic cho bởi công thức (7) phụ thuộc vào giá trị ban đầu $P_0$ và hằng số tỉ lệ $k$. Vẽ đồ thị một số hàm thuộc họ này. Đồ thị thay đổi thế nào khi $P_0$ thay đổi? Khi $k$ thay đổi thì sao? [Dùng công cụ vẽ đồ thị.]
+\bt{15} \textbf{Mô hình logistic tịnh tiến.} Bảng cho biết dân số giữa năm $P$ của Trinidad và Tobago, tính bằng nghìn người, từ năm 1970 đến 2015.
+\begin{center}\begin{tabular}{rrrr}
+Năm & Dân số (nghìn) & Năm & Dân số (nghìn)\\\hline
+1970 & 955 & 1995 & 1264\\
+1975 & 1007 & 2000 & 1252\\
+1980 & 1091 & 2005 & 1237\\
+1985 & 1189 & 2010 & 1227\\
+1990 & 1255 & 2015 & 1222\\
+\end{tabular}\end{center}
+\begingroup\raggedright\textit{Nguồn:} U.S. Census Bureau / International Programs / International Data Base. Hiệu chỉnh ngày 18 tháng 9 năm 2018. Phiên bản dữ liệu 18.0822. Mã 12.0321.\par\endgroup
+
+(a) Lập biểu đồ phân tán của các số liệu này. Chọn $t=0$ ứng với năm 1970.
+
+(b) Từ biểu đồ phân tán, có vẻ mô hình logistic sẽ thích hợp nếu trước hết tịnh tiến các điểm số liệu xuống dưới để những giá trị $P$ ban đầu gần 0 hơn. Trừ 900 khỏi mỗi giá trị $P$, rồi dùng máy tính cầm tay hoặc máy tính để tìm mô hình logistic cho số liệu đã tịnh tiến.
+
+(c) Cộng 900 vào mô hình ở phần (b) để thu được mô hình logistic tịnh tiến cho số liệu ban đầu. Vẽ đồ thị mô hình cùng các điểm số liệu ở phần (a) và nhận xét độ chính xác của mô hình.
+
+(d) Nếu mô hình tiếp tục chính xác, bạn dự đoán dân số tương lai của Trinidad và Tobago như thế nào?
+\bt{16} Bảng cho biết số người dùng Twitter đang hoạt động trên toàn thế giới, theo từng nửa năm từ 2010 đến 2016.
+\begin{center}\begin{tabular}{rrrr}
+Số năm từ 1/1/2010 & Người dùng (triệu) & Số năm từ 1/1/2010 & Người dùng (triệu)\\\hline
+0 & 30 & 3.5 & 232\\
+0.5 & 49 & 4.0 & 255\\
+1.0 & 68 & 4.5 & 284\\
+1.5 & 101 & 5.0 & 302\\
+2.0 & 138 & 5.5 & 307\\
+2.5 & 167 & 6.0 & 310\\
+3.0 & 204 & 6.5 & 317\\
+\end{tabular}\end{center}
+\begingroup\raggedright\textit{Nguồn:} \url{http://www.statistica.com/statistics/282087/number-of-monthly-active-twitter-users/}. Truy cập ngày 9 tháng 3 năm 2019.\par\endgroup
+
+Dùng máy tính cầm tay hoặc máy tính để khớp cả một hàm mũ và một hàm logistic với số liệu này. Vẽ các điểm số liệu cùng cả hai hàm và nhận xét độ chính xác của các mô hình.
+\bt{17} Xét dân số $P=P(t)$ có các tỉ suất sinh và tử tương đối không đổi lần lượt là $\alpha,\beta$, cùng tốc độ di cư ra ngoài không đổi $m$, trong đó $\alpha,\beta,m$ là các hằng số dương. Giả sử $\alpha>\beta$. Khi đó, tốc độ biến thiên dân số tại thời điểm $t$ được mô hình hóa bằng phương trình vi phân
+\[\frac{dP}{dt}=kP-m,\qquad k=\alpha-\beta.\]
+(a) Tìm nghiệm của phương trình thỏa mãn điều kiện ban đầu $P(0)=P_0$.
+
+(b) Điều kiện nào đối với $m$ dẫn đến dân số tăng theo hàm mũ?
+
+(c) Điều kiện nào đối với $m$ làm dân số không đổi? Điều kiện nào làm dân số giảm?
+
+(d) Năm 1847, dân số Ireland khoảng 8 triệu người và hiệu giữa tỉ suất sinh và tử tương đối là 1.6\% dân số. Do nạn đói khoai tây vào những năm 1840 và 1850, khoảng 210\,000 cư dân mỗi năm rời Ireland. Vào thời điểm đó, dân số tăng hay giảm?
+\bt{18} \textbf{Phương trình ngày tận thế.} Cho $c>0$. Một phương trình vi phân dạng
+\[\frac{dy}{dt}=ky^{1+c},\]
+trong đó $k$ là hằng số dương, được gọi là phương trình ngày tận thế vì số mũ trong biểu thức $ky^{1+c}$ lớn hơn số mũ 1 của tăng trưởng tự nhiên.
+
+(a) Xác định nghiệm thỏa mãn điều kiện ban đầu $y(0)=y_0$.
+
+(b) Chứng minh tồn tại thời điểm hữu hạn $t=T$, gọi là “ngày tận thế”, sao cho $\lim_{t\to T^-}y(t)=\infty$.
+
+(c) Một giống thỏ đặc biệt sinh sản mạnh có số hạng tăng trưởng $ky^{1.01}$. Nếu ban đầu có 2 con thỏ sinh sản và sau ba tháng trong hang có 16 con, thì “ngày tận thế” là khi nào?
+\bt{19} Sửa đổi phương trình logistic ở Ví dụ 1 như sau:
+\[\frac{dP}{dt}=0.08P\left(1-\frac{P}{1000}\right)-15.\]
+(a) Giả sử $P(t)$ là quy mô quần thể cá tại thời điểm $t$, với $t$ tính bằng tuần. Giải thích ý nghĩa của số hạng cuối $-15$ trong phương trình.
+
+(b) Vẽ trường hướng của phương trình vi phân này.
+
+(c) Các nghiệm cân bằng là gì?
+
+(d) Dùng trường hướng để phác họa một số đường cong nghiệm. Mô tả diễn biến của quần thể cá ứng với những quy mô ban đầu khác nhau.
+
+(e) Giải tường minh phương trình vi phân này bằng cách phân tích thành phân thức đơn giản hoặc dùng máy tính. Xét các quy mô ban đầu 200 và 300. Vẽ các nghiệm và so sánh với bản phác họa ở phần (d).
+\bt{20} Xét phương trình vi phân
+\[\frac{dP}{dt}=0.08P\left(1-\frac{P}{1000}\right)-c\]
+làm mô hình cho một quần thể cá, trong đó $t$ tính bằng tuần và $c$ là hằng số.
+
+(a) Vẽ trường hướng với những giá trị khác nhau của $c$.
+
+(b) Từ các trường hướng ở phần (a), xác định những giá trị $c$ sao cho có ít nhất một nghiệm cân bằng. Với những giá trị nào của $c$, quần thể cá luôn bị tuyệt diệt?
+
+(c) Dùng phương trình vi phân để chứng minh điều đã phát hiện bằng đồ thị ở phần (b).
+
+(d) Bạn đề xuất giới hạn đánh bắt hằng tuần là bao nhiêu đối với quần thể cá này?
+\bt{21} Có nhiều bằng chứng ủng hộ giả thuyết rằng đối với một số loài, tồn tại quy mô quần thể tối thiểu $m$ sao cho loài sẽ tuyệt chủng nếu quy mô giảm xuống dưới $m$. Có thể đưa điều kiện này vào phương trình logistic bằng cách thêm thừa số $1-m/P$. Khi đó, mô hình logistic sửa đổi được cho bởi phương trình vi phân
+\[\frac{dP}{dt}=kP\left(1-\frac{P}{M}\right)\left(1-\frac{m}{P}\right).\]
+(a) Dùng phương trình vi phân để chứng minh mọi nghiệm đều tăng khi $m<P<M$ và giảm khi $0<P<m$.
+
+(b) Với $k=0.08$, $M=1000$ và $m=200$, hãy vẽ trường hướng và dùng nó để phác họa một số đường cong nghiệm. Mô tả diễn biến của quần thể ứng với những quy mô ban đầu khác nhau. Các nghiệm cân bằng là gì?
+
+(c) Giải tường minh phương trình vi phân bằng cách phân tích thành phân thức đơn giản hoặc dùng máy tính. Dùng quy mô ban đầu $P_0$.
+
+(d) Dùng nghiệm ở phần (c) để chứng minh rằng nếu $P_0<m$ thì loài sẽ tuyệt chủng. [Gợi ý: chứng minh tử số trong biểu thức $P(t)$ của bạn bằng 0 tại một giá trị nào đó của $t$.]
+\bt{22} \textbf{Hàm Gompertz.} Một mô hình khác của hàm tăng trưởng cho quần thể có giới hạn được cho bởi hàm Gompertz, là nghiệm của phương trình vi phân
+\[\frac{dP}{dt}=c\ln\left(\frac{M}{P}\right)P,\]
+trong đó $c$ là hằng số và $M$ là sức chứa của môi trường.
+
+(a) Giải phương trình vi phân này.
+
+(b) Tính $\lim_{t\to\infty}P(t)$.
+
+(c) Vẽ đồ thị hàm Gompertz với $M=1000$, $P_0=100$, $c=0.05$ và so sánh với hàm logistic ở Ví dụ 2. Chúng giống nhau và khác nhau ở điểm nào?
+
+(d) Từ Bài tập 13, ta biết hàm logistic tăng trưởng nhanh nhất khi $P=M/2$. Dùng phương trình vi phân Gompertz để chứng minh hàm Gompertz tăng trưởng nhanh nhất khi $P=M/e$.
+\bt{23} Trong một \textbf{mô hình tăng trưởng theo mùa}, một hàm tuần hoàn theo thời gian được đưa vào để xét đến sự biến thiên theo mùa của tốc độ tăng trưởng. Chẳng hạn, sự biến thiên này có thể do lượng thức ăn sẵn có thay đổi theo mùa.
+
+(a) Tìm nghiệm của mô hình tăng trưởng theo mùa
+\[\frac{dP}{dt}=kP\cos(rt-\phi),\qquad P(0)=P_0,\]
+trong đó $k,r,\phi$ là các hằng số dương.
+
+(b) Vẽ đồ thị nghiệm với một số giá trị $k,r,\phi$ và giải thích ảnh hưởng của chúng đến nghiệm. Bạn có thể nói gì về $\lim_{t\to\infty}P(t)$?
+\bt{24} Giả sử ta sửa đổi phương trình vi phân ở Bài tập 23 như sau:
+\[\frac{dP}{dt}=kP\cos^2(rt-\phi),\qquad P(0)=P_0.\]
+(a) Giải phương trình vi phân với sự trợ giúp của bảng tích phân hoặc máy tính.
+
+(b) Vẽ đồ thị nghiệm với một số giá trị $k,r,\phi$. Chúng ảnh hưởng đến nghiệm thế nào? Trong trường hợp này, bạn có thể nói gì về $\lim_{t\to\infty}P(t)$?
+\bt{25} Đồ thị của các hàm logistic ở Hình 2 và Hình 3 trông rất giống đồ thị hàm tang hyperbolic ở Hình 3.11.3. Giải thích sự giống nhau bằng cách chứng minh hàm logistic cho bởi công thức (7) có thể viết thành
+\[P(t)=\frac12M\left[1+\tanh\left(\frac12k(t-c)\right)\right],\]
+trong đó $c=(\ln A)/k$. Như vậy, hàm logistic thực chất là một hàm tang hyperbolic đã tịnh tiến.
+
+\end{document}
