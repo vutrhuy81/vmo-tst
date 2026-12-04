@@ -1,0 +1,41 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; §12.4}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small §12.4}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries Dự án khám phá\\Hình học của tứ diện}\end{center}
+Một tứ diện là khối có bốn đỉnh $P,Q,R,S$ và bốn mặt tam giác, như hình.
+\fig[.30]{tetrahedron}{Tứ diện $PQRS$.}
+\prj{1} Gọi $\mathbf v_1$, $\mathbf v_2$, $\mathbf v_3$, $\mathbf v_4$ là các vectơ có độ dài bằng diện tích các mặt đối diện các đỉnh $P,Q,R,S$ tương ứng, có phương vuông góc với từng mặt và hướng ra ngoài. Chứng minh
+\[\mathbf v_1+\mathbf v_2+\mathbf v_3+\mathbf v_4=\mathbf0.\]
+\prj{2} Thể tích $V$ của tứ diện bằng một phần ba tích của khoảng cách từ một đỉnh đến mặt đối diện và diện tích mặt đó.
+
+(a) Tìm công thức thể tích tứ diện theo tọa độ các đỉnh $P,Q,R,S$.
+
+(b) Tìm thể tích tứ diện có các đỉnh $P(1,1,1)$, $Q(1,2,3)$, $R(1,1,2)$, $S(3,-1,2)$.
+\prj{3} Giả sử tứ diện trong hình có đỉnh tam trực $S$, nghĩa là ba góc tại $S$ đều vuông. Gọi $A,B,C$ là diện tích ba mặt gặp nhau tại $S$, còn $D$ là diện tích mặt đối diện $PQR$. Dùng kết quả Câu 1 hoặc cách khác, chứng minh
+\[D^2=A^2+B^2+C^2.\]
+(Đây là một phiên bản ba chiều của định lý Pythagore.)
+
+\end{document}

@@ -22,15 +22,17 @@ const result=await readBooks(db,student,{bookId:book.id,sectionId:section.id});
 assert.equal(result.exerciseHeading,'12.4. Bài tập');
 assert.equal(result.section.content,data.content);
 const exercises=result.exercises;
-assert.deepEqual(exercises.map(e=>e.questionNumber),Array.from({length:54},(_,i)=>i+1));
-assert.equal(new Set(exercises.map(e=>e.contentKey)).size,106);
+assert.deepEqual(exercises.map(e=>e.questionNumber),Array.from({length:57},(_,i)=>i+1));
+assert.equal(new Set(exercises.map(e=>e.contentKey)).size,116);
 assert.ok(exercises.every(e=>e.allowSubmission&&e.allowAiEvaluation));
 assert.equal(data.sourceInfo.exampleCount,6);
 for(const [a,b] of [[1,7],[9,12],[14,15],[23,26],[29,32],[33,34],[35,36]])for(let n=a;n<=b;n++)assert.ok(exercises[n-1].content.includes('Yêu cầu chung ('+a+'–'+b+')'));
 for(const n of [14,15,16,39,40])assert.ok(exercises[n-1].content.includes('ex'+n+'.png'));
 assert.ok(exercises[50].content.includes('Kết quả Bài 50'));
-assert.equal(data.sourceInfo.assetCount,10);
+assert.equal(data.sourceInfo.assetCount,11);
 assert.equal(data.sourceInfo.lastExercise,54);
+assert.equal(data.sourceInfo.projectExerciseCount,3);
+assert.ok(exercises.slice(54).every(e=>e.content.includes("tetrahedron.png")));
 const dom=new JSDOM(read('index.html'),{url:'https://example.test',runScripts:'outside-only'}),{window}=dom;
 window.eval(read('education_access.js'));window.VMOAuth={getSession:()=>admin};window.confirm=()=>true;
 window.fetch=async url=>({ok:true,json:async()=>({success:true,item:await readBooks(db,admin,Object.fromEntries(new URL(url,'https://example.test').searchParams))})});
@@ -38,8 +40,8 @@ window.eval(read('vmo_db_ui.js'));window.eval(read('books.js'));window.eval(read
 await window.loadBooks();
 const chapterNode=[...window.document.querySelectorAll('#booksToc details')].find(d=>d.querySelector(':scope > summary')?.textContent===chapter.title);
 await [...chapterNode.querySelectorAll('button')].find(b=>b.textContent.startsWith('12.4.')).onclick();
-for(const selector of ['.book-exercise','.book-exercise .btn-ai-guide','.book-exercise .btn-submit-solution','.book-exercise .btn-manage-reference-links'])assert.equal(window.document.querySelectorAll(selector).length,54,selector);
-const images=[...window.document.querySelectorAll('#booksContent img')];assert.equal(images.length,10);assert.equal(new Set(images.map(i=>i.src)).size,10);
+for(const selector of ['.book-exercise','.book-exercise .btn-ai-guide','.book-exercise .btn-submit-solution','.book-exercise .btn-manage-reference-links'])assert.equal(window.document.querySelectorAll(selector).length,57,selector);
+const images=[...window.document.querySelectorAll('#booksContent img')];assert.equal(images.length,13);assert.equal(new Set(images.map(i=>i.src)).size,11);
 const card=window.document.querySelectorAll('.book-exercise')[17];
 let selected;window.openAIGuide=button=>{selected=button.closest('.book-exercise').dataset.contentKey;};card.querySelector('.btn-ai-guide').onclick();assert.equal(selected,exercises[17].contentKey);
 card.querySelector('.btn-submit-solution').onclick();assert.ok(window.document.getElementById('submissionModal').textContent.includes('Bài tập 18'));window.closeSubmissionModal();
@@ -61,5 +63,5 @@ for(const name of Object.keys(manifest).filter(k=>k.startsWith('stewart-12-4-a06
  const asset=await readBookAsset(student,key);
  assert.equal(crypto.createHash('sha256').update(asset.bytes).digest('hex'),manifest[key].sha256);
 }
-console.log('Stewart 11.2: 54 exercises, 162 action buttons, 10 original figures and modal bindings passed.');
+console.log('Stewart 11.2: 54 exercises, 171 action buttons, 11 original figures and modal bindings passed.');
 dom.window.close();
