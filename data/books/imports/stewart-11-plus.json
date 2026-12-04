@@ -1,0 +1,15 @@
+{
+  "bookKey": "stewart-9",
+  "sectionKey": "11-plus",
+  "title": "Bài tập nâng cao",
+  "contentFormat": "html-latex",
+  "content": "<div class=\"center\">\n<p><span><strong>Bài toán nâng cao — Problems Plus<br />\nChương 11</strong></span></p>\n</div>\n<p>Trước khi xem lời giải của ví dụ, hãy che lời giải lại và thử tự giải bài toán.</p>\n<h2 class=\"unnumbered\" id=\"ví-dụ\">Ví dụ</h2>\n<p>Tìm tổng của chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}\\frac{(x+2)^n}{(n+3)!}\\)</span>. <em>Lời giải.</em> Nguyên tắc giải toán thích hợp ở đây là <em>nhận ra điều quen thuộc</em>. Chuỗi đã cho có giống một chuỗi nào ta đã biết không? Nó có một số thành phần chung với chuỗi Maclaurin của hàm mũ: <span class=\"math display\">\\[e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots.\\]</span> Có thể làm chuỗi này giống chuỗi đã cho hơn bằng cách thay <span class=\"math inline\">\\(x\\)</span> bởi <span class=\"math inline\">\\(x+2\\)</span>: <span class=\"math display\">\\[e^{x+2}=\\sum_{n=0}^{\\infty}\\frac{(x+2)^n}{n!}=1+(x+2)+\\frac{(x+2)^2}{2!}+\\frac{(x+2)^3}{3!}+\\cdots.\\]</span> Nhưng ở đây, số mũ trong tử trùng với số được lấy giai thừa ở mẫu. Để chuỗi đã cho có đặc điểm đó, ta nhân và chia với <span class=\"math inline\">\\((x+2)^3\\)</span>: <span class=\"math display\">\\[\\begin{aligned}\n\\sum_{n=0}^{\\infty}\\frac{(x+2)^n}{(n+3)!}&amp;=\\frac1{(x+2)^3}\\sum_{n=0}^{\\infty}\\frac{(x+2)^{n+3}}{(n+3)!}\\\\\n&amp;=(x+2)^{-3}\\left[\\frac{(x+2)^3}{3!}+\\frac{(x+2)^4}{4!}+\\cdots\\right].\n\\end{aligned}\\]</span> Ta thấy chuỗi trong ngoặc vuông chính là chuỗi của <span class=\"math inline\">\\(e^{x+2}\\)</span> bỏ đi ba số hạng đầu. Vì thế <span class=\"math display\">\\[\\sum_{n=0}^{\\infty}\\frac{(x+2)^n}{(n+3)!}=(x+2)^{-3}\\left[e^{x+2}-1-(x+2)-\\frac{(x+2)^2}{2!}\\right].\\]</span> <em>Chú thích biên tập.</em> Các phép chia và biểu thức cuối áp dụng khi <span class=\"math inline\">\\(x\\ne-2\\)</span>. Tại <span class=\"math inline\">\\(x=-2\\)</span>, tổng chuỗi ban đầu bằng <span class=\"math inline\">\\(1/3!=1/6\\)</span>.</p>\n<h1>Bài toán</h1>\n",
+  "sourceInfo": {
+    "filename": "Stewart_Ch11_Problems_Plus_VI.tex",
+    "sha256": "2624d0dff669227311dc079878e8d567c757a98473db7f6fc5778f6b5d3b85f6",
+    "assetCount": 6,
+    "exampleCount": 1,
+    "lastExercise": 24,
+    "note": "Nội dung từ gói TeX Chương 11; 6 ảnh PNG nguyên bản từ gói TeX khớp từng byte."
+  }
+}

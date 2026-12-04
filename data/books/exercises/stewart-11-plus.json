@@ -1,0 +1,100 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(\\tan(\\tfrac12x)=\\cot(\\tfrac12x)-2\\cot x\\)</span>.</p>\n<p>(b) Tìm tổng của chuỗi <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}\\frac1{2^n}\\tan\\frac{x}{2^n}.\\]</span></p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Cho <span class=\"math inline\">\\(\\{P_n\\}\\)</span> là dãy điểm được xác định như trong hình. Như vậy, <span class=\"math inline\">\\(|AP_1|=1\\)</span>, <span class=\"math inline\">\\(|P_nP_{n+1}|=2^{n-1}\\)</span> và góc <span class=\"math inline\">\\(AP_nP_{n+1}\\)</span> là góc vuông. Tìm <span class=\"math inline\">\\(\\lim_{n\\to\\infty}\\angle P_nAP_{n+1}\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-plus-2624d0df/ex02.png\" alt=\"image\" /><br />\nHình dùng trong Bài toán 2.</p>\n</div>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Để dựng <strong>đường cong bông tuyết</strong>, bắt đầu bằng tam giác đều có cạnh dài 1. Ở bước 1, chia mỗi cạnh thành ba phần bằng nhau, dựng tam giác đều trên phần giữa rồi xóa phần giữa đó (xem hình). Bước 2 là lặp lại bước 1 đối với mỗi cạnh của đa giác thu được. Quá trình này được lặp lại ở từng bước tiếp theo. Đường cong bông tuyết là đường cong thu được khi lặp quá trình vô hạn lần.</p>\n<p>(a) Gọi <span class=\"math inline\">\\(s_n\\)</span>, <span class=\"math inline\">\\(l_n\\)</span> và <span class=\"math inline\">\\(p_n\\)</span> lần lượt là số cạnh, độ dài một cạnh và tổng độ dài của đường xấp xỉ thứ <span class=\"math inline\">\\(n\\)</span> (đường thu được sau bước <span class=\"math inline\">\\(n\\)</span>). Tìm công thức cho <span class=\"math inline\">\\(s_n\\)</span>, <span class=\"math inline\">\\(l_n\\)</span> và <span class=\"math inline\">\\(p_n\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(p_n\\to\\infty\\)</span> khi <span class=\"math inline\">\\(n\\to\\infty\\)</span>.</p>\n<p>(c) Tính tổng một chuỗi vô hạn để tìm diện tích được bao bởi đường cong bông tuyết.</p>\n<p><em>Chú ý.</em> Phần (b) và (c) cho thấy đường cong bông tuyết có độ dài vô hạn nhưng chỉ bao một diện tích hữu hạn.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-plus-2624d0df/ex03.png\" alt=\"image\" /><br />\nHình dùng trong Bài toán 3. Tam giác ban đầu và các bước 1, 2, 3 (từ trái sang phải).</p>\n</div>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>Tìm tổng của chuỗi <span class=\"math display\">\\[1+\\frac12+\\frac13+\\frac14+\\frac16+\\frac18+\\frac19+\\frac1{12}+\\cdots,\\]</span> trong đó các số hạng là nghịch đảo của những số nguyên dương chỉ có thừa số nguyên tố là 2 và 3.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>(a) Chứng minh rằng với <span class=\"math inline\">\\(xy\\ne-1\\)</span>, <span class=\"math display\">\\[\\arctan x-\\arctan y=\\arctan\\frac{x-y}{1+xy},\\]</span> nếu vế trái nằm giữa <span class=\"math inline\">\\(-\\pi/2\\)</span> và <span class=\"math inline\">\\(\\pi/2\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(\\arctan(120/119)-\\arctan(1/239)=\\pi/4\\)</span>.</p>\n<p>(c) Suy ra công thức sau của John Machin (1680–1751): <span class=\"math display\">\\[4\\arctan\\frac15-\\arctan\\frac1{239}=\\frac\\pi4.\\]</span> (d) Dùng chuỗi Maclaurin của arctan để chứng minh <span class=\"math display\">\\[0.1973955597&lt;\\arctan\\frac15&lt;0.1973955616.\\]</span> (e) Chứng minh <span class=\"math inline\">\\(0.004184075&lt;\\arctan(1/239)&lt;0.004184077\\)</span>.</p>\n<p>(f) Suy ra, chính xác đến bảy chữ số thập phân, <span class=\"math inline\">\\(\\pi\\approx3.1415927\\)</span>.</p>\n<p>Năm 1706, Machin đã dùng phương pháp này để tìm <span class=\"math inline\">\\(\\pi\\)</span> chính xác đến 100 chữ số thập phân. Gần đây, với sự hỗ trợ của máy tính, giá trị <span class=\"math inline\">\\(\\pi\\)</span> đã được tính ngày càng chính xác, tới hàng nghìn tỷ chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>(a) Chứng minh một công thức tương tự Bài toán 5(a), nhưng dùng arccot thay cho arctan.</p>\n<p>(b) Tìm tổng của chuỗi <span class=\"math inline\">\\(\\sum_{n=0}^{\\infty}\\arccot(n^2+n+1)\\)</span>.</p>\n<p><em>Công thức Bài toán 5(a):</em> <span class=\"math inline\">\\(\\arctan x-\\arctan y=\\arctan((x-y)/(1+xy))\\)</span> nếu <span class=\"math inline\">\\(xy\\ne-1\\)</span> và vế trái thuộc <span class=\"math inline\">\\((-\\pi/2,\\pi/2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p>Dùng kết quả Bài toán 5(a) để tìm tổng chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}\\arctan(2/n^2)\\)</span>.</p>\n<p><em>Công thức Bài toán 5(a):</em> <span class=\"math inline\">\\(\\arctan x-\\arctan y=\\arctan((x-y)/(1+xy))\\)</span> nếu <span class=\"math inline\">\\(xy\\ne-1\\)</span> và vế trái thuộc <span class=\"math inline\">\\((-\\pi/2,\\pi/2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(a_0+a_1+a_2+\\cdots+a_k=0\\)</span>, chứng minh rằng <span class=\"math display\">\\[\\lim_{n\\to\\infty}\\left(a_0\\sqrt n+a_1\\sqrt{n+1}+a_2\\sqrt{n+2}+\\cdots+a_k\\sqrt{n+k}\\right)=0.\\]</span> Nếu chưa thấy cách chứng minh, hãy thử chiến lược giải toán <em>dùng phép tương tự</em>. Trước hết xét các trường hợp riêng <span class=\"math inline\">\\(k=1\\)</span> và <span class=\"math inline\">\\(k=2\\)</span>. Nếu thấy cách chứng minh trong các trường hợp ấy, có lẽ bạn sẽ nhận ra cách chứng minh tổng quát.</p>\n<p><em>PS. Xem Các nguyên tắc giải toán sau Chương 1.</em></p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p>Tìm khoảng hội tụ của <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}n^3x^n\\)</span> và tìm tổng của chuỗi.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p>Giả sử có nhiều cuốn sách cùng kích thước và xếp chồng chúng ở mép bàn, sao cho mỗi cuốn vươn ra xa mép bàn hơn cuốn ngay bên dưới. Chứng minh có thể xếp sao cho cuốn trên cùng nằm hoàn toàn ngoài mép bàn. Thực ra, nếu chồng sách đủ cao, cuốn trên cùng có thể vươn ra một khoảng tùy ý xa mép bàn. Dùng cách xếp sau: cuốn trên cùng vươn ra ngoài cuốn thứ hai một nửa chiều dài của nó; cuốn thứ hai vươn ra ngoài cuốn thứ ba một phần tư chiều dài; cuốn thứ ba vươn ra ngoài cuốn thứ tư một phần sáu chiều dài; và cứ như vậy. (Hãy thử với một bộ bài.) Xét các khối tâm.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-plus-2624d0df/ex10.png\" alt=\"image\" /><br />\nHình dùng trong Bài toán 10.</p>\n</div>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p>Tìm tổng của chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\ln\\left(1-\\frac1{n^2}\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(p&gt;1\\)</span>, tính biểu thức <span class=\"math display\">\\[\\frac{1+1/2^p+1/3^p+1/4^p+\\cdots}{1-1/2^p+1/3^p-1/4^p+\\cdots}.\\]</span></p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>Giả sử các đường tròn có cùng đường kính được xếp sát thành <span class=\"math inline\">\\(n\\)</span> hàng bên trong một tam giác đều. (Hình minh họa trường hợp <span class=\"math inline\">\\(n=4\\)</span>.) Nếu <span class=\"math inline\">\\(A\\)</span> là diện tích tam giác và <span class=\"math inline\">\\(A_n\\)</span> là tổng diện tích chiếm bởi <span class=\"math inline\">\\(n\\)</span> hàng đường tròn, chứng minh <span class=\"math display\">\\[\\lim_{n\\to\\infty}\\frac{A_n}{A}=\\frac\\pi{2\\sqrt3}.\\]</span></p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-plus-2624d0df/ex13.png\" alt=\"image\" /><br />\nHình dùng trong Bài toán 13.</p>\n</div>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p>Dãy <span class=\"math inline\">\\(\\{a_n\\}\\)</span> được xác định truy hồi bởi <span class=\"math display\">\\[a_0=a_1=1,\\qquad n(n-1)a_n=(n-1)(n-2)a_{n-1}-(n-3)a_{n-2}.\\]</span> Tìm tổng của chuỗi <span class=\"math inline\">\\(\\sum_{n=0}^{\\infty}a_n\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p>Nếu quay đường cong <span class=\"math inline\">\\(y=e^{-x/10}\\sin x\\)</span>, <span class=\"math inline\">\\(x\\ge0\\)</span>, quanh trục <span class=\"math inline\">\\(x\\)</span>, khối tạo thành giống một chuỗi hạt vô hạn có kích thước giảm dần.</p>\n<p>(a) Tìm thể tích chính xác của hạt thứ <span class=\"math inline\">\\(n\\)</span>. (Dùng bảng tích phân hoặc hệ đại số máy tính.)</p>\n<p>(b) Tìm tổng thể tích của các hạt.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p>Bắt đầu từ các đỉnh <span class=\"math inline\">\\(P_1(0,1)\\)</span>, <span class=\"math inline\">\\(P_2(1,1)\\)</span>, <span class=\"math inline\">\\(P_3(1,0)\\)</span>, <span class=\"math inline\">\\(P_4(0,0)\\)</span> của một hình vuông, dựng các điểm tiếp theo như hình: <span class=\"math inline\">\\(P_5\\)</span> là trung điểm của <span class=\"math inline\">\\(P_1P_2\\)</span>, <span class=\"math inline\">\\(P_6\\)</span> là trung điểm của <span class=\"math inline\">\\(P_2P_3\\)</span>, <span class=\"math inline\">\\(P_7\\)</span> là trung điểm của <span class=\"math inline\">\\(P_3P_4\\)</span>, và cứ như vậy. Đường xoắn ốc đa giác <span class=\"math inline\">\\(P_1P_2P_3P_4P_5P_6P_7\\ldots\\)</span> tiến tới một điểm <span class=\"math inline\">\\(P\\)</span> bên trong hình vuông.</p>\n<p>(a) Nếu tọa độ <span class=\"math inline\">\\(P_n\\)</span> là <span class=\"math inline\">\\((x_n,y_n)\\)</span>, chứng minh <span class=\"math inline\">\\(\\tfrac12x_n+x_{n+1}+x_{n+2}+x_{n+3}=2\\)</span> và tìm một phương trình tương tự cho các tung độ.</p>\n<p>(b) Tìm tọa độ của <span class=\"math inline\">\\(P\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-plus-2624d0df/ex16.png\" alt=\"image\" /><br />\nHình dùng trong Bài toán 16.</p>\n</div>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p>Tìm tổng của chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{(2n+1)3^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p>Thực hiện các bước sau để chứng minh <span class=\"math display\">\\[\\frac1{1\\cdot2}+\\frac1{3\\cdot4}+\\frac1{5\\cdot6}+\\frac1{7\\cdot8}+\\cdots=\\ln2.\\]</span> (a) Dùng công thức tổng của chuỗi hình học hữu hạn (11.2.3) để tìm biểu thức của <span class=\"math display\">\\[1-x+x^2-x^3+\\cdots+x^{2n-2}-x^{2n-1}.\\]</span> (b) Lấy tích phân kết quả phần (a) từ 0 đến 1 để biểu diễn <span class=\"math display\">\\[1-\\frac12+\\frac13-\\frac14+\\cdots+\\frac1{2n-1}-\\frac1{2n}\\]</span> dưới dạng một tích phân.</p>\n<p>(c) Từ phần (b), suy ra <span class=\"math display\">\\[\\left|\\frac1{1\\cdot2}+\\frac1{3\\cdot4}+\\frac1{5\\cdot6}+\\cdots+\\frac1{(2n-1)(2n)}-\\int_0^1\\frac{dx}{1+x}\\right|&lt;\\int_0^1x^{2n}\\,dx.\\]</span> (d) Dùng phần (c) để chứng minh tổng chuỗi đã cho bằng <span class=\"math inline\">\\(\\ln2\\)</span>.</p>\n<p><em>Công thức tổng hữu hạn (11.2.3):</em> <span class=\"math inline\">\\(\\sum_{j=0}^{m-1}ar^j=a(1-r^m)/(1-r)\\)</span> với <span class=\"math inline\">\\(r\\ne1\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p>Tìm mọi nghiệm của phương trình <span class=\"math display\">\\[1+\\frac x{2!}+\\frac{x^2}{4!}+\\frac{x^3}{6!}+\\frac{x^4}{8!}+\\cdots=0.\\]</span> <em>[Gợi ý: Xét riêng các trường hợp <span class=\"math inline\">\\(x\\ge0\\)</span> và <span class=\"math inline\">\\(x&lt;0\\)</span>.]</em></p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p>Các tam giác vuông được dựng như hình. Mỗi tam giác có chiều cao bằng 1 và đáy là cạnh huyền của tam giác trước đó. Chứng minh dãy tam giác này quay vô hạn vòng quanh <span class=\"math inline\">\\(P\\)</span> bằng cách chứng minh <span class=\"math inline\">\\(\\sum\\theta_n\\)</span> là chuỗi phân kỳ.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-plus-2624d0df/ex20.png\" alt=\"image\" /><br />\nHình dùng trong Bài toán 20.</p>\n</div>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p>Xét chuỗi có các số hạng là nghịch đảo của những số nguyên dương mà cách viết trong hệ thập phân không dùng chữ số 0. Chứng minh chuỗi này hội tụ và tổng của nó nhỏ hơn 90.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p>(a) Chứng minh chuỗi Maclaurin của hàm <span class=\"math display\">\\[f(x)=\\frac x{1-x-x^2}\\qquad\\text{là}\\qquad\\sum_{n=1}^{\\infty}f_nx^n,\\]</span> trong đó <span class=\"math inline\">\\(f_n\\)</span> là số Fibonacci thứ <span class=\"math inline\">\\(n\\)</span>, tức <span class=\"math inline\">\\(f_1=1\\)</span>, <span class=\"math inline\">\\(f_2=1\\)</span> và <span class=\"math inline\">\\(f_n=f_{n-1}+f_{n-2}\\)</span> với <span class=\"math inline\">\\(n\\ge3\\)</span>. Tìm bán kính hội tụ của chuỗi. <em>[Gợi ý: Viết <span class=\"math inline\">\\(x/(1-x-x^2)=c_0+c_1x+c_2x^2+\\cdots\\)</span> rồi nhân hai vế với <span class=\"math inline\">\\(1-x-x^2\\)</span>.]</em></p>\n<p>(b) Viết <span class=\"math inline\">\\(f(x)\\)</span> thành tổng các phân thức đơn giản, từ đó tìm chuỗi Maclaurin bằng một cách khác để suy ra công thức tường minh cho số Fibonacci thứ <span class=\"math inline\">\\(n\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p>Cho <span class=\"math display\">\\[\\begin{aligned}\nu&amp;=1+\\frac{x^3}{3!}+\\frac{x^6}{6!}+\\frac{x^9}{9!}+\\cdots,\\\\\nv&amp;=x+\\frac{x^4}{4!}+\\frac{x^7}{7!}+\\frac{x^{10}}{10!}+\\cdots,\\\\\nw&amp;=\\frac{x^2}{2!}+\\frac{x^5}{5!}+\\frac{x^8}{8!}+\\cdots.\n\\end{aligned}\\]</span> Chứng minh <span class=\"math inline\">\\(u^3+v^3+w^3-3uvw=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p>Chứng minh rằng nếu <span class=\"math inline\">\\(n&gt;1\\)</span>, tổng riêng thứ <span class=\"math inline\">\\(n\\)</span> của chuỗi điều hòa không phải là số nguyên.</p>\n<p><em>Gợi ý.</em> Gọi <span class=\"math inline\">\\(2^k\\)</span> là lũy thừa lớn nhất của 2 không vượt quá <span class=\"math inline\">\\(n\\)</span>, và <span class=\"math inline\">\\(M\\)</span> là tích của mọi số nguyên lẻ không vượt quá <span class=\"math inline\">\\(n\\)</span>. Giả sử <span class=\"math inline\">\\(s_n=m\\)</span> là số nguyên. Khi đó <span class=\"math inline\">\\(M2^ks_n=M2^km\\)</span>. Vế phải là số chẵn. Chứng minh vế trái là số lẻ bằng cách chỉ ra rằng mỗi số hạng của nó là một số nguyên chẵn, trừ đúng một số hạng.</p>\n"
+    }
+  ]
+}
