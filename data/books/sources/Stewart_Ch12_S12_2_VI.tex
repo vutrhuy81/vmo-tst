@@ -1,0 +1,315 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; §12.2}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small §12.2}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §12.2 — Vectơ}\end{center}
+Thuật ngữ \textbf{vectơ} được dùng trong toán học và các ngành khoa học để chỉ một đại lượng có cả độ lớn lẫn hướng. Chẳng hạn, để mô tả vận tốc của một vật chuyển động, ta phải xác định cả tốc độ lẫn hướng chuyển động của vật. Các ví dụ khác về vectơ gồm lực, độ dời và gia tốc.
+\section*{Mô tả hình học của vectơ}
+Một vectơ thường được biểu diễn bằng một mũi tên hoặc một đoạn thẳng có hướng. Độ dài mũi tên biểu thị độ lớn của vectơ; chiều mũi tên chỉ hướng của vectơ. Ta ký hiệu vectơ bằng chữ in đậm ($\mathbf v$) hoặc đặt một mũi tên phía trên chữ ($\vec v$).
+
+Chẳng hạn, giả sử một chất điểm chuyển động dọc đoạn thẳng từ $A$ đến $B$. Vectơ độ dời tương ứng $\mathbf v$ trong Hình 1 có \textbf{điểm đầu} $A$ (gốc mũi tên) và \textbf{điểm cuối} $B$ (ngọn mũi tên); ta viết $\mathbf v=\overrightarrow{AB}$. Chú ý rằng vectơ $\mathbf u=\overrightarrow{CD}$ có cùng độ dài và cùng hướng với $\mathbf v$, mặc dù ở một vị trí khác. Ta nói $\mathbf u$ và $\mathbf v$ \textbf{tương đương} (hay \textbf{bằng nhau}) và viết $\mathbf u=\mathbf v$.
+\fig[.38]{fig01}{Hình 1. Các vectơ tương đương.}
+\textbf{Vectơ không}, ký hiệu $\mathbf0$, có độ dài bằng 0. Đây là vectơ duy nhất không có hướng xác định.
+
+Việc kết hợp các vectơ thường rất hữu ích. Ví dụ, giả sử một chất điểm đi từ $A$ đến $B$ với vectơ độ dời $\overrightarrow{AB}$, rồi đổi hướng và đi từ $B$ đến $C$ với vectơ độ dời $\overrightarrow{BC}$, như Hình 2. Kết quả tổng hợp của hai độ dời là chất điểm đi từ $A$ đến $C$. Vectơ độ dời tổng hợp $\overrightarrow{AC}$ được gọi là \textbf{tổng} của $\overrightarrow{AB}$ và $\overrightarrow{BC}$; ta viết
+\[\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{BC}.\]
+\fig[.30]{fig02}{Hình 2. Tổng hợp hai độ dời.}
+Nói chung, với hai vectơ $\mathbf u$, $\mathbf v$, trước hết ta đặt $\mathbf v$ sao cho điểm đầu của nó trùng với điểm cuối của $\mathbf u$, rồi định nghĩa tổng như sau.
+
+\textbf{Định nghĩa phép cộng vectơ.} Nếu $\mathbf u$, $\mathbf v$ được đặt sao cho điểm đầu của $\mathbf v$ trùng với điểm cuối của $\mathbf u$ thì \textbf{tổng} $\mathbf u+\mathbf v$ là vectơ đi từ điểm đầu của $\mathbf u$ đến điểm cuối của $\mathbf v$.
+
+Định nghĩa được minh họa trong Hình 3. Ta thấy vì sao nó còn được gọi là \textbf{quy tắc tam giác}.
+\fig[.27]{fig03}{Hình 3. Quy tắc tam giác.}
+\fig[.29]{fig04}{Hình 4. Quy tắc hình bình hành.}
+Trong Hình 4, ta bắt đầu với các vectơ $\mathbf u$, $\mathbf v$ như Hình 3 và vẽ một vectơ bằng $\mathbf v$ có cùng điểm đầu với $\mathbf u$. Hoàn thành hình bình hành, ta thấy $\mathbf u+\mathbf v=\mathbf v+\mathbf u$. Điều này cũng cho một cách dựng tổng: nếu đặt $\mathbf u$, $\mathbf v$ có cùng điểm đầu thì $\mathbf u+\mathbf v$ nằm dọc đường chéo của hình bình hành có các cạnh là $\mathbf u$, $\mathbf v$. Đây là \textbf{quy tắc hình bình hành}.
+\ex{1} Vẽ tổng của các vectơ $\mathbf a$, $\mathbf b$ trong Hình 5.
+\fig[.31]{fig05}{Hình 5. Các vectơ $\mathbf a$, $\mathbf b$.}
+\sol Trước hết, đặt $\mathbf b$ có điểm đầu trùng với điểm cuối của $\mathbf a$, chú ý vẽ vectơ bằng $\mathbf b$ với cùng độ dài và hướng. Sau đó vẽ vectơ $\mathbf a+\mathbf b$ [Hình 6(a)] từ điểm đầu của $\mathbf a$ đến điểm cuối của vectơ bằng $\mathbf b$ vừa vẽ.
+
+Một cách khác là đặt $\mathbf b$ có cùng điểm đầu với $\mathbf a$, rồi dựng $\mathbf a+\mathbf b$ bằng quy tắc hình bình hành, như Hình 6(b).
+\fig[.67]{fig06}{Hình 6. Dựng tổng bằng (a) quy tắc tam giác, (b) quy tắc hình bình hành.}
+Bây giờ ta định nghĩa phép nhân vectơ $\mathbf v$ với một số thực $c$. Trong ngữ cảnh này, số thực $c$ được gọi là một \textbf{vô hướng} để phân biệt với vectơ. Chẳng hạn, ta muốn bội vô hướng $2\mathbf v$ bằng tổng $\mathbf v+\mathbf v$, có cùng hướng với $\mathbf v$ và độ dài gấp đôi. Nói chung, ta nhân vectơ với một vô hướng như sau.
+
+\textbf{Định nghĩa phép nhân với vô hướng.} Nếu $c$ là một vô hướng và $\mathbf v$ là một vectơ thì \textbf{bội vô hướng} $c\mathbf v$ là vectơ có độ dài bằng $|c|$ lần độ dài của $\mathbf v$, cùng hướng với $\mathbf v$ nếu $c>0$ và ngược hướng với $\mathbf v$ nếu $c<0$. Nếu $c=0$ hoặc $\mathbf v=\mathbf0$ thì $c\mathbf v=\mathbf0$.
+
+Định nghĩa được minh họa trong Hình 7. Các số thực đóng vai trò hệ số thay đổi độ dài, vì thế được gọi là vô hướng. Chú ý rằng hai vectơ khác không \textbf{song song} khi chúng là bội vô hướng của nhau. Đặc biệt, vectơ $-\mathbf v=(-1)\mathbf v$ có cùng độ dài nhưng ngược hướng với $\mathbf v$. Ta gọi nó là \textbf{vectơ đối} của $\mathbf v$.
+\fig[.76]{fig07}{Hình 7. Các bội vô hướng của $\mathbf v$.}
+\textbf{Hiệu} $\mathbf u-\mathbf v$ của hai vectơ được hiểu là
+\[\mathbf u-\mathbf v=\mathbf u+(-\mathbf v).\]
+Với các vectơ $\mathbf u$, $\mathbf v$ trong Hình 8(a), ta có thể dựng hiệu $\mathbf u-\mathbf v$ bằng cách vẽ vectơ đối $-\mathbf v$, rồi cộng với $\mathbf u$ theo quy tắc hình bình hành, như Hình 8(b). Một cách khác: vì $\mathbf v+(\mathbf u-\mathbf v)=\mathbf u$, vectơ $\mathbf u-\mathbf v$ khi cộng với $\mathbf v$ cho $\mathbf u$. Do đó, có thể dựng $\mathbf u-\mathbf v$ như Hình 8(c) bằng quy tắc tam giác. Nếu $\mathbf u$ và $\mathbf v$ có cùng điểm đầu thì $\mathbf u-\mathbf v$ nối điểm cuối của $\mathbf v$ với điểm cuối của $\mathbf u$.
+\fig[.91]{fig08}{Hình 8. Dựng hiệu $\mathbf u-\mathbf v$.}
+\ex{2} Nếu $\mathbf a$, $\mathbf b$ là các vectơ trong Hình 9, hãy vẽ $\mathbf a-2\mathbf b$.
+\fig[.30]{fig09}{Hình 9. Các vectơ đã cho.}
+\sol Trước hết, vẽ vectơ $-2\mathbf b$ ngược hướng với $\mathbf b$ và dài gấp đôi. Đặt điểm đầu của nó trùng với điểm cuối của $\mathbf a$, rồi dùng quy tắc tam giác để vẽ $\mathbf a+(-2\mathbf b)$, như Hình 10.
+\fig[.31]{fig10}{Hình 10. Dựng $\mathbf a-2\mathbf b$.}
+\section*{Các thành phần của vectơ}
+Với một số mục đích, việc đưa vào một hệ tọa độ để xử lý vectơ bằng đại số là thuận tiện. Nếu đặt điểm đầu của vectơ $\mathbf a$ tại gốc một hệ tọa độ vuông góc thì điểm cuối có tọa độ dạng $(a_1,a_2)$ hoặc $(a_1,a_2,a_3)$, tùy hệ tọa độ là hai chiều hay ba chiều (Hình 11). Các tọa độ này được gọi là các \textbf{thành phần} của $\mathbf a$; ta viết
+\[\mathbf a=\langle a_1,a_2\rangle\qquad\text{hoặc}\qquad\mathbf a=\langle a_1,a_2,a_3\rangle.\]
+Ta dùng ký hiệu $\langle a_1,a_2\rangle$ cho cặp có thứ tự chỉ một vectơ để tránh nhầm với cặp có thứ tự $(a_1,a_2)$ chỉ một điểm trong mặt phẳng.
+\fig[.80]{fig11}{Hình 11. Các thành phần của vectơ trong hai và ba chiều.}
+Chẳng hạn, mọi vectơ trong Hình 12 đều tương đương với vectơ $\overrightarrow{OP}=\langle3,2\rangle$, có điểm cuối là $P(3,2)$. Điểm chung là từ điểm đầu, ta đến điểm cuối bằng độ dời ba đơn vị sang phải và hai đơn vị lên trên. Có thể xem các vectơ hình học này là những biểu diễn của vectơ đại số $\mathbf a=\langle3,2\rangle$. Biểu diễn riêng $\overrightarrow{OP}$ từ gốc tọa độ đến $P(3,2)$ được gọi là \textbf{vectơ vị trí} của $P$.
+\fig[.40]{fig12}{Hình 12. Các biểu diễn của $\mathbf a=\langle3,2\rangle$.}
+Trong ba chiều, vectơ $\mathbf a=\overrightarrow{OP}=\langle a_1,a_2,a_3\rangle$ là vectơ vị trí của điểm $P(a_1,a_2,a_3)$ (Hình 13). Xét một biểu diễn khác của $\mathbf a$ bằng đoạn thẳng có hướng $\overrightarrow{AB}$, với điểm đầu $A(x_1,y_1,z_1)$ và điểm cuối $B(x_2,y_2,z_2)$. Khi đó, ta phải có $x_1+a_1=x_2$, $y_1+a_2=y_2$, $z_1+a_3=z_2$, nên $a_1=x_2-x_1$, $a_2=y_2-y_1$, $a_3=z_2-z_1$. Vì vậy, ta có kết quả sau.
+\fig[.45]{fig13}{Hình 13. Các biểu diễn của $\mathbf a=\langle a_1,a_2,a_3\rangle$; mũi tên xuất phát từ $O$ là vectơ vị trí của $P$.}
+\textbf{1.} Cho hai điểm $A(x_1,y_1,z_1)$, $B(x_2,y_2,z_2)$. Vectơ $\mathbf a$ có biểu diễn $\overrightarrow{AB}$ là
+\[\mathbf a=\langle x_2-x_1,y_2-y_1,z_2-z_1\rangle.\tag{1}\]
+\ex{3} Tìm vectơ được biểu diễn bởi đoạn thẳng có hướng có điểm đầu $A(2,-3,4)$ và điểm cuối $B(-2,1,1)$.
+\sol Theo (1), vectơ tương ứng với $\overrightarrow{AB}$ là
+\[\mathbf a=\langle-2-2,1-(-3),1-4\rangle=\langle-4,4,-3\rangle.\]
+\textbf{Độ lớn}, hay \textbf{độ dài}, của vectơ $\mathbf v$ là độ dài của một biểu diễn bất kỳ của nó, ký hiệu $|\mathbf v|$ hoặc $\|\mathbf v\|$. Dùng công thức khoảng cách để tính độ dài đoạn $OP$, ta được các công thức sau.
+
+Độ dài của vectơ hai chiều $\mathbf a=\langle a_1,a_2\rangle$ là
+\[|\mathbf a|=\sqrt{a_1^2+a_2^2}.\]
+Độ dài của vectơ ba chiều $\mathbf a=\langle a_1,a_2,a_3\rangle$ là
+\[|\mathbf a|=\sqrt{a_1^2+a_2^2+a_3^2}.\]
+Ta cộng vectơ bằng đại số như thế nào? Hình 14 cho thấy nếu $\mathbf a=\langle a_1,a_2\rangle$ và $\mathbf b=\langle b_1,b_2\rangle$ thì tổng là $\mathbf a+\mathbf b=\langle a_1+b_1,a_2+b_2\rangle$, ít nhất trong trường hợp các thành phần dương. Nói cách khác, \textit{để cộng các vectơ đại số, ta cộng các thành phần tương ứng}. Tương tự, \textit{để trừ vectơ, ta trừ các thành phần tương ứng}. Từ các tam giác đồng dạng trong Hình 15, ta thấy các thành phần của $c\mathbf a$ là $ca_1$, $ca_2$. Vì vậy, \textit{để nhân vectơ với một vô hướng, ta nhân từng thành phần với vô hướng đó}.
+\fig[.41]{fig14}{Hình 14. Cộng các thành phần tương ứng.}
+\fig[.39]{fig15}{Hình 15. Nhân từng thành phần với $c$.}
+Nếu $\mathbf a=\langle a_1,a_2\rangle$, $\mathbf b=\langle b_1,b_2\rangle$ thì
+\[\mathbf a+\mathbf b=\langle a_1+b_1,a_2+b_2\rangle,\]
+\[\mathbf a-\mathbf b=\langle a_1-b_1,a_2-b_2\rangle,\qquad c\mathbf a=\langle ca_1,ca_2\rangle.\]
+Tương tự, đối với vectơ ba chiều,
+\[\langle a_1,a_2,a_3\rangle+\langle b_1,b_2,b_3\rangle=\langle a_1+b_1,a_2+b_2,a_3+b_3\rangle,\]
+\[\langle a_1,a_2,a_3\rangle-\langle b_1,b_2,b_3\rangle=\langle a_1-b_1,a_2-b_2,a_3-b_3\rangle,\]
+\[c\langle a_1,a_2,a_3\rangle=\langle ca_1,ca_2,ca_3\rangle.\]
+\ex{4} Nếu $\mathbf a=\langle4,0,3\rangle$, $\mathbf b=\langle-2,1,5\rangle$, hãy tìm $|\mathbf a|$ và các vectơ $\mathbf a+\mathbf b$, $\mathbf a-\mathbf b$, $3\mathbf b$, $2\mathbf a+5\mathbf b$.
+\sol Ta có
+\[|\mathbf a|=\sqrt{4^2+0^2+3^2}=\sqrt{25}=5,\]
+\[\begin{aligned}
+\mathbf a+\mathbf b&=\langle4,0,3\rangle+\langle-2,1,5\rangle\\
+&=\langle4+(-2),0+1,3+5\rangle=\langle2,1,8\rangle,\\
+\mathbf a-\mathbf b&=\langle4,0,3\rangle-\langle-2,1,5\rangle\\
+&=\langle4-(-2),0-1,3-5\rangle=\langle6,-1,-2\rangle,\\
+3\mathbf b&=3\langle-2,1,5\rangle=\langle3(-2),3(1),3(5)\rangle\\
+&=\langle-6,3,15\rangle,\\
+2\mathbf a+5\mathbf b&=2\langle4,0,3\rangle+5\langle-2,1,5\rangle\\
+&=\langle8,0,6\rangle+\langle-10,5,25\rangle=\langle-2,5,31\rangle.
+\end{aligned}\]
+Ta ký hiệu $V_2$ là tập mọi vectơ hai chiều và $V_3$ là tập mọi vectơ ba chiều. Tổng quát hơn, sau này ta cần xét tập $V_n$ gồm mọi vectơ $n$ chiều. Một vectơ $n$ chiều là một bộ $n$ số có thứ tự:
+\[\mathbf a=\langle a_1,a_2,\ldots,a_n\rangle,\]
+trong đó các số thực $a_1,a_2,\ldots,a_n$ được gọi là các thành phần của $\mathbf a$. Phép cộng và phép nhân với vô hướng trong $V_n$ được định nghĩa theo thành phần như trong các trường hợp $n=2$, $n=3$.
+
+\textit{Ghi chú.} Vectơ $n$ chiều được dùng để liệt kê các đại lượng một cách có tổ chức. Chẳng hạn, các thành phần của vectơ sáu chiều $\mathbf p=\langle p_1,p_2,p_3,p_4,p_5,p_6\rangle$ có thể biểu thị giá của sáu nguyên liệu khác nhau cần để chế tạo một sản phẩm. Vectơ bốn chiều $\langle x,y,z,t\rangle$ được dùng trong thuyết tương đối: ba thành phần đầu xác định vị trí trong không gian, thành phần thứ tư biểu thị thời gian.
+
+\textbf{Các tính chất của vectơ.} Nếu $\mathbf a$, $\mathbf b$, $\mathbf c$ là các vectơ trong $V_n$ và $c,d$ là các vô hướng thì
+\[\begin{aligned}
+1.\quad&\mathbf a+\mathbf b=\mathbf b+\mathbf a,\\
+2.\quad&\mathbf a+(\mathbf b+\mathbf c)=(\mathbf a+\mathbf b)+\mathbf c,\\
+3.\quad&\mathbf a+\mathbf0=\mathbf a,\\
+4.\quad&\mathbf a+(-\mathbf a)=\mathbf0,\\
+5.\quad&c(\mathbf a+\mathbf b)=c\mathbf a+c\mathbf b,\\
+6.\quad&(c+d)\mathbf a=c\mathbf a+d\mathbf a,\\
+7.\quad&(cd)\mathbf a=c(d\mathbf a),\\
+8.\quad&1\mathbf a=\mathbf a.
+\end{aligned}\]
+Có thể kiểm tra dễ dàng tám tính chất này bằng hình học hoặc đại số. Chẳng hạn, Tính chất 1 được thấy từ Hình 4 (tương đương với quy tắc hình bình hành), hoặc như sau trong trường hợp $n=2$:
+\[\begin{aligned}
+\mathbf a+\mathbf b&=\langle a_1,a_2\rangle+\langle b_1,b_2\rangle=\langle a_1+b_1,a_2+b_2\rangle\\
+&=\langle b_1+a_1,b_2+a_2\rangle=\langle b_1,b_2\rangle+\langle a_1,a_2\rangle\\
+&=\mathbf b+\mathbf a.
+\end{aligned}\]
+Ta thấy vì sao Tính chất 2 (tính kết hợp) đúng khi nhìn Hình 16 và áp dụng quy tắc tam giác nhiều lần: vectơ $\overrightarrow{PQ}$ được dựng bằng cách cộng $\mathbf a+\mathbf b$ rồi thêm $\mathbf c$, hoặc cộng $\mathbf a$ với $\mathbf b+\mathbf c$.
+\fig[.42]{fig16}{Hình 16. Tính kết hợp của phép cộng vectơ.}
+Ba vectơ trong $V_3$ có vai trò đặc biệt. Đặt
+\[\mathbf i=\langle1,0,0\rangle,\quad\mathbf j=\langle0,1,0\rangle,\quad\mathbf k=\langle0,0,1\rangle.\]
+Các vectơ $\mathbf i$, $\mathbf j$, $\mathbf k$ được gọi là các \textbf{vectơ cơ sở chuẩn}. Chúng có độ dài 1 và hướng theo các nửa trục $x$, $y$, $z$ dương. Tương tự, trong hai chiều ta định nghĩa $\mathbf i=\langle1,0\rangle$, $\mathbf j=\langle0,1\rangle$ (Hình 17).
+\fig[.93]{fig17}{Hình 17. Các vectơ cơ sở chuẩn trong $V_2$ và $V_3$.}
+Nếu $\mathbf a=\langle a_1,a_2,a_3\rangle$ thì ta có thể viết
+\[\begin{aligned}
+\mathbf a&=\langle a_1,a_2,a_3\rangle\\
+&=\langle a_1,0,0\rangle+\langle0,a_2,0\rangle+\langle0,0,a_3\rangle\\
+&=a_1\langle1,0,0\rangle+a_2\langle0,1,0\rangle+a_3\langle0,0,1\rangle.
+\end{aligned}\]
+\[\mathbf a=a_1\mathbf i+a_2\mathbf j+a_3\mathbf k.\tag{2}\]
+Vậy mọi vectơ trong $V_3$ đều biểu diễn được qua $\mathbf i$, $\mathbf j$, $\mathbf k$. Chẳng hạn,
+\[\langle1,-2,6\rangle=\mathbf i-2\mathbf j+6\mathbf k.\]
+Tương tự, trong hai chiều, ta viết
+\[\mathbf a=\langle a_1,a_2\rangle=a_1\mathbf i+a_2\mathbf j.\tag{3}\]
+Xem Hình 18 để hiểu ý nghĩa hình học của các phương trình (3), (2) và so sánh với Hình 17.
+\fig[.36]{fig18}{Hình 18. (a) $\mathbf a=a_1\mathbf i+a_2\mathbf j$. (b) $\mathbf a=a_1\mathbf i+a_2\mathbf j+a_3\mathbf k$.}
+\ex{5} Nếu $\mathbf a=\mathbf i+2\mathbf j-3\mathbf k$ và $\mathbf b=4\mathbf i+7\mathbf k$, hãy biểu diễn $2\mathbf a+3\mathbf b$ qua $\mathbf i$, $\mathbf j$, $\mathbf k$.
+\sol Dùng các Tính chất 1, 2, 5, 6, 7, ta có
+\[\begin{aligned}
+2\mathbf a+3\mathbf b&=2(\mathbf i+2\mathbf j-3\mathbf k)+3(4\mathbf i+7\mathbf k)\\
+&=2\mathbf i+4\mathbf j-6\mathbf k+12\mathbf i+21\mathbf k\\
+&=14\mathbf i+4\mathbf j+15\mathbf k.
+\end{aligned}\]
+Một \textbf{vectơ đơn vị} là vectơ có độ dài 1. Chẳng hạn, $\mathbf i$, $\mathbf j$, $\mathbf k$ đều là vectơ đơn vị. Nói chung, nếu $\mathbf a\ne\mathbf0$ thì vectơ đơn vị cùng hướng với $\mathbf a$ là
+\[\mathbf u=\frac1{|\mathbf a|}\mathbf a=\frac{\mathbf a}{|\mathbf a|}.\tag{4}\]
+Để kiểm tra, đặt $c=1/|\mathbf a|$. Khi đó $\mathbf u=c\mathbf a$, và $c$ là vô hướng dương nên $\mathbf u$ cùng hướng với $\mathbf a$. Hơn nữa,
+\[|\mathbf u|=|c\mathbf a|=|c|\,|\mathbf a|=\frac1{|\mathbf a|}|\mathbf a|=1.\]
+\ex{6} Tìm vectơ đơn vị cùng hướng với vectơ $2\mathbf i-\mathbf j-2\mathbf k$.
+\sol Vectơ đã cho có độ dài
+\[|2\mathbf i-\mathbf j-2\mathbf k|=\sqrt{2^2+(-1)^2+(-2)^2}=\sqrt9=3,\]
+nên theo (4), vectơ đơn vị cùng hướng là
+\[\frac13(2\mathbf i-\mathbf j-2\mathbf k)=\frac23\mathbf i-\frac13\mathbf j-\frac23\mathbf k.\]
+\textbf{Gibbs.} Josiah Willard Gibbs (1839–1903), giáo sư vật lý toán tại Yale College, xuất bản cuốn sách đầu tiên về vectơ, \textit{Vector Analysis}, năm 1881. Trước đó, Sir William Rowan Hamilton đã phát minh các đối tượng phức tạp hơn, gọi là quaternion, làm công cụ toán học để mô tả không gian, nhưng các nhà khoa học khó sử dụng chúng. Quaternion có một phần vô hướng và một phần vectơ. Ý tưởng của Gibbs là dùng riêng phần vectơ. Maxwell và Heaviside cũng có ý tưởng tương tự, nhưng cách tiếp cận của Gibbs đã tỏ ra là cách thuận tiện nhất để nghiên cứu không gian.
+\section*{Ứng dụng}
+Vectơ hữu ích trong nhiều lĩnh vực vật lý và kỹ thuật. Ở Chương 13, ta sẽ thấy chúng mô tả vận tốc và gia tốc của các vật chuyển động trong không gian như thế nào. Ở đây, trước hết ta xét các lực.
+
+Một lực được biểu diễn bằng vectơ vì có cả độ lớn (đo bằng pound hoặc newton) lẫn hướng. Nếu nhiều lực tác dụng lên một vật thì \textbf{hợp lực} mà vật chịu là tổng vectơ của các lực đó.
+\ex{7} Một vật có trọng lượng 100 lb được treo bằng hai sợi dây như Hình 19. Tìm các lực căng $\mathbf T_1$, $\mathbf T_2$ trong dây và độ lớn của chúng.
+\fig[.40]{fig19}{Hình 19. Vật treo bằng hai dây.}
+\sol Trước hết, biểu diễn $\mathbf T_1$, $\mathbf T_2$ theo các thành phần ngang và đứng. Từ Hình 20, ta thấy
+\[\mathbf T_1=-|\mathbf T_1|\cos50^\circ\,\mathbf i+|\mathbf T_1|\sin50^\circ\,\mathbf j,\tag{5}\]
+\[\mathbf T_2=|\mathbf T_2|\cos32^\circ\,\mathbf i+|\mathbf T_2|\sin32^\circ\,\mathbf j.\tag{6}\]
+\fig[.35]{fig20}{Hình 20. Các thành phần của lực căng và trọng lực $\mathbf w$.}
+Hợp lực $\mathbf T_1+\mathbf T_2$ cân bằng trọng lực $\mathbf w=-100\mathbf j$, nên phải có
+\[\mathbf T_1+\mathbf T_2=-\mathbf w=100\mathbf j.\]
+Do đó,
+\[\begin{aligned}
+&(-|\mathbf T_1|\cos50^\circ+|\mathbf T_2|\cos32^\circ)\mathbf i\\
+&\qquad+(|\mathbf T_1|\sin50^\circ+|\mathbf T_2|\sin32^\circ)\mathbf j=100\mathbf j.
+\end{aligned}\]
+Đồng nhất các thành phần, ta được
+\[-|\mathbf T_1|\cos50^\circ+|\mathbf T_2|\cos32^\circ=0,\]
+\[|\mathbf T_1|\sin50^\circ+|\mathbf T_2|\sin32^\circ=100.\]
+Giải phương trình đầu theo $|\mathbf T_2|$ rồi thế vào phương trình thứ hai, ta có
+\[|\mathbf T_1|\sin50^\circ+\frac{|\mathbf T_1|\cos50^\circ}{\cos32^\circ}\sin32^\circ=100,\]
+\[|\mathbf T_1|\left(\sin50^\circ+\cos50^\circ\frac{\sin32^\circ}{\cos32^\circ}\right)=100.\]
+Vậy độ lớn các lực căng là
+\[|\mathbf T_1|=\frac{100}{\sin50^\circ+\tan32^\circ\cos50^\circ}\approx85.64\text{ lb},\]
+và
+\[|\mathbf T_2|=\frac{|\mathbf T_1|\cos50^\circ}{\cos32^\circ}\approx64.91\text{ lb}.\]
+Thế vào (5), (6), ta được các vectơ lực căng
+\[\mathbf T_1\approx-55.05\mathbf i+65.60\mathbf j,\qquad \mathbf T_2\approx55.05\mathbf i+34.40\mathbf j.\]
+Nếu máy bay bay trong gió thì hướng chuyển động thực tế (hay hướng đường bay) là hướng của tổng các vectơ vận tốc của máy bay và của gió. Tốc độ đối với mặt đất là độ lớn của vectơ tổng đó. Tương tự, thuyền đi trong dòng nước chảy có hướng chuyển động thực tế theo tổng các vectơ vận tốc của thuyền và của dòng nước.
+\ex{8} Một phụ nữ cho thuyền rời bờ nam của một con sông thẳng chảy về phía tây với tốc độ 4 mi/h. Cô muốn cập bến tại điểm đối diện ngay bên kia sông. Nếu tốc độ thuyền (so với nước) là 8 mi/h, cô phải lái thuyền theo hướng nào để đến điểm mong muốn?
+\fig[.44]{fig21}{Hình 21. Vận tốc thuyền, dòng nước và vận tốc tổng hợp. Các hướng la bàn: N — bắc, S — nam, E — đông, W — tây.}
+\sol Chọn hệ trục có gốc tại vị trí ban đầu của thuyền như Hình 21. Vận tốc dòng nước là $\mathbf v_c=-4\mathbf i$; do tốc độ thuyền trong nước yên lặng là 8 mi/h, vận tốc thuyền là $\mathbf v_b=8(\cos\theta\,\mathbf i+\sin\theta\,\mathbf j)$, trong đó $\theta$ như trên hình. Vận tốc tổng hợp là
+\[\begin{aligned}
+\mathbf v&=\mathbf v_b+\mathbf v_c\\
+&=8\cos\theta\,\mathbf i+8\sin\theta\,\mathbf j-4\mathbf i\\
+&=(-4+8\cos\theta)\mathbf i+(8\sin\theta)\mathbf j.
+\end{aligned}\]
+Ta muốn thuyền đi thực tế thẳng về phía bắc nên thành phần $x$ của $\mathbf v$ phải bằng 0:
+\[-4+8\cos\theta=0\quad\Longrightarrow\quad\cos\theta=\frac12\quad\Longrightarrow\quad\theta=60^\circ.\]
+Vì vậy, cô phải lái thuyền theo hướng $\theta=60^\circ$, hay N $30^\circ$ E.
+
+\textit{Ghi chú về hướng.} Khi mô tả hướng trong hàng hải hoặc hàng không, ta thường dùng ký hiệu như N $20^\circ$ W, nghĩa là từ hướng bắc quay $20^\circ$ về phía tây. Ký hiệu dạng này luôn bắt đầu bằng hướng bắc hoặc nam.
+\clearpage
+\section*{12.2 — Bài tập}
+\bt{1} Mỗi đại lượng sau là vectơ hay vô hướng? Giải thích.
+
+(a) Giá một vé xem kịch.
+
+(b) Dòng chảy trong một con sông.
+
+(c) Hướng bay ban đầu từ Houston đến Dallas.
+
+(d) Dân số thế giới.
+\bt{2} Điểm $(4,7)$ và vectơ $\langle4,7\rangle$ có quan hệ gì? Minh họa bằng hình phác họa.
+\bt{3} Nêu tất cả các vectơ bằng nhau trong hình bình hành đã cho.
+\fig[.37]{ex03}{Hình dùng trong Bài tập 3.}
+\bt{4} Dùng các vectơ trong hình, viết mỗi tổng hoặc hiệu dưới dạng một vectơ duy nhất.
+
+(a) $\overrightarrow{AB}+\overrightarrow{BC}$.\quad (b) $\overrightarrow{CD}+\overrightarrow{DB}$.
+
+(c) $\overrightarrow{DB}-\overrightarrow{AB}$.\quad (d) $\overrightarrow{DC}+\overrightarrow{CA}+\overrightarrow{AB}$.
+\fig[.30]{ex04}{Hình dùng trong Bài tập 4.}
+\bt{5} Sao chép các vectơ trong hình và dùng chúng để vẽ các vectơ sau.
+
+(a) $\mathbf a+\mathbf b$.\quad (b) $\mathbf b+\mathbf c$.\quad (c) $\mathbf a+\mathbf c$.
+
+(d) $\mathbf a-\mathbf c$.\quad (e) $\mathbf b+\mathbf a+\mathbf c$.\quad (f) $\mathbf a-\mathbf b-\mathbf c$.
+\fig[.43]{ex05}{Hình dùng trong Bài tập 5.}
+\bt{6} Sao chép các vectơ trong hình và dùng chúng để vẽ các vectơ sau.
+
+(a) $\mathbf u+\mathbf v$.\quad (b) $\mathbf u-\mathbf v$.\quad (c) $2\mathbf u$.
+
+(d) $-\frac12\mathbf v$.\quad (e) $3\mathbf u+\mathbf v$.\quad (f) $\mathbf v-2\mathbf u$.
+\fig[.25]{ex06}{Hình dùng trong Bài tập 6.}
+\bt{7} Trong hình, điểm cuối của $\mathbf c$ và điểm đầu của $\mathbf d$ đều là trung điểm của $QR$. Biểu diễn $\mathbf c$, $\mathbf d$ theo $\mathbf a$, $\mathbf b$.
+\fig[.37]{ex07}{Hình dùng trong Bài tập 7.}
+\bt{8} Nếu các vectơ trong hình thỏa mãn $|\mathbf u|=|\mathbf v|=1$ và $\mathbf u+\mathbf v+\mathbf w=\mathbf0$ thì $|\mathbf w|$ bằng bao nhiêu?
+\fig[.28]{ex08}{Hình dùng trong Bài tập 8.}
+\group{9–14. Tìm vectơ $\mathbf a$ có biểu diễn là đoạn thẳng có hướng $\overrightarrow{AB}$. Vẽ $\overrightarrow{AB}$ và biểu diễn tương đương xuất phát từ gốc tọa độ.}
+\bt{9} $A(-2,1)$, $B(1,2)$.
+\bt{10} $A(-5,-1)$, $B(-3,3)$.
+\bt{11} $A(3,-1)$, $B(2,3)$.
+\bt{12} $A(3,2)$, $B(1,0)$.
+\bt{13} $A(1,-2,4)$, $B(-2,3,0)$.
+\bt{14} $A(3,0,-2)$, $B(0,5,0)$.
+\group{15–18. Tìm tổng các vectơ đã cho và minh họa bằng hình học.}
+\bt{15} $\langle-1,4\rangle$, $\langle6,-2\rangle$.
+\bt{16} $\langle3,-1\rangle$, $\langle-1,5\rangle$.
+\bt{17} $\langle3,0,1\rangle$, $\langle0,8,0\rangle$.
+\bt{18} $\langle1,3,-2\rangle$, $\langle0,0,6\rangle$.
+\group{19–22. Tìm $\mathbf a+\mathbf b$, $4\mathbf a+2\mathbf b$, $|\mathbf a|$ và $|\mathbf a-\mathbf b|$.}
+\bt{19} $\mathbf a=\langle-3,4\rangle$, $\mathbf b=\langle9,-1\rangle$.
+\bt{20} $\mathbf a=5\mathbf i+3\mathbf j$, $\mathbf b=-\mathbf i-2\mathbf j$.
+\bt{21} $\mathbf a=4\mathbf i-3\mathbf j+2\mathbf k$, $\mathbf b=2\mathbf i-4\mathbf k$.
+\bt{22} $\mathbf a=\langle8,1,-4\rangle$, $\mathbf b=\langle5,-2,1\rangle$.
+\group{23–25. Tìm một vectơ đơn vị cùng hướng với vectơ đã cho.}
+\bt{23} $\langle6,-2\rangle$.
+\bt{24} $-5\mathbf i+3\mathbf j-\mathbf k$.
+\bt{25} $8\mathbf i-\mathbf j+4\mathbf k$.
+\bt{26} Tìm vectơ cùng hướng với $\langle6,2,-3\rangle$ nhưng có độ dài 4.
+\group{27–28. Góc giữa vectơ đã cho và chiều dương của trục $x$ bằng bao nhiêu?}
+\bt{27} $\mathbf i+\sqrt3\,\mathbf j$.
+\bt{28} $8\mathbf i+6\mathbf j$.
+\bt{29} Vectơ $\mathbf v$ trong $V_2$ có điểm đầu là gốc tọa độ và điểm cuối thuộc góc phần tư II. Nếu $\mathbf v$ tạo với nửa trục $x$ dương một góc $5\pi/6$ và $|\mathbf v|=4$, hãy tìm $\mathbf v$ dưới dạng thành phần.
+\bt{30} Một em bé kéo xe trượt tuyết trên đường nằm ngang bằng lực 50 N tạo góc $38^\circ$ phía trên phương ngang. Tìm các thành phần ngang và đứng của lực.
+\bt{31} Một cầu thủ ném bóng bầu dục với góc nâng $40^\circ$ và tốc độ 60 ft/s. Tìm các thành phần ngang và đứng của vectơ vận tốc.
+\group{32–33. Tìm độ lớn của hợp lực và góc mà nó tạo với chiều dương của trục $x$.}
+\bt{32} Các lực như hình.
+\fig[.31]{ex32}{Hình dùng trong Bài tập 32.}
+\bt{33} Các lực như hình.
+\fig[.31]{ex33}{Hình dùng trong Bài tập 33.}
+\bt{34} Một cần cẩu treo nằm ngang một dầm thép nặng 500 lb bằng hai dây cáp (có trọng lượng không đáng kể) nối từ móc cẩu đến hai đầu dầm. Mỗi dây cáp tạo với dầm một góc $60^\circ$. Tìm vectơ lực căng trong mỗi dây và độ lớn của mỗi lực căng.
+\fig[.28]{ex34}{Hình dùng trong Bài tập 34.}
+\bt{35} Một bộ tời ròng rọc được treo trong nhà kho bằng hai dây dài 2 m và 3 m. Bộ tời có trọng lượng 350 N. Hai dây được buộc ở các độ cao khác nhau, tạo với phương ngang các góc $50^\circ$ và $38^\circ$. Tìm lực căng trong mỗi dây và độ lớn của mỗi lực căng.
+\fig[.35]{ex35}{Hình dùng trong Bài tập 35.}
+\bt{36} Vectơ lực căng tại mỗi đầu một sợi xích có độ lớn 25 N (xem hình). Trọng lượng sợi xích bằng bao nhiêu?
+\fig[.65]{ex36}{Hình dùng trong Bài tập 36.}
+\bt{37} Ba lực tác dụng lên một vật. Hai lực tạo với nhau một góc $100^\circ$ và có độ lớn 25 N, 12 N. Lực thứ ba vuông góc với mặt phẳng chứa hai lực đó và có độ lớn 4 N. Tính độ lớn của lực cân bằng chính xác cả ba lực.
+\bt{38} Một người muốn chèo thuyền kayak qua một luồng nước rộng 1400 ft và đến điểm ở phía thượng lưu, cách vị trí xuất phát 800 ft theo chiều dòng sông. Người đó có thể chèo với tốc độ 7 ft/s trong nước yên lặng; dòng chảy có tốc độ 3 ft/s.
+
+(a) Phải hướng thuyền theo hướng nào?
+
+(b) Chuyến đi mất bao lâu?
+\bt{39} Một phi công lái máy bay theo hướng N $45^\circ$ W với tốc độ đối với không khí (tốc độ trong không khí yên lặng) 180 mi/h. Gió thổi theo hướng S $30^\circ$ E với tốc độ 35 mi/h. Tìm hướng đường bay thực tế và tốc độ đối với mặt đất.
+\bt{40} Một con tàu đi về phía tây với tốc độ 32 km/h, còn một con chó chạy thẳng về phía bắc trên boong tàu với tốc độ 4 km/h. Tìm tốc độ và hướng của con chó đối với mặt nước.
+\bt{41} Tìm các vectơ đơn vị song song với tiếp tuyến của parabol $y=x^2$ tại điểm $(2,4)$.
+\bt{42} (a) Tìm các vectơ đơn vị song song với tiếp tuyến của đường cong $y=2\sin x$ tại điểm $(\pi/6,1)$.
+
+(b) Tìm các vectơ đơn vị vuông góc với tiếp tuyến đó.
+
+(c) Phác họa đường cong $y=2\sin x$ và các vectơ ở (a), (b), tất cả xuất phát từ $(\pi/6,1)$.
+\bt{43} Nếu $A$, $B$, $C$ là các đỉnh của một tam giác, hãy tìm
+\[\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA}.\]
+\bt{44} Gọi $C$ là điểm trên đoạn $AB$ có khoảng cách đến $B$ gấp đôi khoảng cách đến $A$. Nếu $\mathbf a=\overrightarrow{OA}$, $\mathbf b=\overrightarrow{OB}$, $\mathbf c=\overrightarrow{OC}$, hãy chứng minh $\mathbf c=\frac23\mathbf a+\frac13\mathbf b$.
+\bt{45} (a) Vẽ các vectơ $\mathbf a=\langle3,2\rangle$, $\mathbf b=\langle2,-1\rangle$, $\mathbf c=\langle7,1\rangle$.
+
+(b) Dùng hình phác họa để chỉ ra rằng có các vô hướng $s,t$ sao cho $\mathbf c=s\mathbf a+t\mathbf b$.
+
+(c) Dùng hình để ước lượng $s,t$.
+
+(d) Tìm các giá trị chính xác của $s,t$.
+\bt{46} Giả sử $\mathbf a$, $\mathbf b$ là hai vectơ khác không, không song song, và $\mathbf c$ là một vectơ bất kỳ trong mặt phẳng do $\mathbf a$, $\mathbf b$ xác định. Đưa ra lập luận hình học để chứng minh $\mathbf c$ có thể viết dưới dạng $\mathbf c=s\mathbf a+t\mathbf b$ với các vô hướng $s,t$ thích hợp. Sau đó đưa ra lập luận dùng các thành phần.
+\bt{47} Nếu $\mathbf r=\langle x,y,z\rangle$ và $\mathbf r_0=\langle x_0,y_0,z_0\rangle$, hãy mô tả tập tất cả các điểm $(x,y,z)$ sao cho $|\mathbf r-\mathbf r_0|=1$.
+\bt{48} Nếu $\mathbf r=\langle x,y\rangle$, $\mathbf r_1=\langle x_1,y_1\rangle$, $\mathbf r_2=\langle x_2,y_2\rangle$, hãy mô tả tập tất cả các điểm $(x,y)$ sao cho $|\mathbf r-\mathbf r_1|+|\mathbf r-\mathbf r_2|=k$, trong đó $k>|\mathbf r_1-\mathbf r_2|$.
+
+\end{document}

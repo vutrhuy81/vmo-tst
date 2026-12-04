@@ -1,0 +1,51 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; §12.2}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small §12.2}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §12.2 — Vectơ\\Phần bổ sung}\end{center}
+\section*{Bài tập tiếp theo}
+\bt{49} Hình 16 minh họa bằng hình học Tính chất 2 của vectơ. Dùng các thành phần để chứng minh bằng đại số tính chất này trong trường hợp $n=2$.
+\bt{50} Chứng minh bằng đại số Tính chất 5 của vectơ trong trường hợp $n=3$. Sau đó dùng các tam giác đồng dạng để đưa ra chứng minh hình học.
+\bt{51} Dùng vectơ để chứng minh đoạn thẳng nối trung điểm hai cạnh của một tam giác song song với cạnh thứ ba và có độ dài bằng một nửa cạnh đó.
+\bt{52} \textbf{Gương phản xạ góc.} Giả sử ba mặt phẳng tọa độ đều được tráng gương, tạo thành một bộ gương phản xạ góc; một tia sáng được cho bởi vectơ $\mathbf a=\langle a_1,a_2,a_3\rangle$ trước hết chiếu vào mặt phẳng $xz$, như hình. Dùng tính chất góc tới bằng góc phản xạ để chứng minh hướng của tia phản xạ được cho bởi $\mathbf b=\langle a_1,-a_2,a_3\rangle$. Suy ra rằng sau khi phản xạ trên cả ba gương đôi một vuông góc, tia cuối cùng song song với tia ban đầu. (Các nhà khoa học đã dùng nguyên lý này cùng các chùm laser và một hệ gương phản xạ góc trên Mặt Trăng để tính rất chính xác khoảng cách từ Trái Đất đến Mặt Trăng.)
+\fig[.47]{ex52}{Hình dùng trong Bài tập 52.}
+\section*{Dự án khám phá — Hình dạng của dây xích treo}
+Trong §3.11, ta đã nêu rằng một dây xích hoặc dây cáp nặng, mềm, treo giữa hai điểm cùng độ cao có hình dạng của đường cong gọi là \textbf{đường dây xích} (thuật ngữ được cho là do Thomas Jefferson đặt ra), với phương trình $y=a\cosh(x/a)$. Ở đây, ta dùng cách hiểu đạo hàm là hệ số góc tiếp tuyến để suy ra phương trình này.
+
+Giả sử dây xích (hoặc dây cáp) có mật độ khối lượng dài không đổi $\rho$, được treo giữa hai điểm như hình. Đặt gốc tọa độ tại đỉnh của đường dây xích; gọi $(x,y)$ là điểm bất kỳ trên đường cong, $x>0$. (Do tính đối xứng, trường hợp $x<0$ cho kết quả tương tự.)
+\fig[.86]{chain}{Dây xích treo và các lực tác dụng lên đoạn từ gốc tọa độ đến $(x,y)$.}
+Xét đoạn dây xích từ gốc tọa độ đến $(x,y)$. Các lực tác dụng lên đoạn này là trọng lực $\mathbf w$ hướng xuống và các lực căng $\mathbf T_0$, $\mathbf T$ tại hai đầu; mỗi lực căng tiếp xúc với đường cong. Vì đoạn dây cân bằng, ta biết rằng
+\[\mathbf T_0+\mathbf T+\mathbf w=\mathbf0.\]
+\prj{1} Gọi $y=f(x)$ là phương trình đường cong, $s(x)$ là hàm độ dài cung (phương trình 8.1.5) từ gốc tọa độ đến $(x,y)$. Chứng minh $\mathbf T=\langle|\mathbf T_0|,g\rho s(x)\rangle$, trong đó $g$ là gia tốc trọng trường.
+\prj{2} Hiểu $dy/dx$ là hệ số góc của tiếp tuyến tại $(x,y)$, hãy chứng minh
+\[\frac{dy}{dx}=\frac{s(x)}a,\]
+trong đó $a=|\mathbf T_0|/(g\rho)$ là hằng số.
+\prj{3} Lấy đạo hàm hai vế của phương trình vi phân ở Câu 2 và dùng phương trình 8.1.6 để thu được phương trình vi phân cấp hai
+\[\frac{d^2y}{dx^2}=\frac1a\sqrt{1+\left(\frac{dy}{dx}\right)^2},\]
+với các điều kiện ban đầu $y(0)=0$ (đường cong đi qua gốc tọa độ), $y'(0)=0$ (tiếp tuyến tại gốc nằm ngang). Giải phương trình bằng cách đặt $z=dy/dx$, rồi giải phương trình vi phân cấp một thu được. Kết luận rằng phương trình đường cong là
+\[y=a\cosh\frac xa-a.\]
+\prj{4} Vẽ đồ thị $y=a\cosh(x/a)-a$ với $a=\frac12$, $a=1$, $a=3$. Giá trị của $a$ ảnh hưởng như thế nào đến hình dạng đường cong? (Dùng công cụ vẽ đồ thị.)
+
+\end{document}

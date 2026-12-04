@@ -1,0 +1,356 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Xác định mỗi mệnh đề đúng hay sai trong <span class=\"math inline\">\\(\\mathbb R^3\\)</span>.</p>\n<p>(a) Hai đường thẳng cùng song song với đường thẳng thứ ba thì song song.</p>\n<p>(b) Hai đường thẳng cùng vuông góc với đường thẳng thứ ba thì song song.</p>\n<p>(c) Hai mặt phẳng cùng song song với mặt phẳng thứ ba thì song song.</p>\n<p>(d) Hai mặt phẳng cùng vuông góc với mặt phẳng thứ ba thì song song.</p>\n<p>(e) Hai đường thẳng cùng song song với một mặt phẳng thì song song.</p>\n<p>(f) Hai đường thẳng cùng vuông góc với một mặt phẳng thì song song.</p>\n<p>(g) Hai mặt phẳng cùng song song với một đường thẳng thì song song.</p>\n<p>(h) Hai mặt phẳng cùng vuông góc với một đường thẳng thì song song.</p>\n<p>(i) Hai mặt phẳng hoặc cắt nhau hoặc song song.</p>\n<p>(j) Hai đường thẳng hoặc cắt nhau hoặc song song.</p>\n<p>(k) Một mặt phẳng và một đường thẳng hoặc cắt nhau hoặc song song.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (2–5):</em> Tìm phương trình vectơ và phương trình tham số của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((4,2,-3)\\)</span> và song song với <span class=\"math inline\">\\(2\\mathbf i-\\mathbf j+6\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (2–5):</em> Tìm phương trình vectơ và phương trình tham số của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((-1,8,7)\\)</span> và song song với <span class=\"math inline\">\\(\\langle\\frac12,\\frac13,\\frac14\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (2–5):</em> Tìm phương trình vectơ và phương trình tham số của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((6,0,-2)\\)</span> và song song với đường thẳng <span class=\"math inline\">\\(x=4-3t\\)</span>, <span class=\"math inline\">\\(y=-1+4t\\)</span>, <span class=\"math inline\">\\(z=6+5t\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (2–5):</em> Tìm phương trình vectơ và phương trình tham số của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((5,7,1)\\)</span> và vuông góc với mặt phẳng <span class=\"math inline\">\\(3x-2y+2z=8\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (6–12):</em> Tìm phương trình tham số và phương trình chính tắc của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((-5,2,5)\\)</span> và <span class=\"math inline\">\\((1,6,-2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (6–12):</em> Tìm phương trình tham số và phương trình chính tắc của đường thẳng.</p>\n<p>Qua gốc tọa độ và <span class=\"math inline\">\\((8,-1,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (6–12):</em> Tìm phương trình tham số và phương trình chính tắc của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((0.4,-0.2,1.1)\\)</span> và <span class=\"math inline\">\\((1.3,0.8,-2.3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (6–12):</em> Tìm phương trình tham số và phương trình chính tắc của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((12,9,-13)\\)</span> và <span class=\"math inline\">\\((-7,9,11)\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (6–12):</em> Tìm phương trình tham số và phương trình chính tắc của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((2,1,0)\\)</span> và vuông góc với cả <span class=\"math inline\">\\(\\mathbf i+\\mathbf j\\)</span>, <span class=\"math inline\">\\(\\mathbf j+\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (6–12):</em> Tìm phương trình tham số và phương trình chính tắc của đường thẳng.</p>\n<p>Qua <span class=\"math inline\">\\((-6,2,3)\\)</span> và song song với đường thẳng <span class=\"math inline\">\\(\\frac12x=\\frac13y=z+1\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (6–12):</em> Tìm phương trình tham số và phương trình chính tắc của đường thẳng.</p>\n<p>Là giao tuyến của <span class=\"math inline\">\\(x+2y+3z=1\\)</span> và <span class=\"math inline\">\\(x-y+z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>Đường thẳng qua <span class=\"math inline\">\\((-4,-6,1)\\)</span>, <span class=\"math inline\">\\((-2,0,-3)\\)</span> có song song với đường thẳng qua <span class=\"math inline\">\\((10,18,4)\\)</span>, <span class=\"math inline\">\\((5,3,14)\\)</span> không?</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p>Đường thẳng qua <span class=\"math inline\">\\((-2,4,0)\\)</span>, <span class=\"math inline\">\\((1,1,1)\\)</span> có vuông góc với đường thẳng qua <span class=\"math inline\">\\((2,3,4)\\)</span>, <span class=\"math inline\">\\((3,-1,-8)\\)</span> không?</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p>(a) Tìm phương trình chính tắc của đường thẳng qua <span class=\"math inline\">\\((1,-5,6)\\)</span> và song song với <span class=\"math inline\">\\(\\langle-1,2,-3\\rangle\\)</span>.</p>\n<p>(b) Tìm các giao điểm của đường thẳng ở (a) với các mặt phẳng tọa độ.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p>(a) Tìm phương trình tham số của đường thẳng qua <span class=\"math inline\">\\((2,4,6)\\)</span> vuông góc với mặt phẳng <span class=\"math inline\">\\(x-y+3z=7\\)</span>.</p>\n<p>(b) Đường thẳng cắt các mặt phẳng tọa độ tại những điểm nào?</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p>Tìm phương trình vectơ của đoạn thẳng từ <span class=\"math inline\">\\((6,-1,9)\\)</span> đến <span class=\"math inline\">\\((7,6,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p>Tìm phương trình tham số của đoạn thẳng từ <span class=\"math inline\">\\((-2,18,31)\\)</span> đến <span class=\"math inline\">\\((11,-4,48)\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (19–22):</em> Xác định <span class=\"math inline\">\\(L_1\\)</span>, <span class=\"math inline\">\\(L_2\\)</span> song song, chéo nhau hay cắt nhau. Nếu cắt nhau, tìm giao điểm.</p>\n<p><span class=\"math inline\">\\(L_1:\\ x=3+2t,\\ y=4-t,\\ z=1+3t\\)</span>;</p>\n<p><span class=\"math inline\">\\(L_2:\\ x=1+4s,\\ y=3-2s,\\ z=4+5s\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (19–22):</em> Xác định <span class=\"math inline\">\\(L_1\\)</span>, <span class=\"math inline\">\\(L_2\\)</span> song song, chéo nhau hay cắt nhau. Nếu cắt nhau, tìm giao điểm.</p>\n<p><span class=\"math inline\">\\(L_1:\\ x=5-12t,\\ y=3+9t,\\ z=1-3t\\)</span>;</p>\n<p><span class=\"math inline\">\\(L_2:\\ x=3+8s,\\ y=-6s,\\ z=7+2s\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (19–22):</em> Xác định <span class=\"math inline\">\\(L_1\\)</span>, <span class=\"math inline\">\\(L_2\\)</span> song song, chéo nhau hay cắt nhau. Nếu cắt nhau, tìm giao điểm.</p>\n<p><span class=\"math inline\">\\(L_1:\\ \\dfrac{x-2}1=\\dfrac{y-3}{-2}=\\dfrac{z-1}{-3}\\)</span>;</p>\n<p><span class=\"math inline\">\\(L_2:\\ \\dfrac{x-3}1=\\dfrac{y+4}3=\\dfrac{z-2}{-7}\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (19–22):</em> Xác định <span class=\"math inline\">\\(L_1\\)</span>, <span class=\"math inline\">\\(L_2\\)</span> song song, chéo nhau hay cắt nhau. Nếu cắt nhau, tìm giao điểm.</p>\n<p><span class=\"math inline\">\\(L_1:\\ \\dfrac x1=\\dfrac{y-1}{-1}=\\dfrac{z-2}3\\)</span>;</p>\n<p><span class=\"math inline\">\\(L_2:\\ \\dfrac{x-2}2=\\dfrac{y-3}{-2}=\\dfrac z7\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((3,2,1)\\)</span> với vectơ pháp tuyến <span class=\"math inline\">\\(5\\mathbf i+4\\mathbf j+6\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((-3,4,2)\\)</span> với vectơ pháp tuyến <span class=\"math inline\">\\(\\langle6,1,-1\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((5,-2,4)\\)</span> và vuông góc với vectơ <span class=\"math inline\">\\(-\\mathbf i+2\\mathbf j+3\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua gốc tọa độ và vuông góc với đường thẳng <span class=\"math inline\">\\(x=1-8t\\)</span>, <span class=\"math inline\">\\(y=-1-7t\\)</span>, <span class=\"math inline\">\\(z=4+2t\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((1,3,-1)\\)</span> và vuông góc với đường thẳng <span class=\"math inline\">\\(\\dfrac{x+3}4=y=\\dfrac{z-1}5\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((9,-4,-5)\\)</span> và song song với mặt phẳng <span class=\"math inline\">\\(z=2x-3y\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((2.1,1.7,-0.9)\\)</span> và song song với mặt phẳng <span class=\"math inline\">\\(2x-y+3z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Chứa đường thẳng <span class=\"math inline\">\\(x=1+t\\)</span>, <span class=\"math inline\">\\(y=2-t\\)</span>, <span class=\"math inline\">\\(z=4-3t\\)</span> và song song với mặt phẳng <span class=\"math inline\">\\(5x+2y+z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((0,1,1)\\)</span>, <span class=\"math inline\">\\((1,0,1)\\)</span>, <span class=\"math inline\">\\((1,1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua gốc tọa độ và các điểm <span class=\"math inline\">\\((3,-2,1)\\)</span>, <span class=\"math inline\">\\((1,1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((2,1,2)\\)</span>, <span class=\"math inline\">\\((3,-8,6)\\)</span>, <span class=\"math inline\">\\((-2,-3,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((3,0,-1)\\)</span>, <span class=\"math inline\">\\((-2,-2,3)\\)</span>, <span class=\"math inline\">\\((7,1,-4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((3,5,-1)\\)</span> và chứa đường thẳng <span class=\"math inline\">\\(x=4-t\\)</span>, <span class=\"math inline\">\\(y=2t-1\\)</span>, <span class=\"math inline\">\\(z=-3t\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((6,-1,3)\\)</span> và chứa đường thẳng có phương trình chính tắc <span class=\"math inline\">\\(x/3=y+4=z/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((3,1,4)\\)</span> và chứa giao tuyến của <span class=\"math inline\">\\(x+2y+3z=1\\)</span>, <span class=\"math inline\">\\(2x-y+z=-3\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((0,-2,5)\\)</span>, <span class=\"math inline\">\\((-1,3,1)\\)</span> và vuông góc với mặt phẳng <span class=\"math inline\">\\(2z=5x+4y\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua <span class=\"math inline\">\\((1,5,1)\\)</span> và vuông góc với các mặt phẳng <span class=\"math inline\">\\(2x+y-2z=2\\)</span>, <span class=\"math inline\">\\(x+3z=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (23–40):</em> Tìm phương trình mặt phẳng.</p>\n<p>Qua giao tuyến của <span class=\"math inline\">\\(x-z=1\\)</span>, <span class=\"math inline\">\\(y+2z=3\\)</span> và vuông góc với mặt phẳng <span class=\"math inline\">\\(x+y-2z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng các đoạn chắn trên các trục để phác họa mặt phẳng.</p>\n<p><span class=\"math inline\">\\(2x+5y+z=10\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng các đoạn chắn trên các trục để phác họa mặt phẳng.</p>\n<p><span class=\"math inline\">\\(3x+y+2z=6\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng các đoạn chắn trên các trục để phác họa mặt phẳng.</p>\n<p><span class=\"math inline\">\\(6x-3y+4z=6\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng các đoạn chắn trên các trục để phác họa mặt phẳng.</p>\n<p><span class=\"math inline\">\\(6x+5y-3z=15\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (45–47):</em> Tìm giao điểm của đường thẳng và mặt phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(x=2-2t\\)</span>, <span class=\"math inline\">\\(y=3t\\)</span>, <span class=\"math inline\">\\(z=1+t\\)</span>; <span class=\"math inline\">\\(x+2y-z=7\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (45–47):</em> Tìm giao điểm của đường thẳng và mặt phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(x=t-1\\)</span>, <span class=\"math inline\">\\(y=1+2t\\)</span>, <span class=\"math inline\">\\(z=3-t\\)</span>; <span class=\"math inline\">\\(3x-y+2z=5\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (45–47):</em> Tìm giao điểm của đường thẳng và mặt phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(5x=y/2=z+2\\)</span>; <span class=\"math inline\">\\(10x-7y+3z+24=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Đường thẳng qua <span class=\"math inline\">\\((-3,1,0)\\)</span>, <span class=\"math inline\">\\((-1,5,6)\\)</span> cắt mặt phẳng <span class=\"math inline\">\\(2x+y-z=-2\\)</span> tại đâu?</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Tìm các số chỉ phương của giao tuyến hai mặt phẳng <span class=\"math inline\">\\(x+y+z=1\\)</span>, <span class=\"math inline\">\\(x+z=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Tìm cosin góc giữa các mặt phẳng <span class=\"math inline\">\\(x+y+z=0\\)</span>, <span class=\"math inline\">\\(x+2y+3z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (51–56):</em> Xác định hai mặt phẳng song song, vuông góc hay không thuộc cả hai trường hợp. Nếu không thuộc cả hai, tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(x+4y-3z=1\\)</span>, <span class=\"math inline\">\\(-3x+6y+7z=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (51–56):</em> Xác định hai mặt phẳng song song, vuông góc hay không thuộc cả hai trường hợp. Nếu không thuộc cả hai, tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(9x-3y+6z=2\\)</span>, <span class=\"math inline\">\\(2y=6x+4z\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (51–56):</em> Xác định hai mặt phẳng song song, vuông góc hay không thuộc cả hai trường hợp. Nếu không thuộc cả hai, tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(x+2y-z=2\\)</span>, <span class=\"math inline\">\\(2x-y+z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (51–56):</em> Xác định hai mặt phẳng song song, vuông góc hay không thuộc cả hai trường hợp. Nếu không thuộc cả hai, tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(x-y+3z=1\\)</span>, <span class=\"math inline\">\\(3x+y-z=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p><em>Yêu cầu chung (51–56):</em> Xác định hai mặt phẳng song song, vuông góc hay không thuộc cả hai trường hợp. Nếu không thuộc cả hai, tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(2x-3y=z\\)</span>, <span class=\"math inline\">\\(4x=3+6y+2z\\)</span>.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p><em>Yêu cầu chung (51–56):</em> Xác định hai mặt phẳng song song, vuông góc hay không thuộc cả hai trường hợp. Nếu không thuộc cả hai, tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(5x+2y+3z=2\\)</span>, <span class=\"math inline\">\\(y=4x-6z\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p><em>Yêu cầu chung (57–58):</em> (a) Tìm phương trình tham số của giao tuyến hai mặt phẳng. (b) Tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(x+y+z=1\\)</span>, <span class=\"math inline\">\\(x+2y+2z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p><em>Yêu cầu chung (57–58):</em> (a) Tìm phương trình tham số của giao tuyến hai mặt phẳng. (b) Tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(3x-2y+z=1\\)</span>, <span class=\"math inline\">\\(2x+y-3z=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p><em>Yêu cầu chung (59–60):</em> Tìm phương trình chính tắc của giao tuyến hai mặt phẳng.</p>\n<p><span class=\"math inline\">\\(5x-2y-2z=1\\)</span>, <span class=\"math inline\">\\(4x+y+z=6\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p><em>Yêu cầu chung (59–60):</em> Tìm phương trình chính tắc của giao tuyến hai mặt phẳng.</p>\n<p><span class=\"math inline\">\\(z=2x-y-5\\)</span>, <span class=\"math inline\">\\(z=4x+3y-5\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p>Tìm phương trình mặt phẳng gồm mọi điểm cách đều <span class=\"math inline\">\\((1,0,-2)\\)</span> và <span class=\"math inline\">\\((3,4,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p>Tìm phương trình mặt phẳng gồm mọi điểm cách đều <span class=\"math inline\">\\((2,5,5)\\)</span> và <span class=\"math inline\">\\((-6,3,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p>Tìm phương trình mặt phẳng có các đoạn chắn trên trục <span class=\"math inline\">\\(x,y,z\\)</span> lần lượt là <span class=\"math inline\">\\(a,b,c\\)</span>.</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p>(a) Tìm giao điểm của các đường thẳng <span class=\"math display\">\\[\\mathbf r=\\langle1,1,0\\rangle+t\\langle1,-1,2\\rangle,\\]</span> <span class=\"math display\">\\[\\mathbf r=\\langle2,0,2\\rangle+s\\langle-1,1,0\\rangle.\\]</span> (b) Tìm phương trình mặt phẳng chứa hai đường thẳng.</p>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p>Tìm phương trình tham số của đường thẳng qua <span class=\"math inline\">\\((0,1,2)\\)</span> song song với mặt phẳng <span class=\"math inline\">\\(x+y+z=2\\)</span> và vuông góc với đường thẳng <span class=\"math inline\">\\(x=1+t\\)</span>, <span class=\"math inline\">\\(y=1-t\\)</span>, <span class=\"math inline\">\\(z=2t\\)</span>.</p>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p>Tìm phương trình tham số của đường thẳng qua <span class=\"math inline\">\\((0,1,2)\\)</span>, vuông góc với đường thẳng <span class=\"math inline\">\\(x=1+t\\)</span>, <span class=\"math inline\">\\(y=1-t\\)</span>, <span class=\"math inline\">\\(z=2t\\)</span> và cắt đường thẳng này.</p>\n"
+    },
+    {
+      "number": 67,
+      "content": "<p><strong>67.</strong></p>\n<p>Trong bốn mặt phẳng sau, những mặt phẳng nào song song? Có mặt phẳng nào trùng nhau không? <span class=\"math display\">\\[P_1:\\ 3x+6y-3z=6,\\qquad P_2:\\ 4x-12y+8z=5,\\]</span> <span class=\"math display\">\\[P_3:\\ 9y=1+3x+6z,\\qquad P_4:\\ z=x+2y-2.\\]</span></p>\n"
+    },
+    {
+      "number": 68,
+      "content": "<p><strong>68.</strong></p>\n<p>Trong bốn đường thẳng sau, những đường nào song song? Có đường nào trùng nhau không? <span class=\"math display\">\\[L_1:\\ x=1+6t,\\quad y=1-3t,\\quad z=12t+5,\\]</span> <span class=\"math display\">\\[L_2:\\ x=1+2t,\\quad y=t,\\quad z=1+4t,\\]</span> <span class=\"math display\">\\[L_3:\\ 2x-2=4-4y=z+1,\\]</span> <span class=\"math display\">\\[L_4:\\ \\mathbf r=\\langle3,1,5\\rangle+t\\langle4,2,8\\rangle.\\]</span></p>\n"
+    },
+    {
+      "number": 69,
+      "content": "<p><strong>69.</strong></p>\n<p><em>Yêu cầu chung (69–70):</em> Dùng công thức ở Bài tập 12.4.45 để tìm khoảng cách từ điểm đến đường thẳng.</p>\n<p><span class=\"math inline\">\\((4,1,-2)\\)</span>; <span class=\"math inline\">\\(x=1+t\\)</span>, <span class=\"math inline\">\\(y=3-2t\\)</span>, <span class=\"math inline\">\\(z=4-3t\\)</span>.</p>\n<p><em>Công thức Bài 12.4.45:</em> <span class=\"math inline\">\\(d=|\\overrightarrow{QP}\\times\\overrightarrow{QR}|/|\\overrightarrow{QR}|\\)</span>, với <span class=\"math inline\">\\(Q,R\\)</span> trên đường thẳng và <span class=\"math inline\">\\(P\\)</span> là điểm cần tính khoảng cách.</p>\n"
+    },
+    {
+      "number": 70,
+      "content": "<p><strong>70.</strong></p>\n<p><em>Yêu cầu chung (69–70):</em> Dùng công thức ở Bài tập 12.4.45 để tìm khoảng cách từ điểm đến đường thẳng.</p>\n<p><span class=\"math inline\">\\((0,1,3)\\)</span>; <span class=\"math inline\">\\(x=2t\\)</span>, <span class=\"math inline\">\\(y=6-2t\\)</span>, <span class=\"math inline\">\\(z=3+t\\)</span>.</p>\n<p><em>Công thức Bài 12.4.45:</em> <span class=\"math inline\">\\(d=|\\overrightarrow{QP}\\times\\overrightarrow{QR}|/|\\overrightarrow{QR}|\\)</span>, với <span class=\"math inline\">\\(Q,R\\)</span> trên đường thẳng và <span class=\"math inline\">\\(P\\)</span> là điểm cần tính khoảng cách.</p>\n"
+    },
+    {
+      "number": 71,
+      "content": "<p><strong>71.</strong></p>\n<p><em>Yêu cầu chung (71–72):</em> Tìm khoảng cách từ điểm đến mặt phẳng.</p>\n<p><span class=\"math inline\">\\((1,-2,4)\\)</span>; <span class=\"math inline\">\\(3x+2y+6z=5\\)</span>.</p>\n"
+    },
+    {
+      "number": 72,
+      "content": "<p><strong>72.</strong></p>\n<p><em>Yêu cầu chung (71–72):</em> Tìm khoảng cách từ điểm đến mặt phẳng.</p>\n<p><span class=\"math inline\">\\((-6,3,5)\\)</span>; <span class=\"math inline\">\\(x-2y-4z=8\\)</span>.</p>\n"
+    },
+    {
+      "number": 73,
+      "content": "<p><strong>73.</strong></p>\n<p><em>Yêu cầu chung (73–74):</em> Tìm khoảng cách giữa hai mặt phẳng song song.</p>\n<p><span class=\"math inline\">\\(2x-3y+z=4\\)</span>, <span class=\"math inline\">\\(4x-6y+2z=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 74,
+      "content": "<p><strong>74.</strong></p>\n<p><em>Yêu cầu chung (73–74):</em> Tìm khoảng cách giữa hai mặt phẳng song song.</p>\n<p><span class=\"math inline\">\\(6z=4y-2x\\)</span>, <span class=\"math inline\">\\(9z=1-3x+6y\\)</span>.</p>\n"
+    },
+    {
+      "number": 75,
+      "content": "<p><strong>75.</strong></p>\n<p><strong>Khoảng cách giữa hai mặt phẳng song song.</strong> Chứng minh khoảng cách giữa <span class=\"math inline\">\\(ax+by+cz+d_1=0\\)</span> và <span class=\"math inline\">\\(ax+by+cz+d_2=0\\)</span> là <span class=\"math display\">\\[D=\\frac{|d_1-d_2|}{\\sqrt{a^2+b^2+c^2}}.\\]</span></p>\n"
+    },
+    {
+      "number": 76,
+      "content": "<p><strong>76.</strong></p>\n<p>Tìm phương trình các mặt phẳng song song với <span class=\"math inline\">\\(x+2y-2z=1\\)</span> và cách mặt phẳng đó hai đơn vị.</p>\n"
+    },
+    {
+      "number": 77,
+      "content": "<p><strong>77.</strong></p>\n<p>Chứng minh các đường thẳng có phương trình chính tắc <span class=\"math inline\">\\(x=y=z\\)</span> và <span class=\"math inline\">\\(x+1=y/2=z/3\\)</span> chéo nhau, rồi tìm khoảng cách giữa chúng.</p>\n"
+    },
+    {
+      "number": 78,
+      "content": "<p><strong>78.</strong></p>\n<p>Tìm khoảng cách giữa hai đường thẳng chéo nhau <span class=\"math inline\">\\(x=1+t\\)</span>, <span class=\"math inline\">\\(y=1+6t\\)</span>, <span class=\"math inline\">\\(z=2t\\)</span>, và <span class=\"math inline\">\\(x=1+2s\\)</span>, <span class=\"math inline\">\\(y=5+15s\\)</span>, <span class=\"math inline\">\\(z=-2+6s\\)</span>.</p>\n"
+    },
+    {
+      "number": 79,
+      "content": "<p><strong>79.</strong></p>\n<p>Gọi <span class=\"math inline\">\\(L_1\\)</span> là đường thẳng qua gốc tọa độ và <span class=\"math inline\">\\((2,0,-1)\\)</span>, <span class=\"math inline\">\\(L_2\\)</span> là đường thẳng qua <span class=\"math inline\">\\((1,-1,1)\\)</span> và <span class=\"math inline\">\\((4,1,3)\\)</span>. Tìm khoảng cách giữa <span class=\"math inline\">\\(L_1\\)</span>, <span class=\"math inline\">\\(L_2\\)</span>.</p>\n"
+    },
+    {
+      "number": 80,
+      "content": "<p><strong>80.</strong></p>\n<p>Gọi <span class=\"math inline\">\\(L_1\\)</span> là đường thẳng qua <span class=\"math inline\">\\((1,2,6)\\)</span>, <span class=\"math inline\">\\((2,4,8)\\)</span>. Gọi <span class=\"math inline\">\\(L_2\\)</span> là giao tuyến của các mặt phẳng <span class=\"math inline\">\\(P_1\\)</span>, <span class=\"math inline\">\\(P_2\\)</span>, trong đó <span class=\"math inline\">\\(P_1\\)</span> có phương trình <span class=\"math inline\">\\(x-y+2z+1=0\\)</span>, còn <span class=\"math inline\">\\(P_2\\)</span> qua <span class=\"math inline\">\\((3,2,-1)\\)</span>, <span class=\"math inline\">\\((0,0,1)\\)</span>, <span class=\"math inline\">\\((1,2,1)\\)</span>. Tính khoảng cách giữa <span class=\"math inline\">\\(L_1\\)</span>, <span class=\"math inline\">\\(L_2\\)</span>.</p>\n"
+    },
+    {
+      "number": 81,
+      "content": "<p><strong>81.</strong></p>\n<p>Hai xe tăng tham gia mô phỏng chiến đấu. Xe tăng A ở <span class=\"math inline\">\\((325,810,561)\\)</span>, xe tăng B ở <span class=\"math inline\">\\((765,675,599)\\)</span>.</p>\n<p>(a) Tìm phương trình tham số của đường ngắm giữa hai xe.</p>\n<p>(b) Nếu chia đường ngắm thành 5 đoạn bằng nhau, độ cao địa hình tại bốn điểm trung gian từ A đến B lần lượt là 549, 566, 586, 589. Hai xe có nhìn thấy nhau không?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-12-5-0624d994/ex81.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 81.</p>\n</div>\n"
+    },
+    {
+      "number": 82,
+      "content": "<p><strong>82.</strong></p>\n<p>Mô tả hình học của mỗi họ mặt phẳng.</p>\n<p>(a) <span class=\"math inline\">\\(x+y+z=c\\)</span>.(b) <span class=\"math inline\">\\(x+y+cz=1\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(y\\cos\\theta+z\\sin\\theta=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 83,
+      "content": "<p><strong>83.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(a,b,c\\)</span> không đồng thời bằng 0, chứng minh <span class=\"math inline\">\\(ax+by+cz+d=0\\)</span> biểu diễn một mặt phẳng và <span class=\"math inline\">\\(\\langle a,b,c\\rangle\\)</span> là vectơ pháp tuyến. <em>Gợi ý:</em> Giả sử <span class=\"math inline\">\\(a\\ne0\\)</span> và viết lại dưới dạng <span class=\"math display\">\\[a\\left(x+\\frac da\\right)+b(y-0)+c(z-0)=0.\\]</span></p>\n"
+    },
+    {
+      "number": 84,
+      "title": "Dự án khám phá — Bài 1",
+      "content": "<p><strong>Dự án khám phá — Biểu diễn phối cảnh 3D — Bài 1</strong></p>\n<p>Các lập trình viên đồ họa máy tính đối mặt với cùng thách thức như các họa sĩ lớn trong quá khứ: biểu diễn một cảnh ba chiều bằng hình ảnh phẳng trên một mặt phẳng hai chiều (màn hình hoặc khung vẽ). Để tạo ảo giác phối cảnh, trong đó vật gần trông lớn hơn vật xa, các đối tượng ba chiều trong bộ nhớ máy tính được chiếu lên một cửa sổ màn hình hình chữ nhật từ điểm nhìn đặt mắt hoặc camera. <strong>Thể tích nhìn thấy</strong> — phần không gian sẽ hiển thị — là miền giới hạn bởi bốn mặt phẳng đi qua điểm nhìn và một cạnh của cửa sổ màn hình. Nếu các đối tượng vươn ra ngoài bốn mặt phẳng này, phải cắt chúng trước khi gửi dữ liệu điểm ảnh lên màn hình. Vì vậy, chúng được gọi là các <strong>mặt phẳng cắt xén</strong>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-12-5-0624d994/perspective.png\" alt=\"image\" /><br />\nPhép chiếu phối cảnh từ camera lên cửa sổ màn hình.</p>\n</div>\n<p>Giả sử màn hình là hình chữ nhật trong mặt phẳng <span class=\"math inline\">\\(yz\\)</span>, có các đỉnh <span class=\"math inline\">\\((0,\\pm400,0)\\)</span> và <span class=\"math inline\">\\((0,\\pm400,600)\\)</span>. Camera đặt tại <span class=\"math inline\">\\((1000,0,0)\\)</span>. Đường thẳng <span class=\"math inline\">\\(L\\)</span> trong cảnh đi qua <span class=\"math inline\">\\((230,-285,102)\\)</span> và <span class=\"math inline\">\\((860,105,264)\\)</span>. Phải cắt xén <span class=\"math inline\">\\(L\\)</span> tại những điểm nào bởi các mặt phẳng cắt xén?</p>\n"
+    },
+    {
+      "number": 85,
+      "title": "Dự án khám phá — Bài 2",
+      "content": "<p><strong>Dự án khám phá — Biểu diễn phối cảnh 3D — Bài 2</strong></p>\n<p>Các lập trình viên đồ họa máy tính đối mặt với cùng thách thức như các họa sĩ lớn trong quá khứ: biểu diễn một cảnh ba chiều bằng hình ảnh phẳng trên một mặt phẳng hai chiều (màn hình hoặc khung vẽ). Để tạo ảo giác phối cảnh, trong đó vật gần trông lớn hơn vật xa, các đối tượng ba chiều trong bộ nhớ máy tính được chiếu lên một cửa sổ màn hình hình chữ nhật từ điểm nhìn đặt mắt hoặc camera. <strong>Thể tích nhìn thấy</strong> — phần không gian sẽ hiển thị — là miền giới hạn bởi bốn mặt phẳng đi qua điểm nhìn và một cạnh của cửa sổ màn hình. Nếu các đối tượng vươn ra ngoài bốn mặt phẳng này, phải cắt chúng trước khi gửi dữ liệu điểm ảnh lên màn hình. Vì vậy, chúng được gọi là các <strong>mặt phẳng cắt xén</strong>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-12-5-0624d994/perspective.png\" alt=\"image\" /><br />\nPhép chiếu phối cảnh từ camera lên cửa sổ màn hình.</p>\n</div>\n<p>Nếu đoạn thẳng đã cắt xén được chiếu lên cửa sổ màn hình, hãy xác định đoạn thẳng thu được.</p>\n<p><em>Dữ kiện Câu 1:</em> Giả sử màn hình là hình chữ nhật trong mặt phẳng <span class=\"math inline\">\\(yz\\)</span>, có các đỉnh <span class=\"math inline\">\\((0,\\pm400,0)\\)</span> và <span class=\"math inline\">\\((0,\\pm400,600)\\)</span>. Camera đặt tại <span class=\"math inline\">\\((1000,0,0)\\)</span>. Đường thẳng <span class=\"math inline\">\\(L\\)</span> trong cảnh đi qua <span class=\"math inline\">\\((230,-285,102)\\)</span> và <span class=\"math inline\">\\((860,105,264)\\)</span>. Phải cắt xén <span class=\"math inline\">\\(L\\)</span> tại những điểm nào bởi các mặt phẳng cắt xén?</p>\n"
+    },
+    {
+      "number": 86,
+      "title": "Dự án khám phá — Bài 3",
+      "content": "<p><strong>Dự án khám phá — Biểu diễn phối cảnh 3D — Bài 3</strong></p>\n<p>Các lập trình viên đồ họa máy tính đối mặt với cùng thách thức như các họa sĩ lớn trong quá khứ: biểu diễn một cảnh ba chiều bằng hình ảnh phẳng trên một mặt phẳng hai chiều (màn hình hoặc khung vẽ). Để tạo ảo giác phối cảnh, trong đó vật gần trông lớn hơn vật xa, các đối tượng ba chiều trong bộ nhớ máy tính được chiếu lên một cửa sổ màn hình hình chữ nhật từ điểm nhìn đặt mắt hoặc camera. <strong>Thể tích nhìn thấy</strong> — phần không gian sẽ hiển thị — là miền giới hạn bởi bốn mặt phẳng đi qua điểm nhìn và một cạnh của cửa sổ màn hình. Nếu các đối tượng vươn ra ngoài bốn mặt phẳng này, phải cắt chúng trước khi gửi dữ liệu điểm ảnh lên màn hình. Vì vậy, chúng được gọi là các <strong>mặt phẳng cắt xén</strong>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-12-5-0624d994/perspective.png\" alt=\"image\" /><br />\nPhép chiếu phối cảnh từ camera lên cửa sổ màn hình.</p>\n</div>\n<p>Dùng phương trình tham số để vẽ các cạnh cửa sổ màn hình, đoạn thẳng đã cắt xén và hình chiếu của nó lên cửa sổ. Sau đó thêm các đường ngắm nối điểm nhìn với mỗi đầu mút của đoạn đã cắt xén để kiểm tra phép chiếu là đúng. (Dùng công cụ vẽ đồ thị.)</p>\n<p><em>Dữ kiện Câu 1:</em> Giả sử màn hình là hình chữ nhật trong mặt phẳng <span class=\"math inline\">\\(yz\\)</span>, có các đỉnh <span class=\"math inline\">\\((0,\\pm400,0)\\)</span> và <span class=\"math inline\">\\((0,\\pm400,600)\\)</span>. Camera đặt tại <span class=\"math inline\">\\((1000,0,0)\\)</span>. Đường thẳng <span class=\"math inline\">\\(L\\)</span> trong cảnh đi qua <span class=\"math inline\">\\((230,-285,102)\\)</span> và <span class=\"math inline\">\\((860,105,264)\\)</span>. Phải cắt xén <span class=\"math inline\">\\(L\\)</span> tại những điểm nào bởi các mặt phẳng cắt xén?</p>\n"
+    },
+    {
+      "number": 87,
+      "title": "Dự án khám phá — Bài 4",
+      "content": "<p><strong>Dự án khám phá — Biểu diễn phối cảnh 3D — Bài 4</strong></p>\n<p>Các lập trình viên đồ họa máy tính đối mặt với cùng thách thức như các họa sĩ lớn trong quá khứ: biểu diễn một cảnh ba chiều bằng hình ảnh phẳng trên một mặt phẳng hai chiều (màn hình hoặc khung vẽ). Để tạo ảo giác phối cảnh, trong đó vật gần trông lớn hơn vật xa, các đối tượng ba chiều trong bộ nhớ máy tính được chiếu lên một cửa sổ màn hình hình chữ nhật từ điểm nhìn đặt mắt hoặc camera. <strong>Thể tích nhìn thấy</strong> — phần không gian sẽ hiển thị — là miền giới hạn bởi bốn mặt phẳng đi qua điểm nhìn và một cạnh của cửa sổ màn hình. Nếu các đối tượng vươn ra ngoài bốn mặt phẳng này, phải cắt chúng trước khi gửi dữ liệu điểm ảnh lên màn hình. Vì vậy, chúng được gọi là các <strong>mặt phẳng cắt xén</strong>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-12-5-0624d994/perspective.png\" alt=\"image\" /><br />\nPhép chiếu phối cảnh từ camera lên cửa sổ màn hình.</p>\n</div>\n<p>Một hình chữ nhật có các đỉnh <span class=\"math inline\">\\((621,-147,206)\\)</span>, <span class=\"math inline\">\\((563,31,242)\\)</span>, <span class=\"math inline\">\\((657,-111,86)\\)</span>, <span class=\"math inline\">\\((599,67,122)\\)</span> được thêm vào cảnh. Đường thẳng <span class=\"math inline\">\\(L\\)</span> cắt hình chữ nhật này. Để hình chữ nhật trông không trong suốt, lập trình viên có thể dùng kỹ thuật loại bỏ đường khuất, loại bỏ các phần của đối tượng ở phía sau đối tượng khác. Xác định phần của <span class=\"math inline\">\\(L\\)</span> cần bị loại bỏ.</p>\n<p><em>Dữ kiện Câu 1:</em> Giả sử màn hình là hình chữ nhật trong mặt phẳng <span class=\"math inline\">\\(yz\\)</span>, có các đỉnh <span class=\"math inline\">\\((0,\\pm400,0)\\)</span> và <span class=\"math inline\">\\((0,\\pm400,600)\\)</span>. Camera đặt tại <span class=\"math inline\">\\((1000,0,0)\\)</span>. Đường thẳng <span class=\"math inline\">\\(L\\)</span> trong cảnh đi qua <span class=\"math inline\">\\((230,-285,102)\\)</span> và <span class=\"math inline\">\\((860,105,264)\\)</span>. Phải cắt xén <span class=\"math inline\">\\(L\\)</span> tại những điểm nào bởi các mặt phẳng cắt xén?</p>\n"
+    }
+  ]
+}

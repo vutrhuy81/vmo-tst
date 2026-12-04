@@ -1,0 +1,241 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; §12.6}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small §12.6}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §12.6 — Mặt trụ và các mặt bậc hai}\end{center}
+Ta đã xét hai loại mặt đặc biệt: mặt phẳng (ở §12.5) và mặt cầu (ở §12.1). Trong mục này, ta khảo sát hai loại mặt khác: mặt trụ và mặt bậc hai.
+
+Để phác họa đồ thị của một mặt, ta nên xác định các đường giao của mặt ấy với những mặt phẳng song song với các mặt phẳng tọa độ. Những đường này được gọi là \textbf{thiết diện} của mặt.
+\section*{Mặt trụ}
+\textbf{Mặt trụ} là mặt gồm tất cả các đường thẳng (gọi là \textbf{đường sinh}) song song với một đường thẳng cho trước và đi qua một đường cong phẳng cho trước.
+\ex{1} Phác họa đồ thị của mặt $z=x^2$.
+\sol Chú ý rằng phương trình đồ thị $z=x^2$ không chứa $y$. Điều này có nghĩa là mọi mặt phẳng thẳng đứng có phương trình $y=k$ (song song với mặt phẳng $xz$) đều cắt đồ thị theo một đường cong có phương trình $z=x^2$. Vì vậy, các thiết diện thẳng đứng này là những parabol. Hình 1 cho thấy đồ thị được tạo thành bằng cách lấy parabol $z=x^2$ trong mặt phẳng $xz$ rồi dịch chuyển nó theo hướng trục $y$. Đồ thị là một mặt, gọi là \textbf{mặt trụ parabol}, được tạo bởi vô số bản sao tịnh tiến của cùng một parabol. Ở đây, các đường sinh của mặt trụ song song với trục $y$.
+\fig[.35]{fig01}{Hình 1. Mặt $z=x^2$ là một mặt trụ parabol.}
+Trong Ví dụ 1, biến $y$ không xuất hiện trong phương trình của mặt trụ. Đây là đặc điểm điển hình của một mặt có các đường sinh song song với một trục tọa độ. Nếu một trong các biến $x$, $y$, $z$ không xuất hiện trong phương trình của một mặt thì mặt ấy là mặt trụ.
+\ex{2} Nhận dạng và phác họa các mặt.
+
+(a) $x^2+y^2=1$. \qquad (b) $y^2+z^2=1$.
+\sol (a) Vì biến $z$ không xuất hiện và các phương trình $x^2+y^2=1$, $z=k$ biểu diễn một đường tròn bán kính 1 trong mặt phẳng $z=k$, nên mặt $x^2+y^2=1$ là một \textbf{mặt trụ tròn} có trục là trục $z$. (Xem Hình 2. Ta đã gặp mặt này lần đầu trong Ví dụ 2 của §12.1.) Ở đây, các đường sinh là những đường thẳng thẳng đứng.
+\fig[.33]{fig02}{Hình 2. $x^2+y^2=1$.}
+(b) Trong trường hợp này, biến $x$ không xuất hiện và mặt là một mặt trụ tròn có trục là trục $x$ (Hình 3). Ta thu được mặt này bằng cách lấy đường tròn $y^2+z^2=1$, $x=0$ trong mặt phẳng $yz$ rồi dịch chuyển nó song song với trục $x$.
+\fig[.38]{fig03}{Hình 3. $y^2+z^2=1$.}
+\textbf{Chú ý.} Khi làm việc với các mặt, cần nhận ra rằng một phương trình như $x^2+y^2=1$ biểu diễn một mặt trụ, không phải một đường tròn. Thiết diện của mặt trụ $x^2+y^2=1$ trong mặt phẳng $xy$ là đường tròn có các phương trình $x^2+y^2=1$, $z=0$.
+\section*{Các mặt bậc hai}
+\textbf{Mặt bậc hai} là đồ thị của một phương trình bậc hai theo ba biến $x$, $y$, $z$. Phương trình tổng quát nhất có dạng
+\[Ax^2+By^2+Cz^2+Dxy+Eyz+Fxz+Gx+Hy+Iz+J=0,\]
+trong đó $A,B,C,\ldots,J$ là các hằng số. Bằng phép tịnh tiến và phép quay, ta có thể đưa phương trình về một trong hai dạng chính tắc
+\[Ax^2+By^2+Cz^2+J=0\qquad\text{hoặc}\qquad Ax^2+By^2+Iz=0.\]
+Các mặt bậc hai là những đối tượng tương ứng trong không gian ba chiều với các đường conic trong mặt phẳng. (Xem lại các đường conic ở §10.5.)
+\ex{3} Dùng các thiết diện để phác họa mặt bậc hai có phương trình
+\[x^2+\frac{y^2}{9}+\frac{z^2}{4}=1.\]
+\sol Thay $z=0$, ta thấy thiết diện trong mặt phẳng $xy$ là $x^2+y^2/9=1$, một phương trình của elip. Tổng quát, thiết diện nằm ngang trong mặt phẳng $z=k$ là
+\[x^2+\frac{y^2}{9}=1-\frac{k^2}{4},\qquad z=k,\]
+đó là một elip nếu $k^2<4$, tức $-2<k<2$. (Nếu $|k|=2$, thiết diện chỉ gồm một điểm; nếu $|k|>2$, thiết diện rỗng.)
+
+Tương tự, các thiết diện thẳng đứng song song với những mặt phẳng $yz$ và $xz$ cũng là elip:
+\[\begin{aligned}
+\frac{y^2}{9}+\frac{z^2}{4}&=1-k^2,\qquad x=k\qquad(-1<k<1),\\
+x^2+\frac{z^2}{4}&=1-\frac{k^2}{9},\qquad y=k\qquad(-3<k<3).
+\end{aligned}\]
+Hình 4 cho thấy việc vẽ một số thiết diện giúp nhận biết hình dạng của mặt. Mặt này được gọi là \textbf{mặt ellipsoid} vì các thiết diện của nó là elip. Chú ý rằng mặt đối xứng qua từng mặt phẳng tọa độ, do phương trình chỉ chứa các lũy thừa chẵn của $x$, $y$, $z$.
+\fig[.42]{fig04}{Hình 4. Mặt ellipsoid $x^2+\dfrac{y^2}{9}+\dfrac{z^2}{4}=1$.}
+\ex{4} Dùng các thiết diện để phác họa mặt $z=4x^2+y^2$.
+\sol Cho $x=0$, ta được $z=y^2$, nên mặt phẳng $yz$ cắt mặt theo một parabol. Cho $x=k$ (một hằng số), ta được $z=y^2+4k^2$. Như vậy, khi cắt đồ thị bằng bất kỳ mặt phẳng nào song song với mặt phẳng $yz$, ta đều thu được một parabol mở lên. Tương tự, nếu $y=k$ thì thiết diện là $z=4x^2+k^2$, cũng là một parabol mở lên. Nếu $z=k$, ta được các thiết diện nằm ngang $4x^2+y^2=k$, một họ elip ($k>0$). Biết hình dạng các thiết diện, ta có thể phác họa đồ thị như Hình 5. Vì có các thiết diện elip và parabol, mặt bậc hai $z=4x^2+y^2$ được gọi là \textbf{mặt paraboloid elliptic}.
+\fig[.35]{fig05}{Hình 5. Mặt $z=4x^2+y^2$ là một mặt paraboloid elliptic. Các thiết diện nằm ngang là elip; các thiết diện thẳng đứng là parabol.}
+\ex{5} Phác họa mặt $z=y^2-x^2$.
+\sol Các thiết diện trong những mặt phẳng thẳng đứng $x=k$ là các parabol $z=y^2-k^2$, mở lên. Các thiết diện trong $y=k$ là những parabol $z=-x^2+k^2$, mở xuống. Các thiết diện nằm ngang là $y^2-x^2=k$, một họ hyperbol. Hình 6 biểu diễn các họ thiết diện; Hình 7 cho thấy chúng khi được đặt vào đúng các mặt phẳng tương ứng.
+\fig[.98]{fig06}{Hình 6. Các thiết diện thẳng đứng là parabol; các thiết diện nằm ngang là hyperbol. Mỗi thiết diện được ghi giá trị $k$. Từ trái sang phải: trong $x=k$, $z=y^2-k^2$; trong $y=k$, $z=-x^2+k^2$; trong $z=k$, $y^2-x^2=k$.}
+\fig[.98]{fig07}{Hình 7. Các thiết diện được đưa về đúng mặt phẳng tương ứng: $x=k$, $y=k$ và $z=k$.}
+Trong Hình 8, ta ghép các thiết diện ở Hình 7 để tạo thành mặt $z=y^2-x^2$, một \textbf{mặt paraboloid hyperbolic}. Chú ý rằng hình dạng của mặt gần gốc tọa độ giống hình yên ngựa. Ta sẽ khảo sát mặt này kỹ hơn ở §14.7 khi bàn về các điểm yên ngựa.
+\fig[.88]{fig08}{Hình 8. Hai góc nhìn của mặt $z=y^2-x^2$, một mặt paraboloid hyperbolic.}
+\ex{6} Phác họa mặt $\dfrac{x^2}{4}+y^2-\dfrac{z^2}{4}=1$.
+\sol Thiết diện trong mọi mặt phẳng nằm ngang $z=k$ là elip
+\[\frac{x^2}{4}+y^2=1+\frac{k^2}{4},\qquad z=k,\]
+còn các thiết diện trong những mặt phẳng $xz$ và $yz$ là các hyperbol
+\[\frac{x^2}{4}-\frac{z^2}{4}=1,\quad y=0;\qquad
+y^2-\frac{z^2}{4}=1,\quad x=0.\]
+Mặt này được gọi là \textbf{mặt hyperboloid một tầng} và được phác họa trong Hình 9.
+\fig[.32]{fig09}{Hình 9. Mặt $\dfrac{x^2}{4}+y^2-\dfrac{z^2}{4}=1$ là một mặt hyperboloid một tầng.}
+Ý tưởng dùng các thiết diện để vẽ một mặt được áp dụng trong phần mềm vẽ đồ thị ba chiều. Trong phần lớn các phần mềm ấy, người ta vẽ các thiết diện trong những mặt phẳng thẳng đứng $x=k$ và $y=k$ với các giá trị $k$ cách đều nhau.
+
+Bảng 1 trình bày các đồ thị được vẽ bằng máy tính của sáu dạng cơ bản của mặt bậc hai ở dạng chính tắc. Tất cả các mặt đều đối xứng đối với trục $z$. Nếu một mặt bậc hai đối xứng đối với một trục khác thì phương trình của nó thay đổi tương ứng.
+
+\Needspace{12\baselineskip}
+\begin{center}\textbf{Bảng 1. Đồ thị của các mặt bậc hai}\end{center}
+\begin{longtable}{p{2.7cm}p{3.5cm}p{8.4cm}}
+\toprule
+\textbf{Mặt} & \textbf{Đồ thị} & \textbf{Phương trình và đặc điểm}\\
+\midrule
+\endhead
+\raggedright Mặt ellipsoid & \includegraphics[width=3.3cm]{assets/table_ellipsoid.png} &
+$\displaystyle\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1$.
+\par Các thiết diện là elip. Nếu $a=b=c$, mặt ellipsoid là mặt cầu.\\
+\midrule
+\raggedright Mặt nón & \includegraphics[width=3cm]{assets/table_cone.png} &
+$\displaystyle\frac{z^2}{c^2}=\frac{x^2}{a^2}+\frac{y^2}{b^2}$.
+\par Các thiết diện nằm ngang là elip. Các thiết diện thẳng đứng trong những mặt phẳng $x=k$ và $y=k$ là hyperbol nếu $k\ne0$, nhưng là các cặp đường thẳng nếu $k=0$.\\
+\midrule
+\raggedright Mặt paraboloid elliptic & \includegraphics[width=2.6cm]{assets/table_elliptic.png} &
+$\displaystyle\frac{z}{c}=\frac{x^2}{a^2}+\frac{y^2}{b^2}$.
+\par Các thiết diện nằm ngang là elip. Các thiết diện thẳng đứng là parabol. Biến có số mũ bằng 1 cho biết trục của mặt paraboloid.\\
+\midrule
+\raggedright Mặt hyperboloid một tầng & \includegraphics[width=2.8cm]{assets/table_one.png} &
+$\displaystyle\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=1$.
+\par Các thiết diện nằm ngang là elip. Các thiết diện thẳng đứng là hyperbol. Trục đối xứng tương ứng với biến có hệ số âm.\\
+\midrule
+\raggedright Mặt paraboloid hyperbolic & \includegraphics[width=3.3cm]{assets/table_hyperbolic.png} &
+$\displaystyle\frac{z}{c}=\frac{x^2}{a^2}-\frac{y^2}{b^2}$.
+\par Các thiết diện nằm ngang là hyperbol. Các thiết diện thẳng đứng là parabol. Hình minh họa trường hợp $c<0$.\\
+\midrule
+\raggedright Mặt hyperboloid hai tầng & \includegraphics[width=2.7cm]{assets/table_two.png} &
+$\displaystyle-\frac{x^2}{a^2}-\frac{y^2}{b^2}+\frac{z^2}{c^2}=1$.
+\par Các thiết diện nằm ngang trong $z=k$ là elip nếu $k>c$ hoặc $k<-c$. Các thiết diện thẳng đứng là hyperbol. Hai dấu trừ cho biết mặt có hai tầng.\\
+\bottomrule
+\end{longtable}
+
+\ex{7} Nhận dạng và phác họa mặt $4x^2-y^2+2z^2+4=0$.
+\sol Chia hai vế cho $-4$, trước hết ta đưa phương trình về dạng chính tắc:
+\[-x^2+\frac{y^2}{4}-\frac{z^2}{2}=1.\]
+So sánh phương trình này với Bảng 1, ta thấy nó biểu diễn một mặt hyperboloid hai tầng; điểm khác biệt duy nhất là trục của mặt hyperboloid trong trường hợp này là trục $y$. Các thiết diện trong những mặt phẳng $xy$ và $yz$ là các hyperbol
+\[-x^2+\frac{y^2}{4}=1,\quad z=0;\qquad
+\frac{y^2}{4}-\frac{z^2}{2}=1,\quad x=0.\]
+Mặt không có thiết diện trong mặt phẳng $xz$, nhưng các thiết diện trong những mặt phẳng thẳng đứng $y=k$, với $|k|>2$, là các elip
+\[x^2+\frac{z^2}{2}=\frac{k^2}{4}-1,\qquad y=k,\]
+có thể viết thành
+\[\frac{x^2}{\dfrac{k^2}{4}-1}+\frac{z^2}{2\left(\dfrac{k^2}{4}-1\right)}=1,\qquad y=k.\]
+Dùng các thiết diện này, ta phác họa được Hình 10.
+\fig[.42]{fig10}{Hình 10. Mặt $4x^2-y^2+2z^2+4=0$ là một mặt hyperboloid hai tầng.}
+\ex{8} Phân loại mặt bậc hai $x^2+2z^2-6x-y+10=0$.
+\sol Bằng cách hoàn thành bình phương, ta viết lại phương trình thành
+\[y-1=(x-3)^2+2z^2.\]
+So sánh phương trình này với Bảng 1, ta thấy nó biểu diễn một mặt paraboloid elliptic. Tuy nhiên, ở đây trục của mặt paraboloid song song với trục $y$, và mặt đã được tịnh tiến sao cho đỉnh là điểm $(3,1,0)$. Các thiết diện trong mặt phẳng $y=k$ ($k>1$) là các elip
+\[(x-3)^2+2z^2=k-1,\qquad y=k.\]
+Thiết diện trong mặt phẳng $xy$ là parabol có phương trình $y=1+(x-3)^2$, $z=0$. Mặt paraboloid được phác họa trong Hình 11.
+\fig[.36]{fig11}{Hình 11. $x^2+2z^2-6x-y+10=0$, một mặt paraboloid.}
+\section*{Ứng dụng của các mặt bậc hai}
+Có thể tìm thấy các ví dụ về mặt bậc hai trong thế giới quanh ta. Thật vậy, chính Trái Đất là một ví dụ điển hình. Mặc dù thường được mô hình hóa bằng một mặt cầu, mô hình chính xác hơn của Trái Đất là một mặt ellipsoid, vì chuyển động tự quay đã làm Trái Đất dẹt ở hai cực. (Xem Bài tập 51.)
+
+Các mặt paraboloid tròn xoay, tạo thành bằng cách quay một parabol quanh trục của nó, được dùng để thu và phản xạ ánh sáng, âm thanh, tín hiệu vô tuyến và truyền hình [xem Hình 12(a)]. Chẳng hạn, trong kính thiên văn vô tuyến, các tín hiệu từ những ngôi sao xa khi tới mặt chảo đều được phản xạ đến bộ thu tại tiêu điểm, do đó được khuếch đại. (Ý tưởng này được giải thích trong Bài toán 22 ở phần Bài toán nâng cao sau Chương 3.) Nguyên lý ấy cũng được áp dụng cho các micrô và chảo thu vệ tinh có dạng paraboloid.
+
+Các tháp giải nhiệt của lò phản ứng hạt nhân thường được thiết kế theo dạng hyperboloid một tầng [Hình 12(b)] vì lý do ổn định kết cấu. Các cặp hyperboloid được dùng để truyền chuyển động quay giữa những trục chéo nhau. [Xem Hình 12(c); các răng của bánh răng là những đường sinh của các mặt hyperboloid. Xem Bài tập 53.]
+\fig[.98]{fig12}{Hình 12. Ứng dụng của các mặt bậc hai. (a) Chảo thu vệ tinh phản xạ tín hiệu đến tiêu điểm của mặt paraboloid. (b) Tháp giải nhiệt của lò phản ứng hạt nhân có dạng hyperboloid. (c) Các bánh răng dạng hyperboloid ăn khớp và quay quanh những trục chéo nhau.}
+
+\clearpage
+\section*{12.6 — Bài tập}
+\bt{1} (a) Phương trình $y=x^2$ biểu diễn đường cong nào trong $\mathbb R^2$?
+
+(b) Phương trình ấy biểu diễn mặt nào trong $\mathbb R^3$?
+
+(c) Phương trình $z=y^2$ biểu diễn đối tượng nào?
+\bt{2} (a) Phác họa đồ thị của $y=e^x$ như một đường cong trong $\mathbb R^2$.
+
+(b) Phác họa đồ thị của $y=e^x$ như một mặt trong $\mathbb R^3$.
+
+(c) Mô tả và phác họa mặt $z=e^y$.
+\group{3–8.} Mô tả và phác họa mặt.
+\bt{3} $x^2+z^2=4$.
+\bt{4} $y^2+9z^2=9$.
+\bt{5} $x^2+y+1=0$.
+\bt{6} $z=-\sqrt{x}$.
+\bt{7} $xy=1$.
+\bt{8} $z=\sin y$.
+\group{9–10.} Viết một phương trình có thể biểu diễn mặt trong hình.
+\bt{9}
+\fig[.40]{ex09}{Hình dùng trong Bài tập 9.}
+\bt{10}
+\fig[.40]{ex10}{Hình dùng trong Bài tập 10.}
+\bt{11} (a) Tìm và nhận dạng các thiết diện của mặt bậc hai $x^2+y^2-z^2=1$, rồi giải thích vì sao đồ thị có dạng giống đồ thị của mặt hyperboloid một tầng trong Bảng 1.
+
+(b) Nếu đổi phương trình ở câu (a) thành $x^2-y^2+z^2=1$, đồ thị thay đổi như thế nào?
+
+(c) Nếu đổi phương trình ở câu (a) thành $x^2+y^2+2y-z^2=0$ thì sao?
+\bt{12} (a) Tìm và nhận dạng các thiết diện của mặt bậc hai $-x^2-y^2+z^2=1$, rồi giải thích vì sao đồ thị có dạng giống đồ thị của mặt hyperboloid hai tầng trong Bảng 1.
+
+(b) Nếu đổi phương trình ở câu (a) thành $x^2-y^2-z^2=1$, đồ thị thay đổi như thế nào? Phác họa đồ thị mới.
+\group{13–22.} Dùng các thiết diện để phác họa và nhận dạng mặt.
+\bt{13} $x=y^2+4z^2$.
+\bt{14} $4x^2+9y^2+9z^2=36$.
+\bt{15} $x^2=4y^2+z^2$.
+\bt{16} $z^2-4x^2-y^2=4$.
+\bt{17} $9y^2+4z^2=x^2+36$.
+\bt{18} $3x^2+y+3z^2=0$.
+\bt{19} $\dfrac{x^2}{9}+\dfrac{y^2}{25}+\dfrac{z^2}{4}=1$.
+\bt{20} $3x^2-y^2+3z^2=0$.
+\bt{21} $y=z^2-x^2$.
+\bt{22} $x=y^2-z^2$.
+\group{23–30.} Ghép mỗi phương trình với đồ thị tương ứng (ký hiệu I–VIII). Giải thích lý do lựa chọn.
+\bt{23} $x^2+4y^2+9z^2=1$.
+\bt{24} $9x^2+4y^2+z^2=1$.
+\bt{25} $x^2-y^2+z^2=1$.
+\bt{26} $-x^2+y^2-z^2=1$.
+\bt{27} $y=2x^2+z^2$.
+\bt{28} $y^2=x^2+2z^2$.
+\bt{29} $x^2+2z^2=1$.
+\bt{30} $y=x^2-z^2$.
+\fig[.67]{graphs_I_VIII}{Các đồ thị I–VIII dùng cho Bài tập 23–30.}
+\group{31–32.} Phác họa và nhận dạng một mặt bậc hai có thể có các thiết diện như trong hình.
+\bt{31}
+\fig[.72]{ex31}{Bài tập 31. Bên trái: các thiết diện trong $x=k$. Bên phải: các thiết diện trong $y=k$.}
+\bt{32}
+\fig[.72]{ex32}{Bài tập 32. Bên trái: các thiết diện trong $x=k$. Bên phải: các thiết diện trong $z=k$.}
+\group{33–40.} Đưa phương trình về một trong các dạng chính tắc, phân loại mặt và phác họa.
+\bt{33} $y^2=x^2+\dfrac19z^2$.
+\bt{34} $4x^2-y+2z^2=0$.
+\bt{35} $x^2+2y-2z^2=0$.
+\bt{36} $y^2=x^2+4z^2+4$.
+\bt{37} $x^2+y^2-2x-6y-z+10=0$.
+\bt{38} $x^2-y^2-z^2-4x-2z+3=0$.
+\bt{39} $x^2-y^2+z^2-4x-2z=0$.
+\bt{40} $4x^2+y^2+z^2-24x-8y+4z+55=0$.
+\group{41–44.} Vẽ đồ thị của mặt. Thử thay đổi điểm nhìn và miền của các biến cho đến khi có được góc nhìn thể hiện rõ mặt. (Dùng công cụ đồ thị.)
+\bt{41} $-4x^2-y^2+z^2=1$.
+\bt{42} $x^2-y^2-z=0$.
+\bt{43} $-4x^2-y^2+z^2=0$.
+\bt{44} $x^2-6x+4y^2-z=0$.
+\bt{45} Phác họa miền giới hạn bởi các mặt $z=\sqrt{x^2+y^2}$ và $x^2+y^2=1$ với $1\le z\le2$.
+\bt{46} Phác họa miền giới hạn bởi các mặt paraboloid $z=x^2+y^2$ và $z=2-x^2-y^2$.
+\bt{47} Tìm phương trình của mặt thu được khi quay đường cong $y=\sqrt{x}$ quanh trục $x$.
+\bt{48} Tìm phương trình của mặt thu được khi quay đường thẳng $z=2y$ quanh trục $z$.
+\bt{49} Tìm phương trình của mặt gồm tất cả các điểm cách đều điểm $(-1,0,0)$ và mặt phẳng $x=1$. Nhận dạng mặt.
+\bt{50} Tìm phương trình của mặt gồm tất cả các điểm $P$ sao cho khoảng cách từ $P$ đến trục $x$ bằng hai lần khoảng cách từ $P$ đến mặt phẳng $yz$. Nhận dạng mặt.
+\bt{51} Theo cách truyền thống, bề mặt Trái Đất được mô hình hóa bằng một mặt cầu, nhưng Hệ trắc địa thế giới năm 1984 (WGS-84) sử dụng một mặt ellipsoid làm mô hình chính xác hơn. Hệ này đặt tâm Trái Đất tại gốc tọa độ và cực Bắc trên nửa trục $z$ dương. Khoảng cách từ tâm đến các cực là $6356.523$ km, còn khoảng cách đến một điểm trên xích đạo là $6378.137$ km.
+
+(a) Tìm phương trình bề mặt Trái Đất được dùng trong WGS-84.
+
+(b) Các đường cùng vĩ độ là các thiết diện trong những mặt phẳng $z=k$. Những đường này có hình dạng gì?
+
+(c) Các kinh tuyến (những đường cùng kinh độ) là các thiết diện trong những mặt phẳng dạng $y=mx$. Những kinh tuyến này có hình dạng gì?
+\bt{52} Một tháp giải nhiệt cho lò phản ứng hạt nhân được xây dựng theo dạng hyperboloid một tầng [xem Hình 12(b)]. Đường kính tại đáy là $280$ m và đường kính nhỏ nhất, ở độ cao $500$ m tính từ đáy, là $200$ m. Tìm một phương trình của tháp.
+\bt{53} Chứng minh rằng nếu điểm $(a,b,c)$ nằm trên mặt paraboloid hyperbolic $z=y^2-x^2$ thì hai đường thẳng có các phương trình tham số
+\[x=a+t,\qquad y=b+t,\qquad z=c+2(b-a)t\]
+và
+\[x=a+t,\qquad y=b-t,\qquad z=c-2(b+a)t\]
+đều nằm hoàn toàn trên mặt paraboloid này. (Điều này cho thấy mặt paraboloid hyperbolic là một \textbf{mặt kẻ}, nghĩa là mặt có thể được sinh ra bằng chuyển động của một đường thẳng. Thực ra, bài tập này cho thấy qua mỗi điểm trên mặt paraboloid hyperbolic có hai đường sinh. Những mặt bậc hai khác là mặt kẻ chỉ gồm các mặt trụ, mặt nón và mặt hyperboloid một tầng.)
+\bt{54} Chứng minh rằng đường giao của các mặt
+\[x^2+2y^2-z^2+3x=1\qquad\text{và}\qquad2x^2+4y^2-2z^2-5y=0\]
+nằm trong một mặt phẳng.
+\bt{55} Vẽ các mặt $z=x^2+y^2$ và $z=1-y^2$ trên cùng một màn hình với miền $|x|\le1.2$, $|y|\le1.2$, rồi quan sát đường giao của hai mặt. Chứng minh rằng hình chiếu của đường cong này lên mặt phẳng $xy$ là một elip. (Dùng công cụ đồ thị.)
+
+\end{document}

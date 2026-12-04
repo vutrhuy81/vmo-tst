@@ -1,0 +1,322 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; §12.4}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small §12.4}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §12.4 — Tích có hướng}\end{center}
+Cho hai vectơ khác không, việc tìm một vectơ khác không vuông góc với cả hai rất hữu ích, như ta sẽ thấy trong mục tiếp theo và ở Chương 13, 14. Ta sẽ định nghĩa một phép toán, gọi là tích có hướng, để tạo ra một vectơ như vậy.
+\section*{Tích có hướng của hai vectơ}
+Cho hai vectơ khác không $\mathbf a=\langle a_1,a_2,a_3\rangle$, $\mathbf b=\langle b_1,b_2,b_3\rangle$. Giả sử vectơ khác không $\mathbf c=\langle c_1,c_2,c_3\rangle$ vuông góc với cả $\mathbf a$, $\mathbf b$. Khi đó $\mathbf a\cdot\mathbf c=0$, $\mathbf b\cdot\mathbf c=0$, nên
+\[a_1c_1+a_2c_2+a_3c_3=0,\tag{1}\]
+\[b_1c_1+b_2c_2+b_3c_3=0.\tag{2}\]
+Để khử $c_3$, nhân (1) với $b_3$, nhân (2) với $a_3$ rồi lấy hiệu:
+\[(a_1b_3-a_3b_1)c_1+(a_2b_3-a_3b_2)c_2=0.\tag{3}\]
+Phương trình (3) có dạng $pc_1+qc_2=0$, với một nghiệm hiển nhiên là $c_1=q$, $c_2=-p$. Vậy một nghiệm của (3) là
+\[c_1=a_2b_3-a_3b_2,\qquad c_2=a_3b_1-a_1b_3.\]
+Thế các giá trị này vào (1), (2), ta nhận được
+\[c_3=a_1b_2-a_2b_1.\]
+Điều này cho một vectơ vuông góc với cả $\mathbf a$, $\mathbf b$:
+\[\langle c_1,c_2,c_3\rangle=\langle a_2b_3-a_3b_2,a_3b_1-a_1b_3,a_1b_2-a_2b_1\rangle.\]
+Vectơ thu được gọi là \textbf{tích có hướng} của $\mathbf a$, $\mathbf b$, ký hiệu $\mathbf a\times\mathbf b$.
+
+\textbf{4. Định nghĩa tích có hướng.} Nếu $\mathbf a=\langle a_1,a_2,a_3\rangle$, $\mathbf b=\langle b_1,b_2,b_3\rangle$ thì \textbf{tích có hướng} của chúng là vectơ
+\[\mathbf a\times\mathbf b=\langle a_2b_3-a_3b_2,a_3b_1-a_1b_3,a_1b_2-a_2b_1\rangle.\]
+\textbf{Hamilton.} Tích có hướng do nhà toán học Ireland Sir William Rowan Hamilton (1805–1865) phát minh. Ông đã tạo ra quaternion, một tiền thân của vectơ. Khi năm tuổi, Hamilton đã đọc được tiếng Latin, Hy Lạp và Hebrew. Tám tuổi, ông học thêm tiếng Pháp và Ý; mười tuổi, ông đọc được tiếng Ả Rập và Sanskrit. Năm 21 tuổi, khi vẫn là sinh viên tại Trinity College ở Dublin, Hamilton được bổ nhiệm làm Giáo sư Thiên văn học của trường và Nhà thiên văn Hoàng gia Ireland!
+
+Chú ý rằng tích có hướng $\mathbf a\times\mathbf b$ là một vectơ, trong khi tích vô hướng là một vô hướng. Vì vậy, nó còn được gọi là \textit{vector product}, tích vectơ. Phép toán $\mathbf a\times\mathbf b$ ở đây chỉ được định nghĩa cho các vectơ ba chiều.
+
+Để dễ nhớ Định nghĩa 4, ta dùng ký hiệu định thức. Một \textbf{định thức cấp 2} được định nghĩa bởi
+\[\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc.\]
+(Nhân theo hai đường chéo rồi lấy hiệu.) Chẳng hạn,
+\[\begin{vmatrix}2&1\\-6&4\end{vmatrix}=2(4)-1(-6)=14.\]
+Một \textbf{định thức cấp 3} có thể được định nghĩa thông qua các định thức cấp 2:
+\[\begin{vmatrix}a_1&a_2&a_3\\b_1&b_2&b_3\\c_1&c_2&c_3\end{vmatrix}
+=a_1\begin{vmatrix}b_2&b_3\\c_2&c_3\end{vmatrix}-a_2\begin{vmatrix}b_1&b_3\\c_1&c_3\end{vmatrix}+a_3\begin{vmatrix}b_1&b_2\\c_1&c_2\end{vmatrix}.\tag{5}\]
+Mỗi số hạng ở vế phải của (5) chứa một số $a_i$ thuộc hàng thứ nhất của định thức. Số $a_i$ được nhân với định thức cấp 2 thu được bằng cách bỏ hàng và cột chứa nó ở vế trái. Chú ý dấu trừ ở số hạng thứ hai. Ví dụ,
+\[\begin{aligned}
+\begin{vmatrix}1&2&-1\\3&0&1\\-5&4&2\end{vmatrix}
+&=1\begin{vmatrix}0&1\\4&2\end{vmatrix}-2\begin{vmatrix}3&1\\-5&2\end{vmatrix}+(-1)\begin{vmatrix}3&0\\-5&4\end{vmatrix}\\
+&=1(0-4)-2(6+5)+(-1)(12-0)=-38.
+\end{aligned}\]
+Viết lại Định nghĩa 4 bằng các định thức cấp 2 và các vectơ cơ sở chuẩn $\mathbf i$, $\mathbf j$, $\mathbf k$, tích có hướng của $\mathbf a=a_1\mathbf i+a_2\mathbf j+a_3\mathbf k$ và $\mathbf b=b_1\mathbf i+b_2\mathbf j+b_3\mathbf k$ là
+\[\mathbf a\times\mathbf b=\begin{vmatrix}a_2&a_3\\b_2&b_3\end{vmatrix}\mathbf i-\begin{vmatrix}a_1&a_3\\b_1&b_3\end{vmatrix}\mathbf j+\begin{vmatrix}a_1&a_2\\b_1&b_2\end{vmatrix}\mathbf k.\tag{6}\]
+Do sự tương tự giữa (5) và (6), ta thường viết
+\[\mathbf a\times\mathbf b=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\a_1&a_2&a_3\\b_1&b_2&b_3\end{vmatrix}.\tag{7}\]
+Mặc dù hàng đầu của định thức hình thức trong (7) gồm các vectơ, nếu khai triển như một định thức thông thường theo quy tắc (5), ta thu được (6). Công thức hình thức (7) có lẽ là cách dễ nhất để nhớ và tính tích có hướng.
+\ex{1} Nếu $\mathbf a=\langle1,3,4\rangle$, $\mathbf b=\langle2,7,-5\rangle$ thì
+\[\begin{aligned}
+\mathbf a\times\mathbf b&=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\1&3&4\\2&7&-5\end{vmatrix}\\
+&=\begin{vmatrix}3&4\\7&-5\end{vmatrix}\mathbf i-\begin{vmatrix}1&4\\2&-5\end{vmatrix}\mathbf j+\begin{vmatrix}1&3\\2&7\end{vmatrix}\mathbf k\\
+&=(-15-28)\mathbf i-(-5-8)\mathbf j+(7-6)\mathbf k\\
+&=-43\mathbf i+13\mathbf j+\mathbf k.
+\end{aligned}\]
+\ex{2} Chứng minh $\mathbf a\times\mathbf a=\mathbf0$ với mọi vectơ $\mathbf a$ trong $V_3$.
+\sol Nếu $\mathbf a=\langle a_1,a_2,a_3\rangle$ thì
+\[\begin{aligned}
+\mathbf a\times\mathbf a&=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\a_1&a_2&a_3\\a_1&a_2&a_3\end{vmatrix}\\
+&=(a_2a_3-a_3a_2)\mathbf i-(a_1a_3-a_3a_1)\mathbf j+(a_1a_2-a_2a_1)\mathbf k\\
+&=0\mathbf i-0\mathbf j+0\mathbf k=\mathbf0.
+\end{aligned}\]
+\section*{Các tính chất của tích có hướng}
+Ta đã xây dựng $\mathbf a\times\mathbf b$ sao cho vuông góc với cả $\mathbf a$, $\mathbf b$. Đây là một trong những tính chất quan trọng nhất, nên ta nhấn mạnh và kiểm tra trong định lý sau, với một chứng minh chặt chẽ.
+
+\textbf{8. Định lý.} Vectơ $\mathbf a\times\mathbf b$ trực giao với cả $\mathbf a$ và $\mathbf b$.
+
+\textit{Chứng minh.} Để chứng minh $\mathbf a\times\mathbf b$ trực giao với $\mathbf a$, ta tính tích vô hướng:
+\[\begin{aligned}
+(\mathbf a\times\mathbf b)\cdot\mathbf a
+&=\begin{vmatrix}a_2&a_3\\b_2&b_3\end{vmatrix}a_1-\begin{vmatrix}a_1&a_3\\b_1&b_3\end{vmatrix}a_2+\begin{vmatrix}a_1&a_2\\b_1&b_2\end{vmatrix}a_3\\
+&=a_1(a_2b_3-a_3b_2)-a_2(a_1b_3-a_3b_1)+a_3(a_1b_2-a_2b_1)\\
+&=a_1a_2b_3-a_1b_2a_3-a_1a_2b_3+b_1a_2a_3+a_1b_2a_3-b_1a_2a_3\\
+&=0.
+\end{aligned}\]
+Tính tương tự cho $(\mathbf a\times\mathbf b)\cdot\mathbf b=0$. Vì vậy $\mathbf a\times\mathbf b$ trực giao với cả $\mathbf a$, $\mathbf b$.
+
+Nếu $\mathbf a$, $\mathbf b$ được biểu diễn bằng các đoạn thẳng có hướng cùng điểm đầu (Hình 1), Định lý 8 cho biết tích có hướng chỉ theo phương vuông góc với mặt phẳng chứa $\mathbf a$, $\mathbf b$. Chiều của $\mathbf a\times\mathbf b$ được xác định bởi \textbf{quy tắc bàn tay phải}: nếu các ngón tay phải khum theo chiều quay (qua góc nhỏ hơn $180^\circ$) từ $\mathbf a$ đến $\mathbf b$ thì ngón cái chỉ chiều của $\mathbf a\times\mathbf b$.
+\fig[.42]{fig01}{Hình 1. Quy tắc bàn tay phải xác định chiều của $\mathbf a\times\mathbf b$.}
+Sau khi biết hướng của $\mathbf a\times\mathbf b$, để hoàn tất mô tả hình học, ta còn cần độ dài $|\mathbf a\times\mathbf b|$. Định lý sau cho độ dài đó.
+
+\textbf{9. Định lý.} Nếu $\theta$ là góc giữa $\mathbf a$, $\mathbf b$ (với $0\le\theta\le\pi$) thì
+\[|\mathbf a\times\mathbf b|=|\mathbf a|\,|\mathbf b|\sin\theta.\]
+\textit{Chứng minh.} Từ định nghĩa tích có hướng và độ dài vectơ,
+\[\begin{aligned}
+|\mathbf a\times\mathbf b|^2&=(a_2b_3-a_3b_2)^2+(a_3b_1-a_1b_3)^2+(a_1b_2-a_2b_1)^2\\
+&=a_2^2b_3^2-2a_2a_3b_2b_3+a_3^2b_2^2+a_3^2b_1^2-2a_1a_3b_1b_3+a_1^2b_3^2\\
+&\qquad+a_1^2b_2^2-2a_1a_2b_1b_2+a_2^2b_1^2\\
+&=(a_1^2+a_2^2+a_3^2)(b_1^2+b_2^2+b_3^2)-(a_1b_1+a_2b_2+a_3b_3)^2\\
+&=|\mathbf a|^2|\mathbf b|^2-(\mathbf a\cdot\mathbf b)^2\\
+&=|\mathbf a|^2|\mathbf b|^2-|\mathbf a|^2|\mathbf b|^2\cos^2\theta\quad\text{(theo Định lý 12.3.3)}\\
+&=|\mathbf a|^2|\mathbf b|^2(1-\cos^2\theta)\\
+&=|\mathbf a|^2|\mathbf b|^2\sin^2\theta.
+\end{aligned}\]
+Lấy căn hai vế và chú ý $\sqrt{\sin^2\theta}=\sin\theta$ vì $\sin\theta\ge0$ khi $0\le\theta\le\pi$, ta có
+\[|\mathbf a\times\mathbf b|=|\mathbf a|\,|\mathbf b|\sin\theta.\]
+\textbf{10. Hệ quả.} Hai vectơ khác không $\mathbf a$, $\mathbf b$ song song khi và chỉ khi
+\[\mathbf a\times\mathbf b=\mathbf0.\]
+\textit{Chứng minh.} Hai vectơ khác không song song khi và chỉ khi $\theta=0$ hoặc $\pi$. Trong cả hai trường hợp, $\sin\theta=0$, nên $|\mathbf a\times\mathbf b|=0$, do đó $\mathbf a\times\mathbf b=\mathbf0$.
+
+Vì một vectơ được xác định hoàn toàn bởi độ lớn và hướng, với $\mathbf a$, $\mathbf b$ không song song, ta có thể nói $\mathbf a\times\mathbf b$ là vectơ vuông góc với cả hai, có chiều xác định theo quy tắc bàn tay phải và độ dài $|\mathbf a|\,|\mathbf b|\sin\theta$. Đây cũng chính là cách các nhà vật lý định nghĩa tích có hướng.
+
+Ý nghĩa hình học của Định lý 9 được thấy trong Hình 2. Nếu $\mathbf a$, $\mathbf b$ có cùng điểm đầu, chúng xác định một hình bình hành có đáy $|\mathbf a|$, chiều cao $|\mathbf b|\sin\theta$ và diện tích
+\[A=|\mathbf a|(|\mathbf b|\sin\theta)=|\mathbf a\times\mathbf b|.\]
+\fig[.36]{fig02}{Hình 2. Đặc trưng hình học của $\mathbf a\times\mathbf b$.}
+\textbf{Độ dài của tích có hướng $\mathbf a\times\mathbf b$ bằng diện tích hình bình hành do $\mathbf a$, $\mathbf b$ xác định.}
+\ex{3} Tìm một vectơ vuông góc với mặt phẳng đi qua $P(1,4,6)$, $Q(-2,5,-1)$, $R(1,-1,1)$.
+\sol Vectơ $\overrightarrow{PQ}\times\overrightarrow{PR}$ vuông góc với cả $\overrightarrow{PQ}$, $\overrightarrow{PR}$, nên vuông góc với mặt phẳng qua $P,Q,R$. Theo (12.2.1),
+\[\overrightarrow{PQ}=(-2-1)\mathbf i+(5-4)\mathbf j+(-1-6)\mathbf k=-3\mathbf i+\mathbf j-7\mathbf k,\]
+\[\overrightarrow{PR}=(1-1)\mathbf i+(-1-4)\mathbf j+(1-6)\mathbf k=-5\mathbf j-5\mathbf k.\]
+Ta tính tích có hướng:
+\[\begin{aligned}
+\overrightarrow{PQ}\times\overrightarrow{PR}&=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\-3&1&-7\\0&-5&-5\end{vmatrix}\\
+&=(-5-35)\mathbf i-(15-0)\mathbf j+(15-0)\mathbf k\\
+&=-40\mathbf i-15\mathbf j+15\mathbf k.
+\end{aligned}\]
+Vậy $\langle-40,-15,15\rangle$ vuông góc với mặt phẳng đã cho. Mọi bội vô hướng khác không của nó, chẳng hạn $\langle-8,-3,3\rangle$, cũng vuông góc với mặt phẳng.
+\ex{4} Tìm diện tích tam giác có các đỉnh $P(1,4,6)$, $Q(-2,5,-1)$, $R(1,-1,1)$.
+\sol Trong Ví dụ 3, ta đã tính $\overrightarrow{PQ}\times\overrightarrow{PR}=\langle-40,-15,15\rangle$. Diện tích hình bình hành có hai cạnh kề $PQ$, $PR$ là độ dài của tích có hướng này:
+\[|\overrightarrow{PQ}\times\overrightarrow{PR}|=\sqrt{(-40)^2+(-15)^2+15^2}=5\sqrt{82}.\]
+Diện tích $A$ của tam giác $PQR$ bằng một nửa diện tích hình bình hành, tức $\frac52\sqrt{82}$.
+
+Áp dụng các Định lý 8, 9 cho các vectơ cơ sở chuẩn $\mathbf i$, $\mathbf j$, $\mathbf k$ với $\theta=\pi/2$, ta thu được
+\[\mathbf i\times\mathbf j=\mathbf k,\qquad\mathbf j\times\mathbf k=\mathbf i,\qquad\mathbf k\times\mathbf i=\mathbf j,\]
+\[\mathbf j\times\mathbf i=-\mathbf k,\qquad\mathbf k\times\mathbf j=-\mathbf i,\qquad\mathbf i\times\mathbf k=-\mathbf j.\]
+Chú ý rằng $\mathbf i\times\mathbf j\ne\mathbf j\times\mathbf i$. Vậy \textbf{tích có hướng không có tính giao hoán}. Ngoài ra,
+\[\mathbf i\times(\mathbf i\times\mathbf j)=\mathbf i\times\mathbf k=-\mathbf j,\]
+trong khi
+\[(\mathbf i\times\mathbf i)\times\mathbf j=\mathbf0\times\mathbf j=\mathbf0.\]
+Do đó, tính kết hợp của phép nhân nói chung cũng không đúng:
+\[(\mathbf a\times\mathbf b)\times\mathbf c\ne\mathbf a\times(\mathbf b\times\mathbf c)\quad\text{nói chung}.\]
+Tuy nhiên, một số quy tắc đại số thông thường vẫn đúng. Định lý sau tổng hợp các tính chất của tích có hướng.
+
+\textbf{11. Các tính chất của tích có hướng.} Nếu $\mathbf a$, $\mathbf b$, $\mathbf c$ là các vectơ và $c$ là vô hướng thì
+\[\begin{aligned}
+1.\quad &\mathbf a\times\mathbf b=-\mathbf b\times\mathbf a,\\
+2.\quad &(c\mathbf a)\times\mathbf b=c(\mathbf a\times\mathbf b)=\mathbf a\times(c\mathbf b),\\
+3.\quad &\mathbf a\times(\mathbf b+\mathbf c)=\mathbf a\times\mathbf b+\mathbf a\times\mathbf c,\\
+4.\quad &(\mathbf a+\mathbf b)\times\mathbf c=\mathbf a\times\mathbf c+\mathbf b\times\mathbf c,\\
+5.\quad &\mathbf a\cdot(\mathbf b\times\mathbf c)=(\mathbf a\times\mathbf b)\cdot\mathbf c,\\
+6.\quad &\mathbf a\times(\mathbf b\times\mathbf c)=(\mathbf a\cdot\mathbf c)\mathbf b-(\mathbf a\cdot\mathbf b)\mathbf c.
+\end{aligned}\]
+Có thể chứng minh bằng cách viết vectơ theo thành phần và dùng định nghĩa tích có hướng. Ta chứng minh Tính chất 5; các chứng minh còn lại dành làm bài tập.
+
+\textit{Chứng minh Tính chất 5.} Nếu $\mathbf a=\langle a_1,a_2,a_3\rangle$, $\mathbf b=\langle b_1,b_2,b_3\rangle$, $\mathbf c=\langle c_1,c_2,c_3\rangle$ thì
+\[\begin{aligned}
+\mathbf a\cdot(\mathbf b\times\mathbf c)&=a_1(b_2c_3-b_3c_2)+a_2(b_3c_1-b_1c_3)+a_3(b_1c_2-b_2c_1)\\
+&=a_1b_2c_3-a_1b_3c_2+a_2b_3c_1-a_2b_1c_3+a_3b_1c_2-a_3b_2c_1\\
+&=(a_2b_3-a_3b_2)c_1+(a_3b_1-a_1b_3)c_2+(a_1b_2-a_2b_1)c_3\\
+&=(\mathbf a\times\mathbf b)\cdot\mathbf c.
+\end{aligned}\tag{12}\]
+\section*{Các tích ba}
+Tích $\mathbf a\cdot(\mathbf b\times\mathbf c)$ trong Tính chất 5 được gọi là \textbf{tích hỗn tạp} (tích ba vô hướng) của các vectơ $\mathbf a$, $\mathbf b$, $\mathbf c$. Từ (12), ta có thể viết dưới dạng định thức:
+\[\mathbf a\cdot(\mathbf b\times\mathbf c)=\begin{vmatrix}a_1&a_2&a_3\\b_1&b_2&b_3\\c_1&c_2&c_3\end{vmatrix}.\tag{13}\]
+Ý nghĩa hình học được thấy khi xét hình hộp do $\mathbf a$, $\mathbf b$, $\mathbf c$ xác định (Hình 3). Diện tích hình bình hành đáy là $A=|\mathbf b\times\mathbf c|$. Nếu $\theta$ là góc giữa $\mathbf a$ và $\mathbf b\times\mathbf c$ thì chiều cao $h=|\mathbf a|\,|\cos\theta|$. (Phải dùng $|\cos\theta|$ thay cho $\cos\theta$ để xét cả trường hợp $\theta>\pi/2$.) Do đó, thể tích hình hộp là
+\[V=Ah=|\mathbf b\times\mathbf c|\,|\mathbf a|\,|\cos\theta|=|\mathbf a\cdot(\mathbf b\times\mathbf c)|\]
+(theo Định lý 12.3.3). Vậy ta đã chứng minh công thức sau.
+\fig[.43]{fig03}{Hình 3. Hình hộp do ba vectơ xác định.}
+\textbf{14.} Thể tích hình hộp do các vectơ $\mathbf a$, $\mathbf b$, $\mathbf c$ xác định bằng giá trị tuyệt đối của tích hỗn tạp:
+\[V=|\mathbf a\cdot(\mathbf b\times\mathbf c)|.\tag{14}\]
+Nếu dùng (14) và thấy thể tích bằng 0 thì các vectơ phải nằm trong cùng một mặt phẳng, tức chúng \textbf{đồng phẳng}.
+\ex{5} Dùng tích hỗn tạp để chứng minh các vectơ $\mathbf a=\langle1,4,-7\rangle$, $\mathbf b=\langle2,-1,4\rangle$, $\mathbf c=\langle0,-9,18\rangle$ đồng phẳng.
+\sol Theo (13),
+\[\begin{aligned}
+\mathbf a\cdot(\mathbf b\times\mathbf c)&=\begin{vmatrix}1&4&-7\\2&-1&4\\0&-9&18\end{vmatrix}\\
+&=1\begin{vmatrix}-1&4\\-9&18\end{vmatrix}-4\begin{vmatrix}2&4\\0&18\end{vmatrix}-7\begin{vmatrix}2&-1\\0&-9\end{vmatrix}\\
+&=1(18)-4(36)-7(-18)=0.
+\end{aligned}\]
+Vì vậy, theo (14), thể tích hình hộp bằng 0. Điều này có nghĩa $\mathbf a$, $\mathbf b$, $\mathbf c$ đồng phẳng.
+
+Tích $\mathbf a\times(\mathbf b\times\mathbf c)$ trong Tính chất 6 được gọi là \textbf{tích ba vectơ}. Tính chất này sẽ được dùng để suy ra định luật Kepler thứ nhất về chuyển động hành tinh ở Chương 13. Chứng minh được dành ở Bài tập 50.
+\section*{Ứng dụng mômen lực}
+Khái niệm tích có hướng thường xuất hiện trong vật lý. Xét lực $\mathbf F$ tác dụng lên vật rắn tại điểm có vectơ vị trí $\mathbf r$. (Chẳng hạn, siết một bu lông bằng lực tác dụng lên cờ lê như Hình 4 sẽ tạo tác dụng quay.) \textbf{Mômen lực} $\boldsymbol\tau$ đối với gốc tọa độ được định nghĩa là tích có hướng của vectơ vị trí và vectơ lực:
+\[\boldsymbol\tau=\mathbf r\times\mathbf F.\]
+Nó đo xu hướng làm vật quay quanh gốc tọa độ. Hướng của vectơ mômen lực chỉ trục quay. Theo Định lý 9, độ lớn của mômen lực là
+\[|\boldsymbol\tau|=|\mathbf r\times\mathbf F|=|\mathbf r|\,|\mathbf F|\sin\theta,\]
+trong đó $\theta$ là góc giữa vectơ vị trí và vectơ lực. Chỉ thành phần của $\mathbf F$ vuông góc với $\mathbf r$, tức $|\mathbf F|\sin\theta$, mới gây quay. Độ lớn mômen lực bằng diện tích hình bình hành do $\mathbf r$, $\mathbf F$ xác định.
+\fig[.37]{fig04}{Hình 4. Mômen lực $\boldsymbol\tau=\mathbf r\times\mathbf F$.}
+\ex{6} Một bu lông được siết bằng lực 40 N tác dụng lên cờ lê dài 0.25 m như Hình 5. Tìm độ lớn mômen lực đối với tâm bu lông.
+\fig[.41]{fig05}{Hình 5. Lực 40 N tác dụng lên cờ lê.}
+\sol Độ lớn của vectơ mômen lực là
+\[\begin{aligned}
+|\boldsymbol\tau|&=|\mathbf r\times\mathbf F|=|\mathbf r|\,|\mathbf F|\sin75^\circ=(0.25)(40)\sin75^\circ\\
+&=10\sin75^\circ\approx9.66\text{ N}\cdot\text{m}.
+\end{aligned}\]
+Nếu bu lông có ren phải thì bản thân vectơ mômen lực là
+\[\boldsymbol\tau=|\boldsymbol\tau|\mathbf n\approx9.66\mathbf n,\]
+trong đó $\mathbf n$ là vectơ đơn vị hướng vào phía trong trang giấy (theo quy tắc bàn tay phải).
+\clearpage
+\section*{12.4 — Bài tập}
+\group{1–7. Tìm tích có hướng $\mathbf a\times\mathbf b$ và kiểm tra nó trực giao với cả $\mathbf a$, $\mathbf b$.}
+\bt{1} $\mathbf a=\langle2,3,0\rangle$, $\mathbf b=\langle1,0,5\rangle$.
+\bt{2} $\mathbf a=\langle4,3,-2\rangle$, $\mathbf b=\langle2,-1,1\rangle$.
+\bt{3} $\mathbf a=2\mathbf j-4\mathbf k$, $\mathbf b=-\mathbf i+3\mathbf j+\mathbf k$.
+\bt{4} $\mathbf a=3\mathbf i+3\mathbf j-3\mathbf k$, $\mathbf b=3\mathbf i-3\mathbf j+3\mathbf k$.
+\bt{5} $\mathbf a=\frac12\mathbf i+\frac13\mathbf j+\frac14\mathbf k$, $\mathbf b=\mathbf i+2\mathbf j-3\mathbf k$.
+\bt{6} $\mathbf a=t\mathbf i+\cos t\,\mathbf j+\sin t\,\mathbf k$, $\mathbf b=\mathbf i-\sin t\,\mathbf j+\cos t\,\mathbf k$.
+\bt{7} $\mathbf a=\langle t^3,t^2,t\rangle$, $\mathbf b=\langle t,2t,3t\rangle$.
+\bt{8} Nếu $\mathbf a=\mathbf i-2\mathbf k$, $\mathbf b=\mathbf j+\mathbf k$, hãy tìm $\mathbf a\times\mathbf b$. Phác họa $\mathbf a$, $\mathbf b$, $\mathbf a\times\mathbf b$ như các vectơ xuất phát từ gốc tọa độ.
+\group{9–12. Tìm vectơ bằng các tính chất của tích có hướng, không dùng định thức.}
+\bt{9} $(\mathbf i\times\mathbf j)\times\mathbf k$.
+\bt{10} $\mathbf k\times(\mathbf i-2\mathbf j)$.
+\bt{11} $(\mathbf j-\mathbf k)\times(\mathbf k-\mathbf i)$.
+\bt{12} $(\mathbf i+\mathbf j)\times(\mathbf i-\mathbf j)$.
+\bt{13} Cho biết mỗi biểu thức có nghĩa hay không. Nếu không, giải thích vì sao. Nếu có, cho biết nó là vectơ hay vô hướng.
+
+(a) $\mathbf a\cdot(\mathbf b\times\mathbf c)$.\quad (b) $\mathbf a\times(\mathbf b\cdot\mathbf c)$.
+
+(c) $\mathbf a\times(\mathbf b\times\mathbf c)$.\quad (d) $\mathbf a\cdot(\mathbf b\cdot\mathbf c)$.
+
+(e) $(\mathbf a\cdot\mathbf b)\times(\mathbf c\cdot\mathbf d)$.\quad (f) $(\mathbf a\times\mathbf b)\cdot(\mathbf c\times\mathbf d)$.
+\group{14–15. Tìm $|\mathbf u\times\mathbf v|$ và xác định $\mathbf u\times\mathbf v$ hướng vào hay ra khỏi trang giấy.}
+\bt{14} Các vectơ như hình.
+\fig[.28]{ex14}{Hình dùng trong Bài tập 14.}
+\bt{15} Các vectơ như hình.
+\fig[.33]{ex15}{Hình dùng trong Bài tập 15.}
+\bt{16} Hình vẽ cho vectơ $\mathbf a$ trong mặt phẳng $xy$ và vectơ $\mathbf b$ cùng hướng với $\mathbf k$, với $|\mathbf a|=3$, $|\mathbf b|=2$.
+
+(a) Tìm $|\mathbf a\times\mathbf b|$.
+
+(b) Dùng quy tắc bàn tay phải để xác định các thành phần của $\mathbf a\times\mathbf b$ là dương, âm hay bằng 0.
+\fig[.32]{ex16}{Hình dùng trong Bài tập 16.}
+\bt{17} Nếu $\mathbf a=\langle2,-1,3\rangle$, $\mathbf b=\langle4,2,1\rangle$, hãy tìm $\mathbf a\times\mathbf b$ và $\mathbf b\times\mathbf a$.
+\bt{18} Nếu $\mathbf a=\langle1,0,1\rangle$, $\mathbf b=\langle2,1,-1\rangle$, $\mathbf c=\langle0,1,3\rangle$, hãy chứng minh $\mathbf a\times(\mathbf b\times\mathbf c)\ne(\mathbf a\times\mathbf b)\times\mathbf c$.
+\bt{19} Tìm hai vectơ đơn vị trực giao với cả $\langle3,2,1\rangle$ và $\langle-1,1,0\rangle$.
+\bt{20} Tìm hai vectơ đơn vị trực giao với cả $\mathbf j-\mathbf k$ và $\mathbf i+\mathbf j$.
+\bt{21} Chứng minh $\mathbf0\times\mathbf a=\mathbf0=\mathbf a\times\mathbf0$ với mọi $\mathbf a$ trong $V_3$.
+\bt{22} Chứng minh $(\mathbf a\times\mathbf b)\cdot\mathbf b=0$ với mọi $\mathbf a$, $\mathbf b$ trong $V_3$.
+\group{23–26. Chứng minh tính chất được chỉ định của tích có hướng (Định lý 11).}
+\bt{23} Tính chất 1: $\mathbf a\times\mathbf b=-\mathbf b\times\mathbf a$.
+\bt{24} Tính chất 2: $(c\mathbf a)\times\mathbf b=c(\mathbf a\times\mathbf b)=\mathbf a\times(c\mathbf b)$.
+\bt{25} Tính chất 3: $\mathbf a\times(\mathbf b+\mathbf c)=\mathbf a\times\mathbf b+\mathbf a\times\mathbf c$.
+\bt{26} Tính chất 4: $(\mathbf a+\mathbf b)\times\mathbf c=\mathbf a\times\mathbf c+\mathbf b\times\mathbf c$.
+\bt{27} Tìm diện tích hình bình hành có các đỉnh $A(-3,0)$, $B(-1,3)$, $C(5,2)$, $D(3,-1)$.
+\bt{28} Tìm diện tích hình bình hành có các đỉnh $P(1,0,2)$, $Q(3,3,3)$, $R(7,5,8)$, $S(5,2,7)$.
+\group{29–32. (a) Tìm một vectơ khác không trực giao với mặt phẳng qua $P,Q,R$; (b) tìm diện tích tam giác $PQR$.}
+\bt{29} $P(3,1,1)$, $Q(5,2,4)$, $R(8,5,3)$.
+\bt{30} $P(-2,0,4)$, $Q(1,3,-2)$, $R(0,3,5)$.
+\bt{31} $P(7,-2,0)$, $Q(3,1,3)$, $R(4,-4,2)$.
+\bt{32} $P(2,-3,4)$, $Q(-1,-2,2)$, $R(3,1,-3)$.
+\group{33–34. Tìm thể tích hình hộp do các vectơ $\mathbf a$, $\mathbf b$, $\mathbf c$ xác định.}
+\bt{33} $\mathbf a=\langle1,2,3\rangle$, $\mathbf b=\langle-1,1,2\rangle$, $\mathbf c=\langle2,1,4\rangle$.
+\bt{34} $\mathbf a=\mathbf i+\mathbf j$, $\mathbf b=\mathbf j+\mathbf k$, $\mathbf c=\mathbf i+\mathbf j+\mathbf k$.
+\group{35–36. Tìm thể tích hình hộp có các cạnh kề $PQ$, $PR$, $PS$.}
+\bt{35} $P(-2,1,0)$, $Q(2,3,2)$, $R(1,4,-1)$, $S(3,6,1)$.
+\bt{36} $P(3,0,1)$, $Q(-1,2,5)$, $R(5,1,-1)$, $S(0,4,2)$.
+\bt{37} Dùng tích hỗn tạp để kiểm tra các vectơ $\mathbf u=\mathbf i+5\mathbf j-2\mathbf k$, $\mathbf v=3\mathbf i-\mathbf j$, $\mathbf w=5\mathbf i+9\mathbf j-4\mathbf k$ đồng phẳng.
+\bt{38} Dùng tích hỗn tạp để xác định các điểm $A(1,3,2)$, $B(3,-1,6)$, $C(5,2,0)$, $D(3,6,-4)$ có cùng thuộc một mặt phẳng hay không.
+\bt{39} Bàn đạp xe đạp bị chân đẩy bởi lực 60 N như hình. Tay quay bàn đạp dài 18 cm. Tìm độ lớn mômen lực đối với $P$.
+\fig[.35]{ex39}{Hình dùng trong Bài tập 39.}
+\bt{40} (a) Một lực nằm ngang 20 lb tác dụng lên tay nắm của cần chuyển số như hình. Tìm độ lớn mômen lực đối với điểm tựa $P$.
+
+(b) Tìm độ lớn mômen lực đối với $P$ nếu cùng lực đó tác dụng tại chỗ gấp khúc $Q$ của cần.
+\fig[.44]{ex40}{Hình dùng trong Bài tập 40.}
+\bt{41} Một cờ lê dài 30 cm nằm dọc nửa trục $y$ dương và kẹp một bu lông tại gốc tọa độ. Lực tác dụng theo hướng $\langle0,3,-4\rangle$ tại đầu cờ lê. Tìm độ lớn lực cần thiết để tạo mômen 100 N$\cdot$m lên bu lông.
+\bt{42} Cho $\mathbf v=5\mathbf j$, và $\mathbf u$ là vectơ độ dài 3 xuất phát từ gốc tọa độ, quay trong mặt phẳng $xy$. Tìm giá trị lớn nhất, nhỏ nhất của độ dài $\mathbf u\times\mathbf v$. Vectơ $\mathbf u\times\mathbf v$ chỉ theo hướng nào?
+\bt{43} Nếu $\mathbf a\cdot\mathbf b=\sqrt3$ và $\mathbf a\times\mathbf b=\langle1,2,2\rangle$, hãy tìm góc giữa $\mathbf a$, $\mathbf b$.
+\bt{44} (a) Tìm tất cả các vectơ $\mathbf v$ sao cho
+\[\langle1,2,1\rangle\times\mathbf v=\langle3,1,-5\rangle.\]
+(b) Giải thích vì sao không có vectơ $\mathbf v$ sao cho
+\[\langle1,2,1\rangle\times\mathbf v=\langle3,1,5\rangle.\]
+\bt{45} \textbf{Khoảng cách từ một điểm đến một đường thẳng.} Cho $P$ không thuộc đường thẳng $L$ qua $Q,R$.
+
+(a) Chứng minh khoảng cách $d$ từ $P$ đến $L$ là
+\[d=\frac{|\mathbf a\times\mathbf b|}{|\mathbf a|},\]
+trong đó $\mathbf a=\overrightarrow{QR}$, $\mathbf b=\overrightarrow{QP}$.
+
+(b) Dùng công thức ở (a) để tìm khoảng cách từ $P(1,1,1)$ đến đường thẳng qua $Q(0,6,8)$, $R(-1,4,7)$.
+\bt{46} \textbf{Khoảng cách từ một điểm đến một mặt phẳng.} Cho $P$ không thuộc mặt phẳng qua $Q,R,S$.
+
+(a) Chứng minh khoảng cách $d$ từ $P$ đến mặt phẳng là
+\[d=\frac{|\mathbf a\cdot(\mathbf b\times\mathbf c)|}{|\mathbf a\times\mathbf b|},\]
+trong đó $\mathbf a=\overrightarrow{QR}$, $\mathbf b=\overrightarrow{QS}$, $\mathbf c=\overrightarrow{QP}$.
+
+(b) Dùng công thức ở (a) để tìm khoảng cách từ $P(2,1,4)$ đến mặt phẳng qua $Q(1,0,0)$, $R(0,2,0)$, $S(0,0,3)$.
+\bt{47} Chứng minh $|\mathbf a\times\mathbf b|^2=|\mathbf a|^2|\mathbf b|^2-(\mathbf a\cdot\mathbf b)^2$.
+\bt{48} Nếu $\mathbf a+\mathbf b+\mathbf c=\mathbf0$, hãy chứng minh
+\[\mathbf a\times\mathbf b=\mathbf b\times\mathbf c=\mathbf c\times\mathbf a.\]
+\bt{49} Chứng minh $(\mathbf a-\mathbf b)\times(\mathbf a+\mathbf b)=2(\mathbf a\times\mathbf b)$.
+\bt{50} Chứng minh Tính chất 6 của tích có hướng, tức là
+\[\mathbf a\times(\mathbf b\times\mathbf c)=(\mathbf a\cdot\mathbf c)\mathbf b-(\mathbf a\cdot\mathbf b)\mathbf c.\]
+\bt{51} Dùng Bài tập 50 để chứng minh
+\[\mathbf a\times(\mathbf b\times\mathbf c)+\mathbf b\times(\mathbf c\times\mathbf a)+\mathbf c\times(\mathbf a\times\mathbf b)=\mathbf0.\]
+\bt{52} Chứng minh
+\[(\mathbf a\times\mathbf b)\cdot(\mathbf c\times\mathbf d)=\begin{vmatrix}\mathbf a\cdot\mathbf c&\mathbf a\cdot\mathbf d\\\mathbf b\cdot\mathbf c&\mathbf b\cdot\mathbf d\end{vmatrix}.\]
+\bt{53} Giả sử $\mathbf a\ne\mathbf0$.
+
+(a) Nếu $\mathbf a\cdot\mathbf b=\mathbf a\cdot\mathbf c$, có suy ra $\mathbf b=\mathbf c$ không?
+
+(b) Nếu $\mathbf a\times\mathbf b=\mathbf a\times\mathbf c$, có suy ra $\mathbf b=\mathbf c$ không?
+
+(c) Nếu $\mathbf a\cdot\mathbf b=\mathbf a\cdot\mathbf c$ và $\mathbf a\times\mathbf b=\mathbf a\times\mathbf c$, có suy ra $\mathbf b=\mathbf c$ không?
+\bt{54} Nếu $\mathbf v_1$, $\mathbf v_2$, $\mathbf v_3$ là các vectơ không đồng phẳng, đặt
+\[\mathbf k_1=\frac{\mathbf v_2\times\mathbf v_3}{\mathbf v_1\cdot(\mathbf v_2\times\mathbf v_3)},\qquad\mathbf k_2=\frac{\mathbf v_3\times\mathbf v_1}{\mathbf v_1\cdot(\mathbf v_2\times\mathbf v_3)},\]
+\[\mathbf k_3=\frac{\mathbf v_1\times\mathbf v_2}{\mathbf v_1\cdot(\mathbf v_2\times\mathbf v_3)}.\]
+(Các vectơ này xuất hiện trong tinh thể học. Những vectơ dạng $n_1\mathbf v_1+n_2\mathbf v_2+n_3\mathbf v_3$, với mỗi $n_i$ là số nguyên, tạo thành một mạng tinh thể. Các vectơ viết tương tự theo $\mathbf k_1$, $\mathbf k_2$, $\mathbf k_3$ tạo thành \textbf{mạng đảo}.)
+
+(a) Chứng minh $\mathbf k_i$ vuông góc với $\mathbf v_j$ nếu $i\ne j$.
+
+(b) Chứng minh $\mathbf k_i\cdot\mathbf v_i=1$ với $i=1,2,3$.
+
+(c) Chứng minh $\mathbf k_1\cdot(\mathbf k_2\times\mathbf k_3)=\dfrac1{\mathbf v_1\cdot(\mathbf v_2\times\mathbf v_3)}$.
+
+\end{document}

@@ -1,0 +1,352 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; §12.5}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small §12.5}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §12.5 — Phương trình đường thẳng\\và mặt phẳng}\end{center}
+\section*{Đường thẳng}
+Một đường thẳng trong mặt phẳng $xy$ được xác định khi biết một điểm trên nó và hướng của nó (hệ số góc hoặc góc nghiêng). Khi đó, ta có thể viết phương trình đường thẳng dưới dạng điểm–hệ số góc.
+
+Tương tự, đường thẳng $L$ trong không gian ba chiều được xác định khi biết một điểm $P_0(x_0,y_0,z_0)$ trên $L$ và hướng của $L$, được mô tả thuận tiện bằng một vectơ $\mathbf v$ song song với đường thẳng. Gọi $P(x,y,z)$ là điểm tùy ý trên $L$, và $\mathbf r_0$, $\mathbf r$ là các vectơ vị trí của $P_0$, $P$ (tức có các biểu diễn $\overrightarrow{OP_0}$, $\overrightarrow{OP}$). Nếu $\mathbf a$ có biểu diễn $\overrightarrow{P_0P}$ như Hình 1 thì quy tắc tam giác cho $\mathbf r=\mathbf r_0+\mathbf a$.
+\fig[.47]{fig01}{Hình 1. Điểm và vectơ chỉ phương xác định đường thẳng.}
+Vì $\mathbf a$, $\mathbf v$ song song, tồn tại vô hướng $t$ sao cho $\mathbf a=t\mathbf v$. Do đó,
+\[\mathbf r=\mathbf r_0+t\mathbf v.\tag{1}\]
+Đây là một \textbf{phương trình vectơ} của $L$. Mỗi giá trị của \textbf{tham số} $t$ cho vectơ vị trí $\mathbf r$ của một điểm trên $L$. Nói cách khác, khi $t$ thay đổi, điểm cuối của $\mathbf r$ vạch nên đường thẳng. Như Hình 2, $t>0$ tương ứng với các điểm trên $L$ ở một phía của $P_0$, còn $t<0$ tương ứng với các điểm ở phía đối diện.
+\fig[.39]{fig02}{Hình 2. Các vị trí ứng với $t<0$, $t=0$ và $t>0$.}
+Nếu vectơ xác định hướng được viết $\mathbf v=\langle a,b,c\rangle$ thì $t\mathbf v=\langle ta,tb,tc\rangle$. Viết $\mathbf r=\langle x,y,z\rangle$, $\mathbf r_0=\langle x_0,y_0,z_0\rangle$, phương trình (1) trở thành
+\[\langle x,y,z\rangle=\langle x_0+ta,y_0+tb,z_0+tc\rangle.\]
+Hai vectơ bằng nhau khi và chỉ khi các thành phần tương ứng bằng nhau. Vì vậy, ta có ba phương trình vô hướng
+\[x=x_0+at,\qquad y=y_0+bt,\qquad z=z_0+ct,\qquad t\in\mathbb R.\]
+Chúng được gọi là \textbf{phương trình tham số} của đường thẳng $L$ qua $P_0(x_0,y_0,z_0)$ và song song với $\mathbf v=\langle a,b,c\rangle$. Mỗi giá trị của $t$ cho một điểm $(x,y,z)$ trên $L$.
+
+\textbf{2.} Phương trình tham số của đường thẳng qua $(x_0,y_0,z_0)$ và song song với \textbf{vectơ chỉ phương} $\langle a,b,c\rangle$ là
+\[x=x_0+at,\qquad y=y_0+bt,\qquad z=z_0+ct.\tag{2}\]
+\ex{1} (a) Tìm phương trình vectơ và phương trình tham số của đường thẳng qua $(5,1,3)$ và song song với $\mathbf i+4\mathbf j-2\mathbf k$.
+
+(b) Tìm hai điểm khác trên đường thẳng.
+\sol (a) Ở đây $\mathbf r_0=\langle5,1,3\rangle=5\mathbf i+\mathbf j+3\mathbf k$, $\mathbf v=\mathbf i+4\mathbf j-2\mathbf k$, nên (1) trở thành
+\[\mathbf r=(5\mathbf i+\mathbf j+3\mathbf k)+t(\mathbf i+4\mathbf j-2\mathbf k),\]
+hay
+\[\mathbf r=(5+t)\mathbf i+(1+4t)\mathbf j+(3-2t)\mathbf k.\]
+Các phương trình tham số là
+\[x=5+t,\qquad y=1+4t,\qquad z=3-2t.\]
+(b) Chọn $t=1$, ta được $x=6$, $y=5$, $z=1$, nên $(6,5,1)$ là một điểm trên đường thẳng. Tương tự, $t=-1$ cho điểm $(4,-3,5)$.
+\fig[.41]{fig03}{Hình 3. Đường thẳng $L$ trong Ví dụ 1, điểm đã cho và vectơ chỉ phương.}
+Phương trình vectơ và phương trình tham số của một đường thẳng không duy nhất. Nếu thay điểm, tham số hoặc chọn một vectơ song song khác, các phương trình sẽ thay đổi. Chẳng hạn, thay $(5,1,3)$ bằng $(6,5,1)$ trong Ví dụ 1, ta được
+\[x=6+t,\qquad y=5+4t,\qquad z=1-2t.\]
+Hoặc giữ điểm $(5,1,3)$ nhưng chọn vectơ song song $2\mathbf i+8\mathbf j-4\mathbf k$, ta thu được
+\[x=5+2t,\qquad y=1+8t,\qquad z=3-4t.\]
+Nói chung, nếu $\mathbf v=\langle a,b,c\rangle$ được dùng để mô tả hướng của $L$ thì $a,b,c$ được gọi là các \textbf{số chỉ phương} của $L$. Vì mọi vectơ song song với $\mathbf v$ đều có thể dùng được, ba số bất kỳ tỉ lệ với $a,b,c$ cũng tạo thành một bộ số chỉ phương của $L$.
+
+Một cách khác để mô tả $L$ là khử tham số $t$ từ (2). Nếu $a,b,c$ đều khác 0, giải từng phương trình theo $t$:
+\[t=\frac{x-x_0}a,\qquad t=\frac{y-y_0}b,\qquad t=\frac{z-z_0}c.\]
+Đồng nhất các kết quả, ta được
+\[\frac{x-x_0}a=\frac{y-y_0}b=\frac{z-z_0}c.\tag{3}\]
+Đây là \textbf{phương trình chính tắc} của $L$. Các số $a,b,c$ ở mẫu là các số chỉ phương, tức các thành phần của một vectơ song song với $L$. Nếu một trong ba số bằng 0, ta vẫn khử được $t$. Ví dụ, nếu $a=0$, có thể viết
+\[x=x_0,\qquad\frac{y-y_0}b=\frac{z-z_0}c.\]
+Điều này có nghĩa $L$ nằm trong mặt phẳng thẳng đứng $x=x_0$.
+\ex{2} (a) Tìm phương trình tham số và phương trình chính tắc của đường thẳng qua $A(2,4,-3)$ và $B(3,-1,1)$.
+
+(b) Đường thẳng cắt mặt phẳng $xy$ tại điểm nào?
+\sol (a) Ta không được cho trực tiếp vectơ song song với đường thẳng, nhưng vectơ $\mathbf v$ có biểu diễn $\overrightarrow{AB}$ song song với nó và
+\[\mathbf v=\langle3-2,-1-4,1-(-3)\rangle=\langle1,-5,4\rangle.\]
+Vậy các số chỉ phương là $a=1$, $b=-5$, $c=4$. Chọn $(2,4,-3)$ làm $P_0$, các phương trình tham số (2) là
+\[x=2+t,\qquad y=4-5t,\qquad z=-3+4t,\]
+và các phương trình chính tắc (3) là
+\[\frac{x-2}1=\frac{y-4}{-5}=\frac{z+3}4.\]
+(b) Đường thẳng cắt mặt phẳng $xy$ khi $z=0$. Từ phương trình tham số, $z=-3+4t=0$, suy ra $t=\frac34$. Dùng giá trị này, $x=2+\frac34=\frac{11}4$, $y=4-5(\frac34)=\frac14$. Vậy giao điểm là $(\frac{11}4,\frac14,0)$.
+\fig[.39]{fig04}{Hình 4. Đường thẳng $L$ trong Ví dụ 2 và giao điểm $P$ với mặt phẳng $xy$.}
+Một cách khác: đặt $z=0$ trong phương trình chính tắc, ta được
+\[\frac{x-2}1=\frac{y-4}{-5}=\frac34,\]
+vẫn cho $x=\frac{11}4$, $y=\frac14$.
+
+Tổng quát, cách làm của Ví dụ 2 cho thấy các số chỉ phương của đường thẳng qua $P_0(x_0,y_0,z_0)$, $P_1(x_1,y_1,z_1)$ là $x_1-x_0$, $y_1-y_0$, $z_1-z_0$, nên phương trình chính tắc là
+\[\frac{x-x_0}{x_1-x_0}=\frac{y-y_0}{y_1-y_0}=\frac{z-z_0}{z_1-z_0}.\]
+Ta thường chỉ cần mô tả một đoạn thẳng thay vì cả đường thẳng. Chẳng hạn, mô tả đoạn $AB$ trong Ví dụ 2 như thế nào? Đặt $t=0$ trong các phương trình tham số ở Ví dụ 2(a), ta được $(2,4,-3)$; đặt $t=1$, ta được $(3,-1,1)$. Vậy đoạn $AB$ được mô tả bởi
+\[x=2+t,\quad y=4-5t,\quad z=-3+4t,\qquad0\le t\le1,\]
+hoặc phương trình vectơ tương ứng
+\[\mathbf r(t)=\langle2+t,4-5t,-3+4t\rangle,\qquad0\le t\le1.\]
+Theo (1), đường thẳng qua điểm cuối của $\mathbf r_0$ theo hướng $\mathbf v$ có phương trình $\mathbf r=\mathbf r_0+t\mathbf v$. Nếu nó còn qua điểm cuối của $\mathbf r_1$, ta có thể chọn $\mathbf v=\mathbf r_1-\mathbf r_0$, nên
+\[\mathbf r=\mathbf r_0+t(\mathbf r_1-\mathbf r_0)=(1-t)\mathbf r_0+t\mathbf r_1.\]
+Đoạn thẳng từ $\mathbf r_0$ đến $\mathbf r_1$ ứng với $0\le t\le1$.
+
+\textbf{4.} Đoạn thẳng từ $\mathbf r_0$ đến $\mathbf r_1$ được cho bởi
+\[\mathbf r(t)=(1-t)\mathbf r_0+t\mathbf r_1,\qquad0\le t\le1.\tag{4}\]
+\ex{3} Chứng minh các đường thẳng có phương trình tham số
+\[L_1:\quad x=1+t,\quad y=-2+3t,\quad z=4-t,\]
+\[L_2:\quad x=2s,\quad y=3+s,\quad z=-3+4s\]
+là hai \textbf{đường thẳng chéo nhau}: không cắt nhau và không song song (do đó không cùng nằm trong một mặt phẳng).
+\sol Hai đường thẳng không song song vì các vectơ chỉ phương $\langle1,3,-1\rangle$, $\langle2,1,4\rangle$ không song song: các thành phần không tỉ lệ. Nếu $L_1$, $L_2$ có giao điểm thì tồn tại $t,s$ sao cho
+\[1+t=2s,\qquad -2+3t=3+s,\qquad4-t=-3+4s.\]
+Nhưng giải hai phương trình đầu cho $t=\frac{11}5$, $s=\frac85$, và các giá trị này không thỏa mãn phương trình thứ ba. Vì vậy không tồn tại $t,s$ thỏa mãn cả ba phương trình; hai đường không cắt nhau. Vậy $L_1$, $L_2$ chéo nhau.
+\fig[.42]{fig05}{Hình 5. Các đường thẳng chéo nhau trong Ví dụ 3.}
+\section*{Mặt phẳng}
+Một đường thẳng trong không gian được xác định bởi một điểm và một hướng, nhưng mô tả mặt phẳng khó hơn. Một vectơ song song với mặt phẳng chưa đủ xác định “hướng” của mặt phẳng; một vectơ vuông góc với nó lại xác định hoàn toàn hướng đó. Vì vậy, một mặt phẳng được xác định bởi một điểm $P_0(x_0,y_0,z_0)$ trên nó và một vectơ $\mathbf n$ trực giao với nó. Vectơ $\mathbf n$ được gọi là \textbf{vectơ pháp tuyến}. Gọi $P(x,y,z)$ là điểm bất kỳ trên mặt phẳng, $\mathbf r_0$, $\mathbf r$ là các vectơ vị trí tương ứng. Vectơ $\mathbf r-\mathbf r_0$ có biểu diễn $\overrightarrow{P_0P}$ (Hình 6). Vectơ pháp tuyến vuông góc với mọi vectơ trong mặt phẳng, đặc biệt với $\mathbf r-\mathbf r_0$, nên
+\[\mathbf n\cdot(\mathbf r-\mathbf r_0)=0,\tag{5}\]
+hay
+\[\mathbf n\cdot\mathbf r=\mathbf n\cdot\mathbf r_0.\tag{6}\]
+Mỗi phương trình (5), (6) đều được gọi là \textbf{phương trình vectơ của mặt phẳng}.
+\fig[.40]{fig06}{Hình 6. Vectơ pháp tuyến và các vectơ vị trí.}
+Để thu được phương trình vô hướng, viết $\mathbf n=\langle a,b,c\rangle$, $\mathbf r=\langle x,y,z\rangle$, $\mathbf r_0=\langle x_0,y_0,z_0\rangle$. Khi đó (5) trở thành
+\[\langle a,b,c\rangle\cdot\langle x-x_0,y-y_0,z-z_0\rangle=0.\]
+Khai triển vế trái, ta có kết quả sau.
+
+\textbf{7.} Một phương trình vô hướng của mặt phẳng qua $P_0(x_0,y_0,z_0)$ với vectơ pháp tuyến $\mathbf n=\langle a,b,c\rangle$ là
+\[a(x-x_0)+b(y-y_0)+c(z-z_0)=0.\tag{7}\]
+\ex{4} Tìm phương trình mặt phẳng qua $(2,4,-1)$ với vectơ pháp tuyến $\mathbf n=\langle2,3,4\rangle$. Tìm các đoạn chắn trên các trục và phác họa mặt phẳng.
+\sol Thế $a=2$, $b=3$, $c=4$, $x_0=2$, $y_0=4$, $z_0=-1$ vào (7), ta có
+\[2(x-2)+3(y-4)+4(z+1)=0,\]
+hay $2x+3y+4z=12$. Để tìm đoạn chắn trên trục $x$, đặt $y=z=0$, được $x=6$. Tương tự, đoạn chắn trên trục $y$ là 4, trên trục $z$ là 3. Nhờ đó, ta phác họa phần mặt phẳng nằm trong góc phần tám thứ nhất (Hình 7).
+\fig[.40]{fig07}{Hình 7. Mặt phẳng $2x+3y+4z=12$.}
+Thu gọn các số hạng trong (7) như ở Ví dụ 4, ta có thể viết phương trình mặt phẳng dưới dạng
+\[ax+by+cz+d=0,\tag{8}\]
+trong đó $d=-(ax_0+by_0+cz_0)$. Phương trình (8) được gọi là \textbf{phương trình tuyến tính} theo $x,y,z$. Ngược lại, có thể chứng minh nếu $a,b,c$ không đồng thời bằng 0 thì (8) biểu diễn một mặt phẳng với vectơ pháp tuyến $\langle a,b,c\rangle$ (Bài tập 83).
+\ex{5} Tìm phương trình mặt phẳng qua $P(1,3,2)$, $Q(3,-1,6)$, $R(5,2,0)$.
+\sol Các vectơ tương ứng với $\overrightarrow{PQ}$, $\overrightarrow{PR}$ là $\mathbf a=\langle2,-4,4\rangle$, $\mathbf b=\langle4,-1,-2\rangle$. Vì cả hai nằm trong mặt phẳng, tích có hướng vuông góc với mặt phẳng và có thể chọn làm vectơ pháp tuyến:
+\[\mathbf n=\mathbf a\times\mathbf b=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\2&-4&4\\4&-1&-2\end{vmatrix}=12\mathbf i+20\mathbf j+14\mathbf k.\]
+Dùng $P(1,3,2)$ và $\mathbf n$, một phương trình mặt phẳng là
+\[12(x-1)+20(y-3)+14(z-2)=0,\]
+hay $6x+10y+7z=50$.
+\fig[.36]{fig08}{Hình 8. Phần mặt phẳng trong Ví dụ 5 được giới hạn bởi tam giác $PQR$.}
+\ex{6} Tìm giao điểm của đường thẳng $x=2+3t$, $y=-4t$, $z=5+t$ với mặt phẳng $4x+5y-2z=18$.
+\sol Thế các biểu thức của $x,y,z$ vào phương trình mặt phẳng:
+\[4(2+3t)+5(-4t)-2(5+t)=18.\]
+Rút gọn được $-10t=20$, nên $t=-2$. Giao điểm ứng với tham số này: $x=2+3(-2)=-4$, $y=-4(-2)=8$, $z=5-2=3$. Vậy giao điểm là $(-4,8,3)$.
+
+Hai mặt phẳng \textbf{song song} nếu các vectơ pháp tuyến của chúng song song. Chẳng hạn, $x+2y-3z=4$ và $2x+4y-6z=3$ song song vì $\mathbf n_1=\langle1,2,-3\rangle$, $\mathbf n_2=\langle2,4,-6\rangle$ và $\mathbf n_2=2\mathbf n_1$. Nếu hai mặt phẳng không song song, chúng cắt nhau theo một đường thẳng; \textbf{góc giữa hai mặt phẳng} được định nghĩa là góc nhọn giữa các vectơ pháp tuyến (xem góc $\theta$ ở Hình 9).
+\fig[.42]{fig09}{Hình 9. Góc giữa hai mặt phẳng.}
+\ex{7} (a) Tìm góc giữa các mặt phẳng $x+y+z=1$ và $x-2y+3z=1$.
+
+(b) Tìm phương trình chính tắc của giao tuyến $L$ của hai mặt phẳng.
+\sol (a) Các vectơ pháp tuyến là $\mathbf n_1=\langle1,1,1\rangle$, $\mathbf n_2=\langle1,-2,3\rangle$. Theo Hệ quả 12.3.6,
+\[\cos\theta=\frac{\mathbf n_1\cdot\mathbf n_2}{|\mathbf n_1|\,|\mathbf n_2|}=\frac{1(1)+1(-2)+1(3)}{\sqrt{1+1+1}\sqrt{1+4+9}}=\frac2{\sqrt{42}},\]
+\[\theta=\cos^{-1}\left(\frac2{\sqrt{42}}\right)\approx72^\circ.\]
+(b) Trước hết cần tìm một điểm trên $L$. Đặt $z=0$ trong hai phương trình để tìm giao với mặt phẳng $xy$. Ta được $x+y=1$, $x-2y=1$, có nghiệm $x=1$, $y=0$. Vậy $(1,0,0)$ thuộc $L$.
+
+Vì $L$ nằm trong cả hai mặt phẳng, nó vuông góc với cả hai vectơ pháp tuyến. Do đó một vectơ song song với $L$ là
+\[\mathbf v=\mathbf n_1\times\mathbf n_2=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\1&1&1\\1&-2&3\end{vmatrix}=5\mathbf i-2\mathbf j-3\mathbf k.\]
+Vậy phương trình chính tắc của $L$ có thể viết
+\[\frac{x-1}5=\frac y{-2}=\frac z{-3}.\]
+\fig[.42]{fig10}{Hình 10. Các mặt phẳng trong Ví dụ 7 và giao tuyến $L$.}
+\textit{Ghi chú.} Một cách khác để tìm giao tuyến là giải hệ phương trình mặt phẳng theo hai biến thông qua biến thứ ba; biến thứ ba có thể chọn làm tham số.
+
+\textbf{Chú ý.} Vì một phương trình tuyến tính theo $x,y,z$ biểu diễn một mặt phẳng và hai mặt phẳng không song song cắt nhau theo đường thẳng, hai phương trình tuyến tính có thể biểu diễn một đường thẳng. Các điểm $(x,y,z)$ cùng thỏa mãn $a_1x+b_1y+c_1z+d_1=0$ và $a_2x+b_2y+c_2z+d_2=0$ thuộc cả hai mặt phẳng; cặp phương trình biểu diễn giao tuyến nếu chúng không song song. Chẳng hạn, ở Ví dụ 7, $L$ được cho bởi giao tuyến của $x+y+z=1$, $x-2y+3z=1$. Phương trình chính tắc tìm được có thể viết
+\[\frac{x-1}5=\frac y{-2}\qquad\text{và}\qquad\frac y{-2}=\frac z{-3},\]
+lại là một cặp phương trình tuyến tính. Chúng biểu diễn $L$ là giao tuyến của các mặt phẳng $(x-1)/5=y/(-2)$, $y/(-2)=z/(-3)$ (Hình 11).
+\fig[.42]{fig11}{Hình 11. Cũng có thể xem $L$ trong Ví dụ 7 là giao tuyến của hai mặt phẳng suy ra từ phương trình chính tắc.}
+Nói chung, khi viết đường thẳng dưới dạng
+\[\frac{x-x_0}a=\frac{y-y_0}b=\frac{z-z_0}c,\]
+ta có thể xem nó là giao tuyến của hai mặt phẳng
+\[\frac{x-x_0}a=\frac{y-y_0}b\qquad\text{và}\qquad\frac{y-y_0}b=\frac{z-z_0}c.\]
+\section*{Khoảng cách}
+Để tìm công thức khoảng cách $D$ từ $P_1(x_1,y_1,z_1)$ đến mặt phẳng $ax+by+cz+d=0$, chọn $P_0(x_0,y_0,z_0)$ bất kỳ trong mặt phẳng và $\mathbf b$ tương ứng với $\overrightarrow{P_0P_1}$. Khi đó
+\[\mathbf b=\langle x_1-x_0,y_1-y_0,z_1-z_0\rangle.\]
+Từ Hình 12, khoảng cách $D$ bằng giá trị tuyệt đối của hình chiếu vô hướng của $\mathbf b$ lên vectơ pháp tuyến $\mathbf n=\langle a,b,c\rangle$ (xem §12.3). Vì vậy,
+\[\begin{aligned}
+D&=|\operatorname{comp}_{\mathbf n}\mathbf b|=\frac{|\mathbf n\cdot\mathbf b|}{|\mathbf n|}\\
+&=\frac{|a(x_1-x_0)+b(y_1-y_0)+c(z_1-z_0)|}{\sqrt{a^2+b^2+c^2}}\\
+&=\frac{|(ax_1+by_1+cz_1)-(ax_0+by_0+cz_0)|}{\sqrt{a^2+b^2+c^2}}.
+\end{aligned}\]
+\fig[.41]{fig12}{Hình 12. Khoảng cách từ điểm đến mặt phẳng.}
+Vì $P_0$ thuộc mặt phẳng, tọa độ của nó thỏa mãn $ax_0+by_0+cz_0+d=0$. Do đó, ta có công thức sau.
+
+\textbf{9.} Khoảng cách $D$ từ $P_1(x_1,y_1,z_1)$ đến mặt phẳng $ax+by+cz+d=0$ là
+\[D=\frac{|ax_1+by_1+cz_1+d|}{\sqrt{a^2+b^2+c^2}}.\tag{9}\]
+\ex{8} Tìm khoảng cách giữa hai mặt phẳng song song $10x+2y-2z=5$ và $5x+y-z=1$.
+\sol Hai mặt phẳng song song vì các vectơ pháp tuyến $\langle10,2,-2\rangle$, $\langle5,1,-1\rangle$ song song. Để tìm khoảng cách, chọn một điểm trên mặt phẳng này và tính khoảng cách đến mặt phẳng kia. Đặt $y=z=0$ trong phương trình đầu, được $10x=5$, nên $(\frac12,0,0)$ thuộc mặt phẳng đó. Theo (9), khoảng cách từ điểm này đến $5x+y-z-1=0$ là
+\[D=\frac{|5(\frac12)+1(0)-1(0)-1|}{\sqrt{5^2+1^2+(-1)^2}}=\frac{\frac32}{3\sqrt3}=\frac{\sqrt3}6.\]
+Vậy khoảng cách giữa hai mặt phẳng là $\sqrt3/6$.
+\ex{9} Ở Ví dụ 3, ta đã chứng minh hai đường thẳng
+\[L_1:\quad x=1+t,\quad y=-2+3t,\quad z=4-t,\]
+\[L_2:\quad x=2s,\quad y=3+s,\quad z=-3+4s\]
+chéo nhau. Tìm khoảng cách giữa chúng.
+\sol Vì $L_1$, $L_2$ chéo nhau, có thể xem chúng nằm trên hai mặt phẳng song song $P_1$, $P_2$. Khoảng cách giữa hai đường bằng khoảng cách giữa hai mặt phẳng, tính như Ví dụ 8. Vectơ pháp tuyến chung phải trực giao với cả $\mathbf v_1=\langle1,3,-1\rangle$, $\mathbf v_2=\langle2,1,4\rangle$ (các vectơ chỉ phương). Vậy một vectơ pháp tuyến là
+\[\mathbf n=\mathbf v_1\times\mathbf v_2=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\1&3&-1\\2&1&4\end{vmatrix}=13\mathbf i-6\mathbf j-5\mathbf k.\]
+Đặt $s=0$ trong $L_2$, ta được $(0,3,-3)$, nên một phương trình $P_2$ là
+\[13(x-0)-6(y-3)-5(z+3)=0,\]
+hay $13x-6y-5z+3=0$.
+
+Đặt $t=0$ trong $L_1$, ta được $(1,-2,4)$ thuộc $P_1$. Khoảng cách cần tìm bằng khoảng cách từ điểm này đến $13x-6y-5z+3=0$. Theo (9),
+\[D=\frac{|13(1)-6(-2)-5(4)+3|}{\sqrt{13^2+(-6)^2+(-5)^2}}=\frac8{\sqrt{230}}\approx0.53.\]
+\fig[.41]{fig13}{Hình 13. Các đường thẳng chéo nhau, như trong Ví dụ 9, luôn nằm trên hai mặt phẳng song song phân biệt.}
+\clearpage
+\section*{12.5 — Bài tập}
+\bt{1} Xác định mỗi mệnh đề đúng hay sai trong $\mathbb R^3$.
+
+(a) Hai đường thẳng cùng song song với đường thẳng thứ ba thì song song.
+
+(b) Hai đường thẳng cùng vuông góc với đường thẳng thứ ba thì song song.
+
+(c) Hai mặt phẳng cùng song song với mặt phẳng thứ ba thì song song.
+
+(d) Hai mặt phẳng cùng vuông góc với mặt phẳng thứ ba thì song song.
+
+(e) Hai đường thẳng cùng song song với một mặt phẳng thì song song.
+
+(f) Hai đường thẳng cùng vuông góc với một mặt phẳng thì song song.
+
+(g) Hai mặt phẳng cùng song song với một đường thẳng thì song song.
+
+(h) Hai mặt phẳng cùng vuông góc với một đường thẳng thì song song.
+
+(i) Hai mặt phẳng hoặc cắt nhau hoặc song song.
+
+(j) Hai đường thẳng hoặc cắt nhau hoặc song song.
+
+(k) Một mặt phẳng và một đường thẳng hoặc cắt nhau hoặc song song.
+\group{2–5. Tìm phương trình vectơ và phương trình tham số của đường thẳng.}
+\bt{2} Qua $(4,2,-3)$ và song song với $2\mathbf i-\mathbf j+6\mathbf k$.
+\bt{3} Qua $(-1,8,7)$ và song song với $\langle\frac12,\frac13,\frac14\rangle$.
+\bt{4} Qua $(6,0,-2)$ và song song với đường thẳng $x=4-3t$, $y=-1+4t$, $z=6+5t$.
+\bt{5} Qua $(5,7,1)$ và vuông góc với mặt phẳng $3x-2y+2z=8$.
+\group{6–12. Tìm phương trình tham số và phương trình chính tắc của đường thẳng.}
+\bt{6} Qua $(-5,2,5)$ và $(1,6,-2)$.
+\bt{7} Qua gốc tọa độ và $(8,-1,3)$.
+\bt{8} Qua $(0.4,-0.2,1.1)$ và $(1.3,0.8,-2.3)$.
+\bt{9} Qua $(12,9,-13)$ và $(-7,9,11)$.
+\bt{10} Qua $(2,1,0)$ và vuông góc với cả $\mathbf i+\mathbf j$, $\mathbf j+\mathbf k$.
+\bt{11} Qua $(-6,2,3)$ và song song với đường thẳng $\frac12x=\frac13y=z+1$.
+\bt{12} Là giao tuyến của $x+2y+3z=1$ và $x-y+z=1$.
+\bt{13} Đường thẳng qua $(-4,-6,1)$, $(-2,0,-3)$ có song song với đường thẳng qua $(10,18,4)$, $(5,3,14)$ không?
+\bt{14} Đường thẳng qua $(-2,4,0)$, $(1,1,1)$ có vuông góc với đường thẳng qua $(2,3,4)$, $(3,-1,-8)$ không?
+\bt{15} (a) Tìm phương trình chính tắc của đường thẳng qua $(1,-5,6)$ và song song với $\langle-1,2,-3\rangle$.
+
+(b) Tìm các giao điểm của đường thẳng ở (a) với các mặt phẳng tọa độ.
+\bt{16} (a) Tìm phương trình tham số của đường thẳng qua $(2,4,6)$ vuông góc với mặt phẳng $x-y+3z=7$.
+
+(b) Đường thẳng cắt các mặt phẳng tọa độ tại những điểm nào?
+\bt{17} Tìm phương trình vectơ của đoạn thẳng từ $(6,-1,9)$ đến $(7,6,0)$.
+\bt{18} Tìm phương trình tham số của đoạn thẳng từ $(-2,18,31)$ đến $(11,-4,48)$.
+\group{19–22. Xác định $L_1$, $L_2$ song song, chéo nhau hay cắt nhau. Nếu cắt nhau, tìm giao điểm.}
+\bt{19} $L_1:\ x=3+2t,\ y=4-t,\ z=1+3t$;
+
+$L_2:\ x=1+4s,\ y=3-2s,\ z=4+5s$.
+\bt{20} $L_1:\ x=5-12t,\ y=3+9t,\ z=1-3t$;
+
+$L_2:\ x=3+8s,\ y=-6s,\ z=7+2s$.
+\bt{21} $L_1:\ \dfrac{x-2}1=\dfrac{y-3}{-2}=\dfrac{z-1}{-3}$;
+
+$L_2:\ \dfrac{x-3}1=\dfrac{y+4}3=\dfrac{z-2}{-7}$.
+\bt{22} $L_1:\ \dfrac x1=\dfrac{y-1}{-1}=\dfrac{z-2}3$;
+
+$L_2:\ \dfrac{x-2}2=\dfrac{y-3}{-2}=\dfrac z7$.
+\group{23–40. Tìm phương trình mặt phẳng.}
+\bt{23} Qua $(3,2,1)$ với vectơ pháp tuyến $5\mathbf i+4\mathbf j+6\mathbf k$.
+\bt{24} Qua $(-3,4,2)$ với vectơ pháp tuyến $\langle6,1,-1\rangle$.
+\bt{25} Qua $(5,-2,4)$ và vuông góc với vectơ $-\mathbf i+2\mathbf j+3\mathbf k$.
+\bt{26} Qua gốc tọa độ và vuông góc với đường thẳng $x=1-8t$, $y=-1-7t$, $z=4+2t$.
+\bt{27} Qua $(1,3,-1)$ và vuông góc với đường thẳng $\dfrac{x+3}4=y=\dfrac{z-1}5$.
+\bt{28} Qua $(9,-4,-5)$ và song song với mặt phẳng $z=2x-3y$.
+\bt{29} Qua $(2.1,1.7,-0.9)$ và song song với mặt phẳng $2x-y+3z=1$.
+\bt{30} Chứa đường thẳng $x=1+t$, $y=2-t$, $z=4-3t$ và song song với mặt phẳng $5x+2y+z=1$.
+\bt{31} Qua $(0,1,1)$, $(1,0,1)$, $(1,1,0)$.
+\bt{32} Qua gốc tọa độ và các điểm $(3,-2,1)$, $(1,1,1)$.
+\bt{33} Qua $(2,1,2)$, $(3,-8,6)$, $(-2,-3,1)$.
+\bt{34} Qua $(3,0,-1)$, $(-2,-2,3)$, $(7,1,-4)$.
+\bt{35} Qua $(3,5,-1)$ và chứa đường thẳng $x=4-t$, $y=2t-1$, $z=-3t$.
+\bt{36} Qua $(6,-1,3)$ và chứa đường thẳng có phương trình chính tắc $x/3=y+4=z/2$.
+\bt{37} Qua $(3,1,4)$ và chứa giao tuyến của $x+2y+3z=1$, $2x-y+z=-3$.
+\bt{38} Qua $(0,-2,5)$, $(-1,3,1)$ và vuông góc với mặt phẳng $2z=5x+4y$.
+\bt{39} Qua $(1,5,1)$ và vuông góc với các mặt phẳng $2x+y-2z=2$, $x+3z=4$.
+\bt{40} Qua giao tuyến của $x-z=1$, $y+2z=3$ và vuông góc với mặt phẳng $x+y-2z=1$.
+\group{41–44. Dùng các đoạn chắn trên các trục để phác họa mặt phẳng.}
+\bt{41} $2x+5y+z=10$.
+\bt{42} $3x+y+2z=6$.
+\bt{43} $6x-3y+4z=6$.
+\bt{44} $6x+5y-3z=15$.
+\group{45–47. Tìm giao điểm của đường thẳng và mặt phẳng đã cho.}
+\bt{45} $x=2-2t$, $y=3t$, $z=1+t$; $x+2y-z=7$.
+\bt{46} $x=t-1$, $y=1+2t$, $z=3-t$; $3x-y+2z=5$.
+\bt{47} $5x=y/2=z+2$; $10x-7y+3z+24=0$.
+\bt{48} Đường thẳng qua $(-3,1,0)$, $(-1,5,6)$ cắt mặt phẳng $2x+y-z=-2$ tại đâu?
+\bt{49} Tìm các số chỉ phương của giao tuyến hai mặt phẳng $x+y+z=1$, $x+z=0$.
+\bt{50} Tìm cosin góc giữa các mặt phẳng $x+y+z=0$, $x+2y+3z=1$.
+\group{51–56. Xác định hai mặt phẳng song song, vuông góc hay không thuộc cả hai trường hợp. Nếu không thuộc cả hai, tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.}
+\bt{51} $x+4y-3z=1$, $-3x+6y+7z=0$.
+\bt{52} $9x-3y+6z=2$, $2y=6x+4z$.
+\bt{53} $x+2y-z=2$, $2x-y+z=1$.
+\bt{54} $x-y+3z=1$, $3x+y-z=2$.
+\bt{55} $2x-3y=z$, $4x=3+6y+2z$.
+\bt{56} $5x+2y+3z=2$, $y=4x-6z$.
+\group{57–58. (a) Tìm phương trình tham số của giao tuyến hai mặt phẳng. (b) Tìm góc giữa chúng theo đơn vị độ, làm tròn đến một chữ số thập phân.}
+\bt{57} $x+y+z=1$, $x+2y+2z=1$.
+\bt{58} $3x-2y+z=1$, $2x+y-3z=3$.
+\group{59–60. Tìm phương trình chính tắc của giao tuyến hai mặt phẳng.}
+\bt{59} $5x-2y-2z=1$, $4x+y+z=6$.
+\bt{60} $z=2x-y-5$, $z=4x+3y-5$.
+\bt{61} Tìm phương trình mặt phẳng gồm mọi điểm cách đều $(1,0,-2)$ và $(3,4,0)$.
+\bt{62} Tìm phương trình mặt phẳng gồm mọi điểm cách đều $(2,5,5)$ và $(-6,3,1)$.
+\bt{63} Tìm phương trình mặt phẳng có các đoạn chắn trên trục $x,y,z$ lần lượt là $a,b,c$.
+\bt{64} (a) Tìm giao điểm của các đường thẳng
+\[\mathbf r=\langle1,1,0\rangle+t\langle1,-1,2\rangle,\]
+\[\mathbf r=\langle2,0,2\rangle+s\langle-1,1,0\rangle.\]
+(b) Tìm phương trình mặt phẳng chứa hai đường thẳng.
+\bt{65} Tìm phương trình tham số của đường thẳng qua $(0,1,2)$ song song với mặt phẳng $x+y+z=2$ và vuông góc với đường thẳng $x=1+t$, $y=1-t$, $z=2t$.
+\bt{66} Tìm phương trình tham số của đường thẳng qua $(0,1,2)$, vuông góc với đường thẳng $x=1+t$, $y=1-t$, $z=2t$ và cắt đường thẳng này.
+\bt{67} Trong bốn mặt phẳng sau, những mặt phẳng nào song song? Có mặt phẳng nào trùng nhau không?
+\[P_1:\ 3x+6y-3z=6,\qquad P_2:\ 4x-12y+8z=5,\]
+\[P_3:\ 9y=1+3x+6z,\qquad P_4:\ z=x+2y-2.\]
+\bt{68} Trong bốn đường thẳng sau, những đường nào song song? Có đường nào trùng nhau không?
+\[L_1:\ x=1+6t,\quad y=1-3t,\quad z=12t+5,\]
+\[L_2:\ x=1+2t,\quad y=t,\quad z=1+4t,\]
+\[L_3:\ 2x-2=4-4y=z+1,\]
+\[L_4:\ \mathbf r=\langle3,1,5\rangle+t\langle4,2,8\rangle.\]
+\group{69–70. Dùng công thức ở Bài tập 12.4.45 để tìm khoảng cách từ điểm đến đường thẳng.}
+\bt{69} $(4,1,-2)$; $x=1+t$, $y=3-2t$, $z=4-3t$.
+\bt{70} $(0,1,3)$; $x=2t$, $y=6-2t$, $z=3+t$.
+\group{71–72. Tìm khoảng cách từ điểm đến mặt phẳng.}
+\bt{71} $(1,-2,4)$; $3x+2y+6z=5$.
+\bt{72} $(-6,3,5)$; $x-2y-4z=8$.
+\group{73–74. Tìm khoảng cách giữa hai mặt phẳng song song.}
+\bt{73} $2x-3y+z=4$, $4x-6y+2z=3$.
+\bt{74} $6z=4y-2x$, $9z=1-3x+6y$.
+\bt{75} \textbf{Khoảng cách giữa hai mặt phẳng song song.} Chứng minh khoảng cách giữa $ax+by+cz+d_1=0$ và $ax+by+cz+d_2=0$ là
+\[D=\frac{|d_1-d_2|}{\sqrt{a^2+b^2+c^2}}.\]
+\bt{76} Tìm phương trình các mặt phẳng song song với $x+2y-2z=1$ và cách mặt phẳng đó hai đơn vị.
+\bt{77} Chứng minh các đường thẳng có phương trình chính tắc $x=y=z$ và $x+1=y/2=z/3$ chéo nhau, rồi tìm khoảng cách giữa chúng.
+\bt{78} Tìm khoảng cách giữa hai đường thẳng chéo nhau $x=1+t$, $y=1+6t$, $z=2t$, và $x=1+2s$, $y=5+15s$, $z=-2+6s$.
+\bt{79} Gọi $L_1$ là đường thẳng qua gốc tọa độ và $(2,0,-1)$, $L_2$ là đường thẳng qua $(1,-1,1)$ và $(4,1,3)$. Tìm khoảng cách giữa $L_1$, $L_2$.
+\bt{80} Gọi $L_1$ là đường thẳng qua $(1,2,6)$, $(2,4,8)$. Gọi $L_2$ là giao tuyến của các mặt phẳng $P_1$, $P_2$, trong đó $P_1$ có phương trình $x-y+2z+1=0$, còn $P_2$ qua $(3,2,-1)$, $(0,0,1)$, $(1,2,1)$. Tính khoảng cách giữa $L_1$, $L_2$.
+\bt{81} Hai xe tăng tham gia mô phỏng chiến đấu. Xe tăng A ở $(325,810,561)$, xe tăng B ở $(765,675,599)$.
+
+(a) Tìm phương trình tham số của đường ngắm giữa hai xe.
+
+(b) Nếu chia đường ngắm thành 5 đoạn bằng nhau, độ cao địa hình tại bốn điểm trung gian từ A đến B lần lượt là 549, 566, 586, 589. Hai xe có nhìn thấy nhau không?
+\fig[.58]{ex81}{Hình dùng trong Bài tập 81.}
+\bt{82} Mô tả hình học của mỗi họ mặt phẳng.
+
+(a) $x+y+z=c$.\quad (b) $x+y+cz=1$.
+
+(c) $y\cos\theta+z\sin\theta=1$.
+\bt{83} Nếu $a,b,c$ không đồng thời bằng 0, chứng minh $ax+by+cz+d=0$ biểu diễn một mặt phẳng và $\langle a,b,c\rangle$ là vectơ pháp tuyến. \textit{Gợi ý:} Giả sử $a\ne0$ và viết lại dưới dạng
+\[a\left(x+\frac da\right)+b(y-0)+c(z-0)=0.\]
+\section*{Dự án khám phá — Biểu diễn phối cảnh 3D}
+Các lập trình viên đồ họa máy tính đối mặt với cùng thách thức như các họa sĩ lớn trong quá khứ: biểu diễn một cảnh ba chiều bằng hình ảnh phẳng trên một mặt phẳng hai chiều (màn hình hoặc khung vẽ). Để tạo ảo giác phối cảnh, trong đó vật gần trông lớn hơn vật xa, các đối tượng ba chiều trong bộ nhớ máy tính được chiếu lên một cửa sổ màn hình hình chữ nhật từ điểm nhìn đặt mắt hoặc camera. \textbf{Thể tích nhìn thấy} — phần không gian sẽ hiển thị — là miền giới hạn bởi bốn mặt phẳng đi qua điểm nhìn và một cạnh của cửa sổ màn hình. Nếu các đối tượng vươn ra ngoài bốn mặt phẳng này, phải cắt chúng trước khi gửi dữ liệu điểm ảnh lên màn hình. Vì vậy, chúng được gọi là các \textbf{mặt phẳng cắt xén}.
+\fig[.43]{perspective}{Phép chiếu phối cảnh từ camera lên cửa sổ màn hình.}
+\prj{1} Giả sử màn hình là hình chữ nhật trong mặt phẳng $yz$, có các đỉnh $(0,\pm400,0)$ và $(0,\pm400,600)$. Camera đặt tại $(1000,0,0)$. Đường thẳng $L$ trong cảnh đi qua $(230,-285,102)$ và $(860,105,264)$. Phải cắt xén $L$ tại những điểm nào bởi các mặt phẳng cắt xén?
+\prj{2} Nếu đoạn thẳng đã cắt xén được chiếu lên cửa sổ màn hình, hãy xác định đoạn thẳng thu được.
+\prj{3} Dùng phương trình tham số để vẽ các cạnh cửa sổ màn hình, đoạn thẳng đã cắt xén và hình chiếu của nó lên cửa sổ. Sau đó thêm các đường ngắm nối điểm nhìn với mỗi đầu mút của đoạn đã cắt xén để kiểm tra phép chiếu là đúng. (Dùng công cụ vẽ đồ thị.)
+\prj{4} Một hình chữ nhật có các đỉnh $(621,-147,206)$, $(563,31,242)$, $(657,-111,86)$, $(599,67,122)$ được thêm vào cảnh. Đường thẳng $L$ cắt hình chữ nhật này. Để hình chữ nhật trông không trong suốt, lập trình viên có thể dùng kỹ thuật loại bỏ đường khuất, loại bỏ các phần của đối tượng ở phía sau đối tượng khác. Xác định phần của $L$ cần bị loại bỏ.
+
+\end{document}
