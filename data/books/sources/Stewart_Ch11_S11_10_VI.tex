@@ -1,0 +1,506 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; §11.10}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small §11.10}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §11.10 — Chuỗi Taylor và Maclaurin}\end{center}
+Trong §11.9, ta đã tìm được biểu diễn chuỗi lũy thừa cho một lớp hàm tương đối hạn chế, cụ thể là những hàm có thể thu được từ chuỗi hình học. Ở đây, ta xét các vấn đề tổng quát hơn: Những hàm nào có biểu diễn chuỗi lũy thừa? Làm thế nào để tìm các biểu diễn ấy? Ta sẽ thấy một số hàm quan trọng nhất trong giải tích, như $e^x$ và $\sin x$, có thể biểu diễn bằng chuỗi lũy thừa.
+\subsection*{Định nghĩa chuỗi Taylor và chuỗi Maclaurin}
+Giả sử $f$ là một hàm có thể biểu diễn bằng chuỗi lũy thừa
+\[\begin{aligned}
+f(x)&=c_0+c_1(x-a)+c_2(x-a)^2+c_3(x-a)^3+c_4(x-a)^4+\cdots,\\
+&\hspace{12em}|x-a|<R.
+\end{aligned}\tag{1}\]
+Ta thử xác định các hệ số $c_n$ theo $f$. Trước hết, nếu thay $x=a$ vào Công thức 1, mọi số hạng sau số hạng đầu tiên đều bằng 0, nên $f(a)=c_0$.
+
+Theo Định lý 11.9.2, có thể lấy đạo hàm từng số hạng trong Công thức 1:
+\[f'(x)=c_1+2c_2(x-a)+3c_3(x-a)^2+4c_4(x-a)^3+\cdots,\quad |x-a|<R.\tag{2}\]
+Thay $x=a$ vào Công thức 2, ta được $f'(a)=c_1$. Bây giờ lấy đạo hàm hai vế Công thức 2:
+\[f''(x)=2c_2+2\cdot3c_3(x-a)+3\cdot4c_4(x-a)^2+\cdots,\quad |x-a|<R.\tag{3}\]
+Một lần nữa, thay $x=a$ vào Công thức 3, ta được $f''(a)=2c_2$. Lặp lại thêm một lần, lấy đạo hàm chuỗi trong Công thức 3:
+\[f'''(x)=2\cdot3c_3+2\cdot3\cdot4c_4(x-a)+3\cdot4\cdot5c_5(x-a)^2+\cdots,\quad |x-a|<R.\tag{4}\]
+Thay $x=a$ vào Công thức 4 cho $f'''(a)=2\cdot3c_3=3!c_3$.
+
+Đến đây, ta nhận ra quy luật. Tiếp tục lấy đạo hàm rồi thay $x=a$, ta được
+\[f^{(n)}(a)=2\cdot3\cdot4\cdots n c_n=n!c_n.\]
+Giải theo hệ số thứ $n$, ta có $c_n=f^{(n)}(a)/n!$. Công thức này vẫn đúng khi $n=0$ nếu quy ước $0!=1$ và $f^{(0)}=f$. Như vậy, ta đã chứng minh định lý sau.
+
+\textbf{5. Định lý.} Nếu $f$ có một biểu diễn (khai triển) chuỗi lũy thừa tại $a$, tức là
+\[f(x)=\sum_{n=0}^{\infty}c_n(x-a)^n,\qquad |x-a|<R,\]
+thì các hệ số của chuỗi được cho bởi $c_n=f^{(n)}(a)/n!$.
+
+Thay công thức này của $c_n$ trở lại chuỗi, ta thấy nếu $f$ có khai triển chuỗi lũy thừa tại $a$, thì khai triển đó phải có dạng
+\[\begin{aligned}
+f(x)&=\sum_{n=0}^{\infty}\frac{f^{(n)}(a)}{n!}(x-a)^n\\
+&=f(a)+\frac{f'(a)}{1!}(x-a)+\frac{f''(a)}{2!}(x-a)^2+\frac{f'''(a)}{3!}(x-a)^3+\cdots.
+\end{aligned}\tag{6}\]
+Chuỗi trong Công thức 6 được gọi là \textbf{chuỗi Taylor} của hàm $f$ tại $a$ (hay quanh $a$, hoặc có tâm tại $a$). Trong trường hợp đặc biệt $a=0$, chuỗi Taylor trở thành
+\[f(x)=\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n=f(0)+\frac{f'(0)}{1!}x+\frac{f''(0)}{2!}x^2+\cdots.\tag{7}\]
+Trường hợp này xuất hiện thường xuyên đến mức được đặt tên riêng là \textbf{chuỗi Maclaurin}.
+
+\textbf{Chú ý 1.} Khi tìm được chuỗi Taylor của hàm $f$, chưa có gì bảo đảm tổng của chuỗi Taylor bằng $f$. Định lý 5 nói rằng nếu $f$ có một biểu diễn chuỗi lũy thừa quanh $a$, thì chuỗi đó phải là chuỗi Taylor của $f$. Có những hàm không bằng tổng chuỗi Taylor của chúng, chẳng hạn hàm trong Bài tập 96.
+
+\textbf{Chú ý 2.} Biểu diễn chuỗi lũy thừa tại $a$ của một hàm là duy nhất, bất kể tìm bằng cách nào, vì theo Định lý 5, nếu $f(x)=\sum c_n(x-a)^n$ thì $c_n$ phải bằng $f^{(n)}(a)/n!$. Vì vậy, mọi biểu diễn chuỗi lũy thừa đã xây dựng trong §11.9 thực ra đều là chuỗi Taylor của các hàm được biểu diễn.
+
+\textbf{Taylor và Maclaurin.} Chuỗi Taylor được đặt theo tên nhà toán học người Anh Brook Taylor (1685–1731); chuỗi Maclaurin vinh danh nhà toán học Scotland Colin Maclaurin (1698–1746), dù nó chỉ là một trường hợp đặc biệt của chuỗi Taylor. Tuy nhiên, ý tưởng biểu diễn những hàm cụ thể bằng tổng của chuỗi lũy thừa đã có từ Newton; chuỗi Taylor tổng quát đã được nhà toán học Scotland James Gregory biết đến năm 1668 và nhà toán học Thụy Sĩ John Bernoulli biết đến trong những năm 1690. Dường như Taylor chưa biết công trình của Gregory và Bernoulli khi công bố các khám phá về chuỗi năm 1715 trong cuốn \textit{Methodus incrementorum directa et inversa}. Chuỗi Maclaurin mang tên Colin Maclaurin vì ông đã phổ biến chúng trong giáo trình giải tích \textit{Treatise of Fluxions}, xuất bản năm 1742.
+
+\ex{1} Từ Công thức 11.9.1, ta biết hàm $f(x)=1/(1-x)$ có biểu diễn chuỗi lũy thừa
+\[\frac1{1-x}=\sum_{n=0}^{\infty}x^n=1+x+x^2+x^3+\cdots,\qquad |x|<1.\]
+Theo Định lý 5, đây phải là chuỗi Maclaurin của $f$, với các hệ số $c_n=f^{(n)}(0)/n!$. Để kiểm tra, ta tính
+\[\begin{aligned}
+f(x)&=\frac1{1-x},& f(0)&=1,\\
+f'(x)&=\frac1{(1-x)^2},& f'(0)&=1,\\
+f''(x)&=\frac{1\cdot2}{(1-x)^3},&f''(0)&=1\cdot2,\\
+f'''(x)&=\frac{1\cdot2\cdot3}{(1-x)^4},&f'''(0)&=1\cdot2\cdot3.
+\end{aligned}\]
+Tổng quát, $f^{(n)}(x)=n!/(1-x)^{n+1}$ và $f^{(n)}(0)=n!$. Do đó $c_n=f^{(n)}(0)/n!=n!/n!=1$, và từ Công thức 7,
+\[\frac1{1-x}=\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n=\sum_{n=0}^{\infty}x^n.\]
+\ex{2} Tìm chuỗi Maclaurin của $f(x)=e^x$ và bán kính hội tụ của nó.
+\sol Nếu $f(x)=e^x$ thì $f^{(n)}(x)=e^x$, nên $f^{(n)}(0)=e^0=1$ với mọi $n$. Vì vậy, chuỗi Taylor của $f$ tại 0 (tức chuỗi Maclaurin) là
+\[\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n=\sum_{n=0}^{\infty}\frac{x^n}{n!}=1+\frac x{1!}+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots.\]
+Để tìm bán kính hội tụ, đặt $a_n=x^n/n!$. Khi đó
+\[\left|\frac{a_{n+1}}{a_n}\right|=\left|\frac{x^{n+1}}{(n+1)!}\cdot\frac{n!}{x^n}\right|=\frac{|x|}{n+1}\longrightarrow0<1.\]
+Theo Tiêu chuẩn tỷ số, chuỗi hội tụ với mọi $x$ và bán kính hội tụ là $R=\infty$.
+\subsection*{Khi nào một hàm được biểu diễn bằng chuỗi Taylor của nó?}
+Từ Định lý 5 và Ví dụ 2, ta có thể kết luận: nếu biết $e^x$ có một biểu diễn chuỗi lũy thừa tại 0, thì chuỗi ấy phải là chuỗi Maclaurin
+\[e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}.\]
+Vậy làm thế nào để xác định $e^x$ có thực sự có biểu diễn chuỗi lũy thừa hay không?
+
+Xét câu hỏi tổng quát hơn: trong những điều kiện nào một hàm bằng tổng chuỗi Taylor của nó? Nói cách khác, nếu $f$ có đạo hàm mọi cấp, khi nào đẳng thức $f(x)=\sum_{n=0}^{\infty}f^{(n)}(a)(x-a)^n/n!$ đúng? Như với mọi chuỗi hội tụ, điều này có nghĩa $f(x)$ là giới hạn của dãy tổng riêng. Đối với chuỗi Taylor, các tổng riêng là
+\[\begin{aligned}
+T_n(x)&=\sum_{i=0}^{n}\frac{f^{(i)}(a)}{i!}(x-a)^i\\
+&=f(a)+\frac{f'(a)}{1!}(x-a)+\frac{f''(a)}{2!}(x-a)^2+\cdots+\frac{f^{(n)}(a)}{n!}(x-a)^n.
+\end{aligned}\]
+Chú ý rằng $T_n$ là đa thức bậc $n$, gọi là \textbf{đa thức Taylor bậc $n$} của $f$ tại $a$. Chẳng hạn, với $f(x)=e^x$, kết quả Ví dụ 2 cho các đa thức Taylor tại 0 (hay đa thức Maclaurin), ứng với $n=1,2,3$:
+\[T_1(x)=1+x,\quad T_2(x)=1+x+\frac{x^2}{2!},\quad T_3(x)=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}.\]
+Đồ thị hàm mũ và ba đa thức Taylor này được vẽ trong Hình 1.
+\fig[.48]{f01}{Hình 1. Hàm $e^x$ và các đa thức Taylor $T_1,T_2,T_3$.}
+Khi $n$ tăng, Hình 1 cho thấy $T_n(x)$ dường như tiến tới $e^x$. Điều này gợi ý rằng $e^x$ bằng tổng chuỗi Taylor của nó.
+
+Nói chung, $f(x)$ là tổng chuỗi Taylor của nó nếu $f(x)=\lim_{n\to\infty}T_n(x)$. Đặt
+\[R_n(x)=f(x)-T_n(x),\qquad\text{nên }f(x)=T_n(x)+R_n(x).\]
+Khi đó $R_n(x)$ được gọi là \textbf{phần dư} của chuỗi Taylor. Nếu chứng minh được
+\[\lim_{n\to\infty}R_n(x)=0,\]
+thì
+\[\begin{aligned}\lim_{n\to\infty}T_n(x)&=\lim_{n\to\infty}[f(x)-R_n(x)]\\&=f(x)-\lim_{n\to\infty}R_n(x)=f(x).\end{aligned}\]
+Như vậy, ta đã chứng minh định lý sau.
+
+\textbf{8. Định lý.} Nếu $f(x)=T_n(x)+R_n(x)$, trong đó $T_n$ là đa thức Taylor bậc $n$ của $f$ tại $a$, và nếu $\lim_{n\to\infty}R_n(x)=0$ với $|x-a|<R$, thì $f$ bằng tổng chuỗi Taylor của nó trên khoảng $|x-a|<R$.
+
+Để chứng minh $\lim_{n\to\infty}R_n(x)=0$ cho một hàm cụ thể $f$, ta thường dùng định lý sau.
+
+\textbf{9. Bất đẳng thức Taylor.} Nếu $|f^{(n+1)}(x)|\le M$ với $|x-a|\le d$, thì phần dư $R_n(x)$ của chuỗi Taylor thỏa mãn
+\[|R_n(x)|\le\frac M{(n+1)!}|x-a|^{n+1},\qquad |x-a|\le d.\]
+\textit{Chứng minh.} Trước hết, xét $n=1$. Giả sử $|f''(x)|\le M$. Đặc biệt, $f''(x)\le M$, nên với $a\le x\le a+d$,
+\[\int_a^x f''(t)\,dt\le\int_a^x M\,dt.\]
+Một nguyên hàm của $f''$ là $f'$, nên theo Phần 2 của Định lý cơ bản của giải tích,
+\[f'(x)-f'(a)\le M(x-a),\quad\text{hay }f'(x)\le f'(a)+M(x-a).\]
+Do đó
+\[\begin{aligned}
+\int_a^x f'(t)\,dt&\le\int_a^x[f'(a)+M(t-a)]\,dt,\\
+f(x)-f(a)&\le f'(a)(x-a)+M\frac{(x-a)^2}{2},\\
+f(x)-f(a)-f'(a)(x-a)&\le\frac M2(x-a)^2.
+\end{aligned}\]
+Mà $R_1(x)=f(x)-T_1(x)=f(x)-f(a)-f'(a)(x-a)$, nên $R_1(x)\le M(x-a)^2/2$. Lập luận tương tự, dùng $f''(x)\ge-M$, cho $R_1(x)\ge-M(x-a)^2/2$. Vậy
+\[|R_1(x)|\le\frac M2|x-a|^2.\]
+Mặc dù đã giả sử $x>a$, những phép tính tương tự cho thấy bất đẳng thức cũng đúng với $x<a$. Như vậy, bất đẳng thức Taylor được chứng minh khi $n=1$. Trường hợp $n$ bất kỳ được chứng minh tương tự bằng cách lấy tích phân $n+1$ lần. (Xem Bài tập 95 cho $n=2$.)
+
+\textbf{Chú ý.} Trong §11.11, ta sẽ khảo sát việc dùng bất đẳng thức Taylor để xấp xỉ hàm số. Trước mắt, ta dùng nó kết hợp với Định lý 8.
+
+\textbf{Các công thức phần dư Taylor.} Ngoài bất đẳng thức Taylor, còn có các công thức sau cho phần dư. Nếu $f^{(n+1)}$ liên tục trên một khoảng $I$ và $x\in I$, thì
+\[R_n(x)=\frac1{n!}\int_a^x(x-t)^nf^{(n+1)}(t)\,dt.\]
+Đây là \textbf{dạng tích phân của phần dư}. Một công thức khác, gọi là \textbf{dạng Lagrange của phần dư}, khẳng định có số $z$ nằm giữa $x$ và $a$ sao cho
+\[R_n(x)=\frac{f^{(n+1)}(z)}{(n+1)!}(x-a)^{n+1}.\]
+Dạng này mở rộng Định lý giá trị trung bình (là trường hợp $n=0$). Chứng minh các công thức, cùng thảo luận cách dùng chúng cho các ví dụ của §11.10 và §11.11, có tại \url{www.StewartCalculus.com}; chọn \textit{Additional Topics}, rồi \textit{Formulas for the Remainder Term in Taylor series}.
+
+Khi áp dụng Định lý 8 và 9, thường hữu ích nếu dùng kết quả sau:
+\[\lim_{n\to\infty}\frac{x^n}{n!}=0\qquad\text{với mọi số thực }x.\tag{10}\]
+Điều này đúng vì từ Ví dụ 2 ta biết chuỗi $\sum x^n/n!$ hội tụ với mọi $x$, nên số hạng thứ $n$ của nó tiến tới 0.
+\ex{3} Chứng minh $e^x$ bằng tổng chuỗi Maclaurin của nó.
+\sol Nếu $f(x)=e^x$ thì $f^{(n+1)}(x)=e^x$ với mọi $n$. Nếu $d$ là số dương bất kỳ và $|x|\le d$, thì $|f^{(n+1)}(x)|=e^x\le e^d$. Vì vậy, bất đẳng thức Taylor với $a=0$ và $M=e^d$ cho
+\[|R_n(x)|\le\frac{e^d}{(n+1)!}|x|^{n+1},\qquad |x|\le d.\]
+Chú ý rằng cùng một hằng số $M=e^d$ dùng được với mọi $n$. Nhưng theo Công thức 10,
+\[\lim_{n\to\infty}\frac{e^d}{(n+1)!}|x|^{n+1}=e^d\lim_{n\to\infty}\frac{|x|^{n+1}}{(n+1)!}=0.\]
+Theo Định lý kẹp, $\lim_{n\to\infty}|R_n(x)|=0$, do đó $\lim_{n\to\infty}R_n(x)=0$ với mọi $x$. Bởi Định lý 8, $e^x$ bằng tổng chuỗi Maclaurin của nó:
+\[e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}\qquad\text{với mọi }x.\tag{11}\]
+Đặc biệt, thay $x=1$ vào Công thức 11, ta được biểu thức của số $e$ dưới dạng tổng chuỗi vô hạn:
+\[e=\sum_{n=0}^{\infty}\frac1{n!}=1+\frac1{1!}+\frac1{2!}+\frac1{3!}+\cdots.\tag{12}\]
+Với sự hỗ trợ của máy tính, các nhà nghiên cứu đã tính chính xác giá trị $e$ đến hàng nghìn tỷ chữ số thập phân.
+\ex{4} Tìm chuỗi Taylor của $f(x)=e^x$ tại $a=2$.
+\sol Ta có $f^{(n)}(2)=e^2$, nên thay $a=2$ vào định nghĩa chuỗi Taylor (6), ta được
+\[\sum_{n=0}^{\infty}\frac{f^{(n)}(2)}{n!}(x-2)^n=\sum_{n=0}^{\infty}\frac{e^2}{n!}(x-2)^n.\]
+Như trong Ví dụ 2, có thể kiểm tra bán kính hội tụ là $R=\infty$. Như trong Ví dụ 3, có thể kiểm tra $\lim_{n\to\infty}R_n(x)=0$, nên
+\[e^x=\sum_{n=0}^{\infty}\frac{e^2}{n!}(x-2)^n\qquad\text{với mọi }x.\tag{13}\]
+Ta có hai khai triển chuỗi lũy thừa của $e^x$: chuỗi Maclaurin trong Công thức 11 và chuỗi Taylor trong Công thức 13. Chuỗi thứ nhất tốt hơn khi quan tâm đến các giá trị $x$ gần 0; chuỗi thứ hai tốt hơn khi $x$ gần 2.
+\subsection*{Chuỗi Taylor của các hàm quan trọng}
+Trong Ví dụ 2 và 4, ta đã xây dựng biểu diễn chuỗi lũy thừa của $e^x$; trong §11.9, ta tìm được biểu diễn cho một số hàm khác, gồm $\ln(1+x)$ và $\tan^{-1}x$. Bây giờ ta tìm biểu diễn của thêm một số hàm quan trọng, gồm $\sin x$ và $\cos x$.
+\ex{5} Tìm chuỗi Maclaurin của $\sin x$ và chứng minh chuỗi biểu diễn $\sin x$ với mọi $x$.
+\sol Sắp xếp phép tính thành hai cột:
+\[\begin{aligned}
+f(x)&=\sin x,&f(0)&=0,\\
+f'(x)&=\cos x,&f'(0)&=1,\\
+f''(x)&=-\sin x,&f''(0)&=0,\\
+f'''(x)&=-\cos x,&f'''(0)&=-1,\\
+f^{(4)}(x)&=\sin x,&f^{(4)}(0)&=0.
+\end{aligned}\]
+Vì các đạo hàm lặp lại theo chu kỳ bốn, ta có thể viết chuỗi Maclaurin thành
+\[\begin{aligned}
+f(0)+\frac{f'(0)}{1!}x+\frac{f''(0)}{2!}x^2+\frac{f'''(0)}{3!}x^3+\cdots\\
+=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{(2n+1)!}.
+\end{aligned}\]
+Vì $f^{(n+1)}(x)$ là $\pm\sin x$ hoặc $\pm\cos x$, ta có $|f^{(n+1)}(x)|\le1$ với mọi $x$. Do đó, chọn $M=1$ trong bất đẳng thức Taylor:
+\[|R_n(x)|\le\frac M{(n+1)!}|x^{n+1}|=\frac{|x|^{n+1}}{(n+1)!}.\tag{14}\]
+Theo Công thức 10, vế phải tiến tới 0 khi $n\to\infty$, nên theo Định lý kẹp, $|R_n(x)|\to0$. Suy ra $R_n(x)\to0$ khi $n\to\infty$; bởi Định lý 8, $\sin x$ bằng tổng chuỗi Maclaurin của nó.
+
+Ta ghi lại kết quả Ví dụ 5 để dùng về sau:
+\[\begin{aligned}
+\sin x&=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots\\
+&=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{(2n+1)!}\qquad\text{với mọi }x.
+\end{aligned}\tag{15}\]
+Hình 2 biểu diễn đồ thị $\sin x$ cùng các đa thức Taylor (hay Maclaurin)
+\[T_1(x)=x,\quad T_3(x)=x-\frac{x^3}{3!},\quad T_5(x)=x-\frac{x^3}{3!}+\frac{x^5}{5!}.\]
+Chú ý rằng khi $n$ tăng, $T_n(x)$ xấp xỉ $\sin x$ tốt hơn.
+\fig[.48]{f02}{Hình 2. $\sin x$ và các đa thức Maclaurin $T_1,T_3,T_5$.}
+\ex{6} Tìm chuỗi Maclaurin của $\cos x$.
+\sol Có thể làm trực tiếp như trong Ví dụ 5, nhưng dễ hơn là dùng Định lý 11.9.2 để lấy đạo hàm chuỗi Maclaurin của $\sin x$ trong Công thức 15:
+\[\begin{aligned}
+\cos x&=\frac d{dx}(\sin x)=\frac d{dx}\left(x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots\right)\\
+&=1-\frac{3x^2}{3!}+\frac{5x^4}{5!}-\frac{7x^6}{7!}+\cdots\\
+&=1-\frac{x^2}{2!}+\frac{x^4}{4!}-\frac{x^6}{6!}+\cdots.
+\end{aligned}\]
+Định lý 11.9.2 cho biết chuỗi nhận được bằng cách lấy đạo hàm chuỗi của $\sin x$ hội tụ tới đạo hàm của $\sin x$, tức $\cos x$; bán kính hội tụ không thay đổi, nên chuỗi hội tụ với mọi $x$.
+
+Ta ghi lại kết quả Ví dụ 6:
+\[\begin{aligned}
+\cos x&=1-\frac{x^2}{2!}+\frac{x^4}{4!}-\frac{x^6}{6!}+\cdots\\
+&=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}\qquad\text{với mọi }x.
+\end{aligned}\tag{16}\]
+Các chuỗi Maclaurin của $e^x$, $\sin x$ và $\cos x$ trong Ví dụ 3, 5 và 6 đã được Newton khám phá bằng những phương pháp khác. Những đẳng thức này đáng chú ý vì chúng nói rằng ta biết mọi thông tin về mỗi hàm nếu biết tất cả các đạo hàm của nó tại duy nhất số 0.
+\ex{7} Biểu diễn $f(x)=\sin x$ dưới dạng tổng chuỗi Taylor có tâm tại $\pi/3$.
+\sol Sắp xếp phép tính thành các cột, ta có
+\[\begin{aligned}
+f(x)&=\sin x,&f(\pi/3)&=\frac{\sqrt3}{2},\\
+f'(x)&=\cos x,&f'(\pi/3)&=\frac12,\\
+f''(x)&=-\sin x,&f''(\pi/3)&=-\frac{\sqrt3}{2},\\
+f'''(x)&=-\cos x,&f'''(\pi/3)&=-\frac12.
+\end{aligned}\]
+Quy luật này lặp lại mãi. Do đó, chuỗi Taylor tại $\pi/3$ là
+\[\begin{aligned}
+&f(\pi/3)+\frac{f'(\pi/3)}{1!}\left(x-\frac\pi3\right)+\frac{f''(\pi/3)}{2!}\left(x-\frac\pi3\right)^2\\
+&\hspace{2em}+\frac{f'''(\pi/3)}{3!}\left(x-\frac\pi3\right)^3+\cdots\\
+&=\frac{\sqrt3}{2}+\frac1{2\cdot1!}\left(x-\frac\pi3\right)-\frac{\sqrt3}{2\cdot2!}\left(x-\frac\pi3\right)^2-\frac1{2\cdot3!}\left(x-\frac\pi3\right)^3+\cdots.
+\end{aligned}\]
+Chứng minh chuỗi này biểu diễn $\sin x$ với mọi $x$ rất giống Ví dụ 5. [Chỉ cần thay $x$ bởi $x-\pi/3$ trong (14).] Có thể viết bằng ký hiệu tổng nếu tách các số hạng chứa $\sqrt3$:
+\[\sin x=\sum_{n=0}^{\infty}\frac{(-1)^n\sqrt3}{2(2n)!}\left(x-\frac\pi3\right)^{2n}+\sum_{n=0}^{\infty}\frac{(-1)^n}{2(2n+1)!}\left(x-\frac\pi3\right)^{2n+1}.\]
+Ta đã thu được hai biểu diễn chuỗi khác nhau của $\sin x$: chuỗi Maclaurin trong Ví dụ 5 và chuỗi Taylor trong Ví dụ 7. Nên dùng chuỗi Maclaurin khi $x$ gần 0 và chuỗi Taylor khi $x$ gần $\pi/3$. Đa thức Taylor bậc ba $T_3$ trong Hình 3 xấp xỉ tốt $\sin x$ gần $\pi/3$, nhưng kém chính xác hơn gần 0. So sánh với đa thức Maclaurin bậc ba $T_3$ trong Hình 2, nơi điều ngược lại đúng.
+\fig[.48]{f03}{Hình 3. $\sin x$ và đa thức Taylor bậc ba có tâm tại $\pi/3$.}
+\ex{8} Tìm chuỗi Maclaurin của $f(x)=(1+x)^k$, trong đó $k$ là số thực bất kỳ.
+\sol Trước hết tính các đạo hàm:
+\[\begin{aligned}
+f(x)&=(1+x)^k,&f(0)&=1,\\
+f'(x)&=k(1+x)^{k-1},&f'(0)&=k,\\
+f''(x)&=k(k-1)(1+x)^{k-2},&f''(0)&=k(k-1),\\
+f'''(x)&=k(k-1)(k-2)(1+x)^{k-3},&f'''(0)&=k(k-1)(k-2),\\
+f^{(n)}(x)&=k(k-1)\cdots(k-n+1)(1+x)^{k-n},\\
+f^{(n)}(0)&=k(k-1)\cdots(k-n+1).
+\end{aligned}\]
+Vì vậy, chuỗi Maclaurin của $f(x)=(1+x)^k$ là
+\[\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n=\sum_{n=0}^{\infty}\frac{k(k-1)\cdots(k-n+1)}{n!}x^n.\]
+Chuỗi này được gọi là \textbf{chuỗi nhị thức}. Nếu $k$ là số nguyên không âm, thì từ một chỉ số nào đó các số hạng đều bằng 0, nên chuỗi là hữu hạn. Với những giá trị khác của $k$, không số hạng nào bằng 0, nên có thể dùng Tiêu chuẩn tỷ số. Nếu $a_n$ là số hạng thứ $n$, thì
+\[\begin{aligned}
+\left|\frac{a_{n+1}}{a_n}\right|&=\left|\frac{k(k-1)\cdots(k-n+1)(k-n)x^{n+1}}{(n+1)!}\cdot\frac{n!}{k(k-1)\cdots(k-n+1)x^n}\right|\\
+&=\frac{|k-n|}{n+1}|x|=\frac{|1-k/n|}{1+1/n}|x|\longrightarrow|x|\quad(n\to\infty).
+\end{aligned}\]
+Theo Tiêu chuẩn tỷ số, chuỗi nhị thức hội tụ nếu $|x|<1$ và phân kỳ nếu $|x|>1$.
+
+Ký hiệu truyền thống cho các hệ số trong chuỗi nhị thức là
+\[\binom kn=\frac{k(k-1)(k-2)\cdots(k-n+1)}{n!};\]
+những số này được gọi là \textbf{hệ số nhị thức}.
+
+Định lý sau khẳng định $(1+x)^k$ bằng tổng chuỗi Maclaurin của nó. Có thể chứng minh bằng cách chỉ ra phần dư $R_n(x)$ tiến tới 0, nhưng cách này khá khó. Chứng minh được phác thảo trong Bài tập 97 dễ hơn nhiều.
+
+\textbf{17. Chuỗi nhị thức.} Nếu $k$ là số thực bất kỳ và $|x|<1$, thì
+\[(1+x)^k=\sum_{n=0}^{\infty}\binom kn x^n=1+kx+\frac{k(k-1)}{2!}x^2+\frac{k(k-1)(k-2)}{3!}x^3+\cdots.\]
+Mặc dù chuỗi nhị thức luôn hội tụ khi $|x|<1$, việc hội tụ tại hai đầu mút $\pm1$ phụ thuộc vào $k$. Hóa ra chuỗi hội tụ tại 1 nếu $-1<k\le0$, và tại cả hai đầu mút nếu $k\ge0$. Nếu $k$ là số nguyên dương và $n>k$, biểu thức $\binom kn$ chứa nhân tử $(k-k)$, nên $\binom kn=0$. Điều này có nghĩa chuỗi kết thúc và trở thành định lý nhị thức thông thường khi $k$ là số nguyên dương. (Xem Trang tham khảo 1.)
+\ex{9} Tìm chuỗi Maclaurin và bán kính hội tụ của $f(x)=1/\sqrt{4-x}$.
+\sol Viết lại $f(x)$ về dạng có thể dùng chuỗi nhị thức:
+\[\frac1{\sqrt{4-x}}=\frac1{\sqrt{4(1-x/4)}}=\frac1{2\sqrt{1-x/4}}=\frac12\left(1-\frac x4\right)^{-1/2}.\]
+Dùng chuỗi nhị thức với $k=-\tfrac12$ và thay $x$ bởi $-x/4$, ta có
+\[\begin{aligned}
+\frac1{\sqrt{4-x}}&=\frac12\left(1-\frac x4\right)^{-1/2}=\frac12\sum_{n=0}^{\infty}\binom{-1/2}{n}\left(-\frac x4\right)^n\\
+&=\frac12\left[1+\left(-\frac12\right)\left(-\frac x4\right)+\frac{(-\tfrac12)(-\tfrac32)}{2!}\left(-\frac x4\right)^2\right.\\
+&\hspace{2em}\left.+\frac{(-\tfrac12)(-\tfrac32)(-\tfrac52)}{3!}\left(-\frac x4\right)^3+\cdots\right.\\
+&\hspace{2em}\left.+\frac{(-\tfrac12)(-\tfrac32)(-\tfrac52)\cdots(-\tfrac12-n+1)}{n!}\left(-\frac x4\right)^n+\cdots\right]\\
+&=\frac12\left[1+\frac18x+\frac{1\cdot3}{2!8^2}x^2+\frac{1\cdot3\cdot5}{3!8^3}x^3+\cdots\right.\\
+&\hspace{2em}\left.+\frac{1\cdot3\cdot5\cdots(2n-1)}{n!8^n}x^n+\cdots\right].
+\end{aligned}\]
+Từ (17), chuỗi hội tụ khi $|-x/4|<1$, tức $|x|<4$, nên bán kính hội tụ là $R=4$.
+
+Để dùng về sau, ta tổng hợp trong Bảng 1 một số chuỗi Maclaurin quan trọng đã xây dựng trong mục này và §11.9.
+\begin{center}\textbf{Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ}\end{center}
+\begin{longtable}{p{.80\linewidth}p{.12\linewidth}}
+\toprule Chuỗi Maclaurin & Bán kính\\\midrule\endhead
+$\displaystyle\frac1{1-x}=\sum_{n=0}^{\infty}x^n=1+x+x^2+x^3+\cdots$ & $R=1$\\[10pt]
+$\displaystyle e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}=1+\frac x{1!}+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots$ & $R=\infty$\\[10pt]
+$\displaystyle\sin x=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{(2n+1)!}=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots$ & $R=\infty$\\[10pt]
+$\displaystyle\cos x=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}=1-\frac{x^2}{2!}+\frac{x^4}{4!}-\frac{x^6}{6!}+\cdots$ & $R=\infty$\\[10pt]
+$\displaystyle\tan^{-1}x=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{2n+1}=x-\frac{x^3}{3}+\frac{x^5}{5}-\frac{x^7}{7}+\cdots$ & $R=1$\\[10pt]
+$\displaystyle\ln(1+x)=\sum_{n=1}^{\infty}(-1)^{n-1}\frac{x^n}{n}=x-\frac{x^2}{2}+\frac{x^3}{3}-\frac{x^4}{4}+\cdots$ & $R=1$\\[10pt]
+$\displaystyle(1+x)^k=\sum_{n=0}^{\infty}\binom kn x^n$ & $R=1$\\
+$\displaystyle\hspace{2em}=1+kx+\frac{k(k-1)}{2!}x^2+\frac{k(k-1)(k-2)}{3!}x^3+\cdots$ & \\\bottomrule
+\end{longtable}
+\subsection*{Từ chuỗi Taylor đã biết đến chuỗi Taylor mới}
+Như đã nhận xét trong Chú ý 2, nếu một hàm có biểu diễn chuỗi lũy thừa tại $a$, thì chuỗi đó được xác định duy nhất. Nghĩa là, bất kể tìm biểu diễn chuỗi lũy thừa của $f$ bằng cách nào, nó phải là chuỗi Taylor của $f$. Vì vậy, có thể thu được biểu diễn Taylor mới bằng cách biến đổi các chuỗi trong Bảng 1, thay vì dùng công thức hệ số ở Định lý 5.
+
+Như đã thấy trong các ví dụ §11.9, có thể thay $x$ trong một chuỗi Taylor đã cho bởi biểu thức dạng $cx^m$, nhân (hoặc chia) chuỗi với biểu thức như vậy, và lấy đạo hàm hay tích phân từng số hạng (Định lý 11.9.2). Cũng có thể chứng minh rằng ta thu được chuỗi Taylor mới bằng cách cộng, trừ, nhân hoặc chia các chuỗi Taylor.
+\ex{10} Tìm chuỗi Maclaurin của (a) $f(x)=x\cos x$ và (b) $f(x)=\ln(1+3x^2)$.
+\sol (a) Nhân chuỗi Maclaurin của $\cos x$ (xem Bảng 1) với $x$:
+\[x\cos x=x\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{(2n)!},\qquad\text{với mọi }x.\]
+(b) Thay $x$ bởi $3x^2$ trong chuỗi Maclaurin của $\ln(1+x)$:
+\[\ln(1+3x^2)=\sum_{n=1}^{\infty}(-1)^{n-1}\frac{(3x^2)^n}{n}=\sum_{n=1}^{\infty}(-1)^{n-1}\frac{3^nx^{2n}}n.\]
+Từ Bảng 1, chuỗi hội tụ khi $|3x^2|<1$, tức $|x|<1/\sqrt3$, nên bán kính hội tụ là $R=1/\sqrt3$.
+\ex{11} Tìm hàm được biểu diễn bởi chuỗi lũy thừa $\displaystyle\sum_{n=0}^{\infty}(-1)^n\frac{2^nx^n}{n!}$.
+\sol Viết
+\[\sum_{n=0}^{\infty}(-1)^n\frac{2^nx^n}{n!}=\sum_{n=0}^{\infty}\frac{(-2x)^n}{n!},\]
+ta thấy chuỗi này thu được bằng cách thay $x$ bởi $-2x$ trong chuỗi của $e^x$ ở Bảng 1. Vậy chuỗi biểu diễn hàm $e^{-2x}$.
+\ex{12} Tìm tổng của chuỗi $\displaystyle\frac1{1\cdot2}-\frac1{2\cdot2^2}+\frac1{3\cdot2^3}-\frac1{4\cdot2^4}+\cdots$.
+\sol Dùng ký hiệu tổng, chuỗi đã cho là
+\[\sum_{n=1}^{\infty}(-1)^{n-1}\frac1{n\cdot2^n}=\sum_{n=1}^{\infty}(-1)^{n-1}\frac{(1/2)^n}{n}.\]
+Bảng 1 cho thấy chuỗi này khớp với chuỗi của $\ln(1+x)$ khi $x=\tfrac12$. Vì thế
+\[\sum_{n=1}^{\infty}(-1)^{n-1}\frac1{n\cdot2^n}=\ln\left(1+\frac12\right)=\ln\frac32.\]
+Một lý do khiến chuỗi Taylor quan trọng là chúng cho phép tính tích phân của những hàm trước đây ta chưa xử lý được. Trong phần mở đầu chương, ta đã nhắc rằng Newton thường tính tích phân bằng cách biểu diễn hàm thành chuỗi lũy thừa, rồi lấy tích phân từng số hạng. Hàm $f(x)=e^{-x^2}$ không thể tính tích phân bằng các kỹ thuật đã học, vì nguyên hàm không phải là hàm sơ cấp (xem §7.5). Ví dụ sau dùng ý tưởng của Newton để tính tích phân này.
+\ex{13} (a) Tính $\int e^{-x^2}\,dx$ dưới dạng chuỗi vô hạn.
+
+(b) Tính $\int_0^1e^{-x^2}\,dx$ với sai số không vượt quá $0.001$.
+\sol (a) Trước hết tìm chuỗi Maclaurin của $f(x)=e^{-x^2}$. Dù có thể dùng cách trực tiếp, ta chỉ cần thay $x$ bởi $-x^2$ trong chuỗi của $e^x$ ở Bảng 1. Với mọi $x$,
+\[e^{-x^2}=\sum_{n=0}^{\infty}\frac{(-x^2)^n}{n!}=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n}}{n!}=1-\frac{x^2}{1!}+\frac{x^4}{2!}-\frac{x^6}{3!}+\cdots.\]
+Lấy tích phân từng số hạng:
+\[\begin{aligned}
+\int e^{-x^2}\,dx&=\int\left(1-\frac{x^2}{1!}+\frac{x^4}{2!}-\frac{x^6}{3!}+\cdots+(-1)^n\frac{x^{2n}}{n!}+\cdots\right)\,dx\\
+&=C+x-\frac{x^3}{3\cdot1!}+\frac{x^5}{5\cdot2!}-\frac{x^7}{7\cdot3!}+\cdots+(-1)^n\frac{x^{2n+1}}{(2n+1)n!}+\cdots.
+\end{aligned}\]
+Chuỗi này hội tụ với mọi $x$ vì chuỗi ban đầu của $e^{-x^2}$ hội tụ với mọi $x$. Có thể chọn $C=0$ trong nguyên hàm ở phần (a).
+
+(b) Định lý cơ bản của giải tích cho
+\[\begin{aligned}
+\int_0^1e^{-x^2}\,dx&=\left[x-\frac{x^3}{3\cdot1!}+\frac{x^5}{5\cdot2!}-\frac{x^7}{7\cdot3!}+\frac{x^9}{9\cdot4!}-\cdots\right]_0^1\\
+&=1-\frac13+\frac1{10}-\frac1{42}+\frac1{216}-\cdots\\
+&\approx1-\frac13+\frac1{10}-\frac1{42}+\frac1{216}\approx0.7475.
+\end{aligned}\]
+Định lý ước lượng chuỗi đan dấu cho thấy sai số của phép xấp xỉ nhỏ hơn $1/(11\cdot5!)=1/1320<0.001$.
+
+Chuỗi Taylor cũng dùng để tính giới hạn, như trong ví dụ tiếp theo. (Một số phần mềm toán học tính giới hạn theo cách này.)
+\ex{14} Tính $\displaystyle\lim_{x\to0}\frac{e^x-1-x}{x^2}$.
+\sol Dùng chuỗi Maclaurin của $e^x$ trong Bảng 1, ta được
+\[\begin{aligned}
+\frac{e^x-1-x}{x^2}&=\left[\left(1+\frac x{1!}+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots\right)-1-x\right]\big/x^2\\
+&=\frac1{x^2}\left(\frac{x^2}{2!}+\frac{x^3}{3!}+\frac{x^4}{4!}+\cdots\right)=\frac1{2!}+\frac x{3!}+\frac{x^2}{4!}+\cdots.
+\end{aligned}\]
+Do đó
+\[\lim_{x\to0}\frac{e^x-1-x}{x^2}=\lim_{x\to0}\left(\frac1{2!}+\frac x{3!}+\frac{x^2}{4!}+\cdots\right)=\frac1{2!}+0+0+\cdots=\frac12,\]
+vì chuỗi lũy thừa xác định các hàm liên tục. Giới hạn trong Ví dụ 14 cũng có thể tính bằng quy tắc l’Hospital.
+\subsection*{Nhân và chia các chuỗi lũy thừa}
+Khi cộng hoặc trừ, chuỗi lũy thừa xử lý như đa thức (Định lý 11.2.8 cho thấy điều này). Thực ra, như ví dụ sau minh họa, cũng có thể nhân và chia chúng như đa thức. Ta chỉ tìm một vài số hạng đầu, vì tính các số hạng sau trở nên dài dòng, còn những số hạng đầu là quan trọng nhất.
+\ex{15} Tìm ba số hạng khác 0 đầu tiên trong chuỗi Maclaurin của (a) $e^x\sin x$ và (b) $\tan x$.
+\sol (a) Dùng các chuỗi Maclaurin trong Bảng 1:
+\[e^x\sin x=\left(1+\frac x{1!}+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots\right)\left(x-\frac{x^3}{3!}+\cdots\right).\]
+Nhân các biểu thức và gom số hạng đồng dạng như đối với đa thức:
+\[\begin{aligned}
+&\left(1+x+\frac12x^2+\frac16x^3+\cdots\right)\left(x-\frac16x^3+\cdots\right)\\
+&=\left(x+x^2+\frac12x^3+\frac16x^4+\cdots\right)+\left(-\frac16x^3-\frac16x^4-\cdots\right)\\
+&=x+x^2+\frac13x^3+\cdots.
+\end{aligned}\]
+Vậy $e^x\sin x=x+x^2+\tfrac13x^3+\cdots$.
+
+(b) Từ Bảng 1,
+\[\tan x=\frac{\sin x}{\cos x}=\frac{x-x^3/3!+x^5/5!-\cdots}{1-x^2/2!+x^4/4!-\cdots}.\]
+Dùng thủ tục tương tự phép chia dài. Thương bắt đầu bằng $x+\tfrac13x^3+\tfrac2{15}x^5+\cdots$. Các bước trừ liên tiếp là
+\[\begin{aligned}
+&\left(x-\frac16x^3+\frac1{120}x^5-\cdots\right)-\left(x-\frac12x^3+\frac1{24}x^5-\cdots\right)\\
+&\hspace{4em}=\frac13x^3-\frac1{30}x^5+\cdots,\\
+&\left(\frac13x^3-\frac1{30}x^5+\cdots\right)-\left(\frac13x^3-\frac16x^5+\cdots\right)=\frac2{15}x^5+\cdots.
+\end{aligned}\]
+Vậy $\tan x=x+\tfrac13x^3+\tfrac2{15}x^5+\cdots$.
+
+Mặc dù chưa chứng minh tính hợp lệ của các phép biến đổi hình thức trong Ví dụ 15, chúng đều đúng. Có định lý khẳng định rằng nếu cả $f(x)=\sum c_nx^n$ và $g(x)=\sum b_nx^n$ đều hội tụ khi $|x|<R$, và nhân hai chuỗi như đa thức, thì chuỗi kết quả cũng hội tụ khi $|x|<R$ và biểu diễn $f(x)g(x)$. Với phép chia, cần $b_0\ne0$; chuỗi kết quả hội tụ khi $|x|$ đủ nhỏ.
+\clearpage
+\section*{§11.10 — Bài tập}
+\bt{1} Nếu $f(x)=\sum_{n=0}^{\infty}b_n(x-5)^n$ với mọi $x$, hãy viết công thức cho $b_8$.
+\bt{2} Cho đồ thị $f$ như hình.
+\fig[.43]{ex02}{Đồ thị dùng trong Bài tập 2.}
+(a) Giải thích vì sao chuỗi $1.1+0.7x^2+2.2x^3+\cdots$ không phải là chuỗi Maclaurin của $f$.
+
+(b) Giải thích vì sao chuỗi $1.6-0.8(x-1)+0.4(x-1)^2-0.1(x-1)^3+\cdots$ không phải là chuỗi Taylor của $f$ có tâm tại 1.
+
+(c) Giải thích vì sao chuỗi $2.8+0.5(x-2)+1.5(x-2)^2-0.1(x-2)^3+\cdots$ không phải là chuỗi Taylor của $f$ có tâm tại 2.
+\bt{3} Nếu $f^{(n)}(0)=(n+1)!$ với $n=0,1,2,\ldots$, tìm chuỗi Maclaurin của $f$ và bán kính hội tụ.
+\bt{4} Tìm chuỗi Taylor của $f$ có tâm tại 4 nếu $f^{(n)}(4)=(-1)^nn!/[3^n(n+1)]$. Bán kính hội tụ của chuỗi Taylor bằng bao nhiêu?
+\group{5–10} Dùng định nghĩa chuỗi Taylor để tìm bốn số hạng khác 0 đầu tiên của chuỗi biểu diễn $f(x)$ có tâm tại giá trị $a$ đã cho.
+\bt{5} $\displaystyle f(x)=xe^x,\quad a=0$.
+\bt{6} $\displaystyle f(x)=\frac1{1+x},\quad a=2$.
+\bt{7} $\displaystyle f(x)=\sqrt[3]x,\quad a=8$.
+\bt{8} $\displaystyle f(x)=\ln x,\quad a=1$.
+\bt{9} $\displaystyle f(x)=\sin x,\quad a=\pi/6$.
+\bt{10} $\displaystyle f(x)=\cos^2x,\quad a=0$.
+\group{11–20} Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của $f(x)$. [Giả sử $f$ có khai triển chuỗi lũy thừa. Không cần chứng minh $R_n(x)\to0$.] Đồng thời tìm bán kính hội tụ tương ứng.
+\bt{11} $\displaystyle f(x)=(1-x)^{-2}$.
+\bt{12} $\displaystyle f(x)=\ln(1+x)$.
+\bt{13} $\displaystyle f(x)=\cos x$.
+\bt{14} $\displaystyle f(x)=e^{-2x}$.
+\bt{15} $\displaystyle f(x)=2x^4-3x^2+3$.
+\bt{16} $\displaystyle f(x)=\sin3x$.
+\bt{17} $\displaystyle f(x)=2^x$.
+\bt{18} $\displaystyle f(x)=x\cos x$.
+\bt{19} $\displaystyle f(x)=\sinh x$.
+\bt{20} $\displaystyle f(x)=\cosh x$.
+\group{21–30} Tìm chuỗi Taylor của $f(x)$ có tâm tại giá trị $a$ đã cho. [Giả sử $f$ có khai triển chuỗi lũy thừa. Không cần chứng minh $R_n(x)\to0$.] Đồng thời tìm bán kính hội tụ tương ứng.
+\bt{21} $\displaystyle f(x)=x^5+2x^3+x,\quad a=2$.
+\bt{22} $\displaystyle f(x)=x^6-x^4+2,\quad a=-2$.
+\bt{23} $\displaystyle f(x)=\ln x,\quad a=2$.
+\bt{24} $\displaystyle f(x)=1/x,\quad a=-3$.
+\bt{25} $\displaystyle f(x)=e^{2x},\quad a=3$.
+\bt{26} $\displaystyle f(x)=1/x^2,\quad a=1$.
+\bt{27} $\displaystyle f(x)=\sin x,\quad a=\pi$.
+\bt{28} $\displaystyle f(x)=\cos x,\quad a=\pi/2$.
+\bt{29} $\displaystyle f(x)=\sin2x,\quad a=\pi$.
+\bt{30} $\displaystyle f(x)=\sqrt x,\quad a=16$.
+\bt{31} Chứng minh chuỗi thu được trong Bài tập 13 biểu diễn $\cos x$ với mọi $x$.
+\bt{32} Chứng minh chuỗi thu được trong Bài tập 27 biểu diễn $\sin x$ với mọi $x$.
+\bt{33} Chứng minh chuỗi thu được trong Bài tập 19 biểu diễn $\sinh x$ với mọi $x$.
+\bt{34} Chứng minh chuỗi thu được trong Bài tập 20 biểu diễn $\cosh x$ với mọi $x$.
+\group{35–38} Dùng chuỗi nhị thức để khai triển hàm đã cho thành chuỗi lũy thừa. Nêu bán kính hội tụ.
+\bt{35} $\displaystyle \sqrt[4]{1-x}$.
+\bt{36} $\displaystyle \sqrt[3]{8+x}$.
+\bt{37} $\displaystyle \frac1{(2+x)^3}$.
+\bt{38} $\displaystyle (1-x)^{3/4}$.
+\group{39–48} Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.
+\bt{39} $\displaystyle f(x)=\arctan(x^2)$.
+\bt{40} $\displaystyle f(x)=\sin(\pi x/4)$.
+\bt{41} $\displaystyle f(x)=x\cos2x$.
+\bt{42} $\displaystyle f(x)=e^{3x}-e^{2x}$.
+\bt{43} $\displaystyle f(x)=x\cos(\tfrac12x^2)$.
+\bt{44} $\displaystyle f(x)=x^2\ln(1+x^3)$.
+\bt{45} $\displaystyle f(x)=\frac x{\sqrt{4+x^2}}$.
+\bt{46} $\displaystyle f(x)=\frac{x^2}{\sqrt{2+x}}$.
+\bt{47} $\displaystyle f(x)=\sin^2x$. \textit{Gợi ý: Dùng $\sin^2x=\tfrac12(1-\cos2x)$.}
+\bt{48} $\displaystyle f(x)=\begin{cases}\dfrac{x-\sin x}{x^3},&x\ne0,\\\dfrac16,&x=0,\end{cases}$.
+\bt{49} Dùng các định nghĩa
+\[\sinh x=\frac{e^x-e^{-x}}2,\qquad\cosh x=\frac{e^x+e^{-x}}2\]
+và chuỗi Maclaurin của $e^x$ để chứng minh:
+
+(a) $\displaystyle\sinh x=\sum_{n=0}^{\infty}\frac{x^{2n+1}}{(2n+1)!}$;
+
+(b) $\displaystyle\cosh x=\sum_{n=0}^{\infty}\frac{x^{2n}}{(2n)!}$.
+\bt{50} Dùng công thức
+\[\tanh^{-1}x=\frac12\ln\left(\frac{1+x}{1-x}\right),\qquad-1<x<1,\]
+và chuỗi Maclaurin của $\ln(1+x)$ để chứng minh rằng
+\[\tanh^{-1}x=\sum_{n=0}^{\infty}\frac{x^{2n+1}}{2n+1}.\]
+\group{51–54} \textit{[Dùng công cụ vẽ đồ thị]} Tìm chuỗi Maclaurin của $f$ (bằng bất kỳ cách nào) và bán kính hội tụ tương ứng. Vẽ $f$ và một vài đa thức Taylor đầu tiên trên cùng một màn hình. Bạn nhận thấy gì về quan hệ giữa các đa thức này và $f$?
+\bt{51} $\displaystyle f(x)=\cos(x^2)$.
+\bt{52} $\displaystyle f(x)=\ln(1+x^2)$.
+\bt{53} $\displaystyle f(x)=xe^{-x}$.
+\bt{54} $\displaystyle f(x)=\tan^{-1}(x^3)$.
+\bt{55} Dùng chuỗi Maclaurin của $\cos x$ để tính $\cos5^\circ$, chính xác đến năm chữ số thập phân.
+\bt{56} Dùng chuỗi Maclaurin của $e^x$ để tính $1/\sqrt[10]e$, chính xác đến năm chữ số thập phân.
+\bt{57} (a) Dùng chuỗi nhị thức để khai triển $1/\sqrt{1-x^2}$.
+
+(b) Dùng phần (a) để tìm chuỗi Maclaurin của $\sin^{-1}x$.
+\bt{58} (a) Khai triển $1/\sqrt[4]{1+x}$ thành chuỗi lũy thừa.
+
+(b) Dùng phần (a) để ước lượng $1/\sqrt[4]{1.1}$, chính xác đến ba chữ số thập phân.
+\group{59–62} Tính tích phân bất định dưới dạng chuỗi vô hạn.
+\bt{59} $\displaystyle \int\sqrt{1+x^3}\,dx$.
+\bt{60} $\displaystyle \int x^2\sin(x^2)\,dx$.
+\bt{61} $\displaystyle \int\frac{\cos x-1}{x}\,dx$.
+\bt{62} $\displaystyle \int\arctan(x^2)\,dx$.
+\group{63–66} Dùng chuỗi để tính gần đúng tích phân xác định với độ chính xác chỉ định.
+\bt{63} $\displaystyle \int_0^{1/2}x^3\arctan x\,dx$. (Chính xác đến bốn chữ số thập phân.)
+\bt{64} $\displaystyle \int_0^1\sin(x^4)\,dx$. (Chính xác đến bốn chữ số thập phân.)
+\bt{65} $\displaystyle \int_0^{0.4}\sqrt{1+x^4}\,dx$. ($|\text{sai số}|<5\times10^{-6}$.)
+\bt{66} $\displaystyle \int_0^{0.5}x^2e^{-x^2}\,dx$. ($|\text{sai số}|<0.001$.)
+\group{67–71} Dùng chuỗi để tính giới hạn.
+\bt{67} $\displaystyle \lim_{x\to0}\frac{x-\ln(1+x)}{x^2}$.
+\bt{68} $\displaystyle \lim_{x\to0}\frac{1-\cos x}{1+x-e^x}$.
+\bt{69} $\displaystyle \lim_{x\to0}\frac{\sin x-x+\tfrac16x^3}{x^5}$.
+\bt{70} $\displaystyle \lim_{x\to0}\frac{\sqrt{1+x}-1-\tfrac12x}{x^2}$.
+\bt{71} $\displaystyle \lim_{x\to0}\frac{x^3-3x+3\tan^{-1}x}{x^5}$.
+\bt{72} Dùng chuỗi trong Ví dụ 15(b) để tính
+\[\lim_{x\to0}\frac{\tan x-x}{x^3}.\]
+Ta đã tìm giới hạn này trong Ví dụ 4.4.4 bằng cách dùng quy tắc l’Hospital ba lần. Bạn thích cách nào hơn?
+\group{73–78} Dùng phép nhân hoặc chia chuỗi lũy thừa để tìm ba số hạng khác 0 đầu tiên trong chuỗi Maclaurin của mỗi hàm.
+\bt{73} $\displaystyle y=e^{-x^2}\cos x$.
+\bt{74} $\displaystyle y=\sec x$.
+\bt{75} $\displaystyle y=\frac x{\sin x}$.
+\bt{76} $\displaystyle y=e^x\ln(1+x)$.
+\bt{77} $\displaystyle y=(\arctan x)^2$.
+\bt{78} $\displaystyle y=e^x\sin^2x$.
+\group{79–82} Tìm hàm được biểu diễn bởi chuỗi lũy thừa đã cho.
+\bt{79} $\displaystyle \sum_{n=0}^{\infty}(-1)^n\frac{x^{4n}}{n!}$.
+\bt{80} $\displaystyle \sum_{n=1}^{\infty}(-1)^{n-1}\frac{x^{4n}}n$.
+\bt{81} $\displaystyle \sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{2^{2n+1}(2n+1)}$.
+\bt{82} $\displaystyle \sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{2^{2n+1}(2n+1)!}$.
+\group{83–90} Tìm tổng của chuỗi.
+\bt{83} $\displaystyle \sum_{n=0}^{\infty}\frac{(-1)^n}{n!}$.
+\bt{84} $\displaystyle \sum_{n=0}^{\infty}\frac{(-1)^n\pi^{2n}}{6^{2n}(2n)!}$.
+\bt{85} $\displaystyle \sum_{n=1}^{\infty}\frac{(-1)^{n-1}3^n}{n5^n}$.
+\bt{86} $\displaystyle \sum_{n=0}^{\infty}\frac{3^n}{5^nn!}$.
+\bt{87} $\displaystyle \sum_{n=0}^{\infty}\frac{(-1)^n\pi^{2n+1}}{4^{2n+1}(2n+1)!}$.
+\bt{88} $\displaystyle 1-\ln2+\frac{(\ln2)^2}{2!}-\frac{(\ln2)^3}{3!}+\cdots$.
+\bt{89} $\displaystyle 3+\frac9{2!}+\frac{27}{3!}+\frac{81}{4!}+\cdots$.
+\bt{90} $\displaystyle \frac1{1\cdot2}-\frac1{3\cdot2^3}+\frac1{5\cdot2^5}-\frac1{7\cdot2^7}+\cdots$.
+\bt{91} Chứng minh rằng nếu $p$ là đa thức bậc $n$ thì
+\[p(x+1)=\sum_{i=0}^n\frac{p^{(i)}(x)}{i!}.\]
+\bt{92} Dùng chuỗi Maclaurin của $f(x)=x/(1+x^2)$ để tìm $f^{(101)}(0)$.
+\bt{93} Dùng chuỗi Maclaurin của $f(x)=x\sin(x^2)$ để tìm $f^{(203)}(0)$.
+\bt{94} Nếu $f(x)=(1+x^3)^{30}$ thì $f^{(58)}(0)$ bằng bao nhiêu?
+\bt{95} Chứng minh bất đẳng thức Taylor khi $n=2$, tức là chứng minh nếu $|f'''(x)|\le M$ với $|x-a|\le d$ thì
+\[|R_2(x)|\le\frac M6|x-a|^3,\qquad |x-a|\le d.\]
+\bt{96} (a) Chứng minh hàm xác định bởi
+\[f(x)=\begin{cases}e^{-1/x^2},&x\ne0,\\0,&x=0\end{cases}\]
+không bằng chuỗi Maclaurin của nó.
+
+(b) \textit{[Dùng công cụ vẽ đồ thị]} Vẽ hàm ở phần (a) và nhận xét về dáng điệu gần gốc tọa độ.
+\bt{97} Dùng các bước sau để chứng minh Định lý 17.
+
+(a) Đặt $g(x)=\sum_{n=0}^{\infty}\binom kn x^n$. Lấy đạo hàm chuỗi này để chứng minh rằng
+\[g'(x)=\frac{kg(x)}{1+x},\qquad-1<x<1.\]
+(b) Đặt $h(x)=(1+x)^{-k}g(x)$ và chứng minh $h'(x)=0$.
+
+(c) Suy ra $g(x)=(1+x)^k$.
+\bt{98} Trong Bài tập 10.2.62, đã chứng minh độ dài elip $x=a\sin\theta$, $y=b\cos\theta$, với $a>b>0$, là
+\[L=4a\int_0^{\pi/2}\sqrt{1-e^2\sin^2\theta}\,d\theta,\]
+trong đó $e=\sqrt{a^2-b^2}/a$ là tâm sai của elip. Khai triển hàm dưới dấu tích phân thành chuỗi nhị thức, rồi dùng kết quả Bài tập 7.1.56 để biểu diễn $L$ thành chuỗi theo các lũy thừa của tâm sai, đến số hạng chứa $e^6$.
+
+\clearpage
+\section*{Dự án khám phá — Một giới hạn khó tìm}
+Dự án này xét hàm
+\[f(x)=\frac{\sin(\tan x)-\tan(\sin x)}{\arcsin(\arctan x)-\arctan(\arcsin x)}.\]
+\prj{1} Dùng một hệ đại số máy tính (CAS) để tính $f(x)$ tại $x=1,\;0.1,\;0.01,\;0.001,\;0.0001$. (Máy tính cầm tay có thể không cho giá trị chính xác.) Có vẻ $f$ có giới hạn khi $x\to0$ hay không?
+\prj{2} Dùng CAS để vẽ $f$ gần $x=0$. Có vẻ $f$ có giới hạn khi $x\to0$ hay không?
+\prj{3} Thử tính $\lim_{x\to0}f(x)$ bằng quy tắc l’Hospital, dùng CAS để tìm đạo hàm tử và mẫu. Bạn phát hiện điều gì? Cần áp dụng quy tắc l’Hospital bao nhiêu lần?
+\prj{4} Tính $\lim_{x\to0}f(x)$ bằng cách dùng CAS tìm đủ số hạng trong chuỗi Taylor của tử và mẫu.
+\prj{5} Dùng lệnh tính giới hạn của CAS để tìm trực tiếp $\lim_{x\to0}f(x)$. (Phần lớn hệ đại số máy tính dùng phương pháp trong Câu 4 để tính giới hạn.)
+\prj{6} Dựa vào kết quả Câu 4 và 5, giải thích các kết quả ở Câu 1 và 2 như thế nào?
+
+\end{document}
