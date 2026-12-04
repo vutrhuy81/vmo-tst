@@ -1,0 +1,190 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; Ôn tập Chương 12}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{2pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small Ôn tập Chương 12}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\renewcommand{\kn}[1]{\par\Needspace{2\baselineskip}\noindent\textbf{#1.}\ }
+\renewcommand{\ds}[1]{\par\Needspace{2\baselineskip}\noindent\textbf{#1.}\ }
+\AtBeginDocument{\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}}
+\begin{document}
+\begin{center}{\LARGE\bfseries Ôn tập Chương 12}\\[4pt]{\large Vectơ và hình học không gian}\end{center}
+\section*{Kiểm tra kiến thức}
+\kn{1} Vectơ và đại lượng vô hướng khác nhau như thế nào?
+\kn{2} Cộng hai vectơ bằng phương pháp hình học như thế nào? Cộng chúng bằng phương pháp đại số như thế nào?
+\kn{3} Nếu $\mathbf a$ là một vectơ và $c$ là một vô hướng thì $c\mathbf a$ liên hệ với $\mathbf a$ như thế nào về mặt hình học? Tính $c\mathbf a$ bằng phương pháp đại số như thế nào?
+\kn{4} Tìm vectơ đi từ điểm này đến điểm khác như thế nào?
+\kn{5} Tính tích vô hướng $\mathbf a\cdot\mathbf b$ của hai vectơ như thế nào khi biết độ dài của chúng và góc giữa chúng? Nếu biết các thành phần của chúng thì sao?
+\kn{6} Tích vô hướng có những ứng dụng gì?
+\kn{7} Viết các biểu thức của hình chiếu vô hướng và hình chiếu vectơ của $\mathbf b$ lên $\mathbf a$. Minh họa bằng hình vẽ.
+\kn{8} Tính tích có hướng $\mathbf a\times\mathbf b$ của hai vectơ như thế nào khi biết độ dài của chúng và góc giữa chúng? Nếu biết các thành phần của chúng thì sao?
+\kn{9} Tích có hướng có những ứng dụng gì?
+\kn{10} (a) Tính diện tích hình bình hành được xác định bởi $\mathbf a$ và $\mathbf b$ như thế nào?
+
+(b) Tính thể tích hình hộp được xác định bởi $\mathbf a$, $\mathbf b$ và $\mathbf c$ như thế nào?
+\kn{11} Tìm một vectơ vuông góc với một mặt phẳng như thế nào?
+\kn{12} Tìm góc giữa hai mặt phẳng cắt nhau như thế nào?
+\kn{13} Viết phương trình vectơ, phương trình tham số và phương trình chính tắc của một đường thẳng.
+\kn{14} Viết phương trình vectơ và phương trình vô hướng của một mặt phẳng.
+\kn{15} (a) Nhận biết hai vectơ song song như thế nào?
+
+(b) Nhận biết hai vectơ vuông góc như thế nào?
+
+(c) Nhận biết hai mặt phẳng song song như thế nào?
+\kn{16} (a) Mô tả một phương pháp xác định ba điểm $P$, $Q$, $R$ có thẳng hàng hay không.
+
+(b) Mô tả một phương pháp xác định bốn điểm $P$, $Q$, $R$, $S$ có đồng phẳng hay không.
+\kn{17} (a) Tìm khoảng cách từ một điểm đến một đường thẳng như thế nào?
+
+(b) Tìm khoảng cách từ một điểm đến một mặt phẳng như thế nào?
+
+(c) Tìm khoảng cách giữa hai đường thẳng như thế nào?
+\kn{18} Thiết diện của một mặt là gì? Tìm các thiết diện ấy như thế nào?
+\kn{19} Viết phương trình ở dạng chính tắc của sáu loại mặt bậc hai.
+
+\textit{Đáp án phần Kiểm tra kiến thức được cung cấp tại StewartCalculus.com.}
+
+\clearpage
+\section*{Trắc nghiệm đúng–sai}
+Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ.
+\ds{1} Nếu $\mathbf u=\langle u_1,u_2\rangle$ và $\mathbf v=\langle v_1,v_2\rangle$ thì $\mathbf u\cdot\mathbf v=\langle u_1v_1,u_2v_2\rangle$.
+\ds{2} Với mọi vectơ $\mathbf u$ và $\mathbf v$ trong $V_3$, $|\mathbf u+\mathbf v|=|\mathbf u|+|\mathbf v|$.
+\ds{3} Với mọi vectơ $\mathbf u$ và $\mathbf v$ trong $V_3$, $|\mathbf u\cdot\mathbf v|=|\mathbf u||\mathbf v|$.
+\ds{4} Với mọi vectơ $\mathbf u$ và $\mathbf v$ trong $V_3$, $|\mathbf u\times\mathbf v|=|\mathbf u||\mathbf v|$.
+\ds{5} Với mọi vectơ $\mathbf u$ và $\mathbf v$ trong $V_3$, $\mathbf u\cdot\mathbf v=\mathbf v\cdot\mathbf u$.
+\ds{6} Với mọi vectơ $\mathbf u$ và $\mathbf v$ trong $V_3$, $\mathbf u\times\mathbf v=\mathbf v\times\mathbf u$.
+\ds{7} Với mọi vectơ $\mathbf u$ và $\mathbf v$ trong $V_3$, $|\mathbf u\times\mathbf v|=|\mathbf v\times\mathbf u|$.
+\ds{8} Với mọi vectơ $\mathbf u$, $\mathbf v$ trong $V_3$ và mọi vô hướng $k$,
+\[k(\mathbf u\cdot\mathbf v)=(k\mathbf u)\cdot\mathbf v.\]
+\ds{9} Với mọi vectơ $\mathbf u$, $\mathbf v$ trong $V_3$ và mọi vô hướng $k$,
+\[k(\mathbf u\times\mathbf v)=(k\mathbf u)\times\mathbf v.\]
+\ds{10} Với mọi vectơ $\mathbf u$, $\mathbf v$, $\mathbf w$ trong $V_3$,
+\[(\mathbf u+\mathbf v)\times\mathbf w=\mathbf u\times\mathbf w+\mathbf v\times\mathbf w.\]
+\ds{11} Với mọi vectơ $\mathbf u$, $\mathbf v$, $\mathbf w$ trong $V_3$,
+\[\mathbf u\cdot(\mathbf v\times\mathbf w)=(\mathbf u\times\mathbf v)\cdot\mathbf w.\]
+\ds{12} Với mọi vectơ $\mathbf u$, $\mathbf v$, $\mathbf w$ trong $V_3$,
+\[\mathbf u\times(\mathbf v\times\mathbf w)=(\mathbf u\times\mathbf v)\times\mathbf w.\]
+\ds{13} Với mọi vectơ $\mathbf u$ và $\mathbf v$ trong $V_3$, $(\mathbf u\times\mathbf v)\cdot\mathbf u=0$.
+\ds{14} Với mọi vectơ $\mathbf u$ và $\mathbf v$ trong $V_3$, $(\mathbf u+\mathbf v)\times\mathbf v=\mathbf u\times\mathbf v$.
+\ds{15} Vectơ $\langle3,-1,2\rangle$ song song với mặt phẳng
+\[6x-2y+4z=1.\]
+\ds{16} Phương trình tuyến tính $Ax+By+Cz+D=0$ biểu diễn một đường thẳng trong không gian.
+\ds{17} Tập hợp các điểm $\{(x,y,z)\mid x^2+y^2=1\}$ là một đường tròn.
+\ds{18} Trong $\mathbb R^3$, đồ thị của $y=x^2$ là một mặt paraboloid.
+\ds{19} Nếu $\mathbf u\cdot\mathbf v=0$ thì $\mathbf u=\mathbf0$ hoặc $\mathbf v=\mathbf0$.
+\ds{20} Nếu $\mathbf u\times\mathbf v=\mathbf0$ thì $\mathbf u=\mathbf0$ hoặc $\mathbf v=\mathbf0$.
+\ds{21} Nếu $\mathbf u\cdot\mathbf v=0$ và $\mathbf u\times\mathbf v=\mathbf0$ thì $\mathbf u=\mathbf0$ hoặc $\mathbf v=\mathbf0$.
+\ds{22} Nếu $\mathbf u$ và $\mathbf v$ thuộc $V_3$ thì $|\mathbf u\cdot\mathbf v|\le|\mathbf u||\mathbf v|$.
+
+\clearpage
+\section*{Bài tập}
+\bt{1} (a) Tìm phương trình của mặt cầu đi qua điểm $(6,-2,3)$ và có tâm $(-1,2,1)$.
+
+(b) Tìm đường cong giao của mặt cầu này với mặt phẳng $yz$.
+
+(c) Tìm tâm và bán kính của mặt cầu
+\[x^2+y^2+z^2-8x+2y+6z+1=0.\]
+\bt{2} Chép lại các vectơ trong hình, rồi dùng chúng để vẽ từng vectơ sau.
+
+(a) $\mathbf a+\mathbf b$. \qquad (b) $\mathbf a-\mathbf b$.
+
+(c) $-\dfrac12\mathbf a$. \qquad (d) $2\mathbf a+\mathbf b$.
+\fig[.32]{ex02}{Hình dùng trong Bài tập 2.}
+\bt{3} Nếu $\mathbf u$ và $\mathbf v$ là các vectơ trong hình, hãy tìm $\mathbf u\cdot\mathbf v$ và $|\mathbf u\times\mathbf v|$. Vectơ $\mathbf u\times\mathbf v$ hướng vào hay hướng ra khỏi trang giấy?
+\fig[.25]{ex03}{Hình dùng trong Bài tập 3: $|\mathbf u|=2$, $|\mathbf v|=3$, góc giữa hai vectơ bằng $45^\circ$.}
+\bt{4} Tính các đại lượng sau nếu
+\[\mathbf a=\mathbf i+\mathbf j-2\mathbf k,\qquad
+\mathbf b=3\mathbf i-2\mathbf j+\mathbf k,\qquad
+\mathbf c=\mathbf j-5\mathbf k.\]
+(a) $2\mathbf a+3\mathbf b$. \qquad (b) $|\mathbf b|$.
+
+(c) $\mathbf a\cdot\mathbf b$. \qquad (d) $\mathbf a\times\mathbf b$.
+
+(e) $|\mathbf b\times\mathbf c|$. \qquad (f) $\mathbf a\cdot(\mathbf b\times\mathbf c)$.
+
+(g) $\mathbf c\times\mathbf c$. \qquad (h) $\mathbf a\times(\mathbf b\times\mathbf c)$.
+
+(i) $\operatorname{comp}_{\mathbf a}\mathbf b$. \qquad (j) $\operatorname{proj}_{\mathbf a}\mathbf b$.
+
+(k) Góc giữa $\mathbf a$ và $\mathbf b$ (làm tròn đến độ gần nhất).
+\bt{5} Tìm các giá trị của $x$ để các vectơ $\langle3,2,x\rangle$ và $\langle2x,4,x\rangle$ trực giao.
+\bt{6} Tìm hai vectơ đơn vị trực giao với cả $\mathbf j+2\mathbf k$ và $\mathbf i-2\mathbf j+3\mathbf k$.
+\bt{7} Giả sử $\mathbf u\cdot(\mathbf v\times\mathbf w)=2$. Tìm giá trị của từng biểu thức sau.
+
+(a) $(\mathbf u\times\mathbf v)\cdot\mathbf w$. \qquad (b) $\mathbf u\cdot(\mathbf w\times\mathbf v)$.
+
+(c) $\mathbf v\cdot(\mathbf u\times\mathbf w)$. \qquad (d) $(\mathbf u\times\mathbf v)\cdot\mathbf v$.
+\bt{8} Chứng minh rằng nếu $\mathbf a$, $\mathbf b$, $\mathbf c$ thuộc $V_3$ thì
+\[(\mathbf a\times\mathbf b)\cdot[(\mathbf b\times\mathbf c)\times(\mathbf c\times\mathbf a)]
+=[\mathbf a\cdot(\mathbf b\times\mathbf c)]^2.\]
+\bt{9} Tìm góc nhọn giữa hai đường chéo của một hình lập phương.
+\bt{10} Cho các điểm $A(1,0,1)$, $B(2,3,0)$, $C(-1,1,4)$ và $D(0,3,2)$. Tìm thể tích hình hộp có các cạnh kề $AB$, $AC$, $AD$.
+\bt{11} (a) Tìm một vectơ vuông góc với mặt phẳng đi qua các điểm $A(1,0,0)$, $B(2,0,-1)$ và $C(1,4,3)$.
+
+(b) Tìm diện tích tam giác $ABC$.
+\bt{12} Một lực không đổi $\mathbf F=3\mathbf i+5\mathbf j+10\mathbf k$ dịch chuyển một vật dọc theo đoạn thẳng từ $(1,0,2)$ đến $(5,3,8)$. Tính công thực hiện nếu khoảng cách được đo bằng mét và lực được đo bằng niutơn.
+\bt{13} Một chiếc thuyền được kéo lên bờ bằng hai sợi dây như trong hình. Nếu cần một lực bằng $255$ N, hãy tìm độ lớn của lực trong mỗi sợi dây.
+\fig[.46]{ex13}{Hình dùng trong Bài tập 13: các dây tạo góc $20^\circ$ và $30^\circ$ với hướng của hợp lực $255$ N.}
+\bt{14} Tìm độ lớn của mômen lực đối với điểm $P$ khi tác dụng lực $50$ N như trong hình.
+\fig[.25]{ex14}{Hình dùng trong Bài tập 14: thanh thẳng đứng dài $40$ cm, lực $50$ N tạo góc $30^\circ$ với phương ngang.}
+\group{15–17.} Tìm phương trình tham số của đường thẳng.
+\bt{15} Đường thẳng qua $(4,-1,2)$ và $(1,1,5)$.
+\bt{16} Đường thẳng qua $(1,0,-1)$ và song song với đường thẳng
+\[\frac13(x-4)=\frac12y=z+2.\]
+\bt{17} Đường thẳng qua $(-2,2,4)$ và vuông góc với mặt phẳng $2x-y+5z=12$.
+\group{18–20.} Tìm phương trình của mặt phẳng.
+\bt{18} Mặt phẳng qua $(2,1,0)$ và song song với $x+4y-3z=1$.
+\bt{19} Mặt phẳng qua $(3,-1,1)$, $(4,0,2)$ và $(6,3,1)$.
+\bt{20} Mặt phẳng qua $(1,2,-2)$ và chứa đường thẳng $x=2t$, $y=3-t$, $z=1+3t$.
+\bt{21} Tìm giao điểm của đường thẳng có các phương trình tham số $x=2-t$, $y=1+3t$, $z=4t$ với mặt phẳng $2x-y+z=2$.
+\bt{22} Tìm khoảng cách từ gốc tọa độ đến đường thẳng $x=1+t$, $y=2-t$, $z=-1+2t$.
+\bt{23} Xác định các đường thẳng có phương trình chính tắc
+\[\frac{x-1}{2}=\frac{y-2}{3}=\frac{z-3}{4}\]
+và
+\[\frac{x+1}{6}=\frac{y-3}{-1}=\frac{z+5}{2}\]
+là song song, chéo nhau hay cắt nhau.
+\bt{24} (a) Chứng minh rằng các mặt phẳng $x+y-z=1$ và $2x-3y+4z=5$ không song song cũng không vuông góc với nhau.
+
+(b) Tìm góc giữa hai mặt phẳng ấy, làm tròn đến độ gần nhất.
+\bt{25} Tìm phương trình của mặt phẳng đi qua giao tuyến của các mặt phẳng $x-z=1$, $y+2z=3$ và vuông góc với mặt phẳng $x+y-2z=1$.
+\bt{26} (a) Tìm phương trình của mặt phẳng đi qua các điểm $A(2,1,1)$, $B(-1,-1,10)$ và $C(1,3,-4)$.
+
+(b) Tìm phương trình chính tắc của đường thẳng qua $B$ và vuông góc với mặt phẳng ở câu (a).
+
+(c) Một mặt phẳng thứ hai đi qua $(2,0,4)$ và có vectơ pháp tuyến $\langle2,-4,-3\rangle$. Chứng minh rằng góc nhọn giữa hai mặt phẳng xấp xỉ $43^\circ$.
+
+(d) Tìm phương trình tham số của giao tuyến của hai mặt phẳng.
+\bt{27} Tìm khoảng cách giữa các mặt phẳng $3x+y-4z=2$ và $3x+y-4z=-4$.
+\group{28–36.} Nhận dạng và phác họa đồ thị của từng mặt.
+\bt{28} $x=3$.
+\bt{29} $x=z$.
+\bt{30} $y=z^2$.
+\bt{31} $x^2=y^2+4z^2$.
+\bt{32} $4x-y+2z=4$.
+\bt{33} $-4x^2+y^2-4z^2=4$.
+\bt{34} $y^2+z^2=1+x^2$.
+\bt{35} $4x^2+4y^2-8y+z^2=0$.
+\bt{36} $x=y^2+z^2-2y-4z+5$.
+\bt{37} Một mặt ellipsoid được tạo thành bằng cách quay elip $4x^2+y^2=16$ quanh trục $x$. Tìm phương trình của mặt ellipsoid.
+\bt{38} Một mặt gồm tất cả các điểm $P$ sao cho khoảng cách từ $P$ đến mặt phẳng $y=1$ bằng hai lần khoảng cách từ $P$ đến điểm $(0,-1,0)$. Tìm phương trình của mặt này và nhận dạng mặt.
+
+\end{document}
