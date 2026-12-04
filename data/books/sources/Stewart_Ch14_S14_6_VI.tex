@@ -1,0 +1,364 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 14 — Đạo hàm riêng; §14.6}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 14. Đạo hàm riêng}\fancyhead[R]{\small §14.6}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\LARGE\bfseries §14.6 — Đạo hàm theo hướng và vectơ gradient}\end{center}
+Bản đồ thời tiết ở Hình 1 là bản đồ đường mức của hàm nhiệt độ $T(x,y)$ tại các bang California và Nevada lúc 3 giờ chiều vào một ngày tháng Mười. Các đường mức, hay đường đẳng nhiệt, nối những địa điểm có cùng nhiệt độ. Đạo hàm riêng $T_x$ tại một địa điểm như Reno là tốc độ biến thiên nhiệt độ theo khoảng cách khi đi từ Reno về phía đông; $T_y$ là tốc độ biến thiên khi đi về phía bắc. Nhưng nếu muốn biết tốc độ biến thiên khi đi về phía đông nam (về Las Vegas), hoặc một hướng khác thì sao? Trong mục này, ta giới thiệu một loại đạo hàm, gọi là \textbf{đạo hàm theo hướng}, cho phép tìm tốc độ biến thiên của hàm hai biến hoặc nhiều hơn theo một hướng bất kỳ.
+\fig[.48]{fig01}{Hình 1. Bản đồ đường đẳng nhiệt; thang khoảng cách tính bằng dặm.}
+\subsection*{Đạo hàm theo hướng}
+Nhớ rằng nếu $z=f(x,y)$, thì các đạo hàm riêng $f_x,f_y$ được định nghĩa bởi
+\[\begin{aligned}f_x(x_0,y_0)&=\lim_{h\to0}\frac{f(x_0+h,y_0)-f(x_0,y_0)}h,\\f_y(x_0,y_0)&=\lim_{h\to0}\frac{f(x_0,y_0+h)-f(x_0,y_0)}h,\end{aligned}\tag{1}\]
+và biểu diễn tốc độ biến thiên của $z$ theo hướng $x$ và hướng $y$, tức theo hướng của các vectơ đơn vị $\mathbf i,\mathbf j$.
+
+Giả sử bây giờ muốn tìm tốc độ biến thiên của $z$ tại $(x_0,y_0)$ theo hướng của một vectơ đơn vị bất kỳ $\mathbf u=\langle a,b\rangle$ (Hình 2). Xét mặt $S$ có phương trình $z=f(x,y)$ (đồ thị của $f$) và đặt $z_0=f(x_0,y_0)$. Khi đó $P(x_0,y_0,z_0)$ nằm trên $S$. Mặt phẳng đứng đi qua $P$ theo hướng $\mathbf u$ cắt $S$ theo một đường cong $C$ (Hình 3). Hệ số góc tiếp tuyến $T$ với $C$ tại $P$ là tốc độ biến thiên của $z$ theo hướng $\mathbf u$.
+\fig[.4]{fig02}{Hình 2. Vectơ đơn vị $\mathbf u=\langle a,b\rangle$.}
+\fig[.75]{fig03}{Hình 3. Tiếp tuyến với giao tuyến $C$ xác định tốc độ biến thiên theo hướng $\mathbf u$.}
+Nếu $Q(x,y,z)$ là điểm khác trên $C$ và $P',Q'$ là hình chiếu của $P,Q$ lên mặt phẳng $xy$, thì vectơ $\overrightarrow{P'Q'}$ song song với $\mathbf u$, nên
+\[\overrightarrow{P'Q'}=h\mathbf u=\langle ha,hb\rangle\]
+với một số vô hướng $h$. Do đó $x-x_0=ha$, $y-y_0=hb$, tức $x=x_0+ha$, $y=y_0+hb$, và
+\[\frac{\Delta z}h=\frac{z-z_0}h=\frac{f(x_0+ha,y_0+hb)-f(x_0,y_0)}h.\]
+Lấy giới hạn khi $h\to0$, ta được tốc độ biến thiên của $z$ (theo khoảng cách) theo hướng $\mathbf u$, gọi là \textbf{đạo hàm theo hướng của $f$ theo hướng $\mathbf u$}.
+
+\par\Needspace{7\baselineskip}
+\textbf{2. Định nghĩa.} \textbf{Đạo hàm theo hướng} của $f$ tại $(x_0,y_0)$ theo hướng vectơ đơn vị $\mathbf u=\langle a,b\rangle$ là
+\[D_{\mathbf u}f(x_0,y_0)=\lim_{h\to0}\frac{f(x_0+ha,y_0+hb)-f(x_0,y_0)}h,\]
+nếu giới hạn này tồn tại.
+
+So sánh Định nghĩa 2 với các công thức (1), nếu $\mathbf u=\mathbf i=\langle1,0\rangle$, thì $D_{\mathbf i}f=f_x$; nếu $\mathbf u=\mathbf j=\langle0,1\rangle$, thì $D_{\mathbf j}f=f_y$. Nói cách khác, đạo hàm riêng của $f$ theo $x,y$ chỉ là những trường hợp đặc biệt của đạo hàm theo hướng.
+\ex{1} Dùng bản đồ thời tiết ở Hình 1 ước lượng giá trị đạo hàm theo hướng của hàm nhiệt độ tại Reno theo hướng đông nam.
+\sol Trước hết vẽ đường thẳng qua Reno hướng về đông nam [theo hướng $\mathbf u=(\mathbf i-\mathbf j)/\sqrt2$; xem Hình 4].
+\fig[.65]{fig04}{Hình 4. Đường thẳng qua Reno theo hướng đông nam; thang khoảng cách tính bằng dặm.}
+Ta xấp xỉ đạo hàm theo hướng $D_{\mathbf u}T$ bằng tốc độ biến thiên trung bình của nhiệt độ giữa các giao điểm của đường thẳng này với các đường đẳng nhiệt $T=50$ và $T=60$. Nhiệt độ tại điểm ở phía đông nam Reno là $60^\circ\mathrm F$, còn tại điểm ở phía tây bắc là $50^\circ\mathrm F$. Khoảng cách giữa hai điểm dường như vào khoảng $75$ dặm. Do đó tốc độ biến thiên nhiệt độ theo hướng đông nam là
+\[D_{\mathbf u}T\approx\frac{60-50}{75}=\frac{10}{75}\approx0{,}13^\circ\mathrm F/\text{dặm}.\]
+Khi tính đạo hàm theo hướng của một hàm cho bởi công thức, ta thường dùng định lý sau.
+
+\par\Needspace{6\baselineskip}
+\textbf{3. Định lý.} Nếu $f$ là hàm khả vi của $x,y$, thì $f$ có đạo hàm theo hướng của mọi vectơ đơn vị $\mathbf u=\langle a,b\rangle$ và
+\[D_{\mathbf u}f(x,y)=f_x(x,y)a+f_y(x,y)b.\]
+\textit{Chứng minh.} Định nghĩa hàm một biến $h$ bởi $g(h)=f(x_0+ha,y_0+hb)$. Theo định nghĩa đạo hàm,
+\[\begin{aligned}g'(0)&=\lim_{h\to0}\frac{g(h)-g(0)}h=\lim_{h\to0}\frac{f(x_0+ha,y_0+hb)-f(x_0,y_0)}h\\&=D_{\mathbf u}f(x_0,y_0).\end{aligned}\tag{4}\]
+Mặt khác, có thể viết $g(h)=f(x,y)$ với $x=x_0+ha$, $y=y_0+hb$, nên Trường hợp 1 của quy tắc dây chuyền (Định lý 14.5.1) cho
+\[g'(h)=\frac{\partial f}{\partial x}\frac{dx}{dh}+\frac{\partial f}{\partial y}\frac{dy}{dh}=f_x(x,y)a+f_y(x,y)b.\]
+Cho $h=0$, khi đó $x=x_0$, $y=y_0$, ta được
+\[g'(0)=f_x(x_0,y_0)a+f_y(x_0,y_0)b.\tag{5}\]
+So sánh Phương trình 4 và 5, suy ra
+\[D_{\mathbf u}f(x_0,y_0)=f_x(x_0,y_0)a+f_y(x_0,y_0)b.\]
+Nếu vectơ đơn vị $\mathbf u$ tạo góc $\theta$ với chiều dương trục $x$ (Hình 5), thì có thể viết $\mathbf u=\langle\cos\theta,\sin\theta\rangle$, và công thức ở Định lý 3 trở thành
+\[D_{\mathbf u}f(x,y)=f_x(x,y)\cos\theta+f_y(x,y)\sin\theta.\tag{6}\]
+\fig[.43]{fig05}{Hình 5. Vectơ đơn vị $\mathbf u=\langle\cos\theta,\sin\theta\rangle$.}
+\ex{2} Tìm đạo hàm theo hướng $D_{\mathbf u}f(x,y)$ nếu $f(x,y)=x^3-3xy+4y^2$ và $\mathbf u$ là vectơ đơn vị theo hướng được xác định bởi góc $\theta=\pi/6$, đo từ chiều dương trục $x$. $D_{\mathbf u}f(1,2)$ bằng bao nhiêu?
+\sol Công thức (6) cho
+\[\begin{aligned}D_{\mathbf u}f(x,y)&=f_x(x,y)\cos\frac\pi6+f_y(x,y)\sin\frac\pi6\\&=(3x^2-3y)\frac{\sqrt3}2+(-3x+8y)\frac12\\&=\frac12[3\sqrt3\,x^2-3x+(8-3\sqrt3)y].\end{aligned}\]
+Do đó
+\[D_{\mathbf u}f(1,2)=\tfrac12[3\sqrt3(1)^2-3(1)+(8-3\sqrt3)(2)]=\frac{13-3\sqrt3}2.\]
+Trong Ví dụ 2, $D_{\mathbf u}f(1,2)$ biểu diễn tốc độ biến thiên của $z$ theo hướng $\mathbf u$. Đây là hệ số góc tiếp tuyến với giao tuyến của mặt $z=x^3-3xy+4y^2$ và mặt phẳng đứng qua $(1,2,0)$ theo hướng $\mathbf u$, như Hình 6.
+\fig[.48]{fig06}{Hình 6. Ý nghĩa hình học của $D_{\mathbf u}f(1,2)$ trong Ví dụ 2.}
+\subsection*{Vectơ gradient}
+Theo Định lý 3, đạo hàm theo hướng của hàm khả vi có thể viết thành tích vô hướng của hai vectơ:
+\[\begin{aligned}D_{\mathbf u}f(x,y)&=f_x(x,y)a+f_y(x,y)b\\&=\langle f_x(x,y),f_y(x,y)\rangle\cdot\langle a,b\rangle\\&=\langle f_x(x,y),f_y(x,y)\rangle\cdot\mathbf u.\end{aligned}\tag{7}\]
+Vectơ thứ nhất trong tích vô hướng này xuất hiện không chỉ khi tính đạo hàm theo hướng mà còn trong nhiều bối cảnh khác. Vì vậy, ta đặt tên riêng cho nó (gradient của $f$) và dùng ký hiệu riêng ($\operatorname{grad}f$ hoặc $\nabla f$, đọc là “del $f$”).
+
+\par\Needspace{6\baselineskip}
+\textbf{8. Định nghĩa.} Nếu $f$ là hàm hai biến $x,y$, thì \textbf{gradient của $f$} là hàm vectơ $\nabla f$ xác định bởi
+\[\nabla f(x,y)=\langle f_x(x,y),f_y(x,y)\rangle=\frac{\partial f}{\partial x}\mathbf i+\frac{\partial f}{\partial y}\mathbf j.\]
+\ex{3} Nếu $f(x,y)=\sin x+e^{xy}$, thì
+\[\nabla f(x,y)=\langle f_x,f_y\rangle=\langle\cos x+ye^{xy},xe^{xy}\rangle,\qquad\nabla f(0,1)=\langle2,0\rangle.\]
+Với ký hiệu vectơ gradient này, có thể viết lại Phương trình 7 đối với đạo hàm theo hướng của hàm khả vi:
+\[D_{\mathbf u}f(x,y)=\nabla f(x,y)\cdot\mathbf u.\tag{9}\]
+Công thức này biểu diễn đạo hàm theo hướng vectơ đơn vị $\mathbf u$ như hình chiếu vô hướng của vectơ gradient lên $\mathbf u$.
+\ex{4} Tìm đạo hàm theo hướng của hàm $f(x,y)=x^2y^3-4y$ tại $(2,-1)$ theo hướng vectơ $\mathbf v=2\mathbf i+5\mathbf j$.
+\sol Trước hết tính vectơ gradient tại $(2,-1)$:
+\[\nabla f(x,y)=2xy^3\mathbf i+(3x^2y^2-4)\mathbf j,\qquad\nabla f(2,-1)=-4\mathbf i+8\mathbf j.\]
+Chú ý $\mathbf v$ không phải vectơ đơn vị; nhưng vì $|\mathbf v|=\sqrt{29}$, vectơ đơn vị theo hướng $\mathbf v$ là
+\[\mathbf u=\frac{\mathbf v}{|\mathbf v|}=\frac2{\sqrt{29}}\mathbf i+\frac5{\sqrt{29}}\mathbf j.\]
+Do đó, theo Phương trình 9,
+\[\begin{aligned}D_{\mathbf u}f(2,-1)&=\nabla f(2,-1)\cdot\mathbf u=(-4\mathbf i+8\mathbf j)\cdot\left(\frac2{\sqrt{29}}\mathbf i+\frac5{\sqrt{29}}\mathbf j\right)\\&=\frac{-4\cdot2+8\cdot5}{\sqrt{29}}=\frac{32}{\sqrt{29}}.\end{aligned}\]
+Hình 7 biểu diễn vectơ gradient $\nabla f(2,-1)$ với điểm đầu $(2,-1)$ và vectơ $\mathbf v$ cho hướng của đạo hàm theo hướng. Cả hai vectơ được vẽ chồng lên bản đồ đường mức của $f$.
+\fig[.43]{fig07}{Hình 7. Vectơ gradient và vectơ chỉ hướng trong Ví dụ 4.}
+\subsection*{Hàm ba biến}
+Đối với hàm ba biến, có thể định nghĩa đạo hàm theo hướng tương tự. $D_{\mathbf u}f(x,y,z)$ vẫn được diễn giải là tốc độ biến thiên của hàm theo hướng vectơ đơn vị $\mathbf u$.
+
+\par\Needspace{7\baselineskip}
+\textbf{10. Định nghĩa.} \textbf{Đạo hàm theo hướng} của $f$ tại $(x_0,y_0,z_0)$ theo hướng vectơ đơn vị $\mathbf u=\langle a,b,c\rangle$ là
+\[D_{\mathbf u}f(x_0,y_0,z_0)=\lim_{h\to0}\frac{f(x_0+ha,y_0+hb,z_0+hc)-f(x_0,y_0,z_0)}h,\]
+nếu giới hạn này tồn tại.
+
+Dùng ký hiệu vectơ, cả hai định nghĩa (2 và 10) có thể viết gọn dưới dạng
+\[D_{\mathbf u}f(\mathbf x_0)=\lim_{h\to0}\frac{f(\mathbf x_0+h\mathbf u)-f(\mathbf x_0)}h,\tag{11}\]
+trong đó $\mathbf x_0=\langle x_0,y_0\rangle$ nếu $n=2$, và $\mathbf x_0=\langle x_0,y_0,z_0\rangle$ nếu $n=3$. Điều này hợp lý vì phương trình vectơ của đường thẳng qua $\mathbf x_0$ theo hướng $\mathbf u$ là $\mathbf x=\mathbf x_0+t\mathbf u$ (Phương trình 12.5.1); do đó $f(\mathbf x_0+h\mathbf u)$ biểu diễn giá trị $f$ tại một điểm trên đường này.
+Nếu $f(x,y,z)$ khả vi và $\mathbf u=\langle a,b,c\rangle$, có thể dùng phương pháp đã chứng minh Định lý 3 để chỉ ra
+\[D_{\mathbf u}f(x,y,z)=f_x(x,y,z)a+f_y(x,y,z)b+f_z(x,y,z)c.\tag{12}\]
+Với hàm ba biến $f$, \textbf{vectơ gradient}, ký hiệu $\nabla f$ hoặc $\operatorname{grad}f$, là
+\[\nabla f(x,y,z)=\langle f_x(x,y,z),f_y(x,y,z),f_z(x,y,z)\rangle,\]
+hay viết gọn,
+\[\nabla f=\langle f_x,f_y,f_z\rangle=\frac{\partial f}{\partial x}\mathbf i+\frac{\partial f}{\partial y}\mathbf j+\frac{\partial f}{\partial z}\mathbf k.\tag{13}\]
+Khi đó, như đối với hàm hai biến, công thức (12) có thể viết lại là
+\[D_{\mathbf u}f(x,y,z)=\nabla f(x,y,z)\cdot\mathbf u.\tag{14}\]
+\ex{5} Nếu $f(x,y,z)=x\sin(yz)$: (a) tìm gradient của $f$; (b) tìm đạo hàm theo hướng của $f$ tại $(1,3,0)$ theo hướng $\mathbf v=\mathbf i+2\mathbf j-\mathbf k$.
+\sol (a) Gradient của $f$ là
+\[\nabla f(x,y,z)=\langle f_x,f_y,f_z\rangle=\langle\sin(yz),xz\cos(yz),xy\cos(yz)\rangle.\]
+(b) Tại $(1,3,0)$, $\nabla f(1,3,0)=\langle0,0,3\rangle$. Vectơ đơn vị theo hướng $\mathbf v=\mathbf i+2\mathbf j-\mathbf k$ là
+\[\mathbf u=\frac1{\sqrt6}\mathbf i+\frac2{\sqrt6}\mathbf j-\frac1{\sqrt6}\mathbf k.\]
+Do đó Phương trình 14 cho
+\[\begin{aligned}D_{\mathbf u}f(1,3,0)&=\nabla f(1,3,0)\cdot\mathbf u\\&=3\mathbf k\cdot\left(\frac1{\sqrt6}\mathbf i+\frac2{\sqrt6}\mathbf j-\frac1{\sqrt6}\mathbf k\right)\\&=3\left(-\frac1{\sqrt6}\right)=-\sqrt{\frac32}.\end{aligned}\]
+\subsection*{Cực đại hóa đạo hàm theo hướng}
+Giả sử có hàm hai hoặc ba biến $f$ và xét tất cả đạo hàm theo hướng có thể có tại một điểm cho trước. Chúng cho tốc độ biến thiên của $f$ theo mọi hướng. Ta có thể hỏi: theo hướng nào $f$ biến thiên nhanh nhất, và tốc độ biến thiên lớn nhất là bao nhiêu? Định lý sau trả lời các câu hỏi đó.
+
+\par\Needspace{6\baselineskip}
+\textbf{15. Định lý.} Giả sử $f$ là hàm hai hoặc ba biến khả vi. Giá trị lớn nhất của đạo hàm theo hướng $D_{\mathbf u}f(\mathbf x)$ là $|\nabla f(\mathbf x)|$, đạt được khi $\mathbf u$ cùng hướng với vectơ gradient $\nabla f(\mathbf x)$.
+
+\textit{Chứng minh.} Từ Phương trình 9 hoặc 14 và Định lý 12.3.3,
+\[D_{\mathbf u}f=\nabla f\cdot\mathbf u=|\nabla f|\,|\mathbf u|\cos\theta=|\nabla f|\cos\theta,\]
+trong đó $\theta$ là góc giữa $\nabla f$ và $\mathbf u$. Giá trị lớn nhất của $\cos\theta$ là $1$, đạt khi $\theta=0$. Do đó giá trị lớn nhất của $D_{\mathbf u}f$ là $|\nabla f|$, đạt khi $\theta=0$, tức $\mathbf u$ cùng hướng với $\nabla f$.
+\ex{6} (a) Nếu $f(x,y)=xe^y$, tìm tốc độ biến thiên của $f$ tại $P(2,0)$ theo hướng từ $P$ đến $Q(\tfrac12,2)$.
+
+(b) Theo hướng nào $f$ có tốc độ biến thiên lớn nhất? Tốc độ ấy bằng bao nhiêu?
+\sol (a) Trước hết tính vectơ gradient:
+\[\nabla f(x,y)=\langle f_x,f_y\rangle=\langle e^y,xe^y\rangle,\qquad\nabla f(2,0)=\langle1,2\rangle.\]
+Vectơ đơn vị theo hướng $\overrightarrow{PQ}=\langle-\tfrac32,2\rangle$ là $\mathbf u=\langle-\tfrac35,\tfrac45\rangle$, nên tốc độ biến thiên của $f$ theo hướng từ $P$ đến $Q$ là
+\[D_{\mathbf u}f(2,0)=\nabla f(2,0)\cdot\mathbf u=\langle1,2\rangle\cdot\langle-\tfrac35,\tfrac45\rangle=1.\]
+(b) Theo Định lý 15, $f$ tăng nhanh nhất theo hướng vectơ gradient $\nabla f(2,0)=\langle1,2\rangle$. Tốc độ biến thiên lớn nhất là
+\[|\nabla f(2,0)|=|\langle1,2\rangle|=\sqrt5.\]
+Tại $(2,0)$, hàm trong Ví dụ 6 tăng nhanh nhất theo hướng $\nabla f(2,0)=\langle1,2\rangle$. Trong Hình 8, vectơ này dường như vuông góc với đường mức qua $(2,0)$. Hình 9 biểu diễn đồ thị $f$ và vectơ gradient.
+\fig[.46]{fig08}{Hình 8. Đường mức và vectơ gradient ở Ví dụ 6.}
+\fig[.55]{fig09}{Hình 9. Đồ thị $f(x,y)=xe^y$ và vectơ gradient tại $(2,0)$.}
+\ex{7} Giả sử nhiệt độ tại điểm $(x,y,z)$ trong không gian được cho bởi $T(x,y,z)=80/(1+x^2+2y^2+3z^2)$, trong đó $T$ tính bằng độ Celsius, $x,y,z$ bằng mét. Nhiệt độ tăng nhanh nhất theo hướng nào tại $(1,1,-2)$? Tốc độ tăng lớn nhất bằng bao nhiêu?
+\sol Gradient của $T$ là
+\[\nabla T=\frac{\partial T}{\partial x}\mathbf i+\frac{\partial T}{\partial y}\mathbf j+\frac{\partial T}{\partial z}\mathbf k\]
+\[=-\frac{160x}{(1+x^2+2y^2+3z^2)^2}\mathbf i-\frac{320y}{(1+x^2+2y^2+3z^2)^2}\mathbf j-\frac{480z}{(1+x^2+2y^2+3z^2)^2}\mathbf k\]
+\[=\frac{160}{(1+x^2+2y^2+3z^2)^2}(-x\mathbf i-2y\mathbf j-3z\mathbf k).\]
+Tại $(1,1,-2)$,
+\[\nabla T(1,1,-2)=\frac{160}{256}(-\mathbf i-2\mathbf j+6\mathbf k)=\frac58(-\mathbf i-2\mathbf j+6\mathbf k).\]
+Theo Định lý 15, nhiệt độ tăng nhanh nhất theo hướng vectơ gradient $\nabla T(1,1,-2)=\tfrac58(-\mathbf i-2\mathbf j+6\mathbf k)$, hay tương đương, theo hướng $-\mathbf i-2\mathbf j+6\mathbf k$, hoặc vectơ đơn vị $(-\mathbf i-2\mathbf j+6\mathbf k)/\sqrt{41}$. Tốc độ tăng lớn nhất là độ dài vectơ gradient:
+\[|\nabla T(1,1,-2)|=\frac58|-\mathbf i-2\mathbf j+6\mathbf k|=\frac58\sqrt{41}.\]
+Vậy tốc độ tăng nhiệt độ lớn nhất là $\tfrac58\sqrt{41}\approx4^\circ\mathrm C/\mathrm m$.
+\subsection*{Mặt phẳng tiếp tuyến với mặt mức}
+Giả sử $S$ là mặt có phương trình $F(x,y,z)=k$, tức một mặt mức của hàm ba biến $F$, và $P(x_0,y_0,z_0)$ là điểm trên $S$. Gọi $C$ là đường cong bất kỳ nằm trên $S$ và đi qua $P$. Nhớ từ §13.1 rằng $C$ được mô tả bởi hàm vectơ liên tục $\mathbf r(t)=\langle x(t),y(t),z(t)\rangle$. Gọi $t_0$ là giá trị tham số ứng với $P$, tức $\mathbf r(t_0)=\langle x_0,y_0,z_0\rangle$. Vì $C$ nằm trên $S$, mọi điểm $(x(t),y(t),z(t))$ phải thỏa mãn phương trình của $S$:
+\[F(x(t),y(t),z(t))=k.\tag{16}\]
+Nếu $x,y,z$ là các hàm khả vi của $t$ và $F$ cũng khả vi, có thể dùng quy tắc dây chuyền lấy đạo hàm hai vế Phương trình 16:
+\[\frac{\partial F}{\partial x}\frac{dx}{dt}+\frac{\partial F}{\partial y}\frac{dy}{dt}+\frac{\partial F}{\partial z}\frac{dz}{dt}=0.\tag{17}\]
+Vì $\nabla F=\langle F_x,F_y,F_z\rangle$ và $\mathbf r'(t)=\langle x'(t),y'(t),z'(t)\rangle$, Phương trình 17 có thể viết theo tích vô hướng là $\nabla F\cdot\mathbf r'(t)=0$.
+Đặc biệt, khi $t=t_0$, ta có $\mathbf r(t_0)=\langle x_0,y_0,z_0\rangle$, nên
+\[\nabla F(x_0,y_0,z_0)\cdot\mathbf r'(t_0)=0.\tag{18}\]
+Phương trình 18 nói rằng vectơ gradient tại $P$, $\nabla F(x_0,y_0,z_0)$, vuông góc với vectơ tiếp tuyến $\mathbf r'(t_0)$ của mọi đường cong $C$ trên $S$ đi qua $P$ (Hình 10). Nếu $\nabla F(x_0,y_0,z_0)\ne\mathbf0$, do đó ta định nghĩa tự nhiên \textbf{mặt phẳng tiếp tuyến} với mặt mức $F(x,y,z)=k$ tại $P(x_0,y_0,z_0)$ là mặt phẳng đi qua $P$ và có vectơ pháp tuyến $\nabla F(x_0,y_0,z_0)$. Dùng phương trình mặt phẳng tiêu chuẩn (Phương trình 12.5.7), phương trình mặt phẳng tiếp tuyến là
+\[F_x(x_0,y_0,z_0)(x-x_0)+F_y(x_0,y_0,z_0)(y-y_0)+F_z(x_0,y_0,z_0)(z-z_0)=0.\tag{19}\]
+\fig[.48]{fig10}{Hình 10. Gradient $\nabla F(x_0,y_0,z_0)$ là vectơ pháp tuyến của mặt phẳng tiếp tuyến.}
+\textbf{Đường pháp tuyến} với $S$ tại $P$ là đường thẳng đi qua $P$ và vuông góc với mặt phẳng tiếp tuyến. Hướng của nó vì thế được cho bởi vectơ gradient $\nabla F(x_0,y_0,z_0)$; theo Phương trình 12.5.3, phương trình đối xứng là
+\[\frac{x-x_0}{F_x(x_0,y_0,z_0)}=\frac{y-y_0}{F_y(x_0,y_0,z_0)}=\frac{z-z_0}{F_z(x_0,y_0,z_0)}.\tag{20}\]
+\ex{8} Tìm phương trình mặt phẳng tiếp tuyến và đường pháp tuyến với ellipsoid
+\[\frac{x^2}4+y^2+\frac{z^2}9=3\]
+tại $(-2,1,-3)$.
+\sol Ellipsoid là mặt mức (với $k=3$) của hàm $F(x,y,z)=x^2/4+y^2+z^2/9$. Do đó
+\[F_x(x,y,z)=x/2,\qquad F_y(x,y,z)=2y,\qquad F_z(x,y,z)=2z/9,\]
+\[F_x(-2,1,-3)=-1,\qquad F_y(-2,1,-3)=2,\qquad F_z(-2,1,-3)=-\tfrac23.\]
+Phương trình 19 cho mặt phẳng tiếp tuyến tại $(-2,1,-3)$:
+\[-(x+2)+2(y-1)-\tfrac23(z+3)=0,\]
+rút gọn thành $3x-6y+2z+18=0$. Theo Phương trình 20, phương trình đối xứng của đường pháp tuyến là
+\[\frac{x+2}{-1}=\frac{y-1}{2}=\frac{z+3}{-2/3}.\]
+Hình 11 biểu diễn ellipsoid, mặt phẳng tiếp tuyến và đường pháp tuyến trong Ví dụ 8.
+\fig[.35]{fig11}{Hình 11. Ellipsoid, mặt phẳng tiếp tuyến và đường pháp tuyến ở Ví dụ 8.}
+Trong trường hợp đặc biệt mặt $S$ có phương trình dạng $z=f(x,y)$ (tức $S$ là đồ thị hàm hai biến $f$), có thể viết lại phương trình là $F(x,y,z)=f(x,y)-z=0$ và xem $S$ là mặt mức (với $k=0$) của $F$. Khi đó
+\[F_x(x_0,y_0,z_0)=f_x(x_0,y_0),\quad F_y(x_0,y_0,z_0)=f_y(x_0,y_0),\quad F_z(x_0,y_0,z_0)=-1,\]
+nên Phương trình 19 trở thành
+\[f_x(x_0,y_0)(x-x_0)+f_y(x_0,y_0)(y-y_0)-(z-z_0)=0,\]
+tương đương Phương trình 14.4.2. Như vậy, định nghĩa mặt phẳng tiếp tuyến tổng quát hơn này nhất quán với định nghĩa cho trường hợp đặc biệt ở §14.4.
+\ex{9} Tìm mặt phẳng tiếp tuyến với mặt $z=2x^2+y^2$ tại $(1,1,3)$.
+\sol Mặt $z=2x^2+y^2$, hay tương đương $2x^2+y^2-z=0$, là mặt mức (với $k=0$) của hàm $F(x,y,z)=2x^2+y^2-z$. Khi đó
+\[F_x(x,y,z)=4x,\quad F_y(x,y,z)=2y,\quad F_z(x,y,z)=-1,\]
+\[F_x(1,1,3)=4,\quad F_y(1,1,3)=2,\quad F_z(1,1,3)=-1.\]
+Theo Phương trình 19, mặt phẳng tiếp tuyến tại $(1,1,3)$ có phương trình $4(x-1)+2(y-1)-(z-3)=0$, rút gọn thành $z=4x+2y-3$.
+So sánh lời giải Ví dụ 9 với lời giải Ví dụ 14.4.1.
+\subsection*{Ý nghĩa của vectơ gradient}
+Trước hết xét hàm ba biến $f$ và điểm $P(x_0,y_0,z_0)$ thuộc miền xác định. Theo Định lý 15, vectơ gradient $\nabla f(x_0,y_0,z_0)$ cho hướng tăng nhanh nhất của $f$. Ta cũng biết $\nabla f(x_0,y_0,z_0)$ vuông góc với mặt mức $S$ của $f$ qua $P$ (xem Hình 10). Hai tính chất này phù hợp với trực giác: khi rời $P$ mà vẫn đi trên mặt mức $S$, giá trị $f$ hoàn toàn không thay đổi. Do đó hợp lý khi dự đoán rằng chuyển động theo hướng vuông góc sẽ cho mức tăng lớn nhất.
+
+Tương tự, xét hàm hai biến $f$ và điểm $P(x_0,y_0)$ thuộc miền xác định. Vectơ gradient $\nabla f(x_0,y_0)$ cũng cho hướng tăng nhanh nhất. Bằng lập luận tương tự phần mặt phẳng tiếp tuyến, có thể chứng minh $\nabla f(x_0,y_0)$ vuông góc với đường mức $f(x,y)=k$ đi qua $P$. Điều này cũng phù hợp với trực giác vì giá trị $f$ giữ nguyên khi di chuyển dọc đường cong (Hình 12).
+\fig[.48]{fig12}{Hình 12. Vectơ gradient vuông góc với đường mức $f(x,y)=k$.}
+Ta tóm tắt các ý nghĩa của vectơ gradient như sau.
+
+\textbf{Các tính chất của vectơ gradient.} Cho $f$ là hàm hai hoặc ba biến khả vi và giả sử $\nabla f(\mathbf x)\ne\mathbf0$.
+\begin{itemize}
+\item Đạo hàm theo hướng của $f$ tại $\mathbf x$ theo hướng vectơ đơn vị $\mathbf u$ được cho bởi $D_{\mathbf u}f(\mathbf x)=\nabla f(\mathbf x)\cdot\mathbf u$.
+\item $\nabla f(\mathbf x)$ chỉ hướng có tốc độ tăng lớn nhất của $f$ tại $\mathbf x$; tốc độ ấy bằng $|\nabla f(\mathbf x)|$.
+\item $\nabla f(\mathbf x)$ vuông góc với đường mức hoặc mặt mức của $f$ đi qua $\mathbf x$.
+\end{itemize}
+Nếu xét bản đồ địa hình một ngọn đồi và cho $f(x,y)$ biểu diễn độ cao so với mực nước biển tại điểm có tọa độ $(x,y)$, thì có thể vẽ \textbf{đường dốc lên nhanh nhất} như Hình 13 bằng cách cho nó vuông góc với mọi đường đồng mức. Hiện tượng này cũng thấy trong Hình 14.1.12, nơi suối Lonesome đi theo một đường dốc xuống nhanh nhất.
+\fig[.48]{fig13}{Hình 13. Đường dốc lên nhanh nhất vuông góc với các đường đồng mức.}
+Phần mềm toán học có thể vẽ một số vectơ gradient, mỗi vectơ $\nabla f(a,b)$ được đặt điểm đầu tại $(a,b)$. Hình 14 biểu diễn kiểu đồ thị này (gọi là \textbf{trường vectơ gradient}) đối với hàm $f(x,y)=x^2-y^2$, vẽ chồng lên bản đồ đường mức của $f$. Đúng như dự đoán, các vectơ gradient hướng “lên dốc” và vuông góc với các đường mức.
+\fig[.55]{fig14}{Hình 14. Trường vectơ gradient của $f(x,y)=x^2-y^2$ trên bản đồ đường mức.}
+\clearpage
+\section*{14.6 — Bài tập}
+\bt{1} Các đường mức của áp suất khí quyển (milibar) được cho ở thời điểm 6 giờ sáng một ngày tháng Mười Một. Một vùng áp thấp sâu có áp suất $972\,\mathrm{mb}$ đang di chuyển qua đông bắc Iowa. Khoảng cách dọc đoạn màu đỏ từ K (Kearney, Nebraska) đến S (Sioux City, Iowa) là $300\,\mathrm{km}$. Ước lượng đạo hàm theo hướng của hàm áp suất tại Kearney theo hướng Sioux City. Đơn vị của đạo hàm theo hướng là gì?
+\fig[.62]{ex01}{Bản đồ áp suất ở Bài 1; đoạn KS dài $300\,\mathrm{km}$.}
+\bt{2} Bản đồ đường mức biểu diễn nhiệt độ cực đại trung bình tháng Mười Một năm 2004 (độ Celsius). Ước lượng đạo hàm theo hướng của hàm nhiệt độ tại Dubbo, New South Wales, theo hướng Sydney. Đơn vị là gì?
+\fig[.62]{ex02}{Bản đồ nhiệt độ ở Bài 2; thang khoảng cách tính bằng kilômét.}
+\bt{3} Chỉ số gió lạnh $W$ là nhiệt độ cảm nhận khi nhiệt độ thực tế là $T$ và tốc độ gió là $v$, nên có thể viết $W=f(T,v)$. Bảng giá trị sau trích từ Bảng 1 ở §14.1. Dùng bảng ước lượng $D_{\mathbf u}f(-20,30)$, trong đó $\mathbf u=(\mathbf i+\mathbf j)/\sqrt2$.
+\begin{center}\begin{minipage}{\linewidth}\centering Tốc độ gió $v$ ($\mathrm{km/h}$); nhiệt độ thực tế $T$ ($^\circ\mathrm C$).
+
+\small\begin{tabular}{r|rrrrrr}
+$T\backslash v$&20&30&40&50&60&70\\\hline
+-10&-18&-20&-21&-22&-23&-23\\
+-15&-24&-26&-27&-29&-30&-30\\
+-20&-30&-33&-34&-35&-36&-37\\
+-25&-37&-39&-41&-42&-43&-44\\
+\end{tabular}\end{minipage}\end{center}
+\group{4–7.} Tìm đạo hàm theo hướng của $f$ tại điểm đã cho theo hướng xác định bởi góc $\theta$.
+\bt{4} $f(x,y)=xy^3-x^2$, \quad $(1,2)$, \quad $\theta=\pi/3$.
+\bt{5} $f(x,y)=y\cos(xy)$, \quad $(0,1)$, \quad $\theta=\pi/4$.
+\bt{6} $f(x,y)=\sqrt{2x+3y}$, \quad $(3,1)$, \quad $\theta=-\pi/6$.
+\bt{7} $f(x,y)=\arctan(xy)$, \quad $(2,-3)$, \quad $\theta=3\pi/4$.
+\group{8–12.} (a) Tìm gradient của $f$. (b) Tính gradient tại $P$. (c) Tìm tốc độ biến thiên của $f$ tại $P$ theo hướng vectơ $\mathbf u$.
+\bt{8} $f(x,y)=x^2e^y$, \quad $P(3,0)$, \quad $\mathbf u=\tfrac15(3\mathbf i-4\mathbf j)$.
+\bt{9} $f(x,y)=x/y$, \quad $P(2,1)$, \quad $\mathbf u=\tfrac35\mathbf i+\tfrac45\mathbf j$.
+\bt{10} $f(x,y)=x^2\ln y$, \quad $P(3,1)$, \quad $\mathbf u=-\tfrac5{13}\mathbf i+\tfrac{12}{13}\mathbf j$.
+\bt{11} $f(x,y,z)=x^2yz-xyz^3$, \quad $P(2,-1,1)$, \quad $\mathbf u=\langle0,\tfrac45,-\tfrac35\rangle$.
+\bt{12} $f(x,y,z)=y^2e^{xyz}$, \quad $P(0,1,-1)$, \quad $\mathbf u=\langle\tfrac3{13},\tfrac4{13},\tfrac{12}{13}\rangle$.
+\group{13–19.} Tìm đạo hàm theo hướng của hàm tại điểm đã cho theo hướng vectơ $\mathbf v$.
+\bt{13} $f(x,y)=e^x\sin y$, \quad $(0,\pi/3)$, \quad $\mathbf v=\langle-6,8\rangle$.
+\bt{14} $f(x,y)=\dfrac{x}{x^2+y^2}$, \quad $(1,2)$, \quad $\mathbf v=\langle3,5\rangle$.
+\bt{15} $g(s,t)=s\sqrt t$, \quad $(2,4)$, \quad $\mathbf v=2\mathbf i-\mathbf j$.
+\bt{16} $g(u,v)=u^2e^{-v}$, \quad $(3,0)$, \quad $\mathbf v=3\mathbf i+4\mathbf j$.
+\bt{17} $f(x,y,z)=x^2y+y^2z$, \quad $(1,2,3)$, \quad $\mathbf v=\langle2,-1,2\rangle$.
+\bt{18} $f(x,y,z)=xy^2\tan^{-1}z$, \quad $(2,1,1)$, \quad $\mathbf v=\langle1,1,1\rangle$.
+\bt{19} $h(r,s,t)=\ln(3r+6s+9t)$, \quad $(1,1,1)$, \quad $\mathbf v=4\mathbf i+12\mathbf j+6\mathbf k$.
+\par\Needspace{14\baselineskip}
+\bt{20} Dùng hình ước lượng $D_{\mathbf u}f(2,2)$.
+\fig[.45]{ex20}{Các vectơ $\mathbf u$ và $\nabla f(2,2)$ ở Bài 20.}
+\group{21–25.} Tìm đạo hàm theo hướng của hàm tại $P$ theo hướng điểm $Q$.
+\bt{21} $f(x,y)=x^2y-y^3$, \quad $P(1,2)$, \quad $Q(-3,5)$.
+\bt{22} $f(x,y)=x/y^2$, \quad $P(3,-1)$, \quad $Q(-2,11)$.
+\bt{23} $f(x,y)=\sqrt{xy}$, \quad $P(2,8)$, \quad $Q(5,4)$.
+\bt{24} $f(x,y,z)=xy^2z^3$, \quad $P(2,1,1)$, \quad $Q(0,-3,5)$.
+\bt{25} $f(x,y,z)=xy-xy^2z^2$, \quad $P(2,-1,1)$, \quad $Q(5,1,7)$.
+\bt{26} Cho bản đồ đường mức của hàm $f$. Tại $P,Q,R$, vẽ mũi tên chỉ hướng vectơ gradient.
+\fig[.52]{ex26}{Bản đồ đường mức ở Bài 26.}
+\group{27–32.} Tìm tốc độ biến thiên lớn nhất của $f$ tại điểm đã cho và hướng đạt được tốc độ ấy.
+\bt{27} $f(x,y)=5xy^2$, \quad $(3,-2)$.
+\bt{28} $f(s,t)=\dfrac{s}{s^2+t^2}$, \quad $(-1,1)$.
+\bt{29} $f(x,y)=\sin(xy)$, \quad $(1,0)$.
+\bt{30} $f(x,y,z)=x\ln(yz)$, \quad $(1,2,\tfrac12)$.
+\bt{31} $f(x,y,z)=x/(y+z)$, \quad $(8,1,3)$.
+\bt{32} $f(p,q,r)=\arctan(pqr)$, \quad $(1,2,1)$.
+\bt{33} \textbf{Hướng giảm nhanh nhất.}
+
+(a) Chứng minh hàm khả vi $f$ giảm nhanh nhất tại $\mathbf x$ theo hướng ngược với vectơ gradient, tức theo hướng $-\nabla f(\mathbf x)$, và tốc độ giảm lớn nhất là $-|\nabla f(\mathbf x)|$.
+
+(b) Dùng kết quả câu (a) tìm hướng hàm $f(x,y)=x^4y-x^2y^3$ giảm nhanh nhất tại $(2,-3)$. Tốc độ giảm bằng bao nhiêu?
+\bt{34} Tìm các hướng mà đạo hàm theo hướng của $f(x,y)=x^2+xy^3$ tại $(2,1)$ có giá trị $2$.
+\bt{35} Tìm tất cả các điểm mà hướng có tốc độ biến thiên lớn nhất của hàm $f(x,y)=x^2+y^2-2x-4y$ là $\mathbf i+\mathbf j$.
+\bt{36} Ở gần một phao, độ sâu hồ tại điểm có tọa độ $(x,y)$ là $z=200+0{,}02x^2-0{,}001y^3$, trong đó $x,y,z$ tính bằng mét. Một ngư dân trên thuyền nhỏ xuất phát từ $(80,60)$ về phía phao đặt tại $(0,0)$. Khi thuyền bắt đầu đi, nước phía dưới thuyền sâu hơn hay nông hơn? Giải thích.
+\bt{37} Nhiệt độ $T$ trong một quả cầu kim loại tỉ lệ nghịch với khoảng cách đến tâm cầu, lấy là gốc tọa độ. Nhiệt độ tại $(1,2,2)$ bằng $120^\circ$.
+
+(a) Tìm tốc độ biến thiên của $T$ tại $(1,2,2)$ theo hướng đến $(2,1,3)$.
+
+(b) Chứng minh tại mọi điểm trong quả cầu, hướng tăng nhiệt độ nhanh nhất được cho bởi vectơ hướng về gốc tọa độ.
+\bt{38} Nhiệt độ tại điểm $(x,y,z)$ được cho bởi
+\[T(x,y,z)=200e^{-x^2-3y^2-9z^2},\]
+trong đó $T$ tính bằng $^\circ\mathrm C$, $x,y,z$ bằng mét.
+
+(a) Tìm tốc độ biến thiên nhiệt độ tại $P(2,-1,2)$ theo hướng đến $(3,-3,3)$.
+
+(b) Nhiệt độ tăng nhanh nhất theo hướng nào tại $P$?
+
+(c) Tìm tốc độ tăng lớn nhất tại $P$.
+\bt{39} Giả sử trên một miền không gian, điện thế được cho bởi $V(x,y,z)=5x^2-3xy+xyz$.
+
+(a) Tìm tốc độ biến thiên điện thế tại $P(3,4,5)$ theo hướng vectơ $\mathbf v=\mathbf i+\mathbf j-\mathbf k$.
+
+(b) Theo hướng nào $V$ biến thiên nhanh nhất tại $P$?
+
+(c) Tốc độ biến thiên lớn nhất tại $P$ bằng bao nhiêu?
+\bt{40} Giả sử bạn đang leo một ngọn đồi có hình dạng cho bởi phương trình $z=1000-0{,}005x^2-0{,}01y^2$, trong đó $x,y,z$ tính bằng mét, và đang đứng tại $(60,40,966)$. Chiều dương trục $x$ chỉ về đông, chiều dương trục $y$ chỉ về bắc.
+
+(a) Nếu đi thẳng về nam, bạn bắt đầu lên dốc hay xuống dốc? Với tốc độ nào?
+
+(b) Nếu đi về tây bắc, bạn bắt đầu lên dốc hay xuống dốc? Với tốc độ nào?
+
+(c) Theo hướng nào độ dốc lớn nhất? Tốc độ lên cao theo hướng ấy bằng bao nhiêu? Đường đi theo hướng ấy lúc đầu tạo với phương ngang góc bao nhiêu?
+\bt{41} Cho $f$ là hàm hai biến có các đạo hàm riêng liên tục và xét $A(1,3)$, $B(3,3)$, $C(1,7)$, $D(6,15)$. Đạo hàm theo hướng của $f$ tại $A$ theo hướng $\overrightarrow{AB}$ bằng $3$, và theo hướng $\overrightarrow{AC}$ bằng $-6$. Tìm đạo hàm theo hướng của $f$ tại $A$ theo hướng $\overrightarrow{AD}$.
+\bt{42} Cho bản đồ địa hình Công viên tỉnh Blue River Pine ở British Columbia. Vẽ các đường dốc xuống nhanh nhất từ điểm $A$ (đi xuống hồ Mud) và từ điểm $B$.
+\fig[.72]{ex42}{Bản đồ địa hình ở Bài 42.}
+\bt{43} Chứng minh phép lấy gradient của hàm có tính chất đã cho. Giả sử $u,v$ là các hàm khả vi của $x,y$ và $a,b$ là các hằng số.
+
+(a) $\nabla(au+bv)=a\nabla u+b\nabla v$.
+
+(b) $\nabla(uv)=u\nabla v+v\nabla u$.
+
+(c) $\displaystyle\nabla\left(\frac uv\right)=\frac{v\nabla u-u\nabla v}{v^2}$.
+
+(d) $\nabla u^n=nu^{n-1}\nabla u$.
+\bt{44} Phác họa vectơ gradient $\nabla f(4,6)$ của hàm $f$ có các đường mức như hình. Giải thích cách chọn hướng và độ dài vectơ này.
+\fig[.5]{ex44}{Các đường mức ở Bài 44.}
+\group{45–46. Đạo hàm theo hướng cấp hai.} Đạo hàm theo hướng cấp hai của $f(x,y)$ là
+\[D_{\mathbf u}^2f(x,y)=D_{\mathbf u}[D_{\mathbf u}f(x,y)].\]
+\bt{45} Nếu $f(x,y)=x^3+5x^2y+y^3$ và $\mathbf u=\langle\tfrac35,\tfrac45\rangle$, hãy tính $D_{\mathbf u}^2f(2,1)$.
+\bt{46} (a) Nếu $\mathbf u=\langle a,b\rangle$ là vectơ đơn vị và $f$ có các đạo hàm riêng cấp hai liên tục, hãy chứng minh
+\[D_{\mathbf u}^2f=f_{xx}a^2+2f_{xy}ab+f_{yy}b^2.\]
+(b) Tìm đạo hàm theo hướng cấp hai của $f(x,y)=xe^{2y}$ theo hướng $\mathbf v=\langle4,6\rangle$.
+\group{47–52.} Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến với mặt đã cho tại điểm được chỉ định.
+\bt{47} $2(x-2)^2+(y-1)^2+(z-3)^2=10$; \quad $(3,3,5)$.
+\bt{48} $x=y^2+z^2+1$; \quad $(3,1,-1)$.
+\bt{49} $xy^2z^3=8$; \quad $(2,2,1)$.
+\bt{50} $xy+yz+zx=5$; \quad $(1,2,1)$.
+\bt{51} $x+y+z=e^{xyz}$; \quad $(0,0,1)$.
+\bt{52} $x^4+y^4+z^4=3x^2y^2z^2$; \quad $(1,1,1)$.
+\group{53–54.} Vẽ mặt, mặt phẳng tiếp tuyến và đường pháp tuyến tại điểm đã cho trên cùng một màn hình. Chọn góc nhìn để quan sát rõ cả ba đối tượng. (Dùng công cụ đồ thị.)
+\bt{53} $xy+yz+zx=3$; \quad $(1,1,1)$.
+\bt{54} $xyz=6$; \quad $(1,2,3)$.
+\bt{55} Nếu $f(x,y)=xy$, hãy tìm vectơ gradient $\nabla f(3,2)$ rồi dùng nó tìm tiếp tuyến với đường mức $f(x,y)=6$ tại $(3,2)$. Phác họa đường mức, tiếp tuyến và vectơ gradient.
+\bt{56} Nếu $g(x,y)=x^2+y^2-4x$, hãy tìm vectơ gradient $\nabla g(1,2)$ rồi dùng nó tìm tiếp tuyến với đường mức $g(x,y)=1$ tại $(1,2)$. Phác họa đường mức, tiếp tuyến và vectơ gradient.
+\bt{57} Chứng minh phương trình mặt phẳng tiếp tuyến với ellipsoid $x^2/a^2+y^2/b^2+z^2/c^2=1$ tại $(x_0,y_0,z_0)$ có thể viết là
+\[\frac{xx_0}{a^2}+\frac{yy_0}{b^2}+\frac{zz_0}{c^2}=1.\]
+\bt{58} Tìm phương trình mặt phẳng tiếp tuyến với hyperboloid $x^2/a^2+y^2/b^2-z^2/c^2=1$ tại $(x_0,y_0,z_0)$ và biểu diễn dưới dạng tương tự Bài 57.
+\bt{59} Chứng minh phương trình mặt phẳng tiếp tuyến với paraboloid elliptic $z/c=x^2/a^2+y^2/b^2$ tại $(x_0,y_0,z_0)$ có thể viết là
+\[\frac{2xx_0}{a^2}+\frac{2yy_0}{b^2}=\frac{z+z_0}c.\]
+\bt{60} Tại điểm nào trên ellipsoid $x^2+y^2+2z^2=1$, mặt phẳng tiếp tuyến song song với mặt phẳng $x+2y+z=1$?
+\bt{61} Có điểm nào trên hyperboloid $x^2-y^2-z^2=1$ mà mặt phẳng tiếp tuyến song song với mặt phẳng $z=x+y$ không?
+\bt{62} Chứng minh ellipsoid $3x^2+2y^2+z^2=9$ và mặt cầu $x^2+y^2+z^2-8x-6y-8z+24=0$ tiếp xúc nhau tại $(1,1,2)$. (Nghĩa là chúng có cùng mặt phẳng tiếp tuyến tại điểm ấy.)
+\bt{63} Chứng minh mọi mặt phẳng tiếp tuyến với mặt nón $x^2+y^2=z^2$ đều đi qua gốc tọa độ.
+\bt{64} Chứng minh mọi đường pháp tuyến với mặt cầu $x^2+y^2+z^2=r^2$ đều đi qua tâm cầu.
+\bt{65} Đường pháp tuyến với paraboloid $z=x^2+y^2$ tại $(1,1,2)$ cắt lại paraboloid ở đâu?
+\bt{66} Đường pháp tuyến qua $(1,2,1)$ trên ellipsoid $4x^2+y^2+4z^2=12$ cắt mặt cầu $x^2+y^2+z^2=102$ tại những điểm nào?
+\bt{67} Chứng minh tổng các đoạn chắn trên các trục $x,y,z$ của mọi mặt phẳng tiếp tuyến với mặt $\sqrt x+\sqrt y+\sqrt z=\sqrt c$ là một hằng số.
+\bt{68} Chứng minh các hình chóp bị cắt khỏi góc phần tám thứ nhất bởi mọi mặt phẳng tiếp tuyến với mặt $xyz=1$ tại các điểm trong góc phần tám thứ nhất đều có cùng thể tích.
+\bt{69} Tìm phương trình tham số của tiếp tuyến với giao tuyến của paraboloid $z=x^2+y^2$ và ellipsoid $4x^2+y^2+z^2=9$ tại $(-1,1,2)$.
+\bt{70} (a) Mặt phẳng $y+z=3$ cắt mặt trụ $x^2+y^2=5$ theo một ellipse. Tìm phương trình tham số của tiếp tuyến với ellipse tại $(1,2,1)$.
+
+(b) Vẽ mặt trụ, mặt phẳng và tiếp tuyến trên cùng một màn hình. (Dùng công cụ đồ thị.)
+\bt{71} Đường xoắn ốc $\mathbf r(t)=\langle\cos\pi t,\sin\pi t,t\rangle$ cắt paraboloid $z=x^2+y^2$ ở đâu? Góc giao giữa đường xoắn ốc và paraboloid bằng bao nhiêu? (Đây là góc giữa vectơ tiếp tuyến với đường cong và mặt phẳng tiếp tuyến với paraboloid.)
+\bt{72} Đường xoắn ốc $\mathbf r(t)=\langle\cos(\pi t/2),\sin(\pi t/2),t\rangle$ cắt mặt cầu $x^2+y^2+z^2=2$ tại hai điểm. Tìm góc giao tại mỗi điểm.
+\group{73–74. Các mặt trực giao.} Hai mặt được gọi là \textbf{trực giao} tại một giao điểm nếu các đường pháp tuyến của chúng vuông góc tại đó.
+\bt{73} Chứng minh các mặt có phương trình $F(x,y,z)=0$, $G(x,y,z)=0$ trực giao tại điểm $P$ có $\nabla F\ne\mathbf0$, $\nabla G\ne\mathbf0$ khi và chỉ khi
+\[F_xG_x+F_yG_y+F_zG_z=0\qquad\text{tại }P.\]
+\bt{74} Dùng Bài 73 chứng minh các mặt $z^2=x^2+y^2$ và $x^2+y^2+z^2=r^2$ trực giao tại mọi giao điểm. Có thể thấy vì sao điều này đúng mà không dùng giải tích không?
+\bt{75} Giả sử biết các đạo hàm theo hướng của $f(x,y)$ tại một điểm cho trước theo hai hướng không song song, được cho bởi các vectơ đơn vị $\mathbf u,\mathbf v$. Có thể tìm $\nabla f$ tại điểm ấy không? Nếu có, làm thế nào?
+\bt{76} (a) Chứng minh hàm $f(x,y)=\sqrt[3]{xy}$ liên tục và các đạo hàm riêng $f_x,f_y$ tồn tại tại gốc, nhưng các đạo hàm theo mọi hướng khác đều không tồn tại.
+
+(b) Vẽ đồ thị $f$ ở gần gốc và nhận xét đồ thị xác nhận câu (a) thế nào. (Dùng công cụ đồ thị.)
+\bt{77} Chứng minh nếu $z=f(x,y)$ khả vi tại $\mathbf x_0=\langle x_0,y_0\rangle$, thì
+\[\lim_{\mathbf x\to\mathbf x_0}\frac{f(\mathbf x)-[f(\mathbf x_0)+\nabla f(\mathbf x_0)\cdot(\mathbf x-\mathbf x_0)]}{|\mathbf x-\mathbf x_0|}=0.\]
+[Gợi ý: Dùng trực tiếp Định nghĩa 14.4.7.]
+
+\end{document}

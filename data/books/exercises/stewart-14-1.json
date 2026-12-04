@@ -1,0 +1,328 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x,y)=x^2y/(2x-y^2)\\)</span>, hãy tìm (a) <span class=\"math inline\">\\(f(1,3)\\)</span>; (b) <span class=\"math inline\">\\(f(-2,-1)\\)</span>; (c) <span class=\"math inline\">\\(f(x+h,y)\\)</span>; (d) <span class=\"math inline\">\\(f(x,x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(g(x,y)=x\\sin y+y\\sin x\\)</span>, hãy tìm (a) <span class=\"math inline\">\\(g(\\pi,0)\\)</span>; (b) <span class=\"math inline\">\\(g(\\pi/2,\\pi/4)\\)</span>; (c) <span class=\"math inline\">\\(g(0,y)\\)</span>; (d) <span class=\"math inline\">\\(g(x,y+h)\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Cho <span class=\"math inline\">\\(g(x,y)=x^2\\ln(x+y)\\)</span>. (a) Tính <span class=\"math inline\">\\(g(3,1)\\)</span>. (b) Tìm và phác họa miền xác định của <span class=\"math inline\">\\(g\\)</span>. (c) Tìm tập giá trị của <span class=\"math inline\">\\(g\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>Cho <span class=\"math inline\">\\(h(x,y)=e^{\\sqrt{y-x^2}}\\)</span>. (a) Tính <span class=\"math inline\">\\(h(-2,5)\\)</span>. (b) Tìm và phác họa miền xác định của <span class=\"math inline\">\\(h\\)</span>. (c) Tìm tập giá trị của <span class=\"math inline\">\\(h\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>Cho <span class=\"math inline\">\\(F(x,y,z)=\\sqrt y-\\sqrt{x-2z}\\)</span>. (a) Tính <span class=\"math inline\">\\(F(3,4,1)\\)</span>. (b) Tìm và mô tả miền xác định của <span class=\"math inline\">\\(F\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>Cho <span class=\"math inline\">\\(f(x,y,z)=\\ln\\bigl(z-\\sqrt{x^2+y^2}\\bigr)\\)</span>. (a) Tính <span class=\"math inline\">\\(f(4,-3,6)\\)</span>. (b) Tìm và mô tả miền xác định của <span class=\"math inline\">\\(f\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{x-2}+\\sqrt{y-1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt[4]{x-3y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(q(x,y)=\\sqrt x+\\sqrt{4-4x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,y)=\\ln(x^2+y^2-9)\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,y)=\\dfrac{x-y}{x+y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,y)=\\dfrac{\\ln(2-x)}{1-x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(p(x,y)=\\dfrac{\\sqrt{xy}}{x+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sin^{-1}(x+y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=\\sqrt{4-x^2}+\\sqrt{9-y^2}+\\sqrt{1-z^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=\\ln(16-4x^2-4y^2-z^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p>Một mô hình diện tích bề mặt cơ thể người được cho bởi <span class=\"math display\">\\[S=f(w,h)=0{,}1091w^{0{,}425}h^{0{,}725},\\]</span> trong đó <span class=\"math inline\">\\(w\\)</span> là cân nặng (pound), <span class=\"math inline\">\\(h\\)</span> là chiều cao (inch), <span class=\"math inline\">\\(S\\)</span> tính bằng feet vuông.</p>\n<p>(a) Tìm <span class=\"math inline\">\\(f(160,70)\\)</span> và giải thích ý nghĩa.</p>\n<p>(b) Diện tích bề mặt cơ thể của chính bạn bằng bao nhiêu?</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p>Một nhà sản xuất mô hình hóa sản lượng hằng năm <span class=\"math inline\">\\(P\\)</span> (giá trị tiền tệ toàn bộ sản phẩm, tính bằng triệu đô la) bằng hàm Cobb–Douglas <span class=\"math display\">\\[P(L,K)=1{,}47L^{0{,}65}K^{0{,}35},\\]</span> trong đó <span class=\"math inline\">\\(L\\)</span> là số giờ lao động (nghìn giờ), <span class=\"math inline\">\\(K\\)</span> là vốn đầu tư (triệu đô la). Tìm <span class=\"math inline\">\\(P(120,20)\\)</span> và giải thích ý nghĩa.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p>Trong Ví dụ 3, ta xét hàm <span class=\"math inline\">\\(W=f(T,v)\\)</span>, với <span class=\"math inline\">\\(W\\)</span> là chỉ số lạnh do gió, <span class=\"math inline\">\\(T\\)</span> là nhiệt độ thực và <span class=\"math inline\">\\(v\\)</span> là tốc độ gió. Biểu diễn số được cho trong Bảng 1.</p>\n<p>(a) <span class=\"math inline\">\\(f(-15,40)\\)</span> bằng bao nhiêu? Có ý nghĩa gì?</p>\n<p>(b) Diễn đạt bằng lời ý nghĩa câu hỏi: “Với giá trị nào của <span class=\"math inline\">\\(v\\)</span> thì <span class=\"math inline\">\\(f(-20,v)=-30\\)</span>?” Sau đó trả lời câu hỏi.</p>\n<p>(c) Diễn đạt bằng lời ý nghĩa câu hỏi: “Với giá trị nào của <span class=\"math inline\">\\(T\\)</span> thì <span class=\"math inline\">\\(f(T,20)=-49\\)</span>?” Sau đó trả lời câu hỏi.</p>\n<p>(d) Hàm <span class=\"math inline\">\\(W=f(-5,v)\\)</span> có ý nghĩa gì? Mô tả sự biến thiên của hàm.</p>\n<p>(e) Hàm <span class=\"math inline\">\\(W=f(T,50)\\)</span> có ý nghĩa gì? Mô tả sự biến thiên của hàm.</p>\n<p><strong>Bảng 1. Chỉ số lạnh do gió theo nhiệt độ và tốc độ gió</strong><br />\nTính theo °C; hàng: <span class=\"math inline\">\\(T\\)</span> (°C); cột: <span class=\"math inline\">\\(v\\)</span> (<span class=\"math inline\">\\(\\mathrm{km/h}\\)</span>).<br />\n</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(T\\backslash v\\)</span></th>\n<th style=\"text-align: right;\">5</th>\n<th style=\"text-align: right;\">10</th>\n<th style=\"text-align: right;\">15</th>\n<th style=\"text-align: right;\">20</th>\n<th style=\"text-align: right;\">25</th>\n<th style=\"text-align: right;\">30</th>\n<th style=\"text-align: right;\">40</th>\n<th style=\"text-align: right;\">50</th>\n<th style=\"text-align: right;\">60</th>\n<th style=\"text-align: right;\">70</th>\n<th style=\"text-align: right;\">80</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">1</td>\n<td style=\"text-align: right;\">1</td>\n<td style=\"text-align: right;\">0</td>\n<td style=\"text-align: right;\">-1</td>\n<td style=\"text-align: right;\">-1</td>\n<td style=\"text-align: right;\">-2</td>\n<td style=\"text-align: right;\">-2</td>\n<td style=\"text-align: right;\">-3</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">0</td>\n<td style=\"text-align: right;\">-2</td>\n<td style=\"text-align: right;\">-3</td>\n<td style=\"text-align: right;\">-4</td>\n<td style=\"text-align: right;\">-5</td>\n<td style=\"text-align: right;\">-6</td>\n<td style=\"text-align: right;\">-6</td>\n<td style=\"text-align: right;\">-7</td>\n<td style=\"text-align: right;\">-8</td>\n<td style=\"text-align: right;\">-9</td>\n<td style=\"text-align: right;\">-9</td>\n<td style=\"text-align: right;\">-10</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">-5</td>\n<td style=\"text-align: right;\">-7</td>\n<td style=\"text-align: right;\">-9</td>\n<td style=\"text-align: right;\">-11</td>\n<td style=\"text-align: right;\">-12</td>\n<td style=\"text-align: right;\">-12</td>\n<td style=\"text-align: right;\">-13</td>\n<td style=\"text-align: right;\">-14</td>\n<td style=\"text-align: right;\">-15</td>\n<td style=\"text-align: right;\">-16</td>\n<td style=\"text-align: right;\">-16</td>\n<td style=\"text-align: right;\">-17</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">-10</td>\n<td style=\"text-align: right;\">-13</td>\n<td style=\"text-align: right;\">-15</td>\n<td style=\"text-align: right;\">-17</td>\n<td style=\"text-align: right;\">-18</td>\n<td style=\"text-align: right;\">-19</td>\n<td style=\"text-align: right;\">-20</td>\n<td style=\"text-align: right;\">-21</td>\n<td style=\"text-align: right;\">-22</td>\n<td style=\"text-align: right;\">-23</td>\n<td style=\"text-align: right;\">-23</td>\n<td style=\"text-align: right;\">-24</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">-15</td>\n<td style=\"text-align: right;\">-19</td>\n<td style=\"text-align: right;\">-21</td>\n<td style=\"text-align: right;\">-23</td>\n<td style=\"text-align: right;\">-24</td>\n<td style=\"text-align: right;\">-25</td>\n<td style=\"text-align: right;\">-26</td>\n<td style=\"text-align: right;\">-27</td>\n<td style=\"text-align: right;\">-29</td>\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-31</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">-20</td>\n<td style=\"text-align: right;\">-24</td>\n<td style=\"text-align: right;\">-27</td>\n<td style=\"text-align: right;\">-29</td>\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-32</td>\n<td style=\"text-align: right;\">-33</td>\n<td style=\"text-align: right;\">-34</td>\n<td style=\"text-align: right;\">-35</td>\n<td style=\"text-align: right;\">-36</td>\n<td style=\"text-align: right;\">-37</td>\n<td style=\"text-align: right;\">-38</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">-25</td>\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-33</td>\n<td style=\"text-align: right;\">-35</td>\n<td style=\"text-align: right;\">-37</td>\n<td style=\"text-align: right;\">-38</td>\n<td style=\"text-align: right;\">-39</td>\n<td style=\"text-align: right;\">-41</td>\n<td style=\"text-align: right;\">-42</td>\n<td style=\"text-align: right;\">-43</td>\n<td style=\"text-align: right;\">-44</td>\n<td style=\"text-align: right;\">-45</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-36</td>\n<td style=\"text-align: right;\">-39</td>\n<td style=\"text-align: right;\">-41</td>\n<td style=\"text-align: right;\">-43</td>\n<td style=\"text-align: right;\">-44</td>\n<td style=\"text-align: right;\">-46</td>\n<td style=\"text-align: right;\">-48</td>\n<td style=\"text-align: right;\">-49</td>\n<td style=\"text-align: right;\">-50</td>\n<td style=\"text-align: right;\">-51</td>\n<td style=\"text-align: right;\">-52</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">-35</td>\n<td style=\"text-align: right;\">-41</td>\n<td style=\"text-align: right;\">-45</td>\n<td style=\"text-align: right;\">-48</td>\n<td style=\"text-align: right;\">-49</td>\n<td style=\"text-align: right;\">-51</td>\n<td style=\"text-align: right;\">-52</td>\n<td style=\"text-align: right;\">-54</td>\n<td style=\"text-align: right;\">-56</td>\n<td style=\"text-align: right;\">-57</td>\n<td style=\"text-align: right;\">-58</td>\n<td style=\"text-align: right;\">-60</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">-40</td>\n<td style=\"text-align: right;\">-47</td>\n<td style=\"text-align: right;\">-51</td>\n<td style=\"text-align: right;\">-54</td>\n<td style=\"text-align: right;\">-56</td>\n<td style=\"text-align: right;\">-57</td>\n<td style=\"text-align: right;\">-59</td>\n<td style=\"text-align: right;\">-61</td>\n<td style=\"text-align: right;\">-63</td>\n<td style=\"text-align: right;\">-64</td>\n<td style=\"text-align: right;\">-65</td>\n<td style=\"text-align: right;\">-67</td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><strong>Chỉ số nhiệt độ–độ ẩm</strong> <span class=\"math inline\">\\(I\\)</span> (gọi tắt là <em>humidex</em>) là nhiệt độ không khí cảm nhận khi nhiệt độ thực là <span class=\"math inline\">\\(T\\)</span> và độ ẩm tương đối là <span class=\"math inline\">\\(h\\)</span>, nên ta viết <span class=\"math inline\">\\(I=f(T,h)\\)</span>. Bảng sau trích từ bảng do Cơ quan Quản lý Khí quyển và Đại dương Quốc gia Hoa Kỳ tổng hợp.</p>\n<div class=\"center\">\n<p><strong>Bảng 3. Nhiệt độ cảm nhận theo nhiệt độ và độ ẩm</strong><br />\nHàng: <span class=\"math inline\">\\(T\\)</span> (°F); cột: <span class=\"math inline\">\\(h\\)</span> (%).<br />\n</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(T\\backslash h\\)</span></th>\n<th style=\"text-align: right;\">20</th>\n<th style=\"text-align: right;\">30</th>\n<th style=\"text-align: right;\">40</th>\n<th style=\"text-align: right;\">50</th>\n<th style=\"text-align: right;\">60</th>\n<th style=\"text-align: right;\">70</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">80</td>\n<td style=\"text-align: right;\">77</td>\n<td style=\"text-align: right;\">78</td>\n<td style=\"text-align: right;\">79</td>\n<td style=\"text-align: right;\">81</td>\n<td style=\"text-align: right;\">82</td>\n<td style=\"text-align: right;\">83</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">85</td>\n<td style=\"text-align: right;\">82</td>\n<td style=\"text-align: right;\">84</td>\n<td style=\"text-align: right;\">86</td>\n<td style=\"text-align: right;\">88</td>\n<td style=\"text-align: right;\">90</td>\n<td style=\"text-align: right;\">93</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">90</td>\n<td style=\"text-align: right;\">87</td>\n<td style=\"text-align: right;\">90</td>\n<td style=\"text-align: right;\">93</td>\n<td style=\"text-align: right;\">96</td>\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">106</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">95</td>\n<td style=\"text-align: right;\">93</td>\n<td style=\"text-align: right;\">96</td>\n<td style=\"text-align: right;\">101</td>\n<td style=\"text-align: right;\">107</td>\n<td style=\"text-align: right;\">114</td>\n<td style=\"text-align: right;\">124</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">99</td>\n<td style=\"text-align: right;\">104</td>\n<td style=\"text-align: right;\">110</td>\n<td style=\"text-align: right;\">120</td>\n<td style=\"text-align: right;\">132</td>\n<td style=\"text-align: right;\">144</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>(a) <span class=\"math inline\">\\(f(95,70)\\)</span> bằng bao nhiêu? Có ý nghĩa gì?</p>\n<p>(b) Với giá trị nào của <span class=\"math inline\">\\(h\\)</span> thì <span class=\"math inline\">\\(f(90,h)=100\\)</span>?</p>\n<p>(c) Với giá trị nào của <span class=\"math inline\">\\(T\\)</span> thì <span class=\"math inline\">\\(f(T,50)=88\\)</span>?</p>\n<p>(d) Các hàm <span class=\"math inline\">\\(I=f(80,h)\\)</span> và <span class=\"math inline\">\\(I=f(100,h)\\)</span> có ý nghĩa gì? So sánh sự biến thiên của hai hàm theo <span class=\"math inline\">\\(h\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p>Độ cao sóng <span class=\"math inline\">\\(h\\)</span> ngoài biển khơi phụ thuộc vào tốc độ gió <span class=\"math inline\">\\(v\\)</span> và khoảng thời gian <span class=\"math inline\">\\(t\\)</span> gió đã thổi với tốc độ đó. Các giá trị của hàm <span class=\"math inline\">\\(h=f(v,t)\\)</span>, tính bằng feet, được ghi trong Bảng 4.</p>\n<p>(a) <span class=\"math inline\">\\(f(40,15)\\)</span> bằng bao nhiêu? Có ý nghĩa gì?</p>\n<p>(b) Hàm <span class=\"math inline\">\\(h=f(30,t)\\)</span> có ý nghĩa gì? Mô tả sự biến thiên của hàm.</p>\n<p>(c) Hàm <span class=\"math inline\">\\(h=f(v,30)\\)</span> có ý nghĩa gì? Mô tả sự biến thiên của hàm.</p>\n<div class=\"center\">\n<p><strong>Bảng 4. Độ cao sóng theo tốc độ và thời gian gió thổi</strong><br />\nHàng: <span class=\"math inline\">\\(v\\)</span> (hải lý/giờ); cột: <span class=\"math inline\">\\(t\\)</span> (giờ).<br />\n</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(v\\backslash t\\)</span></th>\n<th style=\"text-align: right;\">5</th>\n<th style=\"text-align: right;\">10</th>\n<th style=\"text-align: right;\">15</th>\n<th style=\"text-align: right;\">20</th>\n<th style=\"text-align: right;\">30</th>\n<th style=\"text-align: right;\">40</th>\n<th style=\"text-align: right;\">50</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">10</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">15</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">5</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">20</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">7</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">9</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">30</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">13</td>\n<td style=\"text-align: right;\">16</td>\n<td style=\"text-align: right;\">17</td>\n<td style=\"text-align: right;\">18</td>\n<td style=\"text-align: right;\">19</td>\n<td style=\"text-align: right;\">19</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">40</td>\n<td style=\"text-align: right;\">14</td>\n<td style=\"text-align: right;\">21</td>\n<td style=\"text-align: right;\">25</td>\n<td style=\"text-align: right;\">28</td>\n<td style=\"text-align: right;\">31</td>\n<td style=\"text-align: right;\">33</td>\n<td style=\"text-align: right;\">33</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">50</td>\n<td style=\"text-align: right;\">19</td>\n<td style=\"text-align: right;\">29</td>\n<td style=\"text-align: right;\">36</td>\n<td style=\"text-align: right;\">40</td>\n<td style=\"text-align: right;\">45</td>\n<td style=\"text-align: right;\">48</td>\n<td style=\"text-align: right;\">50</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">60</td>\n<td style=\"text-align: right;\">24</td>\n<td style=\"text-align: right;\">37</td>\n<td style=\"text-align: right;\">47</td>\n<td style=\"text-align: right;\">54</td>\n<td style=\"text-align: right;\">62</td>\n<td style=\"text-align: right;\">67</td>\n<td style=\"text-align: right;\">69</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p>Một công ty làm hộp bìa cứng ba cỡ: nhỏ, vừa và lớn. Chi phí làm một hộp nhỏ là <span class=\"math inline\">\\(2{,}50\\)</span> đô la, hộp vừa <span class=\"math inline\">\\(4{,}00\\)</span> đô la, hộp lớn <span class=\"math inline\">\\(4{,}50\\)</span> đô la. Chi phí cố định là <span class=\"math inline\">\\(8000\\)</span> đô la.</p>\n<p>(a) Biểu diễn chi phí làm <span class=\"math inline\">\\(x\\)</span> hộp nhỏ, <span class=\"math inline\">\\(y\\)</span> hộp vừa và <span class=\"math inline\">\\(z\\)</span> hộp lớn bằng hàm ba biến <span class=\"math inline\">\\(C=f(x,y,z)\\)</span>.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(f(3000,5000,4000)\\)</span> và giải thích ý nghĩa.</p>\n<p>(c) Miền xác định của <span class=\"math inline\">\\(f\\)</span> là gì?</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=10-4x-5y\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\cos y\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sin x\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=2-x^2-y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2+4y^2+1\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{4x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (23–31):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{4-4x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p>Ghép mỗi hàm với đồ thị tương ứng (ký hiệu I–VI). Giải thích lựa chọn.</p>\n<p>(a) <span class=\"math inline\">\\(f(x,y)=\\dfrac1{1+x^2+y^2}\\)</span>; (b) <span class=\"math inline\">\\(f(x,y)=\\dfrac1{1+x^2y^2}\\)</span>;</p>\n<p>(c) <span class=\"math inline\">\\(f(x,y)=\\ln(x^2+y^2)\\)</span>; (d) <span class=\"math inline\">\\(f(x,y)=\\cos\\sqrt{x^2+y^2}\\)</span>;</p>\n<p>(e) <span class=\"math inline\">\\(f(x,y)=|xy|\\)</span>; (f) <span class=\"math inline\">\\(f(x,y)=\\cos(xy)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex32.png\" alt=\"image\" /><br />\nCác đồ thị I–VI dùng trong Bài tập 32.</p>\n</div>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p>Bản đồ đường mức của hàm <span class=\"math inline\">\\(f\\)</span> được cho trong hình. Dùng bản đồ để ước lượng <span class=\"math inline\">\\(f(-3,3)\\)</span> và <span class=\"math inline\">\\(f(3,-2)\\)</span>. Có thể nói gì về hình dạng đồ thị?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex33.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 33.</p>\n</div>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Hình vẽ là bản đồ đường mức áp suất khí quyển ở Bắc Mỹ vào một ngày cụ thể. Trên các đường mức (đẳng áp), áp suất được ghi bằng millibar (mb).</p>\n<p>(a) Ước lượng áp suất tại C (Chicago), N (Nashville), S (San Francisco) và V (Vancouver).</p>\n<p>(b) Tại vị trí nào trong số này gió mạnh nhất? (Xem phần thảo luận trước Ví dụ 9.)</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex34.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 34.</p>\n</div>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Hình vẽ cho các đường mức (đẳng nhiệt) của nhiệt độ nước điển hình (°C) ở hồ Long (Minnesota) theo độ sâu và thời điểm trong năm. Ước lượng nhiệt độ ngày 9 tháng Sáu (ngày thứ 160) ở độ sâu <span class=\"math inline\">\\(10\\ \\mathrm m\\)</span>, và ngày 29 tháng Sáu (ngày thứ 180) ở độ sâu <span class=\"math inline\">\\(5\\ \\mathrm m\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex35.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 35. Depth: độ sâu (m); day of the year: ngày thứ bao nhiêu trong năm.</p>\n</div>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Hai bản đồ đường mức được cho trong hình. Một bản đồ ứng với hàm <span class=\"math inline\">\\(f\\)</span> có đồ thị là mặt nón; bản đồ kia ứng với hàm <span class=\"math inline\">\\(g\\)</span> có đồ thị là paraboloid. Hãy xác định bản đồ nào thuộc hàm nào và giải thích.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex36.png\" alt=\"image\" /><br />\nHai bản đồ I, II dùng trong Bài tập 36.</p>\n</div>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p>Xác định các điểm <span class=\"math inline\">\\(A\\)</span>, <span class=\"math inline\">\\(B\\)</span> trên bản đồ núi Lonesome (Hình 12). Bạn mô tả địa hình gần <span class=\"math inline\">\\(A\\)</span> và gần <span class=\"math inline\">\\(B\\)</span> như thế nào?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/fig12.png\" alt=\"image\" /><br />\nHình 12. Bản đồ địa hình núi Lonesome.</p>\n</div>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>Phác họa sơ bộ bản đồ đường mức cho hàm có đồ thị như hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex38.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 38.</p>\n</div>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>Chỉ số khối cơ thể (BMI) được định nghĩa bởi <span class=\"math display\">\\[B(m,h)=\\frac m{h^2},\\]</span> trong đó <span class=\"math inline\">\\(m\\)</span> là khối lượng (kg), <span class=\"math inline\">\\(h\\)</span> là chiều cao (m). Vẽ các đường mức <span class=\"math inline\">\\(B(m,h)=18{,}5\\)</span>, <span class=\"math inline\">\\(25\\)</span>, <span class=\"math inline\">\\(30\\)</span>, <span class=\"math inline\">\\(40\\)</span>. Theo hướng dẫn sơ bộ, một người thiếu cân nếu BMI dưới <span class=\"math inline\">\\(18{,}5\\)</span>; tối ưu khi BMI từ <span class=\"math inline\">\\(18{,}5\\)</span> đến <span class=\"math inline\">\\(25\\)</span>; thừa cân khi từ <span class=\"math inline\">\\(25\\)</span> đến <span class=\"math inline\">\\(30\\)</span>; béo phì nếu trên <span class=\"math inline\">\\(30\\)</span>. Tô miền BMI tối ưu. Người nặng <span class=\"math inline\">\\(62\\ \\mathrm{kg}\\)</span>, cao <span class=\"math inline\">\\(152\\ \\mathrm{cm}\\)</span> có thuộc nhóm tối ưu không?</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>BMI được định nghĩa trong Bài tập 39. Vẽ đường mức của hàm ứng với người cao <span class=\"math inline\">\\(200\\ \\mathrm{cm}\\)</span>, nặng <span class=\"math inline\">\\(80\\ \\mathrm{kg}\\)</span>. Tìm cân nặng và chiều cao của hai người khác thuộc cùng đường mức đó.</p>\n<p><em>Dữ kiện Bài tập 39:</em> <span class=\"math inline\">\\(B(m,h)=m/h^2\\)</span>, trong đó <span class=\"math inline\">\\(m\\)</span> là khối lượng (kg), <span class=\"math inline\">\\(h\\)</span> là chiều cao (m).</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Bản đồ đường mức của hàm được cho trong hình. Dùng nó để phác họa sơ bộ đồ thị của <span class=\"math inline\">\\(f\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex41.png\" alt=\"image\" /><br />\nBản đồ đường mức trong Bài tập 41.</p>\n</div>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Bản đồ đường mức của hàm được cho trong hình. Dùng nó để phác họa sơ bộ đồ thị của <span class=\"math inline\">\\(f\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex42.png\" alt=\"image\" /><br />\nBản đồ đường mức trong Bài tập 42.</p>\n</div>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Bản đồ đường mức của hàm được cho trong hình. Dùng nó để phác họa sơ bộ đồ thị của <span class=\"math inline\">\\(f\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex43.png\" alt=\"image\" /><br />\nBản đồ đường mức trong Bài tập 43.</p>\n</div>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Bản đồ đường mức của hàm được cho trong hình. Dùng nó để phác họa sơ bộ đồ thị của <span class=\"math inline\">\\(f\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex44.png\" alt=\"image\" /><br />\nBản đồ đường mức trong Bài tập 44.</p>\n</div>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (45–52):</em> Vẽ bản đồ đường mức của hàm, thể hiện một số đường mức.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2-y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (45–52):</em> Vẽ bản đồ đường mức của hàm, thể hiện một số đường mức.</p>\n<p><span class=\"math inline\">\\(f(x,y)=xy\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (45–52):</em> Vẽ bản đồ đường mức của hàm, thể hiện một số đường mức.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{x+y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (45–52):</em> Vẽ bản đồ đường mức của hàm, thể hiện một số đường mức.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\ln(x^2+4y^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (45–52):</em> Vẽ bản đồ đường mức của hàm, thể hiện một số đường mức.</p>\n<p><span class=\"math inline\">\\(f(x,y)=ye^x\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (45–52):</em> Vẽ bản đồ đường mức của hàm, thể hiện một số đường mức.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y-\\arctan x\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (45–52):</em> Vẽ bản đồ đường mức của hàm, thể hiện một số đường mức.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt[3]{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (45–52):</em> Vẽ bản đồ đường mức của hàm, thể hiện một số đường mức.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y/(x^2+y^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (53–54):</em> Phác họa cả bản đồ đường mức lẫn đồ thị của hàm và so sánh.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2+9y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (53–54):</em> Phác họa cả bản đồ đường mức lẫn đồ thị của hàm và so sánh.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{36-9x^2-4y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Một tấm kim loại mỏng nằm trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>, có nhiệt độ <span class=\"math inline\">\\(T(x,y)\\)</span> tại điểm <span class=\"math inline\">\\((x,y)\\)</span>. Phác họa một số đường mức (đẳng nhiệt) nếu <span class=\"math display\">\\[T(x,y)=\\frac{100}{1+x^2+2y^2}.\\]</span></p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(V(x,y)\\)</span> là điện thế tại điểm <span class=\"math inline\">\\((x,y)\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>, thì các đường mức của <span class=\"math inline\">\\(V\\)</span> gọi là đường đẳng thế, vì điện thế như nhau tại mọi điểm trên cùng một đường. Phác họa một số đường đẳng thế nếu <span class=\"math inline\">\\(V(x,y)=c/\\sqrt{r^2-x^2-y^2}\\)</span>, với <span class=\"math inline\">\\(c\\)</span> là hằng số dương.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p><em>Yêu cầu chung (57–60):</em> Vẽ đồ thị hàm với nhiều miền và góc nhìn khác nhau. Nếu phần mềm có thể tạo đường mức, hãy vẽ một số đường mức của cùng hàm và so sánh với đồ thị. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=xy^2-x^3\\)</span> (yên khỉ).</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p><em>Yêu cầu chung (57–60):</em> Vẽ đồ thị hàm với nhiều miền và góc nhìn khác nhau. Nếu phần mềm có thể tạo đường mức, hãy vẽ một số đường mức của cùng hàm và so sánh với đồ thị. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=xy^3-yx^3\\)</span> (yên chó).</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p><em>Yêu cầu chung (57–60):</em> Vẽ đồ thị hàm với nhiều miền và góc nhìn khác nhau. Nếu phần mềm có thể tạo đường mức, hãy vẽ một số đường mức của cùng hàm và so sánh với đồ thị. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=e^{-(x^2+y^2)/3}\\bigl(\\sin(x^2)+\\cos(y^2)\\bigr)\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p><em>Yêu cầu chung (57–60):</em> Vẽ đồ thị hàm với nhiều miền và góc nhìn khác nhau. Nếu phần mềm có thể tạo đường mức, hãy vẽ một số đường mức của cùng hàm và so sánh với đồ thị. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\cos x\\cos y\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Ghép mỗi hàm (a) với đồ thị tương ứng (A–F) và (b) với bản đồ đường mức tương ứng (I–VI). Giải thích lựa chọn.</p>\n<p><span class=\"math inline\">\\(z=\\sin(xy)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61graphs.png\" alt=\"image\" /><br />\nCác đồ thị A–F dùng trong Bài tập 61–66.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61contours.png\" alt=\"image\" /><br />\nCác bản đồ đường mức I–VI dùng trong Bài tập 61–66.</p>\n</div>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Ghép mỗi hàm (a) với đồ thị tương ứng (A–F) và (b) với bản đồ đường mức tương ứng (I–VI). Giải thích lựa chọn.</p>\n<p><span class=\"math inline\">\\(z=e^x\\cos y\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61graphs.png\" alt=\"image\" /><br />\nCác đồ thị A–F dùng trong Bài tập 61–66.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61contours.png\" alt=\"image\" /><br />\nCác bản đồ đường mức I–VI dùng trong Bài tập 61–66.</p>\n</div>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Ghép mỗi hàm (a) với đồ thị tương ứng (A–F) và (b) với bản đồ đường mức tương ứng (I–VI). Giải thích lựa chọn.</p>\n<p><span class=\"math inline\">\\(z=\\sin(x-y)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61graphs.png\" alt=\"image\" /><br />\nCác đồ thị A–F dùng trong Bài tập 61–66.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61contours.png\" alt=\"image\" /><br />\nCác bản đồ đường mức I–VI dùng trong Bài tập 61–66.</p>\n</div>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Ghép mỗi hàm (a) với đồ thị tương ứng (A–F) và (b) với bản đồ đường mức tương ứng (I–VI). Giải thích lựa chọn.</p>\n<p><span class=\"math inline\">\\(z=\\sin x-\\sin y\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61graphs.png\" alt=\"image\" /><br />\nCác đồ thị A–F dùng trong Bài tập 61–66.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61contours.png\" alt=\"image\" /><br />\nCác bản đồ đường mức I–VI dùng trong Bài tập 61–66.</p>\n</div>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Ghép mỗi hàm (a) với đồ thị tương ứng (A–F) và (b) với bản đồ đường mức tương ứng (I–VI). Giải thích lựa chọn.</p>\n<p><span class=\"math inline\">\\(z=(1-x^2)(1-y^2)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61graphs.png\" alt=\"image\" /><br />\nCác đồ thị A–F dùng trong Bài tập 61–66.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61contours.png\" alt=\"image\" /><br />\nCác bản đồ đường mức I–VI dùng trong Bài tập 61–66.</p>\n</div>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Ghép mỗi hàm (a) với đồ thị tương ứng (A–F) và (b) với bản đồ đường mức tương ứng (I–VI). Giải thích lựa chọn.</p>\n<p><span class=\"math inline\">\\(z=\\dfrac{x-y}{1+x^2+y^2}\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61graphs.png\" alt=\"image\" /><br />\nCác đồ thị A–F dùng trong Bài tập 61–66.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-1-fb588055/ex61contours.png\" alt=\"image\" /><br />\nCác bản đồ đường mức I–VI dùng trong Bài tập 61–66.</p>\n</div>\n"
+    },
+    {
+      "number": 67,
+      "content": "<p><strong>67.</strong></p>\n<p><em>Yêu cầu chung (67–70):</em> Mô tả các mặt mức của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=2y-z+1\\)</span>.</p>\n"
+    },
+    {
+      "number": 68,
+      "content": "<p><strong>68.</strong></p>\n<p><em>Yêu cầu chung (67–70):</em> Mô tả các mặt mức của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,y,z)=x+y^2-z^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 69,
+      "content": "<p><strong>69.</strong></p>\n<p><em>Yêu cầu chung (67–70):</em> Mô tả các mặt mức của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,y,z)=x^2+y^2-z^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 70,
+      "content": "<p><strong>70.</strong></p>\n<p><em>Yêu cầu chung (67–70):</em> Mô tả các mặt mức của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x^2+2y^2+3z^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 71,
+      "content": "<p><strong>71.</strong></p>\n<p><em>Yêu cầu chung (71–72):</em> Mô tả cách thu được đồ thị <span class=\"math inline\">\\(g\\)</span> từ đồ thị <span class=\"math inline\">\\(f\\)</span>.</p>\n<p>(a) <span class=\"math inline\">\\(g(x,y)=f(x,y)+2\\)</span>; (b) <span class=\"math inline\">\\(g(x,y)=2f(x,y)\\)</span>; (c) <span class=\"math inline\">\\(g(x,y)=-f(x,y)\\)</span>; (d) <span class=\"math inline\">\\(g(x,y)=2-f(x,y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 72,
+      "content": "<p><strong>72.</strong></p>\n<p><em>Yêu cầu chung (71–72):</em> Mô tả cách thu được đồ thị <span class=\"math inline\">\\(g\\)</span> từ đồ thị <span class=\"math inline\">\\(f\\)</span>.</p>\n<p>(a) <span class=\"math inline\">\\(g(x,y)=f(x-2,y)\\)</span>; (b) <span class=\"math inline\">\\(g(x,y)=f(x,y+2)\\)</span>; (c) <span class=\"math inline\">\\(g(x,y)=f(x+3,y-4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 73,
+      "content": "<p><strong>73.</strong></p>\n<p><em>Yêu cầu chung (73–74):</em> Vẽ đồ thị với nhiều miền và góc nhìn để thấy rõ các “đỉnh và thung lũng”. Hàm có giá trị lớn nhất không? Có thể nhận ra những điểm mà bạn cho là “điểm cực đại địa phương” không? Còn “điểm cực tiểu địa phương”? (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=3x-x^4-4y^2-10xy\\)</span>.</p>\n"
+    },
+    {
+      "number": 74,
+      "content": "<p><strong>74.</strong></p>\n<p><em>Yêu cầu chung (73–74):</em> Vẽ đồ thị với nhiều miền và góc nhìn để thấy rõ các “đỉnh và thung lũng”. Hàm có giá trị lớn nhất không? Có thể nhận ra những điểm mà bạn cho là “điểm cực đại địa phương” không? Còn “điểm cực tiểu địa phương”? (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=xye^{-x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 75,
+      "content": "<p><strong>75.</strong></p>\n<p><em>Yêu cầu chung (75–76):</em> Vẽ đồ thị với nhiều miền và góc nhìn. Nhận xét về dáng điệu giới hạn của hàm. Điều gì xảy ra khi cả <span class=\"math inline\">\\(x\\)</span>, <span class=\"math inline\">\\(y\\)</span> trở nên lớn? Khi <span class=\"math inline\">\\((x,y)\\)</span> tiến về gốc? (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{x+y}{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 76,
+      "content": "<p><strong>76.</strong></p>\n<p><em>Yêu cầu chung (75–76):</em> Vẽ đồ thị với nhiều miền và góc nhìn. Nhận xét về dáng điệu giới hạn của hàm. Điều gì xảy ra khi cả <span class=\"math inline\">\\(x\\)</span>, <span class=\"math inline\">\\(y\\)</span> trở nên lớn? Khi <span class=\"math inline\">\\((x,y)\\)</span> tiến về gốc? (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{xy}{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 77,
+      "content": "<p><strong>77.</strong></p>\n<p>Khảo sát họ hàm <span class=\"math inline\">\\(f(x,y)=e^{cx^2+y^2}\\)</span>. Hình dạng đồ thị phụ thuộc vào <span class=\"math inline\">\\(c\\)</span> như thế nào? (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 78,
+      "content": "<p><strong>78.</strong></p>\n<p>Khảo sát họ mặt <span class=\"math inline\">\\(z=(ax^2+by^2)e^{-x^2-y^2}\\)</span>. Hình dạng đồ thị phụ thuộc vào <span class=\"math inline\">\\(a\\)</span>, <span class=\"math inline\">\\(b\\)</span> như thế nào? (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 79,
+      "content": "<p><strong>79.</strong></p>\n<p>Khảo sát họ mặt <span class=\"math inline\">\\(z=x^2+y^2+cxy\\)</span>. Đặc biệt, xác định các giá trị chuyển tiếp của <span class=\"math inline\">\\(c\\)</span> tại đó mặt chuyển từ một loại mặt bậc hai sang loại khác. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 80,
+      "content": "<p><strong>80.</strong></p>\n<p>Vẽ đồ thị các hàm <span class=\"math display\">\\[f(x,y)=\\sqrt{x^2+y^2},\\qquad f(x,y)=e^{\\sqrt{x^2+y^2}},\\]</span> <span class=\"math display\">\\[f(x,y)=\\ln\\sqrt{x^2+y^2},\\qquad f(x,y)=\\sin\\bigl(\\sqrt{x^2+y^2}\\bigr),\\]</span> <span class=\"math display\">\\[f(x,y)=\\frac1{\\sqrt{x^2+y^2}}.\\]</span> Nói chung, nếu <span class=\"math inline\">\\(g\\)</span> là hàm một biến, đồ thị <span class=\"math inline\">\\(f(x,y)=g\\bigl(\\sqrt{x^2+y^2}\\bigr)\\)</span> được tạo từ đồ thị <span class=\"math inline\">\\(g\\)</span> như thế nào? (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 81,
+      "content": "<p><strong>81.</strong></p>\n<p>(a) Chứng minh rằng lấy logarit cho phép viết hàm Cobb–Douglas tổng quát <span class=\"math inline\">\\(P=bL^\\alpha K^{1-\\alpha}\\)</span> dưới dạng <span class=\"math display\">\\[\\ln\\frac PK=\\ln b+\\alpha\\ln\\frac LK.\\]</span> (b) Đặt <span class=\"math inline\">\\(x=\\ln(L/K)\\)</span>, <span class=\"math inline\">\\(y=\\ln(P/K)\\)</span>, phương trình ở (a) trở thành phương trình tuyến tính <span class=\"math inline\">\\(y=\\alpha x+\\ln b\\)</span>. Dùng Bảng 2 (Ví dụ 4) lập bảng các giá trị <span class=\"math inline\">\\(\\ln(L/K)\\)</span> và <span class=\"math inline\">\\(\\ln(P/K)\\)</span> cho giai đoạn 1899–1922. Sau đó tìm đường hồi quy bình phương tối thiểu qua các điểm <span class=\"math inline\">\\(\\bigl(\\ln(L/K),\\ln(P/K)\\bigr)\\)</span>. (Dùng công nghệ.)</p>\n<p>(c) Suy ra hàm sản xuất Cobb–Douglas là <span class=\"math inline\">\\(P=1{,}01L^{0{,}75}K^{0{,}25}\\)</span>.</p>\n<p><strong>Bảng 2. Dữ liệu sản lượng, lao động và vốn</strong><br />\n</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\">Năm</th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(P\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(L\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(K\\)</span></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1899</td>\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">100</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1900</td>\n<td style=\"text-align: right;\">101</td>\n<td style=\"text-align: right;\">105</td>\n<td style=\"text-align: right;\">107</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1901</td>\n<td style=\"text-align: right;\">112</td>\n<td style=\"text-align: right;\">110</td>\n<td style=\"text-align: right;\">114</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1902</td>\n<td style=\"text-align: right;\">122</td>\n<td style=\"text-align: right;\">117</td>\n<td style=\"text-align: right;\">122</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1903</td>\n<td style=\"text-align: right;\">124</td>\n<td style=\"text-align: right;\">122</td>\n<td style=\"text-align: right;\">131</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1904</td>\n<td style=\"text-align: right;\">122</td>\n<td style=\"text-align: right;\">121</td>\n<td style=\"text-align: right;\">138</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1905</td>\n<td style=\"text-align: right;\">143</td>\n<td style=\"text-align: right;\">125</td>\n<td style=\"text-align: right;\">149</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1906</td>\n<td style=\"text-align: right;\">152</td>\n<td style=\"text-align: right;\">134</td>\n<td style=\"text-align: right;\">163</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1907</td>\n<td style=\"text-align: right;\">151</td>\n<td style=\"text-align: right;\">140</td>\n<td style=\"text-align: right;\">176</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1908</td>\n<td style=\"text-align: right;\">126</td>\n<td style=\"text-align: right;\">123</td>\n<td style=\"text-align: right;\">185</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1909</td>\n<td style=\"text-align: right;\">155</td>\n<td style=\"text-align: right;\">143</td>\n<td style=\"text-align: right;\">198</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1910</td>\n<td style=\"text-align: right;\">159</td>\n<td style=\"text-align: right;\">147</td>\n<td style=\"text-align: right;\">208</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1911</td>\n<td style=\"text-align: right;\">153</td>\n<td style=\"text-align: right;\">148</td>\n<td style=\"text-align: right;\">216</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1912</td>\n<td style=\"text-align: right;\">177</td>\n<td style=\"text-align: right;\">155</td>\n<td style=\"text-align: right;\">226</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1913</td>\n<td style=\"text-align: right;\">184</td>\n<td style=\"text-align: right;\">156</td>\n<td style=\"text-align: right;\">236</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1914</td>\n<td style=\"text-align: right;\">169</td>\n<td style=\"text-align: right;\">152</td>\n<td style=\"text-align: right;\">244</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1915</td>\n<td style=\"text-align: right;\">189</td>\n<td style=\"text-align: right;\">156</td>\n<td style=\"text-align: right;\">266</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1916</td>\n<td style=\"text-align: right;\">225</td>\n<td style=\"text-align: right;\">183</td>\n<td style=\"text-align: right;\">298</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1917</td>\n<td style=\"text-align: right;\">227</td>\n<td style=\"text-align: right;\">198</td>\n<td style=\"text-align: right;\">335</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1918</td>\n<td style=\"text-align: right;\">223</td>\n<td style=\"text-align: right;\">201</td>\n<td style=\"text-align: right;\">366</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1919</td>\n<td style=\"text-align: right;\">218</td>\n<td style=\"text-align: right;\">196</td>\n<td style=\"text-align: right;\">387</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1920</td>\n<td style=\"text-align: right;\">231</td>\n<td style=\"text-align: right;\">194</td>\n<td style=\"text-align: right;\">407</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">1921</td>\n<td style=\"text-align: right;\">179</td>\n<td style=\"text-align: right;\">146</td>\n<td style=\"text-align: right;\">417</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">1922</td>\n<td style=\"text-align: right;\">240</td>\n<td style=\"text-align: right;\">161</td>\n<td style=\"text-align: right;\">431</td>\n</tr>\n</tbody>\n</table>\n"
+    }
+  ]
+}

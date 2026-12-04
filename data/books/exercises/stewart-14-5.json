@@ -1,0 +1,244 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Tìm <span class=\"math inline\">\\(dz/dt\\)</span> bằng hai cách: dùng quy tắc dây chuyền, và thế các biểu thức của <span class=\"math inline\">\\(x,y\\)</span> trước để viết <span class=\"math inline\">\\(z\\)</span> như hàm của <span class=\"math inline\">\\(t\\)</span>. Các kết quả có trùng nhau không?</p>\n<p><span class=\"math inline\">\\(z=x^2y+xy^2\\)</span>, <span class=\"math inline\">\\(x=3t\\)</span>, <span class=\"math inline\">\\(y=t^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Tìm <span class=\"math inline\">\\(dz/dt\\)</span> bằng hai cách: dùng quy tắc dây chuyền, và thế các biểu thức của <span class=\"math inline\">\\(x,y\\)</span> trước để viết <span class=\"math inline\">\\(z\\)</span> như hàm của <span class=\"math inline\">\\(t\\)</span>. Các kết quả có trùng nhau không?</p>\n<p><span class=\"math inline\">\\(z=xye^y\\)</span>, <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=5t\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(dz/dt\\)</span> hoặc <span class=\"math inline\">\\(dw/dt\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=xy^3-x^2y\\)</span>, <span class=\"math inline\">\\(x=t^2+1\\)</span>, <span class=\"math inline\">\\(y=t^2-1\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(dz/dt\\)</span> hoặc <span class=\"math inline\">\\(dw/dt\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=\\dfrac{x-y}{x+2y}\\)</span>, <span class=\"math inline\">\\(x=e^{\\pi t}\\)</span>, <span class=\"math inline\">\\(y=e^{-\\pi t}\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(dz/dt\\)</span> hoặc <span class=\"math inline\">\\(dw/dt\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=\\sin x\\cos y\\)</span>, <span class=\"math inline\">\\(x=\\sqrt t\\)</span>, <span class=\"math inline\">\\(y=1/t\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(dz/dt\\)</span> hoặc <span class=\"math inline\">\\(dw/dt\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=\\sqrt{1+xy}\\)</span>, <span class=\"math inline\">\\(x=\\tan t\\)</span>, <span class=\"math inline\">\\(y=\\arctan t\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(dz/dt\\)</span> hoặc <span class=\"math inline\">\\(dw/dt\\)</span>.</p>\n<p><span class=\"math inline\">\\(w=xe^{y/z}\\)</span>, <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=1-t\\)</span>, <span class=\"math inline\">\\(z=1+2t\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(dz/dt\\)</span> hoặc <span class=\"math inline\">\\(dw/dt\\)</span>.</p>\n<p><span class=\"math inline\">\\(w=\\ln\\sqrt{x^2+y^2+z^2}\\)</span>, <span class=\"math inline\">\\(x=\\sin t\\)</span>, <span class=\"math inline\">\\(y=\\cos t\\)</span>, <span class=\"math inline\">\\(z=\\tan t\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (9–10):</em> Tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span> bằng hai cách: dùng quy tắc dây chuyền, và thế các biểu thức của <span class=\"math inline\">\\(x,y\\)</span> trước để viết <span class=\"math inline\">\\(z\\)</span> như hàm của <span class=\"math inline\">\\(s,t\\)</span>. Các kết quả có trùng nhau không?</p>\n<p><span class=\"math inline\">\\(z=x^2+y^2\\)</span>, <span class=\"math inline\">\\(x=2s+3t\\)</span>, <span class=\"math inline\">\\(y=s+t\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (9–10):</em> Tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span> bằng hai cách: dùng quy tắc dây chuyền, và thế các biểu thức của <span class=\"math inline\">\\(x,y\\)</span> trước để viết <span class=\"math inline\">\\(z\\)</span> như hàm của <span class=\"math inline\">\\(s,t\\)</span>. Các kết quả có trùng nhau không?</p>\n<p><span class=\"math inline\">\\(z=x^2\\sin y\\)</span>, <span class=\"math inline\">\\(x=s^2t\\)</span>, <span class=\"math inline\">\\(y=st\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=(x-y)^5\\)</span>, <span class=\"math inline\">\\(x=s^2t\\)</span>, <span class=\"math inline\">\\(y=st^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=\\tan^{-1}(x^2+y^2)\\)</span>, <span class=\"math inline\">\\(x=s\\ln t\\)</span>, <span class=\"math inline\">\\(y=te^s\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=\\ln(3x+2y)\\)</span>, <span class=\"math inline\">\\(x=s\\sin t\\)</span>, <span class=\"math inline\">\\(y=t\\cos s\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=\\sqrt x\\,e^{xy}\\)</span>, <span class=\"math inline\">\\(x=1+st\\)</span>, <span class=\"math inline\">\\(y=s^2-t^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=(\\sin\\theta)/r\\)</span>, <span class=\"math inline\">\\(r=st\\)</span>, <span class=\"math inline\">\\(\\theta=s^2+t^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=\\tan(u/v)\\)</span>, <span class=\"math inline\">\\(u=2s+3t\\)</span>, <span class=\"math inline\">\\(v=3s-2t\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(f\\)</span> là hàm khả vi của <span class=\"math inline\">\\(x,y\\)</span>, và <span class=\"math inline\">\\(p(t)=f(g(t),h(t))\\)</span>, <span class=\"math inline\">\\(g(2)=4\\)</span>, <span class=\"math inline\">\\(g&#39;(2)=-3\\)</span>, <span class=\"math inline\">\\(h(2)=5\\)</span>, <span class=\"math inline\">\\(h&#39;(2)=6\\)</span>, <span class=\"math inline\">\\(f_x(4,5)=2\\)</span>, <span class=\"math inline\">\\(f_y(4,5)=8\\)</span>. Tìm <span class=\"math inline\">\\(p&#39;(2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p>Cho <span class=\"math inline\">\\(R(s,t)=G(u(s,t),v(s,t))\\)</span>, trong đó <span class=\"math inline\">\\(G,u,v\\)</span> khả vi, <span class=\"math inline\">\\(u(1,2)=5\\)</span>, <span class=\"math inline\">\\(u_s(1,2)=4\\)</span>, <span class=\"math inline\">\\(u_t(1,2)=-3\\)</span>, <span class=\"math inline\">\\(v(1,2)=7\\)</span>, <span class=\"math inline\">\\(v_s(1,2)=2\\)</span>, <span class=\"math inline\">\\(v_t(1,2)=6\\)</span>, <span class=\"math inline\">\\(G_u(5,7)=9\\)</span>, <span class=\"math inline\">\\(G_v(5,7)=-2\\)</span>. Tìm <span class=\"math inline\">\\(R_s(1,2)\\)</span> và <span class=\"math inline\">\\(R_t(1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(f\\)</span> là hàm khả vi của <span class=\"math inline\">\\(x,y\\)</span>, và <span class=\"math inline\">\\(g(u,v)=f(e^u+\\sin v,e^u+\\cos v)\\)</span>. Dùng bảng giá trị tính <span class=\"math inline\">\\(g_u(0,0)\\)</span> và <span class=\"math inline\">\\(g_v(0,0)\\)</span>.</p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: center;\"></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(f\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(g\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(f_x\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(f_y\\)</span></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: center;\"><span class=\"math inline\">\\((0,0)\\)</span></td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">8</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: center;\"><span class=\"math inline\">\\((1,2)\\)</span></td>\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">5</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(f\\)</span> là hàm khả vi của <span class=\"math inline\">\\(x,y\\)</span>, và <span class=\"math inline\">\\(g(r,s)=f(2r-s,s^2-4r)\\)</span>. Dùng bảng giá trị ở Bài 19 tính <span class=\"math inline\">\\(g_r(1,2)\\)</span> và <span class=\"math inline\">\\(g_s(1,2)\\)</span>.</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: center;\"></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(f\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(g\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(f_x\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(f_y\\)</span></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: center;\"><span class=\"math inline\">\\((0,0)\\)</span></td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">8</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: center;\"><span class=\"math inline\">\\((1,2)\\)</span></td>\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">5</td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Dùng sơ đồ cây viết quy tắc dây chuyền cho trường hợp đã cho. Giả sử mọi hàm đều khả vi.</p>\n<p><span class=\"math inline\">\\(u=f(x,y)\\)</span>, trong đó <span class=\"math inline\">\\(x=x(r,s,t)\\)</span>, <span class=\"math inline\">\\(y=y(r,s,t)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Dùng sơ đồ cây viết quy tắc dây chuyền cho trường hợp đã cho. Giả sử mọi hàm đều khả vi.</p>\n<p><span class=\"math inline\">\\(w=f(x,y,z)\\)</span>, trong đó <span class=\"math inline\">\\(x=x(u,v)\\)</span>, <span class=\"math inline\">\\(y=y(u,v)\\)</span>, <span class=\"math inline\">\\(z=z(u,v)\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Dùng sơ đồ cây viết quy tắc dây chuyền cho trường hợp đã cho. Giả sử mọi hàm đều khả vi.</p>\n<p><span class=\"math inline\">\\(T=F(p,q,r)\\)</span>, trong đó <span class=\"math inline\">\\(p=p(x,y,z)\\)</span>, <span class=\"math inline\">\\(q=q(x,y,z)\\)</span>, <span class=\"math inline\">\\(r=r(x,y,z)\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Dùng sơ đồ cây viết quy tắc dây chuyền cho trường hợp đã cho. Giả sử mọi hàm đều khả vi.</p>\n<p><span class=\"math inline\">\\(R=F(t,u)\\)</span>, trong đó <span class=\"math inline\">\\(t=t(w,x,y,z)\\)</span>, <span class=\"math inline\">\\(u=u(w,x,y,z)\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Dùng quy tắc dây chuyền tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=x^4+x^2y\\)</span>, <span class=\"math inline\">\\(x=s+2t-u\\)</span>, <span class=\"math inline\">\\(y=stu^2\\)</span>;</p>\n<p><span class=\"math inline\">\\(\\partial z/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial u\\)</span> khi <span class=\"math inline\">\\(s=4\\)</span>, <span class=\"math inline\">\\(t=2\\)</span>, <span class=\"math inline\">\\(u=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Dùng quy tắc dây chuyền tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(T=\\dfrac{v}{2u+v}\\)</span>, <span class=\"math inline\">\\(u=pq\\sqrt r\\)</span>, <span class=\"math inline\">\\(v=p\\sqrt q\\,r\\)</span>;</p>\n<p><span class=\"math inline\">\\(\\partial T/\\partial p\\)</span>, <span class=\"math inline\">\\(\\partial T/\\partial q\\)</span>, <span class=\"math inline\">\\(\\partial T/\\partial r\\)</span> khi <span class=\"math inline\">\\(p=2\\)</span>, <span class=\"math inline\">\\(q=1\\)</span>, <span class=\"math inline\">\\(r=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Dùng quy tắc dây chuyền tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(w=xy+yz+zx\\)</span>, <span class=\"math inline\">\\(x=r\\cos\\theta\\)</span>, <span class=\"math inline\">\\(y=r\\sin\\theta\\)</span>, <span class=\"math inline\">\\(z=r\\theta\\)</span>;</p>\n<p><span class=\"math inline\">\\(\\partial w/\\partial r\\)</span>, <span class=\"math inline\">\\(\\partial w/\\partial\\theta\\)</span> khi <span class=\"math inline\">\\(r=2\\)</span>, <span class=\"math inline\">\\(\\theta=\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Dùng quy tắc dây chuyền tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(P=\\sqrt{u^2+v^2+w^2}\\)</span>, <span class=\"math inline\">\\(u=xe^y\\)</span>, <span class=\"math inline\">\\(v=ye^x\\)</span>, <span class=\"math inline\">\\(w=e^{xy}\\)</span>;</p>\n<p><span class=\"math inline\">\\(\\partial P/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial P/\\partial y\\)</span> khi <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(y=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Dùng quy tắc dây chuyền tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(N=\\dfrac{p+q}{p+r}\\)</span>, <span class=\"math inline\">\\(p=u+vw\\)</span>, <span class=\"math inline\">\\(q=v+uw\\)</span>, <span class=\"math inline\">\\(r=w+uv\\)</span>;</p>\n<p><span class=\"math inline\">\\(\\partial N/\\partial u\\)</span>, <span class=\"math inline\">\\(\\partial N/\\partial v\\)</span>, <span class=\"math inline\">\\(\\partial N/\\partial w\\)</span> khi <span class=\"math inline\">\\(u=2\\)</span>, <span class=\"math inline\">\\(v=3\\)</span>, <span class=\"math inline\">\\(w=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Dùng quy tắc dây chuyền tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(u=xe^{ty}\\)</span>, <span class=\"math inline\">\\(x=\\alpha^2\\beta\\)</span>, <span class=\"math inline\">\\(y=\\beta^2\\gamma\\)</span>, <span class=\"math inline\">\\(t=\\gamma^2\\alpha\\)</span>;</p>\n<p><span class=\"math inline\">\\(\\partial u/\\partial\\alpha\\)</span>, <span class=\"math inline\">\\(\\partial u/\\partial\\beta\\)</span>, <span class=\"math inline\">\\(\\partial u/\\partial\\gamma\\)</span> khi <span class=\"math inline\">\\(\\alpha=-1\\)</span>, <span class=\"math inline\">\\(\\beta=2\\)</span>, <span class=\"math inline\">\\(\\gamma=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng Phương trình 5 tìm <span class=\"math inline\">\\(dy/dx\\)</span>.</p>\n<p><span class=\"math inline\">\\(y\\cos x=x^2+y^2\\)</span>.</p>\n<p><span class=\"math display\">\\[\\frac{dy}{dx}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial y}}=-\\frac{F_x}{F_y}.\\tag{5}\\]</span></p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng Phương trình 5 tìm <span class=\"math inline\">\\(dy/dx\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\cos(xy)=1+\\sin y\\)</span>.</p>\n<p><span class=\"math display\">\\[\\frac{dy}{dx}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial y}}=-\\frac{F_x}{F_y}.\\tag{5}\\]</span></p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng Phương trình 5 tìm <span class=\"math inline\">\\(dy/dx\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\tan^{-1}(x^2y)=x+xy^2\\)</span>.</p>\n<p><span class=\"math display\">\\[\\frac{dy}{dx}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial y}}=-\\frac{F_x}{F_y}.\\tag{5}\\]</span></p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng Phương trình 5 tìm <span class=\"math inline\">\\(dy/dx\\)</span>.</p>\n<p><span class=\"math inline\">\\(e^y\\sin x=x+xy\\)</span>.</p>\n<p><span class=\"math display\">\\[\\frac{dy}{dx}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial y}}=-\\frac{F_x}{F_y}.\\tag{5}\\]</span></p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (35–38):</em> Dùng các công thức (6) tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p><span class=\"math inline\">\\(x^2+2y^2+3z^2=1\\)</span>.</p>\n<p><span class=\"math display\">\\[\\frac{\\partial z}{\\partial x}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial z}}=-\\frac{F_x}{F_z},\\qquad\n\\frac{\\partial z}{\\partial y}=-\\frac{\\dfrac{\\partial F}{\\partial y}}{\\dfrac{\\partial F}{\\partial z}}=-\\frac{F_y}{F_z}.\\tag{6}\\]</span></p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (35–38):</em> Dùng các công thức (6) tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p><span class=\"math inline\">\\(x^2-y^2+z^2-2z=4\\)</span>.</p>\n<p><span class=\"math display\">\\[\\frac{\\partial z}{\\partial x}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial z}}=-\\frac{F_x}{F_z},\\qquad\n\\frac{\\partial z}{\\partial y}=-\\frac{\\dfrac{\\partial F}{\\partial y}}{\\dfrac{\\partial F}{\\partial z}}=-\\frac{F_y}{F_z}.\\tag{6}\\]</span></p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (35–38):</em> Dùng các công thức (6) tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p><span class=\"math inline\">\\(e^z=xyz\\)</span>.</p>\n<p><span class=\"math display\">\\[\\frac{\\partial z}{\\partial x}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial z}}=-\\frac{F_x}{F_z},\\qquad\n\\frac{\\partial z}{\\partial y}=-\\frac{\\dfrac{\\partial F}{\\partial y}}{\\dfrac{\\partial F}{\\partial z}}=-\\frac{F_y}{F_z}.\\tag{6}\\]</span></p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (35–38):</em> Dùng các công thức (6) tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p><span class=\"math inline\">\\(yz+x\\ln y=z^2\\)</span>.</p>\n<p><span class=\"math display\">\\[\\frac{\\partial z}{\\partial x}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial z}}=-\\frac{F_x}{F_z},\\qquad\n\\frac{\\partial z}{\\partial y}=-\\frac{\\dfrac{\\partial F}{\\partial y}}{\\dfrac{\\partial F}{\\partial z}}=-\\frac{F_y}{F_z}.\\tag{6}\\]</span></p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>Nhiệt độ tại điểm <span class=\"math inline\">\\((x,y)\\)</span> là <span class=\"math inline\">\\(T(x,y)\\)</span>, đo bằng độ Celsius. Một con bọ bò sao cho vị trí sau <span class=\"math inline\">\\(t\\)</span> giây được cho bởi <span class=\"math inline\">\\(x=\\sqrt{1+t}\\)</span>, <span class=\"math inline\">\\(y=2+\\tfrac13t\\)</span>, trong đó <span class=\"math inline\">\\(x,y\\)</span> tính bằng centimét. Hàm nhiệt độ thỏa mãn <span class=\"math inline\">\\(T_x(2,3)=4\\)</span>, <span class=\"math inline\">\\(T_y(2,3)=3\\)</span>. Sau <span class=\"math inline\">\\(3\\)</span> giây, nhiệt độ tăng nhanh đến mức nào trên đường đi của con bọ?</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Sản lượng lúa mì <span class=\"math inline\">\\(W\\)</span> trong một năm phụ thuộc vào nhiệt độ trung bình <span class=\"math inline\">\\(T\\)</span> và lượng mưa hằng năm <span class=\"math inline\">\\(R\\)</span>. Các nhà khoa học ước lượng nhiệt độ trung bình tăng với tốc độ <span class=\"math inline\">\\(0{,}15^\\circ\\mathrm C\\)</span>/năm và lượng mưa giảm với tốc độ <span class=\"math inline\">\\(0{,}1\\,\\mathrm{cm}\\)</span>/năm. Họ cũng ước lượng ở mức sản lượng hiện tại, <span class=\"math inline\">\\(\\partial W/\\partial T=-2\\)</span> và <span class=\"math inline\">\\(\\partial W/\\partial R=8\\)</span>.</p>\n<p>(a) Dấu của các đạo hàm riêng này có ý nghĩa gì?</p>\n<p>(b) Ước lượng tốc độ biến thiên hiện tại của sản lượng lúa mì, <span class=\"math inline\">\\(dW/dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Tốc độ âm truyền qua nước biển có độ mặn <span class=\"math inline\">\\(35\\)</span> phần nghìn được mô hình hóa bởi phương trình <span class=\"math display\">\\[C=1449{,}2+4{,}6T-0{,}055T^2+0{,}00029T^3+0{,}016D,\\]</span> trong đó <span class=\"math inline\">\\(C\\)</span> là tốc độ âm (mét/giây), <span class=\"math inline\">\\(T\\)</span> là nhiệt độ (độ Celsius), <span class=\"math inline\">\\(D\\)</span> là độ sâu dưới mặt biển (mét). Một thợ lặn bắt đầu chuyến lặn thong thả xuống biển; độ sâu và nhiệt độ nước xung quanh theo thời gian được ghi trên các đồ thị sau. Ước lượng tốc độ biến thiên theo thời gian của tốc độ âm trong nước biển mà thợ lặn trải qua sau <span class=\"math inline\">\\(20\\)</span> phút lặn. Đơn vị là gì?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-5-46d1d5ec/ex41.png\" alt=\"image\" /><br />\nĐồ thị Bài 41: bên trái — độ sâu <span class=\"math inline\">\\(D\\)</span>; bên phải — nhiệt độ nước <span class=\"math inline\">\\(T\\)</span>; thời gian <span class=\"math inline\">\\(t\\)</span> tính bằng phút.</p>\n</div>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p>Bán kính một hình nón tròn xoay đang tăng với tốc độ <span class=\"math inline\">\\(1{,}8\\)</span> inch/giây, trong khi chiều cao giảm với tốc độ <span class=\"math inline\">\\(2{,}5\\)</span> inch/giây. Thể tích hình nón thay đổi với tốc độ bao nhiêu khi bán kính bằng <span class=\"math inline\">\\(120\\)</span> inch và chiều cao bằng <span class=\"math inline\">\\(140\\)</span> inch?</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Chiều dài <span class=\"math inline\">\\(\\ell\\)</span>, chiều rộng <span class=\"math inline\">\\(w\\)</span> và chiều cao <span class=\"math inline\">\\(h\\)</span> của một hộp thay đổi theo thời gian. Tại một thời điểm, các kích thước là <span class=\"math inline\">\\(\\ell=1\\,\\mathrm m\\)</span>, <span class=\"math inline\">\\(w=h=2\\,\\mathrm m\\)</span>; <span class=\"math inline\">\\(\\ell,w\\)</span> tăng với tốc độ <span class=\"math inline\">\\(2\\,\\mathrm{m/s}\\)</span>, còn <span class=\"math inline\">\\(h\\)</span> giảm với tốc độ <span class=\"math inline\">\\(3\\,\\mathrm{m/s}\\)</span>. Tại thời điểm ấy, tìm tốc độ biến thiên của:</p>\n<p>(a) thể tích; (b) diện tích bề mặt; (c) độ dài một đường chéo.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>Điện áp <span class=\"math inline\">\\(V\\)</span> trong một mạch điện đơn giản giảm dần khi pin yếu đi. Điện trở <span class=\"math inline\">\\(R\\)</span> tăng dần khi điện trở nóng lên. Dùng định luật Ohm <span class=\"math inline\">\\(V=IR\\)</span> tìm tốc độ biến thiên dòng điện <span class=\"math inline\">\\(I\\)</span> tại thời điểm <span class=\"math inline\">\\(R=400\\,\\Omega\\)</span>, <span class=\"math inline\">\\(I=0{,}08\\,\\mathrm A\\)</span>, <span class=\"math inline\">\\(dV/dt=-0{,}01\\,\\mathrm{V/s}\\)</span> và <span class=\"math inline\">\\(dR/dt=0{,}03\\,\\Omega/\\mathrm s\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Áp suất của một mol khí lý tưởng đang tăng với tốc độ <span class=\"math inline\">\\(0{,}05\\,\\mathrm{kPa/s}\\)</span>, nhiệt độ tăng với tốc độ <span class=\"math inline\">\\(0{,}15\\,\\mathrm{K/s}\\)</span>. Dùng phương trình <span class=\"math inline\">\\(PV=8{,}31T\\)</span> trong Ví dụ 2 tìm tốc độ biến thiên thể tích khi áp suất bằng <span class=\"math inline\">\\(20\\,\\mathrm{kPa}\\)</span> và nhiệt độ bằng <span class=\"math inline\">\\(320\\,\\mathrm K\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Một nhà sản xuất mô hình hóa hàm sản lượng hằng năm <span class=\"math inline\">\\(P\\)</span> (giá trị toàn bộ sản lượng, tính bằng triệu đô la) bằng hàm Cobb–Douglas <span class=\"math display\">\\[P(L,K)=1{,}47L^{0{,}65}K^{0{,}35},\\]</span> trong đó <span class=\"math inline\">\\(L\\)</span> là số giờ lao động (nghìn giờ) và <span class=\"math inline\">\\(K\\)</span> là vốn đầu tư (triệu đô la). Giả sử khi <span class=\"math inline\">\\(L=30\\)</span>, <span class=\"math inline\">\\(K=8\\)</span>, lượng lao động giảm với tốc độ <span class=\"math inline\">\\(2000\\)</span> giờ lao động/năm, còn vốn tăng với tốc độ <span class=\"math inline\">\\(500\\,000\\)</span> đô la/năm. Tìm tốc độ biến thiên sản lượng.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Một cạnh tam giác đang tăng với tốc độ <span class=\"math inline\">\\(3\\,\\mathrm{cm/s}\\)</span>, cạnh thứ hai giảm với tốc độ <span class=\"math inline\">\\(2\\,\\mathrm{cm/s}\\)</span>. Nếu diện tích tam giác không đổi, góc xen giữa hai cạnh thay đổi với tốc độ bao nhiêu khi cạnh thứ nhất dài <span class=\"math inline\">\\(20\\,\\mathrm{cm}\\)</span>, cạnh thứ hai dài <span class=\"math inline\">\\(30\\,\\mathrm{cm}\\)</span> và góc bằng <span class=\"math inline\">\\(\\pi/6\\)</span>?</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><strong>Hiệu ứng Doppler.</strong> Một âm có tần số <span class=\"math inline\">\\(f_s\\)</span> được tạo ra bởi nguồn chuyển động dọc một đường thẳng với tốc độ <span class=\"math inline\">\\(v_s\\)</span>. Nếu người quan sát chuyển động với tốc độ <span class=\"math inline\">\\(v_o\\)</span> dọc cùng đường thẳng từ phía đối diện về phía nguồn, thì tần số âm người quan sát nghe được là <span class=\"math display\">\\[f_o=\\left(\\frac{c+v_o}{c-v_s}\\right)f_s,\\]</span> trong đó <span class=\"math inline\">\\(c\\)</span> là tốc độ âm, khoảng <span class=\"math inline\">\\(332\\,\\mathrm{m/s}\\)</span>. (Đó là hiệu ứng Doppler.) Giả sử tại một thời điểm, bạn ở trên tàu chạy với tốc độ <span class=\"math inline\">\\(34\\,\\mathrm{m/s}\\)</span> và tăng tốc với gia tốc <span class=\"math inline\">\\(1{,}2\\,\\mathrm{m/s^2}\\)</span>. Một tàu khác tiến về phía bạn từ hướng đối diện trên đường ray bên cạnh với tốc độ <span class=\"math inline\">\\(40\\,\\mathrm{m/s}\\)</span>, tăng tốc với gia tốc <span class=\"math inline\">\\(1{,}4\\,\\mathrm{m/s^2}\\)</span>, đồng thời kéo còi có tần số <span class=\"math inline\">\\(460\\,\\mathrm{Hz}\\)</span>. Tại thời điểm ấy, tần số cảm nhận mà bạn nghe là bao nhiêu và đang thay đổi nhanh đến mức nào?</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (49–50):</em> Giả sử mọi hàm đã cho đều khả vi.</p>\n<p>Nếu <span class=\"math inline\">\\(z=f(x,y)\\)</span>, trong đó <span class=\"math inline\">\\(x=r\\cos\\theta\\)</span>, <span class=\"math inline\">\\(y=r\\sin\\theta\\)</span>: (a) tìm <span class=\"math inline\">\\(\\partial z/\\partial r\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial\\theta\\)</span>; (b) chứng minh <span class=\"math display\">\\[\\left(\\frac{\\partial z}{\\partial x}\\right)^2+\\left(\\frac{\\partial z}{\\partial y}\\right)^2=\\left(\\frac{\\partial z}{\\partial r}\\right)^2+\\frac1{r^2}\\left(\\frac{\\partial z}{\\partial\\theta}\\right)^2.\\]</span></p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (49–50):</em> Giả sử mọi hàm đã cho đều khả vi.</p>\n<p>Nếu <span class=\"math inline\">\\(u=f(x,y)\\)</span>, trong đó <span class=\"math inline\">\\(x=e^s\\cos t\\)</span>, <span class=\"math inline\">\\(y=e^s\\sin t\\)</span>, hãy chứng minh <span class=\"math display\">\\[\\left(\\frac{\\partial u}{\\partial x}\\right)^2+\\left(\\frac{\\partial u}{\\partial y}\\right)^2=e^{-2s}\\left[\\left(\\frac{\\partial u}{\\partial s}\\right)^2+\\left(\\frac{\\partial u}{\\partial t}\\right)^2\\right].\\]</span></p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (51–55):</em> Giả sử mọi hàm đã cho có các đạo hàm riêng cấp hai liên tục.</p>\n<p>Chứng minh mọi hàm dạng <span class=\"math inline\">\\(z=f(x+at)+g(x-at)\\)</span> đều là nghiệm của phương trình sóng <span class=\"math display\">\\[\\frac{\\partial^2z}{\\partial t^2}=a^2\\frac{\\partial^2z}{\\partial x^2}.\\]</span> [Gợi ý: Đặt <span class=\"math inline\">\\(u=x+at\\)</span>, <span class=\"math inline\">\\(v=x-at\\)</span>.]</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (51–55):</em> Giả sử mọi hàm đã cho có các đạo hàm riêng cấp hai liên tục.</p>\n<p>Nếu <span class=\"math inline\">\\(u=f(x,y)\\)</span>, trong đó <span class=\"math inline\">\\(x=e^s\\cos t\\)</span>, <span class=\"math inline\">\\(y=e^s\\sin t\\)</span>, hãy chứng minh <span class=\"math display\">\\[\\frac{\\partial^2u}{\\partial x^2}+\\frac{\\partial^2u}{\\partial y^2}=e^{-2s}\\left[\\frac{\\partial^2u}{\\partial s^2}+\\frac{\\partial^2u}{\\partial t^2}\\right].\\]</span></p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (51–55):</em> Giả sử mọi hàm đã cho có các đạo hàm riêng cấp hai liên tục.</p>\n<p>Nếu <span class=\"math inline\">\\(z=f(x,y)\\)</span>, trong đó <span class=\"math inline\">\\(x=r^2+s^2\\)</span>, <span class=\"math inline\">\\(y=2rs\\)</span>, hãy tìm <span class=\"math inline\">\\(\\partial^2z/\\partial r\\,\\partial s\\)</span>. (So sánh với Ví dụ 7.)</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (51–55):</em> Giả sử mọi hàm đã cho có các đạo hàm riêng cấp hai liên tục.</p>\n<p>Nếu <span class=\"math inline\">\\(z=f(x,y)\\)</span>, trong đó <span class=\"math inline\">\\(x=r\\cos\\theta\\)</span>, <span class=\"math inline\">\\(y=r\\sin\\theta\\)</span>, hãy tìm (a) <span class=\"math inline\">\\(\\partial z/\\partial r\\)</span>, (b) <span class=\"math inline\">\\(\\partial z/\\partial\\theta\\)</span>, (c) <span class=\"math inline\">\\(\\partial^2z/\\partial r\\,\\partial\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p><em>Yêu cầu chung (51–55):</em> Giả sử mọi hàm đã cho có các đạo hàm riêng cấp hai liên tục.</p>\n<p>Nếu <span class=\"math inline\">\\(z=f(x,y)\\)</span>, trong đó <span class=\"math inline\">\\(x=r\\cos\\theta\\)</span>, <span class=\"math inline\">\\(y=r\\sin\\theta\\)</span>, hãy chứng minh <span class=\"math display\">\\[\\frac{\\partial^2z}{\\partial x^2}+\\frac{\\partial^2z}{\\partial y^2}=\\frac{\\partial^2z}{\\partial r^2}+\\frac1{r^2}\\frac{\\partial^2z}{\\partial\\theta^2}+\\frac1r\\frac{\\partial z}{\\partial r}.\\]</span></p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p><em>Yêu cầu chung (56–58):</em> Hàm thuần nhất. Hàm <span class=\"math inline\">\\(f\\)</span> được gọi là <strong>thuần nhất bậc <span class=\"math inline\">\\(n\\)</span></strong> nếu thỏa mãn phương trình <span class=\"math display\">\\[f(tx,ty)=t^nf(x,y)\\]</span> với mọi <span class=\"math inline\">\\(t\\)</span>, trong đó <span class=\"math inline\">\\(n\\)</span> là số nguyên dương và <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng cấp hai liên tục.</p>\n<p>Kiểm tra <span class=\"math inline\">\\(f(x,y)=x^2y+2xy^2+5y^3\\)</span> thuần nhất bậc <span class=\"math inline\">\\(3\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p><em>Yêu cầu chung (56–58):</em> Hàm thuần nhất. Hàm <span class=\"math inline\">\\(f\\)</span> được gọi là <strong>thuần nhất bậc <span class=\"math inline\">\\(n\\)</span></strong> nếu thỏa mãn phương trình <span class=\"math display\">\\[f(tx,ty)=t^nf(x,y)\\]</span> với mọi <span class=\"math inline\">\\(t\\)</span>, trong đó <span class=\"math inline\">\\(n\\)</span> là số nguyên dương và <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng cấp hai liên tục.</p>\n<p>Chứng minh nếu <span class=\"math inline\">\\(f\\)</span> thuần nhất bậc <span class=\"math inline\">\\(n\\)</span>, thì</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle x\\frac{\\partial f}{\\partial x}+y\\frac{\\partial f}{\\partial y}=nf(x,y)\\)</span>.</p>\n<p>[Gợi ý: Dùng quy tắc dây chuyền lấy đạo hàm <span class=\"math inline\">\\(f(tx,ty)\\)</span> theo <span class=\"math inline\">\\(t\\)</span>.]</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle x^2\\frac{\\partial^2f}{\\partial x^2}+2xy\\frac{\\partial^2f}{\\partial x\\,\\partial y}+y^2\\frac{\\partial^2f}{\\partial y^2}=n(n-1)f(x,y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p><em>Yêu cầu chung (56–58):</em> Hàm thuần nhất. Hàm <span class=\"math inline\">\\(f\\)</span> được gọi là <strong>thuần nhất bậc <span class=\"math inline\">\\(n\\)</span></strong> nếu thỏa mãn phương trình <span class=\"math display\">\\[f(tx,ty)=t^nf(x,y)\\]</span> với mọi <span class=\"math inline\">\\(t\\)</span>, trong đó <span class=\"math inline\">\\(n\\)</span> là số nguyên dương và <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng cấp hai liên tục.</p>\n<p>Nếu <span class=\"math inline\">\\(f\\)</span> thuần nhất bậc <span class=\"math inline\">\\(n\\)</span>, hãy chứng minh <span class=\"math inline\">\\(f_x(tx,ty)=t^{n-1}f_x(x,y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p>Giả sử phương trình <span class=\"math inline\">\\(F(x,y,z)=0\\)</span> xác định ẩn mỗi biến <span class=\"math inline\">\\(x,y,z\\)</span> như hàm của hai biến còn lại: <span class=\"math inline\">\\(z=f(x,y)\\)</span>, <span class=\"math inline\">\\(y=g(x,z)\\)</span>, <span class=\"math inline\">\\(x=h(y,z)\\)</span>. Nếu <span class=\"math inline\">\\(F\\)</span> khả vi và <span class=\"math inline\">\\(F_x,F_y,F_z\\)</span> đều khác không, hãy chứng minh <span class=\"math display\">\\[\\frac{\\partial z}{\\partial x}\\frac{\\partial x}{\\partial y}\\frac{\\partial y}{\\partial z}=-1.\\]</span></p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p>Phương trình 5 là công thức tính đạo hàm <span class=\"math inline\">\\(dy/dx\\)</span> của hàm xác định ẩn bởi phương trình <span class=\"math inline\">\\(F(x,y)=0\\)</span>, với điều kiện <span class=\"math inline\">\\(F\\)</span> khả vi và <span class=\"math inline\">\\(F_y\\ne0\\)</span>. Chứng minh nếu <span class=\"math inline\">\\(F\\)</span> có các đạo hàm cấp hai liên tục, thì công thức tính đạo hàm cấp hai của <span class=\"math inline\">\\(y\\)</span> là <span class=\"math display\">\\[\\frac{d^2y}{dx^2}=-\\frac{F_{xx}F_y^2-2F_{xy}F_xF_y+F_{yy}F_x^2}{F_y^3}.\\]</span></p>\n<p><span class=\"math display\">\\[\\frac{dy}{dx}=-\\frac{\\dfrac{\\partial F}{\\partial x}}{\\dfrac{\\partial F}{\\partial y}}=-\\frac{F_x}{F_y}.\\tag{5}\\]</span></p>\n"
+    }
+  ]
+}

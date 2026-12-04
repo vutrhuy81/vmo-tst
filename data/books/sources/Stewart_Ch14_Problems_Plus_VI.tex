@@ -1,0 +1,64 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 14 — Đạo hàm riêng; Bài toán nâng cao}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 14. Đạo hàm riêng}\fancyhead[R]{\small Bài toán nâng cao}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\LARGE\bfseries Bài toán nâng cao — Problems Plus}\\[5pt]{\large Chương 14 — Đạo hàm riêng}\end{center}
+\bt{1} Một hình chữ nhật có chiều dài $L$, chiều rộng $W$ được chia thành bốn hình chữ nhật nhỏ bởi hai đường thẳng song song với các cạnh. Tìm giá trị lớn nhất và nhỏ nhất của tổng bình phương diện tích các hình chữ nhật nhỏ.
+\bt{2} Các nhà sinh học biển đã xác định rằng khi cá mập phát hiện máu trong nước, nó sẽ bơi theo hướng nồng độ máu tăng nhanh nhất. Dựa trên một số thử nghiệm, nồng độ máu (tính bằng phần triệu) tại điểm $P(x,y)$ trên mặt nước biển được xấp xỉ bởi
+\[C(x,y)=e^{-(x^2+2y^2)/10^4},\]
+trong đó $x,y$ tính bằng mét trong một hệ tọa độ vuông góc, với nguồn máu đặt tại gốc tọa độ.
+
+(a) Xác định các đường mức của hàm nồng độ và phác họa một số đường thuộc họ này cùng một đường đi mà cá mập sẽ theo để đến nguồn máu.
+
+(b) Giả sử cá mập ở điểm $(x_0,y_0)$ khi lần đầu phát hiện máu trong nước. Tìm phương trình đường đi của cá mập bằng cách thiết lập và giải một phương trình vi phân.
+\bt{3} Một tấm kim loại mạ kẽm dài, có chiều rộng $w$, được uốn thành dạng đối xứng gồm ba cạnh thẳng để làm máng thoát nước mưa. Tiết diện được cho trong hình.
+
+(a) Xác định các kích thước cho phép lưu lượng lớn nhất; nghĩa là tìm các kích thước làm diện tích tiết diện lớn nhất.
+
+(b) Uốn tấm kim loại thành máng có tiết diện hình bán nguyệt có tốt hơn hay không?
+\fig[.44]{ex03}{Tiết diện máng thoát nước mưa ở Bài 3; hai cạnh bên có độ dài $x$, đáy có độ dài $w-2x$.}
+\bt{4} Với những giá trị nào của số $r$, hàm
+\[f(x,y,z)=\begin{cases}\dfrac{(x+y+z)^r}{x^2+y^2+z^2},&(x,y,z)\ne(0,0,0),\\[6pt]0,&(x,y,z)=(0,0,0)\end{cases}\]
+liên tục trên $\mathbb R^3$?
+\bt{5} Giả sử $f$ là hàm một biến khả vi. Chứng minh tất cả các mặt phẳng tiếp tuyến với mặt $z=xf(y/x)$ đi qua một điểm chung.
+\bt{6} (a) Phương pháp Newton để xấp xỉ nghiệm của phương trình $f(x)=0$ (xem §4.8) có thể điều chỉnh để xấp xỉ nghiệm của hệ phương trình $f(x,y)=0$, $g(x,y)=0$. Hai mặt $z=f(x,y)$ và $z=g(x,y)$ cắt nhau theo một đường cong; đường cong này cắt mặt phẳng $xy$ tại điểm $(r,s)$, là nghiệm của hệ. Nếu xấp xỉ ban đầu $(x_1,y_1)$ ở gần điểm ấy, thì các mặt phẳng tiếp tuyến với hai mặt tại $(x_1,y_1)$ cắt nhau theo một đường thẳng; đường thẳng này cắt mặt phẳng $xy$ tại điểm $(x_2,y_2)$, được kỳ vọng gần $(r,s)$ hơn. (So sánh với Hình 4.8.2.) Chứng minh
+\[x_2=x_1-\frac{fg_y-f_yg}{f_xg_y-f_yg_x}\quad\text{và}\quad y_2=y_1-\frac{f_xg-fg_x}{f_xg_y-f_yg_x},\]
+trong đó $f,g$ và các đạo hàm riêng của chúng được tính tại $(x_1,y_1)$. Tiếp tục quy trình này, ta thu được các xấp xỉ liên tiếp $(x_n,y_n)$.
+
+(b) Thomas Simpson (1710–1761) là người phát biểu phương pháp Newton dưới dạng ta biết ngày nay và mở rộng nó cho hàm hai biến như câu (a). (Xem tiểu sử Simpson ở §7.7.) Ví dụ ông dùng để minh họa phương pháp là giải hệ phương trình
+\[x^x+y^y=1000,\qquad x^y+y^x=100.\]
+Nói cách khác, ông tìm các giao điểm của hai đường cong trong hình. Dùng phương pháp ở câu (a) tìm tọa độ các giao điểm chính xác đến sáu chữ số thập phân.
+\fig[.5]{ex06}{Hai đường cong $x^x+y^y=1000$ và $x^y+y^x=100$ ở Bài 6(b).}
+\bt{7} Nếu ellipse $x^2/a^2+y^2/b^2=1$ phải bao chứa đường tròn $x^2+y^2=2y$, thì các giá trị $a,b$ nào làm diện tích ellipse nhỏ nhất?
+\bt{8} Chứng minh giá trị lớn nhất của hàm
+\[f(x,y)=\frac{(ax+by+c)^2}{x^2+y^2+1}\]
+là $a^2+b^2+c^2$.
+
+[Gợi ý: Một cách tiếp cận bài toán là dùng bất đẳng thức Cauchy–Schwarz:
+\[|\mathbf a\cdot\mathbf b|\le|\mathbf a|\,|\mathbf b|.\]
+(Xem Bài 12.3.61.)]
+
+\end{document}

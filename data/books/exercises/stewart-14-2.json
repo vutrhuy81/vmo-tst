@@ -1,0 +1,240 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(\\lim_{(x,y)\\to(3,1)}f(x,y)=6\\)</span>. Có thể nói gì về giá trị <span class=\"math inline\">\\(f(3,1)\\)</span>? Nếu <span class=\"math inline\">\\(f\\)</span> liên tục thì sao?</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Giải thích vì sao mỗi hàm sau liên tục hoặc gián đoạn.</p>\n<p>(a) Nhiệt độ ngoài trời theo kinh độ, vĩ độ và thời gian.</p>\n<p>(b) Độ cao (so với mực nước biển) theo kinh độ, vĩ độ và thời gian.</p>\n<p>(c) Chi phí chuyến taxi theo quãng đường và thời gian.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–4):</em> Dùng bảng giá trị <span class=\"math inline\">\\(f(x,y)\\)</span> tại các điểm gần gốc để phỏng đoán giới hạn khi <span class=\"math inline\">\\((x,y)\\to(0,0)\\)</span>. Sau đó giải thích vì sao phỏng đoán đúng.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{x^2y^3+x^3y^2-5}{2-xy}\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–4):</em> Dùng bảng giá trị <span class=\"math inline\">\\(f(x,y)\\)</span> tại các điểm gần gốc để phỏng đoán giới hạn khi <span class=\"math inline\">\\((x,y)\\to(0,0)\\)</span>. Sau đó giải thích vì sao phỏng đoán đúng.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{2xy}{x^2+2y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(3,2)}(x^2y^3-4y^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(5,-2)}(x^2y+3xy^2+4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(-3,1)}\\frac{x^2y-xy^3}{x-y+2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(2,-1)}\\frac{x^2y+xy^2}{x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(\\pi,\\pi/2)}y\\sin(x-y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(3,2)}e^{\\sqrt{2x-y}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(1,1)}\\frac{x^2y^3-x^3y^2}{x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(\\pi,\\pi/2)}\\frac{\\cos y-\\sin2y}{\\cos x\\cos y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{y^2}{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{2xy}{x^2+3y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{(x+y)^2}{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{x^2+xy^2}{x^4+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{y^2\\sin^2x}{x^4+y^4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(1,1)}\\frac{y-x}{1-y+\\ln x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(-1,-2)}(x^2y-xy^2+3)^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(\\pi,1/2)}e^{xy}\\sin(xy)\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(2,3)}\\frac{3x-2y}{4x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(1,2)}\\frac{2x-y}{4x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{xy^2\\cos y}{x^2+y^4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{x^3-y^3}{x^2+xy+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{x^2+y^2}{\\sqrt{x^2+y^2+1}-1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{xy^4}{x^2+y^8}\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y,z)\\to(6,1,-2)}\\sqrt{x+z}\\cos(\\pi y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y,z)\\to(0,0,0)}\\frac{xy+yz}{x^2+y^2+z^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y,z)\\to(0,0,0)}\\frac{xy+yz^2+xz^2}{x^2+y^2+z^4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (19–30):</em> Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y,z)\\to(0,0,0)}\\frac{x^4+y^2+z^3}{x^4+2y^2+z}\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng định lý kẹp để tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}xy\\sin\\frac1{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng định lý kẹp để tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{xy}{\\sqrt{x^2+y^2}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng định lý kẹp để tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{xy^4}{x^4+y^4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng định lý kẹp để tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y,z)\\to(0,0,0)}\\frac{x^2y^2z^2}{x^2+y^2+z^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (35–36):</em> Dùng đồ thị của hàm để giải thích vì sao giới hạn không tồn tại. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{2x^2+3xy+4y^2}{3x^2+5y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (35–36):</em> Dùng đồ thị của hàm để giải thích vì sao giới hạn không tồn tại. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{xy^3}{x^2+y^6}\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (37–38):</em> Tìm <span class=\"math inline\">\\(h(x,y)=g(f(x,y))\\)</span> và tập các điểm tại đó <span class=\"math inline\">\\(h\\)</span> liên tục.</p>\n<p><span class=\"math inline\">\\(g(t)=t^2+\\sqrt t\\)</span>, <span class=\"math inline\">\\(f(x,y)=2x+3y-6\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (37–38):</em> Tìm <span class=\"math inline\">\\(h(x,y)=g(f(x,y))\\)</span> và tập các điểm tại đó <span class=\"math inline\">\\(h\\)</span> liên tục.</p>\n<p><span class=\"math inline\">\\(g(t)=t+\\ln t\\)</span>, <span class=\"math inline\">\\(f(x,y)=\\dfrac{1-xy}{1+x^2y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (39–40):</em> Vẽ đồ thị hàm, quan sát nơi gián đoạn, rồi dùng công thức để giải thích điều quan sát được. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=e^{1/(x-y)}\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (39–40):</em> Vẽ đồ thị hàm, quan sát nơi gián đoạn, rồi dùng công thức để giải thích điều quan sát được. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac1{1-x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(F(x,y)=\\dfrac{xy}{1+e^{x-y}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(F(x,y)=\\cos\\sqrt{1+x-y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(F(x,y)=\\dfrac{1+x^2+y^2}{1-x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(H(x,y)=\\dfrac{e^x+e^y}{e^{xy}-1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(G(x,y)=\\sqrt x+\\sqrt{1-x^2-y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(G(x,y)=\\ln(1+x-y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=\\arcsin(x^2+y^2+z^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=\\sqrt{y-x^2}\\,\\ln z\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x,y)=\\begin{cases}\\dfrac{x^2y^3}{2x^2+y^2},&amp;(x,y)\\ne(0,0),\\\\1,&amp;(x,y)=(0,0).\\end{cases}\\)</span></p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (41–50):</em> Xác định tập các điểm tại đó hàm liên tục.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x,y)=\\begin{cases}\\dfrac{xy}{x^2+xy+y^2},&amp;(x,y)\\ne(0,0),\\\\0,&amp;(x,y)=(0,0).\\end{cases}\\)</span></p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (51–53):</em> Dùng tọa độ cực để tìm giới hạn. Nếu <span class=\"math inline\">\\((r,\\theta)\\)</span> là tọa độ cực của <span class=\"math inline\">\\((x,y)\\)</span>, với <span class=\"math inline\">\\(r\\ge0\\)</span>, chú ý rằng <span class=\"math inline\">\\(r\\to0^+\\)</span> khi <span class=\"math inline\">\\((x,y)\\to(0,0)\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{x^3+y^3}{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (51–53):</em> Dùng tọa độ cực để tìm giới hạn. Nếu <span class=\"math inline\">\\((r,\\theta)\\)</span> là tọa độ cực của <span class=\"math inline\">\\((x,y)\\)</span>, với <span class=\"math inline\">\\(r\\ge0\\)</span>, chú ý rằng <span class=\"math inline\">\\(r\\to0^+\\)</span> khi <span class=\"math inline\">\\((x,y)\\to(0,0)\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}(x^2+y^2)\\ln(x^2+y^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (51–53):</em> Dùng tọa độ cực để tìm giới hạn. Nếu <span class=\"math inline\">\\((r,\\theta)\\)</span> là tọa độ cực của <span class=\"math inline\">\\((x,y)\\)</span>, với <span class=\"math inline\">\\(r\\ge0\\)</span>, chú ý rằng <span class=\"math inline\">\\(r\\to0^+\\)</span> khi <span class=\"math inline\">\\((x,y)\\to(0,0)\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{e^{-x^2-y^2}-1}{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p>Chứng minh ba giới hạn đặc biệt trong (2).</p>\n<p><span class=\"math display\">\\[\\lim_{(x,y)\\to(a,b)}x=a,\\qquad\\lim_{(x,y)\\to(a,b)}y=b,\\qquad\\lim_{(x,y)\\to(a,b)}c=c.\\tag{2}\\]</span></p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Ở đầu mục này, ta xét hàm <span class=\"math inline\">\\(f(x,y)=\\sin(x^2+y^2)/(x^2+y^2)\\)</span> và phỏng đoán từ số liệu rằng <span class=\"math inline\">\\(f(x,y)\\to1\\)</span> khi <span class=\"math inline\">\\((x,y)\\to(0,0)\\)</span>. Dùng tọa độ cực xác nhận giá trị giới hạn, rồi vẽ đồ thị hàm. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Vẽ đồ thị và thảo luận tính liên tục của hàm (dùng công cụ đồ thị) <span class=\"math display\">\\[f(x,y)=\\begin{cases}\\dfrac{\\sin(xy)}{xy},&amp;xy\\ne0,\\\\1,&amp;xy=0.\\end{cases}\\]</span></p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p>Cho <span class=\"math display\">\\[f(x,y)=\\begin{cases}0,&amp;y\\le0\\ \\text{hoặc }y\\ge x^4,\\\\1,&amp;0&lt;y&lt;x^4.\\end{cases}\\]</span> (a) Chứng minh <span class=\"math inline\">\\(f(x,y)\\to0\\)</span> khi <span class=\"math inline\">\\((x,y)\\to(0,0)\\)</span> dọc mọi đường qua <span class=\"math inline\">\\((0,0)\\)</span> dạng <span class=\"math inline\">\\(y=mx^a\\)</span>, với <span class=\"math inline\">\\(0&lt;a&lt;4\\)</span>.</p>\n<p>(b) Mặc dù có kết quả (a), chứng minh <span class=\"math inline\">\\(f\\)</span> gián đoạn tại <span class=\"math inline\">\\((0,0)\\)</span>.</p>\n<p>(c) Chứng minh <span class=\"math inline\">\\(f\\)</span> gián đoạn trên toàn bộ hai đường cong.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p>Chứng minh hàm <span class=\"math inline\">\\(f(\\mathbf x)=|\\mathbf x|\\)</span> liên tục trên <span class=\"math inline\">\\(\\mathbb R^n\\)</span>. [Gợi ý: Xét <span class=\"math inline\">\\(|\\mathbf x-\\mathbf a|^2=(\\mathbf x-\\mathbf a)\\cdot(\\mathbf x-\\mathbf a)\\)</span>.]</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf c\\in V_n\\)</span>, chứng minh hàm <span class=\"math inline\">\\(f(\\mathbf x)=\\mathbf c\\cdot\\mathbf x\\)</span> liên tục trên <span class=\"math inline\">\\(\\mathbb R^n\\)</span>.</p>\n"
+    }
+  ]
+}

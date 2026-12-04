@@ -1,0 +1,484 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Kiểm tra khái niệm — Câu 1",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 1.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> (a) Hàm hai biến là gì?</p>\n<p>(b) Mô tả ba phương pháp trực quan hóa hàm hai biến.</p>\n"
+    },
+    {
+      "number": 2,
+      "title": "Kiểm tra khái niệm — Câu 2",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 2.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Hàm ba biến là gì? Có thể trực quan hóa một hàm như vậy bằng cách nào?</p>\n"
+    },
+    {
+      "number": 3,
+      "title": "Kiểm tra khái niệm — Câu 3",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 3.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Phát biểu <span class=\"math display\">\\[\\lim_{(x,y)\\to(a,b)}f(x,y)=L\\]</span> có nghĩa là gì? Làm thế nào chứng tỏ một giới hạn như vậy không tồn tại?</p>\n"
+    },
+    {
+      "number": 4,
+      "title": "Kiểm tra khái niệm — Câu 4",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 4.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> (a) Nói <span class=\"math inline\">\\(f\\)</span> liên tục tại <span class=\"math inline\">\\((a,b)\\)</span> có nghĩa là gì?</p>\n<p>(b) Nếu <span class=\"math inline\">\\(f\\)</span> liên tục trên <span class=\"math inline\">\\(\\mathbb R^2\\)</span>, có thể nói gì về đồ thị của nó?</p>\n"
+    },
+    {
+      "number": 5,
+      "title": "Kiểm tra khái niệm — Câu 5",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 5.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> (a) Viết các biểu thức dưới dạng giới hạn cho những đạo hàm riêng <span class=\"math inline\">\\(f_x(a,b)\\)</span> và <span class=\"math inline\">\\(f_y(a,b)\\)</span>.</p>\n<p>(b) Giải thích ý nghĩa hình học của <span class=\"math inline\">\\(f_x(a,b)\\)</span> và <span class=\"math inline\">\\(f_y(a,b)\\)</span>. Giải thích ý nghĩa của chúng như các tốc độ biến thiên.</p>\n<p>(c) Nếu <span class=\"math inline\">\\(f(x,y)\\)</span> được cho bằng công thức, tính <span class=\"math inline\">\\(f_x,f_y\\)</span> như thế nào?</p>\n"
+    },
+    {
+      "number": 6,
+      "title": "Kiểm tra khái niệm — Câu 6",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 6.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Định lý Clairaut phát biểu điều gì?</p>\n"
+    },
+    {
+      "number": 7,
+      "title": "Kiểm tra khái niệm — Câu 7",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 7.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Tìm mặt phẳng tiếp tuyến với mỗi loại mặt sau như thế nào?</p>\n<p>(a) Đồ thị của hàm hai biến, <span class=\"math inline\">\\(z=f(x,y)\\)</span>.</p>\n<p>(b) Mặt mức của hàm ba biến, <span class=\"math inline\">\\(F(x,y,z)=k\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "title": "Kiểm tra khái niệm — Câu 8",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 8.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Định nghĩa hàm tuyến tính hóa của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\((a,b)\\)</span>. Xấp xỉ tuyến tính tương ứng là gì? Ý nghĩa hình học của xấp xỉ tuyến tính là gì?</p>\n"
+    },
+    {
+      "number": 9,
+      "title": "Kiểm tra khái niệm — Câu 9",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 9.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> (a) Nói <span class=\"math inline\">\\(f\\)</span> khả vi tại <span class=\"math inline\">\\((a,b)\\)</span> có nghĩa là gì?</p>\n<p>(b) Thông thường, kiểm chứng <span class=\"math inline\">\\(f\\)</span> khả vi bằng cách nào?</p>\n"
+    },
+    {
+      "number": 10,
+      "title": "Kiểm tra khái niệm — Câu 10",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 10.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Nếu <span class=\"math inline\">\\(z=f(x,y)\\)</span>, thì các vi phân <span class=\"math inline\">\\(dx,dy,dz\\)</span> là gì?</p>\n"
+    },
+    {
+      "number": 11,
+      "title": "Kiểm tra khái niệm — Câu 11",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 11.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Phát biểu quy tắc dây chuyền khi <span class=\"math inline\">\\(z=f(x,y)\\)</span> và <span class=\"math inline\">\\(x,y\\)</span> là các hàm của một biến. Nếu <span class=\"math inline\">\\(x,y\\)</span> là các hàm của hai biến thì sao?</p>\n"
+    },
+    {
+      "number": 12,
+      "title": "Kiểm tra khái niệm — Câu 12",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 12.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Nếu <span class=\"math inline\">\\(z\\)</span> được xác định ẩn thành hàm của <span class=\"math inline\">\\(x,y\\)</span> bởi phương trình dạng <span class=\"math inline\">\\(F(x,y,z)=0\\)</span>, tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span> và <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span> như thế nào?</p>\n"
+    },
+    {
+      "number": 13,
+      "title": "Kiểm tra khái niệm — Câu 13",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 13.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> (a) Viết biểu thức giới hạn cho đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\((x_0,y_0)\\)</span> theo hướng vectơ đơn vị <span class=\"math inline\">\\(\\mathbf u=\\langle a,b\\rangle\\)</span>. Giải thích nó như một tốc độ biến thiên. Giải thích ý nghĩa hình học của nó.</p>\n<p>(b) Nếu <span class=\"math inline\">\\(f\\)</span> khả vi, viết biểu thức <span class=\"math inline\">\\(D_{\\mathbf u}f(x_0,y_0)\\)</span> theo <span class=\"math inline\">\\(f_x,f_y\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "title": "Kiểm tra khái niệm — Câu 14",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 14.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> (a) Định nghĩa vectơ gradient <span class=\"math inline\">\\(\\nabla f\\)</span> của hàm <span class=\"math inline\">\\(f\\)</span> hai hoặc ba biến.</p>\n<p>(b) Biểu diễn <span class=\"math inline\">\\(D_{\\mathbf u}f\\)</span> theo <span class=\"math inline\">\\(\\nabla f\\)</span>.</p>\n<p>(c) Giải thích ý nghĩa hình học của gradient.</p>\n"
+    },
+    {
+      "number": 15,
+      "title": "Kiểm tra khái niệm — Câu 15",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 15.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Các phát biểu sau có nghĩa là gì?</p>\n<p>(a) <span class=\"math inline\">\\(f\\)</span> có cực đại địa phương tại <span class=\"math inline\">\\((a,b)\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(f\\)</span> có cực đại tuyệt đối tại <span class=\"math inline\">\\((a,b)\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(f\\)</span> có cực tiểu địa phương tại <span class=\"math inline\">\\((a,b)\\)</span>.</p>\n<p>(d) <span class=\"math inline\">\\(f\\)</span> có cực tiểu tuyệt đối tại <span class=\"math inline\">\\((a,b)\\)</span>.</p>\n<p>(e) <span class=\"math inline\">\\(f\\)</span> có điểm yên ngựa tại <span class=\"math inline\">\\((a,b)\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "title": "Kiểm tra khái niệm — Câu 16",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 16.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> (a) Nếu <span class=\"math inline\">\\(f\\)</span> có cực đại địa phương tại <span class=\"math inline\">\\((a,b)\\)</span>, có thể nói gì về các đạo hàm riêng của nó tại <span class=\"math inline\">\\((a,b)\\)</span>?</p>\n<p>(b) Điểm tới hạn của <span class=\"math inline\">\\(f\\)</span> là gì?</p>\n"
+    },
+    {
+      "number": 17,
+      "title": "Kiểm tra khái niệm — Câu 17",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 17.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Phát biểu tiêu chuẩn đạo hàm cấp hai.</p>\n"
+    },
+    {
+      "number": 18,
+      "title": "Kiểm tra khái niệm — Câu 18",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 18.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> (a) Tập đóng trong <span class=\"math inline\">\\(\\mathbb R^2\\)</span> là gì? Tập bị chặn là gì?</p>\n<p>(b) Phát biểu định lý về giá trị lớn nhất và giá trị nhỏ nhất cho hàm hai biến.</p>\n<p>(c) Tìm các giá trị mà định lý ấy bảo đảm tồn tại bằng cách nào?</p>\n"
+    },
+    {
+      "number": 19,
+      "title": "Kiểm tra khái niệm — Câu 19",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 19.</strong> <em>Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.</em> Giải thích cách phương pháp nhân tử Lagrange tìm các giá trị cực trị của <span class=\"math inline\">\\(f(x,y,z)\\)</span> với ràng buộc <span class=\"math inline\">\\(g(x,y,z)=k\\)</span>. Nếu có thêm ràng buộc thứ hai <span class=\"math inline\">\\(h(x,y,z)=c\\)</span> thì sao?</p>\n"
+    },
+    {
+      "number": 20,
+      "title": "Đúng–sai — Câu 1",
+      "content": "<p><strong>Đúng–sai — Câu 1.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. <span class=\"math inline\">\\(f_y(a,b)=\\displaystyle\\lim_{y\\to b}\\frac{f(a,y)-f(a,b)}{y-b}\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "title": "Đúng–sai — Câu 2",
+      "content": "<p><strong>Đúng–sai — Câu 2.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Tồn tại hàm <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng cấp hai liên tục sao cho <span class=\"math inline\">\\(f_x(x,y)=x+y^2\\)</span> và <span class=\"math inline\">\\(f_y(x,y)=x-y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "title": "Đúng–sai — Câu 3",
+      "content": "<p><strong>Đúng–sai — Câu 3.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. <span class=\"math inline\">\\(f_{xy}=\\dfrac{\\partial^2 f}{\\partial x\\,\\partial y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "title": "Đúng–sai — Câu 4",
+      "content": "<p><strong>Đúng–sai — Câu 4.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. <span class=\"math inline\">\\(D_{\\mathbf k}f(x,y,z)=f_z(x,y,z)\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "title": "Đúng–sai — Câu 5",
+      "content": "<p><strong>Đúng–sai — Câu 5.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\(f(x,y)\\to L\\)</span> khi <span class=\"math inline\">\\((x,y)\\to(a,b)\\)</span> dọc theo mọi đường thẳng đi qua <span class=\"math inline\">\\((a,b)\\)</span>, thì <span class=\"math inline\">\\(\\lim_{(x,y)\\to(a,b)}f(x,y)=L\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "title": "Đúng–sai — Câu 6",
+      "content": "<p><strong>Đúng–sai — Câu 6.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Nếu cả <span class=\"math inline\">\\(f_x(a,b)\\)</span> và <span class=\"math inline\">\\(f_y(a,b)\\)</span> đều tồn tại, thì <span class=\"math inline\">\\(f\\)</span> khả vi tại <span class=\"math inline\">\\((a,b)\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "title": "Đúng–sai — Câu 7",
+      "content": "<p><strong>Đúng–sai — Câu 7.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\(f\\)</span> có cực tiểu địa phương tại <span class=\"math inline\">\\((a,b)\\)</span> và khả vi tại <span class=\"math inline\">\\((a,b)\\)</span>, thì <span class=\"math inline\">\\(\\nabla f(a,b)=\\mathbf0\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "title": "Đúng–sai — Câu 8",
+      "content": "<p><strong>Đúng–sai — Câu 8.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\(f\\)</span> là một hàm, thì <span class=\"math display\">\\[\\lim_{(x,y)\\to(2,5)}f(x,y)=f(2,5).\\]</span></p>\n"
+    },
+    {
+      "number": 28,
+      "title": "Đúng–sai — Câu 9",
+      "content": "<p><strong>Đúng–sai — Câu 9.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\(f(x,y)=\\ln y\\)</span>, thì <span class=\"math inline\">\\(\\nabla f(x,y)=1/y\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "title": "Đúng–sai — Câu 10",
+      "content": "<p><strong>Đúng–sai — Câu 10.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\((2,1)\\)</span> là điểm tới hạn của <span class=\"math inline\">\\(f\\)</span> và <span class=\"math display\">\\[f_{xx}(2,1)f_{yy}(2,1)&lt;[f_{xy}(2,1)]^2,\\]</span> thì <span class=\"math inline\">\\(f\\)</span> có điểm yên ngựa tại <span class=\"math inline\">\\((2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "title": "Đúng–sai — Câu 11",
+      "content": "<p><strong>Đúng–sai — Câu 11.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\(f(x,y)=\\sin x+\\sin y\\)</span>, thì <span class=\"math inline\">\\(-\\sqrt2\\le D_{\\mathbf u}f(x,y)\\le\\sqrt2\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "title": "Đúng–sai — Câu 12",
+      "content": "<p><strong>Đúng–sai — Câu 12.</strong> Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\(f(x,y)\\)</span> có hai cực đại địa phương, thì <span class=\"math inline\">\\(f\\)</span> phải có một cực tiểu địa phương.</p>\n"
+    },
+    {
+      "number": 32,
+      "title": "Bài tập 1",
+      "content": "<p><strong>Bài tập 1.</strong> <em>Yêu cầu chung (1–2):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\ln(x+y+1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "title": "Bài tập 2",
+      "content": "<p><strong>Bài tập 2.</strong> <em>Yêu cầu chung (1–2):</em> Tìm và phác họa miền xác định của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{4-x^2-y^2}+\\sqrt{1-x^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "title": "Bài tập 3",
+      "content": "<p><strong>Bài tập 3.</strong> <em>Yêu cầu chung (3–4):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=1-y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "title": "Bài tập 4",
+      "content": "<p><strong>Bài tập 4.</strong> <em>Yêu cầu chung (3–4):</em> Phác họa đồ thị của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2+(y-2)^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "title": "Bài tập 5",
+      "content": "<p><strong>Bài tập 5.</strong> <em>Yêu cầu chung (5–6):</em> Phác họa một số đường mức của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{4x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "title": "Bài tập 6",
+      "content": "<p><strong>Bài tập 6.</strong> <em>Yêu cầu chung (5–6):</em> Phác họa một số đường mức của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=e^x+y\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "title": "Bài tập 7",
+      "content": "<p><strong>Bài tập 7.</strong> Phác họa sơ bộ bản đồ đường mức của hàm có đồ thị như hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-review-d36f472b/ex07.png\" alt=\"image\" /><br />\nĐồ thị của hàm ở Bài 7.</p>\n</div>\n"
+    },
+    {
+      "number": 39,
+      "title": "Bài tập 8",
+      "content": "<p><strong>Bài tập 8.</strong> Hình vẽ cho bản đồ đường mức của hàm <span class=\"math inline\">\\(f\\)</span>.</p>\n<p>(a) Ước lượng <span class=\"math inline\">\\(f(3,2)\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(f_x(3,2)\\)</span> dương hay âm? Giải thích.</p>\n<p>(c) Giá trị nào lớn hơn: <span class=\"math inline\">\\(f_y(2,1)\\)</span> hay <span class=\"math inline\">\\(f_y(2,2)\\)</span>? Giải thích.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-review-d36f472b/ex08.png\" alt=\"image\" /><br />\nBản đồ đường mức của hàm <span class=\"math inline\">\\(f\\)</span> ở Bài 8.</p>\n</div>\n"
+    },
+    {
+      "number": 40,
+      "title": "Bài tập 9",
+      "content": "<p><strong>Bài tập 9.</strong> <em>Yêu cầu chung (9–10):</em> Tính giới hạn hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(1,1)}\\frac{2xy}{x^2+2y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "title": "Bài tập 10",
+      "content": "<p><strong>Bài tập 10.</strong> <em>Yêu cầu chung (9–10):</em> Tính giới hạn hoặc chứng minh giới hạn không tồn tại.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{(x,y)\\to(0,0)}\\frac{2xy}{x^2+2y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "title": "Bài tập 11",
+      "content": "<p><strong>Bài tập 11.</strong> Một tấm kim loại nằm trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> và chiếm hình chữ nhật <span class=\"math inline\">\\(0\\le x\\le10\\)</span>, <span class=\"math inline\">\\(0\\le y\\le8\\)</span>, trong đó <span class=\"math inline\">\\(x,y\\)</span> tính bằng mét. Nhiệt độ tại điểm <span class=\"math inline\">\\((x,y)\\)</span> trên tấm là <span class=\"math inline\">\\(T(x,y)\\)</span>, với <span class=\"math inline\">\\(T\\)</span> tính bằng độ Celsius. Nhiệt độ tại các điểm cách đều nhau đã được đo và ghi trong bảng.</p>\n<p>(a) Ước lượng các đạo hàm riêng <span class=\"math inline\">\\(T_x(6,4)\\)</span> và <span class=\"math inline\">\\(T_y(6,4)\\)</span>. Đơn vị của chúng là gì?</p>\n<p>(b) Ước lượng <span class=\"math inline\">\\(D_{\\mathbf u}T(6,4)\\)</span>, với <span class=\"math inline\">\\(\\mathbf u=(\\mathbf i+\\mathbf j)/\\sqrt2\\)</span>. Giải thích kết quả.</p>\n<p>(c) Ước lượng <span class=\"math inline\">\\(T_{xy}(6,4)\\)</span>.</p>\n<div class=\"center\">\n<p>Nhiệt độ <span class=\"math inline\">\\(T\\)</span> (<span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>); tọa độ <span class=\"math inline\">\\(x,y\\)</span> (m).</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(x\\backslash y\\)</span></th>\n<th style=\"text-align: right;\">0</th>\n<th style=\"text-align: right;\">2</th>\n<th style=\"text-align: right;\">4</th>\n<th style=\"text-align: right;\">6</th>\n<th style=\"text-align: right;\">8</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">0</td>\n<td style=\"text-align: right;\">30</td>\n<td style=\"text-align: right;\">38</td>\n<td style=\"text-align: right;\">45</td>\n<td style=\"text-align: right;\">51</td>\n<td style=\"text-align: right;\">55</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">52</td>\n<td style=\"text-align: right;\">56</td>\n<td style=\"text-align: right;\">60</td>\n<td style=\"text-align: right;\">62</td>\n<td style=\"text-align: right;\">61</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">78</td>\n<td style=\"text-align: right;\">74</td>\n<td style=\"text-align: right;\">72</td>\n<td style=\"text-align: right;\">68</td>\n<td style=\"text-align: right;\">66</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">98</td>\n<td style=\"text-align: right;\">87</td>\n<td style=\"text-align: right;\">80</td>\n<td style=\"text-align: right;\">75</td>\n<td style=\"text-align: right;\">71</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">96</td>\n<td style=\"text-align: right;\">90</td>\n<td style=\"text-align: right;\">86</td>\n<td style=\"text-align: right;\">80</td>\n<td style=\"text-align: right;\">75</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">10</td>\n<td style=\"text-align: right;\">92</td>\n<td style=\"text-align: right;\">92</td>\n<td style=\"text-align: right;\">91</td>\n<td style=\"text-align: right;\">87</td>\n<td style=\"text-align: right;\">78</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 43,
+      "title": "Bài tập 12",
+      "content": "<p><strong>Bài tập 12.</strong> Tìm xấp xỉ tuyến tính của hàm nhiệt độ <span class=\"math inline\">\\(T(x,y)\\)</span> ở Bài 11 gần điểm <span class=\"math inline\">\\((6,4)\\)</span>. Sau đó dùng nó để ước lượng nhiệt độ tại <span class=\"math inline\">\\((5,3{,}8)\\)</span>.</p>\n<div class=\"center\">\n<p>Nhiệt độ <span class=\"math inline\">\\(T\\)</span> (<span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>); tọa độ <span class=\"math inline\">\\(x,y\\)</span> (m).</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(x\\backslash y\\)</span></th>\n<th style=\"text-align: right;\">0</th>\n<th style=\"text-align: right;\">2</th>\n<th style=\"text-align: right;\">4</th>\n<th style=\"text-align: right;\">6</th>\n<th style=\"text-align: right;\">8</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">0</td>\n<td style=\"text-align: right;\">30</td>\n<td style=\"text-align: right;\">38</td>\n<td style=\"text-align: right;\">45</td>\n<td style=\"text-align: right;\">51</td>\n<td style=\"text-align: right;\">55</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">52</td>\n<td style=\"text-align: right;\">56</td>\n<td style=\"text-align: right;\">60</td>\n<td style=\"text-align: right;\">62</td>\n<td style=\"text-align: right;\">61</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">78</td>\n<td style=\"text-align: right;\">74</td>\n<td style=\"text-align: right;\">72</td>\n<td style=\"text-align: right;\">68</td>\n<td style=\"text-align: right;\">66</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">98</td>\n<td style=\"text-align: right;\">87</td>\n<td style=\"text-align: right;\">80</td>\n<td style=\"text-align: right;\">75</td>\n<td style=\"text-align: right;\">71</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">96</td>\n<td style=\"text-align: right;\">90</td>\n<td style=\"text-align: right;\">86</td>\n<td style=\"text-align: right;\">80</td>\n<td style=\"text-align: right;\">75</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">10</td>\n<td style=\"text-align: right;\">92</td>\n<td style=\"text-align: right;\">92</td>\n<td style=\"text-align: right;\">91</td>\n<td style=\"text-align: right;\">87</td>\n<td style=\"text-align: right;\">78</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 44,
+      "title": "Bài tập 13",
+      "content": "<p><strong>Bài tập 13.</strong> <em>Yêu cầu chung (13–17):</em> Tìm các đạo hàm riêng cấp một.</p>\n<p><span class=\"math inline\">\\(f(x,y)=(5y^3+2x^2y)^8\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "title": "Bài tập 14",
+      "content": "<p><strong>Bài tập 14.</strong> <em>Yêu cầu chung (13–17):</em> Tìm các đạo hàm riêng cấp một.</p>\n<p><span class=\"math inline\">\\(g(u,v)=\\dfrac{u+2v}{u^2+v^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "title": "Bài tập 15",
+      "content": "<p><strong>Bài tập 15.</strong> <em>Yêu cầu chung (13–17):</em> Tìm các đạo hàm riêng cấp một.</p>\n<p><span class=\"math inline\">\\(F(\\alpha,\\beta)=\\alpha^2\\ln(\\alpha^2+\\beta^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "title": "Bài tập 16",
+      "content": "<p><strong>Bài tập 16.</strong> <em>Yêu cầu chung (13–17):</em> Tìm các đạo hàm riêng cấp một.</p>\n<p><span class=\"math inline\">\\(G(x,y,z)=e^{xz}\\sin(y/z)\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "title": "Bài tập 17",
+      "content": "<p><strong>Bài tập 17.</strong> <em>Yêu cầu chung (13–17):</em> Tìm các đạo hàm riêng cấp một.</p>\n<p><span class=\"math inline\">\\(S(u,v,w)=u\\arctan(v\\sqrt w)\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "title": "Bài tập 18",
+      "content": "<p><strong>Bài tập 18.</strong> Tốc độ âm truyền trong nước biển là hàm của nhiệt độ, độ mặn và áp suất, được mô hình hóa bởi <span class=\"math display\">\\[\\begin{aligned}C={}&amp;1449{,}2+4{,}6T-0{,}055T^2+0{,}00029T^3\\\\&amp;+(1{,}34-0{,}01T)(S-35)+0{,}016D,\\end{aligned}\\]</span> trong đó <span class=\"math inline\">\\(C\\)</span> là tốc độ âm (mét mỗi giây), <span class=\"math inline\">\\(T\\)</span> là nhiệt độ (độ Celsius), <span class=\"math inline\">\\(S\\)</span> là độ mặn (nồng độ muối tính bằng phần nghìn, tức số gam chất rắn hòa tan trong <span class=\"math inline\">\\(1000\\)</span> g nước), và <span class=\"math inline\">\\(D\\)</span> là độ sâu dưới mặt biển (mét). Tính <span class=\"math inline\">\\(\\partial C/\\partial T\\)</span>, <span class=\"math inline\">\\(\\partial C/\\partial S\\)</span>, <span class=\"math inline\">\\(\\partial C/\\partial D\\)</span> khi <span class=\"math inline\">\\(T=10^\\circ\\mathrm C\\)</span>, <span class=\"math inline\">\\(S=35\\)</span> phần nghìn và <span class=\"math inline\">\\(D=100\\,\\mathrm m\\)</span>. Giải thích ý nghĩa vật lý của các đạo hàm riêng này.</p>\n"
+    },
+    {
+      "number": 50,
+      "title": "Bài tập 19",
+      "content": "<p><strong>Bài tập 19.</strong> <em>Yêu cầu chung (19–22):</em> Tìm tất cả các đạo hàm riêng cấp hai của <span class=\"math inline\">\\(f\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=4x^3-xy^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "title": "Bài tập 20",
+      "content": "<p><strong>Bài tập 20.</strong> <em>Yêu cầu chung (19–22):</em> Tìm tất cả các đạo hàm riêng cấp hai của <span class=\"math inline\">\\(f\\)</span>.</p>\n<p><span class=\"math inline\">\\(z=xe^{-2y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "title": "Bài tập 21",
+      "content": "<p><strong>Bài tập 21.</strong> <em>Yêu cầu chung (19–22):</em> Tìm tất cả các đạo hàm riêng cấp hai của <span class=\"math inline\">\\(f\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x^ky^lz^m\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "title": "Bài tập 22",
+      "content": "<p><strong>Bài tập 22.</strong> <em>Yêu cầu chung (19–22):</em> Tìm tất cả các đạo hàm riêng cấp hai của <span class=\"math inline\">\\(f\\)</span>.</p>\n<p><span class=\"math inline\">\\(v=r\\cos(s+2t)\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "title": "Bài tập 23",
+      "content": "<p><strong>Bài tập 23.</strong> Nếu <span class=\"math inline\">\\(z=xy+xe^{y/x}\\)</span>, chứng minh <span class=\"math display\">\\[x\\frac{\\partial z}{\\partial x}+y\\frac{\\partial z}{\\partial y}=xy+z.\\]</span></p>\n"
+    },
+    {
+      "number": 55,
+      "title": "Bài tập 24",
+      "content": "<p><strong>Bài tập 24.</strong> Nếu <span class=\"math inline\">\\(z=\\sin(x+\\sin t)\\)</span>, chứng minh <span class=\"math display\">\\[\\frac{\\partial z}{\\partial x}\\frac{\\partial^2z}{\\partial x\\,\\partial t}=\\frac{\\partial z}{\\partial t}\\frac{\\partial^2z}{\\partial x^2}.\\]</span></p>\n"
+    },
+    {
+      "number": 56,
+      "title": "Bài tập 25",
+      "content": "<p><strong>Bài tập 25.</strong> <em>Yêu cầu chung (25–29):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến của mặt đã cho tại điểm chỉ định.</p>\n<p><span class=\"math inline\">\\(z=3x^2-y^2+2x\\)</span>; <span class=\"math inline\">\\((1,-2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "title": "Bài tập 26",
+      "content": "<p><strong>Bài tập 26.</strong> <em>Yêu cầu chung (25–29):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến của mặt đã cho tại điểm chỉ định.</p>\n<p><span class=\"math inline\">\\(z=e^x\\cos y\\)</span>; <span class=\"math inline\">\\((0,0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "title": "Bài tập 27",
+      "content": "<p><strong>Bài tập 27.</strong> <em>Yêu cầu chung (25–29):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến của mặt đã cho tại điểm chỉ định.</p>\n<p><span class=\"math inline\">\\(x^2+2y^2-3z^2=3\\)</span>; <span class=\"math inline\">\\((2,-1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "title": "Bài tập 28",
+      "content": "<p><strong>Bài tập 28.</strong> <em>Yêu cầu chung (25–29):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến của mặt đã cho tại điểm chỉ định.</p>\n<p><span class=\"math inline\">\\(xy+yz+zx=3\\)</span>; <span class=\"math inline\">\\((1,1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "title": "Bài tập 29",
+      "content": "<p><strong>Bài tập 29.</strong> <em>Yêu cầu chung (25–29):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến của mặt đã cho tại điểm chỉ định.</p>\n<p><span class=\"math inline\">\\(\\sin(xyz)=x+2y+3z\\)</span>; <span class=\"math inline\">\\((2,-1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "title": "Bài tập 30",
+      "content": "<p><strong>Bài tập 30.</strong> Dùng máy tính vẽ mặt <span class=\"math inline\">\\(z=x^2+y^4\\)</span> cùng mặt phẳng tiếp tuyến và đường pháp tuyến của nó tại <span class=\"math inline\">\\((1,1,2)\\)</span> trên cùng một màn hình. Chọn miền xét và góc nhìn để quan sát rõ cả ba đối tượng.</p>\n"
+    },
+    {
+      "number": 62,
+      "title": "Bài tập 31",
+      "content": "<p><strong>Bài tập 31.</strong> Tìm các điểm trên hyperboloid <span class=\"math display\">\\[x^2+4y^2-z^2=4\\]</span> tại đó mặt phẳng tiếp tuyến song song với mặt phẳng <span class=\"math display\">\\[2x+2y+z=5.\\]</span></p>\n"
+    },
+    {
+      "number": 63,
+      "title": "Bài tập 32",
+      "content": "<p><strong>Bài tập 32.</strong> Tìm <span class=\"math inline\">\\(du\\)</span> nếu <span class=\"math inline\">\\(u=\\ln(1+se^{2t})\\)</span>.</p>\n"
+    },
+    {
+      "number": 64,
+      "title": "Bài tập 33",
+      "content": "<p><strong>Bài tập 33.</strong> Tìm xấp xỉ tuyến tính của hàm <span class=\"math inline\">\\(f(x,y,z)=x^3\\sqrt{y^2+z^2}\\)</span> tại <span class=\"math inline\">\\((2,3,4)\\)</span> và dùng nó để ước lượng số <span class=\"math inline\">\\((1{,}98)^3\\sqrt{(3{,}01)^2+(3{,}97)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 65,
+      "title": "Bài tập 34",
+      "content": "<p><strong>Bài tập 34.</strong> Hai cạnh góc vuông của một tam giác vuông được đo là <span class=\"math inline\">\\(5\\,\\mathrm m\\)</span> và <span class=\"math inline\">\\(12\\,\\mathrm m\\)</span>, với sai số đo có thể nhiều nhất <span class=\"math inline\">\\(0{,}2\\,\\mathrm{cm}\\)</span> ở mỗi cạnh. Dùng vi phân ước lượng sai số lớn nhất của giá trị tính được đối với (a) diện tích tam giác và (b) độ dài cạnh huyền.</p>\n"
+    },
+    {
+      "number": 66,
+      "title": "Bài tập 35",
+      "content": "<p><strong>Bài tập 35.</strong> Nếu <span class=\"math inline\">\\(u=x^2y^3+z^4\\)</span>, với <span class=\"math inline\">\\(x=p+3p^2\\)</span>, <span class=\"math inline\">\\(y=pe^p\\)</span>, <span class=\"math inline\">\\(z=p\\sin p\\)</span>, dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(du/dp\\)</span>.</p>\n"
+    },
+    {
+      "number": 67,
+      "title": "Bài tập 36",
+      "content": "<p><strong>Bài tập 36.</strong> Nếu <span class=\"math inline\">\\(v=x^2\\sin y+ye^{xy}\\)</span>, với <span class=\"math inline\">\\(x=s+2t\\)</span>, <span class=\"math inline\">\\(y=st\\)</span>, dùng quy tắc dây chuyền tìm <span class=\"math inline\">\\(\\partial v/\\partial s\\)</span>, <span class=\"math inline\">\\(\\partial v/\\partial t\\)</span> khi <span class=\"math inline\">\\(s=0\\)</span>, <span class=\"math inline\">\\(t=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 68,
+      "title": "Bài tập 37",
+      "content": "<p><strong>Bài tập 37.</strong> Giả sử <span class=\"math inline\">\\(z=f(x,y)\\)</span>, trong đó <span class=\"math inline\">\\(x=g(s,t)\\)</span>, <span class=\"math inline\">\\(y=h(s,t)\\)</span>, và <span class=\"math display\">\\[\\begin{aligned}g(1,2)&amp;=3,&amp;g_s(1,2)&amp;=-1,&amp;g_t(1,2)&amp;=4,\\\\h(1,2)&amp;=6,&amp;h_s(1,2)&amp;=-5,&amp;h_t(1,2)&amp;=10,\\\\f_x(3,6)&amp;=7,&amp;f_y(3,6)&amp;=8.\\end{aligned}\\]</span> Tìm <span class=\"math inline\">\\(\\partial z/\\partial s\\)</span> và <span class=\"math inline\">\\(\\partial z/\\partial t\\)</span> khi <span class=\"math inline\">\\(s=1\\)</span>, <span class=\"math inline\">\\(t=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 69,
+      "title": "Bài tập 38",
+      "content": "<p><strong>Bài tập 38.</strong> Dùng sơ đồ cây viết quy tắc dây chuyền cho trường hợp <span class=\"math inline\">\\(w=f(t,u,v)\\)</span>, <span class=\"math inline\">\\(t=t(p,q,r,s)\\)</span>, <span class=\"math inline\">\\(u=u(p,q,r,s)\\)</span>, <span class=\"math inline\">\\(v=v(p,q,r,s)\\)</span> đều là các hàm khả vi.</p>\n"
+    },
+    {
+      "number": 70,
+      "title": "Bài tập 39",
+      "content": "<p><strong>Bài tập 39.</strong> Nếu <span class=\"math inline\">\\(z=y+f(x^2-y^2)\\)</span>, với <span class=\"math inline\">\\(f\\)</span> khả vi, chứng minh <span class=\"math display\">\\[y\\frac{\\partial z}{\\partial x}+x\\frac{\\partial z}{\\partial y}=x.\\]</span></p>\n"
+    },
+    {
+      "number": 71,
+      "title": "Bài tập 40",
+      "content": "<p><strong>Bài tập 40.</strong> Độ dài <span class=\"math inline\">\\(x\\)</span> của một cạnh tam giác đang tăng với tốc độ <span class=\"math inline\">\\(3\\)</span> inch/giây, độ dài <span class=\"math inline\">\\(y\\)</span> của cạnh khác đang giảm với tốc độ <span class=\"math inline\">\\(2\\)</span> inch/giây, và góc xen giữa <span class=\"math inline\">\\(\\theta\\)</span> đang tăng với tốc độ <span class=\"math inline\">\\(0{,}05\\)</span> radian/giây. Diện tích tam giác biến thiên nhanh như thế nào khi <span class=\"math inline\">\\(x=40\\)</span> inch, <span class=\"math inline\">\\(y=50\\)</span> inch và <span class=\"math inline\">\\(\\theta=\\pi/6\\)</span>?</p>\n"
+    },
+    {
+      "number": 72,
+      "title": "Bài tập 41",
+      "content": "<p><strong>Bài tập 41.</strong> Nếu <span class=\"math inline\">\\(z=f(u,v)\\)</span>, với <span class=\"math inline\">\\(u=xy\\)</span>, <span class=\"math inline\">\\(v=y/x\\)</span>, và <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng cấp hai liên tục, chứng minh <span class=\"math display\">\\[x^2\\frac{\\partial^2z}{\\partial x^2}-y^2\\frac{\\partial^2z}{\\partial y^2}=-4uv\\frac{\\partial^2z}{\\partial u\\,\\partial v}+2v\\frac{\\partial z}{\\partial v}.\\]</span></p>\n"
+    },
+    {
+      "number": 73,
+      "title": "Bài tập 42",
+      "content": "<p><strong>Bài tập 42.</strong> Nếu <span class=\"math inline\">\\(\\cos(xyz)=1+x^2y^2+z^2\\)</span>, tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span> và <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n"
+    },
+    {
+      "number": 74,
+      "title": "Bài tập 43",
+      "content": "<p><strong>Bài tập 43.</strong> Tìm gradient của hàm <span class=\"math inline\">\\(f(x,y,z)=x^2e^{yz^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 75,
+      "title": "Bài tập 44",
+      "content": "<p><strong>Bài tập 44.</strong> (a) Khi nào đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> đạt giá trị lớn nhất?</p>\n<p>(b) Khi nào đạt giá trị nhỏ nhất?</p>\n<p>(c) Khi nào bằng <span class=\"math inline\">\\(0\\)</span>?</p>\n<p>(d) Khi nào bằng một nửa giá trị lớn nhất?</p>\n"
+    },
+    {
+      "number": 76,
+      "title": "Bài tập 45",
+      "content": "<p><strong>Bài tập 45.</strong> <em>Yêu cầu chung (45–46):</em> Tìm đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho theo hướng chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2e^{-y}\\)</span>; <span class=\"math inline\">\\((-2,0)\\)</span>; theo hướng đến điểm <span class=\"math inline\">\\((2,-3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 77,
+      "title": "Bài tập 46",
+      "content": "<p><strong>Bài tập 46.</strong> <em>Yêu cầu chung (45–46):</em> Tìm đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho theo hướng chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x^2y+x\\sqrt{1+z}\\)</span>; <span class=\"math inline\">\\((1,2,3)\\)</span>; theo hướng <span class=\"math inline\">\\(\\mathbf v=2\\mathbf i+\\mathbf j-2\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 78,
+      "title": "Bài tập 47",
+      "content": "<p><strong>Bài tập 47.</strong> Tìm tốc độ biến thiên lớn nhất của <span class=\"math inline\">\\(f(x,y)=x^2y+\\sqrt y\\)</span> tại <span class=\"math inline\">\\((2,1)\\)</span>. Nó đạt được theo hướng nào?</p>\n"
+    },
+    {
+      "number": 79,
+      "title": "Bài tập 48",
+      "content": "<p><strong>Bài tập 48.</strong> Tìm hướng mà <span class=\"math inline\">\\(f(x,y,z)=ze^{xy}\\)</span> tăng nhanh nhất tại <span class=\"math inline\">\\((0,1,2)\\)</span>. Tốc độ tăng lớn nhất là bao nhiêu?</p>\n"
+    },
+    {
+      "number": 80,
+      "title": "Bài tập 49",
+      "content": "<p><strong>Bài tập 49.</strong> Bản đồ đường mức cho tốc độ gió tính bằng knot trong cơn bão Andrew ngày 24 tháng 8 năm 1992. Dùng bản đồ để ước lượng đạo hàm theo hướng của tốc độ gió tại Homestead, Florida, theo hướng đến tâm bão.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-review-d36f472b/ex49.png\" alt=\"image\" /><br />\nBản đồ tốc độ gió ở Bài 49; thang khoảng cách tính bằng dặm.</p>\n</div>\n"
+    },
+    {
+      "number": 81,
+      "title": "Bài tập 50",
+      "content": "<p><strong>Bài tập 50.</strong> Tìm phương trình tham số của tiếp tuyến tại <span class=\"math inline\">\\((-2,2,4)\\)</span> với giao tuyến của mặt <span class=\"math inline\">\\(z=2x^2-y^2\\)</span> và mặt phẳng <span class=\"math inline\">\\(z=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 82,
+      "title": "Bài tập 51",
+      "content": "<p><strong>Bài tập 51.</strong> <em>Yêu cầu chung (51–54):</em> Tìm các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của hàm. Khuyến khích vẽ đồ thị với miền xét và góc nhìn làm rõ tất cả những đặc điểm quan trọng của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2-xy+y^2+9x-6y+10\\)</span>.</p>\n"
+    },
+    {
+      "number": 83,
+      "title": "Bài tập 52",
+      "content": "<p><strong>Bài tập 52.</strong> <em>Yêu cầu chung (51–54):</em> Tìm các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của hàm. Khuyến khích vẽ đồ thị với miền xét và góc nhìn làm rõ tất cả những đặc điểm quan trọng của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^3-6xy+8y^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 84,
+      "title": "Bài tập 53",
+      "content": "<p><strong>Bài tập 53.</strong> <em>Yêu cầu chung (51–54):</em> Tìm các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của hàm. Khuyến khích vẽ đồ thị với miền xét và góc nhìn làm rõ tất cả những đặc điểm quan trọng của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=3xy-x^2y-xy^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 85,
+      "title": "Bài tập 54",
+      "content": "<p><strong>Bài tập 54.</strong> <em>Yêu cầu chung (51–54):</em> Tìm các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của hàm. Khuyến khích vẽ đồ thị với miền xét và góc nhìn làm rõ tất cả những đặc điểm quan trọng của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=(x^2+y)e^{y/2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 86,
+      "title": "Bài tập 55",
+      "content": "<p><strong>Bài tập 55.</strong> <em>Yêu cầu chung (55–56):</em> Tìm giá trị lớn nhất và nhỏ nhất tuyệt đối của <span class=\"math inline\">\\(f\\)</span> trên tập <span class=\"math inline\">\\(D\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=4xy^2-x^2y^2-xy^3\\)</span>; <span class=\"math inline\">\\(D\\)</span> là miền tam giác đóng trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((0,6)\\)</span> và <span class=\"math inline\">\\((6,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 87,
+      "title": "Bài tập 56",
+      "content": "<p><strong>Bài tập 56.</strong> <em>Yêu cầu chung (55–56):</em> Tìm giá trị lớn nhất và nhỏ nhất tuyệt đối của <span class=\"math inline\">\\(f\\)</span> trên tập <span class=\"math inline\">\\(D\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=e^{-x^2-y^2}(x^2+2y^2)\\)</span>; <span class=\"math inline\">\\(D\\)</span> là hình tròn <span class=\"math inline\">\\(x^2+y^2\\le4\\)</span>.</p>\n"
+    },
+    {
+      "number": 88,
+      "title": "Bài tập 57",
+      "content": "<p><strong>Bài tập 57.</strong> Dùng đồ thị, đường mức hoặc cả hai để ước lượng các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của <span class=\"math inline\">\\(f(x,y)=x^3-3x+y^4-2y^2\\)</span>. Sau đó dùng phép tính vi phân để tìm chính xác các giá trị này. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 89,
+      "title": "Bài tập 58",
+      "content": "<p><strong>Bài tập 58.</strong> Dùng máy tính đồ thị hoặc máy tính (hoặc phương pháp Newton) tìm các điểm tới hạn của <span class=\"math display\">\\[f(x,y)=12+10y-2x^2-8xy-y^4\\]</span> chính xác đến ba chữ số thập phân. Sau đó phân loại các điểm tới hạn và tìm điểm cao nhất trên đồ thị.</p>\n"
+    },
+    {
+      "number": 90,
+      "title": "Bài tập 59",
+      "content": "<p><strong>Bài tập 59.</strong> <em>Yêu cầu chung (59–62):</em> Dùng nhân tử Lagrange tìm giá trị lớn nhất và nhỏ nhất của <span class=\"math inline\">\\(f\\)</span> với các ràng buộc đã cho.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2y\\)</span>; <span class=\"math inline\">\\(x^2+y^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 91,
+      "title": "Bài tập 60",
+      "content": "<p><strong>Bài tập 60.</strong> <em>Yêu cầu chung (59–62):</em> Dùng nhân tử Lagrange tìm giá trị lớn nhất và nhỏ nhất của <span class=\"math inline\">\\(f\\)</span> với các ràng buộc đã cho.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac1x+\\dfrac1y\\)</span>; <span class=\"math inline\">\\(\\dfrac1{x^2}+\\dfrac1{y^2}=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 92,
+      "title": "Bài tập 61",
+      "content": "<p><strong>Bài tập 61.</strong> <em>Yêu cầu chung (59–62):</em> Dùng nhân tử Lagrange tìm giá trị lớn nhất và nhỏ nhất của <span class=\"math inline\">\\(f\\)</span> với các ràng buộc đã cho.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=xyz\\)</span>; <span class=\"math inline\">\\(x^2+y^2+z^2=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 93,
+      "title": "Bài tập 62",
+      "content": "<p><strong>Bài tập 62.</strong> <em>Yêu cầu chung (59–62):</em> Dùng nhân tử Lagrange tìm giá trị lớn nhất và nhỏ nhất của <span class=\"math inline\">\\(f\\)</span> với các ràng buộc đã cho.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x^2+2y^2+3z^2\\)</span>; <span class=\"math inline\">\\(x+y+z=1\\)</span>, <span class=\"math inline\">\\(x-y+2z=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 94,
+      "title": "Bài tập 63",
+      "content": "<p><strong>Bài tập 63.</strong> Tìm các điểm trên mặt <span class=\"math inline\">\\(xy^2z^3=2\\)</span> gần gốc tọa độ nhất.</p>\n"
+    },
+    {
+      "number": 95,
+      "title": "Bài tập 64",
+      "content": "<p><strong>Bài tập 64.</strong> Trong bài này, ta xác định điểm <span class=\"math inline\">\\((a,b)\\)</span> trên đường thẳng <span class=\"math inline\">\\(16x+15y=100\\)</span> sao cho tổng khoảng cách từ <span class=\"math inline\">\\((-3,0)\\)</span> đến <span class=\"math inline\">\\((a,b)\\)</span> và từ <span class=\"math inline\">\\((a,b)\\)</span> đến <span class=\"math inline\">\\((3,0)\\)</span> nhỏ nhất.</p>\n<p>(a) Viết hàm <span class=\"math inline\">\\(f\\)</span> biểu diễn tổng khoảng cách từ <span class=\"math inline\">\\((-3,0)\\)</span> đến điểm <span class=\"math inline\">\\((x,y)\\)</span> và từ <span class=\"math inline\">\\((x,y)\\)</span> đến <span class=\"math inline\">\\((3,0)\\)</span>. Đặt <span class=\"math inline\">\\(g(x,y)=16x+15y\\)</span>. Theo phương pháp nhân tử Lagrange, ta cần tìm giá trị nhỏ nhất của <span class=\"math inline\">\\(f\\)</span> với ràng buộc <span class=\"math inline\">\\(g(x,y)=100\\)</span>. Vẽ đường ràng buộc cùng một số đường mức của <span class=\"math inline\">\\(f\\)</span>, rồi dùng đồ thị ước lượng giá trị nhỏ nhất của <span class=\"math inline\">\\(f\\)</span>. Điểm <span class=\"math inline\">\\((a,b)\\)</span> nào trên đường thẳng làm <span class=\"math inline\">\\(f\\)</span> nhỏ nhất? (Dùng công cụ đồ thị.)</p>\n<p>(b) Kiểm chứng các vectơ gradient <span class=\"math inline\">\\(\\nabla f(a,b)\\)</span> và <span class=\"math inline\">\\(\\nabla g(a,b)\\)</span> song song.</p>\n"
+    },
+    {
+      "number": 96,
+      "title": "Bài tập 65",
+      "content": "<p><strong>Bài tập 65.</strong> Một ngũ giác được tạo thành bằng cách đặt tam giác cân lên hình chữ nhật như hình vẽ. Nếu ngũ giác có chu vi cố định <span class=\"math inline\">\\(P\\)</span>, tìm độ dài các cạnh để diện tích ngũ giác lớn nhất.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-review-d36f472b/ex65.png\" alt=\"image\" /><br />\nNgũ giác gồm một hình chữ nhật và một tam giác cân ở Bài 65.</p>\n</div>\n"
+    }
+  ]
+}

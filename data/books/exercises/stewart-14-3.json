@@ -1,0 +1,433 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Ở đầu mục, ta đã xét hàm <span class=\"math inline\">\\(I=f(T,H)\\)</span>, trong đó <span class=\"math inline\">\\(I\\)</span> là chỉ số nhiệt, <span class=\"math inline\">\\(T\\)</span> là nhiệt độ thực tế và <span class=\"math inline\">\\(H\\)</span> là độ ẩm tương đối. Dùng Bảng 1 ước lượng <span class=\"math inline\">\\(f_T(92,60)\\)</span> và <span class=\"math inline\">\\(f_H(92,60)\\)</span>. Các giá trị này có ý nghĩa thực tế gì?</p>\n<p><strong>Bảng 1. Chỉ số nhiệt <span class=\"math inline\">\\(I\\)</span> theo nhiệt độ và độ ẩm.</strong><br />\nĐộ ẩm tương đối <span class=\"math inline\">\\(H\\)</span> (%); nhiệt độ thực tế <span class=\"math inline\">\\(T\\)</span> (<span class=\"math inline\">\\(^\\circ\\mathrm F\\)</span>).</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(T\\backslash H\\)</span></th>\n<th style=\"text-align: right;\">50</th>\n<th style=\"text-align: right;\">55</th>\n<th style=\"text-align: right;\">60</th>\n<th style=\"text-align: right;\">65</th>\n<th style=\"text-align: right;\"><strong>70</strong></th>\n<th style=\"text-align: right;\">75</th>\n<th style=\"text-align: right;\">80</th>\n<th style=\"text-align: right;\">85</th>\n<th style=\"text-align: right;\">90</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">90</td>\n<td style=\"text-align: right;\">96</td>\n<td style=\"text-align: right;\">98</td>\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">103</td>\n<td style=\"text-align: right;\"><strong>106</strong></td>\n<td style=\"text-align: right;\">109</td>\n<td style=\"text-align: right;\">112</td>\n<td style=\"text-align: right;\">115</td>\n<td style=\"text-align: right;\">119</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">92</td>\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">103</td>\n<td style=\"text-align: right;\">105</td>\n<td style=\"text-align: right;\">108</td>\n<td style=\"text-align: right;\"><strong>112</strong></td>\n<td style=\"text-align: right;\">115</td>\n<td style=\"text-align: right;\">119</td>\n<td style=\"text-align: right;\">123</td>\n<td style=\"text-align: right;\">128</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">94</td>\n<td style=\"text-align: right;\">104</td>\n<td style=\"text-align: right;\">107</td>\n<td style=\"text-align: right;\">111</td>\n<td style=\"text-align: right;\">114</td>\n<td style=\"text-align: right;\"><strong>118</strong></td>\n<td style=\"text-align: right;\">122</td>\n<td style=\"text-align: right;\">127</td>\n<td style=\"text-align: right;\">132</td>\n<td style=\"text-align: right;\">137</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\"><strong>96</strong></td>\n<td style=\"text-align: right;\"><strong>109</strong></td>\n<td style=\"text-align: right;\"><strong>113</strong></td>\n<td style=\"text-align: right;\"><strong>116</strong></td>\n<td style=\"text-align: right;\"><strong>121</strong></td>\n<td style=\"text-align: right;\"><strong>125</strong></td>\n<td style=\"text-align: right;\"><strong>130</strong></td>\n<td style=\"text-align: right;\"><strong>135</strong></td>\n<td style=\"text-align: right;\"><strong>141</strong></td>\n<td style=\"text-align: right;\"><strong>146</strong></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">98</td>\n<td style=\"text-align: right;\">114</td>\n<td style=\"text-align: right;\">118</td>\n<td style=\"text-align: right;\">123</td>\n<td style=\"text-align: right;\">127</td>\n<td style=\"text-align: right;\"><strong>133</strong></td>\n<td style=\"text-align: right;\">138</td>\n<td style=\"text-align: right;\">144</td>\n<td style=\"text-align: right;\">150</td>\n<td style=\"text-align: right;\">157</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">119</td>\n<td style=\"text-align: right;\">124</td>\n<td style=\"text-align: right;\">129</td>\n<td style=\"text-align: right;\">135</td>\n<td style=\"text-align: right;\"><strong>141</strong></td>\n<td style=\"text-align: right;\">147</td>\n<td style=\"text-align: right;\">154</td>\n<td style=\"text-align: right;\">161</td>\n<td style=\"text-align: right;\">168</td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Độ cao sóng <span class=\"math inline\">\\(h\\)</span> ngoài biển khơi phụ thuộc vào tốc độ gió <span class=\"math inline\">\\(v\\)</span> và khoảng thời gian <span class=\"math inline\">\\(t\\)</span> gió thổi với tốc độ đó. Các giá trị của hàm <span class=\"math inline\">\\(h=f(v,t)\\)</span>, tính bằng feet, được ghi trong bảng sau.</p>\n<div class=\"center\">\n<p>Thời gian <span class=\"math inline\">\\(t\\)</span> (giờ); tốc độ gió <span class=\"math inline\">\\(v\\)</span> (hải lý/giờ); độ cao sóng <span class=\"math inline\">\\(h\\)</span> (feet).</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(v\\backslash t\\)</span></th>\n<th style=\"text-align: right;\">5</th>\n<th style=\"text-align: right;\">10</th>\n<th style=\"text-align: right;\">15</th>\n<th style=\"text-align: right;\">20</th>\n<th style=\"text-align: right;\">30</th>\n<th style=\"text-align: right;\">40</th>\n<th style=\"text-align: right;\">50</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">10</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">15</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">5</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">20</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">7</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">9</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">30</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">13</td>\n<td style=\"text-align: right;\">16</td>\n<td style=\"text-align: right;\">17</td>\n<td style=\"text-align: right;\">18</td>\n<td style=\"text-align: right;\">19</td>\n<td style=\"text-align: right;\">19</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">40</td>\n<td style=\"text-align: right;\">14</td>\n<td style=\"text-align: right;\">21</td>\n<td style=\"text-align: right;\">25</td>\n<td style=\"text-align: right;\">28</td>\n<td style=\"text-align: right;\">31</td>\n<td style=\"text-align: right;\">33</td>\n<td style=\"text-align: right;\">33</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">50</td>\n<td style=\"text-align: right;\">19</td>\n<td style=\"text-align: right;\">29</td>\n<td style=\"text-align: right;\">36</td>\n<td style=\"text-align: right;\">40</td>\n<td style=\"text-align: right;\">45</td>\n<td style=\"text-align: right;\">48</td>\n<td style=\"text-align: right;\">50</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">60</td>\n<td style=\"text-align: right;\">24</td>\n<td style=\"text-align: right;\">37</td>\n<td style=\"text-align: right;\">47</td>\n<td style=\"text-align: right;\">54</td>\n<td style=\"text-align: right;\">62</td>\n<td style=\"text-align: right;\">67</td>\n<td style=\"text-align: right;\">69</td>\n</tr>\n</tbody>\n</table>\n</div>\n<ol>\n<li><p>Các đạo hàm riêng <span class=\"math inline\">\\(\\partial h/\\partial v\\)</span> và <span class=\"math inline\">\\(\\partial h/\\partial t\\)</span> có ý nghĩa gì?</p></li>\n<li><p>Ước lượng <span class=\"math inline\">\\(f_v(40,15)\\)</span> và <span class=\"math inline\">\\(f_t(40,15)\\)</span>. Các giá trị này có ý nghĩa thực tế gì?</p></li>\n<li><p>Giới hạn sau dường như bằng bao nhiêu? <span class=\"math inline\">\\(\\displaystyle\\lim_{t\\to\\infty}\\frac{\\partial h}{\\partial t}\\)</span>.</p></li>\n</ol>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Nhiệt độ <span class=\"math inline\">\\(T\\)</span> (tính bằng <span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>) tại một địa điểm ở Bắc bán cầu phụ thuộc vào kinh độ <span class=\"math inline\">\\(x\\)</span>, vĩ độ <span class=\"math inline\">\\(y\\)</span> và thời gian <span class=\"math inline\">\\(t\\)</span>, nên có thể viết <span class=\"math inline\">\\(T=f(x,y,t)\\)</span>. Đo thời gian bằng giờ tính từ đầu tháng Một.</p>\n<ol>\n<li><p>Các đạo hàm riêng <span class=\"math inline\">\\(\\partial T/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial T/\\partial y\\)</span>, <span class=\"math inline\">\\(\\partial T/\\partial t\\)</span> có ý nghĩa gì?</p></li>\n<li><p>Honolulu có kinh độ <span class=\"math inline\">\\(158^\\circ\\)</span> Tây và vĩ độ <span class=\"math inline\">\\(21^\\circ\\)</span> Bắc. Giả sử lúc 9 giờ sáng ngày 1 tháng Một, gió thổi không khí nóng về hướng đông bắc, nên không khí ở phía tây và nam ấm, còn phía bắc và đông mát hơn. Bạn dự đoán <span class=\"math inline\">\\(f_x(158,21,9)\\)</span>, <span class=\"math inline\">\\(f_y(158,21,9)\\)</span>, <span class=\"math inline\">\\(f_t(158,21,9)\\)</span> dương hay âm? Giải thích.</p></li>\n</ol>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (4–5):</em> Xác định dấu các đạo hàm riêng của hàm <span class=\"math inline\">\\(f\\)</span> có đồ thị dưới đây.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-3-77c8b8d3/ex04_05.png\" alt=\"image\" /><br />\nĐồ thị dùng cho Bài 4–5 và 72.</p>\n</div>\n<p>(a) <span class=\"math inline\">\\(f_x(1,2)\\)</span>; (b) <span class=\"math inline\">\\(f_y(1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (4–5):</em> Xác định dấu các đạo hàm riêng của hàm <span class=\"math inline\">\\(f\\)</span> có đồ thị dưới đây.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-3-77c8b8d3/ex04_05.png\" alt=\"image\" /><br />\nĐồ thị dùng cho Bài 4–5 và 72.</p>\n</div>\n<p>(a) <span class=\"math inline\">\\(f_x(-1,2)\\)</span>; (b) <span class=\"math inline\">\\(f_y(-1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>Cho bản đồ đường mức của hàm <span class=\"math inline\">\\(f\\)</span>. Dùng bản đồ ước lượng <span class=\"math inline\">\\(f_x(2,1)\\)</span> và <span class=\"math inline\">\\(f_y(2,1)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-3-77c8b8d3/ex06.png\" alt=\"image\" /><br />\nBản đồ đường mức ở Bài 6.</p>\n</div>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x,y)=16-4x^2-y^2\\)</span>, hãy tìm <span class=\"math inline\">\\(f_x(1,2)\\)</span>, <span class=\"math inline\">\\(f_y(1,2)\\)</span> và diễn giải các số này như hệ số góc. Minh họa bằng hình phác tay hoặc đồ thị máy tính.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x,y)=\\sqrt{4-x^2-4y^2}\\)</span>, hãy tìm <span class=\"math inline\">\\(f_x(1,0)\\)</span>, <span class=\"math inline\">\\(f_y(1,0)\\)</span> và diễn giải các số này như hệ số góc. Minh họa bằng hình phác tay hoặc đồ thị máy tính.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^4+5xy^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2y-3y^4\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,y)=x^3\\sin y\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,t)=e^{xt}\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(z=\\ln(x+t^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(w=u/v^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=ye^{xy}\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,y)=(x^2+xy)^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(g(x,y)=y(x+x^2y)^5\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{x}{(x+y)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{ax+by}{cx+dy}\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(w=\\dfrac{e^v}{u+v^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(g(u,v)=(u^2v-v^3)^5\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(u(r,\\theta)=\\sin(r\\cos\\theta)\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(R(p,q)=\\tan^{-1}(pq^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^y\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(F(x,y)=\\displaystyle\\int_y^x\\cos(e^t)\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(F(\\alpha,\\beta)=\\displaystyle\\int_\\alpha^\\beta\\sqrt{t^3+1}\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x^3yz^2+2yz\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=xy^2e^{-xz}\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(w=\\ln(x+2y+3z)\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(w=y\\tan(x+2z)\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(p=\\sqrt{t^4+u^2\\cos v}\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(u=x^{y/z}\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(h(x,y,z,t)=x^2y\\cos(z/t)\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(\\phi(x,y,z,t)=\\dfrac{\\alpha x+\\beta y^2}{\\gamma z+\\delta t^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(u=\\sqrt{x_1^2+x_2^2+\\cdots+x_n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (9–36):</em> Tìm các đạo hàm riêng cấp một của hàm.</p>\n<p><span class=\"math inline\">\\(u=\\sin(x_1+2x_2+\\cdots+nx_n)\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Tìm đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(R(s,t)=te^{s/t}\\)</span>; <span class=\"math inline\">\\(R_t(0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Tìm đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y\\sin^{-1}(xy)\\)</span>; <span class=\"math inline\">\\(f_y(1,\\tfrac12)\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Tìm đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=\\ln\\dfrac{1-\\sqrt{x^2+y^2+z^2}}{1+\\sqrt{x^2+y^2+z^2}}\\)</span>; <span class=\"math inline\">\\(f_y(1,2,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Tìm đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x^{yz}\\)</span>; <span class=\"math inline\">\\(f_z(e,1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng phép lấy đạo hàm ẩn tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p><span class=\"math inline\">\\(x^2+2y^2+3z^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng phép lấy đạo hàm ẩn tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p><span class=\"math inline\">\\(x^2-y^2+z^2-2z=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng phép lấy đạo hàm ẩn tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p><span class=\"math inline\">\\(e^z=xyz\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (41–44):</em> Dùng phép lấy đạo hàm ẩn tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p><span class=\"math inline\">\\(yz+x\\ln y=z^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (45–46):</em> Tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span> và <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p>(a) <span class=\"math inline\">\\(z=f(x)+g(y)\\)</span>; (b) <span class=\"math inline\">\\(z=f(x+y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (45–46):</em> Tìm <span class=\"math inline\">\\(\\partial z/\\partial x\\)</span> và <span class=\"math inline\">\\(\\partial z/\\partial y\\)</span>.</p>\n<p>(a) <span class=\"math inline\">\\(z=f(x)g(y)\\)</span>; (b) <span class=\"math inline\">\\(z=f(xy)\\)</span>; (c) <span class=\"math inline\">\\(z=f(x/y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm tất cả các đạo hàm riêng cấp hai.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^4y-2x^3y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm tất cả các đạo hàm riêng cấp hai.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\ln(ax+by)\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm tất cả các đạo hàm riêng cấp hai.</p>\n<p><span class=\"math inline\">\\(z=\\dfrac{y}{2x+3y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm tất cả các đạo hàm riêng cấp hai.</p>\n<p><span class=\"math inline\">\\(T=e^{-2r}\\cos\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm tất cả các đạo hàm riêng cấp hai.</p>\n<p><span class=\"math inline\">\\(v=\\sin(s^2-t^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm tất cả các đạo hàm riêng cấp hai.</p>\n<p><span class=\"math inline\">\\(z=\\arctan\\dfrac{x+y}{1-xy}\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (53–56):</em> Kiểm tra kết luận của định lý Clairaut được thỏa mãn, tức là <span class=\"math inline\">\\(u_{xy}=u_{yx}\\)</span>.</p>\n<p><span class=\"math inline\">\\(u=x^4y^3-y^4\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (53–56):</em> Kiểm tra kết luận của định lý Clairaut được thỏa mãn, tức là <span class=\"math inline\">\\(u_{xy}=u_{yx}\\)</span>.</p>\n<p><span class=\"math inline\">\\(u=e^{xy}\\sin y\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p><em>Yêu cầu chung (53–56):</em> Kiểm tra kết luận của định lý Clairaut được thỏa mãn, tức là <span class=\"math inline\">\\(u_{xy}=u_{yx}\\)</span>.</p>\n<p><span class=\"math inline\">\\(u=\\cos(x^2y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p><em>Yêu cầu chung (53–56):</em> Kiểm tra kết luận của định lý Clairaut được thỏa mãn, tức là <span class=\"math inline\">\\(u_{xy}=u_{yx}\\)</span>.</p>\n<p><span class=\"math inline\">\\(u=\\ln(x+2y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p><em>Yêu cầu chung (57–64):</em> Tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^4y^2-x^3y\\)</span>; <span class=\"math inline\">\\(f_{xxx}\\)</span>, <span class=\"math inline\">\\(f_{xyx}\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p><em>Yêu cầu chung (57–64):</em> Tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sin(2x+5y)\\)</span>; <span class=\"math inline\">\\(f_{yxy}\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p><em>Yêu cầu chung (57–64):</em> Tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=e^{xyz^2}\\)</span>; <span class=\"math inline\">\\(f_{xyz}\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p><em>Yêu cầu chung (57–64):</em> Tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(g(r,s,t)=e^r\\sin(st)\\)</span>; <span class=\"math inline\">\\(g_{rst}\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p><em>Yêu cầu chung (57–64):</em> Tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(W=\\sqrt{u+v^2}\\)</span>; <span class=\"math inline\">\\(\\dfrac{\\partial^3W}{\\partial u^2\\,\\partial v}\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p><em>Yêu cầu chung (57–64):</em> Tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(V=\\ln(r+s^2+t^3)\\)</span>; <span class=\"math inline\">\\(\\dfrac{\\partial^3V}{\\partial r\\,\\partial s\\,\\partial t}\\)</span>.</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p><em>Yêu cầu chung (57–64):</em> Tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(w=\\dfrac{x}{y+2z}\\)</span>; <span class=\"math inline\">\\(\\dfrac{\\partial^3w}{\\partial z\\,\\partial y\\,\\partial x}\\)</span>, <span class=\"math inline\">\\(\\dfrac{\\partial^3w}{\\partial x^2\\,\\partial y}\\)</span>.</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p><em>Yêu cầu chung (57–64):</em> Tìm các đạo hàm riêng được chỉ định.</p>\n<p><span class=\"math inline\">\\(u=x^ay^bz^c\\)</span>; <span class=\"math inline\">\\(\\dfrac{\\partial^6u}{\\partial x\\,\\partial y^2\\,\\partial z^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p><em>Yêu cầu chung (65–66):</em> Dùng Định nghĩa 4 tìm <span class=\"math inline\">\\(f_x(x,y)\\)</span> và <span class=\"math inline\">\\(f_y(x,y)\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=xy^2-x^3y\\)</span>.</p>\n<p><strong>4. Định nghĩa.</strong> Nếu <span class=\"math inline\">\\(f\\)</span> là hàm hai biến, thì các <strong>đạo hàm riêng</strong> của nó là các hàm <span class=\"math inline\">\\(f_x\\)</span> và <span class=\"math inline\">\\(f_y\\)</span> xác định bởi <span class=\"math display\">\\[f_x(x,y)=\\lim_{h\\to0}\\frac{f(x+h,y)-f(x,y)}h,\\]</span> <span class=\"math display\">\\[f_y(x,y)=\\lim_{h\\to0}\\frac{f(x,y+h)-f(x,y)}h.\\]</span></p>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p><em>Yêu cầu chung (65–66):</em> Dùng Định nghĩa 4 tìm <span class=\"math inline\">\\(f_x(x,y)\\)</span> và <span class=\"math inline\">\\(f_y(x,y)\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{x}{x+y^2}\\)</span>.</p>\n<p><strong>4. Định nghĩa.</strong> Nếu <span class=\"math inline\">\\(f\\)</span> là hàm hai biến, thì các <strong>đạo hàm riêng</strong> của nó là các hàm <span class=\"math inline\">\\(f_x\\)</span> và <span class=\"math inline\">\\(f_y\\)</span> xác định bởi <span class=\"math display\">\\[f_x(x,y)=\\lim_{h\\to0}\\frac{f(x+h,y)-f(x,y)}h,\\]</span> <span class=\"math display\">\\[f_y(x,y)=\\lim_{h\\to0}\\frac{f(x,y+h)-f(x,y)}h.\\]</span></p>\n"
+    },
+    {
+      "number": 67,
+      "content": "<p><strong>67.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x,y,z)=xy^2z^3+\\arcsin(x\\sqrt z)\\)</span>, hãy tìm <span class=\"math inline\">\\(f_{xzy}\\)</span>. [Gợi ý: Thứ tự lấy đạo hàm nào dễ nhất?]</p>\n"
+    },
+    {
+      "number": 68,
+      "content": "<p><strong>68.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(g(x,y,z)=\\sqrt{1+xz}+\\sqrt{1-xy}\\)</span>, hãy tìm <span class=\"math inline\">\\(g_{xyz}\\)</span>. [Gợi ý: Dùng thứ tự lấy đạo hàm khác nhau cho từng số hạng.]</p>\n"
+    },
+    {
+      "number": 69,
+      "content": "<p><strong>69.</strong></p>\n<p>Các mặt dưới đây, ký hiệu <span class=\"math inline\">\\(a,b,c\\)</span>, là đồ thị của một hàm <span class=\"math inline\">\\(f\\)</span> và các đạo hàm riêng <span class=\"math inline\">\\(f_x\\)</span>, <span class=\"math inline\">\\(f_y\\)</span> của nó. Xác định từng mặt và giải thích lựa chọn.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-3-77c8b8d3/ex69.png\" alt=\"image\" /><br />\nBa mặt <span class=\"math inline\">\\(a\\)</span>, <span class=\"math inline\">\\(b\\)</span>, <span class=\"math inline\">\\(c\\)</span> ở Bài 69.</p>\n</div>\n"
+    },
+    {
+      "number": 70,
+      "content": "<p><strong>70.</strong></p>\n<p><em>Yêu cầu chung (70–71):</em> Tìm <span class=\"math inline\">\\(f_x\\)</span>, <span class=\"math inline\">\\(f_y\\)</span> và vẽ đồ thị <span class=\"math inline\">\\(f\\)</span>, <span class=\"math inline\">\\(f_x\\)</span>, <span class=\"math inline\">\\(f_y\\)</span> với các miền và góc nhìn giúp thấy được quan hệ giữa chúng. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{y}{1+x^2y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 71,
+      "content": "<p><strong>71.</strong></p>\n<p><em>Yêu cầu chung (70–71):</em> Tìm <span class=\"math inline\">\\(f_x\\)</span>, <span class=\"math inline\">\\(f_y\\)</span> và vẽ đồ thị <span class=\"math inline\">\\(f\\)</span>, <span class=\"math inline\">\\(f_x\\)</span>, <span class=\"math inline\">\\(f_y\\)</span> với các miền và góc nhìn giúp thấy được quan hệ giữa chúng. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2y^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 72,
+      "content": "<p><strong>72.</strong></p>\n<p>Xác định dấu các đạo hàm riêng của hàm <span class=\"math inline\">\\(f\\)</span> có đồ thị ở Bài 4–5.</p>\n<p>(a) <span class=\"math inline\">\\(f_{xx}(-1,2)\\)</span>; (b) <span class=\"math inline\">\\(f_{yy}(-1,2)\\)</span>; (c) <span class=\"math inline\">\\(f_{xy}(1,2)\\)</span>; (d) <span class=\"math inline\">\\(f_{xy}(-1,2)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-3-77c8b8d3/ex04_05.png\" alt=\"image\" /><br />\nĐồ thị dùng cho Bài 4–5 và 72.</p>\n</div>\n"
+    },
+    {
+      "number": 73,
+      "content": "<p><strong>73.</strong></p>\n<p>Dùng bảng giá trị của <span class=\"math inline\">\\(f(x,y)\\)</span> ước lượng <span class=\"math inline\">\\(f_x(3,2)\\)</span>, <span class=\"math inline\">\\(f_x(3,2{,}2)\\)</span> và <span class=\"math inline\">\\(f_{xy}(3,2)\\)</span>.</p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(x\\backslash y\\)</span></th>\n<th style=\"text-align: right;\">1,8</th>\n<th style=\"text-align: right;\">2,0</th>\n<th style=\"text-align: right;\">2,2</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">2,5</td>\n<td style=\"text-align: right;\">12,5</td>\n<td style=\"text-align: right;\">10,2</td>\n<td style=\"text-align: right;\">9,3</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">3,0</td>\n<td style=\"text-align: right;\">18,1</td>\n<td style=\"text-align: right;\">17,5</td>\n<td style=\"text-align: right;\">15,9</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">3,5</td>\n<td style=\"text-align: right;\">20,0</td>\n<td style=\"text-align: right;\">22,4</td>\n<td style=\"text-align: right;\">26,1</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 74,
+      "content": "<p><strong>74.</strong></p>\n<p>Cho các đường mức của hàm <span class=\"math inline\">\\(f\\)</span>. Xác định các đạo hàm riêng sau dương hay âm tại điểm <span class=\"math inline\">\\(P\\)</span>.</p>\n<p>(a) <span class=\"math inline\">\\(f_x\\)</span>; (b) <span class=\"math inline\">\\(f_y\\)</span>; (c) <span class=\"math inline\">\\(f_{xx}\\)</span>; (d) <span class=\"math inline\">\\(f_{xy}\\)</span>; (e) <span class=\"math inline\">\\(f_{yy}\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-3-77c8b8d3/ex74.png\" alt=\"image\" /><br />\nCác đường mức ở Bài 74.</p>\n</div>\n"
+    },
+    {
+      "number": 75,
+      "content": "<p><strong>75.</strong></p>\n<p>(a) Trong Ví dụ 3, ta đã tìm được <span class=\"math inline\">\\(f_x(1,1)=-2\\)</span> đối với hàm <span class=\"math inline\">\\(f(x,y)=4-x^2-2y^2\\)</span>. Ta diễn giải hình học kết quả này là hệ số góc tiếp tuyến với đường cong <span class=\"math inline\">\\(C_1\\)</span> tại <span class=\"math inline\">\\(P(1,1,1)\\)</span>, trong đó <span class=\"math inline\">\\(C_1\\)</span> là vết của đồ thị <span class=\"math inline\">\\(f\\)</span> trên mặt phẳng <span class=\"math inline\">\\(y=1\\)</span> (xem hình). Kiểm tra cách diễn giải này bằng cách tìm phương trình vectơ của <span class=\"math inline\">\\(C_1\\)</span>, tính vectơ tiếp tuyến với <span class=\"math inline\">\\(C_1\\)</span> tại <span class=\"math inline\">\\(P\\)</span>, rồi tìm hệ số góc tiếp tuyến với <span class=\"math inline\">\\(C_1\\)</span> tại <span class=\"math inline\">\\(P\\)</span> trong mặt phẳng <span class=\"math inline\">\\(y=1\\)</span>.</p>\n<p>(b) Dùng phương pháp tương tự kiểm tra <span class=\"math inline\">\\(f_y(1,1)=-4\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-3-77c8b8d3/ex75.png\" alt=\"image\" /><br />\nCác đường cong và tiếp tuyến dùng trong Bài 75.</p>\n</div>\n"
+    },
+    {
+      "number": 76,
+      "content": "<p><strong>76.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(u=e^{a_1x_1+a_2x_2+\\cdots+a_nx_n}\\)</span>, trong đó <span class=\"math inline\">\\(a_1^2+a_2^2+\\cdots+a_n^2=1\\)</span>, hãy chứng minh <span class=\"math display\">\\[\\frac{\\partial^2u}{\\partial x_1^2}+\\frac{\\partial^2u}{\\partial x_2^2}+\\cdots+\\frac{\\partial^2u}{\\partial x_n^2}=u.\\]</span></p>\n"
+    },
+    {
+      "number": 77,
+      "content": "<p><strong>77.</strong></p>\n<p>Chứng minh hàm <span class=\"math inline\">\\(u=u(x,t)\\)</span> là nghiệm của phương trình sóng <span class=\"math inline\">\\(u_{tt}=a^2u_{xx}\\)</span>.</p>\n<ol>\n<li><p><span class=\"math inline\">\\(u=\\sin(kx)\\sin(akt)\\)</span>.</p></li>\n<li><p><span class=\"math inline\">\\(u=t/(a^2t^2-x^2)\\)</span>.</p></li>\n<li><p><span class=\"math inline\">\\(u=(x-at)^6+(x+at)^6\\)</span>.</p></li>\n<li><p><span class=\"math inline\">\\(u=\\sin(x-at)+\\ln(x+at)\\)</span>.</p></li>\n</ol>\n"
+    },
+    {
+      "number": 78,
+      "content": "<p><strong>78.</strong></p>\n<p>Xác định mỗi hàm sau có phải là nghiệm của phương trình Laplace <span class=\"math inline\">\\(u_{xx}+u_{yy}=0\\)</span> hay không.</p>\n<ol>\n<li><p><span class=\"math inline\">\\(u=x^2+y^2\\)</span>.</p></li>\n<li><p><span class=\"math inline\">\\(u=x^2-y^2\\)</span>.</p></li>\n<li><p><span class=\"math inline\">\\(u=x^3+3xy^2\\)</span>.</p></li>\n<li><p><span class=\"math inline\">\\(u=\\ln\\sqrt{x^2+y^2}\\)</span>.</p></li>\n<li><p><span class=\"math inline\">\\(u=\\sin x\\cosh y+\\cos x\\sinh y\\)</span>.</p></li>\n<li><p><span class=\"math inline\">\\(u=e^{-x}\\cos y-e^{-y}\\cos x\\)</span>.</p></li>\n</ol>\n"
+    },
+    {
+      "number": 79,
+      "content": "<p><strong>79.</strong></p>\n<p>Kiểm tra hàm <span class=\"math inline\">\\(u=1/\\sqrt{x^2+y^2+z^2}\\)</span> là nghiệm của phương trình Laplace ba chiều <span class=\"math inline\">\\(u_{xx}+u_{yy}+u_{zz}=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 80,
+      "content": "<p><strong>80.</strong></p>\n<p><strong>Phương trình nhiệt.</strong> Kiểm tra hàm <span class=\"math inline\">\\(u=e^{-\\alpha^2k^2t}\\sin kx\\)</span> là nghiệm của phương trình dẫn nhiệt <span class=\"math inline\">\\(u_t=\\alpha^2u_{xx}\\)</span>.</p>\n"
+    },
+    {
+      "number": 81,
+      "content": "<p><strong>81.</strong></p>\n<p><strong>Phương trình khuếch tán.</strong> Phương trình khuếch tán <span class=\"math display\">\\[\\frac{\\partial c}{\\partial t}=D\\frac{\\partial^2c}{\\partial x^2},\\]</span> trong đó <span class=\"math inline\">\\(D\\)</span> là hằng số dương, mô tả sự khuếch tán nhiệt qua vật rắn, nồng độ chất ô nhiễm tại thời điểm <span class=\"math inline\">\\(t\\)</span> ở khoảng cách <span class=\"math inline\">\\(x\\)</span> từ nguồn ô nhiễm, hoặc sự xâm nhập của loài ngoại lai vào môi trường sống mới. Kiểm tra hàm <span class=\"math display\">\\[c(x,t)=\\frac1{\\sqrt{4\\pi Dt}}e^{-x^2/(4Dt)}\\]</span> là nghiệm của phương trình khuếch tán.</p>\n"
+    },
+    {
+      "number": 82,
+      "content": "<p><strong>82.</strong></p>\n<p>Nhiệt độ tại điểm <span class=\"math inline\">\\((x,y)\\)</span> trên một tấm kim loại phẳng được cho bởi <span class=\"math inline\">\\(T(x,y)=60/(1+x^2+y^2)\\)</span>, trong đó <span class=\"math inline\">\\(T\\)</span> tính bằng <span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>, còn <span class=\"math inline\">\\(x,y\\)</span> tính bằng mét. Tìm tốc độ biến thiên của nhiệt độ theo khoảng cách tại <span class=\"math inline\">\\((2,1)\\)</span>: (a) theo hướng <span class=\"math inline\">\\(x\\)</span>; (b) theo hướng <span class=\"math inline\">\\(y\\)</span>.</p>\n"
+    },
+    {
+      "number": 83,
+      "content": "<p><strong>83.</strong></p>\n<p>Điện trở tương đương <span class=\"math inline\">\\(R\\)</span> của ba dây dẫn có điện trở <span class=\"math inline\">\\(R_1,R_2,R_3\\)</span> mắc song song được cho bởi <span class=\"math display\">\\[\\frac1R=\\frac1{R_1}+\\frac1{R_2}+\\frac1{R_3}.\\]</span> Tìm <span class=\"math inline\">\\(\\partial R/\\partial R_1\\)</span>.</p>\n"
+    },
+    {
+      "number": 84,
+      "content": "<p><strong>84.</strong></p>\n<p><strong>Định luật khí lý tưởng.</strong> Định luật khí đối với khối lượng cố định <span class=\"math inline\">\\(m\\)</span> của khí lý tưởng ở nhiệt độ tuyệt đối <span class=\"math inline\">\\(T\\)</span>, áp suất <span class=\"math inline\">\\(P\\)</span> và thể tích <span class=\"math inline\">\\(V\\)</span> là <span class=\"math inline\">\\(PV=mRT\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là hằng số khí.</p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(\\displaystyle\\frac{\\partial P}{\\partial V}\\frac{\\partial V}{\\partial T}\\frac{\\partial T}{\\partial P}=-1\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(\\displaystyle T\\frac{\\partial P}{\\partial T}\\frac{\\partial V}{\\partial T}=mR\\)</span>.</p>\n"
+    },
+    {
+      "number": 85,
+      "content": "<p><strong>85.</strong></p>\n<p><strong>Phương trình Van der Waals.</strong> Phương trình Van der Waals đối với <span class=\"math inline\">\\(n\\)</span> mol khí là <span class=\"math display\">\\[\\left(P+\\frac{n^2a}{V^2}\\right)(V-nb)=nRT,\\]</span> trong đó <span class=\"math inline\">\\(P\\)</span> là áp suất, <span class=\"math inline\">\\(V\\)</span> là thể tích, <span class=\"math inline\">\\(T\\)</span> là nhiệt độ khí. Hằng số <span class=\"math inline\">\\(R\\)</span> là hằng số khí phổ quát, còn <span class=\"math inline\">\\(a,b\\)</span> là các hằng số dương đặc trưng cho từng khí. Tính <span class=\"math inline\">\\(\\partial T/\\partial P\\)</span> và <span class=\"math inline\">\\(\\partial P/\\partial V\\)</span>.</p>\n"
+    },
+    {
+      "number": 86,
+      "content": "<p><strong>86.</strong></p>\n<p>Chỉ số gió lạnh được mô hình hóa bởi hàm <span class=\"math display\">\\[W=13{,}12+0{,}6215T-11{,}37v^{0{,}16}+0{,}3965Tv^{0{,}16},\\]</span> trong đó <span class=\"math inline\">\\(T\\)</span> là nhiệt độ (<span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>) và <span class=\"math inline\">\\(v\\)</span> là tốc độ gió (<span class=\"math inline\">\\(\\mathrm{km/h}\\)</span>). Khi <span class=\"math inline\">\\(T=-15^\\circ\\mathrm C\\)</span> và <span class=\"math inline\">\\(v=30\\,\\mathrm{km/h}\\)</span>, bạn dự đoán nhiệt độ cảm nhận <span class=\"math inline\">\\(W\\)</span> giảm bao nhiêu nếu nhiệt độ thực tế giảm <span class=\"math inline\">\\(1^\\circ\\mathrm C\\)</span>? Nếu tốc độ gió tăng <span class=\"math inline\">\\(1\\,\\mathrm{km/h}\\)</span> thì sao?</p>\n"
+    },
+    {
+      "number": 87,
+      "content": "<p><strong>87.</strong></p>\n<p>Một mô hình diện tích bề mặt cơ thể người được cho bởi hàm <span class=\"math display\">\\[S=f(w,h)=0{,}1091w^{0{,}425}h^{0{,}725},\\]</span> trong đó <span class=\"math inline\">\\(w\\)</span> là cân nặng (pound), <span class=\"math inline\">\\(h\\)</span> là chiều cao (inch), còn <span class=\"math inline\">\\(S\\)</span> tính bằng feet vuông. Tính và diễn giải các đạo hàm riêng:</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\frac{\\partial S}{\\partial w}(160,70)\\)</span>; (b) <span class=\"math inline\">\\(\\displaystyle\\frac{\\partial S}{\\partial h}(160,70)\\)</span>.</p>\n"
+    },
+    {
+      "number": 88,
+      "content": "<p><strong>88.</strong></p>\n<p>Một định luật Poiseuille phát biểu rằng sức cản đối với máu chảy qua động mạch là <span class=\"math display\">\\[R=C\\frac L{r^4},\\]</span> trong đó <span class=\"math inline\">\\(L,r\\)</span> là chiều dài và bán kính động mạch, còn <span class=\"math inline\">\\(C\\)</span> là hằng số dương do độ nhớt của máu quyết định. Tính và diễn giải <span class=\"math inline\">\\(\\partial R/\\partial L\\)</span>, <span class=\"math inline\">\\(\\partial R/\\partial r\\)</span>.</p>\n"
+    },
+    {
+      "number": 89,
+      "content": "<p><strong>89.</strong></p>\n<p>Trong dự án sau §4.7, công suất cần thiết của chim khi vỗ cánh được biểu diễn là <span class=\"math display\">\\[P(v,x,m)=Av^3+\\frac{B(mg/x)^2}v,\\]</span> trong đó <span class=\"math inline\">\\(A,B\\)</span> là các hằng số đặc trưng cho loài chim, <span class=\"math inline\">\\(v\\)</span> là vận tốc chim, <span class=\"math inline\">\\(m\\)</span> là khối lượng chim và <span class=\"math inline\">\\(x\\)</span> là tỉ phần thời gian bay dành cho việc vỗ cánh. Tính và diễn giải <span class=\"math inline\">\\(\\partial P/\\partial v\\)</span>, <span class=\"math inline\">\\(\\partial P/\\partial x\\)</span>, <span class=\"math inline\">\\(\\partial P/\\partial m\\)</span>.</p>\n"
+    },
+    {
+      "number": 90,
+      "content": "<p><strong>90.</strong></p>\n<p>Trong một nghiên cứu về sự thâm nhập của băng giá, người ta thấy nhiệt độ <span class=\"math inline\">\\(T\\)</span> tại thời điểm <span class=\"math inline\">\\(t\\)</span> (ngày) ở độ sâu <span class=\"math inline\">\\(x\\)</span> (feet) có thể được mô hình hóa bởi hàm <span class=\"math display\">\\[T(x,t)=T_0+T_1e^{-\\lambda x}\\sin(\\omega t-\\lambda x),\\]</span> trong đó <span class=\"math inline\">\\(\\omega=2\\pi/365\\)</span> và <span class=\"math inline\">\\(\\lambda\\)</span> là hằng số dương.</p>\n<ol>\n<li><p>Tìm <span class=\"math inline\">\\(\\partial T/\\partial x\\)</span>. Nó có ý nghĩa vật lý gì?</p></li>\n<li><p>Tìm <span class=\"math inline\">\\(\\partial T/\\partial t\\)</span>. Nó có ý nghĩa vật lý gì?</p></li>\n<li><p>Chứng minh <span class=\"math inline\">\\(T\\)</span> thỏa mãn phương trình nhiệt <span class=\"math inline\">\\(T_t=kT_{xx}\\)</span> với một hằng số <span class=\"math inline\">\\(k\\)</span> nào đó.</p></li>\n<li><p>Vẽ đồ thị <span class=\"math inline\">\\(T(x,t)\\)</span> với <span class=\"math inline\">\\(\\lambda=0{,}2\\)</span>, <span class=\"math inline\">\\(T_0=0\\)</span>, <span class=\"math inline\">\\(T_1=10\\)</span>. (Dùng công cụ đồ thị.)</p></li>\n<li><p>Số hạng <span class=\"math inline\">\\(-\\lambda x\\)</span> trong biểu thức <span class=\"math inline\">\\(\\sin(\\omega t-\\lambda x)\\)</span> có ý nghĩa vật lý gì?</p></li>\n</ol>\n"
+    },
+    {
+      "number": 91,
+      "content": "<p><strong>91.</strong></p>\n<p>Động năng của vật có khối lượng <span class=\"math inline\">\\(m\\)</span> và vận tốc <span class=\"math inline\">\\(v\\)</span> là <span class=\"math inline\">\\(K=\\tfrac12mv^2\\)</span>. Chứng minh <span class=\"math display\">\\[\\frac{\\partial K}{\\partial m}\\frac{\\partial^2K}{\\partial v^2}=K.\\]</span></p>\n"
+    },
+    {
+      "number": 92,
+      "content": "<p><strong>92.</strong></p>\n<p>Năng lượng trung bình <span class=\"math inline\">\\(E\\)</span> (kcal) cần để một con thằn lằn đi bộ hoặc chạy quãng đường <span class=\"math inline\">\\(1\\,\\mathrm{km}\\)</span> được mô hình hóa bởi <span class=\"math display\">\\[E(m,v)=2{,}65m^{0{,}66}+\\frac{3{,}5m^{0{,}75}}v,\\]</span> trong đó <span class=\"math inline\">\\(m\\)</span> là khối lượng cơ thể thằn lằn (gam) và <span class=\"math inline\">\\(v\\)</span> là tốc độ (<span class=\"math inline\">\\(\\mathrm{km/h}\\)</span>). Tính <span class=\"math inline\">\\(E_m(400,8)\\)</span>, <span class=\"math inline\">\\(E_v(400,8)\\)</span> và diễn giải kết quả.</p>\n<p><em>Nguồn:</em> C. Robbins, <em>Wildlife Feeding and Nutrition</em>, ấn bản 2 (San Diego: Academic Press, 1993).</p>\n"
+    },
+    {
+      "number": 93,
+      "content": "<p><strong>93.</strong></p>\n<p>Ellipsoid <span class=\"math inline\">\\(4x^2+2y^2+z^2=16\\)</span> cắt mặt phẳng <span class=\"math inline\">\\(y=2\\)</span> theo một ellipse. Tìm phương trình tham số của tiếp tuyến với ellipse tại <span class=\"math inline\">\\((1,2,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 94,
+      "content": "<p><strong>94.</strong></p>\n<p>Paraboloid <span class=\"math inline\">\\(z=6-x-x^2-2y^2\\)</span> cắt mặt phẳng <span class=\"math inline\">\\(x=1\\)</span> theo một parabol. Tìm phương trình tham số của tiếp tuyến với parabol tại <span class=\"math inline\">\\((1,2,-4)\\)</span>. Dùng máy tính vẽ paraboloid, parabol và tiếp tuyến trên cùng một màn hình.</p>\n"
+    },
+    {
+      "number": 95,
+      "content": "<p><strong>95.</strong></p>\n<p>Có người nói rằng tồn tại hàm <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng <span class=\"math inline\">\\(f_x(x,y)=x+4y\\)</span> và <span class=\"math inline\">\\(f_y(x,y)=3x-y\\)</span>. Bạn có nên tin điều đó không?</p>\n"
+    },
+    {
+      "number": 96,
+      "content": "<p><strong>96.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(a,b,c\\)</span> là các cạnh của tam giác và <span class=\"math inline\">\\(A,B,C\\)</span> là các góc đối diện, hãy tìm <span class=\"math inline\">\\(\\partial A/\\partial a\\)</span>, <span class=\"math inline\">\\(\\partial A/\\partial b\\)</span>, <span class=\"math inline\">\\(\\partial A/\\partial c\\)</span> bằng cách lấy đạo hàm ẩn định luật cosin.</p>\n"
+    },
+    {
+      "number": 97,
+      "content": "<p><strong>97.</strong></p>\n<p>Dùng định lý Clairaut chứng minh rằng nếu các đạo hàm riêng cấp ba của <span class=\"math inline\">\\(f\\)</span> liên tục, thì <span class=\"math display\">\\[f_{xyy}=f_{yxy}=f_{yyx}.\\]</span></p>\n"
+    },
+    {
+      "number": 98,
+      "content": "<p><strong>98.</strong></p>\n<p>(a) Một hàm hai biến có bao nhiêu đạo hàm riêng cấp <span class=\"math inline\">\\(n\\)</span>?</p>\n<p>(b) Nếu tất cả các đạo hàm riêng này liên tục, có thể có bao nhiêu đạo hàm khác nhau?</p>\n<p>(c) Trả lời câu (a) đối với hàm ba biến.</p>\n"
+    },
+    {
+      "number": 99,
+      "content": "<p><strong>99.</strong></p>\n<p>Nếu <span class=\"math display\">\\[f(x,y)=x(x^2+y^2)^{-3/2}e^{\\sin(x^2y)},\\]</span> hãy tìm <span class=\"math inline\">\\(f_x(1,0)\\)</span>. [Gợi ý: Thay vì tìm <span class=\"math inline\">\\(f_x(x,y)\\)</span> trước, chú ý rằng dùng Phương trình 1 hoặc Phương trình 2 sẽ dễ hơn.]</p>\n"
+    },
+    {
+      "number": 100,
+      "content": "<p><strong>100.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x,y)=\\sqrt[3]{x^3+y^3}\\)</span>, hãy tìm <span class=\"math inline\">\\(f_x(0,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 101,
+      "content": "<p><strong>101.</strong></p>\n<p>Cho <span class=\"math display\">\\[f(x,y)=\\begin{cases}\\dfrac{x^3y-xy^3}{x^2+y^2},&amp;(x,y)\\ne(0,0),\\\\0,&amp;(x,y)=(0,0).\\end{cases}\\]</span></p>\n<ol>\n<li><p>Vẽ đồ thị <span class=\"math inline\">\\(f\\)</span>. (Dùng công cụ đồ thị.)</p></li>\n<li><p>Tìm <span class=\"math inline\">\\(f_x(x,y)\\)</span> và <span class=\"math inline\">\\(f_y(x,y)\\)</span> khi <span class=\"math inline\">\\((x,y)\\ne(0,0)\\)</span>.</p></li>\n<li><p>Tìm <span class=\"math inline\">\\(f_x(0,0)\\)</span> và <span class=\"math inline\">\\(f_y(0,0)\\)</span> bằng các Phương trình 2 và 3.</p></li>\n<li><p>Chứng minh <span class=\"math inline\">\\(f_{xy}(0,0)=-1\\)</span> và <span class=\"math inline\">\\(f_{yx}(0,0)=1\\)</span>.</p></li>\n<li><p>Kết quả câu (d) có mâu thuẫn với định lý Clairaut không? Dùng đồ thị <span class=\"math inline\">\\(f_{xy}\\)</span> và <span class=\"math inline\">\\(f_{yx}\\)</span> minh họa câu trả lời.</p></li>\n</ol>\n"
+    },
+    {
+      "number": 102,
+      "title": "Dự án khám phá — Câu 1",
+      "content": "<p><strong>Dự án khám phá — Suy ra hàm sản xuất Cobb–Douglas — Câu 1</strong></p>\n<p>Trong Ví dụ 14.1.4, ta đã mô tả công trình của Cobb và Douglas về mô hình hóa tổng sản lượng <span class=\"math inline\">\\(P\\)</span> của một hệ thống kinh tế như hàm của lượng lao động <span class=\"math inline\">\\(L\\)</span> và vốn đầu tư <span class=\"math inline\">\\(K\\)</span>. Nếu ký hiệu hàm sản xuất là <span class=\"math inline\">\\(P=P(L,K)\\)</span>, thì <span class=\"math inline\">\\(\\partial P/\\partial L\\)</span>, tốc độ biến thiên của sản lượng theo lượng lao động, được gọi là <strong>năng suất biên của lao động</strong>. Tương tự, <span class=\"math inline\">\\(\\partial P/\\partial K\\)</span> là <strong>năng suất biên của vốn</strong>.</p>\n<p>Ở đây ta dùng các đạo hàm riêng này để chỉ ra dạng cụ thể của mô hình Cobb–Douglas được suy ra từ các giả thiết sau của họ về nền kinh tế.</p>\n<ol>\n<li><p>Nếu lao động hoặc vốn bằng không, sản lượng cũng bằng không.</p></li>\n<li><p>Năng suất biên của lao động tỉ lệ với sản lượng trên một đơn vị lao động (<span class=\"math inline\">\\(P/L\\)</span>).</p></li>\n<li><p>Năng suất biên của vốn tỉ lệ với sản lượng trên một đơn vị vốn (<span class=\"math inline\">\\(P/K\\)</span>).</p></li>\n</ol>\n<p>Giả thiết (ii) nói rằng <span class=\"math display\">\\[\\frac{\\partial P}{\\partial L}=\\alpha\\frac PL\\]</span> với hằng số <span class=\"math inline\">\\(\\alpha\\)</span> nào đó. Nếu giữ <span class=\"math inline\">\\(K\\)</span> cố định (<span class=\"math inline\">\\(K=K_0\\)</span>), thì phương trình đạo hàm riêng này trở thành phương trình vi phân thường <span class=\"math display\">\\[\\frac{dP}{dL}=\\alpha\\frac PL.\\]</span> Giải phương trình tách biến này bằng phương pháp ở §9.3 để thu được <span class=\"math inline\">\\(P(L,K_0)=C_1(K_0)L^\\alpha\\)</span>, trong đó hằng số <span class=\"math inline\">\\(C_1\\)</span> được viết là <span class=\"math inline\">\\(C_1(K_0)\\)</span> vì nó có thể phụ thuộc vào giá trị <span class=\"math inline\">\\(K_0\\)</span>.</p>\n"
+    },
+    {
+      "number": 103,
+      "title": "Dự án khám phá — Câu 2",
+      "content": "<p><strong>Dự án khám phá — Suy ra hàm sản xuất Cobb–Douglas — Câu 2</strong></p>\n<p>Trong Ví dụ 14.1.4, ta đã mô tả công trình của Cobb và Douglas về mô hình hóa tổng sản lượng <span class=\"math inline\">\\(P\\)</span> của một hệ thống kinh tế như hàm của lượng lao động <span class=\"math inline\">\\(L\\)</span> và vốn đầu tư <span class=\"math inline\">\\(K\\)</span>. Nếu ký hiệu hàm sản xuất là <span class=\"math inline\">\\(P=P(L,K)\\)</span>, thì <span class=\"math inline\">\\(\\partial P/\\partial L\\)</span>, tốc độ biến thiên của sản lượng theo lượng lao động, được gọi là <strong>năng suất biên của lao động</strong>. Tương tự, <span class=\"math inline\">\\(\\partial P/\\partial K\\)</span> là <strong>năng suất biên của vốn</strong>.</p>\n<p>Ở đây ta dùng các đạo hàm riêng này để chỉ ra dạng cụ thể của mô hình Cobb–Douglas được suy ra từ các giả thiết sau của họ về nền kinh tế.</p>\n<ol>\n<li><p>Nếu lao động hoặc vốn bằng không, sản lượng cũng bằng không.</p></li>\n<li><p>Năng suất biên của lao động tỉ lệ với sản lượng trên một đơn vị lao động (<span class=\"math inline\">\\(P/L\\)</span>).</p></li>\n<li><p>Năng suất biên của vốn tỉ lệ với sản lượng trên một đơn vị vốn (<span class=\"math inline\">\\(P/K\\)</span>).</p></li>\n</ol>\n<p>Tương tự, chứng minh giả thiết (iii) suy ra rằng nếu giữ <span class=\"math inline\">\\(L\\)</span> cố định (<span class=\"math inline\">\\(L=L_0\\)</span>), thì <span class=\"math inline\">\\(P(L_0,K)=C_2(L_0)K^\\beta\\)</span>.</p>\n"
+    },
+    {
+      "number": 104,
+      "title": "Dự án khám phá — Câu 3",
+      "content": "<p><strong>Dự án khám phá — Suy ra hàm sản xuất Cobb–Douglas — Câu 3</strong></p>\n<p>Trong Ví dụ 14.1.4, ta đã mô tả công trình của Cobb và Douglas về mô hình hóa tổng sản lượng <span class=\"math inline\">\\(P\\)</span> của một hệ thống kinh tế như hàm của lượng lao động <span class=\"math inline\">\\(L\\)</span> và vốn đầu tư <span class=\"math inline\">\\(K\\)</span>. Nếu ký hiệu hàm sản xuất là <span class=\"math inline\">\\(P=P(L,K)\\)</span>, thì <span class=\"math inline\">\\(\\partial P/\\partial L\\)</span>, tốc độ biến thiên của sản lượng theo lượng lao động, được gọi là <strong>năng suất biên của lao động</strong>. Tương tự, <span class=\"math inline\">\\(\\partial P/\\partial K\\)</span> là <strong>năng suất biên của vốn</strong>.</p>\n<p>Ở đây ta dùng các đạo hàm riêng này để chỉ ra dạng cụ thể của mô hình Cobb–Douglas được suy ra từ các giả thiết sau của họ về nền kinh tế.</p>\n<ol>\n<li><p>Nếu lao động hoặc vốn bằng không, sản lượng cũng bằng không.</p></li>\n<li><p>Năng suất biên của lao động tỉ lệ với sản lượng trên một đơn vị lao động (<span class=\"math inline\">\\(P/L\\)</span>).</p></li>\n<li><p>Năng suất biên của vốn tỉ lệ với sản lượng trên một đơn vị vốn (<span class=\"math inline\">\\(P/K\\)</span>).</p></li>\n</ol>\n<p>So sánh kết quả ở Câu 1 và 2 để kết luận <span class=\"math display\">\\[P(L,K)=bL^\\alpha K^\\beta,\\]</span> trong đó <span class=\"math inline\">\\(b\\)</span> là hằng số không phụ thuộc cả <span class=\"math inline\">\\(L\\)</span> lẫn <span class=\"math inline\">\\(K\\)</span>. Cobb và Douglas giả thiết <span class=\"math inline\">\\(\\alpha+\\beta=1\\)</span>, nên <span class=\"math display\">\\[P(L,K)=bL^\\alpha K^{1-\\alpha}.\\]</span> Trong trường hợp này, nếu cả lao động và vốn cùng tăng lên <span class=\"math inline\">\\(m\\)</span> lần, thì sản lượng tăng lên bao nhiêu lần?</p>\n"
+    },
+    {
+      "number": 105,
+      "title": "Dự án khám phá — Câu 4",
+      "content": "<p><strong>Dự án khám phá — Suy ra hàm sản xuất Cobb–Douglas — Câu 4</strong></p>\n<p>Trong Ví dụ 14.1.4, ta đã mô tả công trình của Cobb và Douglas về mô hình hóa tổng sản lượng <span class=\"math inline\">\\(P\\)</span> của một hệ thống kinh tế như hàm của lượng lao động <span class=\"math inline\">\\(L\\)</span> và vốn đầu tư <span class=\"math inline\">\\(K\\)</span>. Nếu ký hiệu hàm sản xuất là <span class=\"math inline\">\\(P=P(L,K)\\)</span>, thì <span class=\"math inline\">\\(\\partial P/\\partial L\\)</span>, tốc độ biến thiên của sản lượng theo lượng lao động, được gọi là <strong>năng suất biên của lao động</strong>. Tương tự, <span class=\"math inline\">\\(\\partial P/\\partial K\\)</span> là <strong>năng suất biên của vốn</strong>.</p>\n<p>Ở đây ta dùng các đạo hàm riêng này để chỉ ra dạng cụ thể của mô hình Cobb–Douglas được suy ra từ các giả thiết sau của họ về nền kinh tế.</p>\n<ol>\n<li><p>Nếu lao động hoặc vốn bằng không, sản lượng cũng bằng không.</p></li>\n<li><p>Năng suất biên của lao động tỉ lệ với sản lượng trên một đơn vị lao động (<span class=\"math inline\">\\(P/L\\)</span>).</p></li>\n<li><p>Năng suất biên của vốn tỉ lệ với sản lượng trên một đơn vị vốn (<span class=\"math inline\">\\(P/K\\)</span>).</p></li>\n</ol>\n<p>Chứng minh <span class=\"math inline\">\\(P(L,K)=bL^\\alpha K^{1-\\alpha}\\)</span> thỏa mãn phương trình đạo hàm riêng <span class=\"math display\">\\[L\\frac{\\partial P}{\\partial L}+K\\frac{\\partial P}{\\partial K}=P.\\]</span></p>\n"
+    },
+    {
+      "number": 106,
+      "title": "Dự án khám phá — Câu 5",
+      "content": "<p><strong>Dự án khám phá — Suy ra hàm sản xuất Cobb–Douglas — Câu 5</strong></p>\n<p>Trong Ví dụ 14.1.4, ta đã mô tả công trình của Cobb và Douglas về mô hình hóa tổng sản lượng <span class=\"math inline\">\\(P\\)</span> của một hệ thống kinh tế như hàm của lượng lao động <span class=\"math inline\">\\(L\\)</span> và vốn đầu tư <span class=\"math inline\">\\(K\\)</span>. Nếu ký hiệu hàm sản xuất là <span class=\"math inline\">\\(P=P(L,K)\\)</span>, thì <span class=\"math inline\">\\(\\partial P/\\partial L\\)</span>, tốc độ biến thiên của sản lượng theo lượng lao động, được gọi là <strong>năng suất biên của lao động</strong>. Tương tự, <span class=\"math inline\">\\(\\partial P/\\partial K\\)</span> là <strong>năng suất biên của vốn</strong>.</p>\n<p>Ở đây ta dùng các đạo hàm riêng này để chỉ ra dạng cụ thể của mô hình Cobb–Douglas được suy ra từ các giả thiết sau của họ về nền kinh tế.</p>\n<ol>\n<li><p>Nếu lao động hoặc vốn bằng không, sản lượng cũng bằng không.</p></li>\n<li><p>Năng suất biên của lao động tỉ lệ với sản lượng trên một đơn vị lao động (<span class=\"math inline\">\\(P/L\\)</span>).</p></li>\n<li><p>Năng suất biên của vốn tỉ lệ với sản lượng trên một đơn vị vốn (<span class=\"math inline\">\\(P/K\\)</span>).</p></li>\n</ol>\n<p>Cobb và Douglas dùng hàm <span class=\"math inline\">\\(P(L,K)=1{,}01L^{0{,}75}K^{0{,}25}\\)</span> để mô hình hóa nền kinh tế Hoa Kỳ từ năm 1899 đến 1922. Tìm năng suất biên của lao động và năng suất biên của vốn năm 1920, khi <span class=\"math inline\">\\(L=194\\)</span>, <span class=\"math inline\">\\(K=407\\)</span>, rồi diễn giải kết quả. Trong năm đó, tăng vốn đầu tư hay tăng chi tiêu cho lao động sẽ có lợi hơn cho sản lượng?</p>\n"
+    }
+  ]
+}

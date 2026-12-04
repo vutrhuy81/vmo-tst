@@ -1,0 +1,312 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Các đường mức của áp suất khí quyển (milibar) được cho ở thời điểm 6 giờ sáng một ngày tháng Mười Một. Một vùng áp thấp sâu có áp suất <span class=\"math inline\">\\(972\\,\\mathrm{mb}\\)</span> đang di chuyển qua đông bắc Iowa. Khoảng cách dọc đoạn màu đỏ từ K (Kearney, Nebraska) đến S (Sioux City, Iowa) là <span class=\"math inline\">\\(300\\,\\mathrm{km}\\)</span>. Ước lượng đạo hàm theo hướng của hàm áp suất tại Kearney theo hướng Sioux City. Đơn vị của đạo hàm theo hướng là gì?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-6-41600c2c/ex01.png\" alt=\"image\" /><br />\nBản đồ áp suất ở Bài 1; đoạn KS dài <span class=\"math inline\">\\(300\\,\\mathrm{km}\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Bản đồ đường mức biểu diễn nhiệt độ cực đại trung bình tháng Mười Một năm 2004 (độ Celsius). Ước lượng đạo hàm theo hướng của hàm nhiệt độ tại Dubbo, New South Wales, theo hướng Sydney. Đơn vị là gì?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-6-41600c2c/ex02.png\" alt=\"image\" /><br />\nBản đồ nhiệt độ ở Bài 2; thang khoảng cách tính bằng kilômét.</p>\n</div>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Chỉ số gió lạnh <span class=\"math inline\">\\(W\\)</span> là nhiệt độ cảm nhận khi nhiệt độ thực tế là <span class=\"math inline\">\\(T\\)</span> và tốc độ gió là <span class=\"math inline\">\\(v\\)</span>, nên có thể viết <span class=\"math inline\">\\(W=f(T,v)\\)</span>. Bảng giá trị sau trích từ Bảng 1 ở §14.1. Dùng bảng ước lượng <span class=\"math inline\">\\(D_{\\mathbf u}f(-20,30)\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf u=(\\mathbf i+\\mathbf j)/\\sqrt2\\)</span>.</p>\n<div class=\"center\">\n<p>Tốc độ gió <span class=\"math inline\">\\(v\\)</span> (<span class=\"math inline\">\\(\\mathrm{km/h}\\)</span>); nhiệt độ thực tế <span class=\"math inline\">\\(T\\)</span> (<span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>).</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(T\\backslash v\\)</span></th>\n<th style=\"text-align: right;\">20</th>\n<th style=\"text-align: right;\">30</th>\n<th style=\"text-align: right;\">40</th>\n<th style=\"text-align: right;\">50</th>\n<th style=\"text-align: right;\">60</th>\n<th style=\"text-align: right;\">70</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">-10</td>\n<td style=\"text-align: right;\">-18</td>\n<td style=\"text-align: right;\">-20</td>\n<td style=\"text-align: right;\">-21</td>\n<td style=\"text-align: right;\">-22</td>\n<td style=\"text-align: right;\">-23</td>\n<td style=\"text-align: right;\">-23</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">-15</td>\n<td style=\"text-align: right;\">-24</td>\n<td style=\"text-align: right;\">-26</td>\n<td style=\"text-align: right;\">-27</td>\n<td style=\"text-align: right;\">-29</td>\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-30</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">-20</td>\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-33</td>\n<td style=\"text-align: right;\">-34</td>\n<td style=\"text-align: right;\">-35</td>\n<td style=\"text-align: right;\">-36</td>\n<td style=\"text-align: right;\">-37</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">-25</td>\n<td style=\"text-align: right;\">-37</td>\n<td style=\"text-align: right;\">-39</td>\n<td style=\"text-align: right;\">-41</td>\n<td style=\"text-align: right;\">-42</td>\n<td style=\"text-align: right;\">-43</td>\n<td style=\"text-align: right;\">-44</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (4–7):</em> Tìm đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho theo hướng xác định bởi góc <span class=\"math inline\">\\(\\theta\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=xy^3-x^2\\)</span>, <span class=\"math inline\">\\((1,2)\\)</span>, <span class=\"math inline\">\\(\\theta=\\pi/3\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (4–7):</em> Tìm đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho theo hướng xác định bởi góc <span class=\"math inline\">\\(\\theta\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y\\cos(xy)\\)</span>, <span class=\"math inline\">\\((0,1)\\)</span>, <span class=\"math inline\">\\(\\theta=\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (4–7):</em> Tìm đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho theo hướng xác định bởi góc <span class=\"math inline\">\\(\\theta\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{2x+3y}\\)</span>, <span class=\"math inline\">\\((3,1)\\)</span>, <span class=\"math inline\">\\(\\theta=-\\pi/6\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (4–7):</em> Tìm đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho theo hướng xác định bởi góc <span class=\"math inline\">\\(\\theta\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\arctan(xy)\\)</span>, <span class=\"math inline\">\\((2,-3)\\)</span>, <span class=\"math inline\">\\(\\theta=3\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (8–12):</em> (a) Tìm gradient của <span class=\"math inline\">\\(f\\)</span>. (b) Tính gradient tại <span class=\"math inline\">\\(P\\)</span>. (c) Tìm tốc độ biến thiên của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\(P\\)</span> theo hướng vectơ <span class=\"math inline\">\\(\\mathbf u\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2e^y\\)</span>, <span class=\"math inline\">\\(P(3,0)\\)</span>, <span class=\"math inline\">\\(\\mathbf u=\\tfrac15(3\\mathbf i-4\\mathbf j)\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (8–12):</em> (a) Tìm gradient của <span class=\"math inline\">\\(f\\)</span>. (b) Tính gradient tại <span class=\"math inline\">\\(P\\)</span>. (c) Tìm tốc độ biến thiên của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\(P\\)</span> theo hướng vectơ <span class=\"math inline\">\\(\\mathbf u\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x/y\\)</span>, <span class=\"math inline\">\\(P(2,1)\\)</span>, <span class=\"math inline\">\\(\\mathbf u=\\tfrac35\\mathbf i+\\tfrac45\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (8–12):</em> (a) Tìm gradient của <span class=\"math inline\">\\(f\\)</span>. (b) Tính gradient tại <span class=\"math inline\">\\(P\\)</span>. (c) Tìm tốc độ biến thiên của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\(P\\)</span> theo hướng vectơ <span class=\"math inline\">\\(\\mathbf u\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2\\ln y\\)</span>, <span class=\"math inline\">\\(P(3,1)\\)</span>, <span class=\"math inline\">\\(\\mathbf u=-\\tfrac5{13}\\mathbf i+\\tfrac{12}{13}\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (8–12):</em> (a) Tìm gradient của <span class=\"math inline\">\\(f\\)</span>. (b) Tính gradient tại <span class=\"math inline\">\\(P\\)</span>. (c) Tìm tốc độ biến thiên của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\(P\\)</span> theo hướng vectơ <span class=\"math inline\">\\(\\mathbf u\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x^2yz-xyz^3\\)</span>, <span class=\"math inline\">\\(P(2,-1,1)\\)</span>, <span class=\"math inline\">\\(\\mathbf u=\\langle0,\\tfrac45,-\\tfrac35\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (8–12):</em> (a) Tìm gradient của <span class=\"math inline\">\\(f\\)</span>. (b) Tính gradient tại <span class=\"math inline\">\\(P\\)</span>. (c) Tìm tốc độ biến thiên của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\(P\\)</span> theo hướng vectơ <span class=\"math inline\">\\(\\mathbf u\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=y^2e^{xyz}\\)</span>, <span class=\"math inline\">\\(P(0,1,-1)\\)</span>, <span class=\"math inline\">\\(\\mathbf u=\\langle\\tfrac3{13},\\tfrac4{13},\\tfrac{12}{13}\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (13–19):</em> Tìm đạo hàm theo hướng của hàm tại điểm đã cho theo hướng vectơ <span class=\"math inline\">\\(\\mathbf v\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=e^x\\sin y\\)</span>, <span class=\"math inline\">\\((0,\\pi/3)\\)</span>, <span class=\"math inline\">\\(\\mathbf v=\\langle-6,8\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (13–19):</em> Tìm đạo hàm theo hướng của hàm tại điểm đã cho theo hướng vectơ <span class=\"math inline\">\\(\\mathbf v\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{x}{x^2+y^2}\\)</span>, <span class=\"math inline\">\\((1,2)\\)</span>, <span class=\"math inline\">\\(\\mathbf v=\\langle3,5\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (13–19):</em> Tìm đạo hàm theo hướng của hàm tại điểm đã cho theo hướng vectơ <span class=\"math inline\">\\(\\mathbf v\\)</span>.</p>\n<p><span class=\"math inline\">\\(g(s,t)=s\\sqrt t\\)</span>, <span class=\"math inline\">\\((2,4)\\)</span>, <span class=\"math inline\">\\(\\mathbf v=2\\mathbf i-\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (13–19):</em> Tìm đạo hàm theo hướng của hàm tại điểm đã cho theo hướng vectơ <span class=\"math inline\">\\(\\mathbf v\\)</span>.</p>\n<p><span class=\"math inline\">\\(g(u,v)=u^2e^{-v}\\)</span>, <span class=\"math inline\">\\((3,0)\\)</span>, <span class=\"math inline\">\\(\\mathbf v=3\\mathbf i+4\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (13–19):</em> Tìm đạo hàm theo hướng của hàm tại điểm đã cho theo hướng vectơ <span class=\"math inline\">\\(\\mathbf v\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x^2y+y^2z\\)</span>, <span class=\"math inline\">\\((1,2,3)\\)</span>, <span class=\"math inline\">\\(\\mathbf v=\\langle2,-1,2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (13–19):</em> Tìm đạo hàm theo hướng của hàm tại điểm đã cho theo hướng vectơ <span class=\"math inline\">\\(\\mathbf v\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=xy^2\\tan^{-1}z\\)</span>, <span class=\"math inline\">\\((2,1,1)\\)</span>, <span class=\"math inline\">\\(\\mathbf v=\\langle1,1,1\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (13–19):</em> Tìm đạo hàm theo hướng của hàm tại điểm đã cho theo hướng vectơ <span class=\"math inline\">\\(\\mathbf v\\)</span>.</p>\n<p><span class=\"math inline\">\\(h(r,s,t)=\\ln(3r+6s+9t)\\)</span>, <span class=\"math inline\">\\((1,1,1)\\)</span>, <span class=\"math inline\">\\(\\mathbf v=4\\mathbf i+12\\mathbf j+6\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p>Dùng hình ước lượng <span class=\"math inline\">\\(D_{\\mathbf u}f(2,2)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-6-41600c2c/ex20.png\" alt=\"image\" /><br />\nCác vectơ <span class=\"math inline\">\\(\\mathbf u\\)</span> và <span class=\"math inline\">\\(\\nabla f(2,2)\\)</span> ở Bài 20.</p>\n</div>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (21–25):</em> Tìm đạo hàm theo hướng của hàm tại <span class=\"math inline\">\\(P\\)</span> theo hướng điểm <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2y-y^3\\)</span>, <span class=\"math inline\">\\(P(1,2)\\)</span>, <span class=\"math inline\">\\(Q(-3,5)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (21–25):</em> Tìm đạo hàm theo hướng của hàm tại <span class=\"math inline\">\\(P\\)</span> theo hướng điểm <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x/y^2\\)</span>, <span class=\"math inline\">\\(P(3,-1)\\)</span>, <span class=\"math inline\">\\(Q(-2,11)\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (21–25):</em> Tìm đạo hàm theo hướng của hàm tại <span class=\"math inline\">\\(P\\)</span> theo hướng điểm <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{xy}\\)</span>, <span class=\"math inline\">\\(P(2,8)\\)</span>, <span class=\"math inline\">\\(Q(5,4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (21–25):</em> Tìm đạo hàm theo hướng của hàm tại <span class=\"math inline\">\\(P\\)</span> theo hướng điểm <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=xy^2z^3\\)</span>, <span class=\"math inline\">\\(P(2,1,1)\\)</span>, <span class=\"math inline\">\\(Q(0,-3,5)\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (21–25):</em> Tìm đạo hàm theo hướng của hàm tại <span class=\"math inline\">\\(P\\)</span> theo hướng điểm <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=xy-xy^2z^2\\)</span>, <span class=\"math inline\">\\(P(2,-1,1)\\)</span>, <span class=\"math inline\">\\(Q(5,1,7)\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p>Cho bản đồ đường mức của hàm <span class=\"math inline\">\\(f\\)</span>. Tại <span class=\"math inline\">\\(P,Q,R\\)</span>, vẽ mũi tên chỉ hướng vectơ gradient.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-6-41600c2c/ex26.png\" alt=\"image\" /><br />\nBản đồ đường mức ở Bài 26.</p>\n</div>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Tìm tốc độ biến thiên lớn nhất của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho và hướng đạt được tốc độ ấy.</p>\n<p><span class=\"math inline\">\\(f(x,y)=5xy^2\\)</span>, <span class=\"math inline\">\\((3,-2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Tìm tốc độ biến thiên lớn nhất của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho và hướng đạt được tốc độ ấy.</p>\n<p><span class=\"math inline\">\\(f(s,t)=\\dfrac{s}{s^2+t^2}\\)</span>, <span class=\"math inline\">\\((-1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Tìm tốc độ biến thiên lớn nhất của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho và hướng đạt được tốc độ ấy.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sin(xy)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Tìm tốc độ biến thiên lớn nhất của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho và hướng đạt được tốc độ ấy.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x\\ln(yz)\\)</span>, <span class=\"math inline\">\\((1,2,\\tfrac12)\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Tìm tốc độ biến thiên lớn nhất của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho và hướng đạt được tốc độ ấy.</p>\n<p><span class=\"math inline\">\\(f(x,y,z)=x/(y+z)\\)</span>, <span class=\"math inline\">\\((8,1,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Tìm tốc độ biến thiên lớn nhất của <span class=\"math inline\">\\(f\\)</span> tại điểm đã cho và hướng đạt được tốc độ ấy.</p>\n<p><span class=\"math inline\">\\(f(p,q,r)=\\arctan(pqr)\\)</span>, <span class=\"math inline\">\\((1,2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><strong>Hướng giảm nhanh nhất.</strong></p>\n<p>(a) Chứng minh hàm khả vi <span class=\"math inline\">\\(f\\)</span> giảm nhanh nhất tại <span class=\"math inline\">\\(\\mathbf x\\)</span> theo hướng ngược với vectơ gradient, tức theo hướng <span class=\"math inline\">\\(-\\nabla f(\\mathbf x)\\)</span>, và tốc độ giảm lớn nhất là <span class=\"math inline\">\\(-|\\nabla f(\\mathbf x)|\\)</span>.</p>\n<p>(b) Dùng kết quả câu (a) tìm hướng hàm <span class=\"math inline\">\\(f(x,y)=x^4y-x^2y^3\\)</span> giảm nhanh nhất tại <span class=\"math inline\">\\((2,-3)\\)</span>. Tốc độ giảm bằng bao nhiêu?</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Tìm các hướng mà đạo hàm theo hướng của <span class=\"math inline\">\\(f(x,y)=x^2+xy^3\\)</span> tại <span class=\"math inline\">\\((2,1)\\)</span> có giá trị <span class=\"math inline\">\\(2\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Tìm tất cả các điểm mà hướng có tốc độ biến thiên lớn nhất của hàm <span class=\"math inline\">\\(f(x,y)=x^2+y^2-2x-4y\\)</span> là <span class=\"math inline\">\\(\\mathbf i+\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Ở gần một phao, độ sâu hồ tại điểm có tọa độ <span class=\"math inline\">\\((x,y)\\)</span> là <span class=\"math inline\">\\(z=200+0{,}02x^2-0{,}001y^3\\)</span>, trong đó <span class=\"math inline\">\\(x,y,z\\)</span> tính bằng mét. Một ngư dân trên thuyền nhỏ xuất phát từ <span class=\"math inline\">\\((80,60)\\)</span> về phía phao đặt tại <span class=\"math inline\">\\((0,0)\\)</span>. Khi thuyền bắt đầu đi, nước phía dưới thuyền sâu hơn hay nông hơn? Giải thích.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p>Nhiệt độ <span class=\"math inline\">\\(T\\)</span> trong một quả cầu kim loại tỉ lệ nghịch với khoảng cách đến tâm cầu, lấy là gốc tọa độ. Nhiệt độ tại <span class=\"math inline\">\\((1,2,2)\\)</span> bằng <span class=\"math inline\">\\(120^\\circ\\)</span>.</p>\n<p>(a) Tìm tốc độ biến thiên của <span class=\"math inline\">\\(T\\)</span> tại <span class=\"math inline\">\\((1,2,2)\\)</span> theo hướng đến <span class=\"math inline\">\\((2,1,3)\\)</span>.</p>\n<p>(b) Chứng minh tại mọi điểm trong quả cầu, hướng tăng nhiệt độ nhanh nhất được cho bởi vectơ hướng về gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>Nhiệt độ tại điểm <span class=\"math inline\">\\((x,y,z)\\)</span> được cho bởi <span class=\"math display\">\\[T(x,y,z)=200e^{-x^2-3y^2-9z^2},\\]</span> trong đó <span class=\"math inline\">\\(T\\)</span> tính bằng <span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>, <span class=\"math inline\">\\(x,y,z\\)</span> bằng mét.</p>\n<p>(a) Tìm tốc độ biến thiên nhiệt độ tại <span class=\"math inline\">\\(P(2,-1,2)\\)</span> theo hướng đến <span class=\"math inline\">\\((3,-3,3)\\)</span>.</p>\n<p>(b) Nhiệt độ tăng nhanh nhất theo hướng nào tại <span class=\"math inline\">\\(P\\)</span>?</p>\n<p>(c) Tìm tốc độ tăng lớn nhất tại <span class=\"math inline\">\\(P\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>Giả sử trên một miền không gian, điện thế được cho bởi <span class=\"math inline\">\\(V(x,y,z)=5x^2-3xy+xyz\\)</span>.</p>\n<p>(a) Tìm tốc độ biến thiên điện thế tại <span class=\"math inline\">\\(P(3,4,5)\\)</span> theo hướng vectơ <span class=\"math inline\">\\(\\mathbf v=\\mathbf i+\\mathbf j-\\mathbf k\\)</span>.</p>\n<p>(b) Theo hướng nào <span class=\"math inline\">\\(V\\)</span> biến thiên nhanh nhất tại <span class=\"math inline\">\\(P\\)</span>?</p>\n<p>(c) Tốc độ biến thiên lớn nhất tại <span class=\"math inline\">\\(P\\)</span> bằng bao nhiêu?</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Giả sử bạn đang leo một ngọn đồi có hình dạng cho bởi phương trình <span class=\"math inline\">\\(z=1000-0{,}005x^2-0{,}01y^2\\)</span>, trong đó <span class=\"math inline\">\\(x,y,z\\)</span> tính bằng mét, và đang đứng tại <span class=\"math inline\">\\((60,40,966)\\)</span>. Chiều dương trục <span class=\"math inline\">\\(x\\)</span> chỉ về đông, chiều dương trục <span class=\"math inline\">\\(y\\)</span> chỉ về bắc.</p>\n<p>(a) Nếu đi thẳng về nam, bạn bắt đầu lên dốc hay xuống dốc? Với tốc độ nào?</p>\n<p>(b) Nếu đi về tây bắc, bạn bắt đầu lên dốc hay xuống dốc? Với tốc độ nào?</p>\n<p>(c) Theo hướng nào độ dốc lớn nhất? Tốc độ lên cao theo hướng ấy bằng bao nhiêu? Đường đi theo hướng ấy lúc đầu tạo với phương ngang góc bao nhiêu?</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Cho <span class=\"math inline\">\\(f\\)</span> là hàm hai biến có các đạo hàm riêng liên tục và xét <span class=\"math inline\">\\(A(1,3)\\)</span>, <span class=\"math inline\">\\(B(3,3)\\)</span>, <span class=\"math inline\">\\(C(1,7)\\)</span>, <span class=\"math inline\">\\(D(6,15)\\)</span>. Đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\(A\\)</span> theo hướng <span class=\"math inline\">\\(\\overrightarrow{AB}\\)</span> bằng <span class=\"math inline\">\\(3\\)</span>, và theo hướng <span class=\"math inline\">\\(\\overrightarrow{AC}\\)</span> bằng <span class=\"math inline\">\\(-6\\)</span>. Tìm đạo hàm theo hướng của <span class=\"math inline\">\\(f\\)</span> tại <span class=\"math inline\">\\(A\\)</span> theo hướng <span class=\"math inline\">\\(\\overrightarrow{AD}\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p>Cho bản đồ địa hình Công viên tỉnh Blue River Pine ở British Columbia. Vẽ các đường dốc xuống nhanh nhất từ điểm <span class=\"math inline\">\\(A\\)</span> (đi xuống hồ Mud) và từ điểm <span class=\"math inline\">\\(B\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-6-41600c2c/ex42.png\" alt=\"image\" /><br />\nBản đồ địa hình ở Bài 42.</p>\n</div>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Chứng minh phép lấy gradient của hàm có tính chất đã cho. Giả sử <span class=\"math inline\">\\(u,v\\)</span> là các hàm khả vi của <span class=\"math inline\">\\(x,y\\)</span> và <span class=\"math inline\">\\(a,b\\)</span> là các hằng số.</p>\n<p>(a) <span class=\"math inline\">\\(\\nabla(au+bv)=a\\nabla u+b\\nabla v\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\nabla(uv)=u\\nabla v+v\\nabla u\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\displaystyle\\nabla\\left(\\frac uv\\right)=\\frac{v\\nabla u-u\\nabla v}{v^2}\\)</span>.</p>\n<p>(d) <span class=\"math inline\">\\(\\nabla u^n=nu^{n-1}\\nabla u\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>Phác họa vectơ gradient <span class=\"math inline\">\\(\\nabla f(4,6)\\)</span> của hàm <span class=\"math inline\">\\(f\\)</span> có các đường mức như hình. Giải thích cách chọn hướng và độ dài vectơ này.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-6-41600c2c/ex44.png\" alt=\"image\" /><br />\nCác đường mức ở Bài 44.</p>\n</div>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (45–46):</em> Đạo hàm theo hướng cấp hai. Đạo hàm theo hướng cấp hai của <span class=\"math inline\">\\(f(x,y)\\)</span> là <span class=\"math display\">\\[D_{\\mathbf u}^2f(x,y)=D_{\\mathbf u}[D_{\\mathbf u}f(x,y)].\\]</span></p>\n<p>Nếu <span class=\"math inline\">\\(f(x,y)=x^3+5x^2y+y^3\\)</span> và <span class=\"math inline\">\\(\\mathbf u=\\langle\\tfrac35,\\tfrac45\\rangle\\)</span>, hãy tính <span class=\"math inline\">\\(D_{\\mathbf u}^2f(2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (45–46):</em> Đạo hàm theo hướng cấp hai. Đạo hàm theo hướng cấp hai của <span class=\"math inline\">\\(f(x,y)\\)</span> là <span class=\"math display\">\\[D_{\\mathbf u}^2f(x,y)=D_{\\mathbf u}[D_{\\mathbf u}f(x,y)].\\]</span></p>\n<p>(a) Nếu <span class=\"math inline\">\\(\\mathbf u=\\langle a,b\\rangle\\)</span> là vectơ đơn vị và <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng cấp hai liên tục, hãy chứng minh <span class=\"math display\">\\[D_{\\mathbf u}^2f=f_{xx}a^2+2f_{xy}ab+f_{yy}b^2.\\]</span> (b) Tìm đạo hàm theo hướng cấp hai của <span class=\"math inline\">\\(f(x,y)=xe^{2y}\\)</span> theo hướng <span class=\"math inline\">\\(\\mathbf v=\\langle4,6\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(2(x-2)^2+(y-1)^2+(z-3)^2=10\\)</span>; <span class=\"math inline\">\\((3,3,5)\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x=y^2+z^2+1\\)</span>; <span class=\"math inline\">\\((3,1,-1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(xy^2z^3=8\\)</span>; <span class=\"math inline\">\\((2,2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(xy+yz+zx=5\\)</span>; <span class=\"math inline\">\\((1,2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x+y+z=e^{xyz}\\)</span>; <span class=\"math inline\">\\((0,0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (47–52):</em> Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x^4+y^4+z^4=3x^2y^2z^2\\)</span>; <span class=\"math inline\">\\((1,1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (53–54):</em> Vẽ mặt, mặt phẳng tiếp tuyến và đường pháp tuyến tại điểm đã cho trên cùng một màn hình. Chọn góc nhìn để quan sát rõ cả ba đối tượng. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(xy+yz+zx=3\\)</span>; <span class=\"math inline\">\\((1,1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (53–54):</em> Vẽ mặt, mặt phẳng tiếp tuyến và đường pháp tuyến tại điểm đã cho trên cùng một màn hình. Chọn góc nhìn để quan sát rõ cả ba đối tượng. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(xyz=6\\)</span>; <span class=\"math inline\">\\((1,2,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x,y)=xy\\)</span>, hãy tìm vectơ gradient <span class=\"math inline\">\\(\\nabla f(3,2)\\)</span> rồi dùng nó tìm tiếp tuyến với đường mức <span class=\"math inline\">\\(f(x,y)=6\\)</span> tại <span class=\"math inline\">\\((3,2)\\)</span>. Phác họa đường mức, tiếp tuyến và vectơ gradient.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(g(x,y)=x^2+y^2-4x\\)</span>, hãy tìm vectơ gradient <span class=\"math inline\">\\(\\nabla g(1,2)\\)</span> rồi dùng nó tìm tiếp tuyến với đường mức <span class=\"math inline\">\\(g(x,y)=1\\)</span> tại <span class=\"math inline\">\\((1,2)\\)</span>. Phác họa đường mức, tiếp tuyến và vectơ gradient.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p>Chứng minh phương trình mặt phẳng tiếp tuyến với ellipsoid <span class=\"math inline\">\\(x^2/a^2+y^2/b^2+z^2/c^2=1\\)</span> tại <span class=\"math inline\">\\((x_0,y_0,z_0)\\)</span> có thể viết là <span class=\"math display\">\\[\\frac{xx_0}{a^2}+\\frac{yy_0}{b^2}+\\frac{zz_0}{c^2}=1.\\]</span></p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p>Tìm phương trình mặt phẳng tiếp tuyến với hyperboloid <span class=\"math inline\">\\(x^2/a^2+y^2/b^2-z^2/c^2=1\\)</span> tại <span class=\"math inline\">\\((x_0,y_0,z_0)\\)</span> và biểu diễn dưới dạng tương tự Bài 57.</p>\n<p><em>Dữ kiện tham chiếu (Bài 57):</em> Chứng minh phương trình mặt phẳng tiếp tuyến với ellipsoid <span class=\"math inline\">\\(x^2/a^2+y^2/b^2+z^2/c^2=1\\)</span> tại <span class=\"math inline\">\\((x_0,y_0,z_0)\\)</span> có thể viết là <span class=\"math display\">\\[\\frac{xx_0}{a^2}+\\frac{yy_0}{b^2}+\\frac{zz_0}{c^2}=1.\\]</span></p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p>Chứng minh phương trình mặt phẳng tiếp tuyến với paraboloid elliptic <span class=\"math inline\">\\(z/c=x^2/a^2+y^2/b^2\\)</span> tại <span class=\"math inline\">\\((x_0,y_0,z_0)\\)</span> có thể viết là <span class=\"math display\">\\[\\frac{2xx_0}{a^2}+\\frac{2yy_0}{b^2}=\\frac{z+z_0}c.\\]</span></p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p>Tại điểm nào trên ellipsoid <span class=\"math inline\">\\(x^2+y^2+2z^2=1\\)</span>, mặt phẳng tiếp tuyến song song với mặt phẳng <span class=\"math inline\">\\(x+2y+z=1\\)</span>?</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p>Có điểm nào trên hyperboloid <span class=\"math inline\">\\(x^2-y^2-z^2=1\\)</span> mà mặt phẳng tiếp tuyến song song với mặt phẳng <span class=\"math inline\">\\(z=x+y\\)</span> không?</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p>Chứng minh ellipsoid <span class=\"math inline\">\\(3x^2+2y^2+z^2=9\\)</span> và mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2-8x-6y-8z+24=0\\)</span> tiếp xúc nhau tại <span class=\"math inline\">\\((1,1,2)\\)</span>. (Nghĩa là chúng có cùng mặt phẳng tiếp tuyến tại điểm ấy.)</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p>Chứng minh mọi mặt phẳng tiếp tuyến với mặt nón <span class=\"math inline\">\\(x^2+y^2=z^2\\)</span> đều đi qua gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p>Chứng minh mọi đường pháp tuyến với mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=r^2\\)</span> đều đi qua tâm cầu.</p>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p>Đường pháp tuyến với paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span> tại <span class=\"math inline\">\\((1,1,2)\\)</span> cắt lại paraboloid ở đâu?</p>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p>Đường pháp tuyến qua <span class=\"math inline\">\\((1,2,1)\\)</span> trên ellipsoid <span class=\"math inline\">\\(4x^2+y^2+4z^2=12\\)</span> cắt mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=102\\)</span> tại những điểm nào?</p>\n"
+    },
+    {
+      "number": 67,
+      "content": "<p><strong>67.</strong></p>\n<p>Chứng minh tổng các đoạn chắn trên các trục <span class=\"math inline\">\\(x,y,z\\)</span> của mọi mặt phẳng tiếp tuyến với mặt <span class=\"math inline\">\\(\\sqrt x+\\sqrt y+\\sqrt z=\\sqrt c\\)</span> là một hằng số.</p>\n"
+    },
+    {
+      "number": 68,
+      "content": "<p><strong>68.</strong></p>\n<p>Chứng minh các hình chóp bị cắt khỏi góc phần tám thứ nhất bởi mọi mặt phẳng tiếp tuyến với mặt <span class=\"math inline\">\\(xyz=1\\)</span> tại các điểm trong góc phần tám thứ nhất đều có cùng thể tích.</p>\n"
+    },
+    {
+      "number": 69,
+      "content": "<p><strong>69.</strong></p>\n<p>Tìm phương trình tham số của tiếp tuyến với giao tuyến của paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span> và ellipsoid <span class=\"math inline\">\\(4x^2+y^2+z^2=9\\)</span> tại <span class=\"math inline\">\\((-1,1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 70,
+      "content": "<p><strong>70.</strong></p>\n<p>(a) Mặt phẳng <span class=\"math inline\">\\(y+z=3\\)</span> cắt mặt trụ <span class=\"math inline\">\\(x^2+y^2=5\\)</span> theo một ellipse. Tìm phương trình tham số của tiếp tuyến với ellipse tại <span class=\"math inline\">\\((1,2,1)\\)</span>.</p>\n<p>(b) Vẽ mặt trụ, mặt phẳng và tiếp tuyến trên cùng một màn hình. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 71,
+      "content": "<p><strong>71.</strong></p>\n<p>Đường xoắn ốc <span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\cos\\pi t,\\sin\\pi t,t\\rangle\\)</span> cắt paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span> ở đâu? Góc giao giữa đường xoắn ốc và paraboloid bằng bao nhiêu? (Đây là góc giữa vectơ tiếp tuyến với đường cong và mặt phẳng tiếp tuyến với paraboloid.)</p>\n"
+    },
+    {
+      "number": 72,
+      "content": "<p><strong>72.</strong></p>\n<p>Đường xoắn ốc <span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\cos(\\pi t/2),\\sin(\\pi t/2),t\\rangle\\)</span> cắt mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=2\\)</span> tại hai điểm. Tìm góc giao tại mỗi điểm.</p>\n"
+    },
+    {
+      "number": 73,
+      "content": "<p><strong>73.</strong></p>\n<p><em>Yêu cầu chung (73–74):</em> Các mặt trực giao. Hai mặt được gọi là <strong>trực giao</strong> tại một giao điểm nếu các đường pháp tuyến của chúng vuông góc tại đó.</p>\n<p>Chứng minh các mặt có phương trình <span class=\"math inline\">\\(F(x,y,z)=0\\)</span>, <span class=\"math inline\">\\(G(x,y,z)=0\\)</span> trực giao tại điểm <span class=\"math inline\">\\(P\\)</span> có <span class=\"math inline\">\\(\\nabla F\\ne\\mathbf0\\)</span>, <span class=\"math inline\">\\(\\nabla G\\ne\\mathbf0\\)</span> khi và chỉ khi <span class=\"math display\">\\[F_xG_x+F_yG_y+F_zG_z=0\\qquad\\text{tại }P.\\]</span></p>\n"
+    },
+    {
+      "number": 74,
+      "content": "<p><strong>74.</strong></p>\n<p><em>Yêu cầu chung (73–74):</em> Các mặt trực giao. Hai mặt được gọi là <strong>trực giao</strong> tại một giao điểm nếu các đường pháp tuyến của chúng vuông góc tại đó.</p>\n<p>Dùng Bài 73 chứng minh các mặt <span class=\"math inline\">\\(z^2=x^2+y^2\\)</span> và <span class=\"math inline\">\\(x^2+y^2+z^2=r^2\\)</span> trực giao tại mọi giao điểm. Có thể thấy vì sao điều này đúng mà không dùng giải tích không?</p>\n<p><em>Dữ kiện tham chiếu (Bài 73):</em> Chứng minh các mặt có phương trình <span class=\"math inline\">\\(F(x,y,z)=0\\)</span>, <span class=\"math inline\">\\(G(x,y,z)=0\\)</span> trực giao tại điểm <span class=\"math inline\">\\(P\\)</span> có <span class=\"math inline\">\\(\\nabla F\\ne\\mathbf0\\)</span>, <span class=\"math inline\">\\(\\nabla G\\ne\\mathbf0\\)</span> khi và chỉ khi <span class=\"math display\">\\[F_xG_x+F_yG_y+F_zG_z=0\\qquad\\text{tại }P.\\]</span></p>\n"
+    },
+    {
+      "number": 75,
+      "content": "<p><strong>75.</strong></p>\n<p>Giả sử biết các đạo hàm theo hướng của <span class=\"math inline\">\\(f(x,y)\\)</span> tại một điểm cho trước theo hai hướng không song song, được cho bởi các vectơ đơn vị <span class=\"math inline\">\\(\\mathbf u,\\mathbf v\\)</span>. Có thể tìm <span class=\"math inline\">\\(\\nabla f\\)</span> tại điểm ấy không? Nếu có, làm thế nào?</p>\n"
+    },
+    {
+      "number": 76,
+      "content": "<p><strong>76.</strong></p>\n<p>(a) Chứng minh hàm <span class=\"math inline\">\\(f(x,y)=\\sqrt[3]{xy}\\)</span> liên tục và các đạo hàm riêng <span class=\"math inline\">\\(f_x,f_y\\)</span> tồn tại tại gốc, nhưng các đạo hàm theo mọi hướng khác đều không tồn tại.</p>\n<p>(b) Vẽ đồ thị <span class=\"math inline\">\\(f\\)</span> ở gần gốc và nhận xét đồ thị xác nhận câu (a) thế nào. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 77,
+      "content": "<p><strong>77.</strong></p>\n<p>Chứng minh nếu <span class=\"math inline\">\\(z=f(x,y)\\)</span> khả vi tại <span class=\"math inline\">\\(\\mathbf x_0=\\langle x_0,y_0\\rangle\\)</span>, thì <span class=\"math display\">\\[\\lim_{\\mathbf x\\to\\mathbf x_0}\\frac{f(\\mathbf x)-[f(\\mathbf x_0)+\\nabla f(\\mathbf x_0)\\cdot(\\mathbf x-\\mathbf x_0)]}{|\\mathbf x-\\mathbf x_0|}=0.\\]</span> [Gợi ý: Dùng trực tiếp Định nghĩa 14.4.7.]</p>\n<p><strong>7. Định nghĩa.</strong> Nếu <span class=\"math inline\">\\(z=f(x,y)\\)</span>, thì <span class=\"math inline\">\\(f\\)</span> <strong>khả vi tại <span class=\"math inline\">\\((a,b)\\)</span></strong> nếu <span class=\"math inline\">\\(\\Delta z\\)</span> có thể biểu diễn dưới dạng <span class=\"math display\">\\[\\Delta z=f_x(a,b)\\,\\Delta x+f_y(a,b)\\,\\Delta y+\\varepsilon_1\\,\\Delta x+\\varepsilon_2\\,\\Delta y,\\]</span> trong đó <span class=\"math inline\">\\(\\varepsilon_1,\\varepsilon_2\\)</span> là các hàm của <span class=\"math inline\">\\(\\Delta x,\\Delta y\\)</span> sao cho <span class=\"math inline\">\\(\\varepsilon_1\\to0\\)</span>, <span class=\"math inline\">\\(\\varepsilon_2\\to0\\)</span> khi <span class=\"math inline\">\\((\\Delta x,\\Delta y)\\to(0,0)\\)</span>.</p>\n"
+    }
+  ]
+}
