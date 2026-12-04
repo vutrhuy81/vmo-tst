@@ -1,0 +1,143 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; Problems Plus}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small Problems Plus}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries Bài toán nâng cao — Problems Plus\\Chương 11}\end{center}
+Trước khi xem lời giải của ví dụ, hãy che lời giải lại và thử tự giải bài toán.
+\subsection*{Ví dụ} Tìm tổng của chuỗi $\displaystyle\sum_{n=0}^{\infty}\frac{(x+2)^n}{(n+3)!}$.
+\sol Nguyên tắc giải toán thích hợp ở đây là \textit{nhận ra điều quen thuộc}. Chuỗi đã cho có giống một chuỗi nào ta đã biết không? Nó có một số thành phần chung với chuỗi Maclaurin của hàm mũ:
+\[e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots.\]
+Có thể làm chuỗi này giống chuỗi đã cho hơn bằng cách thay $x$ bởi $x+2$:
+\[e^{x+2}=\sum_{n=0}^{\infty}\frac{(x+2)^n}{n!}=1+(x+2)+\frac{(x+2)^2}{2!}+\frac{(x+2)^3}{3!}+\cdots.\]
+Nhưng ở đây, số mũ trong tử trùng với số được lấy giai thừa ở mẫu. Để chuỗi đã cho có đặc điểm đó, ta nhân và chia với $(x+2)^3$:
+\[\begin{aligned}
+\sum_{n=0}^{\infty}\frac{(x+2)^n}{(n+3)!}&=\frac1{(x+2)^3}\sum_{n=0}^{\infty}\frac{(x+2)^{n+3}}{(n+3)!}\\
+&=(x+2)^{-3}\left[\frac{(x+2)^3}{3!}+\frac{(x+2)^4}{4!}+\cdots\right].
+\end{aligned}\]
+Ta thấy chuỗi trong ngoặc vuông chính là chuỗi của $e^{x+2}$ bỏ đi ba số hạng đầu. Vì thế
+\[\sum_{n=0}^{\infty}\frac{(x+2)^n}{(n+3)!}=(x+2)^{-3}\left[e^{x+2}-1-(x+2)-\frac{(x+2)^2}{2!}\right].\]
+\textit{Chú thích biên tập.} Các phép chia và biểu thức cuối áp dụng khi $x\ne-2$. Tại $x=-2$, tổng chuỗi ban đầu bằng $1/3!=1/6$.
+\section*{Bài toán}
+\bt{1} (a) Chứng minh $\tan(\tfrac12x)=\cot(\tfrac12x)-2\cot x$.
+
+(b) Tìm tổng của chuỗi
+\[\sum_{n=1}^{\infty}\frac1{2^n}\tan\frac{x}{2^n}.\]
+\bt{2} Cho $\{P_n\}$ là dãy điểm được xác định như trong hình. Như vậy, $|AP_1|=1$, $|P_nP_{n+1}|=2^{n-1}$ và góc $AP_nP_{n+1}$ là góc vuông. Tìm $\lim_{n\to\infty}\angle P_nAP_{n+1}$.
+\fig[.48]{ex02}{Hình dùng trong Bài toán 2.}
+\bt{3} Để dựng \textbf{đường cong bông tuyết}, bắt đầu bằng tam giác đều có cạnh dài 1. Ở bước 1, chia mỗi cạnh thành ba phần bằng nhau, dựng tam giác đều trên phần giữa rồi xóa phần giữa đó (xem hình). Bước 2 là lặp lại bước 1 đối với mỗi cạnh của đa giác thu được. Quá trình này được lặp lại ở từng bước tiếp theo. Đường cong bông tuyết là đường cong thu được khi lặp quá trình vô hạn lần.
+
+(a) Gọi $s_n$, $l_n$ và $p_n$ lần lượt là số cạnh, độ dài một cạnh và tổng độ dài của đường xấp xỉ thứ $n$ (đường thu được sau bước $n$). Tìm công thức cho $s_n$, $l_n$ và $p_n$.
+
+(b) Chứng minh $p_n\to\infty$ khi $n\to\infty$.
+
+(c) Tính tổng một chuỗi vô hạn để tìm diện tích được bao bởi đường cong bông tuyết.
+
+\textit{Chú ý.} Phần (b) và (c) cho thấy đường cong bông tuyết có độ dài vô hạn nhưng chỉ bao một diện tích hữu hạn.
+\fig[.96]{ex03}{Hình dùng trong Bài toán 3. Tam giác ban đầu và các bước 1, 2, 3 (từ trái sang phải).}
+\bt{4} Tìm tổng của chuỗi
+\[1+\frac12+\frac13+\frac14+\frac16+\frac18+\frac19+\frac1{12}+\cdots,\]
+trong đó các số hạng là nghịch đảo của những số nguyên dương chỉ có thừa số nguyên tố là 2 và 3.
+\bt{5} (a) Chứng minh rằng với $xy\ne-1$,
+\[\arctan x-\arctan y=\arctan\frac{x-y}{1+xy},\]
+nếu vế trái nằm giữa $-\pi/2$ và $\pi/2$.
+
+(b) Chứng minh $\arctan(120/119)-\arctan(1/239)=\pi/4$.
+
+(c) Suy ra công thức sau của John Machin (1680–1751):
+\[4\arctan\frac15-\arctan\frac1{239}=\frac\pi4.\]
+(d) Dùng chuỗi Maclaurin của arctan để chứng minh
+\[0.1973955597<\arctan\frac15<0.1973955616.\]
+(e) Chứng minh $0.004184075<\arctan(1/239)<0.004184077$.
+
+(f) Suy ra, chính xác đến bảy chữ số thập phân, $\pi\approx3.1415927$.
+
+Năm 1706, Machin đã dùng phương pháp này để tìm $\pi$ chính xác đến 100 chữ số thập phân. Gần đây, với sự hỗ trợ của máy tính, giá trị $\pi$ đã được tính ngày càng chính xác, tới hàng nghìn tỷ chữ số thập phân.
+\bt{6} (a) Chứng minh một công thức tương tự Bài toán 5(a), nhưng dùng arccot thay cho arctan.
+
+(b) Tìm tổng của chuỗi $\sum_{n=0}^{\infty}\arccot(n^2+n+1)$.
+\bt{7} Dùng kết quả Bài toán 5(a) để tìm tổng chuỗi $\sum_{n=1}^{\infty}\arctan(2/n^2)$.
+\bt{8} Nếu $a_0+a_1+a_2+\cdots+a_k=0$, chứng minh rằng
+\[\lim_{n\to\infty}\left(a_0\sqrt n+a_1\sqrt{n+1}+a_2\sqrt{n+2}+\cdots+a_k\sqrt{n+k}\right)=0.\]
+Nếu chưa thấy cách chứng minh, hãy thử chiến lược giải toán \textit{dùng phép tương tự}. Trước hết xét các trường hợp riêng $k=1$ và $k=2$. Nếu thấy cách chứng minh trong các trường hợp ấy, có lẽ bạn sẽ nhận ra cách chứng minh tổng quát.
+
+\textit{PS. Xem Các nguyên tắc giải toán sau Chương 1.}
+\bt{9} Tìm khoảng hội tụ của $\sum_{n=1}^{\infty}n^3x^n$ và tìm tổng của chuỗi.
+\bt{10} Giả sử có nhiều cuốn sách cùng kích thước và xếp chồng chúng ở mép bàn, sao cho mỗi cuốn vươn ra xa mép bàn hơn cuốn ngay bên dưới. Chứng minh có thể xếp sao cho cuốn trên cùng nằm hoàn toàn ngoài mép bàn. Thực ra, nếu chồng sách đủ cao, cuốn trên cùng có thể vươn ra một khoảng tùy ý xa mép bàn. Dùng cách xếp sau: cuốn trên cùng vươn ra ngoài cuốn thứ hai một nửa chiều dài của nó; cuốn thứ hai vươn ra ngoài cuốn thứ ba một phần tư chiều dài; cuốn thứ ba vươn ra ngoài cuốn thứ tư một phần sáu chiều dài; và cứ như vậy. (Hãy thử với một bộ bài.) Xét các khối tâm.
+\fig[.53]{ex10}{Hình dùng trong Bài toán 10.}
+\bt{11} Tìm tổng của chuỗi $\displaystyle\sum_{n=2}^{\infty}\ln\left(1-\frac1{n^2}\right)$.
+\bt{12} Nếu $p>1$, tính biểu thức
+\[\frac{1+1/2^p+1/3^p+1/4^p+\cdots}{1-1/2^p+1/3^p-1/4^p+\cdots}.\]
+\bt{13} Giả sử các đường tròn có cùng đường kính được xếp sát thành $n$ hàng bên trong một tam giác đều. (Hình minh họa trường hợp $n=4$.) Nếu $A$ là diện tích tam giác và $A_n$ là tổng diện tích chiếm bởi $n$ hàng đường tròn, chứng minh
+\[\lim_{n\to\infty}\frac{A_n}{A}=\frac\pi{2\sqrt3}.\]
+\fig[.43]{ex13}{Hình dùng trong Bài toán 13.}
+\bt{14} Dãy $\{a_n\}$ được xác định truy hồi bởi
+\[a_0=a_1=1,\qquad n(n-1)a_n=(n-1)(n-2)a_{n-1}-(n-3)a_{n-2}.\]
+Tìm tổng của chuỗi $\sum_{n=0}^{\infty}a_n$.
+\bt{15} Nếu quay đường cong $y=e^{-x/10}\sin x$, $x\ge0$, quanh trục $x$, khối tạo thành giống một chuỗi hạt vô hạn có kích thước giảm dần.
+
+(a) Tìm thể tích chính xác của hạt thứ $n$. (Dùng bảng tích phân hoặc hệ đại số máy tính.)
+
+(b) Tìm tổng thể tích của các hạt.
+\bt{16} Bắt đầu từ các đỉnh $P_1(0,1)$, $P_2(1,1)$, $P_3(1,0)$, $P_4(0,0)$ của một hình vuông, dựng các điểm tiếp theo như hình: $P_5$ là trung điểm của $P_1P_2$, $P_6$ là trung điểm của $P_2P_3$, $P_7$ là trung điểm của $P_3P_4$, và cứ như vậy. Đường xoắn ốc đa giác $P_1P_2P_3P_4P_5P_6P_7\ldots$ tiến tới một điểm $P$ bên trong hình vuông.
+
+(a) Nếu tọa độ $P_n$ là $(x_n,y_n)$, chứng minh $\tfrac12x_n+x_{n+1}+x_{n+2}+x_{n+3}=2$ và tìm một phương trình tương tự cho các tung độ.
+
+(b) Tìm tọa độ của $P$.
+\fig[.45]{ex16}{Hình dùng trong Bài toán 16.}
+\bt{17} Tìm tổng của chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{(2n+1)3^n}$.
+\bt{18} Thực hiện các bước sau để chứng minh
+\[\frac1{1\cdot2}+\frac1{3\cdot4}+\frac1{5\cdot6}+\frac1{7\cdot8}+\cdots=\ln2.\]
+(a) Dùng công thức tổng của chuỗi hình học hữu hạn (11.2.3) để tìm biểu thức của
+\[1-x+x^2-x^3+\cdots+x^{2n-2}-x^{2n-1}.\]
+(b) Lấy tích phân kết quả phần (a) từ 0 đến 1 để biểu diễn
+\[1-\frac12+\frac13-\frac14+\cdots+\frac1{2n-1}-\frac1{2n}\]
+dưới dạng một tích phân.
+
+(c) Từ phần (b), suy ra
+\[\left|\frac1{1\cdot2}+\frac1{3\cdot4}+\frac1{5\cdot6}+\cdots+\frac1{(2n-1)(2n)}-\int_0^1\frac{dx}{1+x}\right|<\int_0^1x^{2n}\,dx.\]
+(d) Dùng phần (c) để chứng minh tổng chuỗi đã cho bằng $\ln2$.
+\bt{19} Tìm mọi nghiệm của phương trình
+\[1+\frac x{2!}+\frac{x^2}{4!}+\frac{x^3}{6!}+\frac{x^4}{8!}+\cdots=0.\]
+\textit{[Gợi ý: Xét riêng các trường hợp $x\ge0$ và $x<0$.]}
+\bt{20} Các tam giác vuông được dựng như hình. Mỗi tam giác có chiều cao bằng 1 và đáy là cạnh huyền của tam giác trước đó. Chứng minh dãy tam giác này quay vô hạn vòng quanh $P$ bằng cách chứng minh $\sum\theta_n$ là chuỗi phân kỳ.
+\fig[.48]{ex20}{Hình dùng trong Bài toán 20.}
+\bt{21} Xét chuỗi có các số hạng là nghịch đảo của những số nguyên dương mà cách viết trong hệ thập phân không dùng chữ số 0. Chứng minh chuỗi này hội tụ và tổng của nó nhỏ hơn 90.
+\bt{22} (a) Chứng minh chuỗi Maclaurin của hàm
+\[f(x)=\frac x{1-x-x^2}\qquad\text{là}\qquad\sum_{n=1}^{\infty}f_nx^n,\]
+trong đó $f_n$ là số Fibonacci thứ $n$, tức $f_1=1$, $f_2=1$ và $f_n=f_{n-1}+f_{n-2}$ với $n\ge3$. Tìm bán kính hội tụ của chuỗi. \textit{[Gợi ý: Viết $x/(1-x-x^2)=c_0+c_1x+c_2x^2+\cdots$ rồi nhân hai vế với $1-x-x^2$.]}
+
+(b) Viết $f(x)$ thành tổng các phân thức đơn giản, từ đó tìm chuỗi Maclaurin bằng một cách khác để suy ra công thức tường minh cho số Fibonacci thứ $n$.
+\bt{23} Cho
+\[\begin{aligned}
+u&=1+\frac{x^3}{3!}+\frac{x^6}{6!}+\frac{x^9}{9!}+\cdots,\\
+v&=x+\frac{x^4}{4!}+\frac{x^7}{7!}+\frac{x^{10}}{10!}+\cdots,\\
+w&=\frac{x^2}{2!}+\frac{x^5}{5!}+\frac{x^8}{8!}+\cdots.
+\end{aligned}\]
+Chứng minh $u^3+v^3+w^3-3uvw=1$.
+\bt{24} Chứng minh rằng nếu $n>1$, tổng riêng thứ $n$ của chuỗi điều hòa không phải là số nguyên.
+
+\textit{Gợi ý.} Gọi $2^k$ là lũy thừa lớn nhất của 2 không vượt quá $n$, và $M$ là tích của mọi số nguyên lẻ không vượt quá $n$. Giả sử $s_n=m$ là số nguyên. Khi đó $M2^ks_n=M2^km$. Vế phải là số chẵn. Chứng minh vế trái là số lẻ bằng cách chỉ ra rằng mỗi số hạng của nó là một số nguyên chẵn, trừ đúng một số hạng.
+
+\end{document}

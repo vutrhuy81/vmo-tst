@@ -1,0 +1,442 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; §11.1}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small §11.1}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa}\end{center}
+\fig[1.0]{chapter}{Các nhà thiên văn thu thập thông tin về những thiên thể xa xôi từ bức xạ điện từ do chúng phát ra. Dự án sau §11.11 yêu cầu so sánh bức xạ của các sao, gồm Betelgeuse (lớn nhất trong các sao có thể quan sát), Sirius và Mặt Trời. Ảnh: Antares StarExplorer / Shutterstock.com.}
+Trong tất cả các chương trước, ta nghiên cứu những hàm số xác định trên một khoảng. Chương này bắt đầu bằng việc nghiên cứu các dãy số. Có thể xem dãy số là một hàm có miền xác định là một tập hợp các số tự nhiên. Sau đó, ta xét các chuỗi vô hạn (tổng các số trong một dãy). Isaac Newton biểu diễn các hàm xác định trên một khoảng thành tổng của các chuỗi vô hạn, một phần vì các chuỗi đó dễ lấy tích phân và đạo hàm. Trong §11.10, ta sẽ thấy ý tưởng này cho phép tính tích phân của những hàm mà trước đây chưa tìm được nguyên hàm, chẳng hạn $e^{-x^2}$. Nhiều hàm xuất hiện trong vật lý toán và hóa học, như các hàm Bessel, được định nghĩa dưới dạng tổng của chuỗi; vì vậy, cần nắm vững các khái niệm cơ bản về sự hội tụ của dãy và chuỗi vô hạn.
+
+Các nhà vật lý còn sử dụng chuỗi theo một cách khác, như sẽ thấy trong §11.11. Khi nghiên cứu những lĩnh vực đa dạng như quang học, thuyết tương đối hẹp, điện từ học và vũ trụ học, họ phân tích hiện tượng bằng cách thay một hàm bằng vài số hạng đầu của chuỗi biểu diễn hàm đó.
+\clearpage
+\begin{center}{\LARGE\bfseries §11.1 — Dãy số}\end{center}
+Nhiều khái niệm trong giải tích liên quan đến danh sách các số thu được khi áp dụng một quy trình qua từng bước. Chẳng hạn, dùng phương pháp Newton (§4.8) để xấp xỉ nghiệm của một hàm sẽ tạo ra một danh sách, hay một dãy số. Tính tốc độ biến thiên trung bình trên những khoảng ngày càng nhỏ để xấp xỉ tốc độ biến thiên tức thời (như trong §2.7) cũng tạo ra một dãy số.
+
+Vào thế kỷ V trước Công nguyên, triết gia Hy Lạp Zeno xứ Elea nêu bốn bài toán, nay được gọi là các nghịch lý Zeno, nhằm thách thức một số quan niệm đương thời về không gian và thời gian. Trong một nghịch lý, Zeno lập luận rằng người đứng trong phòng không bao giờ có thể đi đến tường: trước hết người đó phải đi nửa khoảng cách đến tường, rồi nửa khoảng cách còn lại, tiếp tục như thế vô hạn (Hình 1). Các khoảng cách đi ở mỗi bước tạo thành dãy
+\[\frac12,\ \frac14,\ \frac18,\ \frac1{16},\ \frac1{32},\ \ldots,\ \frac1{2^n},\ \ldots\]
+\fig[.85]{f01}{Hình 1. Ở bước thứ $n$, người đó đi một khoảng cách $1/2^n$.}
+\section*{Dãy vô hạn}
+Một \textbf{dãy vô hạn}, hay đơn giản là một \textbf{dãy số}, có thể được xem là danh sách các số viết theo một thứ tự xác định:
+\[a_1,a_2,a_3,a_4,\ldots,a_n,\ldots\]
+Số $a_1$ được gọi là \textbf{số hạng thứ nhất}, $a_2$ là \textbf{số hạng thứ hai}, và nói chung $a_n$ là \textbf{số hạng thứ $n$}. Ta chỉ xét các dãy vô hạn, nên mỗi số hạng $a_n$ đều có số hạng kế tiếp $a_{n+1}$.
+
+Với mỗi số nguyên dương $n$ có một số $a_n$ tương ứng, nên có thể định nghĩa dãy số là một hàm $f$ có miền xác định là tập các số nguyên dương. Tuy nhiên, ta thường viết $a_n$ thay cho ký hiệu hàm $f(n)$ để chỉ giá trị tại $n$.
+
+\textbf{Ký hiệu.} Dãy $\{a_1,a_2,a_3,\ldots\}$ còn được ký hiệu là $\{a_n\}$ hoặc $\{a_n\}_{n=1}^{\infty}$. Trừ khi nói khác, ta giả sử chỉ số $n$ bắt đầu từ 1.
+\ex{1} Một số dãy được xác định bằng công thức cho số hạng thứ $n$.
+
+(a) Dãy khoảng cách người đi trong phòng ở đầu mục có ba cách mô tả tương đương:
+\[\left\{\frac1{2^n}\right\},\qquad a_n=\frac1{2^n},\qquad \left\{\frac12,\frac14,\frac18,\frac1{16},\frac1{32},\ldots,\frac1{2^n},\ldots\right\}.\]
+Trong cách thứ ba, ta viết ra vài số hạng đầu: $a_1=1/2^1$, $a_2=1/2^2$, v.v.
+
+(b) Ký hiệu $\{n/(n+1)\}_{n=2}^{\infty}$ cho biết số hạng thứ $n$ là $a_n=n/(n+1)$ và dãy bắt đầu với $n=2$:
+\[\left\{\frac23,\frac34,\frac45,\frac56,\ldots\right\}.\]
+(c) Dãy $\{\sqrt3,\sqrt4,\sqrt5,\sqrt6,\ldots\}$ có thể viết thành $\{\sqrt{n+2}\}_{n=1}^{\infty}$ nếu bắt đầu từ $n=1$. Tương đương, bắt đầu từ $n=3$, ta viết $\{\sqrt n\}_{n=3}^{\infty}$, hay $a_n=\sqrt n$, $n\ge3$.
+
+(d) Dãy $\{(-1)^n(n+1)/3^n\}_{n=0}^{\infty}$ có dạng
+\[\left\{\frac11,-\frac23,\frac39,-\frac4{27},\frac5{81},\ldots\right\}.\]
+Số hạng đầu ứng với $n=0$; thừa số $(-1)^n$ làm các số hạng luân phiên dương và âm.
+\ex{2} Tìm công thức số hạng tổng quát $a_n$ của dãy
+\[\left\{\frac35,-\frac4{25},\frac5{125},-\frac6{625},\frac7{3125},\ldots\right\},\]
+giả sử quy luật của vài số hạng đầu được tiếp tục.
+\sol Ta có
+\[a_1=\frac35,\quad a_2=-\frac4{25},\quad a_3=\frac5{125},\quad a_4=-\frac6{625},\quad a_5=\frac7{3125}.\]
+Tử số bắt đầu từ 3 và tăng 1 khi chuyển sang số hạng kế tiếp. Số hạng thứ hai có tử số 4, thứ ba có tử số 5; nói chung, tử số của số hạng thứ $n$ là $n+2$. Mẫu số là các lũy thừa của 5, nên $a_n$ có mẫu $5^n$. Dấu luân phiên dương, âm, nên cần nhân với một lũy thừa của $-1$, như trong Ví dụ 1(d). Muốn $a_1$ dương, ta dùng $(-1)^{n-1}$ hoặc $(-1)^{n+1}$. Do đó
+\[a_n=(-1)^{n-1}\frac{n+2}{5^n}.\]
+\ex{3} Sau đây là một số dãy không có phương trình xác định đơn giản.
+
+(a) Dãy $\{p_n\}$, trong đó $p_n$ là dân số thế giới vào ngày 1 tháng 1 năm $n$.
+
+(b) Nếu $a_n$ là chữ số ở vị trí thập phân thứ $n$ của số $e$ thì vài số hạng đầu của $\{a_n\}$ là
+\[\{7,1,8,2,8,1,8,2,8,4,5,\ldots\}.\]
+(c) \textbf{Dãy Fibonacci} $\{f_n\}$ được xác định bằng truy hồi:
+\[f_1=1,\qquad f_2=1,\qquad f_n=f_{n-1}+f_{n-2},\quad n\ge3.\]
+Mỗi số hạng bằng tổng hai số hạng trước đó. Vài số hạng đầu là
+\[\{1,1,2,3,5,8,13,21,\ldots\}.\]
+Dãy xuất hiện khi nhà toán học Ý thế kỷ XIII, được biết đến với tên Fibonacci, giải bài toán về sinh sản của thỏ (xem Bài 89).
+\section*{Giới hạn của dãy số}
+Có thể biểu diễn dãy bằng các số hạng trên trục số hoặc bằng đồ thị. Hình 2 và 3 minh họa hai cách biểu diễn dãy
+\[\left\{\frac n{n+1}\right\}=\left\{\frac12,\frac23,\frac34,\frac45,\ldots\right\}.\]
+\fig[.49]{f02}{Hình 2. Các số hạng trên trục số.}
+\fig[.48]{f03}{Hình 3. Đồ thị của dãy $a_n=n/(n+1)$.}
+Vì $\{a_n\}_{n=1}^{\infty}$ là hàm có miền xác định là tập số nguyên dương, đồ thị của nó gồm các điểm rời rạc
+\[(1,a_1),\ (2,a_2),\ (3,a_3),\ldots,(n,a_n),\ldots\]
+Từ Hình 2 hoặc 3, các số hạng của $a_n=n/(n+1)$ dường như tiến đến 1 khi $n$ lớn. Thật vậy, hiệu
+\[1-\frac n{n+1}=\frac1{n+1}\]
+có thể nhỏ tùy ý nếu chọn $n$ đủ lớn. Ta viết
+\[\lim_{n\to\infty}\frac n{n+1}=1.\]
+Nói chung, ký hiệu $\lim_{n\to\infty}a_n=L$ có nghĩa là các số hạng của $\{a_n\}$ tiến đến $L$ khi $n$ lớn. Định nghĩa sau rất giống định nghĩa giới hạn của hàm tại vô cực trong §2.6.
+
+\textbf{1. Định nghĩa trực quan về giới hạn dãy số.} Dãy $\{a_n\}$ có \textbf{giới hạn} $L$, viết là
+\[\lim_{n\to\infty}a_n=L\qquad\text{hoặc}\qquad a_n\to L\text{ khi }n\to\infty,\]
+nếu có thể làm $a_n$ gần $L$ tùy ý bằng cách chọn $n$ đủ lớn. Nếu $\lim_{n\to\infty}a_n$ tồn tại, ta nói dãy \textbf{hội tụ}. Nếu không, dãy \textbf{phân kỳ}.
+
+Hình 4 minh họa định nghĩa bằng đồ thị hai dãy hội tụ có giới hạn $L$.
+\fig[1.0]{f04}{Hình 4. Hai dãy hội tụ với $\lim_{n\to\infty}a_n=L$.}
+Một phiên bản chính xác hơn của Định nghĩa 1 như sau.
+
+\textbf{2. Định nghĩa chính xác về giới hạn dãy số.} Dãy $\{a_n\}$ có giới hạn $L$, viết $\lim_{n\to\infty}a_n=L$ hoặc $a_n\to L$ khi $n\to\infty$, nếu với mọi $\varepsilon>0$ có một số nguyên $N$ sao cho
+\[n>N\quad\Rightarrow\quad |a_n-L|<\varepsilon.\]
+So sánh với Định nghĩa 2.6.7. Hình 5 minh họa các số hạng trên trục số: bất kể khoảng $(L-\varepsilon,L+\varepsilon)$ nhỏ đến đâu, vẫn có $N$ sao cho mọi số hạng từ $a_{N+1}$ trở đi đều nằm trong khoảng đó.
+\fig[1.0]{f05}{Hình 5. Các số hạng đủ xa nằm trong $(L-\varepsilon,L+\varepsilon)$.}
+Trong Hình 6, các điểm trên đồ thị $\{a_n\}$ phải nằm giữa hai đường ngang $y=L+\varepsilon$ và $y=L-\varepsilon$ nếu $n>N$. Điều này phải đúng dù chọn $\varepsilon$ nhỏ đến đâu; thường $\varepsilon$ càng nhỏ thì cần $N$ càng lớn.
+\fig[.90]{f06}{Hình 6. Minh họa định nghĩa giới hạn bằng đồ thị.}
+Dãy phân kỳ nếu các số hạng không tiến đến một số duy nhất. Hình 7 minh họa hai cách phân kỳ khác nhau.
+\fig[1.0]{f07}{Hình 7. Đồ thị hai dãy phân kỳ.}
+Dãy trong Hình 7(a) phân kỳ vì dao động giữa hai số khác nhau, không tiến đến một giá trị duy nhất khi $n\to\infty$. Trong (b), $a_n$ tăng không bị chặn khi $n$ lớn. Ta viết $\lim_{n\to\infty}a_n=\infty$ để chỉ cách phân kỳ này và nói dãy \textbf{phân kỳ đến $\infty$}. Định nghĩa chính xác sau tương tự Định nghĩa 2.6.9.
+
+\textbf{3. Định nghĩa chính xác về giới hạn vô hạn.} Ký hiệu $\lim_{n\to\infty}a_n=\infty$ nghĩa là với mọi số dương $M$, có số nguyên $N$ sao cho
+\[n>N\quad\Rightarrow\quad a_n>M.\]
+Có định nghĩa tương tự cho $\lim_{n\to\infty}a_n=-\infty$.
+\section*{Tính chất của các dãy hội tụ}
+So sánh Định nghĩa 2 với Định nghĩa 2.6.7, khác biệt duy nhất giữa $\lim_{n\to\infty}a_n=L$ và $\lim_{x\to\infty}f(x)=L$ là $n$ phải nguyên. Do đó, ta có định lý sau, minh họa trong Hình 8.
+
+\textbf{Định lý 4.} Nếu $\lim_{x\to\infty}f(x)=L$ và $f(n)=a_n$ khi $n$ nguyên thì $\lim_{n\to\infty}a_n=L$.
+\fig[.87]{f08}{Hình 8. Giới hạn của hàm kéo theo giới hạn tương ứng của dãy.}
+Chẳng hạn, vì $\lim_{x\to\infty}(1/x^r)=0$ khi $r>0$ (Định lý 2.6.5), từ Định lý 4 suy ra
+\begin{equation}\lim_{n\to\infty}\frac1{n^r}=0\qquad\text{nếu }r>0.\tag{5}\end{equation}
+Các quy tắc giới hạn trong §2.3 cũng đúng cho giới hạn dãy số, với các chứng minh tương tự.
+
+\textbf{Các quy tắc giới hạn của dãy số.} Giả sử $\{a_n\}$, $\{b_n\}$ hội tụ và $c$ là hằng số. Khi đó:
+
+1. \textit{Quy tắc tổng:}
+\[\lim_{n\to\infty}(a_n+b_n)=\lim_{n\to\infty}a_n+\lim_{n\to\infty}b_n.\]
+2. \textit{Quy tắc hiệu:}
+\[\lim_{n\to\infty}(a_n-b_n)=\lim_{n\to\infty}a_n-\lim_{n\to\infty}b_n.\]
+3. \textit{Quy tắc nhân hằng số:}
+\[\lim_{n\to\infty}ca_n=c\lim_{n\to\infty}a_n.\]
+4. \textit{Quy tắc tích:}
+\[\lim_{n\to\infty}(a_nb_n)=\left(\lim_{n\to\infty}a_n\right)\left(\lim_{n\to\infty}b_n\right).\]
+5. \textit{Quy tắc thương:}
+\[\lim_{n\to\infty}\frac{a_n}{b_n}=\frac{\lim_{n\to\infty}a_n}{\lim_{n\to\infty}b_n}\quad\text{nếu }\lim_{n\to\infty}b_n\ne0.\]
+Một tính chất hữu ích khác là \textbf{quy tắc lũy thừa}, sẽ được chứng minh trong Bài 94:
+\[\lim_{n\to\infty}a_n^p=\left[\lim_{n\to\infty}a_n\right]^p\quad\text{nếu }p>0\text{ và }a_n>0.\]
+\textbf{Định lý kẹp cho dãy số.} Nếu $a_n\le b_n\le c_n$ với $n\ge n_0$ và $\lim_{n\to\infty}a_n=\lim_{n\to\infty}c_n=L$ thì $\lim_{n\to\infty}b_n=L$ (Hình 9).
+\fig[.62]{f09}{Hình 9. Dãy $\{b_n\}$ được kẹp giữa $\{a_n\}$ và $\{c_n\}$.}
+Một tính chất khác về giới hạn được cho bởi định lý sau; chứng minh dành cho Bài 93.
+
+\textbf{Định lý 6.} Nếu $\lim_{n\to\infty}|a_n|=0$ thì $\lim_{n\to\infty}a_n=0$.
+\ex{4} Tìm $\lim_{n\to\infty}n/(n+1)$.
+\sol Tương tự §2.6, chia tử và mẫu cho lũy thừa cao nhất của $n$ trong mẫu, rồi dùng các quy tắc giới hạn:
+\[\lim_{n\to\infty}\frac n{n+1}=\lim_{n\to\infty}\frac1{1+1/n}=\frac{\lim_{n\to\infty}1}{\lim_{n\to\infty}1+\lim_{n\to\infty}(1/n)}=\frac1{1+0}=1.\]
+Ở đây dùng (5) với $r=1$. Nói chung, với mọi hằng số $c$, $\lim_{n\to\infty}c=c$. Kết quả xác nhận dự đoán trước đó từ Hình 2, 3.
+\ex{5} Dãy $a_n=n/\sqrt{10+n}$ hội tụ hay phân kỳ?
+\sol Như Ví dụ 4, chia tử và mẫu cho $n$:
+\[\lim_{n\to\infty}\frac n{\sqrt{10+n}}=\lim_{n\to\infty}\frac1{\sqrt{10/n^2+1/n}}=\infty,\]
+vì tử số không đổi, mẫu số dương tiến đến 0. Vậy dãy phân kỳ.
+\ex{6} Tính $\lim_{n\to\infty}(\ln n)/n$.
+\sol Cả tử và mẫu tiến đến vô cực. Không thể áp dụng trực tiếp quy tắc l’Hospital vì quy tắc này dành cho hàm biến thực, không phải dãy số. Tuy nhiên, áp dụng cho hàm liên quan $f(x)=(\ln x)/x$, ta được
+\[\lim_{x\to\infty}\frac{\ln x}x=\lim_{x\to\infty}\frac{1/x}1=0.\]
+Theo Định lý 4,
+\[\lim_{n\to\infty}\frac{\ln n}n=0.\]
+\ex{7} Xét sự hội tụ của dãy $a_n=(-1)^n$.
+\sol Viết các số hạng:
+\[\{-1,1,-1,1,-1,1,-1,\ldots\}.\]
+Đồ thị được cho trong Hình 10. Vì số hạng dao động giữa 1 và $-1$ vô hạn lần, $a_n$ không tiến đến số nào. Do đó $\lim_{n\to\infty}(-1)^n$ không tồn tại; dãy phân kỳ.
+\fig[.48]{f10}{Hình 10. Dãy $\{(-1)^n\}$.}
+\ex{8} Tính $\lim_{n\to\infty}(-1)^n/n$, nếu tồn tại.
+\sol Trước hết,
+\[\lim_{n\to\infty}\left|\frac{(-1)^n}n\right|=\lim_{n\to\infty}\frac1n=0.\]
+Theo Định lý 6,
+\[\lim_{n\to\infty}\frac{(-1)^n}n=0.\]
+Đồ thị dãy được cho trong Hình 11.
+\fig[.44]{f11}{Hình 11. Dãy $\{(-1)^n/n\}$.}
+Định lý tiếp theo cho biết áp dụng một hàm liên tục vào các số hạng của dãy hội tụ sẽ thu được dãy hội tụ. Chứng minh nằm trong Phụ lục F.
+
+\textbf{Định lý 7.} Nếu $\lim_{n\to\infty}a_n=L$ và $f$ liên tục tại $L$ thì
+\[\lim_{n\to\infty}f(a_n)=f(L).\]
+\ex{9} Tìm $\lim_{n\to\infty}\sin(\pi/n)$.
+\sol Vì hàm sin liên tục tại 0, theo Định lý 7,
+\[\lim_{n\to\infty}\sin\frac\pi n=\sin\left(\lim_{n\to\infty}\frac\pi n\right)=\sin0=0.\]
+\ex{10} Xét sự hội tụ của $a_n=n!/n^n$, với $n!=1\cdot2\cdot3\cdots n$.
+\sol Cả tử và mẫu tiến đến vô cực nhưng ở đây không có hàm tương ứng để dùng quy tắc l’Hospital ($x!$ không được định nghĩa khi $x$ không nguyên). Viết vài số hạng để hình dung:
+\[a_1=1,\qquad a_2=\frac{1\cdot2}{2\cdot2},\qquad a_3=\frac{1\cdot2\cdot3}{3\cdot3\cdot3},\]
+\begin{equation}a_n=\frac{1\cdot2\cdot3\cdots n}{n\cdot n\cdot n\cdots n}.\tag{8}\end{equation}
+Các biểu thức và Hình 12 gợi ý số hạng giảm, có lẽ tiến đến 0. Để xác nhận, từ (8),
+\[a_n=\frac1n\left(\frac{2\cdot3\cdots n}{n\cdot n\cdots n}\right).\]
+Biểu thức trong ngoặc không vượt quá 1 vì tử số nhỏ hơn hoặc bằng mẫu số. Vậy
+\[0<a_n\le\frac1n.\]
+Vì $1/n\to0$, định lý kẹp cho $a_n\to0$ khi $n\to\infty$.
+\fig[.45]{f12}{Hình 12. Dãy $\{n!/n^n\}$.}
+\ex{11} Với những giá trị nào của $r$, dãy $\{r^n\}$ hội tụ?
+\sol Từ §2.6 và đồ thị hàm mũ trong §1.4, $\lim_{x\to\infty}b^x=\infty$ nếu $b>1$, còn bằng 0 nếu $0<b<1$. Đặt $b=r$ và dùng Định lý 4:
+\[\lim_{n\to\infty}r^n=\begin{cases}\infty,&r>1,\\0,&0<r<1.\end{cases}\]
+Hiển nhiên $\lim_{n\to\infty}1^n=1$ và $\lim_{n\to\infty}0^n=0$.
+Nếu $-1<r<0$ thì $0<|r|<1$, nên
+\[\lim_{n\to\infty}|r^n|=\lim_{n\to\infty}|r|^n=0,\]
+suy ra $\lim_{n\to\infty}r^n=0$ theo Định lý 6. Nếu $r\le-1$, dãy phân kỳ như trong Ví dụ 7. Hình 13 cho các giá trị khác nhau của $r$; trường hợp $r=-1$ ở Hình 10.
+\fig[.90]{f13}{Hình 13. Dãy $a_n=r^n$.}
+Tóm tắt kết quả để dùng về sau:
+
+\textbf{9.} Dãy $\{r^n\}$ hội tụ nếu $-1<r\le1$ và phân kỳ với mọi giá trị khác của $r$.
+\[\lim_{n\to\infty}r^n=\begin{cases}0,&-1<r<1,\\1,&r=1.\end{cases}\]
+\section*{Dãy đơn điệu và dãy bị chặn}
+Các dãy có số hạng luôn tăng hoặc luôn giảm giữ vai trò đặc biệt trong nghiên cứu dãy số.
+
+\textbf{Định nghĩa 10.} Dãy $\{a_n\}$ gọi là \textbf{tăng} nếu $a_n<a_{n+1}$ với mọi $n\ge1$, tức là $a_1<a_2<a_3<\cdots$. Dãy gọi là \textbf{giảm} nếu $a_n>a_{n+1}$ với mọi $n\ge1$. Dãy \textbf{đơn điệu} nếu tăng hoặc giảm.
+\ex{12} Dãy $\{3/(n+5)\}$ giảm vì
+\[a_n=\frac3{n+5}>\frac3{n+6}=\frac3{(n+1)+5}=a_{n+1}\]
+với mọi $n\ge1$. Phân số $3/(n+6)$ nhỏ hơn $3/(n+5)$ vì có mẫu lớn hơn.
+\ex{13} Chứng minh dãy $a_n=n/(n^2+1)$ giảm.
+\sol \textbf{Cách 1.} Cần chứng minh $a_n>a_{n+1}$, tức là
+\[\frac n{n^2+1}>\frac{n+1}{(n+1)^2+1}.\]
+Nhân chéo, ta có các bất đẳng thức tương đương:
+\[\frac n{n^2+1}>\frac{n+1}{(n+1)^2+1}\quad\Longleftrightarrow\quad n[(n+1)^2+1]>(n+1)(n^2+1),\]
+\[\Longleftrightarrow\quad n^3+2n^2+2n>n^3+n^2+n+1\quad\Longleftrightarrow\quad n^2+n>1.\]
+Vì $n\ge1$, bất đẳng thức cuối đúng. Vậy $a_n>a_{n+1}$ và dãy giảm.
+
+\textbf{Cách 2.} Xét $f(x)=x/(x^2+1)$:
+\[f'(x)=\frac{x^2+1-x\cdot2x}{(x^2+1)^2}=\frac{1-x^2}{(x^2+1)^2}<0\quad\text{khi }x^2>1.\]
+Vậy $f$ giảm trên $(1,\infty)$, nên $f(n)>f(n+1)$. Do đó dãy giảm.
+
+\textbf{Định nghĩa 11.} Dãy $\{a_n\}$ \textbf{bị chặn trên} nếu có số $M$ sao cho $a_n\le M$ với mọi $n\ge1$. Dãy \textbf{bị chặn dưới} nếu có số $m$ sao cho $m\le a_n$ với mọi $n\ge1$. Nếu bị chặn cả trên lẫn dưới, dãy được gọi là \textbf{dãy bị chặn}.
+
+Ví dụ, $a_n=n$ bị chặn dưới ($a_n>0$) nhưng không bị chặn trên. Dãy $a_n=n/(n+1)$ bị chặn vì $0<a_n<1$ với mọi $n$.
+
+Không phải mọi dãy bị chặn đều hội tụ: $a_n=(-1)^n$ thỏa $-1\le a_n\le1$ nhưng phân kỳ theo Ví dụ 7. Cũng không phải mọi dãy đơn điệu đều hội tụ ($a_n=n\to\infty$). Tuy nhiên, nếu dãy vừa bị chặn vừa đơn điệu thì hội tụ. Điều này được chứng minh trong Định lý 12; trực quan, Hình 14 cho thấy nếu dãy tăng và $a_n\le M$ thì các số hạng buộc phải dồn gần nhau, tiến đến một số $L$.
+\fig[.64]{f14}{Hình 14. Dãy tăng và bị chặn trên.}
+\textbf{Định lý 12 — Định lý dãy đơn điệu.} Mọi dãy bị chặn và đơn điệu đều hội tụ. Cụ thể, dãy tăng và bị chặn trên hội tụ; dãy giảm và bị chặn dưới hội tụ.
+
+Chứng minh dựa vào \textbf{tiên đề đầy đủ} của tập số thực $\mathbb R$: nếu $S$ là tập số thực khác rỗng có cận trên $M$ ($x\le M$ với mọi $x\in S$) thì $S$ có \textbf{cận trên đúng} $b$. Nghĩa là $b$ là cận trên của $S$, và với mọi cận trên khác $M$, ta có $b\le M$. Tiên đề thể hiện rằng trục số thực không có khe hở.
+
+\textbf{Chứng minh Định lý 12.} Giả sử $\{a_n\}$ tăng. Vì dãy bị chặn, tập $S=\{a_n\mid n\ge1\}$ có cận trên. Theo tiên đề đầy đủ, tập có cận trên đúng $L$. Cho $\varepsilon>0$; $L-\varepsilon$ không phải cận trên của $S$, vì $L$ là cận trên nhỏ nhất. Do đó có số nguyên $N$ sao cho
+\[a_N>L-\varepsilon.\]
+Vì dãy tăng, $a_n\ge a_N$ với mọi $n>N$. Vậy khi $n>N$, $a_n>L-\varepsilon$, nên
+\[0\le L-a_n<\varepsilon,\]
+vì $a_n\le L$. Do đó $|L-a_n|<\varepsilon$ khi $n>N$, suy ra $\lim_{n\to\infty}a_n=L$. Chứng minh tương tự, dùng cận dưới đúng, áp dụng cho dãy giảm. $\square$
+\ex{14} Khảo sát dãy xác định bởi hệ thức truy hồi
+\[a_1=2,\qquad a_{n+1}=\tfrac12(a_n+6),\qquad n=1,2,3,\ldots\]
+\sol Tính một số số hạng đầu:
+\[a_1=2,\quad a_2=\tfrac12(2+6)=4,\quad a_3=\tfrac12(4+6)=5,\]
+\[a_4=\tfrac12(5+6)=5{,}5,\quad a_5=5{,}75,\quad a_6=5{,}875,\]
+\[a_7=5{,}9375,\quad a_8=5{,}96875,\quad a_9=5{,}984375.\]
+Các số hạng gợi ý dãy tăng và tiến đến 6. Ta dùng quy nạp toán học để chứng minh $a_{n+1}>a_n$ với mọi $n\ge1$. Điều này đúng khi $n=1$ vì $a_2=4>a_1$. Giả sử đúng khi $n=k$, tức là $a_{k+1}>a_k$. Khi đó
+\[a_{k+1}+6>a_k+6,\qquad\tfrac12(a_{k+1}+6)>\tfrac12(a_k+6),\]
+suy ra $a_{k+2}>a_{k+1}$. Vậy bất đẳng thức đúng với $n=k+1$, và đúng với mọi $n$ theo quy nạp.
+
+\textit{Chú ý.} Quy nạp thường được dùng cho dãy truy hồi. Xem phần Nguyên lý giải toán sau Chương 1 về nguyên lý quy nạp toán học.
+
+Tiếp theo, chứng minh $a_n<6$ với mọi $n$. Vì dãy tăng, đã có cận dưới $a_n\ge a_1=2$. Ta biết $a_1<6$. Giả sử $a_k<6$, khi đó
+\[a_k+6<12,\qquad \tfrac12(a_k+6)<\tfrac12(12)=6,\]
+suy ra $a_{k+1}<6$. Theo quy nạp, $a_n<6$ với mọi $n$.
+
+Dãy tăng và bị chặn, nên Định lý 12 bảo đảm có giới hạn, nhưng chưa cho giá trị giới hạn. Khi đã biết $L=\lim_{n\to\infty}a_n$ tồn tại, dùng hệ thức truy hồi:
+\[\lim_{n\to\infty}a_{n+1}=\lim_{n\to\infty}\tfrac12(a_n+6)=\tfrac12\left(\lim_{n\to\infty}a_n+6\right)=\tfrac12(L+6).\]
+Vì $a_n\to L$ nên $a_{n+1}\to L$ (khi $n\to\infty$, $n+1\to\infty$). Bài 76 yêu cầu chứng minh điều này. Vậy $L=\tfrac12(L+6)$; giải ra $L=6$, đúng như dự đoán.
+\clearpage
+\section*{§11.1 — Bài tập}
+\textit{Ký hiệu công cụ trong bản gốc: công cụ vẽ đồ thị ở Bài 63–69 và 91; dự án khám phá yêu cầu lập chương trình.}
+\bt{1} (a) Dãy số là gì?
+
+(b) Phát biểu $\lim_{n\to\infty}a_n=8$ có nghĩa gì?
+
+(c) Phát biểu $\lim_{n\to\infty}a_n=\infty$ có nghĩa gì?
+\bt{2} (a) Dãy hội tụ là gì? Cho hai ví dụ.
+
+(b) Dãy phân kỳ là gì? Cho hai ví dụ.
+\group{3–16.} Liệt kê năm số hạng đầu của dãy.
+\bt{3} $a_n=n^3-1$.
+\bt{4} $a_n=\dfrac1{3^n+1}$.
+\bt{5} $\{2^n+n\}_{n=2}^{\infty}$.
+\bt{6} $\left\{\dfrac{n^2-1}{n^2+1}\right\}_{n=3}^{\infty}$.
+\bt{7} $a_n=\dfrac{(-1)^{n-1}}{n^2}$.
+\bt{8} $a_n=\dfrac{(-1)^n}{4^n}$.
+\bt{9} $a_n=\cos n\pi$.
+\bt{10} $a_n=1+(-1)^n$.
+\bt{11} $a_n=\dfrac{(-2)^n}{(n+1)!}$.
+\bt{12} $a_n=\dfrac{2n+1}{n!+1}$.
+\bt{13} $a_1=1$, $a_{n+1}=2a_n+1$.
+\bt{14} $a_1=6$, $a_{n+1}=a_n/n$.
+\bt{15} $a_1=2$, $a_{n+1}=a_n/(1+a_n)$.
+\bt{16} $a_1=2$, $a_2=1$, $a_{n+1}=a_n-a_{n-1}$.
+\group{17–22.} Tìm công thức số hạng tổng quát $a_n$, giả sử quy luật của vài số hạng đầu tiếp tục.
+\bt{17} $\{1/2,1/4,1/6,1/8,1/10,\ldots\}$.
+\bt{18} $\{4,-1,1/4,-1/16,1/64,\ldots\}$.
+\bt{19} $\{-3,2,-4/3,8/9,-16/27,\ldots\}$.
+\bt{20} $\{5,8,11,14,17,\ldots\}$.
+\bt{21} $\{1/2,-4/3,9/4,-16/5,25/6,\ldots\}$.
+\bt{22} $\{1,0,-1,0,1,0,-1,0,\ldots\}$.
+\group{23–26.} Tính mười số hạng đầu đến bốn chữ số thập phân và dùng chúng vẽ đồ thị dãy bằng tay. Dãy có vẻ có giới hạn không? Nếu có, tính giới hạn; nếu không, giải thích.
+\bt{23} $a_n=\dfrac{3n}{1+6n}$.
+\bt{24} $a_n=2+\dfrac{(-1)^n}n$.
+\bt{25} $a_n=1+(-1/2)^n$.
+\bt{26} $a_n=1+\dfrac{10^n}{9^n}$.
+\group{27–62.} Xác định dãy hội tụ hay phân kỳ. Nếu hội tụ, tìm giới hạn.
+\bt{27} $a_n=\dfrac5{n+2}$.
+\bt{28} $a_n=5\sqrt{n+2}$.
+\bt{29} $a_n=\dfrac{4n^2-3n}{2n^2+1}$.
+\bt{30} $a_n=\dfrac{4n^2-3n}{2n+1}$.
+\bt{31} $a_n=\dfrac{n^4}{n^3-2n}$.
+\bt{32} $a_n=2+(0{,}86)^n$.
+\bt{33} $a_n=3^n7^{-n}$.
+\bt{34} $a_n=\dfrac{3\sqrt n}{\sqrt n+2}$.
+\bt{35} $a_n=e^{-1/\sqrt n}$.
+\bt{36} $a_n=\dfrac{4^n}{1+9^n}$.
+\bt{37} $a_n=\sqrt{\dfrac{1+4n^2}{1+n^2}}$.
+\bt{38} $a_n=\cos\left(\dfrac{n\pi}{n+1}\right)$.
+\bt{39} $a_n=\dfrac{n^2}{\sqrt{n^3+4n}}$.
+\bt{40} $a_n=e^{2n/(n+2)}$.
+\bt{41} $a_n=\dfrac{(-1)^n}{2\sqrt n}$.
+\bt{42} $a_n=\dfrac{(-1)^{n+1}n}{n+\sqrt n}$.
+\bt{43} $\left\{\dfrac{(2n-1)!}{(2n+1)!}\right\}$.
+\bt{44} $\left\{\dfrac{\ln n}{\ln(2n)}\right\}$.
+\bt{45} $\{\sin n\}$.
+\bt{46} $a_n=\dfrac{\tan^{-1}n}n$.
+\bt{47} $\{n^2e^{-n}\}$.
+\bt{48} $a_n=\ln(n+1)-\ln n$.
+\bt{49} $a_n=\dfrac{\cos^2n}{2^n}$.
+\bt{50} $a_n=\sqrt[n]{2^{1+3n}}$.
+\bt{51} $a_n=n\sin(1/n)$.
+\bt{52} $a_n=2^{-n}\cos n\pi$.
+\bt{53} $a_n=(1+2/n)^n$.
+\bt{54} $a_n=n^{1/n}$.
+\bt{55} $a_n=\ln(2n^2+1)-\ln(n^2+1)$.
+\bt{56} $a_n=\dfrac{(\ln n)^2}n$.
+\bt{57} $a_n=\arctan(\ln n)$.
+\bt{58} $a_n=n-\sqrt{n+1}\sqrt{n+3}$.
+\bt{59} $\{0,1,0,0,1,0,0,0,1,\ldots\}$.
+\bt{60} $\{1/1,1/3,1/2,1/4,1/3,1/5,1/4,1/6,\ldots\}$.
+\bt{61} $a_n=n!/2^n$.
+\bt{62} $a_n=(-3)^n/n!$.
+\group{63–69.} Dùng đồ thị để xác định dãy hội tụ hay phân kỳ. Nếu hội tụ, dự đoán giới hạn từ đồ thị, rồi chứng minh dự đoán.
+\bt{63} $a_n=(-1)^n\dfrac n{n+1}$.
+\bt{64} $a_n=\dfrac{\sin n}n$.
+\bt{65} $a_n=\arctan\left(\dfrac{n^2}{n^2+4}\right)$.
+\bt{66} $a_n=\sqrt[n]{3^n+5^n}$.
+\bt{67} $a_n=\dfrac{n^2\cos n}{1+n^2}$.
+\bt{68} $a_n=\dfrac{1\cdot3\cdot5\cdots(2n-1)}{n!}$.
+\bt{69} $a_n=\dfrac{1\cdot3\cdot5\cdots(2n-1)}{(2n)^n}$.
+\bt{70} (a) Xác định dãy sau hội tụ hay phân kỳ:
+\[a_1=1,\qquad a_{n+1}=4-a_n,\qquad n\ge1.\]
+(b) Điều gì xảy ra nếu số hạng đầu là $a_1=2$?
+\bt{71} Nếu đầu tư 1000 đô la với lãi suất 6\%, ghép lãi hằng năm, thì sau $n$ năm khoản đầu tư có giá trị $a_n=1000(1{,}06)^n$ đô la.
+
+(a) Tìm năm số hạng đầu của $\{a_n\}$.
+
+(b) Dãy hội tụ hay phân kỳ? Giải thích.
+\bt{72} Nếu gửi 100 đô la vào cuối mỗi tháng trong tài khoản có lãi suất 3\%/năm, ghép lãi hằng tháng, thì tổng tiền lãi tích lũy sau $n$ tháng được cho bởi
+\[I_n=100\left(\frac{1{,}0025^n-1}{0{,}0025}-n\right).\]
+(a) Tìm sáu số hạng đầu.
+
+(b) Sau hai năm, thu được bao nhiêu tiền lãi?
+\bt{73} Một người nuôi cá có 5000 con cá da trơn trong ao. Số cá tăng 8\% mỗi tháng, và người nuôi thu hoạch 300 con mỗi tháng.
+
+(a) Chứng minh số cá $P_n$ sau $n$ tháng được xác định bằng truy hồi
+\[P_n=1{,}08P_{n-1}-300,\qquad P_0=5000.\]
+(b) Tìm số cá sau sáu tháng.
+\bt{74} Tìm 40 số hạng đầu của dãy
+\[a_{n+1}=\begin{cases}\tfrac12a_n,&a_n\text{ chẵn},\\3a_n+1,&a_n\text{ lẻ},\end{cases}\]
+với $a_1=11$. Làm tương tự với $a_1=25$. Đưa ra một giả thuyết về loại dãy này.
+\bt{75} Với những giá trị nào của $r$, dãy $\{nr^n\}$ hội tụ?
+\bt{76} (a) Nếu $\{a_n\}$ hội tụ, chứng minh
+\[\lim_{n\to\infty}a_{n+1}=\lim_{n\to\infty}a_n.\]
+(b) Dãy xác định bởi $a_1=1$, $a_{n+1}=1/(1+a_n)$, $n\ge1$. Giả sử dãy hội tụ, tìm giới hạn.
+\bt{77} Biết $\{a_n\}$ giảm và mọi số hạng nằm giữa 5 và 8. Giải thích vì sao dãy có giới hạn. Có thể nói gì về giá trị giới hạn?
+\group{78–84.} Xác định dãy tăng, giảm hay không đơn điệu. Dãy có bị chặn không?
+\bt{78} $a_n=\cos n$.
+\bt{79} $a_n=\dfrac1{2n+3}$.
+\bt{80} $a_n=\dfrac{1-n}{2+n}$.
+\bt{81} $a_n=n(-1)^n$.
+\bt{82} $a_n=2+\dfrac{(-1)^n}n$.
+\bt{83} $a_n=3-2ne^{-n}$.
+\bt{84} $a_n=n^3-3n+3$.
+\bt{85} Tìm giới hạn dãy
+\[\left\{\sqrt2,\ \sqrt{2\sqrt2},\ \sqrt{2\sqrt{2\sqrt2}},\ldots\right\}.\]
+\bt{86} Dãy xác định bởi $a_1=\sqrt2$, $a_{n+1}=\sqrt{2+a_n}$.
+
+(a) Dùng quy nạp hoặc cách khác, chứng minh dãy tăng và bị chặn trên bởi 3. Áp dụng Định lý dãy đơn điệu để chứng minh giới hạn tồn tại.
+
+(b) Tìm $\lim_{n\to\infty}a_n$.
+\bt{87} Chứng minh dãy
+\[a_1=1,\qquad a_{n+1}=3-\frac1{a_n}\]
+tăng và $a_n<3$ với mọi $n$. Suy ra dãy hội tụ và tìm giới hạn.
+\bt{88} Chứng minh dãy
+\[a_1=2,\qquad a_{n+1}=\frac1{3-a_n}\]
+thỏa $0<a_n\le2$ và giảm. Suy ra dãy hội tụ và tìm giới hạn.
+\bt{89} (a) Fibonacci nêu bài toán: Giả sử thỏ sống mãi; mỗi tháng, mỗi cặp sinh một cặp mới, và cặp mới bắt đầu sinh sản lúc 2 tháng tuổi. Nếu bắt đầu với một cặp mới sinh, tháng thứ $n$ có bao nhiêu cặp? Chứng minh đáp án là $f_n$, với $\{f_n\}$ là dãy Fibonacci trong Ví dụ 3(c).
+
+(b) Đặt $a_n=f_{n+1}/f_n$, chứng minh $a_{n-1}=1+1/a_{n-2}$. Giả sử $\{a_n\}$ hội tụ, tìm giới hạn.
+\bt{90} (a) Cho $a_1=a$, $a_2=f(a)$, $a_3=f(a_2)=f(f(a))$, $\ldots$, $a_{n+1}=f(a_n)$, với $f$ liên tục. Nếu $\lim_{n\to\infty}a_n=L$, chứng minh $f(L)=L$.
+
+(b) Minh họa (a) với $f(x)=\cos x$, $a=1$ và ước lượng $L$ đến năm chữ số thập phân.
+\bt{91} (a) Dùng đồ thị dự đoán
+\[\lim_{n\to\infty}\frac{n^5}{n!}.\]
+(b) Dùng đồ thị trong (a) để tìm giá trị nhỏ nhất của $N$ ứng với $\varepsilon=0{,}1$ và $\varepsilon=0{,}001$ trong Định nghĩa 2.
+\bt{92} Dùng trực tiếp Định nghĩa 2 chứng minh $\lim_{n\to\infty}r^n=0$ khi $|r|<1$.
+\bt{93} Chứng minh Định lý 6. [Gợi ý: Dùng Định nghĩa 2 hoặc định lý kẹp.]
+\bt{94} Dùng Định lý 7 chứng minh quy tắc lũy thừa:
+\[\lim_{n\to\infty}a_n^p=\left[\lim_{n\to\infty}a_n\right]^p\qquad\text{nếu }p>0\text{ và }a_n>0.\]
+\bt{95} Chứng minh nếu $\lim_{n\to\infty}a_n=0$ và $\{b_n\}$ bị chặn thì $\lim_{n\to\infty}(a_nb_n)=0$.
+\bt{96} Đặt $a_n=(1+1/n)^n$.
+
+(a) Chứng minh nếu $0\le a<b$ thì
+\[\frac{b^{n+1}-a^{n+1}}{b-a}<(n+1)b^n.\]
+(b) Suy ra $b^n[(n+1)a-nb]<a^{n+1}$.
+
+(c) Dùng $a=1+1/(n+1)$, $b=1+1/n$ trong (b) để chứng minh $\{a_n\}$ tăng.
+
+(d) Dùng $a=1$, $b=1+1/(2n)$ trong (b) để chứng minh $a_{2n}<4$.
+
+(e) Dùng (c), (d) chứng minh $a_n<4$ với mọi $n$.
+
+(f) Dùng Định lý 12 chứng minh $\lim_{n\to\infty}(1+1/n)^n$ tồn tại. (Giới hạn là $e$. Xem (3.6.6).)
+\bt{97} Cho hai số dương $a>b$. Gọi $a_1$ là trung bình cộng, $b_1$ là trung bình nhân:
+\[a_1=\frac{a+b}2,\qquad b_1=\sqrt{ab}.\]
+Lặp lại quá trình, nói chung:
+\[a_{n+1}=\frac{a_n+b_n}2,\qquad b_{n+1}=\sqrt{a_nb_n}.\]
+(a) Dùng quy nạp chứng minh $a_n>a_{n+1}>b_{n+1}>b_n$.
+
+(b) Suy ra cả $\{a_n\}$ và $\{b_n\}$ hội tụ.
+
+(c) Chứng minh $\lim_{n\to\infty}a_n=\lim_{n\to\infty}b_n$. Gauss gọi giá trị chung là \textbf{trung bình cộng–nhân} của $a,b$.
+\bt{98} (a) Chứng minh nếu $\lim_{n\to\infty}a_{2n}=L$ và $\lim_{n\to\infty}a_{2n+1}=L$ thì $\{a_n\}$ hội tụ, $\lim_{n\to\infty}a_n=L$.
+
+(b) Nếu $a_1=1$ và $a_{n+1}=1+1/(1+a_n)$, tìm tám số hạng đầu. Sau đó dùng (a) để chứng minh $\lim_{n\to\infty}a_n=\sqrt2$. Điều này cho khai triển \textbf{liên phân số}
+\[\sqrt2=1+\cfrac1{2+\cfrac1{2+\cdots}}.\]
+\bt{99} Quy mô một quần thể cá không bị tác động được mô hình hóa bởi
+\[p_{n+1}=\frac{bp_n}{a+p_n},\]
+trong đó $p_n$ là số cá sau $n$ năm, $a,b$ là các hằng số dương phụ thuộc loài và môi trường. Giả sử $p_0>0$.
+
+(a) Chứng minh nếu $\{p_n\}$ hội tụ thì giới hạn chỉ có thể là 0 hoặc $b-a$.
+
+(b) Chứng minh $p_{n+1}<(b/a)p_n$.
+
+(c) Dùng (b) chứng minh nếu $a>b$ thì $\lim_{n\to\infty}p_n=0$; tức là quần thể tuyệt diệt.
+
+(d) Giả sử $a<b$. Chứng minh nếu $p_0<b-a$ thì $\{p_n\}$ tăng và $0<p_n<b-a$. Nếu $p_0>b-a$ thì dãy giảm và $p_n>b-a$. Suy ra nếu $a<b$ thì $\lim_{n\to\infty}p_n=b-a$.
+\clearpage
+\section*{Dự án khám phá — Dãy logistic}
+Một dãy xuất hiện trong sinh thái học để mô hình hóa tăng trưởng quần thể được xác định bởi \textbf{phương trình sai phân logistic}
+\[p_{n+1}=kp_n(1-p_n),\]
+trong đó $p_n$ đo quy mô thế hệ thứ $n$ của một loài. Để các số thuận tiện, lấy $p_n$ là tỉ phần của quy mô tối đa, nên $0\le p_n\le1$. Dạng phương trình tương tự phương trình vi phân logistic trong §9.4. Mô hình rời rạc, dùng dãy thay cho hàm liên tục, thích hợp hơn để mô hình hóa quần thể côn trùng có hoạt động giao phối và chết diễn ra theo chu kỳ.
+
+Nhà sinh thái học muốn dự đoán quy mô quần thể theo thời gian: quần thể có ổn định tại một giới hạn không, có biến đổi theo chu kỳ hay thể hiện hành vi ngẫu nhiên?
+
+Viết chương trình tính $n$ số hạng đầu, bắt đầu từ quần thể $p_0$, với $0<p_0<1$. Dùng chương trình thực hiện các yêu cầu sau.
+\prj{1} Tính 20 hoặc 30 số hạng với $p_0=1/2$ và hai giá trị $k$ thỏa $1<k<3$. Vẽ từng dãy. Các dãy có vẻ hội tụ không? Lặp lại với một $p_0$ khác trong $(0,1)$. Giới hạn có phụ thuộc lựa chọn $p_0$ không? Có phụ thuộc $k$ không?
+\prj{2} Tính và vẽ các số hạng với một $k$ giữa 3 và $3{,}4$. Nhận xét hành vi của các số hạng.
+\prj{3} Thử các giá trị $k$ giữa $3{,}4$ và $3{,}5$. Điều gì xảy ra với các số hạng?
+\prj{4} Với $k$ giữa $3{,}6$ và 4, tính và vẽ ít nhất 100 số hạng, rồi nhận xét hành vi dãy. Điều gì xảy ra khi thay đổi $p_0$ một lượng $0{,}001$? Kiểu hành vi này gọi là \textbf{hỗn loạn}, xuất hiện ở quần thể côn trùng trong những điều kiện nhất định.
+
+\end{document}

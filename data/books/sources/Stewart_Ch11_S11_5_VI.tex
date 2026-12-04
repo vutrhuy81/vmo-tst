@@ -1,0 +1,307 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; §11.5}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small §11.5}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §11.5 — Chuỗi đan dấu và hội tụ tuyệt đối}\end{center}
+Các tiêu chuẩn hội tụ đã xét cho đến nay chỉ áp dụng cho những chuỗi có số hạng dương. Trong mục này và mục tiếp theo, ta tìm hiểu cách xử lý các chuỗi có số hạng không nhất thiết dương. Đặc biệt quan trọng là các chuỗi đan dấu, có các số hạng luân phiên đổi dấu.
+\section*{Chuỗi đan dấu}
+Một \textbf{chuỗi đan dấu} là chuỗi có các số hạng luân phiên dương và âm. Sau đây là hai ví dụ:
+\[1-\frac12+\frac13-\frac14+\frac15-\frac16+\cdots=\sum_{n=1}^{\infty}(-1)^{n-1}\frac1n,\]
+\[-\frac12+\frac23-\frac34+\frac45-\frac56+\frac67-\cdots=\sum_{n=1}^{\infty}(-1)^n\frac n{n+1}.\]
+Qua hai ví dụ, ta thấy số hạng thứ $n$ của một chuỗi đan dấu có dạng
+\[a_n=(-1)^{n-1}b_n\qquad\text{hoặc}\qquad a_n=(-1)^n b_n,\]
+trong đó $b_n$ là một số dương. (Thật vậy, $b_n=|a_n|$.)
+
+Tiêu chuẩn sau nói rằng nếu giá trị tuyệt đối của các số hạng trong một chuỗi đan dấu giảm về 0, thì chuỗi hội tụ.
+
+\textbf{Tiêu chuẩn chuỗi đan dấu.} Nếu chuỗi đan dấu
+\[\sum_{n=1}^{\infty}(-1)^{n-1}b_n=b_1-b_2+b_3-b_4+b_5-b_6+\cdots,\qquad b_n>0,\]
+thỏa mãn các điều kiện
+
+(i) $b_{n+1}\le b_n$ với mọi $n$;
+
+(ii) $\displaystyle\lim_{n\to\infty}b_n=0$,
+
+thì chuỗi hội tụ.
+
+Trước khi chứng minh, hãy xét Hình 1, minh họa ý tưởng của chứng minh. Trước hết, biểu diễn $s_1=b_1$ trên trục số. Để tìm $s_2$, ta trừ $b_2$, nên $s_2$ ở bên trái $s_1$. Sau đó, để tìm $s_3$, ta cộng $b_3$, nên $s_3$ ở bên phải $s_2$. Nhưng vì $b_3<b_2$, nên $s_3$ ở bên trái $s_1$. Tiếp tục như vậy, ta thấy các tổng riêng dao động qua lại. Vì $b_n\to0$, các bước kế tiếp ngày càng nhỏ. Các tổng riêng chẵn $s_2,s_4,s_6,\ldots$ tăng, còn các tổng riêng lẻ $s_1,s_3,s_5,\ldots$ giảm. Do đó, có cơ sở để cho rằng cả hai cùng hội tụ đến một số $s$, là tổng của chuỗi. Vì thế, trong chứng minh sau, ta xét riêng các tổng riêng chẵn và lẻ.
+\fig[.85]{f01}{Hình 1. Các tổng riêng của chuỗi đan dấu tiến dần đến $s$ từ hai phía.}
+\textit{Chứng minh Tiêu chuẩn chuỗi đan dấu.} Trước hết, xét các tổng riêng chẵn:
+\[s_2=b_1-b_2\ge0\qquad\text{vì }b_2\le b_1,\]
+\[s_4=s_2+(b_3-b_4)\ge s_2\qquad\text{vì }b_4\le b_3.\]
+Nói chung,
+\[s_{2n}=s_{2n-2}+(b_{2n-1}-b_{2n})\ge s_{2n-2}\qquad\text{vì }b_{2n}\le b_{2n-1}.\]
+Vậy
+\[0\le s_2\le s_4\le s_6\le\cdots\le s_{2n}\le\cdots.\]
+Nhưng ta cũng có thể viết
+\[s_{2n}=b_1-(b_2-b_3)-(b_4-b_5)-\cdots-(b_{2n-2}-b_{2n-1})-b_{2n}.\]
+Mỗi biểu thức trong ngoặc đều không âm, nên $s_{2n}\le b_1$ với mọi $n$. Do đó, dãy tổng riêng chẵn $\{s_{2n}\}$ tăng và bị chặn trên, nên hội tụ theo Định lý dãy đơn điệu. Gọi giới hạn là $s$, tức
+\[\lim_{n\to\infty}s_{2n}=s.\]
+Bây giờ tính giới hạn của các tổng riêng lẻ:
+\[\begin{aligned}
+\lim_{n\to\infty}s_{2n+1}&=\lim_{n\to\infty}(s_{2n}+b_{2n+1})\\
+&=\lim_{n\to\infty}s_{2n}+\lim_{n\to\infty}b_{2n+1}\\
+&=s+0=s\qquad\text{[theo điều kiện (ii)].}
+\end{aligned}\]
+Vì cả tổng riêng chẵn lẫn tổng riêng lẻ đều hội tụ đến $s$, ta có $\lim_{n\to\infty}s_n=s$ [xem Bài tập 11.1.98(a)], nên chuỗi hội tụ.
+\ex{1} \textbf{Chuỗi điều hòa đan dấu}
+\[1-\frac12+\frac13-\frac14+\cdots=\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}n\]
+thỏa mãn các điều kiện
+
+(i) $b_{n+1}<b_n$, vì $\dfrac1{n+1}<\dfrac1n$;
+
+(ii) $\displaystyle\lim_{n\to\infty}b_n=\lim_{n\to\infty}\frac1n=0$.
+
+Vậy chuỗi hội tụ theo Tiêu chuẩn chuỗi đan dấu.
+\fig[.48]{f02}{Hình 2. Đồ thị các số hạng $a_n=(-1)^{n-1}/n$ và các tổng riêng $s_n$ trong Ví dụ 1. Các giá trị $s_n$ đi qua đi lại quanh giới hạn, dường như gần $0.7$. Thật ra, có thể chứng minh tổng chính xác là $\ln2\approx0.693$ (xem Bài tập 50).}
+\ex{2} Chuỗi $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{3n}{4n-1}$ là chuỗi đan dấu, nhưng
+\[\lim_{n\to\infty}b_n=\lim_{n\to\infty}\frac{3n}{4n-1}=\lim_{n\to\infty}\frac3{4-1/n}=\frac34,\]
+nên điều kiện (ii) không được thỏa mãn. Vì vậy, Tiêu chuẩn chuỗi đan dấu không áp dụng được. Thay vào đó, xét giới hạn của số hạng thứ $n$:
+\[\lim_{n\to\infty}a_n=\lim_{n\to\infty}\frac{(-1)^n3n}{4n-1}.\]
+Giới hạn này không tồn tại, nên chuỗi phân kỳ theo Tiêu chuẩn phân kỳ.
+\ex{3} Xét sự hội tụ hay phân kỳ của chuỗi $\displaystyle\sum_{n=1}^{\infty}(-1)^{n+1}\frac{n^2}{n^3+1}$.
+\sol Chuỗi đã cho đan dấu, nên ta thử kiểm tra các điều kiện (i) và (ii) của Tiêu chuẩn chuỗi đan dấu.
+
+\textit{Điều kiện (i).} Khác với Ví dụ 1, chưa rõ dãy $b_n=n^2/(n^3+1)$ có giảm hay không. Tuy nhiên, xét hàm liên quan $f(x)=x^2/(x^3+1)$, ta tìm được
+\[f'(x)=\frac{x(2-x^3)}{(x^3+1)^2}.\]
+Vì chỉ xét $x$ dương, ta thấy $f'(x)<0$ nếu $2-x^3<0$, tức $x>\sqrt[3]2$. Do đó, $f$ giảm trên $(\sqrt[3]2,\infty)$. Điều này có nghĩa là $f(n+1)<f(n)$ và vì vậy $b_{n+1}<b_n$ khi $n\ge2$. (Có thể kiểm tra trực tiếp $b_2<b_1$, nhưng điều thực sự cần là dãy $\{b_n\}$ giảm từ một chỉ số trở đi.)
+
+\textit{Điều kiện (ii)} được kiểm tra dễ dàng:
+\[\lim_{n\to\infty}b_n=\lim_{n\to\infty}\frac{n^2}{n^3+1}=\lim_{n\to\infty}\frac{1/n}{1+1/n^3}=0.\]
+Vậy chuỗi đã cho hội tụ theo Tiêu chuẩn chuỗi đan dấu.
+
+\textit{Ghi chú bên lề.} Thay vì tính đạo hàm để kiểm tra điều kiện (i), có thể chứng minh trực tiếp $b_{n+1}<b_n$ bằng kỹ thuật trong Lời giải 1 của Ví dụ 11.1.13.
+\section*{Ước lượng tổng của chuỗi đan dấu}
+Có thể dùng tổng riêng $s_n$ của bất kỳ chuỗi hội tụ nào để xấp xỉ tổng $s$, nhưng việc này không thật hữu ích nếu chưa ước lượng được độ chính xác. Sai số khi dùng $s\approx s_n$ là phần dư $R_n=s-s_n$. Định lý sau nói rằng đối với chuỗi thỏa các điều kiện của Tiêu chuẩn chuỗi đan dấu, độ lớn sai số không vượt quá $b_{n+1}$, là giá trị tuyệt đối của số hạng đầu tiên bị bỏ qua.
+
+\textbf{Định lý ước lượng chuỗi đan dấu.} Nếu $s=\sum(-1)^{n-1}b_n$, với $b_n>0$, là tổng của một chuỗi đan dấu thỏa mãn
+
+(i) $b_{n+1}\le b_n$ và (ii) $\displaystyle\lim_{n\to\infty}b_n=0$,
+
+thì
+\[|R_n|=|s-s_n|\le b_{n+1}.\]
+\textit{Chứng minh.} Từ chứng minh Tiêu chuẩn chuỗi đan dấu, ta biết $s$ nằm giữa hai tổng riêng liên tiếp bất kỳ $s_n$ và $s_{n+1}$. (Ở đó, ta đã chứng minh $s$ không nhỏ hơn mọi tổng riêng chẵn. Lập luận tương tự cho thấy $s$ không lớn hơn mọi tổng riêng lẻ.) Do đó,
+\[|s-s_n|\le|s_{n+1}-s_n|=b_{n+1}.\]
+\textit{Ghi chú bên lề.} Hình 1 cho thấy ý nghĩa hình học của định lý. Chú ý $s-s_4<b_5$, $|s-s_5|<b_6$, v.v. Đồng thời, $s$ nằm giữa hai tổng riêng liên tiếp bất kỳ.
+\ex{4} Tìm tổng chuỗi $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{n!}$ chính xác đến ba chữ số thập phân.
+\sol Trước hết, chuỗi hội tụ theo Tiêu chuẩn chuỗi đan dấu vì
+\[\text{(i)}\quad b_{n+1}=\frac1{(n+1)!}=\frac1{n!(n+1)}<\frac1{n!}=b_n,\]
+\[\text{(ii)}\quad 0<\frac1{n!}<\frac1n\to0,\quad\text{nên }b_n=\frac1{n!}\to0\text{ khi }n\to\infty.\]
+\textit{Ghi chú bên lề.} Theo định nghĩa, $0!=1$.
+
+Để hình dung cần dùng bao nhiêu số hạng trong phép xấp xỉ, hãy viết vài số hạng đầu:
+\[\begin{aligned}
+s&=\frac1{0!}-\frac1{1!}+\frac1{2!}-\frac1{3!}+\frac1{4!}-\frac1{5!}+\frac1{6!}-\frac1{7!}+\cdots\\
+&=1-1+\frac12-\frac16+\frac1{24}-\frac1{120}+\frac1{720}-\frac1{5040}+\cdots.
+\end{aligned}\]
+Chú ý
+\[b_7=\frac1{5040}<\frac1{5000}=0.0002,\]
+và
+\[s_6=1-1+\frac12-\frac16+\frac1{24}-\frac1{120}+\frac1{720}\approx0.368056.\]
+Theo Định lý ước lượng chuỗi đan dấu,
+\[|s-s_6|\le b_7<0.0002.\]
+Sai số nhỏ hơn $0.0002$ này không ảnh hưởng đến kết quả làm tròn đến ba chữ số thập phân, nên $s\approx0.368$ chính xác đến ba chữ số thập phân.
+
+\textit{Ghi chú bên lề.} Trong §11.10, ta sẽ chứng minh $e^x=\sum_{n=0}^{\infty}x^n/n!$ với mọi $x$. Vì vậy, kết quả ở Ví dụ 4 thực chất là một giá trị gần đúng của $e^{-1}$.
+
+\textbf{Lưu ý.} Quy tắc sai số (khi dùng $s_n$ để xấp xỉ $s$) không vượt quá độ lớn số hạng đầu tiên bị bỏ qua, nói chung, chỉ đúng đối với chuỗi đan dấu thỏa các điều kiện của Định lý ước lượng chuỗi đan dấu. Quy tắc này không áp dụng cho những loại chuỗi khác.
+\section*{Hội tụ tuyệt đối và hội tụ có điều kiện}
+Với chuỗi bất kỳ $\sum a_n$, ta có thể xét chuỗi tương ứng
+\[\sum_{n=1}^{\infty}|a_n|=|a_1|+|a_2|+|a_3|+\cdots,\]
+có các số hạng là giá trị tuyệt đối của các số hạng trong chuỗi ban đầu.
+
+\textbf{1. Định nghĩa.} Chuỗi $\sum a_n$ được gọi là \textbf{hội tụ tuyệt đối} nếu chuỗi các giá trị tuyệt đối $\sum|a_n|$ hội tụ.
+
+Chú ý, nếu $\sum a_n$ là chuỗi số hạng dương thì $|a_n|=a_n$; vì vậy, hội tụ tuyệt đối cũng chính là hội tụ trong trường hợp này.
+
+\textit{Ghi chú bên lề.} Ta đã xét các tiêu chuẩn hội tụ cho chuỗi số hạng dương và chuỗi đan dấu. Nhưng nếu các số hạng đổi dấu không theo quy luật luân phiên thì sao? Ví dụ 7 cho thấy ý tưởng hội tụ tuyệt đối đôi khi hữu ích trong tình huống ấy.
+\ex{5} Chuỗi đan dấu
+\[\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}=1-\frac1{2^2}+\frac1{3^2}-\frac1{4^2}+\cdots\]
+hội tụ tuyệt đối vì
+\[\sum_{n=1}^{\infty}\left|\frac{(-1)^{n-1}}{n^2}\right|=\sum_{n=1}^{\infty}\frac1{n^2}=1+\frac1{2^2}+\frac1{3^2}+\frac1{4^2}+\cdots\]
+là một chuỗi $p$ hội tụ ($p=2$).
+
+\textbf{2. Định nghĩa.} Chuỗi $\sum a_n$ được gọi là \textbf{hội tụ có điều kiện} nếu nó hội tụ nhưng không hội tụ tuyệt đối; tức $\sum a_n$ hội tụ còn $\sum|a_n|$ phân kỳ.
+\ex{6} Theo Ví dụ 1, chuỗi điều hòa đan dấu
+\[\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}n=1-\frac12+\frac13-\frac14+\cdots\]
+hội tụ, nhưng không hội tụ tuyệt đối vì chuỗi giá trị tuyệt đối tương ứng là
+\[\sum_{n=1}^{\infty}\left|\frac{(-1)^{n-1}}n\right|=\sum_{n=1}^{\infty}\frac1n=1+\frac12+\frac13+\frac14+\cdots,\]
+chính là chuỗi điều hòa (chuỗi $p$ với $p=1$), nên phân kỳ. Vậy chuỗi điều hòa đan dấu hội tụ có điều kiện.
+
+Ví dụ 6 cho thấy một chuỗi có thể hội tụ nhưng không hội tụ tuyệt đối. Tuy nhiên, định lý sau khẳng định hội tụ tuyệt đối kéo theo hội tụ.
+
+\textbf{3. Định lý.} Nếu chuỗi $\sum a_n$ hội tụ tuyệt đối thì nó hội tụ.
+
+\textit{Chứng minh.} Chú ý bất đẳng thức
+\[0\le a_n+|a_n|\le2|a_n|\]
+đúng vì $|a_n|$ bằng $a_n$ hoặc $-a_n$. Nếu $\sum a_n$ hội tụ tuyệt đối thì $\sum|a_n|$ hội tụ, nên $\sum2|a_n|$ hội tụ. Theo Tiêu chuẩn so sánh trực tiếp, $\sum(a_n+|a_n|)$ hội tụ. Khi đó,
+\[\sum a_n=\sum(a_n+|a_n|)-\sum|a_n|\]
+là hiệu của hai chuỗi hội tụ, nên hội tụ.
+
+\textit{Ghi chú bên lề.} Có thể xem hội tụ tuyệt đối là một dạng hội tụ mạnh hơn. Một chuỗi hội tụ tuyệt đối như ở Ví dụ 5 vẫn hội tụ bất kể dấu các số hạng; trái lại, chuỗi ở Ví dụ 6 không hội tụ nếu đổi tất cả số hạng âm thành dương.
+\ex{7} Xác định chuỗi
+\[\sum_{n=1}^{\infty}\frac{\cos n}{n^2}=\frac{\cos1}{1^2}+\frac{\cos2}{2^2}+\frac{\cos3}{3^2}+\cdots\]
+hội tụ hay phân kỳ.
+\sol Chuỗi này có cả số hạng dương và âm, nhưng không đan dấu. (Số hạng đầu dương, ba số hạng tiếp theo âm, rồi ba số hạng sau đó dương: dấu thay đổi không theo quy luật luân phiên.) Có thể dùng Tiêu chuẩn so sánh trực tiếp cho chuỗi giá trị tuyệt đối
+\[\sum_{n=1}^{\infty}\left|\frac{\cos n}{n^2}\right|=\sum_{n=1}^{\infty}\frac{|\cos n|}{n^2}.\]
+Vì $|\cos n|\le1$ với mọi $n$, ta có
+\[\frac{|\cos n|}{n^2}\le\frac1{n^2}.\]
+Ta biết $\sum1/n^2$ hội tụ (chuỗi $p$ với $p=2$), nên $\sum|\cos n|/n^2$ hội tụ theo Tiêu chuẩn so sánh trực tiếp. Vậy chuỗi đã cho $\sum(\cos n)/n^2$ hội tụ tuyệt đối, do đó hội tụ theo Định lý 3.
+\fig[.5]{f03}{Hình 3. Đồ thị các số hạng $a_n$ và các tổng riêng $s_n$ của chuỗi trong Ví dụ 7. Chuỗi không đan dấu, nhưng có cả số hạng dương và âm.}
+\ex{8} Xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.
+
+(a) $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{n^3}$.
+
+(b) $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{\sqrt[3]n}$.
+
+(c) $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac n{2n+1}$.
+\sol (a) Vì chuỗi
+\[\sum_{n=1}^{\infty}\left|\frac{(-1)^n}{n^3}\right|=\sum_{n=1}^{\infty}\frac1{n^3}\]
+hội tụ (chuỗi $p$ với $p=3$), chuỗi đã cho hội tụ tuyệt đối.
+
+(b) Trước hết xét hội tụ tuyệt đối. Chuỗi
+\[\sum_{n=1}^{\infty}\left|\frac{(-1)^n}{\sqrt[3]n}\right|=\sum_{n=1}^{\infty}\frac1{\sqrt[3]n}\]
+phân kỳ (chuỗi $p$ với $p=1/3$), nên chuỗi đã cho không hội tụ tuyệt đối. Tuy nhiên, nó hội tụ theo Tiêu chuẩn chuỗi đan dấu ($b_{n+1}<b_n$ và $\lim_{n\to\infty}b_n=0$). Vì hội tụ nhưng không hội tụ tuyệt đối, chuỗi hội tụ có điều kiện.
+
+(c) Chuỗi này đan dấu nhưng
+\[\lim_{n\to\infty}a_n=\lim_{n\to\infty}(-1)^n\frac n{2n+1}\]
+không tồn tại (xem Hình 4), nên chuỗi phân kỳ theo Tiêu chuẩn phân kỳ.
+\fig[.5]{f04}{Hình 4. Các số hạng của $\{a_n\}$ luân phiên tiến gần $0.5$ và $-0.5$.}
+\section*{Đổi thứ tự số hạng}
+Việc một chuỗi hội tụ cho trước là hội tụ tuyệt đối hay hội tụ có điều kiện có liên quan đến câu hỏi: tổng vô hạn có tính chất giống tổng hữu hạn hay không?
+
+Nếu đổi thứ tự các số hạng trong một tổng hữu hạn, dĩ nhiên giá trị tổng không thay đổi. Nhưng điều này không phải lúc nào cũng đúng với chuỗi vô hạn. Một \textbf{chuỗi đổi thứ tự} của chuỗi vô hạn $\sum a_n$ là chuỗi thu được bằng cách chỉ thay đổi thứ tự các số hạng. Chẳng hạn, một chuỗi đổi thứ tự của $\sum a_n$ có thể bắt đầu như sau:
+\[a_1+a_2+a_5+a_3+a_4+a_{15}+a_6+a_7+a_{20}+\cdots.\]
+Ta có kết quả:
+
+\textit{Nếu $\sum a_n$ là một chuỗi hội tụ tuyệt đối có tổng $s$, thì mọi chuỗi đổi thứ tự của $\sum a_n$ đều có cùng tổng $s$.}
+
+Tuy nhiên, bất kỳ chuỗi hội tụ có điều kiện nào cũng có thể đổi thứ tự để cho một tổng khác. Để minh họa, hãy xét chuỗi điều hòa đan dấu ở Ví dụ 1. Bài tập 50 yêu cầu chứng minh
+\[1-\frac12+\frac13-\frac14+\frac15-\frac16+\frac17-\frac18+\cdots=\ln2.\tag{4}\]
+Nhân chuỗi này với $1/2$, được
+\[\frac12-\frac14+\frac16-\frac18+\cdots=\frac12\ln2.\]
+Chèn các số 0 xen giữa những số hạng của chuỗi này, ta có
+\[0+\frac12+0-\frac14+0+\frac16+0-\frac18+\cdots=\frac12\ln2.\tag{5}\]
+\textit{Ghi chú bên lề.} Việc thêm các số 0 này không làm thay đổi tổng: mỗi giá trị trong dãy tổng riêng được lặp lại, nhưng giới hạn vẫn như cũ.
+
+Bây giờ cộng các chuỗi ở (4) và (5), dùng Định lý 11.2.8:
+\[1+\frac13-\frac12+\frac15+\frac17-\frac14+\cdots=\frac32\ln2.\tag{6}\]
+Chú ý chuỗi ở (6) chứa cùng các số hạng như (4), nhưng được đổi thứ tự sao cho sau mỗi cặp số hạng dương có một số hạng âm. Tuy nhiên, tổng của hai chuỗi khác nhau. Thật vậy, Riemann đã chứng minh:
+
+\textit{Nếu $\sum a_n$ là một chuỗi hội tụ có điều kiện và $r$ là số thực bất kỳ, thì tồn tại một chuỗi đổi thứ tự của $\sum a_n$ có tổng bằng $r$.}
+
+Bài tập 52 phác thảo một chứng minh của kết quả này.
+\clearpage
+\section*{§11.5 — Bài tập}
+\textit{Ký hiệu [Đồ thị] yêu cầu dùng thiết bị vẽ đồ thị. Giữ nguyên các gợi ý của nguồn; không bổ sung lời giải bài tập.}
+\bt{1} (a) Thế nào là một chuỗi đan dấu?
+
+(b) Một chuỗi đan dấu hội tụ dưới những điều kiện nào?
+
+(c) Nếu các điều kiện này được thỏa mãn, có thể nói gì về phần dư sau $n$ số hạng?
+\group{2–20} Xét sự hội tụ hay phân kỳ của chuỗi.
+\bt{2} $\dfrac23-\dfrac25+\dfrac27-\dfrac29+\dfrac2{11}-\cdots$.
+\bt{3} $-\dfrac25+\dfrac46-\dfrac67+\dfrac88-\dfrac{10}9+\cdots$.
+\bt{4} $\dfrac1{\ln3}-\dfrac1{\ln4}+\dfrac1{\ln5}-\dfrac1{\ln6}+\dfrac1{\ln7}-\cdots$.
+\bt{5} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{3+5n}$.
+\bt{6} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^{n+1}}{\sqrt{n+1}}$.
+\bt{7} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{3n-1}{2n+1}$.
+\bt{8} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n^2}{n^2+n+1}$.
+\bt{9} $\displaystyle\sum_{n=1}^{\infty}(-1)^ne^{-n}$.
+\bt{10} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{\sqrt n}{2n+3}$.
+\bt{11} $\displaystyle\sum_{n=1}^{\infty}(-1)^{n+1}\frac{n^2}{n^3+4}$.
+\bt{12} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac n{2^n}$.
+\bt{13} $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}e^{2/n}$.
+\bt{14} $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}\arctan n$.
+\bt{15} $\displaystyle\sum_{n=0}^{\infty}\frac{\sin[(n+\tfrac12)\pi]}{1+\sqrt n}$.
+\bt{16} $\displaystyle\sum_{n=1}^{\infty}\frac{n\cos n\pi}{2^n}$.
+\bt{17} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\sin\frac\pi n$.
+\bt{18} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\cos\frac\pi n$.
+\bt{19} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n^2}{5^n}$.
+\bt{20} $\displaystyle\sum_{n=1}^{\infty}(-1)^n(\sqrt{n+1}-\sqrt n)$.
+\bt{21} (a) Thế nào là một chuỗi hội tụ tuyệt đối?
+
+(b) Thế nào là một chuỗi hội tụ có điều kiện?
+
+(c) Nếu chuỗi số hạng dương $\sum_{n=1}^{\infty}b_n$ hội tụ, có thể nói gì về chuỗi $\sum_{n=1}^{\infty}(-1)^nb_n$?
+\group{22–34} Xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.
+\bt{22} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{n^4}$.
+\bt{23} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{\sqrt[3]{n^2}}$.
+\bt{24} $\displaystyle\sum_{n=0}^{\infty}(-1)^{n+1}\frac{n^2}{n^2+1}$.
+\bt{25} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{5n+1}$.
+\bt{26} $\displaystyle\sum_{n=1}^{\infty}\frac{-n}{n^2+1}$.
+\bt{27} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{n^2+1}$.
+\bt{28} $\displaystyle\sum_{n=1}^{\infty}\frac{\sin n}{2^n}$.
+\bt{29} $\displaystyle\sum_{n=1}^{\infty}\frac{1+2\sin n}{n^3}$.
+\bt{30} $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}\frac n{n^2+4}$.
+\bt{31} $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n}{\ln n}$.
+\bt{32} $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac n{\sqrt{n^3+2}}$.
+\bt{33} $\displaystyle\sum_{n=1}^{\infty}\frac{\cos n\pi}{3n+2}$.
+\bt{34} $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n}{n\ln n}$.
+\group{35–36 [Đồ thị]} Vẽ dãy các số hạng và dãy các tổng riêng trên cùng một màn hình. Dùng đồ thị để ước lượng sơ bộ tổng chuỗi. Sau đó, dùng Định lý ước lượng chuỗi đan dấu để ước lượng tổng chính xác đến bốn chữ số thập phân.
+\bt{35} $\displaystyle\sum_{n=1}^{\infty}\frac{(-0.8)^n}{n!}$.
+\bt{36} $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}\frac n{8^n}$.
+\group{37–40} Chứng minh chuỗi hội tụ. Cần cộng bao nhiêu số hạng để tìm tổng với độ chính xác được chỉ định?
+\bt{37} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^6}$, với $|\text{sai số}|<0.00005$.
+\bt{38} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1/3)^n}n$, với $|\text{sai số}|<0.0005$.
+\bt{39} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2\,2^n}$, với $|\text{sai số}|<0.0005$.
+\bt{40} $\displaystyle\sum_{n=1}^{\infty}\left(-\frac1n\right)^n$, với $|\text{sai số}|<0.00005$.
+\group{41–44} Xấp xỉ tổng chuỗi chính xác đến bốn chữ số thập phân.
+\bt{41} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{(2n)!}$.
+\bt{42} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^6}$.
+\bt{43} $\displaystyle\sum_{n=1}^{\infty}(-1)^n ne^{-2n}$.
+\bt{44} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n4^n}$.
+\bt{45} Tổng riêng thứ 50, $s_{50}$, của chuỗi đan dấu $\sum_{n=1}^{\infty}(-1)^{n-1}/n$ lớn hơn hay nhỏ hơn tổng của chuỗi? Giải thích.
+\group{46–48} Mỗi chuỗi hội tụ với những giá trị nào của $p$?
+\bt{46} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^p}$.
+\bt{47} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{n+p}$.
+\bt{48} $\displaystyle\sum_{n=2}^{\infty}(-1)^{n-1}\frac{(\ln n)^p}n$.
+\bt{49} Chứng minh chuỗi $\sum(-1)^{n-1}b_n$, trong đó $b_n=1/n$ nếu $n$ lẻ và $b_n=1/n^2$ nếu $n$ chẵn, phân kỳ. Tại sao Tiêu chuẩn chuỗi đan dấu không áp dụng được?
+\bt{50} Dùng các bước sau để chứng minh
+\[\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}n=\ln2.\]
+Gọi $h_n$ và $s_n$ lần lượt là các tổng riêng của chuỗi điều hòa và chuỗi điều hòa đan dấu.
+
+(a) Chứng minh $s_{2n}=h_{2n}-h_n$.
+
+(b) Từ Bài tập 11.3.46, ta có
+\[h_n-\ln n\to\gamma\qquad\text{khi }n\to\infty,\]
+và do đó
+\[h_{2n}-\ln(2n)\to\gamma\qquad\text{khi }n\to\infty.\]
+Dùng những kết quả này cùng (a) để chứng minh $s_{2n}\to\ln2$ khi $n\to\infty$.
+\bt{51} Với chuỗi bất kỳ $\sum a_n$, ta xác định chuỗi $\sum a_n^+$ có các số hạng là phần dương của các số hạng $\sum a_n$, và chuỗi $\sum a_n^-$ có các số hạng là phần âm. Cụ thể, đặt
+\[a_n^+=\frac{a_n+|a_n|}2,\qquad a_n^-=\frac{a_n-|a_n|}2.\]
+Chú ý, nếu $a_n>0$ thì $a_n^+=a_n$, $a_n^-=0$; còn nếu $a_n<0$ thì $a_n^-=a_n$, $a_n^+=0$.
+
+(a) Nếu $\sum a_n$ hội tụ tuyệt đối, chứng minh cả hai chuỗi $\sum a_n^+$ và $\sum a_n^-$ đều hội tụ.
+
+(b) Nếu $\sum a_n$ hội tụ có điều kiện, chứng minh cả hai chuỗi $\sum a_n^+$ và $\sum a_n^-$ đều phân kỳ.
+\bt{52} Chứng minh nếu $\sum a_n$ là chuỗi hội tụ có điều kiện và $r$ là số thực bất kỳ, thì tồn tại một chuỗi đổi thứ tự của $\sum a_n$ có tổng bằng $r$. [\textit{Gợi ý:} Dùng ký hiệu trong Bài tập 51. Lấy vừa đủ các số hạng dương $a_n^+$ để tổng của chúng lớn hơn $r$. Sau đó cộng vừa đủ các số hạng âm $a_n^-$ để tổng tích lũy nhỏ hơn $r$. Tiếp tục theo cách này và dùng Định lý 11.2.6.]
+\bt{53} Giả sử chuỗi $\sum a_n$ hội tụ có điều kiện.
+
+(a) Chứng minh chuỗi $\sum n^2a_n$ phân kỳ.
+
+(b) Hội tụ có điều kiện của $\sum a_n$ không đủ để xác định $\sum na_n$ có hội tụ hay không. Hãy chỉ ra điều này bằng cách cho một ví dụ về chuỗi hội tụ có điều kiện sao cho $\sum na_n$ hội tụ và một ví dụ mà $\sum na_n$ phân kỳ.
+
+\end{document}

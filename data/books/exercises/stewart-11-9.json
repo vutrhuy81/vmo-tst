@@ -1,0 +1,208 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Nếu chuỗi lũy thừa <span class=\"math inline\">\\(\\sum_{n=0}^{\\infty}c_nx^n\\)</span> có bán kính hội tụ bằng 10, thì bán kính hội tụ của chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}nc_nx^{n-1}\\)</span> bằng bao nhiêu? Vì sao?</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Giả sử biết chuỗi <span class=\"math inline\">\\(\\sum_{n=0}^{\\infty}b_nx^n\\)</span> hội tụ khi <span class=\"math inline\">\\(|x|&lt;2\\)</span>. Có thể nói gì về chuỗi sau? Vì sao? <span class=\"math display\">\\[\\sum_{n=0}^{\\infty}\\frac{b_n}{n+1}x^{n+1}.\\]</span></p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac1{1+x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac x{1+x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac1{1-x^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac5{1-4x^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac2{3-x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac4{2x+3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{x^2}{x^4+16}\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac x{2x^2+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{x-1}{x+2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (3–12):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{x+a}{x^2+a^2},\\quad a&gt;0\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (13–14):</em> Trước hết dùng phân thức đơn giản để biểu diễn hàm số dưới dạng tổng của một chuỗi lũy thừa. Tìm khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{2x-4}{x^2-4x+3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (13–14):</em> Trước hết dùng phân thức đơn giản để biểu diễn hàm số dưới dạng tổng của một chuỗi lũy thừa. Tìm khoảng hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{2x+3}{x^2+3x+2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p>(a) Dùng phép lấy đạo hàm để tìm một biểu diễn chuỗi lũy thừa của <span class=\"math display\">\\[f(x)=\\frac1{(1+x)^2}.\\]</span> Bán kính hội tụ bằng bao nhiêu?</p>\n<p>(b) Dùng phần (a) để tìm một chuỗi lũy thừa của <span class=\"math inline\">\\(f(x)=1/(1+x)^3\\)</span>.</p>\n<p>(c) Dùng phần (b) để tìm một chuỗi lũy thừa của <span class=\"math inline\">\\(f(x)=x^2/(1+x)^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p>(a) Dùng Công thức 1 để tìm một biểu diễn chuỗi lũy thừa của <span class=\"math inline\">\\(f(x)=\\ln(1-x)\\)</span>. Bán kính hội tụ bằng bao nhiêu?</p>\n<p>(b) Dùng phần (a) để tìm một chuỗi lũy thừa của <span class=\"math inline\">\\(f(x)=x\\ln(1-x)\\)</span>.</p>\n<p>(c) Thay <span class=\"math inline\">\\(x=\\tfrac12\\)</span> vào kết quả của phần (a) để biểu diễn <span class=\"math inline\">\\(\\ln2\\)</span> dưới dạng tổng của một chuỗi vô hạn.</p>\n<p><em>Công thức 1:</em> <span class=\"math inline\">\\(1/(1-x)=\\sum_{n=0}^{\\infty}x^n\\)</span>, <span class=\"math inline\">\\(|x|&lt;1\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac x{(1+4x)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\left(\\frac x{2-x}\\right)^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{1+x}{(1-x)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{x^2+x}{(1-x)^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\ln(5-x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=x^2\\tan^{-1}(x^3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–26):</em> <em>[Dùng công cụ vẽ đồ thị]</em> Tìm một biểu diễn chuỗi lũy thừa của <span class=\"math inline\">\\(f\\)</span>, rồi vẽ <span class=\"math inline\">\\(f\\)</span> và một số tổng riêng <span class=\"math inline\">\\(s_n(x)\\)</span> trên cùng một màn hình. Điều gì xảy ra khi <span class=\"math inline\">\\(n\\)</span> tăng?</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{x^2}{x^2+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–26):</em> <em>[Dùng công cụ vẽ đồ thị]</em> Tìm một biểu diễn chuỗi lũy thừa của <span class=\"math inline\">\\(f\\)</span>, rồi vẽ <span class=\"math inline\">\\(f\\)</span> và một số tổng riêng <span class=\"math inline\">\\(s_n(x)\\)</span> trên cùng một màn hình. Điều gì xảy ra khi <span class=\"math inline\">\\(n\\)</span> tăng?</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\ln(1+x^4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (23–26):</em> <em>[Dùng công cụ vẽ đồ thị]</em> Tìm một biểu diễn chuỗi lũy thừa của <span class=\"math inline\">\\(f\\)</span>, rồi vẽ <span class=\"math inline\">\\(f\\)</span> và một số tổng riêng <span class=\"math inline\">\\(s_n(x)\\)</span> trên cùng một màn hình. Điều gì xảy ra khi <span class=\"math inline\">\\(n\\)</span> tăng?</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\ln\\left(\\frac{1+x}{1-x}\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (23–26):</em> <em>[Dùng công cụ vẽ đồ thị]</em> Tìm một biểu diễn chuỗi lũy thừa của <span class=\"math inline\">\\(f\\)</span>, rồi vẽ <span class=\"math inline\">\\(f\\)</span> và một số tổng riêng <span class=\"math inline\">\\(s_n(x)\\)</span> trên cùng một màn hình. Điều gì xảy ra khi <span class=\"math inline\">\\(n\\)</span> tăng?</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\tan^{-1}(2x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (27–30):</em> Tính tích phân bất định dưới dạng chuỗi lũy thừa. Bán kính hội tụ bằng bao nhiêu?</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int\\frac t{1-t^8}\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (27–30):</em> Tính tích phân bất định dưới dạng chuỗi lũy thừa. Bán kính hội tụ bằng bao nhiêu?</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int\\frac t{1+t^3}\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (27–30):</em> Tính tích phân bất định dưới dạng chuỗi lũy thừa. Bán kính hội tụ bằng bao nhiêu?</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int x^2\\ln(1+x)\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (27–30):</em> Tính tích phân bất định dưới dạng chuỗi lũy thừa. Bán kính hội tụ bằng bao nhiêu?</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int\\frac{\\tan^{-1}x}{x}\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng chuỗi lũy thừa để tính gần đúng tích phân xác định, chính xác đến sáu chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int_0^{0.3}\\frac x{1+x^3}\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng chuỗi lũy thừa để tính gần đúng tích phân xác định, chính xác đến sáu chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int_0^{1/2}\\arctan\\frac x2\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng chuỗi lũy thừa để tính gần đúng tích phân xác định, chính xác đến sáu chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int_0^{0.2}x\\ln(1+x^2)\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Dùng chuỗi lũy thừa để tính gần đúng tích phân xác định, chính xác đến sáu chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int_0^{0.3}\\frac{x^2}{1+x^4}\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Dùng kết quả của Ví dụ 6 để tính <span class=\"math inline\">\\(\\arctan0.2\\)</span>, chính xác đến năm chữ số thập phân.</p>\n<p><em>Kết quả Ví dụ 6:</em> <span class=\"math inline\">\\(\\arctan x=\\sum_{n=0}^{\\infty}(-1)^nx^{2n+1}/(2n+1)\\)</span> với <span class=\"math inline\">\\(|x|&lt;1\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Dùng kết quả của Ví dụ 5 để tính <span class=\"math inline\">\\(\\ln1.1\\)</span>, chính xác đến bốn chữ số thập phân.</p>\n<p><em>Kết quả Ví dụ 5:</em> <span class=\"math inline\">\\(\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}x^n/n\\)</span> với <span class=\"math inline\">\\(|x|&lt;1\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p>(a) Chứng minh rằng hàm <span class=\"math display\">\\[f(x)=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}\\]</span> là một nghiệm của phương trình vi phân <span class=\"math inline\">\\(f&#39;(x)=f(x)\\)</span>.</p>\n<p>(b) Chứng minh rằng <span class=\"math inline\">\\(f(x)=e^x\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>Chứng minh rằng hàm <span class=\"math display\">\\[f(x)=\\sum_{n=0}^{\\infty}\\frac{(-1)^nx^{2n}}{(2n)!}\\]</span> là một nghiệm của phương trình vi phân <span class=\"math inline\">\\(f&#39;&#39;(x)+f(x)=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>(a) Chứng minh rằng <span class=\"math inline\">\\(J_0\\)</span> (hàm Bessel cấp 0 trong Ví dụ 8) thỏa mãn phương trình vi phân <span class=\"math display\">\\[x^2J_0&#39;&#39;(x)+xJ_0&#39;(x)+x^2J_0(x)=0.\\]</span> (b) Tính <span class=\"math inline\">\\(\\int_0^1J_0(x)\\,dx\\)</span>, chính xác đến ba chữ số thập phân.</p>\n<p><em>Định nghĩa trong Ví dụ 8:</em> <span class=\"math inline\">\\(J_0(x)=\\sum_{n=0}^{\\infty}(-1)^nx^{2n}/[2^{2n}(n!)^2]\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Hàm Bessel cấp 1 được xác định bởi <span class=\"math display\">\\[J_1(x)=\\sum_{n=0}^{\\infty}\\frac{(-1)^nx^{2n+1}}{n!(n+1)!2^{2n+1}}.\\]</span> (a) Tìm miền xác định của <span class=\"math inline\">\\(J_1\\)</span>.</p>\n<p>(b) Chứng minh rằng <span class=\"math inline\">\\(J_1\\)</span> thỏa mãn phương trình vi phân <span class=\"math display\">\\[x^2J_1&#39;&#39;(x)+xJ_1&#39;(x)+(x^2-1)J_1(x)=0.\\]</span> (c) Chứng minh rằng <span class=\"math inline\">\\(J_0&#39;(x)=-J_1(x)\\)</span>.</p>\n<p><em>Định nghĩa trong Ví dụ 8:</em> <span class=\"math inline\">\\(J_0(x)=\\sum_{n=0}^{\\infty}(-1)^nx^{2n}/[2^{2n}(n!)^2]\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Hàm <span class=\"math inline\">\\(A\\)</span> xác định bởi <span class=\"math display\">\\[A(x)=1+\\frac{x^3}{2\\cdot3}+\\frac{x^6}{2\\cdot3\\cdot5\\cdot6}+\\frac{x^9}{2\\cdot3\\cdot5\\cdot6\\cdot8\\cdot9}+\\cdots\\]</span> được gọi là một <strong>hàm Airy</strong>, theo tên nhà toán học và thiên văn học người Anh Sir George Airy (1801–1892).</p>\n<p>(a) Tìm miền xác định của hàm Airy này.</p>\n<p>(b) <em>[Dùng công cụ vẽ đồ thị]</em> Vẽ một vài tổng riêng đầu tiên trên cùng một màn hình.</p>\n<p>(c) <em>[Dùng hệ đại số máy tính]</em> Dùng một hệ đại số máy tính có sẵn các hàm Airy để vẽ <span class=\"math inline\">\\(A\\)</span> trên cùng màn hình với các tổng riêng ở phần (b), rồi quan sát cách các tổng riêng xấp xỉ <span class=\"math inline\">\\(A\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x)=\\sum_{n=0}^{\\infty}c_nx^n\\)</span>, trong đó <span class=\"math inline\">\\(c_{n+4}=c_n\\)</span> với mọi <span class=\"math inline\">\\(n\\ge0\\)</span>, hãy tìm khoảng hội tụ của chuỗi và một công thức cho <span class=\"math inline\">\\(f(x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Hàm <span class=\"math inline\">\\(f\\)</span> được xác định bởi <span class=\"math display\">\\[f(x)=1+2x+x^2+2x^3+x^4+\\cdots,\\]</span> tức là các hệ số thỏa mãn <span class=\"math inline\">\\(c_{2n}=1\\)</span> và <span class=\"math inline\">\\(c_{2n+1}=2\\)</span> với mọi <span class=\"math inline\">\\(n\\ge0\\)</span>. Tìm khoảng hội tụ của chuỗi và một công thức tường minh cho <span class=\"math inline\">\\(f(x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>Cho <span class=\"math inline\">\\(f_n(x)=(\\sin nx)/n^2\\)</span>. Chứng minh rằng chuỗi <span class=\"math inline\">\\(\\sum f_n(x)\\)</span> hội tụ với mọi giá trị của <span class=\"math inline\">\\(x\\)</span>, nhưng chuỗi các đạo hàm <span class=\"math inline\">\\(\\sum f_n&#39;(x)\\)</span> phân kỳ khi <span class=\"math inline\">\\(x=2n\\pi\\)</span>, với <span class=\"math inline\">\\(n\\)</span> là số nguyên. Chuỗi <span class=\"math inline\">\\(\\sum f_n&#39;&#39;(x)\\)</span> hội tụ với những giá trị nào của <span class=\"math inline\">\\(x\\)</span>?</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Cho <span class=\"math display\">\\[f(x)=\\sum_{n=1}^{\\infty}\\frac{x^n}{n^2}.\\]</span> Tìm các khoảng hội tụ của <span class=\"math inline\">\\(f\\)</span>, <span class=\"math inline\">\\(f&#39;\\)</span> và <span class=\"math inline\">\\(f&#39;&#39;\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>(a) Bắt đầu từ chuỗi hình học <span class=\"math inline\">\\(\\sum_{n=0}^{\\infty}x^n\\)</span>, tìm tổng của chuỗi <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}nx^{n-1},\\qquad |x|&lt;1.\\]</span> (b) Tìm tổng của từng chuỗi sau:</p>\n<p>(i) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}nx^n\\)</span>, <span class=\"math inline\">\\(|x|&lt;1\\)</span>;(ii) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac n{2^n}\\)</span>.</p>\n<p>(c) Tìm tổng của từng chuỗi sau:</p>\n<p>(i) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}n(n-1)x^n\\)</span>, <span class=\"math inline\">\\(|x|&lt;1\\)</span>;</p>\n<p>(ii) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac{n^2-n}{2^n}\\)</span>;(iii) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^2}{2^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x)=1/(1-x)\\)</span>, hãy tìm một biểu diễn chuỗi lũy thừa của <span class=\"math inline\">\\(h(x)=xf&#39;(x)+x^2f&#39;&#39;(x)\\)</span> và xác định bán kính hội tụ. Dùng kết quả này để chứng minh rằng <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}\\frac{n^2}{2^n}=6.\\]</span></p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Dùng biểu diễn chuỗi lũy thừa của <span class=\"math inline\">\\(f(x)=1/(1-x)^2\\)</span> và đẳng thức <span class=\"math inline\">\\(9801=99^2\\)</span> để chứng minh rằng <span class=\"math inline\">\\(1/9801\\)</span> là một số thập phân tuần hoàn chứa lần lượt mọi số có hai chữ số, trừ 98, như dưới đây: <span class=\"math display\">\\[\\frac1{9801}=0.\\overline{00\\;01\\;02\\;03\\;\\cdots\\;96\\;97\\;99}.\\]</span></p>\n<p><em>Gợi ý: Xét <span class=\"math inline\">\\(x=\\tfrac1{100}\\)</span>.</em></p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Dùng chuỗi lũy thừa của <span class=\"math inline\">\\(\\tan^{-1}x\\)</span> để chứng minh biểu thức sau của <span class=\"math inline\">\\(\\pi\\)</span> dưới dạng tổng của một chuỗi vô hạn: <span class=\"math display\">\\[\\pi=2\\sqrt3\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{(2n+1)3^n}.\\]</span></p>\n<p><em>Kết quả Ví dụ 6:</em> <span class=\"math inline\">\\(\\arctan x=\\sum_{n=0}^{\\infty}(-1)^nx^{2n+1}/(2n+1)\\)</span> với <span class=\"math inline\">\\(|x|&lt;1\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>(a) Bằng cách hoàn thành bình phương, chứng minh rằng <span class=\"math display\">\\[\\int_0^{1/2}\\frac{dx}{x^2-x+1}=\\frac\\pi{3\\sqrt3}.\\]</span> (b) Phân tích <span class=\"math inline\">\\(x^3+1\\)</span> theo công thức tổng hai lập phương để viết lại tích phân ở phần (a). Sau đó biểu diễn <span class=\"math inline\">\\(1/(x^3+1)\\)</span> dưới dạng tổng của một chuỗi lũy thừa và dùng kết quả đó để chứng minh công thức sau cho <span class=\"math inline\">\\(\\pi\\)</span>: <span class=\"math display\">\\[\\pi=\\frac{3\\sqrt3}{4}\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{8^n}\\left(\\frac2{3n+1}+\\frac1{3n+2}\\right).\\]</span></p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Dùng Tiêu chuẩn tỷ số để chứng minh rằng nếu chuỗi <span class=\"math inline\">\\(\\sum_{n=0}^{\\infty}c_nx^n\\)</span> có bán kính hội tụ <span class=\"math inline\">\\(R\\)</span>, thì mỗi chuỗi <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}nc_nx^{n-1}\\qquad\\text{và}\\qquad\\sum_{n=0}^{\\infty}c_n\\frac{x^{n+1}}{n+1}\\]</span> cũng có bán kính hội tụ <span class=\"math inline\">\\(R\\)</span>.</p>\n"
+    }
+  ]
+}

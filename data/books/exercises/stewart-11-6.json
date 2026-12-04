@@ -1,0 +1,188 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Có thể nói gì về chuỗi <span class=\"math inline\">\\(\\sum a_n\\)</span> trong mỗi trường hợp sau?</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\lim_{n\\to\\infty}\\left|\\frac{a_{n+1}}{a_n}\\right|=8\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle\\lim_{n\\to\\infty}\\left|\\frac{a_{n+1}}{a_n}\\right|=0.8\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\displaystyle\\lim_{n\\to\\infty}\\left|\\frac{a_{n+1}}{a_n}\\right|=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Giả sử đối với chuỗi <span class=\"math inline\">\\(\\sum a_n\\)</span>, ta có <span class=\"math inline\">\\(\\lim_{n\\to\\infty}|a_n/a_{n+1}|=2\\)</span>. Khi đó <span class=\"math inline\">\\(\\lim_{n\\to\\infty}|a_{n+1}/a_n|\\)</span> bằng bao nhiêu? Chuỗi có hội tụ không?</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac n{5^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-2)^n}{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{3^n}{2^nn^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}\\frac{(-3)^n}{(2n+1)!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}\\frac1{k!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}ke^{-k}\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{10^n}{(n+1)4^{2n+1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n!}{100^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n\\pi^n}{(-3)^{n-1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{10}}{(-10)^{n+1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\cos(n\\pi/3)}{n!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n!}{n^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{100}100^n}{n!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(2n)!}{(n!)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math display\">\\[\\begin{aligned}\n1&amp;-\\frac{2!}{1\\cdot3}+\\frac{3!}{1\\cdot3\\cdot5}-\\frac{4!}{1\\cdot3\\cdot5\\cdot7}+\\cdots\\\\\n&amp;\\quad+(-1)^{n-1}\\frac{n!}{1\\cdot3\\cdot5\\cdots(2n-1)}+\\cdots.\n\\end{aligned}\\]</span></p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\frac23+\\frac{2\\cdot5}{3\\cdot5}+\\frac{2\\cdot5\\cdot8}{3\\cdot5\\cdot7}+\\frac{2\\cdot5\\cdot8\\cdot11}{3\\cdot5\\cdot7\\cdot9}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{2\\cdot4\\cdot6\\cdots(2n)}{n!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (3–20):</em> Dùng Tiêu chuẩn tỷ số để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{2^nn!}{5\\cdot8\\cdot11\\cdots(3n+2)}\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (21–26):</em> Dùng Tiêu chuẩn căn để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{n^2+1}{2n^2+1}\\right)^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (21–26):</em> Dùng Tiêu chuẩn căn để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-2)^n}{n^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (21–26):</em> Dùng Tiêu chuẩn căn để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac{(-1)^{n-1}}{(\\ln n)^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (21–26):</em> Dùng Tiêu chuẩn căn để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(-\\frac{2n}{n+1}\\right)^{5n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (21–26):</em> Dùng Tiêu chuẩn căn để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(1+\\frac1n\\right)^{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (21–26):</em> Dùng Tiêu chuẩn căn để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=0}^{\\infty}(\\arctan n)^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Dùng bất kỳ tiêu chuẩn nào để xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}(-1)^n\\frac{\\ln n}{n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Dùng bất kỳ tiêu chuẩn nào để xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{1-n}{2+3n}\\right)^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Dùng bất kỳ tiêu chuẩn nào để xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-9)^n}{n10^{n+1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Dùng bất kỳ tiêu chuẩn nào để xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n5^{2n}}{10^{n+1}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Dùng bất kỳ tiêu chuẩn nào để xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\left(\\frac n{\\ln n}\\right)^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Dùng bất kỳ tiêu chuẩn nào để xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sin(n\\pi/6)}{1+n\\sqrt n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Dùng bất kỳ tiêu chuẩn nào để xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-1)^n\\arctan n}{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Dùng bất kỳ tiêu chuẩn nào để xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac{(-1)^n}{\\sqrt n\\,\\ln n}\\)</span>. [<em>Gợi ý:</em> <span class=\"math inline\">\\(\\ln x&lt;\\sqrt x\\)</span>.]</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Các số hạng của một chuỗi được xác định truy hồi bởi <span class=\"math display\">\\[a_1=2,\\qquad a_{n+1}=\\frac{5n+1}{4n+3}a_n.\\]</span> Xác định <span class=\"math inline\">\\(\\sum a_n\\)</span> hội tụ hay phân kỳ.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Một chuỗi <span class=\"math inline\">\\(\\sum a_n\\)</span> được xác định bởi <span class=\"math display\">\\[a_1=1,\\qquad a_{n+1}=\\frac{2+\\cos n}{\\sqrt n}a_n.\\]</span> Xác định <span class=\"math inline\">\\(\\sum a_n\\)</span> hội tụ hay phân kỳ.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (37–38):</em> Cho <span class=\"math inline\">\\(\\{b_n\\}\\)</span> là dãy số dương hội tụ đến <span class=\"math inline\">\\(1/2\\)</span>. Xác định chuỗi đã cho có hội tụ tuyệt đối hay không.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{b_n^n\\cos n\\pi}n\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (37–38):</em> Cho <span class=\"math inline\">\\(\\{b_n\\}\\)</span> là dãy số dương hội tụ đến <span class=\"math inline\">\\(1/2\\)</span>. Xác định chuỗi đã cho có hội tụ tuyệt đối hay không.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-1)^nn!}{n^n b_1b_2b_3\\cdots b_n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>Đối với những chuỗi nào sau đây, Tiêu chuẩn tỷ số không cho kết luận (tức không đưa ra được câu trả lời xác định)?</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^3}\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac n{2^n}\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-3)^{n-1}}{\\sqrt n}\\)</span>.</p>\n<p>(d) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n}{1+n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Với những số nguyên dương <span class=\"math inline\">\\(k\\)</span> nào, chuỗi sau hội tụ? <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}\\frac{(n!)^2}{(kn)!}.\\]</span></p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(\\sum_{n=0}^{\\infty}x^n/n!\\)</span> hội tụ với mọi <span class=\"math inline\">\\(x\\)</span>.</p>\n<p>(b) Suy ra <span class=\"math inline\">\\(\\lim_{n\\to\\infty}x^n/n!=0\\)</span> với mọi <span class=\"math inline\">\\(x\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p>Cho <span class=\"math inline\">\\(\\sum a_n\\)</span> là chuỗi số hạng dương và đặt <span class=\"math inline\">\\(r_n=a_{n+1}/a_n\\)</span>. Giả sử <span class=\"math inline\">\\(\\lim_{n\\to\\infty}r_n=L&lt;1\\)</span>, nên <span class=\"math inline\">\\(\\sum a_n\\)</span> hội tụ theo Tiêu chuẩn tỷ số. Như thường lệ, gọi <span class=\"math inline\">\\(R_n\\)</span> là phần dư sau <span class=\"math inline\">\\(n\\)</span> số hạng, tức <span class=\"math display\">\\[R_n=a_{n+1}+a_{n+2}+a_{n+3}+\\cdots.\\]</span> (a) Nếu <span class=\"math inline\">\\(\\{r_n\\}\\)</span> là dãy giảm và <span class=\"math inline\">\\(r_{n+1}&lt;1\\)</span>, hãy dùng tổng một chuỗi hình học để chứng minh <span class=\"math display\">\\[R_n\\le\\frac{a_{n+1}}{1-r_{n+1}}.\\]</span> (b) Nếu <span class=\"math inline\">\\(\\{r_n\\}\\)</span> là dãy tăng, chứng minh <span class=\"math display\">\\[R_n\\le\\frac{a_{n+1}}{1-L}.\\]</span></p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>(a) Tìm tổng riêng <span class=\"math inline\">\\(s_5\\)</span> của chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}1/(n2^n)\\)</span>. Dùng Bài tập 42 để ước lượng sai số khi dùng <span class=\"math inline\">\\(s_5\\)</span> làm giá trị gần đúng cho tổng chuỗi.</p>\n<p>(b) Tìm một giá trị <span class=\"math inline\">\\(n\\)</span> để <span class=\"math inline\">\\(s_n\\)</span> sai khác tổng không quá <span class=\"math inline\">\\(0.00005\\)</span>. Dùng giá trị <span class=\"math inline\">\\(n\\)</span> này để xấp xỉ tổng chuỗi.</p>\n<p><em>Kết quả Bài 42:</em> Với <span class=\"math inline\">\\(r_n=a_{n+1}/a_n\\)</span> và <span class=\"math inline\">\\(L=\\lim r_n&lt;1\\)</span>, nếu <span class=\"math inline\">\\(r_n\\)</span> giảm và <span class=\"math inline\">\\(r_{n+1}&lt;1\\)</span> thì <span class=\"math inline\">\\(R_n\\le a_{n+1}/(1-r_{n+1})\\)</span>; nếu <span class=\"math inline\">\\(r_n\\)</span> tăng thì <span class=\"math inline\">\\(R_n\\le a_{n+1}/(1-L)\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>Dùng tổng 10 số hạng đầu để xấp xỉ tổng chuỗi <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}\\frac n{2^n}.\\]</span> Dùng Bài tập 42 để ước lượng sai số.</p>\n<p><em>Kết quả Bài 42:</em> Với <span class=\"math inline\">\\(r_n=a_{n+1}/a_n\\)</span> và <span class=\"math inline\">\\(L=\\lim r_n&lt;1\\)</span>, nếu <span class=\"math inline\">\\(r_n\\)</span> giảm và <span class=\"math inline\">\\(r_{n+1}&lt;1\\)</span> thì <span class=\"math inline\">\\(R_n\\le a_{n+1}/(1-r_{n+1})\\)</span>; nếu <span class=\"math inline\">\\(r_n\\)</span> tăng thì <span class=\"math inline\">\\(R_n\\le a_{n+1}/(1-L)\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Chứng minh Tiêu chuẩn căn. [<em>Gợi ý cho phần (i):</em> Chọn số <span class=\"math inline\">\\(r\\)</span> bất kỳ sao cho <span class=\"math inline\">\\(L&lt;r&lt;1\\)</span>, và dùng tính chất tồn tại số nguyên <span class=\"math inline\">\\(N\\)</span> sao cho <span class=\"math inline\">\\(\\sqrt[n]{|a_n|}&lt;r\\)</span> khi <span class=\"math inline\">\\(n\\ge N\\)</span>.]</p>\n<p><em>Phát biểu tiêu chuẩn căn:</em> Với <span class=\"math inline\">\\(L=\\lim_{n\\to\\infty}\\sqrt[n]{|a_n|}\\)</span>, nếu <span class=\"math inline\">\\(L&lt;1\\)</span> thì chuỗi hội tụ tuyệt đối; nếu <span class=\"math inline\">\\(L&gt;1\\)</span> hoặc <span class=\"math inline\">\\(L=\\infty\\)</span> thì phân kỳ; nếu <span class=\"math inline\">\\(L=1\\)</span> thì tiêu chuẩn không cho kết luận.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Khoảng năm 1910, nhà toán học Ấn Độ Srinivasa Ramanujan phát hiện công thức <span class=\"math display\">\\[\\frac1\\pi=\\frac{2\\sqrt2}{9801}\\sum_{n=0}^{\\infty}\\frac{(4n)!(1103+26390n)}{(n!)^4\\,396^{4n}}.\\]</span> William Gosper đã dùng chuỗi này vào năm 1985 để tính 17 triệu chữ số đầu tiên của <span class=\"math inline\">\\(\\pi\\)</span>.</p>\n<p>(a) Kiểm tra chuỗi hội tụ.</p>\n<p>(b) Nếu chỉ dùng số hạng đầu của chuỗi, bạn thu được bao nhiêu chữ số thập phân đúng của <span class=\"math inline\">\\(\\pi\\)</span>? Nếu dùng hai số hạng thì sao?</p>\n"
+    }
+  ]
+}

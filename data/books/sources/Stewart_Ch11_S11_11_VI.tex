@@ -1,0 +1,333 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; §11.11}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small §11.11}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §11.11 — Ứng dụng của đa thức Taylor}\end{center}
+Trong mục này, ta khảo sát hai loại ứng dụng của đa thức Taylor. Trước hết là cách dùng chúng để xấp xỉ hàm số: các nhà khoa học máy tính sử dụng chúng vì đa thức là những hàm đơn giản nhất. Sau đó, ta tìm hiểu cách các nhà vật lý và kỹ sư dùng chúng trong những lĩnh vực như thuyết tương đối, quang học, bức xạ vật đen, lưỡng cực điện, vận tốc sóng nước và xây dựng đường bộ qua sa mạc.
+\subsection*{Xấp xỉ hàm số bằng đa thức}
+Giả sử $f(x)$ bằng tổng chuỗi Taylor tại $a$:
+\[f(x)=\sum_{n=0}^{\infty}\frac{f^{(n)}(a)}{n!}(x-a)^n.\]
+Trong §11.10, ta đã dùng ký hiệu $T_n(x)$ cho tổng riêng thứ $n$ của chuỗi này và gọi đó là đa thức Taylor bậc $n$ của $f$ tại $a$. Như vậy,
+\[\begin{aligned}
+T_n(x)&=\sum_{i=0}^n\frac{f^{(i)}(a)}{i!}(x-a)^i\\
+&=f(a)+\frac{f'(a)}{1!}(x-a)+\frac{f''(a)}{2!}(x-a)^2+\cdots+\frac{f^{(n)}(a)}{n!}(x-a)^n.
+\end{aligned}\]
+Vì $f$ là tổng chuỗi Taylor của nó, ta biết $T_n(x)\to f(x)$ khi $n\to\infty$, nên có thể dùng $T_n$ để xấp xỉ $f$: $f(x)\approx T_n(x)$.
+
+Chú ý rằng đa thức Taylor bậc nhất $T_1(x)=f(a)+f'(a)(x-a)$ chính là hàm tuyến tính hóa của $f$ tại $a$ đã xét trong §3.10. Hơn nữa, $T_1$ và đạo hàm của nó có cùng giá trị tại $a$ với $f$ và $f'$. Tổng quát, có thể chứng minh rằng các đạo hàm của $T_n$ tại $a$ trùng với các đạo hàm tương ứng của $f$, đến và kể cả đạo hàm cấp $n$.
+
+Để minh họa, xét lại đồ thị $y=e^x$ và một vài đa thức Taylor đầu tiên trong Hình 1. Đồ thị $T_1$ là tiếp tuyến của $y=e^x$ tại $(0,1)$; tiếp tuyến này cho xấp xỉ tuyến tính tốt nhất của $e^x$ gần $(0,1)$. Đồ thị $T_2$ là parabol $y=1+x+x^2/2$, còn đồ thị $T_3$ là đường cong bậc ba $y=1+x+x^2/2+x^3/6$, khớp với đường cong mũ $y=e^x$ sát hơn $T_2$. Đa thức Taylor tiếp theo, $T_4$, cho xấp xỉ còn tốt hơn, và cứ như vậy.
+\fig[.46]{f01}{Hình 1. $e^x$ và các đa thức Taylor $T_1,T_2,T_3$.}
+Các giá trị trong bảng minh họa bằng số sự hội tụ của các đa thức Taylor $T_n(x)$ tới $y=e^x$. Khi $x=0.2$, sự hội tụ rất nhanh, nhưng khi $x=3$, chậm hơn một chút. Thực ra, $x$ càng xa 0 thì $T_n(x)$ hội tụ tới $e^x$ càng chậm.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule & $x=0.2$ & $x=3.0$\\\midrule
+$T_2(x)$ & 1.220000 & 8.500000\\
+$T_4(x)$ & 1.221400 & 16.375000\\
+$T_6(x)$ & 1.221403 & 19.412500\\
+$T_8(x)$ & 1.221403 & 20.009152\\
+$T_{10}(x)$ & 1.221403 & 20.079665\\\midrule
+$e^x$ & 1.221403 & 20.085537\\\bottomrule
+\end{tabular}
+\end{center}
+Khi dùng đa thức Taylor $T_n$ để xấp xỉ hàm $f$, ta phải hỏi: Phép xấp xỉ tốt đến mức nào? Cần lấy $n$ lớn bao nhiêu để đạt độ chính xác mong muốn? Để trả lời, ta xét giá trị tuyệt đối của phần dư:
+\[|R_n(x)|=|f(x)-T_n(x)|.\]
+Có ba cách ước lượng độ lớn của sai số:
+\begin{enumerate}
+\item Dùng máy tính cầm tay hoặc máy tính để vẽ $|R_n(x)|=|f(x)-T_n(x)|$, từ đó ước lượng sai số.
+\item Nếu chuỗi là chuỗi đan dấu, dùng Định lý ước lượng chuỗi đan dấu.
+\item Trong mọi trường hợp, có thể dùng bất đẳng thức Taylor (Định lý 11.10.9): nếu $|f^{(n+1)}(x)|\le M$, thì
+\[|R_n(x)|\le\frac M{(n+1)!}|x-a|^{n+1}.\]
+\end{enumerate}
+\ex{1} (a) Xấp xỉ $f(x)=\sqrt[3]x$ bằng đa thức Taylor bậc 2 tại $a=8$.
+
+(b) Phép xấp xỉ này chính xác đến mức nào khi $7\le x\le9$?
+\sol (a) Ta có
+\[\begin{aligned}
+f(x)&=\sqrt[3]x=x^{1/3},& f(8)&=2,\\
+f'(x)&=\frac13x^{-2/3},& f'(8)&=\frac1{12},\\
+f''(x)&=-\frac29x^{-5/3},& f''(8)&=-\frac1{144},\\
+f'''(x)&=\frac{10}{27}x^{-8/3}.
+\end{aligned}\]
+Do đó, đa thức Taylor bậc hai là
+\[\begin{aligned}
+T_2(x)&=f(8)+\frac{f'(8)}{1!}(x-8)+\frac{f''(8)}{2!}(x-8)^2\\
+&=2+\frac1{12}(x-8)-\frac1{288}(x-8)^2.
+\end{aligned}\]
+Phép xấp xỉ cần tìm là
+\[\sqrt[3]x\approx T_2(x)=2+\frac1{12}(x-8)-\frac1{288}(x-8)^2.\]
+(b) Chuỗi Taylor không đan dấu khi $x<8$, nên không thể dùng Định lý ước lượng chuỗi đan dấu trong ví dụ này. Nhưng có thể dùng bất đẳng thức Taylor với $n=2$, $a=8$:
+\[|R_2(x)|\le\frac M{3!}|x-8|^3,\]
+trong đó $|f'''(x)|\le M$. Vì $x\ge7$, ta có $x^{8/3}\ge7^{8/3}$, nên
+\[f'''(x)=\frac{10}{27}\cdot\frac1{x^{8/3}}\le\frac{10}{27}\cdot\frac1{7^{8/3}}<0.0021.\]
+Do đó, có thể lấy $M=0.0021$. Mặt khác, $7\le x\le9$ cho $-1\le x-8\le1$, nên $|x-8|\le1$. Bất đẳng thức Taylor cho
+\[|R_2(x)|\le\frac{0.0021}{3!}\cdot1^3=\frac{0.0021}{6}<0.0004.\]
+Vậy khi $7\le x\le9$, phép xấp xỉ ở phần (a) có sai số nhỏ hơn $0.0004$.
+
+Kiểm tra phép tính của Ví dụ 1 bằng đồ thị. Hình 2 cho thấy đồ thị $y=\sqrt[3]x$ và $y=T_2(x)$ rất gần nhau khi $x$ gần 8. Hình 3 biểu diễn $|R_2(x)|$, tính từ
+\[|R_2(x)|=|\sqrt[3]x-T_2(x)|.\]
+Từ đồ thị, ta thấy $|R_2(x)|<0.0003$ khi $7\le x\le9$. Vì vậy, trong trường hợp này, ước lượng sai số bằng đồ thị tốt hơn một chút so với dùng bất đẳng thức Taylor.
+\fig[.44]{f02}{Hình 2. Đồ thị $y=\sqrt[3]x$ và $y=T_2(x)$.}
+\fig[.44]{f03}{Hình 3. Đồ thị sai số tuyệt đối $|R_2(x)|$ trên $[7,9]$.}
+\ex{2} (a) Sai số lớn nhất có thể là bao nhiêu khi dùng phép xấp xỉ
+\[\sin x\approx x-\frac{x^3}{3!}+\frac{x^5}{5!}\]
+với $-0.3\le x\le0.3$? Dùng phép xấp xỉ này để tính $\sin12^\circ$, chính xác đến sáu chữ số thập phân.
+
+(b) Với những giá trị nào của $x$, phép xấp xỉ này có sai số nhỏ hơn $0.00005$?
+\sol (a) Chú ý rằng chuỗi Maclaurin
+\[\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots\]
+đan dấu với mọi $x\ne0$; các số hạng liên tiếp giảm về độ lớn vì $|x|<1$, nên có thể dùng Định lý ước lượng chuỗi đan dấu. Sai số khi xấp xỉ $\sin x$ bằng ba số hạng đầu của chuỗi không vượt quá
+\[\left|\frac{x^7}{7!}\right|=\frac{|x|^7}{5040}.\]
+Nếu $-0.3\le x\le0.3$ thì $|x|\le0.3$, nên sai số nhỏ hơn
+\[\frac{(0.3)^7}{5040}\approx4.3\times10^{-8}.\]
+Để tính $\sin12^\circ$, trước hết đổi sang radian:
+\[\begin{aligned}
+\sin12^\circ&=\sin\left(\frac{12\pi}{180}\right)=\sin\left(\frac\pi{15}\right)\\
+&\approx\frac\pi{15}-\left(\frac\pi{15}\right)^3\frac1{3!}+\left(\frac\pi{15}\right)^5\frac1{5!}\approx0.20791169.
+\end{aligned}\]
+Vậy, chính xác đến sáu chữ số thập phân, $\sin12^\circ\approx0.207912$.
+
+(b) Sai số nhỏ hơn $0.00005$ nếu $|x|^7/5040<0.00005$. Giải theo $x$, ta được
+\[|x|^7<0.252,\qquad\text{hay }|x|<(0.252)^{1/7}\approx0.821.\]
+Vậy phép xấp xỉ đã cho có sai số nhỏ hơn $0.00005$ khi $|x|<0.82$.
+
+Nếu dùng bất đẳng thức Taylor để giải Ví dụ 2 thì sao? Vì $f^{(7)}(x)=-\cos x$, ta có $|f^{(7)}(x)|\le1$, nên
+\[|R_6(x)|\le\frac1{7!}|x|^7.\]
+Như vậy, ta thu được các ước lượng giống như khi dùng Định lý ước lượng chuỗi đan dấu.
+
+Còn phương pháp đồ thị? Hình 4 biểu diễn
+\[|R_6(x)|=\left|\sin x-\left(x-\frac16x^3+\frac1{120}x^5\right)\right|.\]
+Từ đó, ta thấy $|R_6(x)|<4.3\times10^{-8}$ khi $|x|\le0.3$, cùng ước lượng như trong Ví dụ 2. Ở phần (b), ta muốn $|R_6(x)|<0.00005$, nên vẽ cả $y=|R_6(x)|$ và $y=0.00005$ trong Hình 5. Từ tọa độ giao điểm bên phải, ta thấy bất đẳng thức được thỏa mãn khi $|x|<0.82$. Một lần nữa, đây là ước lượng như trong lời giải Ví dụ 2.
+\fig[.44]{f04}{Hình 4. Sai số tuyệt đối $|R_6(x)|$ trên $[-0.3,0.3]$.}
+\fig[.44]{f05}{Hình 5. Đồ thị $y=|R_6(x)|$ và đường thẳng $y=0.00005$.}
+Nếu trong Ví dụ 2 cần xấp xỉ $\sin72^\circ$ thay cho $\sin12^\circ$, nên dùng đa thức Taylor tại $a=\pi/3$ thay vì $a=0$, vì chúng xấp xỉ $\sin x$ tốt hơn khi $x$ gần $\pi/3$. Chú ý rằng $72^\circ$ gần $60^\circ$ (hay $\pi/3$ radian) và các đạo hàm của $\sin x$ tại $\pi/3$ dễ tính.
+
+Hình 6 biểu diễn đồ thị các đa thức Maclaurin xấp xỉ đường cong sin:
+\[\begin{aligned}
+T_1(x)&=x,&T_3(x)&=x-\frac{x^3}{3!},\\
+T_5(x)&=x-\frac{x^3}{3!}+\frac{x^5}{5!},&T_7(x)&=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}.
+\end{aligned}\]
+Có thể thấy khi $n$ tăng, $T_n(x)$ xấp xỉ tốt $\sin x$ trên một khoảng ngày càng rộng.
+\fig[.72]{f06}{Hình 6. $\sin x$ và các đa thức Maclaurin $T_1,T_3,T_5,T_7$.}
+Một ứng dụng của kiểu tính toán trong Ví dụ 1 và 2 xuất hiện ở máy tính cầm tay và máy tính. Chẳng hạn, khi nhấn phím sin hay $e^x$, hoặc khi lập trình viên gọi chương trình con tính hàm lượng giác, hàm mũ hay hàm Bessel, nhiều máy sẽ tính một xấp xỉ đa thức. Đa thức thường là một đa thức Taylor đã được điều chỉnh để sai số phân bố đều hơn trên một khoảng.
+\subsection*{Ứng dụng trong vật lý}
+Đa thức Taylor cũng thường được dùng trong vật lý. Để hiểu rõ một phương trình, nhà vật lý thường đơn giản hóa hàm bằng cách chỉ xét hai hoặc ba số hạng đầu của chuỗi Taylor. Nói cách khác, họ dùng đa thức Taylor để xấp xỉ hàm. Sau đó, có thể dùng bất đẳng thức Taylor để đánh giá độ chính xác. Ví dụ sau cho thấy một cách ứng dụng ý tưởng này trong thuyết tương đối hẹp.
+\ex{3} Trong thuyết tương đối hẹp của Einstein, khối lượng $m$ của vật chuyển động với vận tốc $v$ là
+\[m=\frac{m_0}{\sqrt{1-v^2/c^2}},\]
+trong đó $m_0$ là khối lượng của vật khi đứng yên và $c$ là tốc độ ánh sáng. Động năng $K$ là hiệu giữa năng lượng toàn phần và năng lượng nghỉ:
+\[K=mc^2-m_0c^2.\]
+(a) Chứng minh rằng khi $v$ rất nhỏ so với $c$, biểu thức này của $K$ phù hợp với vật lý Newton cổ điển: $K=\tfrac12m_0v^2$.
+
+(b) Dùng bất đẳng thức Taylor để ước lượng độ chênh lệch giữa hai biểu thức của $K$ khi $|v|\le100\,\mathrm{m/s}$.
+\sol (a) Dùng các biểu thức của $K$ và $m$, ta được
+\[\begin{aligned}
+K&=mc^2-m_0c^2=\frac{m_0c^2}{\sqrt{1-v^2/c^2}}-m_0c^2\\
+&=m_0c^2\left[\left(1-\frac{v^2}{c^2}\right)^{-1/2}-1\right].
+\end{aligned}\]
+Đặt $x=-v^2/c^2$. Chuỗi Maclaurin của $(1+x)^{-1/2}$ dễ tính nhất bằng chuỗi nhị thức với $k=-\tfrac12$. (Chú ý $|x|<1$ vì $v<c$.) Do đó
+\[\begin{aligned}
+(1+x)^{-1/2}&=1-\frac12x+\frac{(-\tfrac12)(-\tfrac32)}{2!}x^2+\frac{(-\tfrac12)(-\tfrac32)(-\tfrac52)}{3!}x^3+\cdots\\
+&=1-\frac12x+\frac38x^2-\frac5{16}x^3+\cdots,
+\end{aligned}\]
+và
+\[\begin{aligned}
+K&=m_0c^2\left[\left(1+\frac12\frac{v^2}{c^2}+\frac38\frac{v^4}{c^4}+\frac5{16}\frac{v^6}{c^6}+\cdots\right)-1\right]\\
+&=m_0c^2\left(\frac12\frac{v^2}{c^2}+\frac38\frac{v^4}{c^4}+\frac5{16}\frac{v^6}{c^6}+\cdots\right).
+\end{aligned}\]
+Nếu $v$ nhỏ hơn $c$ rất nhiều, mọi số hạng sau số hạng đầu đều rất nhỏ so với số hạng đầu. Bỏ qua chúng, ta được
+\[K\approx m_0c^2\left(\frac12\frac{v^2}{c^2}\right)=\frac12m_0v^2.\]
+(b) Đặt $x=-v^2/c^2$, $f(x)=m_0c^2[(1+x)^{-1/2}-1]$ và chọn $M$ sao cho $|f''(x)|\le M$. Khi đó bất đẳng thức Taylor cho $|R_1(x)|\le Mx^2/2!$. Ta có $f''(x)=\tfrac34m_0c^2(1+x)^{-5/2}$ và $|v|\le100\,\mathrm{m/s}$, nên
+\[|f''(x)|=\frac{3m_0c^2}{4(1-v^2/c^2)^{5/2}}\le\frac{3m_0c^2}{4(1-100^2/c^2)^{5/2}}=M.\]
+Với $c=3\times10^8\,\mathrm{m/s}$,
+\[|R_1(x)|\le\frac12\cdot\frac{3m_0c^2}{4(1-100^2/c^2)^{5/2}}\cdot\frac{100^4}{c^4}<(4.17\times10^{-10})m_0.\]
+Vậy khi $|v|\le100\,\mathrm{m/s}$, độ lớn sai số khi dùng biểu thức Newton cho động năng không vượt quá $(4.2\times10^{-10})m_0$.
+
+Đường cong phía trên trong Hình 7 là đồ thị biểu thức động năng $K$ của vật có vận tốc $v$ trong thuyết tương đối hẹp. Đường cong phía dưới biểu diễn hàm dùng cho $K$ trong vật lý Newton cổ điển. Khi $v$ nhỏ hơn tốc độ ánh sáng rất nhiều, hai đường cong hầu như trùng nhau.
+\fig[.48]{f07}{Hình 7. Động năng theo thuyết tương đối và theo vật lý Newton.}
+Một ứng dụng khác trong vật lý thuộc về quang học. Hình 8 mô tả sóng từ nguồn điểm $S$ gặp mặt phân cách hình cầu có bán kính $R$, tâm $C$. Tia $SA$ bị khúc xạ về phía $P$.
+\fig[.78]{f08}{Hình 8. Khúc xạ tại mặt phân cách hình cầu.}
+Dùng nguyên lý Fermat, theo đó ánh sáng truyền sao cho thời gian truyền nhỏ nhất, có thể suy ra phương trình
+\[\frac{n_1}{\ell_o}+\frac{n_2}{\ell_i}=\frac1R\left(\frac{n_2s_i}{\ell_i}-\frac{n_1s_o}{\ell_o}\right),\tag{1}\]
+trong đó $n_1,n_2$ là các chiết suất, còn $\ell_o,\ell_i,s_o,s_i$ là các khoảng cách trong Hình 8. Áp dụng định lý côsin cho các tam giác $ACS$ và $ACP$, ta có
+\[\begin{aligned}
+\ell_o&=\sqrt{R^2+(s_o+R)^2-2R(s_o+R)\cos\phi},\\
+\ell_i&=\sqrt{R^2+(s_i-R)^2+2R(s_i-R)\cos\phi}.
+\end{aligned}\tag{2}\]
+Ở đây dùng đồng nhất thức $\cos(\pi-\phi)=-\cos\phi$.
+
+Vì Công thức 1 khá cồng kềnh, năm 1841 Gauss đã đơn giản hóa nó bằng xấp xỉ tuyến tính $\cos\phi\approx1$ khi $\phi$ nhỏ. (Điều này tương đương dùng đa thức Taylor bậc 1.) Công thức 1 trở thành phương trình đơn giản hơn sau đây [như yêu cầu chứng minh trong Bài tập 34(a)]:
+\[\frac{n_1}{s_o}+\frac{n_2}{s_i}=\frac{n_2-n_1}{R}.\tag{3}\]
+Lý thuyết quang học thu được gọi là \textbf{quang học Gauss}, hay \textbf{quang học bậc nhất}, và đã trở thành công cụ lý thuyết cơ bản trong thiết kế thấu kính.
+
+Một lý thuyết chính xác hơn thu được bằng cách xấp xỉ $\cos\phi$ bằng đa thức Taylor bậc 3 (trùng với đa thức Taylor bậc 2). Cách này xét được những tia có $\phi$ không quá nhỏ, tức các tia gặp mặt cầu ở độ cao $h$ lớn hơn so với trục. Bài tập 34(b) yêu cầu dùng phép xấp xỉ này để suy ra phương trình chính xác hơn:
+\[\frac{n_1}{s_o}+\frac{n_2}{s_i}=\frac{n_2-n_1}{R}+h^2\left[\frac{n_1}{2s_o}\left(\frac1{s_o}+\frac1R\right)^2+\frac{n_2}{2s_i}\left(\frac1R-\frac1{s_i}\right)^2\right].\tag{4}\]
+Lý thuyết thu được gọi là \textbf{quang học bậc ba}.
+
+Các ứng dụng khác của đa thức Taylor trong vật lý và kỹ thuật được khảo sát trong Bài tập 32, 33, 35, 36, 37, 38 và trong dự án ứng dụng sau mục này.
+\clearpage
+\section*{§11.11 — Bài tập}
+\bt{1} (a) \textit{[Dùng công cụ vẽ đồ thị]} Tìm các đa thức Taylor đến bậc 5 của $f(x)=\sin x$ có tâm tại $a=0$. Vẽ $f$ và các đa thức trên cùng một màn hình.
+
+(b) Tính giá trị của $f$ và các đa thức tại $x=\pi/4,\;\pi/2,\;\pi$.
+
+(c) Nhận xét về cách các đa thức Taylor hội tụ tới $f(x)$.
+\bt{2} (a) \textit{[Dùng công cụ vẽ đồ thị]} Tìm các đa thức Taylor đến bậc 3 của $f(x)=\tan x$ có tâm tại $a=0$. Vẽ $f$ và các đa thức trên cùng một màn hình.
+
+(b) Tính giá trị của $f$ và các đa thức tại $x=\pi/6,\;\pi/4,\;\pi/3$.
+
+(c) Nhận xét về cách các đa thức Taylor hội tụ tới $f(x)$.
+\group{3–10} \textit{[Dùng công cụ vẽ đồ thị]} Tìm đa thức Taylor $T_3(x)$ của hàm $f$ có tâm tại $a$. Vẽ $f$ và $T_3$ trên cùng một màn hình.
+\bt{3} $\displaystyle f(x)=e^x,\quad a=1$.
+\bt{4} $\displaystyle f(x)=\sin x,\quad a=\pi/6$.
+\bt{5} $\displaystyle f(x)=\cos x,\quad a=\pi/2$.
+\bt{6} $\displaystyle f(x)=e^{-x}\sin x,\quad a=0$.
+\bt{7} $\displaystyle f(x)=\ln x,\quad a=1$.
+\bt{8} $\displaystyle f(x)=x\cos x,\quad a=0$.
+\bt{9} $\displaystyle f(x)=xe^{-2x},\quad a=0$.
+\bt{10} $\displaystyle f(x)=\tan^{-1}x,\quad a=1$.
+\group{11–12} \textit{[Dùng hệ đại số máy tính]} Tìm các đa thức Taylor $T_n$ có tâm tại $a$ với $n=2,3,4,5$. Sau đó vẽ các đa thức này và $f$ trên cùng một màn hình.
+\bt{11} $f(x)=\cot x$, $a=\pi/4$.
+\bt{12} $f(x)=\sqrt[3]{1+x^2}$, $a=0$.
+\group{13–22} (a) Xấp xỉ $f$ bằng đa thức Taylor bậc $n$ tại $a$.
+
+(b) Dùng bất đẳng thức Taylor để ước lượng độ chính xác của phép xấp xỉ $f(x)\approx T_n(x)$ khi $x$ thuộc khoảng đã cho.
+
+(c) \textit{[Dùng công cụ vẽ đồ thị]} Kiểm tra kết quả phần (b) bằng cách vẽ $|R_n(x)|$.
+\bt{13} $\displaystyle f(x)=1/x,\quad a=1,\quad n=2,\quad0.7\le x\le1.3$.
+\bt{14} $\displaystyle f(x)=x^{-1/2},\quad a=4,\quad n=2,\quad3.5\le x\le4.5$.
+\bt{15} $\displaystyle f(x)=x^{2/3},\quad a=1,\quad n=3,\quad0.8\le x\le1.2$.
+\bt{16} $\displaystyle f(x)=\sin x,\quad a=\pi/6,\quad n=4,\quad0\le x\le\pi/3$.
+\bt{17} $\displaystyle f(x)=\sec x,\quad a=0,\quad n=2,\quad-0.2\le x\le0.2$.
+\bt{18} $\displaystyle f(x)=\ln(1+2x),\quad a=1,\quad n=3,\quad0.5\le x\le1.5$.
+\bt{19} $\displaystyle f(x)=e^{x^2},\quad a=0,\quad n=3,\quad0\le x\le0.1$.
+\bt{20} $\displaystyle f(x)=x\ln x,\quad a=1,\quad n=3,\quad0.5\le x\le1.5$.
+\bt{21} $\displaystyle f(x)=x\sin x,\quad a=0,\quad n=4,\quad-1\le x\le1$.
+\bt{22} $\displaystyle f(x)=\sinh2x,\quad a=0,\quad n=5,\quad-1\le x\le1$.
+
+\bt{23} Dùng thông tin từ Bài tập 5 để ước lượng $\cos80^\circ$, chính xác đến năm chữ số thập phân.
+\bt{24} Dùng thông tin từ Bài tập 16 để ước lượng $\sin38^\circ$, chính xác đến năm chữ số thập phân.
+\bt{25} Dùng bất đẳng thức Taylor để xác định cần dùng bao nhiêu số hạng của chuỗi Maclaurin của $e^x$ để ước lượng $e^{0.1}$ với sai số nhỏ hơn $0.00001$.
+\bt{26} Cần dùng bao nhiêu số hạng của chuỗi Maclaurin của $\ln(1+x)$ để ước lượng $\ln1.4$ với sai số nhỏ hơn $0.001$?
+\group{27–29} Dùng Định lý ước lượng chuỗi đan dấu hoặc bất đẳng thức Taylor để ước lượng miền giá trị của $x$ mà tại đó phép xấp xỉ đã cho đạt sai số quy định. Kiểm tra kết quả bằng đồ thị.
+\bt{27} $\displaystyle\sin x\approx x-\frac{x^3}{6}$;\quad $|\text{sai số}|<0.01$.
+\bt{28} $\displaystyle\cos x\approx1-\frac{x^2}{2}+\frac{x^4}{24}$;\quad $|\text{sai số}|<0.005$.
+\bt{29} $\displaystyle\arctan x\approx x-\frac{x^3}{3}+\frac{x^5}{5}$;\quad $|\text{sai số}|<0.05$.
+\bt{30} Giả sử biết
+\[f^{(n)}(4)=\frac{(-1)^nn!}{3^n(n+1)}\]
+và chuỗi Taylor của $f$ có tâm tại 4 hội tụ tới $f(x)$ với mọi $x$ trong khoảng hội tụ. Chứng minh đa thức Taylor bậc năm xấp xỉ $f(5)$ với sai số nhỏ hơn $0.0002$.
+\bt{31} Tại một thời điểm, ô tô chuyển động với tốc độ $20\,\mathrm{m/s}$ và gia tốc $2\,\mathrm{m/s^2}$. Dùng đa thức Taylor bậc hai để ước lượng quãng đường ô tô đi được trong giây tiếp theo. Có hợp lý không nếu dùng đa thức này để ước lượng quãng đường đi trong phút tiếp theo?
+\bt{32} Điện trở suất $\rho$ của dây dẫn là nghịch đảo của độ dẫn điện, được đo bằng ôm-mét ($\Omega\cdot\mathrm m$). Điện trở suất của một kim loại phụ thuộc nhiệt độ theo phương trình
+\[\rho(t)=\rho_{20}e^{\alpha(t-20)},\]
+trong đó $t$ là nhiệt độ tính bằng °C. Có các bảng liệt kê giá trị $\alpha$ (gọi là hệ số nhiệt độ) và $\rho_{20}$ (điện trở suất tại $20^\circ\mathrm C$) của nhiều kim loại. Trừ ở nhiệt độ rất thấp, điện trở suất biến thiên gần tuyến tính theo nhiệt độ, nên thường xấp xỉ biểu thức $\rho(t)$ bằng đa thức Taylor bậc nhất hoặc bậc hai tại $t=20$.
+
+(a) Tìm các biểu thức xấp xỉ tuyến tính và bậc hai này.
+
+(b) \textit{[Dùng công cụ vẽ đồ thị]} Với đồng, bảng cho $\alpha=0.0039/^\circ\mathrm C$ và $\rho_{20}=1.7\times10^{-8}\,\Omega\cdot\mathrm m$. Vẽ điện trở suất của đồng cùng các xấp xỉ tuyến tính và bậc hai trên $-250^\circ\mathrm C\le t\le1000^\circ\mathrm C$.
+
+(c) \textit{[Dùng công cụ vẽ đồ thị]} Với những giá trị nào của $t$, xấp xỉ tuyến tính sai khác biểu thức hàm mũ không quá một phần trăm?
+\bt{33} Lưỡng cực điện gồm hai điện tích có độ lớn bằng nhau và trái dấu. Nếu các điện tích là $q$ và $-q$, cách nhau khoảng $d$, thì điện trường $E$ tại điểm $P$ trong hình là
+\[E=\frac q{D^2}-\frac q{(D+d)^2}.\]
+Khai triển biểu thức $E$ thành chuỗi theo các lũy thừa của $d/D$ để chứng minh rằng $E$ gần tỉ lệ với $1/D^3$ khi $P$ ở xa lưỡng cực.
+\fig[.72]{ex33}{Hình dùng trong Bài tập 33.}
+\bt{34} (a) Suy ra Công thức 3 của quang học Gauss từ Công thức 1 bằng cách xấp xỉ $\cos\phi$ trong Công thức 2 bằng đa thức Taylor bậc nhất của nó.
+
+(b) Chứng minh rằng nếu thay $\cos\phi$ bằng đa thức Taylor bậc ba trong Công thức 2, thì Công thức 1 trở thành Công thức 4 của quang học bậc ba. \textit{[Gợi ý: Dùng hai số hạng đầu của chuỗi nhị thức cho $\ell_o^{-1}$ và $\ell_i^{-1}$. Đồng thời dùng $\phi\approx\sin\phi$.]}
+\bt{35} Nếu sóng nước có bước sóng $L$, truyền với vận tốc $v$ qua vùng nước sâu $d$ như hình, thì
+\[v^2=\frac{gL}{2\pi}\tanh\frac{2\pi d}{L}.\]
+(a) Nếu nước sâu, chứng minh $v\approx\sqrt{gL/(2\pi)}$.
+
+(b) Nếu nước nông, dùng chuỗi Maclaurin của tanh để chứng minh $v\approx\sqrt{gd}$. (Như vậy, trong nước nông, vận tốc sóng có xu hướng không phụ thuộc bước sóng.)
+
+(c) Dùng Định lý ước lượng chuỗi đan dấu để chứng minh rằng nếu $L>10d$, thì ước lượng $v^2\approx gd$ có sai số nhỏ hơn $0.014gL$.
+\fig[.56]{ex35}{Hình dùng trong Bài tập 35.}
+\bt{36} Đĩa tích điện đều có bán kính $R$ và mật độ điện tích mặt $\sigma$ như hình. Điện thế $V$ tại điểm $P$ cách tâm đĩa một khoảng $d$ dọc theo trục vuông góc là
+\[V=2\pi k_e\sigma(\sqrt{d^2+R^2}-d),\]
+trong đó $k_e$ là hằng số, gọi là hằng số Coulomb. Chứng minh rằng khi $d$ lớn,
+\[V\approx\frac{\pi k_eR^2\sigma}{d}.\]
+\fig[.48]{ex36}{Hình dùng trong Bài tập 36.}
+\bt{37} Khi đo chênh lệch cao độ để lập kế hoạch xây dựng đường qua sa mạc, người trắc địa phải hiệu chỉnh độ cong của Trái Đất.
+
+(a) Nếu $R$ là bán kính Trái Đất và $L$ là chiều dài đường, chứng minh độ hiệu chỉnh là $C=R\sec(L/R)-R$.
+
+(b) Dùng đa thức Taylor để chứng minh
+\[C\approx\frac{L^2}{2R}+\frac{5L^4}{24R^3}.\]
+(c) So sánh các độ hiệu chỉnh theo công thức ở phần (a) và (b) với đường dài $100\,\mathrm{km}$. (Lấy bán kính Trái Đất bằng $6370\,\mathrm{km}$.)
+\fig[.40]{ex37}{Hình dùng trong Bài tập 37.}
+\bt{38} Chu kỳ của con lắc có chiều dài $L$, lệch khỏi phương thẳng đứng một góc cực đại $\theta_0$, là
+\[T=4\sqrt{\frac Lg}\int_0^{\pi/2}\frac{dx}{\sqrt{1-k^2\sin^2x}},\]
+trong đó $k=\sin(\tfrac12\theta_0)$ và $g$ là gia tốc trọng trường. (Trong Bài tập 7.7.42, ta đã tính gần đúng tích phân này bằng quy tắc Simpson.)
+
+(a) Khai triển hàm dưới dấu tích phân thành chuỗi nhị thức và dùng kết quả Bài tập 7.1.56 để chứng minh
+\[T=2\pi\sqrt{\frac Lg}\left[1+\frac{1^2}{2^2}k^2+\frac{1^23^2}{2^24^2}k^4+\frac{1^23^25^2}{2^24^26^2}k^6+\cdots\right].\]
+Nếu $\theta_0$ không quá lớn, người ta thường dùng xấp xỉ $T\approx2\pi\sqrt{L/g}$ bằng cách chỉ lấy số hạng đầu của chuỗi. Xấp xỉ tốt hơn thu được khi dùng hai số hạng:
+\[T\approx2\pi\sqrt{\frac Lg}\left(1+\frac14k^2\right).\]
+(b) Chú ý rằng mọi số hạng sau số hạng đầu đều có hệ số không vượt quá $\tfrac14$. Dùng điều này để so sánh chuỗi với một chuỗi hình học và chứng minh
+\[2\pi\sqrt{\frac Lg}\left(1+\frac14k^2\right)\le T\le2\pi\sqrt{\frac Lg}\frac{4-3k^2}{4-4k^2}.\]
+(c) Dùng các bất đẳng thức ở phần (b) để ước lượng chu kỳ của con lắc với $L=1$ mét và $\theta_0=10^\circ$. So sánh với ước lượng $T\approx2\pi\sqrt{L/g}$. Điều gì xảy ra nếu $\theta_0=42^\circ$?
+\bt{39} Trong §4.8, ta đã xét phương pháp Newton để xấp xỉ nghiệm $r$ của phương trình $f(x)=0$. Từ xấp xỉ ban đầu $x_1$, ta thu được các xấp xỉ liên tiếp $x_2,x_3,\ldots$, trong đó
+\[x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}.\]
+Dùng bất đẳng thức Taylor với $n=1$, $a=x_n$, $x=r$ để chứng minh rằng nếu $f''(x)$ tồn tại trên khoảng $I$ chứa $r,x_n,x_{n+1}$, và $|f''(x)|\le M$, $|f'(x)|\ge K$ với mọi $x\in I$, thì
+\[|x_{n+1}-r|\le\frac M{2K}|x_n-r|^2.\]
+[Điều này có nghĩa là nếu $x_n$ chính xác đến $d$ chữ số thập phân, thì $x_{n+1}$ chính xác đến khoảng $2d$ chữ số thập phân. Chính xác hơn, nếu sai số ở bước $n$ không vượt quá $10^{-m}$ thì sai số ở bước $n+1$ không vượt quá $(M/2K)10^{-2m}$.]
+\clearpage
+\section*{Dự án ứng dụng — Bức xạ từ các ngôi sao}
+Mọi vật đều phát bức xạ khi được nung nóng. \textbf{Vật đen} là hệ hấp thụ mọi bức xạ chiếu tới. Chẳng hạn, bề mặt đen mờ hoặc khoang lớn có lỗ nhỏ trên thành (như lò cao) là vật đen và phát bức xạ vật đen. Ngay cả bức xạ từ Mặt Trời cũng gần với bức xạ vật đen.
+\fig[.38]{stars}{Ảnh minh họa trong nguồn. Luke Dodd / SCIENCE PHOTO LIBRARY / Getty Images.}
+Được đề xuất vào cuối thế kỷ XIX, \textbf{định luật Rayleigh–Jeans} biểu diễn mật độ năng lượng của bức xạ vật đen có bước sóng $\lambda$ bởi
+\[f(\lambda)=\frac{8\pi kT}{\lambda^4},\]
+trong đó $\lambda$ đo bằng mét, $T$ là nhiệt độ tính bằng kelvin (K), còn $k$ là hằng số Boltzmann. Định luật Rayleigh–Jeans phù hợp với số đo thực nghiệm ở bước sóng dài, nhưng sai lệch rất lớn ở bước sóng ngắn. [Định luật dự đoán $f(\lambda)\to\infty$ khi $\lambda\to0^+$, trong khi thực nghiệm cho thấy $f(\lambda)\to0$.] Sự việc này được gọi là \textbf{tai biến tử ngoại}.
+
+Năm 1900, Max Planck tìm được mô hình tốt hơn, nay gọi là \textbf{định luật Planck}, cho bức xạ vật đen:
+\[f(\lambda)=\frac{8\pi hc\lambda^{-5}}{e^{hc/(\lambda kT)}-1},\]
+trong đó $\lambda$ đo bằng mét, $T$ tính bằng kelvin, và
+\[\begin{aligned}
+h&=\text{hằng số Planck}=6.6262\times10^{-34}\,\mathrm{J\cdot s},\\
+c&=\text{tốc độ ánh sáng}=2.997925\times10^8\,\mathrm{m/s},\\
+k&=\text{hằng số Boltzmann}=1.3807\times10^{-23}\,\mathrm{J/K}.
+\end{aligned}\]
+\prj{1} Dùng quy tắc l’Hospital để chứng minh đối với định luật Planck,
+\[\lim_{\lambda\to0^+}f(\lambda)=0,\qquad\lim_{\lambda\to\infty}f(\lambda)=0.\]
+Như vậy, ở bước sóng ngắn, định luật này mô tả bức xạ vật đen tốt hơn định luật Rayleigh–Jeans.
+\prj{2} Dùng đa thức Taylor để chứng minh rằng với bước sóng lớn, định luật Planck cho các giá trị gần giống định luật Rayleigh–Jeans.
+\prj{3} \textit{[Dùng công cụ vẽ đồ thị]} Vẽ $f$ theo cả hai định luật trên cùng một màn hình và nhận xét những điểm giống, khác nhau. Dùng $T=5700\,\mathrm K$ (nhiệt độ Mặt Trời). (Có thể đổi từ mét sang đơn vị micromét thuận tiện hơn: $1\,\mu\mathrm m=10^{-6}\,\mathrm m$.)
+\prj{4} Dùng đồ thị ở Câu 3 để ước lượng giá trị $\lambda$ mà tại đó $f(\lambda)$ đạt cực đại theo định luật Planck.
+\prj{5} \textit{[Dùng công cụ vẽ đồ thị]} Khảo sát cách đồ thị $f$ thay đổi khi $T$ biến thiên (dùng định luật Planck). Cụ thể, vẽ $f$ cho các sao Betelgeuse ($T=3400\,\mathrm K$), Procyon ($T=6400\,\mathrm K$), Sirius ($T=9200\,\mathrm K$) và Mặt Trời. Tổng bức xạ phát ra (diện tích dưới đường cong) thay đổi theo $T$ như thế nào? Dùng đồ thị để giải thích vì sao Sirius được gọi là sao xanh còn Betelgeuse là sao đỏ.
+\clearpage
+\section*{Dự án viết kèm theo — Newton đã khám phá chuỗi nhị thức như thế nào}
+Định lý nhị thức, cho khai triển $(a+b)^k$ khi số mũ $k$ là số nguyên dương, đã được các nhà toán học Trung Quốc biết đến nhiều thế kỷ trước Newton. Năm 1665, ở tuổi 22, Newton là người đầu tiên khám phá khai triển chuỗi vô hạn của $(a+b)^k$ khi $k$ là số mũ phân số, dương hoặc âm. Ông không công bố khám phá, nhưng đã phát biểu và đưa ra ví dụ sử dụng trong bức thư đề ngày 13 tháng 6 năm 1676 (nay gọi là \textit{epistola prior}), gửi Henry Oldenburg, thư ký Hội Hoàng gia London, để chuyển cho Leibniz. Khi trả lời, Leibniz hỏi Newton đã khám phá chuỗi nhị thức như thế nào. Newton viết bức thư thứ hai, \textit{epistola posterior}, ngày 24 tháng 10 năm 1676, giải thích rất chi tiết quá trình đi tới khám phá bằng một con đường gián tiếp. Ông khảo sát diện tích dưới các đường cong $y=(1-x^2)^{n/2}$ từ 0 đến $x$, với $n=0,1,2,3,4,\ldots$. Những diện tích này dễ tính khi $n$ chẵn. Bằng cách quan sát quy luật và nội suy, Newton đoán được kết quả cho $n$ lẻ. Sau đó, ông nhận ra có thể thu được cùng kết quả bằng cách biểu diễn $(1-x^2)^{n/2}$ thành chuỗi vô hạn.
+
+Hãy viết một tiểu luận về khám phá chuỗi nhị thức của Newton. Trước hết, phát biểu chuỗi nhị thức theo ký hiệu của Newton (xem \textit{epistola prior}, trang 285 của [4] hoặc trang 402 của [2]). Giải thích vì sao phiên bản Newton tương đương Định lý 11.10.17. Sau đó, đọc \textit{epistola posterior} (trang 287 của [4] hoặc trang 404 của [2]) và giải thích những quy luật Newton nhận ra trong diện tích dưới các đường cong $y=(1-x^2)^{n/2}$. Chỉ ra cách ông đoán diện tích dưới những đường cong còn lại và kiểm tra kết quả. Cuối cùng, giải thích các khám phá này dẫn tới chuỗi nhị thức như thế nào. Sách của Edwards [1] và Katz [3] có bình luận về những bức thư của Newton.
+
+\textbf{Tài liệu tham khảo của dự án}
+
+[1] C. H. Edwards, Jr., \textit{The Historical Development of the Calculus} (New York: Springer-Verlag, 1979), tr. 178–187.
+
+[2] Jahn Fauvel và Jeremy Gray (chủ biên), \textit{The History of Mathematics: A Reader} (Basingstoke, UK: MacMillan Education, 1987).
+
+[3] Victor Katz, \textit{A History of Mathematics: An Introduction}, ấn bản 3 (Boston: Addison-Wesley, 2009), tr. 543–582.
+
+[4] D. J. Struik (chủ biên), \textit{A Source Book in Mathematics, 1200–1800} (Cambridge, MA: Harvard University Press, 1969).
+
+\end{document}

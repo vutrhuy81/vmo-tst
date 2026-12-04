@@ -1,0 +1,196 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Vẽ hình để chỉ ra rằng <span class=\"math display\">\\[\\sum_{n=2}^{\\infty}\\frac1{n^{1.5}}&lt;\\int_1^{\\infty}\\frac1{x^{1.5}}\\,dx.\\]</span> Bạn có thể kết luận gì về chuỗi?</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(f\\)</span> là hàm liên tục, dương, giảm với <span class=\"math inline\">\\(x\\ge1\\)</span>, và <span class=\"math inline\">\\(a_n=f(n)\\)</span>. Bằng cách vẽ hình, hãy sắp xếp ba đại lượng sau theo thứ tự tăng dần: <span class=\"math display\">\\[\\int_1^6 f(x)\\,dx,\\qquad\\sum_{i=1}^{5}a_i,\\qquad\\sum_{i=2}^{6}a_i.\\]</span></p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Dùng Tiêu chuẩn tích phân để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}n^{-3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Dùng Tiêu chuẩn tích phân để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}n^{-0.3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Dùng Tiêu chuẩn tích phân để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac2{5n-1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Dùng Tiêu chuẩn tích phân để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{(3n-1)^4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Dùng Tiêu chuẩn tích phân để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac{n^2}{n^3+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Dùng Tiêu chuẩn tích phân để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}n^2e^{-n^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Dùng Tiêu chuẩn tích phân để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{n(\\ln n)^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Dùng Tiêu chuẩn tích phân để xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\arctan n}{1+n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^{\\sqrt2}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=3}^{\\infty}n^{-0.9999}\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(1+\\dfrac18+\\dfrac1{27}+\\dfrac1{64}+\\dfrac1{125}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\dfrac15+\\dfrac17+\\dfrac19+\\dfrac1{11}+\\dfrac1{13}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\dfrac13+\\dfrac17+\\dfrac1{11}+\\dfrac1{15}+\\dfrac1{19}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(1+\\dfrac1{2\\sqrt2}+\\dfrac1{3\\sqrt3}+\\dfrac1{4\\sqrt4}+\\dfrac1{5\\sqrt5}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+4}{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n}{1+n^{3/2}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^2+4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^2+2n+2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^3}{n^4+4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=3}^{\\infty}\\frac{3n-4}{n^2-2n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{n\\ln n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac{\\ln n}{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}ke^{-k}\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{k=1}^{\\infty}ke^{-k^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{n^2+n^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (11–28):</em> Xác định chuỗi hội tụ hay phân kỳ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac n{n^4+1}\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> Giải thích tại sao không thể dùng Tiêu chuẩn tích phân để xác định chuỗi có hội tụ hay không.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\cos\\pi n}{\\sqrt n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> Giải thích tại sao không thể dùng Tiêu chuẩn tích phân để xác định chuỗi có hội tụ hay không.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\cos^2n}{1+n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Tìm các giá trị của <span class=\"math inline\">\\(p\\)</span> để chuỗi hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{n(\\ln n)^p}\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Tìm các giá trị của <span class=\"math inline\">\\(p\\)</span> để chuỗi hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=3}^{\\infty}\\frac1{n\\ln n\\,[\\ln(\\ln n)]^p}\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Tìm các giá trị của <span class=\"math inline\">\\(p\\)</span> để chuỗi hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}n(1+n^2)^p\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Tìm các giá trị của <span class=\"math inline\">\\(p\\)</span> để chuỗi hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\ln n}{n^p}\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (35–37):</em> Hàm <span class=\"math inline\">\\(\\zeta\\)</span> được xác định bởi <span class=\"math display\">\\[\\zeta(s)=\\sum_{n=1}^{\\infty}\\frac1{n^s},\\]</span> trong đó <span class=\"math inline\">\\(s\\)</span> là một số phức, được gọi là <em>hàm zeta Riemann</em>.</p>\n<p><span class=\"math inline\">\\(\\zeta(x)\\)</span> được xác định với những số thực <span class=\"math inline\">\\(x\\)</span> nào?</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (35–37):</em> Hàm <span class=\"math inline\">\\(\\zeta\\)</span> được xác định bởi <span class=\"math display\">\\[\\zeta(s)=\\sum_{n=1}^{\\infty}\\frac1{n^s},\\]</span> trong đó <span class=\"math inline\">\\(s\\)</span> là một số phức, được gọi là <em>hàm zeta Riemann</em>.</p>\n<p>Leonhard Euler đã tính được tổng chính xác của chuỗi <span class=\"math inline\">\\(p\\)</span> khi <span class=\"math inline\">\\(p=2\\)</span>: <span class=\"math display\">\\[\\zeta(2)=\\sum_{n=1}^{\\infty}\\frac1{n^2}=\\frac{\\pi^2}6.\\]</span> Dùng kết quả này để tìm tổng của từng chuỗi sau.</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{n^2}\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=3}^{\\infty}\\frac1{(n+1)^2}\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac1{(2n)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (35–37):</em> Hàm <span class=\"math inline\">\\(\\zeta\\)</span> được xác định bởi <span class=\"math display\">\\[\\zeta(s)=\\sum_{n=1}^{\\infty}\\frac1{n^s},\\]</span> trong đó <span class=\"math inline\">\\(s\\)</span> là một số phức, được gọi là <em>hàm zeta Riemann</em>.</p>\n<p>Euler cũng tìm được tổng của chuỗi <span class=\"math inline\">\\(p\\)</span> khi <span class=\"math inline\">\\(p=4\\)</span>: <span class=\"math display\">\\[\\zeta(4)=\\sum_{n=1}^{\\infty}\\frac1{n^4}=\\frac{\\pi^4}{90}.\\]</span> Dùng kết quả của Euler để tìm tổng các chuỗi sau.</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac3n\\right)^4\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle\\sum_{k=5}^{\\infty}\\frac1{(k-2)^4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>(a) Tìm tổng riêng <span class=\"math inline\">\\(s_{10}\\)</span> của chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}1/n^4\\)</span>. Ước lượng sai số khi dùng <span class=\"math inline\">\\(s_{10}\\)</span> làm giá trị gần đúng cho tổng của chuỗi.</p>\n<p>(b) Dùng (3) với <span class=\"math inline\">\\(n=10\\)</span> để có một ước lượng tốt hơn cho tổng.</p>\n<p>(c) So sánh ước lượng ở (b) với giá trị chính xác cho trong Bài tập 37.</p>\n<p>(d) Tìm một giá trị <span class=\"math inline\">\\(n\\)</span> sao cho <span class=\"math inline\">\\(s_n\\)</span> sai khác tổng của chuỗi không quá <span class=\"math inline\">\\(0.00001\\)</span>.</p>\n<p><em>Công thức (3):</em> <span class=\"math inline\">\\(s_n+\\int_{n+1}^{\\infty}f(x)\\,dx\\le s\\le s_n+\\int_n^{\\infty}f(x)\\,dx\\)</span>.</p>\n<p><em>Giá trị chính xác ở Bài 37:</em> <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}1/n^4=\\pi^4/90\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>(a) Dùng tổng 10 số hạng đầu để ước lượng tổng chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}1/n^2\\)</span>. Ước lượng này tốt đến mức nào?</p>\n<p>(b) Cải thiện ước lượng này bằng cách dùng (3) với <span class=\"math inline\">\\(n=10\\)</span>.</p>\n<p>(c) So sánh ước lượng ở (b) với giá trị chính xác cho trong Bài tập 36.</p>\n<p>(d) Tìm một giá trị <span class=\"math inline\">\\(n\\)</span> bảo đảm sai số của phép xấp xỉ <span class=\"math inline\">\\(s\\approx s_n\\)</span> nhỏ hơn <span class=\"math inline\">\\(0.001\\)</span>.</p>\n<p><em>Công thức (3):</em> <span class=\"math inline\">\\(s_n+\\int_{n+1}^{\\infty}f(x)\\,dx\\le s\\le s_n+\\int_n^{\\infty}f(x)\\,dx\\)</span>.</p>\n<p><em>Giá trị chính xác ở Bài 36:</em> <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}1/n^2=\\pi^2/6\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Tìm tổng chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}ne^{-2n}\\)</span> chính xác đến bốn chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Ước lượng <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}(2n+1)^{-6}\\)</span> chính xác đến năm chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p>Cần cộng bao nhiêu số hạng của chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=2}^{\\infty}\\frac1{n(\\ln n)^2}\\)</span> để tìm tổng với sai số không vượt quá <span class=\"math inline\">\\(0.01\\)</span>?</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Chứng minh rằng nếu muốn xấp xỉ tổng chuỗi <span class=\"math inline\">\\(\\sum_{n=1}^{\\infty}n^{-1.001}\\)</span> sao cho sai số nhỏ hơn 5 đơn vị ở hàng thập phân thứ chín, thì cần cộng hơn <span class=\"math inline\">\\(10^{11\\,301}\\)</span> số hạng!</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>(a) Chứng minh chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(\\ln n)^2}{n^2}\\)</span> hội tụ.</p>\n<p>(b) Tìm cận trên cho sai số trong phép xấp xỉ <span class=\"math inline\">\\(s\\approx s_n\\)</span>.</p>\n<p>(c) Giá trị nhỏ nhất của <span class=\"math inline\">\\(n\\)</span> để cận trên này nhỏ hơn <span class=\"math inline\">\\(0.05\\)</span> là bao nhiêu?</p>\n<p>(d) Tìm <span class=\"math inline\">\\(s_n\\)</span> với giá trị <span class=\"math inline\">\\(n\\)</span> đó.</p>\n<p><em>Dùng công nghệ tính toán.</em></p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>(a) Dùng (4) để chứng minh rằng nếu <span class=\"math inline\">\\(s_n\\)</span> là tổng riêng thứ <span class=\"math inline\">\\(n\\)</span> của chuỗi điều hòa thì <span class=\"math display\">\\[s_n\\le1+\\ln n.\\]</span> (b) Chuỗi điều hòa phân kỳ, nhưng rất chậm. Dùng (a) để chứng minh tổng một triệu số hạng đầu nhỏ hơn 15 và tổng một tỷ số hạng đầu nhỏ hơn 22.</p>\n<p><em>Công thức (4):</em> <span class=\"math inline\">\\(a_2+\\cdots+a_n\\le\\int_1^n f(x)\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Dùng các bước sau để chứng minh dãy <span class=\"math display\">\\[t_n=1+\\frac12+\\frac13+\\cdots+\\frac1n-\\ln n\\]</span> có giới hạn. (Giá trị giới hạn được ký hiệu là <span class=\"math inline\">\\(\\gamma\\)</span> và được gọi là <em>hằng số Euler</em>.)</p>\n<p>(a) Vẽ hình như Hình 6 với <span class=\"math inline\">\\(f(x)=1/x\\)</span>, và diễn giải <span class=\"math inline\">\\(t_n\\)</span> như một diện tích [hoặc dùng (5)] để chứng minh <span class=\"math inline\">\\(t_n&gt;0\\)</span> với mọi <span class=\"math inline\">\\(n\\)</span>.</p>\n<p>(b) Diễn giải <span class=\"math display\">\\[t_n-t_{n+1}=[\\ln(n+1)-\\ln n]-\\frac1{n+1}\\]</span> như hiệu các diện tích để chứng minh <span class=\"math inline\">\\(t_n-t_{n+1}&gt;0\\)</span>. Do đó, <span class=\"math inline\">\\(\\{t_n\\}\\)</span> là một dãy giảm.</p>\n<p>(c) Dùng Định lý dãy đơn điệu để chứng minh <span class=\"math inline\">\\(\\{t_n\\}\\)</span> hội tụ.</p>\n<p><em>Công thức (5):</em> <span class=\"math inline\">\\(\\int_1^n f(x)\\,dx\\le a_1+\\cdots+a_{n-1}\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-3-1d15fdf8/f06.png\" alt=\"image\" /><br />\nHình 6. Các hình chữ nhật lấy chiều cao tại đầu mút trái.</p>\n</div>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Tìm mọi giá trị dương của <span class=\"math inline\">\\(b\\)</span> để chuỗi <span class=\"math inline\">\\(\\displaystyle\\sum_{n=1}^{\\infty}b^{\\ln n}\\)</span> hội tụ.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Tìm mọi giá trị của <span class=\"math inline\">\\(c\\)</span> để chuỗi sau hội tụ: <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}\\left(\\frac cn-\\frac1{n+1}\\right).\\]</span></p>\n"
+    }
+  ]
+}

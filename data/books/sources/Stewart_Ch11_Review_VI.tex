@@ -1,0 +1,220 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; Ôn tập Chương 11}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small Ôn tập Chương 11}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries Ôn tập Chương 11}\end{center}
+\section*{Kiểm tra khái niệm}
+\kn{1} (a) Dãy hội tụ là gì?
+
+(b) Chuỗi hội tụ là gì?
+
+(c) $\lim_{n\to\infty}a_n=3$ có nghĩa là gì?
+
+(d) $\sum_{n=1}^{\infty}a_n=3$ có nghĩa là gì?
+\kn{2} (a) Dãy bị chặn là gì?
+
+(b) Dãy đơn điệu là gì?
+
+(c) Có thể nói gì về một dãy đơn điệu bị chặn?
+\kn{3} (a) Chuỗi hình học là gì? Chuỗi hội tụ trong những điều kiện nào? Tổng của chuỗi bằng bao nhiêu?
+
+(b) Chuỗi $p$ là gì? Chuỗi hội tụ trong những điều kiện nào?
+\kn{4} Giả sử $\sum a_n=3$ và $s_n$ là tổng riêng thứ $n$ của chuỗi. $\lim_{n\to\infty}a_n$ bằng bao nhiêu? $\lim_{n\to\infty}s_n$ bằng bao nhiêu?
+\kn{5} Phát biểu các tiêu chuẩn sau:
+
+(a) Tiêu chuẩn phân kỳ;
+
+(b) Tiêu chuẩn tích phân;
+
+(c) Tiêu chuẩn so sánh trực tiếp;
+
+(d) Tiêu chuẩn so sánh giới hạn;
+
+(e) Tiêu chuẩn chuỗi đan dấu;
+
+(f) Tiêu chuẩn tỷ số;
+
+(g) Tiêu chuẩn căn.
+\kn{6} (a) Chuỗi hội tụ tuyệt đối là gì?
+
+(b) Có thể nói gì về một chuỗi như vậy?
+
+(c) Chuỗi hội tụ có điều kiện là gì?
+\kn{7} (a) Nếu một chuỗi hội tụ theo Tiêu chuẩn tích phân, ước lượng tổng của chuỗi như thế nào?
+
+(b) Nếu một chuỗi hội tụ theo Tiêu chuẩn so sánh trực tiếp, ước lượng tổng của chuỗi như thế nào?
+
+(c) Nếu một chuỗi hội tụ theo Tiêu chuẩn chuỗi đan dấu, ước lượng tổng của chuỗi như thế nào?
+\kn{8} (a) Viết dạng tổng quát của một chuỗi lũy thừa.
+
+(b) Bán kính hội tụ của một chuỗi lũy thừa là gì?
+
+(c) Khoảng hội tụ của một chuỗi lũy thừa là gì?
+\kn{9} Giả sử $f(x)$ là tổng của một chuỗi lũy thừa có bán kính hội tụ $R$.
+
+(a) Lấy đạo hàm của $f$ như thế nào? Bán kính hội tụ của chuỗi biểu diễn $f'$ bằng bao nhiêu?
+
+(b) Lấy tích phân của $f$ như thế nào? Bán kính hội tụ của chuỗi biểu diễn $\int f(x)\,dx$ bằng bao nhiêu?
+\kn{10} (a) Viết biểu thức của đa thức Taylor bậc $n$ của $f$ có tâm tại $a$.
+
+(b) Viết biểu thức của chuỗi Taylor của $f$ có tâm tại $a$.
+
+(c) Viết biểu thức của chuỗi Maclaurin của $f$.
+
+(d) Chứng minh $f(x)$ bằng tổng chuỗi Taylor của nó như thế nào?
+
+(e) Phát biểu bất đẳng thức Taylor.
+\kn{11} Viết chuỗi Maclaurin và khoảng hội tụ của mỗi hàm sau:
+
+(a) $1/(1-x)$;\quad (b) $e^x$;\quad (c) $\sin x$;
+
+(d) $\cos x$;\quad (e) $\tan^{-1}x$;\quad (f) $\ln(1+x)$.
+\kn{12} Viết khai triển chuỗi nhị thức của $(1+x)^k$. Bán kính hội tụ của chuỗi bằng bao nhiêu?
+
+Đáp án phần Kiểm tra khái niệm có tại \url{StewartCalculus.com}.
+\clearpage
+\section*{Trắc nghiệm đúng–sai}
+Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích hoặc đưa ra một ví dụ bác bỏ phát biểu.
+\ds{1} Nếu $\lim_{n\to\infty}a_n=0$ thì $\sum a_n$ hội tụ.
+\ds{2} Chuỗi $\sum_{n=1}^{\infty}n^{-\sin1}$ hội tụ.
+\ds{3} Nếu $\lim_{n\to\infty}a_n=L$ thì $\lim_{n\to\infty}a_{2n+1}=L$.
+\ds{4} Nếu $\sum c_n6^n$ hội tụ thì $\sum c_n(-2)^n$ hội tụ.
+\ds{5} Nếu $\sum c_n6^n$ hội tụ thì $\sum c_n(-6)^n$ hội tụ.
+\ds{6} Nếu $\sum c_nx^n$ phân kỳ khi $x=6$ thì chuỗi phân kỳ khi $x=10$.
+\ds{7} Có thể dùng Tiêu chuẩn tỷ số để xác định $\sum1/n^3$ có hội tụ hay không.
+\ds{8} Có thể dùng Tiêu chuẩn tỷ số để xác định $\sum1/n!$ có hội tụ hay không.
+\ds{9} Nếu $0\le a_n\le b_n$ và $\sum b_n$ phân kỳ thì $\sum a_n$ phân kỳ.
+\ds{10} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{n!}=\frac1e$.
+\ds{11} Nếu $-1<\alpha<1$ thì $\lim_{n\to\infty}\alpha^n=0$.
+\ds{12} Nếu $\sum a_n$ phân kỳ thì $\sum|a_n|$ phân kỳ.
+\ds{13} Nếu $f(x)=2x-x^2+\tfrac13x^3-\cdots$ hội tụ với mọi $x$ thì $f'''(0)=2$.
+\ds{14} Nếu $\{a_n\}$ và $\{b_n\}$ phân kỳ thì $\{a_n+b_n\}$ phân kỳ.
+\ds{15} Nếu $\{a_n\}$ và $\{b_n\}$ phân kỳ thì $\{a_nb_n\}$ phân kỳ.
+\ds{16} Nếu $\{a_n\}$ giảm và $a_n>0$ với mọi $n$ thì $\{a_n\}$ hội tụ.
+\ds{17} Nếu $a_n>0$ và $\sum a_n$ hội tụ thì $\sum(-1)^na_n$ hội tụ.
+\ds{18} Nếu $a_n>0$ và $\lim_{n\to\infty}(a_{n+1}/a_n)<1$ thì $\lim_{n\to\infty}a_n=0$.
+\ds{19} $0.99999\ldots=1$.
+\ds{20} Nếu $\lim_{n\to\infty}a_n=2$ thì $\lim_{n\to\infty}(a_{n+3}-a_n)=0$.
+\ds{21} Nếu thêm một số hữu hạn số hạng vào một chuỗi hội tụ thì chuỗi mới vẫn hội tụ.
+\ds{22} Nếu $\sum_{n=1}^{\infty}a_n=A$ và $\sum_{n=1}^{\infty}b_n=B$ thì $\sum_{n=1}^{\infty}a_nb_n=AB$.
+\clearpage
+\section*{Bài tập tổng hợp}
+\group{1–8} Xác định dãy hội tụ hay phân kỳ. Nếu hội tụ, tìm giới hạn.
+\bt{1} $\displaystyle a_n=\frac{2+n^3}{1+2n^3}$.
+\bt{2} $\displaystyle a_n=\frac{9^{n+1}}{10^n}$.
+\bt{3} $\displaystyle a_n=\frac{n^3}{1+n^2}$.
+\bt{4} $\displaystyle a_n=\cos(n\pi/2)$.
+\bt{5} $\displaystyle a_n=\frac{n\sin n}{n^2+1}$.
+\bt{6} $\displaystyle a_n=\frac{\ln n}{\sqrt n}$.
+\bt{7} $\displaystyle \left\{(1+3/n)^{4n}\right\}$.
+\bt{8} $\displaystyle \left\{\frac{(-10)^n}{n!}\right\}$.
+\bt{9} Dãy được xác định truy hồi bởi $a_1=1$, $a_{n+1}=\tfrac13(a_n+4)$. Chứng minh $\{a_n\}$ tăng và $a_n<2$ với mọi $n$. Suy ra $\{a_n\}$ hội tụ và tìm giới hạn.
+\bt{10} Chứng minh $\lim_{n\to\infty}n^4e^{-n}=0$ và dùng đồ thị để tìm giá trị nhỏ nhất của $N$ ứng với $\varepsilon=0.1$ trong định nghĩa chính xác của giới hạn.
+\group{11–22} Xác định chuỗi hội tụ hay phân kỳ.
+\bt{11} $\displaystyle \sum_{n=1}^{\infty}\frac n{n^3+1}$.
+\bt{12} $\displaystyle \sum_{n=1}^{\infty}\frac{n^2+1}{n^3+1}$.
+\bt{13} $\displaystyle \sum_{n=1}^{\infty}\frac{n^3}{5^n}$.
+\bt{14} $\displaystyle \sum_{n=1}^{\infty}\frac{(-1)^n}{\sqrt{n+1}}$.
+\bt{15} $\displaystyle \sum_{n=2}^{\infty}\frac1{n\sqrt{\ln n}}$.
+\bt{16} $\displaystyle \sum_{n=1}^{\infty}\ln\left(\frac n{3n+1}\right)$.
+\bt{17} $\displaystyle \sum_{n=1}^{\infty}\frac{\cos3n}{1+(1.2)^n}$.
+\bt{18} $\displaystyle \sum_{n=1}^{\infty}\frac{n^{2n}}{(1+2n^2)^n}$.
+\bt{19} $\displaystyle \sum_{n=1}^{\infty}\frac{1\cdot3\cdot5\cdots(2n-1)}{5^nn!}$.
+\bt{20} $\displaystyle \sum_{n=1}^{\infty}\frac{(-5)^{2n}}{n^29^n}$.
+\bt{21} $\displaystyle \sum_{n=1}^{\infty}(-1)^{n-1}\frac{\sqrt n}{n+1}$.
+\bt{22} $\displaystyle \sum_{n=1}^{\infty}\frac{\sqrt{n+1}-\sqrt{n-1}}n$.
+\group{23–26} Xác định chuỗi hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ.
+\bt{23} $\displaystyle \sum_{n=1}^{\infty}(-1)^{n-1}n^{-1/3}$.
+\bt{24} $\displaystyle \sum_{n=1}^{\infty}(-1)^{n-1}n^{-3}$.
+\bt{25} $\displaystyle \sum_{n=1}^{\infty}\frac{(-1)^n(n+1)3^n}{2^{2n+1}}$.
+\bt{26} $\displaystyle \sum_{n=2}^{\infty}\frac{(-1)^n\sqrt n}{\ln n}$.
+\group{27–31} Tìm tổng của chuỗi.
+\bt{27} $\displaystyle \sum_{n=1}^{\infty}\frac{(-3)^{n-1}}{2^{3n}}$.
+\bt{28} $\displaystyle \sum_{n=1}^{\infty}\frac1{n(n+3)}$.
+\bt{29} $\displaystyle \sum_{n=1}^{\infty}[\tan^{-1}(n+1)-\tan^{-1}n]$.
+\bt{30} $\displaystyle \sum_{n=0}^{\infty}\frac{(-1)^n\pi^n}{3^{2n}(2n)!}$.
+\bt{31} $\displaystyle 1-e+\frac{e^2}{2!}-\frac{e^3}{3!}+\frac{e^4}{4!}-\cdots$.
+\bt{32} Biểu diễn số thập phân tuần hoàn $4.17326326326\ldots$ dưới dạng phân số.
+\bt{33} Chứng minh $\cosh x\ge1+\tfrac12x^2$ với mọi $x$.
+\bt{34} Chuỗi $\sum_{n=1}^{\infty}(\ln x)^n$ hội tụ với những giá trị nào của $x$?
+\bt{35} Tìm tổng của chuỗi
+\[\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^5},\]
+chính xác đến bốn chữ số thập phân.
+\bt{36} (a) Tìm tổng riêng $s_5$ của chuỗi $\sum_{n=1}^{\infty}1/n^6$ và ước lượng sai số khi dùng $s_5$ để xấp xỉ tổng của chuỗi.
+
+(b) Tìm tổng của chuỗi này, chính xác đến năm chữ số thập phân.
+\bt{37} Dùng tổng của tám số hạng đầu để xấp xỉ tổng chuỗi $\sum_{n=1}^{\infty}(2+5^n)^{-1}$. Ước lượng sai số của phép xấp xỉ.
+\bt{38} (a) Chứng minh chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac{n^n}{(2n)!}$ hội tụ.
+
+(b) Suy ra $\displaystyle\lim_{n\to\infty}\frac{n^n}{(2n)!}=0$.
+\bt{39} Chứng minh rằng nếu chuỗi $\sum_{n=1}^{\infty}a_n$ hội tụ tuyệt đối thì chuỗi
+\[\sum_{n=1}^{\infty}\left(\frac{n+1}{n}\right)a_n\]
+cũng hội tụ tuyệt đối.
+\group{40–43} Tìm bán kính hội tụ và khoảng hội tụ của chuỗi.
+\bt{40} $\displaystyle \sum_{n=1}^{\infty}\frac{(-1)^nx^n}{n^25^n}$.
+\bt{41} $\displaystyle \sum_{n=1}^{\infty}\frac{(x+2)^n}{n4^n}$.
+\bt{42} $\displaystyle \sum_{n=1}^{\infty}\frac{2^n(x-2)^n}{(n+2)!}$.
+\bt{43} $\displaystyle \sum_{n=0}^{\infty}\frac{2^n(x-3)^n}{\sqrt{n+3}}$.
+\bt{44} Tìm bán kính hội tụ của chuỗi
+\[\sum_{n=1}^{\infty}\frac{(2n)!}{(n!)^2}x^n.\]
+\bt{45} Tìm chuỗi Taylor của $f(x)=\sin x$ tại $a=\pi/6$.
+\bt{46} Tìm chuỗi Taylor của $f(x)=\cos x$ tại $a=\pi/3$.
+\group{47–54} Tìm chuỗi Maclaurin của $f$ và bán kính hội tụ tương ứng. Có thể dùng phương pháp trực tiếp (định nghĩa chuỗi Maclaurin) hoặc các chuỗi Maclaurin trong Bảng 11.10.1.
+\bt{47} $\displaystyle f(x)=\frac{x^2}{1+x}$.
+\bt{48} $\displaystyle f(x)=\tan^{-1}(x^2)$.
+\bt{49} $\displaystyle f(x)=\ln(4-x)$.
+\bt{50} $\displaystyle f(x)=xe^{2x}$.
+\bt{51} $\displaystyle f(x)=\sin(x^4)$.
+\bt{52} $\displaystyle f(x)=10^x$.
+\bt{53} $\displaystyle f(x)=\frac1{\sqrt[4]{16-x}}$.
+\bt{54} $\displaystyle f(x)=(1-3x)^{-5}$.
+\bt{55} Tính $\displaystyle\int\frac{e^x}{x}\,dx$ dưới dạng chuỗi vô hạn.
+\bt{56} Dùng chuỗi để tính gần đúng $\int_0^1\sqrt{1+x^4}\,dx$, chính xác đến hai chữ số thập phân.
+\group{57–58} (a) Xấp xỉ $f$ bằng đa thức Taylor bậc $n$ tại $a$.
+
+(b) \textit{[Dùng công cụ vẽ đồ thị]} Vẽ $f$ và $T_n$ trên cùng một màn hình.
+
+(c) Dùng bất đẳng thức Taylor để ước lượng độ chính xác của phép xấp xỉ $f(x)\approx T_n(x)$ khi $x$ thuộc khoảng đã cho.
+
+(d) \textit{[Dùng công cụ vẽ đồ thị]} Kiểm tra kết quả phần (c) bằng cách vẽ $|R_n(x)|$.
+\bt{57} $\displaystyle f(x)=\sqrt x,\quad a=1,\quad n=3,\quad0.9\le x\le1.1$.
+\bt{58} $\displaystyle f(x)=\sec x,\quad a=0,\quad n=2,\quad0\le x\le\pi/6$.
+\bt{59} Dùng chuỗi để tính giới hạn
+\[\lim_{x\to0}\frac{\sin x-x}{x^3}.\]
+\bt{60} Lực hấp dẫn tác dụng lên vật có khối lượng $m$ ở độ cao $h$ so với bề mặt Trái Đất là
+\[F=\frac{mgR^2}{(R+h)^2},\]
+trong đó $R$ là bán kính Trái Đất và $g$ là gia tốc trọng trường của vật trên bề mặt Trái Đất.
+
+(a) Biểu diễn $F$ thành chuỗi theo các lũy thừa của $h/R$.
+
+(b) Chú ý rằng nếu xấp xỉ $F$ bằng số hạng đầu của chuỗi thì ta được biểu thức $F\approx mg$, thường dùng khi $h$ nhỏ hơn $R$ rất nhiều. Dùng Định lý ước lượng chuỗi đan dấu để ước lượng miền giá trị của $h$ mà tại đó phép xấp xỉ $F\approx mg$ có sai số không quá một phần trăm. (Dùng $R=6400\,\mathrm{km}$.)
+\bt{61} Giả sử $f(x)=\sum_{n=0}^{\infty}c_nx^n$ với mọi $x$.
+
+(a) Nếu $f$ là hàm lẻ, chứng minh $c_0=c_2=c_4=\cdots=0$.
+
+(b) Nếu $f$ là hàm chẵn, chứng minh $c_1=c_3=c_5=\cdots=0$.
+\bt{62} Nếu $f(x)=e^{x^2}$, chứng minh $f^{(2n)}(0)=(2n)!/n!$.
+
+\end{document}

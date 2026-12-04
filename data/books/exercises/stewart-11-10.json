@@ -1,0 +1,426 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x)=\\sum_{n=0}^{\\infty}b_n(x-5)^n\\)</span> với mọi <span class=\"math inline\">\\(x\\)</span>, hãy viết công thức cho <span class=\"math inline\">\\(b_8\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Cho đồ thị <span class=\"math inline\">\\(f\\)</span> như hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-11-10-f9d7469e/ex02.png\" alt=\"image\" /><br />\nĐồ thị dùng trong Bài tập 2.</p>\n</div>\n<p>(a) Giải thích vì sao chuỗi <span class=\"math inline\">\\(1.1+0.7x^2+2.2x^3+\\cdots\\)</span> không phải là chuỗi Maclaurin của <span class=\"math inline\">\\(f\\)</span>.</p>\n<p>(b) Giải thích vì sao chuỗi <span class=\"math inline\">\\(1.6-0.8(x-1)+0.4(x-1)^2-0.1(x-1)^3+\\cdots\\)</span> không phải là chuỗi Taylor của <span class=\"math inline\">\\(f\\)</span> có tâm tại 1.</p>\n<p>(c) Giải thích vì sao chuỗi <span class=\"math inline\">\\(2.8+0.5(x-2)+1.5(x-2)^2-0.1(x-2)^3+\\cdots\\)</span> không phải là chuỗi Taylor của <span class=\"math inline\">\\(f\\)</span> có tâm tại 2.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f^{(n)}(0)=(n+1)!\\)</span> với <span class=\"math inline\">\\(n=0,1,2,\\ldots\\)</span>, tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f\\)</span> và bán kính hội tụ.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>Tìm chuỗi Taylor của <span class=\"math inline\">\\(f\\)</span> có tâm tại 4 nếu <span class=\"math inline\">\\(f^{(n)}(4)=(-1)^nn!/[3^n(n+1)]\\)</span>. Bán kính hội tụ của chuỗi Taylor bằng bao nhiêu?</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Dùng định nghĩa chuỗi Taylor để tìm bốn số hạng khác 0 đầu tiên của chuỗi biểu diễn <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=xe^x,\\quad a=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Dùng định nghĩa chuỗi Taylor để tìm bốn số hạng khác 0 đầu tiên của chuỗi biểu diễn <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac1{1+x},\\quad a=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Dùng định nghĩa chuỗi Taylor để tìm bốn số hạng khác 0 đầu tiên của chuỗi biểu diễn <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sqrt[3]x,\\quad a=8\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Dùng định nghĩa chuỗi Taylor để tìm bốn số hạng khác 0 đầu tiên của chuỗi biểu diễn <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\ln x,\\quad a=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Dùng định nghĩa chuỗi Taylor để tìm bốn số hạng khác 0 đầu tiên của chuỗi biểu diễn <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sin x,\\quad a=\\pi/6\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (5–10):</em> Dùng định nghĩa chuỗi Taylor để tìm bốn số hạng khác 0 đầu tiên của chuỗi biểu diễn <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\cos^2x,\\quad a=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=(1-x)^{-2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\ln(1+x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\cos x\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=e^{-2x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=2x^4-3x^2+3\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sin3x\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=2^x\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=x\\cos x\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sinh x\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (11–20):</em> Dùng định nghĩa chuỗi Maclaurin để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)\\)</span>. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\cosh x\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=x^5+2x^3+x,\\quad a=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=x^6-x^4+2,\\quad a=-2\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\ln x,\\quad a=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=1/x,\\quad a=-3\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=e^{2x},\\quad a=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=1/x^2,\\quad a=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sin x,\\quad a=\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\cos x,\\quad a=\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sin2x,\\quad a=\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (21–30):</em> Tìm chuỗi Taylor của <span class=\"math inline\">\\(f(x)\\)</span> có tâm tại giá trị <span class=\"math inline\">\\(a\\)</span> đã cho. [Giả sử <span class=\"math inline\">\\(f\\)</span> có khai triển chuỗi lũy thừa. Không cần chứng minh <span class=\"math inline\">\\(R_n(x)\\to0\\)</span>.] Đồng thời tìm bán kính hội tụ tương ứng.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sqrt x,\\quad a=16\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p>Chứng minh chuỗi thu được trong Bài tập 13 biểu diễn <span class=\"math inline\">\\(\\cos x\\)</span> với mọi <span class=\"math inline\">\\(x\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p>Chứng minh chuỗi thu được trong Bài tập 27 biểu diễn <span class=\"math inline\">\\(\\sin x\\)</span> với mọi <span class=\"math inline\">\\(x\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p>Chứng minh chuỗi thu được trong Bài tập 19 biểu diễn <span class=\"math inline\">\\(\\sinh x\\)</span> với mọi <span class=\"math inline\">\\(x\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Chứng minh chuỗi thu được trong Bài tập 20 biểu diễn <span class=\"math inline\">\\(\\cosh x\\)</span> với mọi <span class=\"math inline\">\\(x\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (35–38):</em> Dùng chuỗi nhị thức để khai triển hàm đã cho thành chuỗi lũy thừa. Nêu bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sqrt[4]{1-x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (35–38):</em> Dùng chuỗi nhị thức để khai triển hàm đã cho thành chuỗi lũy thừa. Nêu bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sqrt[3]{8+x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (35–38):</em> Dùng chuỗi nhị thức để khai triển hàm đã cho thành chuỗi lũy thừa. Nêu bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\frac1{(2+x)^3}\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (35–38):</em> Dùng chuỗi nhị thức để khai triển hàm đã cho thành chuỗi lũy thừa. Nêu bán kính hội tụ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle (1-x)^{3/4}\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\arctan(x^2)\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sin(\\pi x/4)\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=x\\cos2x\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=e^{3x}-e^{2x}\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=x\\cos(\\tfrac12x^2)\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=x^2\\ln(1+x^3)\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac x{\\sqrt{4+x^2}}\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\frac{x^2}{\\sqrt{2+x}}\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\sin^2x\\)</span>. <em>Gợi ý: Dùng <span class=\"math inline\">\\(\\sin^2x=\\tfrac12(1-\\cos2x)\\)</span>.</em></p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (39–48):</em> Dùng một chuỗi Maclaurin trong Bảng 1 để tìm chuỗi Maclaurin của hàm đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\begin{cases}\\dfrac{x-\\sin x}{x^3},&amp;x\\ne0,\\\\\\dfrac16,&amp;x=0,\\end{cases}\\)</span>.</p>\n<p><strong>Bảng 1. Các chuỗi Maclaurin quan trọng và bán kính hội tụ</strong></p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Chuỗi Maclaurin</th>\n<th style=\"text-align: left;\">Bán kính</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n=1+x+x^2+x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}=1+\\frac x{1!}+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\sin x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{(2n+1)!}=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\cos x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n}}{(2n)!}=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=\\infty\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\tan^{-1}x=\\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2n+1}=x-\\frac{x^3}{3}+\\frac{x^5}{5}-\\frac{x^7}{7}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\ln(1+x)=\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^n}{n}=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle(1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span></td>\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(R=1\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">\\(\\displaystyle\\hspace{2em}=1+kx+\\frac{k(k-1)}{2!}x^2+\\frac{k(k-1)(k-2)}{3!}x^3+\\cdots\\)</span></td>\n<td style=\"text-align: left;\"></td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Dùng các định nghĩa <span class=\"math display\">\\[\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad\\cosh x=\\frac{e^x+e^{-x}}2\\]</span> và chuỗi Maclaurin của <span class=\"math inline\">\\(e^x\\)</span> để chứng minh:</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\sinh x=\\sum_{n=0}^{\\infty}\\frac{x^{2n+1}}{(2n+1)!}\\)</span>;</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle\\cosh x=\\sum_{n=0}^{\\infty}\\frac{x^{2n}}{(2n)!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Dùng công thức <span class=\"math display\">\\[\\tanh^{-1}x=\\frac12\\ln\\left(\\frac{1+x}{1-x}\\right),\\qquad-1&lt;x&lt;1,\\]</span> và chuỗi Maclaurin của <span class=\"math inline\">\\(\\ln(1+x)\\)</span> để chứng minh rằng <span class=\"math display\">\\[\\tanh^{-1}x=\\sum_{n=0}^{\\infty}\\frac{x^{2n+1}}{2n+1}.\\]</span></p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (51–54):</em> <em>[Dùng công cụ vẽ đồ thị]</em> Tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f\\)</span> (bằng bất kỳ cách nào) và bán kính hội tụ tương ứng. Vẽ <span class=\"math inline\">\\(f\\)</span> và một vài đa thức Taylor đầu tiên trên cùng một màn hình. Bạn nhận thấy gì về quan hệ giữa các đa thức này và <span class=\"math inline\">\\(f\\)</span>?</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\cos(x^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (51–54):</em> <em>[Dùng công cụ vẽ đồ thị]</em> Tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f\\)</span> (bằng bất kỳ cách nào) và bán kính hội tụ tương ứng. Vẽ <span class=\"math inline\">\\(f\\)</span> và một vài đa thức Taylor đầu tiên trên cùng một màn hình. Bạn nhận thấy gì về quan hệ giữa các đa thức này và <span class=\"math inline\">\\(f\\)</span>?</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\ln(1+x^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (51–54):</em> <em>[Dùng công cụ vẽ đồ thị]</em> Tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f\\)</span> (bằng bất kỳ cách nào) và bán kính hội tụ tương ứng. Vẽ <span class=\"math inline\">\\(f\\)</span> và một vài đa thức Taylor đầu tiên trên cùng một màn hình. Bạn nhận thấy gì về quan hệ giữa các đa thức này và <span class=\"math inline\">\\(f\\)</span>?</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=xe^{-x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (51–54):</em> <em>[Dùng công cụ vẽ đồ thị]</em> Tìm chuỗi Maclaurin của <span class=\"math inline\">\\(f\\)</span> (bằng bất kỳ cách nào) và bán kính hội tụ tương ứng. Vẽ <span class=\"math inline\">\\(f\\)</span> và một vài đa thức Taylor đầu tiên trên cùng một màn hình. Bạn nhận thấy gì về quan hệ giữa các đa thức này và <span class=\"math inline\">\\(f\\)</span>?</p>\n<p><span class=\"math inline\">\\(\\displaystyle f(x)=\\tan^{-1}(x^3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Dùng chuỗi Maclaurin của <span class=\"math inline\">\\(\\cos x\\)</span> để tính <span class=\"math inline\">\\(\\cos5^\\circ\\)</span>, chính xác đến năm chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Dùng chuỗi Maclaurin của <span class=\"math inline\">\\(e^x\\)</span> để tính <span class=\"math inline\">\\(1/\\sqrt[10]e\\)</span>, chính xác đến năm chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p>(a) Dùng chuỗi nhị thức để khai triển <span class=\"math inline\">\\(1/\\sqrt{1-x^2}\\)</span>.</p>\n<p>(b) Dùng phần (a) để tìm chuỗi Maclaurin của <span class=\"math inline\">\\(\\sin^{-1}x\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p>(a) Khai triển <span class=\"math inline\">\\(1/\\sqrt[4]{1+x}\\)</span> thành chuỗi lũy thừa.</p>\n<p>(b) Dùng phần (a) để ước lượng <span class=\"math inline\">\\(1/\\sqrt[4]{1.1}\\)</span>, chính xác đến ba chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p><em>Yêu cầu chung (59–62):</em> Tính tích phân bất định dưới dạng chuỗi vô hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int\\sqrt{1+x^3}\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p><em>Yêu cầu chung (59–62):</em> Tính tích phân bất định dưới dạng chuỗi vô hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int x^2\\sin(x^2)\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p><em>Yêu cầu chung (59–62):</em> Tính tích phân bất định dưới dạng chuỗi vô hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int\\frac{\\cos x-1}{x}\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p><em>Yêu cầu chung (59–62):</em> Tính tích phân bất định dưới dạng chuỗi vô hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int\\arctan(x^2)\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p><em>Yêu cầu chung (63–66):</em> Dùng chuỗi để tính gần đúng tích phân xác định với độ chính xác chỉ định.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int_0^{1/2}x^3\\arctan x\\,dx\\)</span>. (Chính xác đến bốn chữ số thập phân.)</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p><em>Yêu cầu chung (63–66):</em> Dùng chuỗi để tính gần đúng tích phân xác định với độ chính xác chỉ định.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int_0^1\\sin(x^4)\\,dx\\)</span>. (Chính xác đến bốn chữ số thập phân.)</p>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p><em>Yêu cầu chung (63–66):</em> Dùng chuỗi để tính gần đúng tích phân xác định với độ chính xác chỉ định.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int_0^{0.4}\\sqrt{1+x^4}\\,dx\\)</span>. (<span class=\"math inline\">\\(|\\text{sai số}|&lt;5\\times10^{-6}\\)</span>.)</p>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p><em>Yêu cầu chung (63–66):</em> Dùng chuỗi để tính gần đúng tích phân xác định với độ chính xác chỉ định.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\int_0^{0.5}x^2e^{-x^2}\\,dx\\)</span>. (<span class=\"math inline\">\\(|\\text{sai số}|&lt;0.001\\)</span>.)</p>\n"
+    },
+    {
+      "number": 67,
+      "content": "<p><strong>67.</strong></p>\n<p><em>Yêu cầu chung (67–71):</em> Dùng chuỗi để tính giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\lim_{x\\to0}\\frac{x-\\ln(1+x)}{x^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 68,
+      "content": "<p><strong>68.</strong></p>\n<p><em>Yêu cầu chung (67–71):</em> Dùng chuỗi để tính giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\lim_{x\\to0}\\frac{1-\\cos x}{1+x-e^x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 69,
+      "content": "<p><strong>69.</strong></p>\n<p><em>Yêu cầu chung (67–71):</em> Dùng chuỗi để tính giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\lim_{x\\to0}\\frac{\\sin x-x+\\tfrac16x^3}{x^5}\\)</span>.</p>\n"
+    },
+    {
+      "number": 70,
+      "content": "<p><strong>70.</strong></p>\n<p><em>Yêu cầu chung (67–71):</em> Dùng chuỗi để tính giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\lim_{x\\to0}\\frac{\\sqrt{1+x}-1-\\tfrac12x}{x^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 71,
+      "content": "<p><strong>71.</strong></p>\n<p><em>Yêu cầu chung (67–71):</em> Dùng chuỗi để tính giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\lim_{x\\to0}\\frac{x^3-3x+3\\tan^{-1}x}{x^5}\\)</span>.</p>\n"
+    },
+    {
+      "number": 72,
+      "content": "<p><strong>72.</strong></p>\n<p>Dùng chuỗi trong Ví dụ 15(b) để tính <span class=\"math display\">\\[\\lim_{x\\to0}\\frac{\\tan x-x}{x^3}.\\]</span> Ta đã tìm giới hạn này trong Ví dụ 4.4.4 bằng cách dùng quy tắc l’Hospital ba lần. Bạn thích cách nào hơn?</p>\n<p><em>Kết quả Ví dụ 15(b):</em> <span class=\"math inline\">\\(\\tan x=x+\\frac13x^3+\\frac2{15}x^5+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 73,
+      "content": "<p><strong>73.</strong></p>\n<p><em>Yêu cầu chung (73–78):</em> Dùng phép nhân hoặc chia chuỗi lũy thừa để tìm ba số hạng khác 0 đầu tiên trong chuỗi Maclaurin của mỗi hàm.</p>\n<p><span class=\"math inline\">\\(\\displaystyle y=e^{-x^2}\\cos x\\)</span>.</p>\n"
+    },
+    {
+      "number": 74,
+      "content": "<p><strong>74.</strong></p>\n<p><em>Yêu cầu chung (73–78):</em> Dùng phép nhân hoặc chia chuỗi lũy thừa để tìm ba số hạng khác 0 đầu tiên trong chuỗi Maclaurin của mỗi hàm.</p>\n<p><span class=\"math inline\">\\(\\displaystyle y=\\sec x\\)</span>.</p>\n"
+    },
+    {
+      "number": 75,
+      "content": "<p><strong>75.</strong></p>\n<p><em>Yêu cầu chung (73–78):</em> Dùng phép nhân hoặc chia chuỗi lũy thừa để tìm ba số hạng khác 0 đầu tiên trong chuỗi Maclaurin của mỗi hàm.</p>\n<p><span class=\"math inline\">\\(\\displaystyle y=\\frac x{\\sin x}\\)</span>.</p>\n"
+    },
+    {
+      "number": 76,
+      "content": "<p><strong>76.</strong></p>\n<p><em>Yêu cầu chung (73–78):</em> Dùng phép nhân hoặc chia chuỗi lũy thừa để tìm ba số hạng khác 0 đầu tiên trong chuỗi Maclaurin của mỗi hàm.</p>\n<p><span class=\"math inline\">\\(\\displaystyle y=e^x\\ln(1+x)\\)</span>.</p>\n"
+    },
+    {
+      "number": 77,
+      "content": "<p><strong>77.</strong></p>\n<p><em>Yêu cầu chung (73–78):</em> Dùng phép nhân hoặc chia chuỗi lũy thừa để tìm ba số hạng khác 0 đầu tiên trong chuỗi Maclaurin của mỗi hàm.</p>\n<p><span class=\"math inline\">\\(\\displaystyle y=(\\arctan x)^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 78,
+      "content": "<p><strong>78.</strong></p>\n<p><em>Yêu cầu chung (73–78):</em> Dùng phép nhân hoặc chia chuỗi lũy thừa để tìm ba số hạng khác 0 đầu tiên trong chuỗi Maclaurin của mỗi hàm.</p>\n<p><span class=\"math inline\">\\(\\displaystyle y=e^x\\sin^2x\\)</span>.</p>\n"
+    },
+    {
+      "number": 79,
+      "content": "<p><strong>79.</strong></p>\n<p><em>Yêu cầu chung (79–82):</em> Tìm hàm được biểu diễn bởi chuỗi lũy thừa đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{4n}}{n!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 80,
+      "content": "<p><strong>80.</strong></p>\n<p><em>Yêu cầu chung (79–82):</em> Tìm hàm được biểu diễn bởi chuỗi lũy thừa đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^{4n}}n\\)</span>.</p>\n"
+    },
+    {
+      "number": 81,
+      "content": "<p><strong>81.</strong></p>\n<p><em>Yêu cầu chung (79–82):</em> Tìm hàm được biểu diễn bởi chuỗi lũy thừa đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2^{2n+1}(2n+1)}\\)</span>.</p>\n"
+    },
+    {
+      "number": 82,
+      "content": "<p><strong>82.</strong></p>\n<p><em>Yêu cầu chung (79–82):</em> Tìm hàm được biểu diễn bởi chuỗi lũy thừa đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=0}^{\\infty}(-1)^n\\frac{x^{2n+1}}{2^{2n+1}(2n+1)!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 83,
+      "content": "<p><strong>83.</strong></p>\n<p><em>Yêu cầu chung (83–90):</em> Tìm tổng của chuỗi.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=0}^{\\infty}\\frac{(-1)^n}{n!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 84,
+      "content": "<p><strong>84.</strong></p>\n<p><em>Yêu cầu chung (83–90):</em> Tìm tổng của chuỗi.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=0}^{\\infty}\\frac{(-1)^n\\pi^{2n}}{6^{2n}(2n)!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 85,
+      "content": "<p><strong>85.</strong></p>\n<p><em>Yêu cầu chung (83–90):</em> Tìm tổng của chuỗi.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=1}^{\\infty}\\frac{(-1)^{n-1}3^n}{n5^n}\\)</span>.</p>\n"
+    },
+    {
+      "number": 86,
+      "content": "<p><strong>86.</strong></p>\n<p><em>Yêu cầu chung (83–90):</em> Tìm tổng của chuỗi.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=0}^{\\infty}\\frac{3^n}{5^nn!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 87,
+      "content": "<p><strong>87.</strong></p>\n<p><em>Yêu cầu chung (83–90):</em> Tìm tổng của chuỗi.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\sum_{n=0}^{\\infty}\\frac{(-1)^n\\pi^{2n+1}}{4^{2n+1}(2n+1)!}\\)</span>.</p>\n"
+    },
+    {
+      "number": 88,
+      "content": "<p><strong>88.</strong></p>\n<p><em>Yêu cầu chung (83–90):</em> Tìm tổng của chuỗi.</p>\n<p><span class=\"math inline\">\\(\\displaystyle 1-\\ln2+\\frac{(\\ln2)^2}{2!}-\\frac{(\\ln2)^3}{3!}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 89,
+      "content": "<p><strong>89.</strong></p>\n<p><em>Yêu cầu chung (83–90):</em> Tìm tổng của chuỗi.</p>\n<p><span class=\"math inline\">\\(\\displaystyle 3+\\frac9{2!}+\\frac{27}{3!}+\\frac{81}{4!}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 90,
+      "content": "<p><strong>90.</strong></p>\n<p><em>Yêu cầu chung (83–90):</em> Tìm tổng của chuỗi.</p>\n<p><span class=\"math inline\">\\(\\displaystyle \\frac1{1\\cdot2}-\\frac1{3\\cdot2^3}+\\frac1{5\\cdot2^5}-\\frac1{7\\cdot2^7}+\\cdots\\)</span>.</p>\n"
+    },
+    {
+      "number": 91,
+      "content": "<p><strong>91.</strong></p>\n<p>Chứng minh rằng nếu <span class=\"math inline\">\\(p\\)</span> là đa thức bậc <span class=\"math inline\">\\(n\\)</span> thì <span class=\"math display\">\\[p(x+1)=\\sum_{i=0}^n\\frac{p^{(i)}(x)}{i!}.\\]</span></p>\n"
+    },
+    {
+      "number": 92,
+      "content": "<p><strong>92.</strong></p>\n<p>Dùng chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)=x/(1+x^2)\\)</span> để tìm <span class=\"math inline\">\\(f^{(101)}(0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 93,
+      "content": "<p><strong>93.</strong></p>\n<p>Dùng chuỗi Maclaurin của <span class=\"math inline\">\\(f(x)=x\\sin(x^2)\\)</span> để tìm <span class=\"math inline\">\\(f^{(203)}(0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 94,
+      "content": "<p><strong>94.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f(x)=(1+x^3)^{30}\\)</span> thì <span class=\"math inline\">\\(f^{(58)}(0)\\)</span> bằng bao nhiêu?</p>\n"
+    },
+    {
+      "number": 95,
+      "content": "<p><strong>95.</strong></p>\n<p>Chứng minh bất đẳng thức Taylor khi <span class=\"math inline\">\\(n=2\\)</span>, tức là chứng minh nếu <span class=\"math inline\">\\(|f&#39;&#39;&#39;(x)|\\le M\\)</span> với <span class=\"math inline\">\\(|x-a|\\le d\\)</span> thì <span class=\"math display\">\\[|R_2(x)|\\le\\frac M6|x-a|^3,\\qquad |x-a|\\le d.\\]</span></p>\n"
+    },
+    {
+      "number": 96,
+      "content": "<p><strong>96.</strong></p>\n<p>(a) Chứng minh hàm xác định bởi <span class=\"math display\">\\[f(x)=\\begin{cases}e^{-1/x^2},&amp;x\\ne0,\\\\0,&amp;x=0\\end{cases}\\]</span> không bằng chuỗi Maclaurin của nó.</p>\n<p>(b) <em>[Dùng công cụ vẽ đồ thị]</em> Vẽ hàm ở phần (a) và nhận xét về dáng điệu gần gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 97,
+      "content": "<p><strong>97.</strong></p>\n<p>Dùng các bước sau để chứng minh Định lý 17.</p>\n<p>(a) Đặt <span class=\"math inline\">\\(g(x)=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span>. Lấy đạo hàm chuỗi này để chứng minh rằng <span class=\"math display\">\\[g&#39;(x)=\\frac{kg(x)}{1+x},\\qquad-1&lt;x&lt;1.\\]</span> (b) Đặt <span class=\"math inline\">\\(h(x)=(1+x)^{-k}g(x)\\)</span> và chứng minh <span class=\"math inline\">\\(h&#39;(x)=0\\)</span>.</p>\n<p>(c) Suy ra <span class=\"math inline\">\\(g(x)=(1+x)^k\\)</span>.</p>\n<p><em>Định lý 17:</em> Nếu <span class=\"math inline\">\\(k\\)</span> là số thực và <span class=\"math inline\">\\(|x|&lt;1\\)</span>, thì <span class=\"math inline\">\\((1+x)^k=\\sum_{n=0}^{\\infty}\\binom kn x^n\\)</span>.</p>\n"
+    },
+    {
+      "number": 98,
+      "content": "<p><strong>98.</strong></p>\n<p>Trong Bài tập 10.2.62, đã chứng minh độ dài elip <span class=\"math inline\">\\(x=a\\sin\\theta\\)</span>, <span class=\"math inline\">\\(y=b\\cos\\theta\\)</span>, với <span class=\"math inline\">\\(a&gt;b&gt;0\\)</span>, là <span class=\"math display\">\\[L=4a\\int_0^{\\pi/2}\\sqrt{1-e^2\\sin^2\\theta}\\,d\\theta,\\]</span> trong đó <span class=\"math inline\">\\(e=\\sqrt{a^2-b^2}/a\\)</span> là tâm sai của elip. Khai triển hàm dưới dấu tích phân thành chuỗi nhị thức, rồi dùng kết quả Bài tập 7.1.56 để biểu diễn <span class=\"math inline\">\\(L\\)</span> thành chuỗi theo các lũy thừa của tâm sai, đến số hạng chứa <span class=\"math inline\">\\(e^6\\)</span>.</p>\n"
+    },
+    {
+      "number": 99,
+      "title": "Dự án khám phá — Bài 1",
+      "content": "<p><strong>Dự án khám phá — Một giới hạn khó tìm — Bài 1</strong></p>\n<p>Dự án này xét hàm <span class=\"math display\">\\[f(x)=\\frac{\\sin(\\tan x)-\\tan(\\sin x)}{\\arcsin(\\arctan x)-\\arctan(\\arcsin x)}.\\]</span></p>\n<p>Dùng một hệ đại số máy tính (CAS) để tính <span class=\"math inline\">\\(f(x)\\)</span> tại <span class=\"math inline\">\\(x=1,\\;0.1,\\;0.01,\\;0.001,\\;0.0001\\)</span>. (Máy tính cầm tay có thể không cho giá trị chính xác.) Có vẻ <span class=\"math inline\">\\(f\\)</span> có giới hạn khi <span class=\"math inline\">\\(x\\to0\\)</span> hay không?</p>\n"
+    },
+    {
+      "number": 100,
+      "title": "Dự án khám phá — Bài 2",
+      "content": "<p><strong>Dự án khám phá — Một giới hạn khó tìm — Bài 2</strong></p>\n<p>Dự án này xét hàm <span class=\"math display\">\\[f(x)=\\frac{\\sin(\\tan x)-\\tan(\\sin x)}{\\arcsin(\\arctan x)-\\arctan(\\arcsin x)}.\\]</span></p>\n<p>Dùng CAS để vẽ <span class=\"math inline\">\\(f\\)</span> gần <span class=\"math inline\">\\(x=0\\)</span>. Có vẻ <span class=\"math inline\">\\(f\\)</span> có giới hạn khi <span class=\"math inline\">\\(x\\to0\\)</span> hay không?</p>\n"
+    },
+    {
+      "number": 101,
+      "title": "Dự án khám phá — Bài 3",
+      "content": "<p><strong>Dự án khám phá — Một giới hạn khó tìm — Bài 3</strong></p>\n<p>Dự án này xét hàm <span class=\"math display\">\\[f(x)=\\frac{\\sin(\\tan x)-\\tan(\\sin x)}{\\arcsin(\\arctan x)-\\arctan(\\arcsin x)}.\\]</span></p>\n<p>Thử tính <span class=\"math inline\">\\(\\lim_{x\\to0}f(x)\\)</span> bằng quy tắc l’Hospital, dùng CAS để tìm đạo hàm tử và mẫu. Bạn phát hiện điều gì? Cần áp dụng quy tắc l’Hospital bao nhiêu lần?</p>\n"
+    },
+    {
+      "number": 102,
+      "title": "Dự án khám phá — Bài 4",
+      "content": "<p><strong>Dự án khám phá — Một giới hạn khó tìm — Bài 4</strong></p>\n<p>Dự án này xét hàm <span class=\"math display\">\\[f(x)=\\frac{\\sin(\\tan x)-\\tan(\\sin x)}{\\arcsin(\\arctan x)-\\arctan(\\arcsin x)}.\\]</span></p>\n<p>Tính <span class=\"math inline\">\\(\\lim_{x\\to0}f(x)\\)</span> bằng cách dùng CAS tìm đủ số hạng trong chuỗi Taylor của tử và mẫu.</p>\n"
+    },
+    {
+      "number": 103,
+      "title": "Dự án khám phá — Bài 5",
+      "content": "<p><strong>Dự án khám phá — Một giới hạn khó tìm — Bài 5</strong></p>\n<p>Dự án này xét hàm <span class=\"math display\">\\[f(x)=\\frac{\\sin(\\tan x)-\\tan(\\sin x)}{\\arcsin(\\arctan x)-\\arctan(\\arcsin x)}.\\]</span></p>\n<p>Dùng lệnh tính giới hạn của CAS để tìm trực tiếp <span class=\"math inline\">\\(\\lim_{x\\to0}f(x)\\)</span>. (Phần lớn hệ đại số máy tính dùng phương pháp trong Câu 4 để tính giới hạn.)</p>\n"
+    },
+    {
+      "number": 104,
+      "title": "Dự án khám phá — Bài 6",
+      "content": "<p><strong>Dự án khám phá — Một giới hạn khó tìm — Bài 6</strong></p>\n<p>Dự án này xét hàm <span class=\"math display\">\\[f(x)=\\frac{\\sin(\\tan x)-\\tan(\\sin x)}{\\arcsin(\\arctan x)-\\arctan(\\arcsin x)}.\\]</span></p>\n<p>Dựa vào kết quả Câu 4 và 5, giải thích các kết quả ở Câu 1 và 2 như thế nào?</p>\n"
+    }
+  ]
+}

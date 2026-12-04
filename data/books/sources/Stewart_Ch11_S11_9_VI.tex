@@ -1,0 +1,308 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa; §11.9}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 11. Dãy số, chuỗi số và chuỗi lũy thừa}\fancyhead[R]{\small §11.9}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §11.9 — Biểu diễn hàm số\\bằng chuỗi lũy thừa}\end{center}
+Trong mục này, ta học cách biểu diễn một số hàm quen thuộc dưới dạng tổng của chuỗi lũy thừa. Có thể bạn tự hỏi vì sao lại muốn biểu diễn một hàm đã biết dưới dạng tổng của vô số số hạng. Về sau, ta sẽ thấy cách làm này hữu ích khi tính tích phân của những hàm không có nguyên hàm sơ cấp và khi xấp xỉ hàm số bằng đa thức. (Các nhà khoa học làm như vậy để đơn giản hóa những biểu thức cần xử lý; các nhà khoa học máy tính dùng cách này để tính giá trị hàm trên máy tính cầm tay và máy tính.)
+\subsection*{Biểu diễn hàm số bằng chuỗi hình học}
+Ta sẽ thu được biểu diễn chuỗi lũy thừa của một số hàm bằng cách biến đổi chuỗi hình học. Bắt đầu với một đẳng thức đã gặp:
+\[\frac1{1-x}=1+x+x^2+x^3+\cdots=\sum_{n=0}^{\infty}x^n,\qquad |x|<1.\tag{1}\]
+Ta đã gặp đẳng thức này trong Ví dụ 11.2.7 và thu được nó bằng cách nhận thấy chuỗi là chuỗi hình học với $a=1$ và $r=x$. Ở đây, quan điểm của ta khác đi: ta xem Công thức 1 là cách biểu diễn hàm $f(x)=1/(1-x)$ dưới dạng tổng của một chuỗi lũy thừa. Ta nói $\sum_{n=0}^{\infty}x^n$, $|x|<1$, là một \textbf{biểu diễn chuỗi lũy thừa} của $1/(1-x)$ trên khoảng $(-1,1)$.
+
+Hình 1 minh họa Công thức 1 về mặt hình học. Vì tổng của một chuỗi là giới hạn của dãy tổng riêng, ta có
+\[\frac1{1-x}=\lim_{n\to\infty}s_n(x),\]
+trong đó $s_n(x)=1+x+x^2+\cdots+x^n$ là tổng riêng thứ $n$. Chú ý rằng khi $n$ tăng, $s_n(x)$ xấp xỉ $f(x)$ ngày càng tốt hơn với $-1<x<1$.
+\fig[.57]{f01}{Hình 1. $f(x)=1/(1-x)$ và một số tổng riêng của chuỗi.}
+Chuỗi lũy thừa (1) biểu diễn hàm $f(x)=1/(1-x)$ có thể dùng để thu được biểu diễn chuỗi lũy thừa cho nhiều hàm khác, như trong các ví dụ sau.
+
+\ex{1} Biểu diễn $1/(1+x^2)$ dưới dạng tổng của một chuỗi lũy thừa và tìm khoảng hội tụ.
+\sol Thay $x$ bởi $-x^2$ trong Công thức 1, ta có
+\[\begin{aligned}
+\frac1{1+x^2}&=\frac1{1-(-x^2)}=\sum_{n=0}^{\infty}(-x^2)^n\\
+&=\sum_{n=0}^{\infty}(-1)^nx^{2n}=1-x^2+x^4-x^6+x^8-\cdots.
+\end{aligned}\]
+Vì đây là chuỗi hình học nên nó hội tụ khi $|-x^2|<1$, tức là $x^2<1$, hay $|x|<1$. Vậy khoảng hội tụ là $(-1,1)$. (Tất nhiên, cũng có thể xác định bán kính hội tụ bằng Tiêu chuẩn tỷ số, nhưng không cần thiết phải làm nhiều như vậy ở đây.)
+
+\ex{2} Tìm một biểu diễn chuỗi lũy thừa của $1/(x+2)$.
+\sol Để đưa hàm này về dạng vế trái của Công thức 1, trước hết ta đặt 2 làm nhân tử chung ở mẫu:
+\[\begin{aligned}
+\frac1{2+x}&=\frac1{2(1+x/2)}=\frac1{2[1-(-x/2)]}\\
+&=\frac12\sum_{n=0}^{\infty}\left(-\frac x2\right)^n=\sum_{n=0}^{\infty}\frac{(-1)^n}{2^{n+1}}x^n.
+\end{aligned}\]
+Chuỗi hội tụ khi $|-x/2|<1$, tức là $|x|<2$. Vậy khoảng hội tụ là $(-2,2)$.
+
+\ex{3} Tìm một biểu diễn chuỗi lũy thừa của $x^3/(x+2)$.
+\sol Vì hàm này bằng $x^3$ nhân với hàm trong Ví dụ 2, ta chỉ cần nhân chuỗi đó với $x^3$:
+\[\begin{aligned}
+\frac{x^3}{x+2}&=x^3\cdot\frac1{x+2}=x^3\sum_{n=0}^{\infty}\frac{(-1)^n}{2^{n+1}}x^n\\
+&=\sum_{n=0}^{\infty}\frac{(-1)^n}{2^{n+1}}x^{n+3}=\frac12x^3-\frac14x^4+\frac18x^5-\frac1{16}x^6+\cdots.
+\end{aligned}\]
+Một cách viết khác của chuỗi này là
+\[\frac{x^3}{x+2}=\sum_{n=3}^{\infty}\frac{(-1)^{n-1}}{2^{n-2}}x^n.\]
+Như trong Ví dụ 2, khoảng hội tụ là $(-2,2)$.
+
+\textit{Chú thích.} Có thể đưa $x^3$ qua dấu tổng vì nó không phụ thuộc vào $n$. [Dùng Định lý 11.2.8(i) với $c=x^3$.]
+\subsection*{Đạo hàm và tích phân của chuỗi lũy thừa}
+Tổng của một chuỗi lũy thừa là hàm số $f(x)=\sum_{n=0}^{\infty}c_n(x-a)^n$, có miền xác định là khoảng hội tụ của chuỗi. Ta muốn có thể lấy đạo hàm và tích phân của những hàm như vậy. Định lý sau (không chứng minh ở đây) cho biết có thể thực hiện điều đó bằng cách lấy đạo hàm hoặc tích phân của từng số hạng riêng lẻ, giống như đối với một đa thức. Đó là \textbf{lấy đạo hàm và tích phân từng số hạng}.
+
+\textbf{2. Định lý.} Nếu chuỗi lũy thừa $\sum c_n(x-a)^n$ có bán kính hội tụ $R>0$, thì hàm $f$ xác định bởi
+\[f(x)=c_0+c_1(x-a)+c_2(x-a)^2+\cdots=\sum_{n=0}^{\infty}c_n(x-a)^n\]
+khả vi (và do đó liên tục) trên khoảng $(a-R,a+R)$, và
+\[f'(x)=c_1+2c_2(x-a)+3c_3(x-a)^2+\cdots=\sum_{n=1}^{\infty}nc_n(x-a)^{n-1}.\tag{i}\]
+\[\begin{aligned}
+\int f(x)\,dx&=C+c_0(x-a)+c_1\frac{(x-a)^2}{2}+c_2\frac{(x-a)^3}{3}+\cdots\\
+&=C+\sum_{n=0}^{\infty}c_n\frac{(x-a)^{n+1}}{n+1}.
+\end{aligned}\tag{ii}\]
+Bán kính hội tụ của các chuỗi lũy thừa trong Công thức (i) và (ii) đều bằng $R$.
+
+Trong phần (i), tổng bắt đầu tại $n=1$ vì đạo hàm của $c_0$, số hạng hằng của $f$, bằng 0. Trong phần (ii), $\int c_0\,dx=c_0x+C_1$ được viết thành $c_0(x-a)+C$, với $C=C_1+ac_0$, để mọi số hạng của chuỗi đều có cùng một dạng.
+
+\textbf{Chú ý 1.} Các Công thức (i) và (ii) trong Định lý 2 có thể viết lại dưới dạng
+\[\frac d{dx}\left[\sum_{n=0}^{\infty}c_n(x-a)^n\right]=\sum_{n=0}^{\infty}\frac d{dx}[c_n(x-a)^n],\tag{iii}\]
+\[\int\left[\sum_{n=0}^{\infty}c_n(x-a)^n\right]\,dx=\sum_{n=0}^{\infty}\int c_n(x-a)^n\,dx.\tag{iv}\]
+Ta biết rằng với tổng hữu hạn, đạo hàm của tổng bằng tổng các đạo hàm và tích phân của tổng bằng tổng các tích phân. Các Công thức (iii) và (iv) khẳng định điều tương tự đúng cho tổng vô hạn, miễn là ta đang xét chuỗi lũy thừa. (Đối với những loại chuỗi hàm khác, tình hình không đơn giản như vậy; xem Bài tập 44.)
+
+\textbf{Chú ý 2.} Mặc dù Định lý 2 cho biết bán kính hội tụ không thay đổi khi lấy đạo hàm hoặc tích phân của một chuỗi lũy thừa, điều đó không có nghĩa là khoảng hội tụ không thay đổi. Có thể chuỗi ban đầu hội tụ tại một đầu mút, trong khi chuỗi nhận được bằng cách lấy đạo hàm lại phân kỳ tại đó. (Xem Bài tập 45.)
+
+Ý tưởng lấy đạo hàm từng số hạng của chuỗi lũy thừa là cơ sở của một phương pháp mạnh để giải phương trình vi phân. Trong các Bài tập 37–40, bạn sẽ thấy một hàm biểu diễn bằng chuỗi lũy thừa có thể là nghiệm của phương trình vi phân như thế nào.
+
+\ex{4} Biểu diễn $1/(1-x)^2$ dưới dạng chuỗi lũy thừa bằng cách lấy đạo hàm Công thức 1. Bán kính hội tụ bằng bao nhiêu?
+\sol Ta bắt đầu với
+\[\frac1{1-x}=1+x+x^2+x^3+\cdots=\sum_{n=0}^{\infty}x^n.\]
+Lấy đạo hàm hai vế, ta được
+\[\frac1{(1-x)^2}=1+2x+3x^2+\cdots=\sum_{n=1}^{\infty}nx^{n-1}.\]
+Nếu muốn, có thể thay $n$ bởi $n+1$ và viết kết quả thành
+\[\frac1{(1-x)^2}=\sum_{n=0}^{\infty}(n+1)x^n.\]
+Theo Định lý 2, bán kính hội tụ của chuỗi nhận được bằng cách lấy đạo hàm bằng bán kính hội tụ của chuỗi ban đầu, tức là $R=1$.
+
+\ex{5} Tìm một biểu diễn chuỗi lũy thừa của $\ln(1+x)$ và bán kính hội tụ của nó.
+\sol Ta nhận thấy đạo hàm của hàm này là $1/(1+x)$. Từ Công thức 1, ta có
+\[\frac1{1+x}=\frac1{1-(-x)}=1-x+x^2-x^3+\cdots,\qquad |x|<1.\]
+Lấy tích phân hai vế của đẳng thức, ta được
+\[\begin{aligned}
+\ln(1+x)&=\int\frac1{1+x}\,dx=\int(1-x+x^2-x^3+\cdots)\,dx\\
+&=x-\frac{x^2}{2}+\frac{x^3}{3}-\frac{x^4}{4}+\cdots+C\\
+&=\sum_{n=1}^{\infty}(-1)^{n-1}\frac{x^n}{n}+C,\qquad |x|<1.
+\end{aligned}\]
+Để xác định $C$, thay $x=0$ vào đẳng thức này và được $\ln(1+0)=C$. Vậy $C=0$ và
+\[\ln(1+x)=x-\frac{x^2}{2}+\frac{x^3}{3}-\frac{x^4}{4}+\cdots=\sum_{n=1}^{\infty}(-1)^{n-1}\frac{x^n}{n},\qquad |x|<1.\]
+Bán kính hội tụ bằng bán kính hội tụ của chuỗi ban đầu: $R=1$.
+
+\ex{6} Tìm một biểu diễn chuỗi lũy thừa của $f(x)=\tan^{-1}x$.
+\sol Ta nhận thấy $f'(x)=1/(1+x^2)$ và tìm chuỗi cần có bằng cách lấy tích phân chuỗi lũy thừa của $1/(1+x^2)$ trong Ví dụ 1:
+\[\begin{aligned}
+\tan^{-1}x&=\int\frac1{1+x^2}\,dx=\int(1-x^2+x^4-x^6+\cdots)\,dx\\
+&=C+x-\frac{x^3}{3}+\frac{x^5}{5}-\frac{x^7}{7}+\cdots.
+\end{aligned}\]
+Để tìm $C$, thay $x=0$ và được $C=\tan^{-1}0=0$. Do đó,
+\[\begin{aligned}
+\tan^{-1}x&=x-\frac{x^3}{3}+\frac{x^5}{5}-\frac{x^7}{7}+\cdots\\
+&=\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{2n+1}.
+\end{aligned}\]
+Vì bán kính hội tụ của chuỗi biểu diễn $1/(1+x^2)$ bằng 1, bán kính hội tụ của chuỗi biểu diễn $\tan^{-1}x$ này cũng bằng 1.
+
+Chuỗi lũy thừa của $\tan^{-1}x$ thu được trong Ví dụ 6 được gọi là \textbf{chuỗi Gregory}, theo tên nhà toán học Scotland James Gregory (1638–1675), người đã đi trước một số khám phá của Newton. Ta đã chứng tỏ chuỗi Gregory đúng khi $-1<x<1$, nhưng hóa ra (dù không dễ chứng minh) nó cũng đúng tại $x=\pm1$. Chú ý rằng khi $x=1$, chuỗi trở thành
+\[\frac\pi4=1-\frac13+\frac15-\frac17+\cdots.\]
+Kết quả đẹp này được gọi là \textbf{công thức Leibniz cho $\pi$}.
+
+\ex{7} (a) Tính $\displaystyle\int\frac1{1+x^7}\,dx$ dưới dạng chuỗi lũy thừa.
+
+(b) Dùng phần (a) để tính gần đúng $\displaystyle\int_0^{0.5}\frac1{1+x^7}\,dx$ với sai số không vượt quá $10^{-7}$.
+\sol (a) Bước đầu tiên là biểu diễn hàm dưới dấu tích phân, $1/(1+x^7)$, dưới dạng tổng của một chuỗi lũy thừa. Như trong Ví dụ 1, ta bắt đầu với Công thức 1 và thay $x$ bởi $-x^7$:
+\[\begin{aligned}
+\frac1{1+x^7}&=\frac1{1-(-x^7)}=\sum_{n=0}^{\infty}(-x^7)^n\\
+&=\sum_{n=0}^{\infty}(-1)^nx^{7n}=1-x^7+x^{14}-\cdots.
+\end{aligned}\]
+Bây giờ lấy tích phân từng số hạng:
+\[\begin{aligned}
+\int\frac1{1+x^7}\,dx&=\int\sum_{n=0}^{\infty}(-1)^nx^{7n}\,dx=C+\sum_{n=0}^{\infty}(-1)^n\frac{x^{7n+1}}{7n+1}\\
+&=C+x-\frac{x^8}{8}+\frac{x^{15}}{15}-\frac{x^{22}}{22}+\cdots.
+\end{aligned}\]
+Chuỗi này hội tụ khi $|-x^7|<1$, tức là $|x|<1$.
+
+(b) Khi áp dụng Định lý cơ bản của giải tích, ta có thể dùng bất kỳ nguyên hàm nào. Vì thế, chọn nguyên hàm ở phần (a) với $C=0$:
+\[\begin{aligned}
+\int_0^{0.5}\frac1{1+x^7}\,dx&=\left[x-\frac{x^8}{8}+\frac{x^{15}}{15}-\frac{x^{22}}{22}+\cdots\right]_0^{1/2}\\
+&=\frac12-\frac1{8\cdot2^8}+\frac1{15\cdot2^{15}}-\frac1{22\cdot2^{22}}+\cdots\\
+&\hspace{1em}+\frac{(-1)^n}{(7n+1)2^{7n+1}}+\cdots.
+\end{aligned}\]
+Chuỗi vô hạn này là giá trị chính xác của tích phân xác định. Vì là chuỗi đan dấu, ta có thể xấp xỉ tổng bằng Định lý ước lượng chuỗi đan dấu. Nếu dừng sau số hạng ứng với $n=3$, sai số nhỏ hơn số hạng ứng với $n=4$:
+\[\frac1{29\cdot2^{29}}\approx6.4\times10^{-11}.\]
+Vậy
+\[\int_0^{0.5}\frac1{1+x^7}\,dx\approx\frac12-\frac1{8\cdot2^8}+\frac1{15\cdot2^{15}}-\frac1{22\cdot2^{22}}\approx0.49951374.\]
+Ví dụ này minh họa một công dụng của biểu diễn chuỗi lũy thừa. Tính tích phân $1/(1+x^7)$ bằng tay rất khó. Các hệ đại số máy tính khác nhau cho những dạng kết quả khác nhau, nhưng tất cả đều hết sức phức tạp. Kết quả dưới dạng chuỗi vô hạn trong Ví dụ 7(a) thực ra dễ xử lý hơn nhiều so với biểu thức hữu hạn do máy tính cung cấp.
+
+\subsection*{Các hàm được xác định bằng chuỗi lũy thừa}
+Một số hàm quan trọng nhất trong khoa học được xác định bằng chuỗi lũy thừa và không thể biểu diễn bằng các hàm sơ cấp (như mô tả trong §7.5). Nhiều hàm như vậy xuất hiện tự nhiên dưới dạng nghiệm của phương trình vi phân. Một lớp hàm như thế là \textbf{các hàm Bessel}, được đặt theo tên nhà thiên văn học người Đức Friedrich Bessel (1784–1846). Những hàm này xuất hiện lần đầu khi Bessel giải phương trình Kepler mô tả chuyển động hành tinh. Kể từ đó, hàm Bessel đã được ứng dụng trong nhiều bài toán vật lý, gồm phân bố nhiệt độ trong một tấm tròn và hình dạng của màng trống đang dao động. Hàm Bessel xuất hiện trong ví dụ tiếp theo cũng như các Bài tập 39 và 40. Những ví dụ khác về hàm được xác định bằng chuỗi lũy thừa có trong các Bài tập 38 và 41.
+\fig[.43]{drum}{Mô hình màng trống dao động do máy tính tạo ra, có sử dụng các hàm Bessel và hàm côsin.}
+
+\ex{8} Hàm Bessel cấp 0 được xác định bởi
+\[J_0(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n}}{2^{2n}(n!)^2}.\]
+(a) Tìm miền xác định của $J_0$.
+
+(b) Tìm đạo hàm của $J_0$.
+\sol (a) Đặt $a_n=(-1)^nx^{2n}/[2^{2n}(n!)^2]$. Khi đó
+\[\begin{aligned}
+\left|\frac{a_{n+1}}{a_n}\right|&=\left|\frac{(-1)^{n+1}x^{2(n+1)}}{2^{2(n+1)}[(n+1)!]^2}\cdot\frac{2^{2n}(n!)^2}{(-1)^nx^{2n}}\right|\\
+&=\frac{x^{2n+2}}{2^{2n+2}(n+1)^2(n!)^2}\cdot\frac{2^{2n}(n!)^2}{x^{2n}}\\
+&=\frac{x^2}{4(n+1)^2}\longrightarrow0<1\qquad\text{với mọi }x.
+\end{aligned}\]
+Vì vậy, theo Tiêu chuẩn tỷ số, chuỗi đã cho hội tụ với mọi giá trị của $x$. Nói cách khác, miền xác định của hàm Bessel $J_0$ là $(-\infty,\infty)=\mathbb R$.
+
+(b) Theo Định lý 2, $J_0$ khả vi với mọi $x$ và đạo hàm của nó được tìm bằng cách lấy đạo hàm từng số hạng:
+\[J_0'(x)=\sum_{n=0}^{\infty}\frac d{dx}\frac{(-1)^nx^{2n}}{2^{2n}(n!)^2}=\sum_{n=1}^{\infty}\frac{(-1)^n2nx^{2n-1}}{2^{2n}(n!)^2}.\]
+Nhắc lại rằng tổng của một chuỗi bằng giới hạn của dãy tổng riêng. Vì vậy, khi xác định hàm Bessel trong Ví dụ 8 là tổng của một chuỗi, ta muốn nói rằng với mỗi số thực $x$,
+\[J_0(x)=\lim_{n\to\infty}s_n(x),\qquad\text{trong đó }s_n(x)=\sum_{i=0}^{n}\frac{(-1)^ix^{2i}}{2^{2i}(i!)^2}.\]
+Một vài tổng riêng đầu tiên là
+\[\begin{aligned}
+s_0(x)&=1,\\
+s_1(x)&=1-\frac{x^2}{4},\\
+s_2(x)&=1-\frac{x^2}{4}+\frac{x^4}{64},\\
+s_3(x)&=1-\frac{x^2}{4}+\frac{x^4}{64}-\frac{x^6}{2304},\\
+s_4(x)&=1-\frac{x^2}{4}+\frac{x^4}{64}-\frac{x^6}{2304}+\frac{x^8}{147456}.
+\end{aligned}\]
+Hình 2 biểu diễn đồ thị các tổng riêng này, là những đa thức. Tất cả đều xấp xỉ hàm $J_0$, nhưng phép xấp xỉ tốt hơn khi lấy thêm nhiều số hạng. Hình 3 cho đồ thị hàm Bessel trên một miền rộng hơn.
+\fig[.36]{f02}{Hình 2. Các tổng riêng của hàm Bessel $J_0$.}
+\fig[.36]{f03}{Hình 3. Đồ thị hàm Bessel $y=J_0(x)$.}
+\clearpage
+\section*{§11.9 — Bài tập}
+\bt{1} Nếu chuỗi lũy thừa $\sum_{n=0}^{\infty}c_nx^n$ có bán kính hội tụ bằng 10, thì bán kính hội tụ của chuỗi $\sum_{n=1}^{\infty}nc_nx^{n-1}$ bằng bao nhiêu? Vì sao?
+\bt{2} Giả sử biết chuỗi $\sum_{n=0}^{\infty}b_nx^n$ hội tụ khi $|x|<2$. Có thể nói gì về chuỗi sau? Vì sao?
+\[\sum_{n=0}^{\infty}\frac{b_n}{n+1}x^{n+1}.\]
+\group{3–12} Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định khoảng hội tụ.
+\bt{3} $\displaystyle f(x)=\frac1{1+x}$.
+\bt{4} $\displaystyle f(x)=\frac x{1+x}$.
+\bt{5} $\displaystyle f(x)=\frac1{1-x^2}$.
+\bt{6} $\displaystyle f(x)=\frac5{1-4x^2}$.
+\bt{7} $\displaystyle f(x)=\frac2{3-x}$.
+\bt{8} $\displaystyle f(x)=\frac4{2x+3}$.
+\bt{9} $\displaystyle f(x)=\frac{x^2}{x^4+16}$.
+\bt{10} $\displaystyle f(x)=\frac x{2x^2+1}$.
+\bt{11} $\displaystyle f(x)=\frac{x-1}{x+2}$.
+\bt{12} $\displaystyle f(x)=\frac{x+a}{x^2+a^2},\quad a>0$.
+\group{13–14} Trước hết dùng phân thức đơn giản để biểu diễn hàm số dưới dạng tổng của một chuỗi lũy thừa. Tìm khoảng hội tụ.
+\bt{13} $\displaystyle f(x)=\frac{2x-4}{x^2-4x+3}$.
+\bt{14} $\displaystyle f(x)=\frac{2x+3}{x^2+3x+2}$.
+
+\bt{15} (a) Dùng phép lấy đạo hàm để tìm một biểu diễn chuỗi lũy thừa của
+\[f(x)=\frac1{(1+x)^2}.\]
+Bán kính hội tụ bằng bao nhiêu?
+
+(b) Dùng phần (a) để tìm một chuỗi lũy thừa của $f(x)=1/(1+x)^3$.
+
+(c) Dùng phần (b) để tìm một chuỗi lũy thừa của $f(x)=x^2/(1+x)^3$.
+\bt{16} (a) Dùng Công thức 1 để tìm một biểu diễn chuỗi lũy thừa của $f(x)=\ln(1-x)$. Bán kính hội tụ bằng bao nhiêu?
+
+(b) Dùng phần (a) để tìm một chuỗi lũy thừa của $f(x)=x\ln(1-x)$.
+
+(c) Thay $x=\tfrac12$ vào kết quả của phần (a) để biểu diễn $\ln2$ dưới dạng tổng của một chuỗi vô hạn.
+\group{17–22} Tìm một biểu diễn chuỗi lũy thừa của hàm số và xác định bán kính hội tụ.
+\bt{17} $\displaystyle f(x)=\frac x{(1+4x)^2}$.
+\bt{18} $\displaystyle f(x)=\left(\frac x{2-x}\right)^3$.
+\bt{19} $\displaystyle f(x)=\frac{1+x}{(1-x)^2}$.
+\bt{20} $\displaystyle f(x)=\frac{x^2+x}{(1-x)^3}$.
+\bt{21} $\displaystyle f(x)=\ln(5-x)$.
+\bt{22} $\displaystyle f(x)=x^2\tan^{-1}(x^3)$.
+\group{23–26} \textit{[Dùng công cụ vẽ đồ thị]} Tìm một biểu diễn chuỗi lũy thừa của $f$, rồi vẽ $f$ và một số tổng riêng $s_n(x)$ trên cùng một màn hình. Điều gì xảy ra khi $n$ tăng?
+\bt{23} $\displaystyle f(x)=\frac{x^2}{x^2+1}$.
+\bt{24} $\displaystyle f(x)=\ln(1+x^4)$.
+\bt{25} $\displaystyle f(x)=\ln\left(\frac{1+x}{1-x}\right)$.
+\bt{26} $\displaystyle f(x)=\tan^{-1}(2x)$.
+\group{27–30} Tính tích phân bất định dưới dạng chuỗi lũy thừa. Bán kính hội tụ bằng bao nhiêu?
+\bt{27} $\displaystyle \int\frac t{1-t^8}\,dt$.
+\bt{28} $\displaystyle \int\frac t{1+t^3}\,dt$.
+\bt{29} $\displaystyle \int x^2\ln(1+x)\,dx$.
+\bt{30} $\displaystyle \int\frac{\tan^{-1}x}{x}\,dx$.
+\group{31–34} Dùng chuỗi lũy thừa để tính gần đúng tích phân xác định, chính xác đến sáu chữ số thập phân.
+\bt{31} $\displaystyle \int_0^{0.3}\frac x{1+x^3}\,dx$.
+\bt{32} $\displaystyle \int_0^{1/2}\arctan\frac x2\,dx$.
+\bt{33} $\displaystyle \int_0^{0.2}x\ln(1+x^2)\,dx$.
+\bt{34} $\displaystyle \int_0^{0.3}\frac{x^2}{1+x^4}\,dx$.
+
+\bt{35} Dùng kết quả của Ví dụ 6 để tính $\arctan0.2$, chính xác đến năm chữ số thập phân.
+\bt{36} Dùng kết quả của Ví dụ 5 để tính $\ln1.1$, chính xác đến bốn chữ số thập phân.
+\bt{37} (a) Chứng minh rằng hàm
+\[f(x)=\sum_{n=0}^{\infty}\frac{x^n}{n!}\]
+là một nghiệm của phương trình vi phân $f'(x)=f(x)$.
+
+(b) Chứng minh rằng $f(x)=e^x$.
+\bt{38} Chứng minh rằng hàm
+\[f(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n}}{(2n)!}\]
+là một nghiệm của phương trình vi phân $f''(x)+f(x)=0$.
+\bt{39} (a) Chứng minh rằng $J_0$ (hàm Bessel cấp 0 trong Ví dụ 8) thỏa mãn phương trình vi phân
+\[x^2J_0''(x)+xJ_0'(x)+x^2J_0(x)=0.\]
+(b) Tính $\int_0^1J_0(x)\,dx$, chính xác đến ba chữ số thập phân.
+\bt{40} Hàm Bessel cấp 1 được xác định bởi
+\[J_1(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{n!(n+1)!2^{2n+1}}.\]
+(a) Tìm miền xác định của $J_1$.
+
+(b) Chứng minh rằng $J_1$ thỏa mãn phương trình vi phân
+\[x^2J_1''(x)+xJ_1'(x)+(x^2-1)J_1(x)=0.\]
+(c) Chứng minh rằng $J_0'(x)=-J_1(x)$.
+\bt{41} Hàm $A$ xác định bởi
+\[A(x)=1+\frac{x^3}{2\cdot3}+\frac{x^6}{2\cdot3\cdot5\cdot6}+\frac{x^9}{2\cdot3\cdot5\cdot6\cdot8\cdot9}+\cdots\]
+được gọi là một \textbf{hàm Airy}, theo tên nhà toán học và thiên văn học người Anh Sir George Airy (1801–1892).
+
+(a) Tìm miền xác định của hàm Airy này.
+
+(b) \textit{[Dùng công cụ vẽ đồ thị]} Vẽ một vài tổng riêng đầu tiên trên cùng một màn hình.
+
+(c) \textit{[Dùng hệ đại số máy tính]} Dùng một hệ đại số máy tính có sẵn các hàm Airy để vẽ $A$ trên cùng màn hình với các tổng riêng ở phần (b), rồi quan sát cách các tổng riêng xấp xỉ $A$.
+\bt{42} Nếu $f(x)=\sum_{n=0}^{\infty}c_nx^n$, trong đó $c_{n+4}=c_n$ với mọi $n\ge0$, hãy tìm khoảng hội tụ của chuỗi và một công thức cho $f(x)$.
+\bt{43} Hàm $f$ được xác định bởi
+\[f(x)=1+2x+x^2+2x^3+x^4+\cdots,\]
+tức là các hệ số thỏa mãn $c_{2n}=1$ và $c_{2n+1}=2$ với mọi $n\ge0$. Tìm khoảng hội tụ của chuỗi và một công thức tường minh cho $f(x)$.
+\bt{44} Cho $f_n(x)=(\sin nx)/n^2$. Chứng minh rằng chuỗi $\sum f_n(x)$ hội tụ với mọi giá trị của $x$, nhưng chuỗi các đạo hàm $\sum f_n'(x)$ phân kỳ khi $x=2n\pi$, với $n$ là số nguyên. Chuỗi $\sum f_n''(x)$ hội tụ với những giá trị nào của $x$?
+\bt{45} Cho
+\[f(x)=\sum_{n=1}^{\infty}\frac{x^n}{n^2}.\]
+Tìm các khoảng hội tụ của $f$, $f'$ và $f''$.
+\bt{46} (a) Bắt đầu từ chuỗi hình học $\sum_{n=0}^{\infty}x^n$, tìm tổng của chuỗi
+\[\sum_{n=1}^{\infty}nx^{n-1},\qquad |x|<1.\]
+(b) Tìm tổng của từng chuỗi sau:
+
+(i) $\displaystyle\sum_{n=1}^{\infty}nx^n$, $|x|<1$;\qquad (ii) $\displaystyle\sum_{n=1}^{\infty}\frac n{2^n}$.
+
+(c) Tìm tổng của từng chuỗi sau:
+
+(i) $\displaystyle\sum_{n=2}^{\infty}n(n-1)x^n$, $|x|<1$;
+
+(ii) $\displaystyle\sum_{n=2}^{\infty}\frac{n^2-n}{2^n}$;\qquad (iii) $\displaystyle\sum_{n=1}^{\infty}\frac{n^2}{2^n}$.
+\bt{47} Nếu $f(x)=1/(1-x)$, hãy tìm một biểu diễn chuỗi lũy thừa của $h(x)=xf'(x)+x^2f''(x)$ và xác định bán kính hội tụ. Dùng kết quả này để chứng minh rằng
+\[\sum_{n=1}^{\infty}\frac{n^2}{2^n}=6.\]
+\bt{48} Dùng biểu diễn chuỗi lũy thừa của $f(x)=1/(1-x)^2$ và đẳng thức $9801=99^2$ để chứng minh rằng $1/9801$ là một số thập phân tuần hoàn chứa lần lượt mọi số có hai chữ số, trừ 98, như dưới đây:
+\[\frac1{9801}=0.\overline{00\;01\;02\;03\;\cdots\;96\;97\;99}.\]
+
+\textit{Gợi ý: Xét $x=\tfrac1{100}$.}
+\bt{49} Dùng chuỗi lũy thừa của $\tan^{-1}x$ để chứng minh biểu thức sau của $\pi$ dưới dạng tổng của một chuỗi vô hạn:
+\[\pi=2\sqrt3\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)3^n}.\]
+\bt{50} (a) Bằng cách hoàn thành bình phương, chứng minh rằng
+\[\int_0^{1/2}\frac{dx}{x^2-x+1}=\frac\pi{3\sqrt3}.\]
+(b) Phân tích $x^3+1$ theo công thức tổng hai lập phương để viết lại tích phân ở phần (a). Sau đó biểu diễn $1/(x^3+1)$ dưới dạng tổng của một chuỗi lũy thừa và dùng kết quả đó để chứng minh công thức sau cho $\pi$:
+\[\pi=\frac{3\sqrt3}{4}\sum_{n=0}^{\infty}\frac{(-1)^n}{8^n}\left(\frac2{3n+1}+\frac1{3n+2}\right).\]
+\bt{51} Dùng Tiêu chuẩn tỷ số để chứng minh rằng nếu chuỗi $\sum_{n=0}^{\infty}c_nx^n$ có bán kính hội tụ $R$, thì mỗi chuỗi
+\[\sum_{n=1}^{\infty}nc_nx^{n-1}\qquad\text{và}\qquad\sum_{n=0}^{\infty}c_n\frac{x^{n+1}}{n+1}\]
+cũng có bán kính hội tụ $R$.
+
+\end{document}
