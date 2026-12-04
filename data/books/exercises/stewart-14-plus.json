@@ -1,0 +1,36 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Một hình chữ nhật có chiều dài <span class=\"math inline\">\\(L\\)</span>, chiều rộng <span class=\"math inline\">\\(W\\)</span> được chia thành bốn hình chữ nhật nhỏ bởi hai đường thẳng song song với các cạnh. Tìm giá trị lớn nhất và nhỏ nhất của tổng bình phương diện tích các hình chữ nhật nhỏ.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Các nhà sinh học biển đã xác định rằng khi cá mập phát hiện máu trong nước, nó sẽ bơi theo hướng nồng độ máu tăng nhanh nhất. Dựa trên một số thử nghiệm, nồng độ máu (tính bằng phần triệu) tại điểm <span class=\"math inline\">\\(P(x,y)\\)</span> trên mặt nước biển được xấp xỉ bởi <span class=\"math display\">\\[C(x,y)=e^{-(x^2+2y^2)/10^4},\\]</span> trong đó <span class=\"math inline\">\\(x,y\\)</span> tính bằng mét trong một hệ tọa độ vuông góc, với nguồn máu đặt tại gốc tọa độ.</p>\n<p>(a) Xác định các đường mức của hàm nồng độ và phác họa một số đường thuộc họ này cùng một đường đi mà cá mập sẽ theo để đến nguồn máu.</p>\n<p>(b) Giả sử cá mập ở điểm <span class=\"math inline\">\\((x_0,y_0)\\)</span> khi lần đầu phát hiện máu trong nước. Tìm phương trình đường đi của cá mập bằng cách thiết lập và giải một phương trình vi phân.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Một tấm kim loại mạ kẽm dài, có chiều rộng <span class=\"math inline\">\\(w\\)</span>, được uốn thành dạng đối xứng gồm ba cạnh thẳng để làm máng thoát nước mưa. Tiết diện được cho trong hình.</p>\n<p>(a) Xác định các kích thước cho phép lưu lượng lớn nhất; nghĩa là tìm các kích thước làm diện tích tiết diện lớn nhất.</p>\n<p>(b) Uốn tấm kim loại thành máng có tiết diện hình bán nguyệt có tốt hơn hay không?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-plus-20d52e63/ex03.png\" alt=\"image\" /><br />\nTiết diện máng thoát nước mưa ở Bài 3; hai cạnh bên có độ dài <span class=\"math inline\">\\(x\\)</span>, đáy có độ dài <span class=\"math inline\">\\(w-2x\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>Với những giá trị nào của số <span class=\"math inline\">\\(r\\)</span>, hàm <span class=\"math display\">\\[f(x,y,z)=\\begin{cases}\\dfrac{(x+y+z)^r}{x^2+y^2+z^2},&amp;(x,y,z)\\ne(0,0,0),\\\\[6pt]0,&amp;(x,y,z)=(0,0,0)\\end{cases}\\]</span> liên tục trên <span class=\"math inline\">\\(\\mathbb R^3\\)</span>?</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(f\\)</span> là hàm một biến khả vi. Chứng minh tất cả các mặt phẳng tiếp tuyến với mặt <span class=\"math inline\">\\(z=xf(y/x)\\)</span> đi qua một điểm chung.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>(a) Phương pháp Newton để xấp xỉ nghiệm của phương trình <span class=\"math inline\">\\(f(x)=0\\)</span> (xem §4.8) có thể điều chỉnh để xấp xỉ nghiệm của hệ phương trình <span class=\"math inline\">\\(f(x,y)=0\\)</span>, <span class=\"math inline\">\\(g(x,y)=0\\)</span>. Hai mặt <span class=\"math inline\">\\(z=f(x,y)\\)</span> và <span class=\"math inline\">\\(z=g(x,y)\\)</span> cắt nhau theo một đường cong; đường cong này cắt mặt phẳng <span class=\"math inline\">\\(xy\\)</span> tại điểm <span class=\"math inline\">\\((r,s)\\)</span>, là nghiệm của hệ. Nếu xấp xỉ ban đầu <span class=\"math inline\">\\((x_1,y_1)\\)</span> ở gần điểm ấy, thì các mặt phẳng tiếp tuyến với hai mặt tại <span class=\"math inline\">\\((x_1,y_1)\\)</span> cắt nhau theo một đường thẳng; đường thẳng này cắt mặt phẳng <span class=\"math inline\">\\(xy\\)</span> tại điểm <span class=\"math inline\">\\((x_2,y_2)\\)</span>, được kỳ vọng gần <span class=\"math inline\">\\((r,s)\\)</span> hơn. (So sánh với Hình 4.8.2.) Chứng minh <span class=\"math display\">\\[x_2=x_1-\\frac{fg_y-f_yg}{f_xg_y-f_yg_x}\\quad\\text{và}\\quad y_2=y_1-\\frac{f_xg-fg_x}{f_xg_y-f_yg_x},\\]</span> trong đó <span class=\"math inline\">\\(f,g\\)</span> và các đạo hàm riêng của chúng được tính tại <span class=\"math inline\">\\((x_1,y_1)\\)</span>. Tiếp tục quy trình này, ta thu được các xấp xỉ liên tiếp <span class=\"math inline\">\\((x_n,y_n)\\)</span>.</p>\n<p>(b) Thomas Simpson (1710–1761) là người phát biểu phương pháp Newton dưới dạng ta biết ngày nay và mở rộng nó cho hàm hai biến như câu (a). (Xem tiểu sử Simpson ở §7.7.) Ví dụ ông dùng để minh họa phương pháp là giải hệ phương trình <span class=\"math display\">\\[x^x+y^y=1000,\\qquad x^y+y^x=100.\\]</span> Nói cách khác, ông tìm các giao điểm của hai đường cong trong hình. Dùng phương pháp ở câu (a) tìm tọa độ các giao điểm chính xác đến sáu chữ số thập phân.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-plus-20d52e63/ex06.png\" alt=\"image\" /><br />\nHai đường cong <span class=\"math inline\">\\(x^x+y^y=1000\\)</span> và <span class=\"math inline\">\\(x^y+y^x=100\\)</span> ở Bài 6(b).</p>\n</div>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p>Nếu ellipse <span class=\"math inline\">\\(x^2/a^2+y^2/b^2=1\\)</span> phải bao chứa đường tròn <span class=\"math inline\">\\(x^2+y^2=2y\\)</span>, thì các giá trị <span class=\"math inline\">\\(a,b\\)</span> nào làm diện tích ellipse nhỏ nhất?</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p>Chứng minh giá trị lớn nhất của hàm <span class=\"math display\">\\[f(x,y)=\\frac{(ax+by+c)^2}{x^2+y^2+1}\\]</span> là <span class=\"math inline\">\\(a^2+b^2+c^2\\)</span>.</p>\n<p>[Gợi ý: Một cách tiếp cận bài toán là dùng bất đẳng thức Cauchy–Schwarz: <span class=\"math display\">\\[|\\mathbf a\\cdot\\mathbf b|\\le|\\mathbf a|\\,|\\mathbf b|.\\]</span> (Xem Bài 12.3.61.)]</p>\n"
+    }
+  ]
+}
