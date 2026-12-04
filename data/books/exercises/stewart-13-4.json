@@ -1,0 +1,208 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Bảng sau cho tọa độ của một chất điểm chuyển động trong không gian dọc theo một đường cong trơn.</p>\n<p>(a) Tìm các vận tốc trung bình trên những khoảng thời gian <span class=\"math inline\">\\([0,1]\\)</span>, <span class=\"math inline\">\\([0{,}5,1]\\)</span>, <span class=\"math inline\">\\([1,2]\\)</span> và <span class=\"math inline\">\\([1,1{,}5]\\)</span>.</p>\n<p>(b) Ước lượng vận tốc và tốc độ của chất điểm tại <span class=\"math inline\">\\(t=1\\)</span>.</p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(t\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(x\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(y\\)</span></th>\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(z\\)</span></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(0\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(2{,}7\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(9{,}8\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(3{,}7\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(0{,}5\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(3{,}5\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(7{,}2\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(3{,}3\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(1{,}0\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(4{,}5\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(6{,}0\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(3{,}0\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(1{,}5\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(5{,}9\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(6{,}4\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(2{,}8\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(2{,}0\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(7{,}3\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(7{,}8\\)</span></td>\n<td style=\"text-align: right;\"><span class=\"math inline\">\\(2{,}7\\)</span></td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Hình vẽ biểu diễn quỹ đạo của một chất điểm có vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> tại thời điểm <span class=\"math inline\">\\(t\\)</span>.</p>\n<p>(a) Vẽ một vectơ biểu diễn vận tốc trung bình của chất điểm trên khoảng thời gian <span class=\"math inline\">\\(2\\le t\\le2{,}4\\)</span>.</p>\n<p>(b) Vẽ một vectơ biểu diễn vận tốc trung bình trên khoảng thời gian <span class=\"math inline\">\\(1{,}5\\le t\\le2\\)</span>.</p>\n<p>(c) Viết một biểu thức cho vectơ vận tốc <span class=\"math inline\">\\(\\mathbf v(2)\\)</span>.</p>\n<p>(d) Vẽ gần đúng vectơ <span class=\"math inline\">\\(\\mathbf v(2)\\)</span> và ước lượng tốc độ của chất điểm tại <span class=\"math inline\">\\(t=2\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-4-9bca91b3/ex02.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 2.</p>\n</div>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho. Phác họa quỹ đạo, rồi vẽ các vectơ vận tốc và gia tốc tại giá trị <span class=\"math inline\">\\(t\\)</span> được chỉ định.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle-\\tfrac12t^2,t\\rangle\\)</span>, <span class=\"math inline\">\\(t=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho. Phác họa quỹ đạo, rồi vẽ các vectơ vận tốc và gia tốc tại giá trị <span class=\"math inline\">\\(t\\)</span> được chỉ định.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,1/t^2\\rangle\\)</span>, <span class=\"math inline\">\\(t=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho. Phác họa quỹ đạo, rồi vẽ các vectơ vận tốc và gia tốc tại giá trị <span class=\"math inline\">\\(t\\)</span> được chỉ định.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=3\\cos t\\,\\mathbf i+2\\sin t\\,\\mathbf j\\)</span>, <span class=\"math inline\">\\(t=\\pi/3\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho. Phác họa quỹ đạo, rồi vẽ các vectơ vận tốc và gia tốc tại giá trị <span class=\"math inline\">\\(t\\)</span> được chỉ định.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=e^t\\mathbf i+e^{2t}\\mathbf j\\)</span>, <span class=\"math inline\">\\(t=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho. Phác họa quỹ đạo, rồi vẽ các vectơ vận tốc và gia tốc tại giá trị <span class=\"math inline\">\\(t\\)</span> được chỉ định.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t\\mathbf i+t^2\\mathbf j+2\\mathbf k\\)</span>, <span class=\"math inline\">\\(t=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho. Phác họa quỹ đạo, rồi vẽ các vectơ vận tốc và gia tốc tại giá trị <span class=\"math inline\">\\(t\\)</span> được chỉ định.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t\\mathbf i+2\\cos t\\,\\mathbf j+\\sin t\\,\\mathbf k\\)</span>, <span class=\"math inline\">\\(t=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (9–14):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2+t,t^2-t,t^3\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (9–14):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle2\\cos t,3t,2\\sin t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (9–14):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\sqrt2\\,t\\mathbf i+e^t\\mathbf j+e^{-t}\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (9–14):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t^2\\mathbf i+2t\\mathbf j+\\ln t\\,\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (9–14):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=e^t(\\cos t\\,\\mathbf i+\\sin t\\,\\mathbf j+t\\mathbf k)\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (9–14):</em> Tìm vận tốc, gia tốc và tốc độ của chất điểm có hàm vị trí đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,\\sin t-t\\cos t,\\cos t+t\\sin t\\rangle\\)</span>, <span class=\"math inline\">\\(t\\ge0\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (15–16):</em> Tìm các vectơ vận tốc và vị trí của chất điểm có gia tốc, vận tốc ban đầu và vị trí ban đầu đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf a(t)=2\\mathbf i+2t\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf v(0)=3\\mathbf i-\\mathbf j\\)</span>, <span class=\"math inline\">\\(\\mathbf r(0)=\\mathbf j+\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (15–16):</em> Tìm các vectơ vận tốc và vị trí của chất điểm có gia tốc, vận tốc ban đầu và vị trí ban đầu đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf a(t)=\\sin t\\,\\mathbf i+2\\cos t\\,\\mathbf j+6t\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf v(0)=-\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf r(0)=\\mathbf j-4\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (17–18):</em> (a) Tìm vectơ vị trí của chất điểm có gia tốc, vận tốc ban đầu và vị trí ban đầu đã cho. (b) Vẽ quỹ đạo của chất điểm. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\mathbf a(t)=2t\\mathbf i+\\sin t\\,\\mathbf j+\\cos2t\\,\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf v(0)=\\mathbf i\\)</span>, <span class=\"math inline\">\\(\\mathbf r(0)=\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (17–18):</em> (a) Tìm vectơ vị trí của chất điểm có gia tốc, vận tốc ban đầu và vị trí ban đầu đã cho. (b) Vẽ quỹ đạo của chất điểm. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\mathbf a(t)=t\\mathbf i+e^t\\mathbf j+e^{-t}\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf v(0)=\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf r(0)=\\mathbf j+\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p>Hàm vị trí của một chất điểm là <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,5t,t^2-16t\\rangle\\)</span>. Khi nào tốc độ nhỏ nhất?</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p>Cần lực nào để một chất điểm có khối lượng <span class=\"math inline\">\\(m\\)</span> có hàm vị trí <span class=\"math inline\">\\(\\mathbf r(t)=t^3\\mathbf i+t^2\\mathbf j+t^3\\mathbf k\\)</span>?</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p>Một lực có độ lớn <span class=\"math inline\">\\(20\\ \\mathrm N\\)</span> tác dụng theo phương vuông góc với mặt phẳng <span class=\"math inline\">\\(xy\\)</span>, hướng lên trên, lên một vật có khối lượng <span class=\"math inline\">\\(4\\ \\mathrm{kg}\\)</span>. Vật xuất phát tại gốc tọa độ với vận tốc ban đầu <span class=\"math inline\">\\(\\mathbf v(0)=\\mathbf i-\\mathbf j\\)</span>. Tìm hàm vị trí và tốc độ tại thời điểm <span class=\"math inline\">\\(t\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p>Chứng minh rằng nếu một chất điểm chuyển động với tốc độ không đổi thì các vectơ vận tốc và gia tốc trực giao.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p>Một vật được phóng với tốc độ ban đầu <span class=\"math inline\">\\(200\\ \\mathrm{m/s}\\)</span> và góc nâng <span class=\"math inline\">\\(60^\\circ\\)</span>. Tìm (a) tầm xa, (b) độ cao cực đại và (c) tốc độ khi chạm đất.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p>Làm lại Bài tập 23 nếu vật được phóng từ vị trí cao <span class=\"math inline\">\\(100\\ \\mathrm m\\)</span> so với mặt đất.</p>\n<p><em>Dữ kiện tham chiếu (Bài tập 23):</em> Một vật được phóng với tốc độ ban đầu <span class=\"math inline\">\\(200\\ \\mathrm{m/s}\\)</span> và góc nâng <span class=\"math inline\">\\(60^\\circ\\)</span>. Tìm (a) tầm xa, (b) độ cao cực đại và (c) tốc độ khi chạm đất.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p>Một quả bóng được ném chếch lên với góc <span class=\"math inline\">\\(45^\\circ\\)</span> so với mặt đất. Nếu bóng rơi cách điểm ném <span class=\"math inline\">\\(90\\ \\mathrm m\\)</span>, tốc độ ban đầu của bóng là bao nhiêu?</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p>Một vật được bắn từ xe tăng với tốc độ ban đầu <span class=\"math inline\">\\(400\\ \\mathrm{m/s}\\)</span>. Tìm hai góc nâng có thể dùng để bắn trúng mục tiêu cách <span class=\"math inline\">\\(3000\\ \\mathrm m\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p>Một khẩu súng trường được bắn với góc nâng <span class=\"math inline\">\\(36^\\circ\\)</span>. Tốc độ ban đầu là bao nhiêu nếu độ cao cực đại của viên đạn là <span class=\"math inline\">\\(1600\\ \\mathrm{ft}\\)</span>?</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p>Một cầu thủ đánh quả bóng chày ở độ cao <span class=\"math inline\">\\(3\\ \\mathrm{ft}\\)</span> so với mặt đất, hướng về hàng rào giữa sân cao <span class=\"math inline\">\\(10\\ \\mathrm{ft}\\)</span> và cách vị trí đánh bóng <span class=\"math inline\">\\(400\\ \\mathrm{ft}\\)</span>. Bóng rời gậy với tốc độ <span class=\"math inline\">\\(115\\ \\mathrm{ft/s}\\)</span>, tạo góc <span class=\"math inline\">\\(50^\\circ\\)</span> với phương ngang. Cú đánh có phải là một cú home run không? (Nói cách khác, bóng có vượt qua hàng rào không?)</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p>Một thành phố thời trung cổ có dạng hình vuông, được bảo vệ bằng các bức tường dài <span class=\"math inline\">\\(500\\ \\mathrm m\\)</span>, cao <span class=\"math inline\">\\(15\\ \\mathrm m\\)</span>. Bạn chỉ huy đội quân tấn công và chỉ có thể tiến đến cách tường gần nhất <span class=\"math inline\">\\(100\\ \\mathrm m\\)</span>. Kế hoạch của bạn là đốt thành phố bằng cách dùng máy bắn đá phóng những tảng đá nung nóng qua tường, với tốc độ ban đầu <span class=\"math inline\">\\(80\\ \\mathrm{m/s}\\)</span>. Bạn nên yêu cầu binh sĩ đặt máy bắn đá trong khoảng góc nâng nào? Giả sử quỹ đạo đá nằm trong mặt phẳng vuông góc với tường.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p>Chứng minh rằng vật phóng đạt ba phần tư độ cao cực đại sau một nửa thời gian cần để đạt độ cao cực đại.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p>Một quả bóng được ném lên không trung về phía đông từ gốc tọa độ (theo chiều dương của trục <span class=\"math inline\">\\(x\\)</span>). Vận tốc ban đầu là <span class=\"math inline\">\\(50\\mathbf i+80\\mathbf k\\)</span>, với tốc độ đo bằng feet trên giây. Độ xoáy của bóng gây ra gia tốc hướng nam <span class=\"math inline\">\\(4\\ \\mathrm{ft/s^2}\\)</span>, nên vectơ gia tốc là <span class=\"math inline\">\\(\\mathbf a=-4\\mathbf j-32\\mathbf k\\)</span>. Bóng rơi ở đâu và với tốc độ bao nhiêu?</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p>Một quả bóng có khối lượng <span class=\"math inline\">\\(0{,}8\\ \\mathrm{kg}\\)</span> được ném lên không trung về phía nam, với tốc độ <span class=\"math inline\">\\(30\\ \\mathrm{m/s}\\)</span>, tạo góc <span class=\"math inline\">\\(30^\\circ\\)</span> so với mặt đất. Gió tây tác dụng lên bóng một lực không đổi <span class=\"math inline\">\\(4\\ \\mathrm N\\)</span> theo hướng đông. Bóng rơi ở đâu và với tốc độ bao nhiêu?</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p>Nước chảy trên một đoạn sông thẳng thường có tốc độ lớn nhất ở giữa dòng và giảm gần về không tại hai bờ. Xét một đoạn sông dài, thẳng, chảy về phía bắc, có hai bờ song song cách nhau <span class=\"math inline\">\\(40\\ \\mathrm m\\)</span>. Nếu tốc độ nước lớn nhất là <span class=\"math inline\">\\(3\\ \\mathrm{m/s}\\)</span>, ta có thể dùng hàm bậc hai làm mô hình cơ bản cho tốc độ dòng nước tại vị trí cách bờ tây <span class=\"math inline\">\\(x\\)</span> đơn vị: <span class=\"math display\">\\[f(x)=\\frac3{400}x(40-x).\\]</span> (a) Một thuyền xuất phát từ điểm <span class=\"math inline\">\\(A\\)</span> ở bờ tây, chạy với tốc độ không đổi <span class=\"math inline\">\\(5\\ \\mathrm{m/s}\\)</span> và luôn giữ hướng mũi thuyền vuông góc với bờ. Thuyền cập bờ đối diện tại vị trí trôi xuôi dòng bao xa? Vẽ quỹ đạo của thuyền.</p>\n<p>(b) Giả sử muốn lái thuyền cập điểm <span class=\"math inline\">\\(B\\)</span> trên bờ đông, đối diện trực tiếp với <span class=\"math inline\">\\(A\\)</span>. Nếu duy trì tốc độ không đổi <span class=\"math inline\">\\(5\\ \\mathrm{m/s}\\)</span> và hướng mũi thuyền không đổi, hãy tìm góc định hướng cần thiết. Sau đó vẽ quỹ đạo thực tế của thuyền. Quỹ đạo có vẻ phù hợp thực tế không? (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Một mô hình hợp lý khác cho tốc độ nước của con sông ở Bài tập 33 là hàm sin <span class=\"math inline\">\\(f(x)=3\\sin(\\pi x/40)\\)</span>. Nếu người lái muốn đi từ <span class=\"math inline\">\\(A\\)</span> đến <span class=\"math inline\">\\(B\\)</span> với hướng mũi thuyền không đổi và tốc độ không đổi <span class=\"math inline\">\\(5\\ \\mathrm{m/s}\\)</span>, hãy xác định góc định hướng cần thiết.</p>\n<p><em>Dữ kiện tham chiếu (Bài tập 33):</em> Nước chảy trên một đoạn sông thẳng thường có tốc độ lớn nhất ở giữa dòng và giảm gần về không tại hai bờ. Xét một đoạn sông dài, thẳng, chảy về phía bắc, có hai bờ song song cách nhau <span class=\"math inline\">\\(40\\ \\mathrm m\\)</span>. Nếu tốc độ nước lớn nhất là <span class=\"math inline\">\\(3\\ \\mathrm{m/s}\\)</span>, ta có thể dùng hàm bậc hai làm mô hình cơ bản cho tốc độ dòng nước tại vị trí cách bờ tây <span class=\"math inline\">\\(x\\)</span> đơn vị: <span class=\"math display\">\\[f(x)=\\frac3{400}x(40-x).\\]</span> (a) Một thuyền xuất phát từ điểm <span class=\"math inline\">\\(A\\)</span> ở bờ tây, chạy với tốc độ không đổi <span class=\"math inline\">\\(5\\ \\mathrm{m/s}\\)</span> và luôn giữ hướng mũi thuyền vuông góc với bờ. Thuyền cập bờ đối diện tại vị trí trôi xuôi dòng bao xa? Vẽ quỹ đạo của thuyền.</p>\n<p>(b) Giả sử muốn lái thuyền cập điểm <span class=\"math inline\">\\(B\\)</span> trên bờ đông, đối diện trực tiếp với <span class=\"math inline\">\\(A\\)</span>. Nếu duy trì tốc độ không đổi <span class=\"math inline\">\\(5\\ \\mathrm{m/s}\\)</span> và hướng mũi thuyền không đổi, hãy tìm góc định hướng cần thiết. Sau đó vẽ quỹ đạo thực tế của thuyền. Quỹ đạo có vẻ phù hợp thực tế không? (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Một chất điểm có hàm vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>. Nếu <span class=\"math inline\">\\(\\mathbf r&#39;(t)=\\mathbf c\\times\\mathbf r(t)\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf c\\)</span> là vectơ hằng, hãy mô tả quỹ đạo của chất điểm.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>(a) Nếu chất điểm chuyển động dọc theo đường thẳng, có thể nói gì về vectơ gia tốc của nó?</p>\n<p>(b) Nếu chất điểm chuyển động với tốc độ không đổi dọc theo đường cong, có thể nói gì về vectơ gia tốc của nó?</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Tìm các thành phần tiếp tuyến và pháp tuyến của vectơ gia tốc.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=(t^2+1)\\mathbf i+t^3\\mathbf j\\)</span>, <span class=\"math inline\">\\(t\\ge0\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Tìm các thành phần tiếp tuyến và pháp tuyến của vectơ gia tốc.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=2t^2\\mathbf i+(\\tfrac23t^3-2t)\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Tìm các thành phần tiếp tuyến và pháp tuyến của vectơ gia tốc.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\cos t\\,\\mathbf i+\\sin t\\,\\mathbf j+t\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Tìm các thành phần tiếp tuyến và pháp tuyến của vectơ gia tốc.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t\\mathbf i+2e^t\\mathbf j+e^{2t}\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (41–42):</em> Tìm các thành phần tiếp tuyến và pháp tuyến của vectơ gia tốc tại điểm đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\ln t\\,\\mathbf i+(t^2+3t)\\mathbf j+4\\sqrt t\\,\\mathbf k\\)</span>; <span class=\"math inline\">\\((0,4,4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (41–42):</em> Tìm các thành phần tiếp tuyến và pháp tuyến của vectơ gia tốc tại điểm đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\dfrac1t\\mathbf i+\\dfrac1{t^2}\\mathbf j+\\dfrac1{t^3}\\mathbf k\\)</span>; <span class=\"math inline\">\\((1,1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Độ lớn của vectơ gia tốc <span class=\"math inline\">\\(\\mathbf a\\)</span> là <span class=\"math inline\">\\(10\\ \\mathrm{cm/s^2}\\)</span>. Dùng hình vẽ để ước lượng các thành phần tiếp tuyến và pháp tuyến của <span class=\"math inline\">\\(\\mathbf a\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-4-9bca91b3/ex43.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 43.</p>\n</div>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><strong>Mômen động lượng và mômen lực.</strong> Nếu một chất điểm có khối lượng <span class=\"math inline\">\\(m\\)</span> chuyển động với vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>, thì <strong>mômen động lượng</strong> được định nghĩa bởi <span class=\"math inline\">\\(\\mathbf L(t)=m\\mathbf r(t)\\times\\mathbf v(t)\\)</span> và <strong>mômen lực</strong> bởi <span class=\"math inline\">\\(\\boldsymbol\\tau(t)=m\\mathbf r(t)\\times\\mathbf a(t)\\)</span>. Chứng minh <span class=\"math inline\">\\(\\mathbf L&#39;(t)=\\boldsymbol\\tau(t)\\)</span>. Suy ra nếu <span class=\"math inline\">\\(\\boldsymbol\\tau(t)=\\mathbf0\\)</span> với mọi <span class=\"math inline\">\\(t\\)</span>, thì <span class=\"math inline\">\\(\\mathbf L(t)\\)</span> không đổi. (Đây là định luật bảo toàn mômen động lượng.)</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Hàm vị trí của một tàu vũ trụ là <span class=\"math display\">\\[\\mathbf r(t)=(3+t)\\mathbf i+(2+\\ln t)\\mathbf j+\\left(7-\\frac4{t^2+1}\\right)\\mathbf k,\\]</span> và tọa độ của trạm không gian là <span class=\"math inline\">\\((6,4,9)\\)</span>. Thuyền trưởng muốn tàu trôi theo quán tính vào trạm. Cần tắt động cơ tại thời điểm nào?</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Một tên lửa đốt nhiên liệu mang theo khi chuyển động trong không gian có vận tốc <span class=\"math inline\">\\(\\mathbf v(t)\\)</span> và khối lượng <span class=\"math inline\">\\(m(t)\\)</span> tại thời điểm <span class=\"math inline\">\\(t\\)</span>. Nếu khí phụt thoát ra với vận tốc <span class=\"math inline\">\\(\\mathbf v_e\\)</span> đối với tên lửa, có thể suy ra từ định luật II Newton rằng <span class=\"math display\">\\[m\\frac{d\\mathbf v}{dt}=\\frac{dm}{dt}\\mathbf v_e.\\]</span> (a) Chứng minh <span class=\"math inline\">\\(\\displaystyle\\mathbf v(t)=\\mathbf v(0)-\\ln\\frac{m(0)}{m(t)}\\mathbf v_e\\)</span>.</p>\n<p>(b) Để tên lửa tăng tốc theo đường thẳng từ trạng thái nghỉ đến tốc độ gấp đôi tốc độ khí phụt của chính nó, tên lửa phải đốt bao nhiêu phần khối lượng ban đầu làm nhiên liệu?</p>\n"
+    },
+    {
+      "number": 47,
+      "title": "Dự án ứng dụng — Bài toán 1",
+      "content": "<p><strong>Dự án ứng dụng — Các định luật Kepler — Bài toán 1</strong></p>\n<p>Johannes Kepler phát biểu ba định luật sau về chuyển động hành tinh dựa trên lượng dữ liệu đồ sộ về vị trí của các hành tinh tại nhiều thời điểm khác nhau.</p>\n<p><strong>Các định luật Kepler</strong></p>\n<ol>\n<li><p>Một hành tinh chuyển động quanh Mặt Trời theo quỹ đạo elip, với Mặt Trời ở một tiêu điểm.</p></li>\n<li><p>Đoạn thẳng nối Mặt Trời với hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau.</p></li>\n<li><p>Bình phương chu kỳ quay của một hành tinh tỉ lệ với lập phương độ dài trục lớn của quỹ đạo.</p></li>\n</ol>\n<p>Kepler xây dựng các định luật này vì chúng phù hợp với dữ liệu thiên văn. Ông chưa giải thích được vì sao chúng đúng hoặc chúng liên hệ với nhau như thế nào. Nhưng Sir Isaac Newton, trong tác phẩm <em>Principia Mathematica</em> năm 1687, đã chỉ ra cách suy ra ba định luật Kepler từ hai định luật của chính ông: định luật II về chuyển động và định luật vạn vật hấp dẫn. Ở §13.4, ta đã chứng minh định luật thứ nhất của Kepler bằng giải tích hàm vectơ. Trong dự án này, ta sẽ hướng dẫn chứng minh định luật thứ hai và thứ ba, đồng thời khảo sát một số hệ quả.</p>\n<p>Dùng các bước sau để chứng minh định luật thứ hai của Kepler. Các ký hiệu giống như trong chứng minh định luật thứ nhất ở §13.4. Đặc biệt, dùng tọa độ cực sao cho <span class=\"math inline\">\\(\\mathbf r=(r\\cos\\theta)\\mathbf i+(r\\sin\\theta)\\mathbf j\\)</span>.</p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(\\displaystyle\\mathbf h=r^2\\frac{d\\theta}{dt}\\mathbf k\\)</span>.</p>\n<p>(b) Suy ra <span class=\"math inline\">\\(\\displaystyle r^2\\frac{d\\theta}{dt}=h\\)</span>.</p>\n<p>(c) Nếu <span class=\"math inline\">\\(A=A(t)\\)</span> là diện tích mà vectơ bán kính <span class=\"math inline\">\\(\\mathbf r=\\mathbf r(t)\\)</span> quét được trong khoảng thời gian <span class=\"math inline\">\\([t_0,t]\\)</span>, như hình vẽ, hãy chứng minh <span class=\"math display\">\\[\\frac{dA}{dt}=\\frac12r^2\\frac{d\\theta}{dt}.\\]</span></p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-4-9bca91b3/project01.png\" alt=\"image\" /><br />\nDiện tích <span class=\"math inline\">\\(A(t)\\)</span> được vectơ bán kính quét trong khoảng <span class=\"math inline\">\\([t_0,t]\\)</span>.</p>\n</div>\n<p>(d) Suy ra <span class=\"math display\">\\[\\frac{dA}{dt}=\\frac12h=\\text{hằng số}.\\]</span> Điều này nói rằng tốc độ quét diện tích <span class=\"math inline\">\\(A\\)</span> không đổi và chứng minh định luật thứ hai của Kepler.</p>\n"
+    },
+    {
+      "number": 48,
+      "title": "Dự án ứng dụng — Bài toán 2",
+      "content": "<p><strong>Dự án ứng dụng — Các định luật Kepler — Bài toán 2</strong></p>\n<p>Johannes Kepler phát biểu ba định luật sau về chuyển động hành tinh dựa trên lượng dữ liệu đồ sộ về vị trí của các hành tinh tại nhiều thời điểm khác nhau.</p>\n<p><strong>Các định luật Kepler</strong></p>\n<ol>\n<li><p>Một hành tinh chuyển động quanh Mặt Trời theo quỹ đạo elip, với Mặt Trời ở một tiêu điểm.</p></li>\n<li><p>Đoạn thẳng nối Mặt Trời với hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau.</p></li>\n<li><p>Bình phương chu kỳ quay của một hành tinh tỉ lệ với lập phương độ dài trục lớn của quỹ đạo.</p></li>\n</ol>\n<p>Kepler xây dựng các định luật này vì chúng phù hợp với dữ liệu thiên văn. Ông chưa giải thích được vì sao chúng đúng hoặc chúng liên hệ với nhau như thế nào. Nhưng Sir Isaac Newton, trong tác phẩm <em>Principia Mathematica</em> năm 1687, đã chỉ ra cách suy ra ba định luật Kepler từ hai định luật của chính ông: định luật II về chuyển động và định luật vạn vật hấp dẫn. Ở §13.4, ta đã chứng minh định luật thứ nhất của Kepler bằng giải tích hàm vectơ. Trong dự án này, ta sẽ hướng dẫn chứng minh định luật thứ hai và thứ ba, đồng thời khảo sát một số hệ quả.</p>\n<p>Gọi <span class=\"math inline\">\\(T\\)</span> là chu kỳ của một hành tinh quanh Mặt Trời, tức thời gian cần để đi hết một vòng trên quỹ đạo elip. Giả sử độ dài trục lớn và trục nhỏ của elip lần lượt là <span class=\"math inline\">\\(2a\\)</span> và <span class=\"math inline\">\\(2b\\)</span>.</p>\n<p>(a) Dùng phần (d) của Bài toán 1 để chứng minh <span class=\"math inline\">\\(T=2\\pi ab/h\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(\\displaystyle\\frac{h^2}{GM}=ed=\\frac{b^2}a\\)</span>.</p>\n<p>(c) Dùng (a) và (b) để chứng minh <span class=\"math inline\">\\(\\displaystyle T^2=\\frac{4\\pi^2}{GM}a^3\\)</span>.</p>\n<p>Điều này chứng minh định luật thứ ba của Kepler. Chú ý rằng hằng số tỉ lệ <span class=\"math inline\">\\(4\\pi^2/(GM)\\)</span> không phụ thuộc vào hành tinh.</p>\n"
+    },
+    {
+      "number": 49,
+      "title": "Dự án ứng dụng — Bài toán 3",
+      "content": "<p><strong>Dự án ứng dụng — Các định luật Kepler — Bài toán 3</strong></p>\n<p>Johannes Kepler phát biểu ba định luật sau về chuyển động hành tinh dựa trên lượng dữ liệu đồ sộ về vị trí của các hành tinh tại nhiều thời điểm khác nhau.</p>\n<p><strong>Các định luật Kepler</strong></p>\n<ol>\n<li><p>Một hành tinh chuyển động quanh Mặt Trời theo quỹ đạo elip, với Mặt Trời ở một tiêu điểm.</p></li>\n<li><p>Đoạn thẳng nối Mặt Trời với hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau.</p></li>\n<li><p>Bình phương chu kỳ quay của một hành tinh tỉ lệ với lập phương độ dài trục lớn của quỹ đạo.</p></li>\n</ol>\n<p>Kepler xây dựng các định luật này vì chúng phù hợp với dữ liệu thiên văn. Ông chưa giải thích được vì sao chúng đúng hoặc chúng liên hệ với nhau như thế nào. Nhưng Sir Isaac Newton, trong tác phẩm <em>Principia Mathematica</em> năm 1687, đã chỉ ra cách suy ra ba định luật Kepler từ hai định luật của chính ông: định luật II về chuyển động và định luật vạn vật hấp dẫn. Ở §13.4, ta đã chứng minh định luật thứ nhất của Kepler bằng giải tích hàm vectơ. Trong dự án này, ta sẽ hướng dẫn chứng minh định luật thứ hai và thứ ba, đồng thời khảo sát một số hệ quả.</p>\n<p>Chu kỳ quỹ đạo của Trái Đất xấp xỉ <span class=\"math inline\">\\(365{,}25\\)</span> ngày. Dùng dữ kiện này và định luật thứ ba của Kepler để tìm độ dài trục lớn của quỹ đạo Trái Đất. Bạn cần khối lượng Mặt Trời <span class=\"math inline\">\\(M=1{,}99\\times10^{30}\\ \\mathrm{kg}\\)</span> và hằng số hấp dẫn <span class=\"math inline\">\\(G=6{,}67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "title": "Dự án ứng dụng — Bài toán 4",
+      "content": "<p><strong>Dự án ứng dụng — Các định luật Kepler — Bài toán 4</strong></p>\n<p>Johannes Kepler phát biểu ba định luật sau về chuyển động hành tinh dựa trên lượng dữ liệu đồ sộ về vị trí của các hành tinh tại nhiều thời điểm khác nhau.</p>\n<p><strong>Các định luật Kepler</strong></p>\n<ol>\n<li><p>Một hành tinh chuyển động quanh Mặt Trời theo quỹ đạo elip, với Mặt Trời ở một tiêu điểm.</p></li>\n<li><p>Đoạn thẳng nối Mặt Trời với hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau.</p></li>\n<li><p>Bình phương chu kỳ quay của một hành tinh tỉ lệ với lập phương độ dài trục lớn của quỹ đạo.</p></li>\n</ol>\n<p>Kepler xây dựng các định luật này vì chúng phù hợp với dữ liệu thiên văn. Ông chưa giải thích được vì sao chúng đúng hoặc chúng liên hệ với nhau như thế nào. Nhưng Sir Isaac Newton, trong tác phẩm <em>Principia Mathematica</em> năm 1687, đã chỉ ra cách suy ra ba định luật Kepler từ hai định luật của chính ông: định luật II về chuyển động và định luật vạn vật hấp dẫn. Ở §13.4, ta đã chứng minh định luật thứ nhất của Kepler bằng giải tích hàm vectơ. Trong dự án này, ta sẽ hướng dẫn chứng minh định luật thứ hai và thứ ba, đồng thời khảo sát một số hệ quả.</p>\n<p>Có thể đưa một vệ tinh vào quỹ đạo quanh Trái Đất sao cho nó giữ nguyên vị trí phía trên một địa điểm cho trước trên xích đạo. Tính độ cao cần thiết của vệ tinh. Khối lượng Trái Đất là <span class=\"math inline\">\\(5{,}98\\times10^{24}\\ \\mathrm{kg}\\)</span>; bán kính là <span class=\"math inline\">\\(6{,}37\\times10^6\\ \\mathrm m\\)</span>. (Quỹ đạo này được gọi là quỹ đạo địa đồng bộ Clarke, theo tên Arthur C. Clarke, người đầu tiên đề xuất ý tưởng vào năm 1945. Vệ tinh đầu tiên thuộc loại này, Syncom II, được phóng vào tháng 7 năm 1963.)</p>\n"
+    }
+  ]
+}
