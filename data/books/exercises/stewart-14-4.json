@@ -1,0 +1,240 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Cho đồ thị hàm <span class=\"math inline\">\\(f\\)</span>. Tìm phương trình mặt phẳng tiếp tuyến với mặt <span class=\"math inline\">\\(z=f(x,y)\\)</span> tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y)=16-x^2-y^2\\)</span>; điểm <span class=\"math inline\">\\((2,2,8)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-4-069d765f/ex01.png\" alt=\"image\" /><br />\nĐồ thị ở Bài 1: <span class=\"math inline\">\\(z=16-x^2-y^2\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Cho đồ thị hàm <span class=\"math inline\">\\(f\\)</span>. Tìm phương trình mặt phẳng tiếp tuyến với mặt <span class=\"math inline\">\\(z=f(x,y)\\)</span> tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y^2\\sin x\\)</span>; điểm <span class=\"math inline\">\\((\\pi/2,-2,4)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-4-069d765f/ex02.png\" alt=\"image\" /><br />\nĐồ thị ở Bài 2: <span class=\"math inline\">\\(z=y^2\\sin x\\)</span>.</p>\n</div>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=2x^2+y^2-5y\\)</span>; <span class=\"math inline\">\\((1,2,-4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=(x+2)^2-2(y-1)^2-5\\)</span>; <span class=\"math inline\">\\((2,3,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=e^{x-y}\\)</span>; <span class=\"math inline\">\\((2,2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=y^2e^x\\)</span>; <span class=\"math inline\">\\((0,3,9)\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=2\\sqrt y/x\\)</span>; <span class=\"math inline\">\\((-1,1,-2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=x/y^2\\)</span>; <span class=\"math inline\">\\((-4,2,-1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=x\\sin(x+y)\\)</span>; <span class=\"math inline\">\\((-1,1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(z=\\ln(x-2y)\\)</span>; <span class=\"math inline\">\\((3,1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (11–12):</em> Vẽ mặt và mặt phẳng tiếp tuyến tại điểm đã cho. (Chọn miền và góc nhìn để quan sát rõ cả mặt lẫn mặt phẳng tiếp tuyến.) Sau đó phóng to cho đến khi không thể phân biệt mặt với mặt phẳng tiếp tuyến. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(z=x^2+xy+3y^2\\)</span>; <span class=\"math inline\">\\((1,1,5)\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (11–12):</em> Vẽ mặt và mặt phẳng tiếp tuyến tại điểm đã cho. (Chọn miền và góc nhìn để quan sát rõ cả mặt lẫn mặt phẳng tiếp tuyến.) Sau đó phóng to cho đến khi không thể phân biệt mặt với mặt phẳng tiếp tuyến. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(z=\\sqrt{9+x^2y^2}\\)</span>; <span class=\"math inline\">\\((2,2,5)\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (13–14):</em> Vẽ đồ thị <span class=\"math inline\">\\(f\\)</span> và mặt phẳng tiếp tuyến tại điểm đã cho. (Dùng máy tính tính các đạo hàm riêng.) Sau đó phóng to cho đến khi không thể phân biệt mặt với mặt phẳng tiếp tuyến.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{1+\\cos^2(x-y)}{1+\\cos^2(x+y)}\\)</span>; <span class=\"math inline\">\\(\\left(\\dfrac\\pi3,\\dfrac\\pi6,\\dfrac74\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (13–14):</em> Vẽ đồ thị <span class=\"math inline\">\\(f\\)</span> và mặt phẳng tiếp tuyến tại điểm đã cho. (Dùng máy tính tính các đạo hàm riêng.) Sau đó phóng to cho đến khi không thể phân biệt mặt với mặt phẳng tiếp tuyến.</p>\n<p><span class=\"math inline\">\\(f(x,y)=e^{-xy/10}(\\sqrt x+\\sqrt y+\\sqrt{xy})\\)</span>; <span class=\"math inline\">\\((1,1,3e^{-0{,}1})\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (15–22):</em> Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa <span class=\"math inline\">\\(L(x,y)\\)</span> tại đó.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^3y^2\\)</span>; <span class=\"math inline\">\\((-2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (15–22):</em> Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa <span class=\"math inline\">\\(L(x,y)\\)</span> tại đó.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y\\tan x\\)</span>; <span class=\"math inline\">\\((\\pi/4,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (15–22):</em> Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa <span class=\"math inline\">\\(L(x,y)\\)</span> tại đó.</p>\n<p><span class=\"math inline\">\\(f(x,y)=1+x\\ln(xy-5)\\)</span>; <span class=\"math inline\">\\((2,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (15–22):</em> Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa <span class=\"math inline\">\\(L(x,y)\\)</span> tại đó.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\sqrt{xy}\\)</span>; <span class=\"math inline\">\\((1,4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (15–22):</em> Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa <span class=\"math inline\">\\(L(x,y)\\)</span> tại đó.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2e^y\\)</span>; <span class=\"math inline\">\\((1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (15–22):</em> Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa <span class=\"math inline\">\\(L(x,y)\\)</span> tại đó.</p>\n<p><span class=\"math inline\">\\(f(x,y)=\\dfrac{1+y}{1+x}\\)</span>; <span class=\"math inline\">\\((1,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (15–22):</em> Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa <span class=\"math inline\">\\(L(x,y)\\)</span> tại đó.</p>\n<p><span class=\"math inline\">\\(f(x,y)=4\\arctan(xy)\\)</span>; <span class=\"math inline\">\\((1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (15–22):</em> Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa <span class=\"math inline\">\\(L(x,y)\\)</span> tại đó.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y+\\sin(x/y)\\)</span>; <span class=\"math inline\">\\((0,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–24):</em> Kiểm tra xấp xỉ tuyến tính tại <span class=\"math inline\">\\((0,0)\\)</span>.</p>\n<p><span class=\"math inline\">\\(e^x\\cos(xy)\\approx x+1\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–24):</em> Kiểm tra xấp xỉ tuyến tính tại <span class=\"math inline\">\\((0,0)\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\dfrac{y-1}{x+1}\\approx x+y-1\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p>Biết <span class=\"math inline\">\\(f\\)</span> là hàm khả vi với <span class=\"math inline\">\\(f(2,5)=6\\)</span>, <span class=\"math inline\">\\(f_x(2,5)=1\\)</span>, <span class=\"math inline\">\\(f_y(2,5)=-1\\)</span>. Dùng xấp xỉ tuyến tính ước lượng <span class=\"math inline\">\\(f(2{,}2;4{,}9)\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p>Tìm xấp xỉ tuyến tính của hàm <span class=\"math inline\">\\(f(x,y)=1-xy\\cos(\\pi y)\\)</span> tại <span class=\"math inline\">\\((1,1)\\)</span> rồi dùng nó xấp xỉ <span class=\"math inline\">\\(f(1{,}02;0{,}97)\\)</span>. Minh họa bằng cách vẽ đồ thị <span class=\"math inline\">\\(f\\)</span> và mặt phẳng tiếp tuyến. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p>Tìm xấp xỉ tuyến tính của hàm <span class=\"math inline\">\\(f(x,y,z)=\\sqrt{x^2+y^2+z^2}\\)</span> tại <span class=\"math inline\">\\((3,2,6)\\)</span> rồi dùng nó xấp xỉ số <span class=\"math inline\">\\(\\sqrt{(3{,}02)^2+(1{,}97)^2+(5{,}99)^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p>Độ cao sóng <span class=\"math inline\">\\(h\\)</span> ngoài biển khơi phụ thuộc vào tốc độ gió <span class=\"math inline\">\\(v\\)</span> và thời gian <span class=\"math inline\">\\(t\\)</span> gió thổi với tốc độ ấy. Các giá trị của hàm <span class=\"math inline\">\\(h=f(v,t)\\)</span> được ghi bằng feet trong bảng sau. Dùng bảng tìm xấp xỉ tuyến tính của hàm độ cao sóng khi <span class=\"math inline\">\\(v\\)</span> gần <span class=\"math inline\">\\(40\\)</span> hải lý/giờ và <span class=\"math inline\">\\(t\\)</span> gần <span class=\"math inline\">\\(20\\)</span> giờ. Sau đó ước lượng độ cao sóng khi gió đã thổi <span class=\"math inline\">\\(24\\)</span> giờ với tốc độ <span class=\"math inline\">\\(43\\)</span> hải lý/giờ.</p>\n<div class=\"center\">\n<p>Thời gian <span class=\"math inline\">\\(t\\)</span> (giờ); tốc độ gió <span class=\"math inline\">\\(v\\)</span> (hải lý/giờ); độ cao sóng <span class=\"math inline\">\\(h\\)</span> (feet).</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(v\\backslash t\\)</span></th>\n<th style=\"text-align: right;\">5</th>\n<th style=\"text-align: right;\">10</th>\n<th style=\"text-align: right;\">15</th>\n<th style=\"text-align: right;\">20</th>\n<th style=\"text-align: right;\">30</th>\n<th style=\"text-align: right;\">40</th>\n<th style=\"text-align: right;\">50</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">20</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">7</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">9</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">30</td>\n<td style=\"text-align: right;\">9</td>\n<td style=\"text-align: right;\">13</td>\n<td style=\"text-align: right;\">16</td>\n<td style=\"text-align: right;\">17</td>\n<td style=\"text-align: right;\">18</td>\n<td style=\"text-align: right;\">19</td>\n<td style=\"text-align: right;\">19</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">40</td>\n<td style=\"text-align: right;\">14</td>\n<td style=\"text-align: right;\">21</td>\n<td style=\"text-align: right;\">25</td>\n<td style=\"text-align: right;\">28</td>\n<td style=\"text-align: right;\">31</td>\n<td style=\"text-align: right;\">33</td>\n<td style=\"text-align: right;\">33</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">50</td>\n<td style=\"text-align: right;\">19</td>\n<td style=\"text-align: right;\">29</td>\n<td style=\"text-align: right;\">36</td>\n<td style=\"text-align: right;\">40</td>\n<td style=\"text-align: right;\">45</td>\n<td style=\"text-align: right;\">48</td>\n<td style=\"text-align: right;\">50</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">60</td>\n<td style=\"text-align: right;\">24</td>\n<td style=\"text-align: right;\">37</td>\n<td style=\"text-align: right;\">47</td>\n<td style=\"text-align: right;\">54</td>\n<td style=\"text-align: right;\">62</td>\n<td style=\"text-align: right;\">67</td>\n<td style=\"text-align: right;\">69</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p>Dùng bảng ở Ví dụ 3 tìm xấp xỉ tuyến tính của hàm chỉ số nhiệt khi nhiệt độ thực tế gần <span class=\"math inline\">\\(94^\\circ\\mathrm F\\)</span> và độ ẩm tương đối gần <span class=\"math inline\">\\(80\\%\\)</span>. Sau đó ước lượng chỉ số nhiệt khi nhiệt độ thực tế là <span class=\"math inline\">\\(95^\\circ\\mathrm F\\)</span>, độ ẩm tương đối bằng <span class=\"math inline\">\\(78\\%\\)</span>.</p>\n<p>Độ ẩm tương đối <span class=\"math inline\">\\(H\\)</span> (%); nhiệt độ thực tế <span class=\"math inline\">\\(T\\)</span> (<span class=\"math inline\">\\(^\\circ\\mathrm F\\)</span>).</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(T\\backslash H\\)</span></th>\n<th style=\"text-align: right;\">50</th>\n<th style=\"text-align: right;\">55</th>\n<th style=\"text-align: right;\">60</th>\n<th style=\"text-align: right;\">65</th>\n<th style=\"text-align: right;\">70</th>\n<th style=\"text-align: right;\">75</th>\n<th style=\"text-align: right;\">80</th>\n<th style=\"text-align: right;\">85</th>\n<th style=\"text-align: right;\">90</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">90</td>\n<td style=\"text-align: right;\">96</td>\n<td style=\"text-align: right;\">98</td>\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">103</td>\n<td style=\"text-align: right;\">106</td>\n<td style=\"text-align: right;\">109</td>\n<td style=\"text-align: right;\">112</td>\n<td style=\"text-align: right;\">115</td>\n<td style=\"text-align: right;\">119</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">92</td>\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">103</td>\n<td style=\"text-align: right;\">105</td>\n<td style=\"text-align: right;\">108</td>\n<td style=\"text-align: right;\">112</td>\n<td style=\"text-align: right;\">115</td>\n<td style=\"text-align: right;\">119</td>\n<td style=\"text-align: right;\">123</td>\n<td style=\"text-align: right;\">128</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">94</td>\n<td style=\"text-align: right;\">104</td>\n<td style=\"text-align: right;\">107</td>\n<td style=\"text-align: right;\">111</td>\n<td style=\"text-align: right;\">114</td>\n<td style=\"text-align: right;\">118</td>\n<td style=\"text-align: right;\">122</td>\n<td style=\"text-align: right;\">127</td>\n<td style=\"text-align: right;\">132</td>\n<td style=\"text-align: right;\">137</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">96</td>\n<td style=\"text-align: right;\">109</td>\n<td style=\"text-align: right;\">113</td>\n<td style=\"text-align: right;\">116</td>\n<td style=\"text-align: right;\">121</td>\n<td style=\"text-align: right;\">125</td>\n<td style=\"text-align: right;\">130</td>\n<td style=\"text-align: right;\">135</td>\n<td style=\"text-align: right;\">141</td>\n<td style=\"text-align: right;\">146</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">98</td>\n<td style=\"text-align: right;\">114</td>\n<td style=\"text-align: right;\">118</td>\n<td style=\"text-align: right;\">123</td>\n<td style=\"text-align: right;\">127</td>\n<td style=\"text-align: right;\">133</td>\n<td style=\"text-align: right;\">138</td>\n<td style=\"text-align: right;\">144</td>\n<td style=\"text-align: right;\">150</td>\n<td style=\"text-align: right;\">157</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">100</td>\n<td style=\"text-align: right;\">119</td>\n<td style=\"text-align: right;\">124</td>\n<td style=\"text-align: right;\">129</td>\n<td style=\"text-align: right;\">135</td>\n<td style=\"text-align: right;\">141</td>\n<td style=\"text-align: right;\">147</td>\n<td style=\"text-align: right;\">154</td>\n<td style=\"text-align: right;\">161</td>\n<td style=\"text-align: right;\">168</td>\n</tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p>Chỉ số gió lạnh <span class=\"math inline\">\\(W\\)</span> là nhiệt độ cảm nhận khi nhiệt độ thực tế là <span class=\"math inline\">\\(T\\)</span> và tốc độ gió là <span class=\"math inline\">\\(v\\)</span>, nên có thể viết <span class=\"math inline\">\\(W=f(T,v)\\)</span>. Bảng giá trị sau trích từ Bảng 1 ở §14.1. Dùng bảng tìm xấp xỉ tuyến tính của hàm chỉ số gió lạnh khi <span class=\"math inline\">\\(T\\)</span> gần <span class=\"math inline\">\\(-15^\\circ\\mathrm C\\)</span> và <span class=\"math inline\">\\(v\\)</span> gần <span class=\"math inline\">\\(50\\,\\mathrm{km/h}\\)</span>. Sau đó ước lượng chỉ số gió lạnh khi nhiệt độ là <span class=\"math inline\">\\(-17^\\circ\\mathrm C\\)</span> và tốc độ gió bằng <span class=\"math inline\">\\(55\\,\\mathrm{km/h}\\)</span>.</p>\n<div class=\"center\">\n<p>Tốc độ gió <span class=\"math inline\">\\(v\\)</span> (<span class=\"math inline\">\\(\\mathrm{km/h}\\)</span>); nhiệt độ thực tế <span class=\"math inline\">\\(T\\)</span> (<span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>).</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"><span class=\"math inline\">\\(T\\backslash v\\)</span></th>\n<th style=\"text-align: right;\">20</th>\n<th style=\"text-align: right;\">30</th>\n<th style=\"text-align: right;\">40</th>\n<th style=\"text-align: right;\">50</th>\n<th style=\"text-align: right;\">60</th>\n<th style=\"text-align: right;\">70</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">-10</td>\n<td style=\"text-align: right;\">-18</td>\n<td style=\"text-align: right;\">-20</td>\n<td style=\"text-align: right;\">-21</td>\n<td style=\"text-align: right;\">-22</td>\n<td style=\"text-align: right;\">-23</td>\n<td style=\"text-align: right;\">-23</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">-15</td>\n<td style=\"text-align: right;\">-24</td>\n<td style=\"text-align: right;\">-26</td>\n<td style=\"text-align: right;\">-27</td>\n<td style=\"text-align: right;\">-29</td>\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-30</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">-20</td>\n<td style=\"text-align: right;\">-30</td>\n<td style=\"text-align: right;\">-33</td>\n<td style=\"text-align: right;\">-34</td>\n<td style=\"text-align: right;\">-35</td>\n<td style=\"text-align: right;\">-36</td>\n<td style=\"text-align: right;\">-37</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">-25</td>\n<td style=\"text-align: right;\">-37</td>\n<td style=\"text-align: right;\">-39</td>\n<td style=\"text-align: right;\">-41</td>\n<td style=\"text-align: right;\">-42</td>\n<td style=\"text-align: right;\">-43</td>\n<td style=\"text-align: right;\">-44</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–38):</em> Tìm vi phân của hàm.</p>\n<p><span class=\"math inline\">\\(m=p^5q^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–38):</em> Tìm vi phân của hàm.</p>\n<p><span class=\"math inline\">\\(z=x\\ln(y^2+1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–38):</em> Tìm vi phân của hàm.</p>\n<p><span class=\"math inline\">\\(z=e^{-2x}\\cos(2\\pi t)\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (31–38):</em> Tìm vi phân của hàm.</p>\n<p><span class=\"math inline\">\\(u=\\sqrt{x^2+3y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (31–38):</em> Tìm vi phân của hàm.</p>\n<p><span class=\"math inline\">\\(H=x^2y^4+y^3z^5\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (31–38):</em> Tìm vi phân của hàm.</p>\n<p><span class=\"math inline\">\\(w=xze^{-y^2-z^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (31–38):</em> Tìm vi phân của hàm.</p>\n<p><span class=\"math inline\">\\(R=\\alpha\\beta^2\\cos\\gamma\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (31–38):</em> Tìm vi phân của hàm.</p>\n<p><span class=\"math inline\">\\(T=\\dfrac{v}{1+uvw}\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(z=5x^2+y^2\\)</span> và <span class=\"math inline\">\\((x,y)\\)</span> thay đổi từ <span class=\"math inline\">\\((1,2)\\)</span> đến <span class=\"math inline\">\\((1{,}05;2{,}1)\\)</span>, hãy so sánh <span class=\"math inline\">\\(\\Delta z\\)</span> và <span class=\"math inline\">\\(dz\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(z=x^2-xy+3y^2\\)</span> và <span class=\"math inline\">\\((x,y)\\)</span> thay đổi từ <span class=\"math inline\">\\((3,-1)\\)</span> đến <span class=\"math inline\">\\((2{,}96;-0{,}95)\\)</span>, hãy so sánh <span class=\"math inline\">\\(\\Delta z\\)</span> và <span class=\"math inline\">\\(dz\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Chiều dài và chiều rộng hình chữ nhật được đo lần lượt là <span class=\"math inline\">\\(30\\,\\mathrm{cm}\\)</span> và <span class=\"math inline\">\\(24\\,\\mathrm{cm}\\)</span>, với sai số đo mỗi đại lượng không quá <span class=\"math inline\">\\(0{,}1\\,\\mathrm{cm}\\)</span>. Dùng vi phân ước lượng sai số lớn nhất của diện tích tính được.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p>Dùng vi phân ước lượng lượng kim loại trong một lon hình trụ kín cao <span class=\"math inline\">\\(10\\,\\mathrm{cm}\\)</span>, đường kính <span class=\"math inline\">\\(4\\,\\mathrm{cm}\\)</span>, nếu kim loại ở nắp và đáy dày <span class=\"math inline\">\\(0{,}1\\,\\mathrm{cm}\\)</span>, còn thành lon dày <span class=\"math inline\">\\(0{,}05\\,\\mathrm{cm}\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Dùng vi phân ước lượng lượng thiếc trong một lon thiếc kín có đường kính <span class=\"math inline\">\\(8\\,\\mathrm{cm}\\)</span> và chiều cao <span class=\"math inline\">\\(12\\,\\mathrm{cm}\\)</span>, nếu thiếc dày <span class=\"math inline\">\\(0{,}04\\,\\mathrm{cm}\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>Đáy và chiều cao tam giác được đo lần lượt là <span class=\"math inline\">\\(28\\)</span> inch và <span class=\"math inline\">\\(16\\)</span> inch. Giả sử mỗi phép đo có sai số có thể lên đến <span class=\"math inline\">\\(\\varepsilon\\)</span> inch.</p>\n<p>(a) Dùng vi phân ước lượng sai số lớn nhất của diện tích tam giác tính được.</p>\n<p>(b) Sai số diện tích lớn nhất ước lượng là bao nhiêu nếu đáy và chiều cao được đo với sai số không quá <span class=\"math inline\">\\(\\tfrac14\\)</span> inch?</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Bán kính hình trụ tròn xoay được đo là <span class=\"math inline\">\\(2{,}5\\)</span> feet và chiều cao là <span class=\"math inline\">\\(12\\)</span> feet. Giả sử mỗi phép đo có sai số có thể lên đến <span class=\"math inline\">\\(\\varepsilon\\)</span> feet.</p>\n<p>(a) Dùng vi phân ước lượng sai số lớn nhất của thể tích hình trụ tính được.</p>\n<p>(b) Nếu thể tích tính được phải chính xác trong phạm vi một foot khối, hãy xác định giá trị <span class=\"math inline\">\\(\\varepsilon\\)</span> lớn nhất cho phép.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Chỉ số gió lạnh được mô hình hóa bởi hàm <span class=\"math display\">\\[W=13{,}12+0{,}6215T-11{,}37v^{0{,}16}+0{,}3965Tv^{0{,}16},\\]</span> trong đó <span class=\"math inline\">\\(T\\)</span> là nhiệt độ thực tế (<span class=\"math inline\">\\(^\\circ\\mathrm C\\)</span>) và <span class=\"math inline\">\\(v\\)</span> là tốc độ gió (<span class=\"math inline\">\\(\\mathrm{km/h}\\)</span>). Tốc độ gió được đo là <span class=\"math inline\">\\(26\\,\\mathrm{km/h}\\)</span>, với sai số có thể là <span class=\"math inline\">\\(\\pm2\\,\\mathrm{km/h}\\)</span>; nhiệt độ thực tế được đo là <span class=\"math inline\">\\(-11^\\circ\\mathrm C\\)</span>, với sai số có thể là <span class=\"math inline\">\\(\\pm1^\\circ\\mathrm C\\)</span>. Dùng vi phân ước lượng sai số lớn nhất của giá trị <span class=\"math inline\">\\(W\\)</span> tính được do sai số đo <span class=\"math inline\">\\(T,v\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Lực căng <span class=\"math inline\">\\(T\\)</span> trong dây của con quay yo-yo ở hình là <span class=\"math display\">\\[T=\\frac{mgR^2}{2r^2+R^2},\\]</span> trong đó <span class=\"math inline\">\\(m\\)</span> là khối lượng yo-yo và <span class=\"math inline\">\\(g\\)</span> là gia tốc trọng trường. Dùng vi phân ước lượng độ thay đổi lực căng nếu <span class=\"math inline\">\\(R\\)</span> tăng từ <span class=\"math inline\">\\(3\\,\\mathrm{cm}\\)</span> đến <span class=\"math inline\">\\(3{,}1\\,\\mathrm{cm}\\)</span> và <span class=\"math inline\">\\(r\\)</span> tăng từ <span class=\"math inline\">\\(0{,}7\\,\\mathrm{cm}\\)</span> đến <span class=\"math inline\">\\(0{,}8\\,\\mathrm{cm}\\)</span>. Lực căng tăng hay giảm?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-4-069d765f/ex47.png\" alt=\"image\" /><br />\nCon quay yo-yo ở Bài 47.</p>\n</div>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Áp suất, thể tích và nhiệt độ của một mol khí lý tưởng liên hệ bởi phương trình <span class=\"math inline\">\\(PV=8{,}31T\\)</span>, trong đó <span class=\"math inline\">\\(P\\)</span> tính bằng kilopascal, <span class=\"math inline\">\\(V\\)</span> bằng lít, <span class=\"math inline\">\\(T\\)</span> bằng kelvin. Dùng vi phân tìm độ thay đổi xấp xỉ của áp suất nếu thể tích tăng từ <span class=\"math inline\">\\(12\\)</span> lít đến <span class=\"math inline\">\\(12{,}3\\)</span> lít và nhiệt độ giảm từ <span class=\"math inline\">\\(310\\,\\mathrm K\\)</span> xuống <span class=\"math inline\">\\(305\\,\\mathrm K\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(R\\)</span> là điện trở tương đương của ba điện trở <span class=\"math inline\">\\(R_1,R_2,R_3\\)</span> mắc song song, thì <span class=\"math display\">\\[\\frac1R=\\frac1{R_1}+\\frac1{R_2}+\\frac1{R_3}.\\]</span> Các điện trở được đo bằng ôm là <span class=\"math inline\">\\(R_1=25\\,\\Omega\\)</span>, <span class=\"math inline\">\\(R_2=40\\,\\Omega\\)</span>, <span class=\"math inline\">\\(R_3=50\\,\\Omega\\)</span>, với sai số có thể bằng <span class=\"math inline\">\\(0{,}5\\%\\)</span> trong mỗi trường hợp. Hãy ước lượng sai số lớn nhất của giá trị <span class=\"math inline\">\\(R\\)</span> tính được.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Một mô hình diện tích bề mặt cơ thể người là <span class=\"math inline\">\\(S=0{,}1091w^{0{,}425}h^{0{,}725}\\)</span>, trong đó <span class=\"math inline\">\\(w\\)</span> là cân nặng (pound), <span class=\"math inline\">\\(h\\)</span> là chiều cao (inch), <span class=\"math inline\">\\(S\\)</span> tính bằng feet vuông. Nếu sai số đo <span class=\"math inline\">\\(w,h\\)</span> không quá <span class=\"math inline\">\\(2\\%\\)</span>, hãy dùng vi phân ước lượng sai số phần trăm lớn nhất của diện tích bề mặt tính được.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Trong Bài 14.1.39 và Ví dụ 14.3.4, chỉ số khối cơ thể được định nghĩa là <span class=\"math inline\">\\(B(m,h)=m/h^2\\)</span>, trong đó <span class=\"math inline\">\\(m\\)</span> là khối lượng (kilôgam), <span class=\"math inline\">\\(h\\)</span> là chiều cao (mét).</p>\n<p>(a) Xấp xỉ tuyến tính của <span class=\"math inline\">\\(B(m,h)\\)</span> đối với một trẻ có khối lượng <span class=\"math inline\">\\(23\\,\\mathrm{kg}\\)</span> và chiều cao <span class=\"math inline\">\\(1{,}10\\,\\mathrm m\\)</span> là gì?</p>\n<p>(b) Nếu khối lượng trẻ tăng <span class=\"math inline\">\\(1\\,\\mathrm{kg}\\)</span> và chiều cao tăng <span class=\"math inline\">\\(3\\,\\mathrm{cm}\\)</span>, hãy dùng xấp xỉ tuyến tính ước lượng BMI mới. So sánh với BMI mới thực tế.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p>Giả sử cần tìm phương trình mặt phẳng tiếp tuyến với mặt <span class=\"math inline\">\\(S\\)</span> tại <span class=\"math inline\">\\(P(2,1,3)\\)</span>. Bạn không có phương trình của <span class=\"math inline\">\\(S\\)</span>, nhưng biết hai đường cong <span class=\"math display\">\\[\\mathbf r_1(t)=\\langle2+3t,1-t^2,3-4t+t^2\\rangle,\\]</span> <span class=\"math display\">\\[\\mathbf r_2(u)=\\langle1+u^2,2u^3-1,2u+1\\rangle\\]</span> đều nằm trên <span class=\"math inline\">\\(S\\)</span>. Tìm phương trình mặt phẳng tiếp tuyến tại <span class=\"math inline\">\\(P\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p>Chứng minh nếu <span class=\"math inline\">\\(f\\)</span> là hàm hai biến khả vi tại <span class=\"math inline\">\\((a,b)\\)</span>, thì <span class=\"math inline\">\\(f\\)</span> liên tục tại <span class=\"math inline\">\\((a,b)\\)</span>.</p>\n<p><em>Gợi ý:</em> Chứng minh <span class=\"math display\">\\[\\lim_{(\\Delta x,\\Delta y)\\to(0,0)}f(a+\\Delta x,b+\\Delta y)=f(a,b).\\]</span></p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p>(a) Hàm <span class=\"math display\">\\[f(x,y)=\\begin{cases}\\dfrac{xy}{x^2+y^2},&amp;(x,y)\\ne(0,0),\\\\0,&amp;(x,y)=(0,0)\\end{cases}\\]</span> đã được vẽ ở Hình 4. Chứng minh <span class=\"math inline\">\\(f_x(0,0)\\)</span> và <span class=\"math inline\">\\(f_y(0,0)\\)</span> đều tồn tại, nhưng <span class=\"math inline\">\\(f\\)</span> không khả vi tại <span class=\"math inline\">\\((0,0)\\)</span>. [Gợi ý: Dùng kết quả Bài 53.]</p>\n<p>(b) Giải thích vì sao <span class=\"math inline\">\\(f_x,f_y\\)</span> không liên tục tại <span class=\"math inline\">\\((0,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "title": "Dự án ứng dụng — Câu 1",
+      "content": "<p><strong>Dự án ứng dụng — Speedo LZR Racer — Câu 1</strong></p>\n<p>Nhiều tiến bộ công nghệ trong thể thao đã góp phần nâng cao thành tích thi đấu. Một trong những tiến bộ được biết đến nhiều nhất là việc ra mắt bộ đồ bơi Speedo LZR Racer năm 2008. Người ta cho rằng bộ đồ bơi toàn thân này làm giảm lực cản của nước đối với vận động viên. Hình 1 cho thấy số kỷ lục thế giới bị phá ở các nội dung bơi tự do nam và nữ trong bể dài, từ năm 1990 đến 2011.<a href=\"#fn1\" class=\"footnote-ref\" id=\"fnref1\" role=\"doc-noteref\"><sup>1</sup></a> Sự gia tăng mạnh năm 2008, khi bộ đồ được giới thiệu, khiến có người cho rằng những bộ đồ như vậy là một dạng doping công nghệ. Do đó, tất cả đồ bơi toàn thân bị cấm thi đấu từ năm 2010.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-4-069d765f/project01.png\" alt=\"image\" /><br />\nHình 1 (dự án). Số kỷ lục thế giới được lập ở các nội dung bơi tự do nam và nữ trong bể dài, 1990–2011. Chú giải: màu đỏ — nữ; màu xanh — nam; trục đứng — tổng số kỷ lục bị phá.</p>\n</div>\n<p>Có thể ngạc nhiên rằng chỉ một sự giảm lực cản lại tác động lớn đến thành tích như vậy. Ta có thể tìm hiểu điều này bằng một mô hình toán học đơn giản.<a href=\"#fn2\" class=\"footnote-ref\" id=\"fnref2\" role=\"doc-noteref\"><sup>2</sup></a> Tốc độ <span class=\"math inline\">\\(v\\)</span> của một vật được đẩy qua nước được cho bởi <span class=\"math display\">\\[v(P,C)=\\left(\\frac{2P}{kC}\\right)^{1/3},\\]</span> trong đó <span class=\"math inline\">\\(P\\)</span> là công suất dùng để đẩy vật, <span class=\"math inline\">\\(C\\)</span> là hệ số cản và <span class=\"math inline\">\\(k\\)</span> là hằng số dương. Vì vậy, vận động viên có thể tăng tốc độ bơi bằng cách tăng công suất hoặc giảm hệ số cản. Nhưng mỗi cách có hiệu quả đến đâu?</p>\n<p>Để so sánh tác động của việc tăng công suất với việc giảm lực cản, cần so sánh chúng theo một đơn vị chung. Một cách thường dùng là xác định độ thay đổi phần trăm của tốc độ do một độ thay đổi phần trăm cho trước của công suất và lực cản. Nếu biểu diễn phần trăm dưới dạng tỉ phần, khi công suất thay đổi một tỉ phần <span class=\"math inline\">\\(x\\)</span> (tương ứng <span class=\"math inline\">\\(100x\\)</span> phần trăm), <span class=\"math inline\">\\(P\\)</span> thay đổi từ <span class=\"math inline\">\\(P\\)</span> đến <span class=\"math inline\">\\(P+xP\\)</span>. Tương tự, nếu hệ số cản thay đổi một tỉ phần <span class=\"math inline\">\\(y\\)</span>, thì nó thay đổi từ <span class=\"math inline\">\\(C\\)</span> đến <span class=\"math inline\">\\(C+yC\\)</span>. Cuối cùng, độ thay đổi tương đối của tốc độ do cả hai tác động là <span class=\"math display\">\\[\\frac{v(P+xP,C+yC)-v(P,C)}{v(P,C)}.\\tag{1}\\]</span></p>\n<p>Biểu thức 1 cho độ thay đổi tương đối của tốc độ do công suất thay đổi một tỉ phần <span class=\"math inline\">\\(x\\)</span> và lực cản thay đổi một tỉ phần <span class=\"math inline\">\\(y\\)</span>. Chứng minh biểu thức này rút gọn thành hàm <span class=\"math display\">\\[f(x,y)=\\left(\\frac{1+x}{1+y}\\right)^{1/3}-1.\\]</span> Trong bối cảnh đã cho, miền xác định của <span class=\"math inline\">\\(f\\)</span> là gì?</p>\n<section id=\"footnotes\" class=\"footnotes footnotes-end-of-document\" role=\"doc-endnotes\">\n<hr />\n<ol>\n<li id=\"fn1\"><p>L. Foster và cộng sự, “Influence of Full Body Swimsuits on Competitive Performance,” <em>Procedia Engineering</em> 34 (2012): 712–17.<a href=\"#fnref1\" class=\"footnote-back\" role=\"doc-backlink\">↩︎</a></p></li>\n<li id=\"fn2\"><p>Phỏng theo <a href=\"http://plus.maths.org/content/swimming\" class=\"uri\">http://plus.maths.org/content/swimming</a>.<a href=\"#fnref2\" class=\"footnote-back\" role=\"doc-backlink\">↩︎</a></p></li>\n</ol>\n</section>\n"
+    },
+    {
+      "number": 56,
+      "title": "Dự án ứng dụng — Câu 2",
+      "content": "<p><strong>Dự án ứng dụng — Speedo LZR Racer — Câu 2</strong></p>\n<p>Nhiều tiến bộ công nghệ trong thể thao đã góp phần nâng cao thành tích thi đấu. Một trong những tiến bộ được biết đến nhiều nhất là việc ra mắt bộ đồ bơi Speedo LZR Racer năm 2008. Người ta cho rằng bộ đồ bơi toàn thân này làm giảm lực cản của nước đối với vận động viên. Hình 1 cho thấy số kỷ lục thế giới bị phá ở các nội dung bơi tự do nam và nữ trong bể dài, từ năm 1990 đến 2011.<a href=\"#fn1\" class=\"footnote-ref\" id=\"fnref1\" role=\"doc-noteref\"><sup>1</sup></a> Sự gia tăng mạnh năm 2008, khi bộ đồ được giới thiệu, khiến có người cho rằng những bộ đồ như vậy là một dạng doping công nghệ. Do đó, tất cả đồ bơi toàn thân bị cấm thi đấu từ năm 2010.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-4-069d765f/project01.png\" alt=\"image\" /><br />\nHình 1 (dự án). Số kỷ lục thế giới được lập ở các nội dung bơi tự do nam và nữ trong bể dài, 1990–2011. Chú giải: màu đỏ — nữ; màu xanh — nam; trục đứng — tổng số kỷ lục bị phá.</p>\n</div>\n<p>Có thể ngạc nhiên rằng chỉ một sự giảm lực cản lại tác động lớn đến thành tích như vậy. Ta có thể tìm hiểu điều này bằng một mô hình toán học đơn giản.<a href=\"#fn2\" class=\"footnote-ref\" id=\"fnref2\" role=\"doc-noteref\"><sup>2</sup></a> Tốc độ <span class=\"math inline\">\\(v\\)</span> của một vật được đẩy qua nước được cho bởi <span class=\"math display\">\\[v(P,C)=\\left(\\frac{2P}{kC}\\right)^{1/3},\\]</span> trong đó <span class=\"math inline\">\\(P\\)</span> là công suất dùng để đẩy vật, <span class=\"math inline\">\\(C\\)</span> là hệ số cản và <span class=\"math inline\">\\(k\\)</span> là hằng số dương. Vì vậy, vận động viên có thể tăng tốc độ bơi bằng cách tăng công suất hoặc giảm hệ số cản. Nhưng mỗi cách có hiệu quả đến đâu?</p>\n<p>Để so sánh tác động của việc tăng công suất với việc giảm lực cản, cần so sánh chúng theo một đơn vị chung. Một cách thường dùng là xác định độ thay đổi phần trăm của tốc độ do một độ thay đổi phần trăm cho trước của công suất và lực cản. Nếu biểu diễn phần trăm dưới dạng tỉ phần, khi công suất thay đổi một tỉ phần <span class=\"math inline\">\\(x\\)</span> (tương ứng <span class=\"math inline\">\\(100x\\)</span> phần trăm), <span class=\"math inline\">\\(P\\)</span> thay đổi từ <span class=\"math inline\">\\(P\\)</span> đến <span class=\"math inline\">\\(P+xP\\)</span>. Tương tự, nếu hệ số cản thay đổi một tỉ phần <span class=\"math inline\">\\(y\\)</span>, thì nó thay đổi từ <span class=\"math inline\">\\(C\\)</span> đến <span class=\"math inline\">\\(C+yC\\)</span>. Cuối cùng, độ thay đổi tương đối của tốc độ do cả hai tác động là <span class=\"math display\">\\[\\frac{v(P+xP,C+yC)-v(P,C)}{v(P,C)}.\\tag{1}\\]</span></p>\n<p>Giả sử các độ thay đổi có thể có của công suất <span class=\"math inline\">\\(x\\)</span> và lực cản <span class=\"math inline\">\\(y\\)</span> đều nhỏ. Tìm xấp xỉ tuyến tính của hàm <span class=\"math inline\">\\(f(x,y)\\)</span>. Xấp xỉ này cho biết gì về tác động của việc tăng công suất một lượng nhỏ so với giảm lực cản một lượng nhỏ?</p>\n<section id=\"footnotes\" class=\"footnotes footnotes-end-of-document\" role=\"doc-endnotes\">\n<hr />\n<ol>\n<li id=\"fn1\"><p>L. Foster và cộng sự, “Influence of Full Body Swimsuits on Competitive Performance,” <em>Procedia Engineering</em> 34 (2012): 712–17.<a href=\"#fnref1\" class=\"footnote-back\" role=\"doc-backlink\">↩︎</a></p></li>\n<li id=\"fn2\"><p>Phỏng theo <a href=\"http://plus.maths.org/content/swimming\" class=\"uri\">http://plus.maths.org/content/swimming</a>.<a href=\"#fnref2\" class=\"footnote-back\" role=\"doc-backlink\">↩︎</a></p></li>\n</ol>\n</section>\n"
+    },
+    {
+      "number": 57,
+      "title": "Dự án ứng dụng — Câu 3",
+      "content": "<p><strong>Dự án ứng dụng — Speedo LZR Racer — Câu 3</strong></p>\n<p>Nhiều tiến bộ công nghệ trong thể thao đã góp phần nâng cao thành tích thi đấu. Một trong những tiến bộ được biết đến nhiều nhất là việc ra mắt bộ đồ bơi Speedo LZR Racer năm 2008. Người ta cho rằng bộ đồ bơi toàn thân này làm giảm lực cản của nước đối với vận động viên. Hình 1 cho thấy số kỷ lục thế giới bị phá ở các nội dung bơi tự do nam và nữ trong bể dài, từ năm 1990 đến 2011.<a href=\"#fn1\" class=\"footnote-ref\" id=\"fnref1\" role=\"doc-noteref\"><sup>1</sup></a> Sự gia tăng mạnh năm 2008, khi bộ đồ được giới thiệu, khiến có người cho rằng những bộ đồ như vậy là một dạng doping công nghệ. Do đó, tất cả đồ bơi toàn thân bị cấm thi đấu từ năm 2010.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-4-069d765f/project01.png\" alt=\"image\" /><br />\nHình 1 (dự án). Số kỷ lục thế giới được lập ở các nội dung bơi tự do nam và nữ trong bể dài, 1990–2011. Chú giải: màu đỏ — nữ; màu xanh — nam; trục đứng — tổng số kỷ lục bị phá.</p>\n</div>\n<p>Có thể ngạc nhiên rằng chỉ một sự giảm lực cản lại tác động lớn đến thành tích như vậy. Ta có thể tìm hiểu điều này bằng một mô hình toán học đơn giản.<a href=\"#fn2\" class=\"footnote-ref\" id=\"fnref2\" role=\"doc-noteref\"><sup>2</sup></a> Tốc độ <span class=\"math inline\">\\(v\\)</span> của một vật được đẩy qua nước được cho bởi <span class=\"math display\">\\[v(P,C)=\\left(\\frac{2P}{kC}\\right)^{1/3},\\]</span> trong đó <span class=\"math inline\">\\(P\\)</span> là công suất dùng để đẩy vật, <span class=\"math inline\">\\(C\\)</span> là hệ số cản và <span class=\"math inline\">\\(k\\)</span> là hằng số dương. Vì vậy, vận động viên có thể tăng tốc độ bơi bằng cách tăng công suất hoặc giảm hệ số cản. Nhưng mỗi cách có hiệu quả đến đâu?</p>\n<p>Để so sánh tác động của việc tăng công suất với việc giảm lực cản, cần so sánh chúng theo một đơn vị chung. Một cách thường dùng là xác định độ thay đổi phần trăm của tốc độ do một độ thay đổi phần trăm cho trước của công suất và lực cản. Nếu biểu diễn phần trăm dưới dạng tỉ phần, khi công suất thay đổi một tỉ phần <span class=\"math inline\">\\(x\\)</span> (tương ứng <span class=\"math inline\">\\(100x\\)</span> phần trăm), <span class=\"math inline\">\\(P\\)</span> thay đổi từ <span class=\"math inline\">\\(P\\)</span> đến <span class=\"math inline\">\\(P+xP\\)</span>. Tương tự, nếu hệ số cản thay đổi một tỉ phần <span class=\"math inline\">\\(y\\)</span>, thì nó thay đổi từ <span class=\"math inline\">\\(C\\)</span> đến <span class=\"math inline\">\\(C+yC\\)</span>. Cuối cùng, độ thay đổi tương đối của tốc độ do cả hai tác động là <span class=\"math display\">\\[\\frac{v(P+xP,C+yC)-v(P,C)}{v(P,C)}.\\tag{1}\\]</span></p>\n<p>Tính <span class=\"math inline\">\\(f_{xx}(x,y)\\)</span> và <span class=\"math inline\">\\(f_{yy}(x,y)\\)</span>. Dựa vào dấu của các đạo hàm này, xấp xỉ tuyến tính ở Câu 2 cho ước lượng cao hơn hay thấp hơn khi công suất tăng? Khi lực cản giảm thì sao? Dùng câu trả lời giải thích vì sao, đối với những thay đổi công suất hoặc lực cản không quá nhỏ, giảm lực cản hiệu quả hơn.</p>\n<section id=\"footnotes\" class=\"footnotes footnotes-end-of-document\" role=\"doc-endnotes\">\n<hr />\n<ol>\n<li id=\"fn1\"><p>L. Foster và cộng sự, “Influence of Full Body Swimsuits on Competitive Performance,” <em>Procedia Engineering</em> 34 (2012): 712–17.<a href=\"#fnref1\" class=\"footnote-back\" role=\"doc-backlink\">↩︎</a></p></li>\n<li id=\"fn2\"><p>Phỏng theo <a href=\"http://plus.maths.org/content/swimming\" class=\"uri\">http://plus.maths.org/content/swimming</a>.<a href=\"#fnref2\" class=\"footnote-back\" role=\"doc-backlink\">↩︎</a></p></li>\n</ol>\n</section>\n"
+    },
+    {
+      "number": 58,
+      "title": "Dự án ứng dụng — Câu 4",
+      "content": "<p><strong>Dự án ứng dụng — Speedo LZR Racer — Câu 4</strong></p>\n<p>Nhiều tiến bộ công nghệ trong thể thao đã góp phần nâng cao thành tích thi đấu. Một trong những tiến bộ được biết đến nhiều nhất là việc ra mắt bộ đồ bơi Speedo LZR Racer năm 2008. Người ta cho rằng bộ đồ bơi toàn thân này làm giảm lực cản của nước đối với vận động viên. Hình 1 cho thấy số kỷ lục thế giới bị phá ở các nội dung bơi tự do nam và nữ trong bể dài, từ năm 1990 đến 2011.<a href=\"#fn1\" class=\"footnote-ref\" id=\"fnref1\" role=\"doc-noteref\"><sup>1</sup></a> Sự gia tăng mạnh năm 2008, khi bộ đồ được giới thiệu, khiến có người cho rằng những bộ đồ như vậy là một dạng doping công nghệ. Do đó, tất cả đồ bơi toàn thân bị cấm thi đấu từ năm 2010.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-14-4-069d765f/project01.png\" alt=\"image\" /><br />\nHình 1 (dự án). Số kỷ lục thế giới được lập ở các nội dung bơi tự do nam và nữ trong bể dài, 1990–2011. Chú giải: màu đỏ — nữ; màu xanh — nam; trục đứng — tổng số kỷ lục bị phá.</p>\n</div>\n<p>Có thể ngạc nhiên rằng chỉ một sự giảm lực cản lại tác động lớn đến thành tích như vậy. Ta có thể tìm hiểu điều này bằng một mô hình toán học đơn giản.<a href=\"#fn2\" class=\"footnote-ref\" id=\"fnref2\" role=\"doc-noteref\"><sup>2</sup></a> Tốc độ <span class=\"math inline\">\\(v\\)</span> của một vật được đẩy qua nước được cho bởi <span class=\"math display\">\\[v(P,C)=\\left(\\frac{2P}{kC}\\right)^{1/3},\\]</span> trong đó <span class=\"math inline\">\\(P\\)</span> là công suất dùng để đẩy vật, <span class=\"math inline\">\\(C\\)</span> là hệ số cản và <span class=\"math inline\">\\(k\\)</span> là hằng số dương. Vì vậy, vận động viên có thể tăng tốc độ bơi bằng cách tăng công suất hoặc giảm hệ số cản. Nhưng mỗi cách có hiệu quả đến đâu?</p>\n<p>Để so sánh tác động của việc tăng công suất với việc giảm lực cản, cần so sánh chúng theo một đơn vị chung. Một cách thường dùng là xác định độ thay đổi phần trăm của tốc độ do một độ thay đổi phần trăm cho trước của công suất và lực cản. Nếu biểu diễn phần trăm dưới dạng tỉ phần, khi công suất thay đổi một tỉ phần <span class=\"math inline\">\\(x\\)</span> (tương ứng <span class=\"math inline\">\\(100x\\)</span> phần trăm), <span class=\"math inline\">\\(P\\)</span> thay đổi từ <span class=\"math inline\">\\(P\\)</span> đến <span class=\"math inline\">\\(P+xP\\)</span>. Tương tự, nếu hệ số cản thay đổi một tỉ phần <span class=\"math inline\">\\(y\\)</span>, thì nó thay đổi từ <span class=\"math inline\">\\(C\\)</span> đến <span class=\"math inline\">\\(C+yC\\)</span>. Cuối cùng, độ thay đổi tương đối của tốc độ do cả hai tác động là <span class=\"math display\">\\[\\frac{v(P+xP,C+yC)-v(P,C)}{v(P,C)}.\\tag{1}\\]</span></p>\n<p>Vẽ các đường mức của <span class=\"math inline\">\\(f(x,y)\\)</span>. Giải thích hình dạng các đường này liên quan thế nào đến câu trả lời của bạn ở Câu 2 và 3.</p>\n<section id=\"footnotes\" class=\"footnotes footnotes-end-of-document\" role=\"doc-endnotes\">\n<hr />\n<ol>\n<li id=\"fn1\"><p>L. Foster và cộng sự, “Influence of Full Body Swimsuits on Competitive Performance,” <em>Procedia Engineering</em> 34 (2012): 712–17.<a href=\"#fnref1\" class=\"footnote-back\" role=\"doc-backlink\">↩︎</a></p></li>\n<li id=\"fn2\"><p>Phỏng theo <a href=\"http://plus.maths.org/content/swimming\" class=\"uri\">http://plus.maths.org/content/swimming</a>.<a href=\"#fnref2\" class=\"footnote-back\" role=\"doc-backlink\">↩︎</a></p></li>\n</ol>\n</section>\n"
+    }
+  ]
+}

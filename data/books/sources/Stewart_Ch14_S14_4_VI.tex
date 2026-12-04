@@ -1,0 +1,324 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 14 — Đạo hàm riêng; §14.4}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 14. Đạo hàm riêng}\fancyhead[R]{\small §14.4}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\LARGE\bfseries §14.4 — Mặt phẳng tiếp tuyến và xấp xỉ tuyến tính}\end{center}
+Một trong những ý tưởng quan trọng nhất của giải tích một biến là: khi phóng to vùng quanh một điểm trên đồ thị của hàm khả vi, đồ thị trở nên không thể phân biệt với tiếp tuyến, và ta có thể xấp xỉ hàm bằng một hàm tuyến tính (xem §3.10). Ở đây ta phát triển các ý tưởng tương tự trong không gian ba chiều. Khi phóng to vùng quanh một điểm trên mặt là đồ thị của hàm hai biến khả vi, mặt đó ngày càng giống một mặt phẳng (mặt phẳng tiếp tuyến của nó), và ta có thể xấp xỉ hàm bằng một hàm tuyến tính hai biến. Ta cũng mở rộng khái niệm vi phân cho hàm hai biến hoặc nhiều hơn.
+\subsection*{Mặt phẳng tiếp tuyến}
+Giả sử mặt $S$ có phương trình $z=f(x,y)$, trong đó $f$ có các đạo hàm riêng cấp một liên tục, và $P(x_0,y_0,z_0)$ là một điểm trên $S$. Như ở §14.3, gọi $C_1,C_2$ là các đường cong thu được khi cắt $S$ bởi các mặt phẳng đứng $y=y_0$, $x=x_0$. Khi đó $P$ nằm trên cả $C_1$ và $C_2$. Gọi $T_1,T_2$ là các tiếp tuyến với $C_1,C_2$ tại $P$. Khi ấy \textbf{mặt phẳng tiếp tuyến} với $S$ tại $P$ được định nghĩa là mặt phẳng chứa cả hai tiếp tuyến $T_1,T_2$ (Hình 1).
+\fig[.48]{fig01}{Hình 1. Mặt phẳng tiếp tuyến chứa các tiếp tuyến $T_1$ và $T_2$.}
+Ở §14.6, ta sẽ thấy rằng nếu $C$ là một đường cong bất kỳ khác nằm trên $S$ và đi qua $P$, thì tiếp tuyến của nó tại $P$ cũng nằm trong mặt phẳng tiếp tuyến. Vì vậy, có thể hình dung mặt phẳng tiếp tuyến với $S$ tại $P$ gồm tất cả các tiếp tuyến có thể có tại $P$ với các đường cong nằm trên $S$ và đi qua $P$. Mặt phẳng tiếp tuyến là mặt phẳng xấp xỉ sát nhất mặt $S$ ở gần $P$.
+
+Theo Phương trình 12.5.7, mọi mặt phẳng đi qua $P(x_0,y_0,z_0)$ có phương trình dạng
+\[A(x-x_0)+B(y-y_0)+C(z-z_0)=0.\]
+Chia phương trình cho $C$ và đặt $a=-A/C$, $b=-B/C$, ta có thể viết dưới dạng
+\[z-z_0=a(x-x_0)+b(y-y_0).\tag{1}\]
+Nếu Phương trình 1 biểu diễn mặt phẳng tiếp tuyến tại $P$, thì giao tuyến của nó với mặt phẳng $y=y_0$ phải là tiếp tuyến $T_1$. Cho $y=y_0$ trong Phương trình 1, ta được
+\[z-z_0=a(x-x_0),\qquad\text{với }y=y_0,\]
+và nhận ra đây là phương trình đường thẳng (dạng điểm–hệ số góc) có hệ số góc $a$. Nhưng từ §14.3, hệ số góc của tiếp tuyến $T_1$ là $f_x(x_0,y_0)$. Do đó $a=f_x(x_0,y_0)$.
+Tương tự, cho $x=x_0$ trong Phương trình 1, ta được $z-z_0=b(y-y_0)$; phương trình này phải biểu diễn tiếp tuyến $T_2$, nên $b=f_y(x_0,y_0)$.
+
+\par\Needspace{6\baselineskip}
+\textbf{2. Phương trình mặt phẳng tiếp tuyến.} Giả sử $f$ có các đạo hàm riêng liên tục. Phương trình mặt phẳng tiếp tuyến với mặt $z=f(x,y)$ tại $P(x_0,y_0,z_0)$ là
+\[z-z_0=f_x(x_0,y_0)(x-x_0)+f_y(x_0,y_0)(y-y_0).\]
+Chú ý sự tương tự giữa phương trình mặt phẳng tiếp tuyến và phương trình tiếp tuyến $y-y_0=f'(x_0)(x-x_0)$.
+\ex{1} Tìm mặt phẳng tiếp tuyến với paraboloid elliptic $z=2x^2+y^2$ tại $(1,1,3)$.
+\sol Đặt $f(x,y)=2x^2+y^2$. Khi đó
+\[f_x(x,y)=4x,\qquad f_y(x,y)=2y,\]
+\[f_x(1,1)=4,\qquad f_y(1,1)=2.\]
+Công thức (2) cho phương trình mặt phẳng tiếp tuyến tại $(1,1,3)$:
+\[z-3=4(x-1)+2(y-1),\qquad\text{hay }z=4x+2y-3.\]
+Hình 2(a) biểu diễn paraboloid elliptic và mặt phẳng tiếp tuyến của nó tại $(1,1,3)$ vừa tìm trong Ví dụ 1. Ở các phần (b), (c), ta phóng to vùng quanh $(1,1,3)$. Chú ý càng phóng to, đồ thị càng phẳng và càng giống mặt phẳng tiếp tuyến.
+\fig[1]{fig02}{Hình 2. Paraboloid elliptic $z=2x^2+y^2$ dường như trùng với mặt phẳng tiếp tuyến khi phóng to vùng quanh $(1,1,3)$.}
+Trong Hình 3, ta củng cố nhận xét này bằng cách phóng to vùng quanh $(1,1)$ trên bản đồ đường mức của hàm $f(x,y)=2x^2+y^2$. Càng phóng to, các đường mức càng giống những đường thẳng song song cách đều, là đặc trưng của mặt phẳng.
+\fig[.9]{fig03}{Hình 3. Phóng to vùng quanh $(1,1)$ trên bản đồ đường mức của $f(x,y)=2x^2+y^2$.}
+\subsection*{Xấp xỉ tuyến tính}
+Ở Ví dụ 1, ta tìm được phương trình mặt phẳng tiếp tuyến với đồ thị của hàm $f(x,y)=2x^2+y^2$ tại $(1,1,3)$ là $z=4x+2y-3$. Do đó, theo các minh họa ở Hình 2 và 3, hàm tuyến tính hai biến
+\[L(x,y)=4x+2y-3\]
+là một xấp xỉ tốt của $f(x,y)$ khi $(x,y)$ gần $(1,1)$. Hàm $L$ được gọi là \textbf{hàm tuyến tính hóa} của $f$ tại $(1,1)$, và phép xấp xỉ
+\[f(x,y)\approx4x+2y-3\]
+được gọi là \textbf{xấp xỉ tuyến tính} hoặc \textbf{xấp xỉ bằng mặt phẳng tiếp tuyến} của $f$ tại $(1,1)$.
+Chẳng hạn, tại $(1{,}1;0{,}95)$, xấp xỉ tuyến tính cho
+\[f(1{,}1;0{,}95)\approx4(1{,}1)+2(0{,}95)-3=3{,}3,\]
+khá gần giá trị thực $f(1{,}1;0{,}95)=2(1{,}1)^2+(0{,}95)^2=3{,}3225$. Nhưng nếu lấy điểm xa $(1,1)$ hơn, chẳng hạn $(2,3)$, ta không còn có xấp xỉ tốt. Thật vậy, $L(2,3)=11$, còn $f(2,3)=17$.
+
+Tổng quát, từ (2), phương trình mặt phẳng tiếp tuyến với đồ thị của hàm hai biến $f$ tại $(a,b,f(a,b))$ là
+\[z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b).\]
+Hàm tuyến tính có đồ thị là mặt phẳng tiếp tuyến này, cụ thể
+\[L(x,y)=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b),\tag{3}\]
+được gọi là \textbf{hàm tuyến tính hóa} của $f$ tại $(a,b)$; phép xấp xỉ
+\[f(x,y)\approx f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)\tag{4}\]
+được gọi là \textbf{xấp xỉ tuyến tính}, hay \textbf{xấp xỉ bằng mặt phẳng tiếp tuyến}, của $f$ tại $(a,b)$.
+
+Ta đã định nghĩa mặt phẳng tiếp tuyến cho các mặt $z=f(x,y)$ với $f$ có các đạo hàm riêng cấp một liên tục. Điều gì xảy ra nếu $f_x,f_y$ không liên tục? Hình 4 biểu diễn một hàm như thế, có phương trình
+\[f(x,y)=\begin{cases}\dfrac{xy}{x^2+y^2},&(x,y)\ne(0,0),\\0,&(x,y)=(0,0).\end{cases}\]
+\fig[.48]{fig04}{Hình 4. Hàm $f(x,y)=xy/(x^2+y^2)$ khi $(x,y)\ne(0,0)$, và $f(0,0)=0$.}
+Bạn có thể kiểm tra (xem Bài 54) rằng các đạo hàm riêng của hàm này tồn tại tại gốc; thực tế $f_x(0,0)=0$, $f_y(0,0)=0$, nhưng $f_x,f_y$ không liên tục. Xấp xỉ tuyến tính sẽ là $f(x,y)\approx0$, trong khi $f(x,y)=\tfrac12$ tại mọi điểm khác gốc trên đường $y=x$. Như vậy, hàm hai biến có thể có tính chất không tốt dù cả hai đạo hàm riêng đều tồn tại. Để loại trừ kiểu ứng xử này, ta xây dựng khái niệm hàm hai biến khả vi.
+
+Nhớ rằng với hàm một biến $y=f(x)$, nếu $x$ thay đổi từ $a$ đến $a+\Delta x$, ta định nghĩa \textbf{số gia của $y$} là
+\[\Delta y=f(a+\Delta x)-f(a).\]
+Ở Chương 3, ta đã chỉ ra rằng nếu $f$ khả vi tại $a$, thì
+\[\Delta y=f'(a)\,\Delta x+\varepsilon\,\Delta x,\qquad\text{với }\varepsilon\to0\text{ khi }\Delta x\to0.\tag{5}\]
+Đây là Phương trình 3.4.7.
+Bây giờ xét hàm hai biến $z=f(x,y)$, giả sử $x$ thay đổi từ $a$ đến $a+\Delta x$, còn $y$ từ $b$ đến $b+\Delta y$. Khi đó \textbf{số gia tương ứng của $z$} là
+\[\Delta z=f(a+\Delta x,b+\Delta y)-f(a,b).\tag{6}\]
+Như vậy, $\Delta z$ biểu diễn sự thay đổi giá trị của $f$ khi $(x,y)$ thay đổi từ $(a,b)$ đến $(a+\Delta x,b+\Delta y)$. Tương tự (5), ta định nghĩa tính khả vi của hàm hai biến như sau.
+
+\par\Needspace{8\baselineskip}
+\textbf{7. Định nghĩa.} Nếu $z=f(x,y)$, thì $f$ \textbf{khả vi tại $(a,b)$} nếu $\Delta z$ có thể biểu diễn dưới dạng
+\[\Delta z=f_x(a,b)\,\Delta x+f_y(a,b)\,\Delta y+\varepsilon_1\,\Delta x+\varepsilon_2\,\Delta y,\]
+trong đó $\varepsilon_1,\varepsilon_2$ là các hàm của $\Delta x,\Delta y$ sao cho $\varepsilon_1\to0$, $\varepsilon_2\to0$ khi $(\Delta x,\Delta y)\to(0,0)$.
+
+Định nghĩa 7 nói rằng hàm khả vi là hàm mà xấp xỉ tuyến tính (4) là xấp xỉ tốt khi $(x,y)$ gần $(a,b)$. Nói cách khác, mặt phẳng tiếp tuyến xấp xỉ tốt đồ thị của $f$ ở gần tiếp điểm.
+Đôi khi khó dùng trực tiếp Định nghĩa 7 để kiểm tra tính khả vi, nhưng định lý sau cho một điều kiện đủ thuận tiện.
+
+\par\Needspace{5\baselineskip}
+\textbf{8. Định lý.} Nếu các đạo hàm riêng $f_x,f_y$ tồn tại ở gần $(a,b)$ và liên tục tại $(a,b)$, thì $f$ khả vi tại $(a,b)$.
+
+Định lý 8 được chứng minh ở Phụ lục F.
+\ex{2} Chứng minh $f(x,y)=xe^{xy}$ khả vi tại $(1,0)$ và tìm hàm tuyến tính hóa tại đó. Sau đó dùng hàm này xấp xỉ $f(1{,}1;-0{,}1)$.
+\sol Các đạo hàm riêng là
+\[f_x(x,y)=e^{xy}+xye^{xy},\qquad f_y(x,y)=x^2e^{xy},\]
+\[f_x(1,0)=1,\qquad f_y(1,0)=1.\]
+Cả $f_x,f_y$ đều là các hàm liên tục, nên theo Định lý 8, $f$ khả vi. Hàm tuyến tính hóa là
+\[\begin{aligned}L(x,y)&=f(1,0)+f_x(1,0)(x-1)+f_y(1,0)(y-0)\\&=1+1(x-1)+1\cdot y=x+y.\end{aligned}\]
+Xấp xỉ tuyến tính tương ứng là $xe^{xy}\approx x+y$, nên
+\[f(1{,}1;-0{,}1)\approx1{,}1-0{,}1=1.\]
+So sánh với giá trị thực $f(1{,}1;-0{,}1)=1{,}1e^{-0{,}11}\approx0{,}98542$.
+\fig[.48]{fig05}{Hình 5. Đồ thị hàm $f$ và hàm tuyến tính hóa $L$ trong Ví dụ 2.}
+\ex{3} Ở đầu §14.3, ta đã xét chỉ số nhiệt (nhiệt độ cảm nhận) $I$ như hàm của nhiệt độ thực tế $T$ và độ ẩm tương đối $H$, và cho bảng giá trị sau của Cơ quan Khí tượng Quốc gia Hoa Kỳ.
+\begin{center}\begin{minipage}{\linewidth}\centering Độ ẩm tương đối $H$ (\%); nhiệt độ thực tế $T$ ($^\circ\mathrm F$).
+
+\small\begin{tabular}{r|rrrrrrrrr}
+$T\backslash H$&50&55&60&65&70&75&80&85&90\\\hline
+90&96&98&100&103&106&109&112&115&119\\
+92&100&103&105&108&112&115&119&123&128\\
+94&104&107&111&114&118&122&127&132&137\\
+96&109&113&116&121&125&130&135&141&146\\
+98&114&118&123&127&133&138&144&150&157\\
+100&119&124&129&135&141&147&154&161&168\\
+\end{tabular}\end{minipage}\end{center}
+Tìm xấp xỉ tuyến tính của chỉ số nhiệt $I=f(T,H)$ khi $T$ gần $96^\circ\mathrm F$ và $H$ gần $70\%$. Dùng nó ước lượng chỉ số nhiệt khi nhiệt độ thực tế là $97^\circ\mathrm F$ và độ ẩm tương đối bằng $72\%$.
+\sol Từ bảng, $f(96,70)=125$. Ở đầu §14.3, ta dùng các giá trị trong bảng để ước lượng $f_T(96,70)\approx3{,}75$, $f_H(96,70)\approx0{,}9$. Do đó xấp xỉ tuyến tính là
+\[\begin{aligned}f(T,H)&\approx f(96,70)+f_T(96,70)(T-96)+f_H(96,70)(H-70)\\&\approx125+3{,}75(T-96)+0{,}9(H-70).\end{aligned}\]
+Đặc biệt,
+\[f(97,72)\approx125+3{,}75(1)+0{,}9(2)=130{,}55.\]
+Vì vậy, khi $T=97^\circ\mathrm F$, $H=72\%$, chỉ số nhiệt là $I\approx131^\circ\mathrm F$.
+\subsection*{Vi phân}
+Với hàm một biến khả vi $y=f(x)$, ta định nghĩa \textbf{vi phân} $dx$ là một biến độc lập, tức $dx$ có thể nhận giá trị là số thực bất kỳ. Khi đó \textbf{vi phân của $y$} được định nghĩa là
+\[dy=f'(x)\,dx.\tag{9}\]
+(Xem §3.10.) Hình 6 biểu diễn quan hệ giữa số gia $\Delta y$ và vi phân $dy$: $\Delta y$ là độ thay đổi chiều cao của đường cong $y=f(x)$, còn $dy$ là độ thay đổi chiều cao của tiếp tuyến khi $x$ thay đổi một lượng $dx=\Delta x$.
+\fig[.5]{fig06}{Hình 6. Số gia $\Delta y$ của hàm và vi phân $dy$ trên tiếp tuyến $y=f(a)+f'(a)(x-a)$.}
+Với hàm hai biến khả vi $z=f(x,y)$, ta định nghĩa các \textbf{vi phân} $dx,dy$ là các biến độc lập, nghĩa là chúng có thể nhận các giá trị bất kỳ. Khi đó \textbf{vi phân} $dz$, còn gọi là \textbf{vi phân toàn phần}, được định nghĩa bởi
+\[dz=f_x(x,y)\,dx+f_y(x,y)\,dy=\frac{\partial z}{\partial x}\,dx+\frac{\partial z}{\partial y}\,dy.\tag{10}\]
+(So sánh với Phương trình 9.) Đôi khi ký hiệu $df$ được dùng thay cho $dz$.
+Nếu lấy $dx=\Delta x=x-a$, $dy=\Delta y=y-b$ trong Phương trình 10, thì vi phân của $z$ tại $(a,b)$ là
+\[dz=f_x(a,b)(x-a)+f_y(a,b)(y-b).\]
+Vậy với ký hiệu vi phân, xấp xỉ tuyến tính (4) có thể viết là $f(x,y)\approx f(a,b)+dz$.
+
+Hình 7 là minh họa ba chiều tương ứng với Hình 6, cho thấy ý nghĩa hình học của vi phân $dz$ và số gia $\Delta z$: $dz$ là độ thay đổi chiều cao của mặt phẳng tiếp tuyến, còn $\Delta z$ là độ thay đổi chiều cao của mặt $z=f(x,y)$ khi $(x,y)$ thay đổi từ $(a,b)$ đến $(a+\Delta x,b+\Delta y)$.
+\fig[.85]{fig07}{Hình 7. Số gia $\Delta z$ trên mặt $z=f(x,y)$ và vi phân $dz$ trên mặt phẳng tiếp tuyến $z-f(a,b)=f_x(a,b)(x-a)+f_y(a,b)(y-b)$.}
+\ex{4} (a) Nếu $z=f(x,y)=x^2+3xy-y^2$, hãy tìm vi phân $dz$.
+
+(b) Nếu $x$ thay đổi từ $2$ đến $2{,}05$ và $y$ từ $3$ đến $2{,}96$, hãy so sánh $\Delta z$ và $dz$.
+\sol (a) Định nghĩa 10 cho
+\[dz=\frac{\partial z}{\partial x}\,dx+\frac{\partial z}{\partial y}\,dy=(2x+3y)\,dx+(3x-2y)\,dy.\]
+(b) Cho $x=2$, $dx=\Delta x=0{,}05$, $y=3$, $dy=\Delta y=-0{,}04$, ta được
+\[dz=[2(2)+3(3)]\,0{,}05+[3(2)-2(3)](-0{,}04)=0{,}65.\]
+Số gia của $z$ là
+\[\begin{aligned}\Delta z&=f(2{,}05;2{,}96)-f(2,3)\\&=[(2{,}05)^2+3(2{,}05)(2{,}96)-(2{,}96)^2]-[2^2+3(2)(3)-3^2]\\&=0{,}6449.\end{aligned}\]
+Chú ý $\Delta z\approx dz$, nhưng $dz$ dễ tính hơn.
+Trong Ví dụ 4, $dz$ gần $\Delta z$ vì mặt phẳng tiếp tuyến là xấp xỉ tốt của mặt $z=x^2+3xy-y^2$ ở gần $(2,3,13)$ (Hình 8).
+\fig[.5]{fig08}{Hình 8. Mặt $z=x^2+3xy-y^2$ và mặt phẳng tiếp tuyến ở gần $(2,3,13)$.}
+\ex{5} Bán kính đáy và chiều cao của một hình nón tròn xoay được đo lần lượt là $10\,\mathrm{cm}$ và $25\,\mathrm{cm}$, với sai số đo có thể lên đến $\varepsilon\,\mathrm{cm}$ cho mỗi đại lượng.
+
+(a) Dùng vi phân ước lượng sai số lớn nhất trong thể tích tính được của hình nón.
+
+(b) Sai số thể tích lớn nhất ước lượng là bao nhiêu nếu bán kính và chiều cao được đo với sai số không quá $0{,}1\,\mathrm{cm}$?
+\sol (a) Thể tích hình nón có bán kính đáy $r$, chiều cao $h$ là $V=\pi r^2h/3$. Do đó vi phân của $V$ là
+\[dV=\frac{\partial V}{\partial r}\,dr+\frac{\partial V}{\partial h}\,dh=\frac{2\pi rh}3\,dr+\frac{\pi r^2}3\,dh.\]
+Mỗi sai số không quá $\varepsilon\,\mathrm{cm}$, nên $|\Delta r|\le\varepsilon$, $|\Delta h|\le\varepsilon$. Để ước lượng sai số lớn nhất của thể tích, lấy sai số đo lớn nhất của $r$ và $h$. Vì thế cho $dr=\varepsilon$, $dh=\varepsilon$, cùng với $r=10$, $h=25$. Khi đó
+\[\Delta V\approx dV=\frac{500\pi}3\varepsilon+\frac{100\pi}3\varepsilon=200\pi\varepsilon.\]
+Vậy sai số lớn nhất của thể tích tính được vào khoảng $200\pi\varepsilon\,\mathrm{cm^3}$.
+
+(b) Nếu sai số đo lớn nhất là $\varepsilon=0{,}1\,\mathrm{cm}$, thì $dV=200\pi(0{,}1)\approx63$, nên sai số thể tích lớn nhất ước lượng vào khoảng $63\,\mathrm{cm^3}$. (Thể tích đo được của hình nón là $V=\pi(10)^2(25)/3\approx2618$, nên sai số tương đối là $63/2618\approx0{,}024$, hay $2{,}4\%$.)
+\subsection*{Hàm ba biến hoặc nhiều hơn}
+Xấp xỉ tuyến tính, tính khả vi và vi phân có thể được định nghĩa tương tự cho hàm nhiều hơn hai biến. Hàm khả vi được định nghĩa bởi biểu thức tương tự Định nghĩa 7. Đối với các hàm ấy, xấp xỉ tuyến tính là
+\[\begin{aligned}f(x,y,z)\approx{}&f(a,b,c)+f_x(a,b,c)(x-a)\\&+f_y(a,b,c)(y-b)+f_z(a,b,c)(z-c),\end{aligned}\]
+và hàm tuyến tính hóa $L(x,y,z)$ là vế phải của biểu thức này.
+Nếu $w=f(x,y,z)$, thì \textbf{số gia của $w$} là
+\[\Delta w=f(x+\Delta x,y+\Delta y,z+\Delta z)-f(x,y,z).\]
+\textbf{Vi phân} $dw$ được định nghĩa theo các vi phân $dx,dy,dz$ của các biến độc lập bởi
+\[dw=\frac{\partial w}{\partial x}\,dx+\frac{\partial w}{\partial y}\,dy+\frac{\partial w}{\partial z}\,dz.\]
+\ex{6} Kích thước của một hộp chữ nhật được đo là $75\,\mathrm{cm}$, $60\,\mathrm{cm}$ và $40\,\mathrm{cm}$; mỗi phép đo chính xác trong phạm vi $\varepsilon\,\mathrm{cm}$.
+
+(a) Dùng vi phân ước lượng sai số lớn nhất có thể có khi tính thể tích hộp từ các số đo này.
+
+(b) Sai số lớn nhất ước lượng của thể tích tính được là bao nhiêu nếu các số đo kích thước chính xác trong phạm vi $0{,}2\,\mathrm{cm}$?
+\sol (a) Nếu các kích thước hộp là $x,y,z$, thì thể tích là $V=xyz$, nên
+\[dV=\frac{\partial V}{\partial x}\,dx+\frac{\partial V}{\partial y}\,dy+\frac{\partial V}{\partial z}\,dz=yz\,dx+xz\,dy+xy\,dz.\]
+Theo giả thiết, $|\Delta x|\le\varepsilon$, $|\Delta y|\le\varepsilon$, $|\Delta z|\le\varepsilon$. Để ước lượng sai số thể tích lớn nhất, ta dùng $dx=\varepsilon$, $dy=\varepsilon$, $dz=\varepsilon$ cùng với $x=75$, $y=60$, $z=40$:
+\[\Delta V\approx dV=(60)(40)\varepsilon+(75)(40)\varepsilon+(75)(60)\varepsilon=9900\varepsilon.\]
+Như vậy, sai số lớn nhất của thể tích tính được vào khoảng $9900$ lần sai số của mỗi số đo (với các đơn vị đã chọn).
+
+(b) Nếu sai số đo lớn nhất là $\varepsilon=0{,}2\,\mathrm{cm}$, thì $dV=9900(0{,}2)=1980$. Do đó sai số chỉ $0{,}2\,\mathrm{cm}$ khi đo mỗi kích thước có thể dẫn tới sai số khoảng $1980\,\mathrm{cm^3}$ trong thể tích tính được. (Con số này có vẻ lớn, nhưng bạn có thể kiểm tra nó chỉ vào khoảng $1\%$ thể tích hộp.)
+\section*{14.4 — Bài tập}
+\group{1–2.} Cho đồ thị hàm $f$. Tìm phương trình mặt phẳng tiếp tuyến với mặt $z=f(x,y)$ tại điểm được chỉ định.
+\bt{1} $f(x,y)=16-x^2-y^2$; điểm $(2,2,8)$.
+\fig[.43]{ex01}{Đồ thị ở Bài 1: $z=16-x^2-y^2$.}
+\par\Needspace{18\baselineskip}
+\bt{2} $f(x,y)=y^2\sin x$; điểm $(\pi/2,-2,4)$.
+\fig[.43]{ex02}{Đồ thị ở Bài 2: $z=y^2\sin x$.}
+\group{3–10.} Tìm phương trình mặt phẳng tiếp tuyến với mặt đã cho tại điểm được chỉ định.
+\bt{3} $z=2x^2+y^2-5y$; \quad $(1,2,-4)$.
+\bt{4} $z=(x+2)^2-2(y-1)^2-5$; \quad $(2,3,3)$.
+\bt{5} $z=e^{x-y}$; \quad $(2,2,1)$.
+\bt{6} $z=y^2e^x$; \quad $(0,3,9)$.
+\bt{7} $z=2\sqrt y/x$; \quad $(-1,1,-2)$.
+\bt{8} $z=x/y^2$; \quad $(-4,2,-1)$.
+\bt{9} $z=x\sin(x+y)$; \quad $(-1,1,0)$.
+\bt{10} $z=\ln(x-2y)$; \quad $(3,1,0)$.
+\group{11–12.} Vẽ mặt và mặt phẳng tiếp tuyến tại điểm đã cho. (Chọn miền và góc nhìn để quan sát rõ cả mặt lẫn mặt phẳng tiếp tuyến.) Sau đó phóng to cho đến khi không thể phân biệt mặt với mặt phẳng tiếp tuyến. (Dùng công cụ đồ thị.)
+\bt{11} $z=x^2+xy+3y^2$; \quad $(1,1,5)$.
+\bt{12} $z=\sqrt{9+x^2y^2}$; \quad $(2,2,5)$.
+\group{13–14.} Vẽ đồ thị $f$ và mặt phẳng tiếp tuyến tại điểm đã cho. (Dùng máy tính tính các đạo hàm riêng.) Sau đó phóng to cho đến khi không thể phân biệt mặt với mặt phẳng tiếp tuyến.
+\bt{13} $f(x,y)=\dfrac{1+\cos^2(x-y)}{1+\cos^2(x+y)}$; \quad $\left(\dfrac\pi3,\dfrac\pi6,\dfrac74\right)$.
+\bt{14} $f(x,y)=e^{-xy/10}(\sqrt x+\sqrt y+\sqrt{xy})$; \quad $(1,1,3e^{-0{,}1})$.
+\group{15–22.} Giải thích vì sao hàm khả vi tại điểm đã cho. Sau đó tìm hàm tuyến tính hóa $L(x,y)$ tại đó.
+\bt{15} $f(x,y)=x^3y^2$; \quad $(-2,1)$.
+\bt{16} $f(x,y)=y\tan x$; \quad $(\pi/4,2)$.
+\bt{17} $f(x,y)=1+x\ln(xy-5)$; \quad $(2,3)$.
+\bt{18} $f(x,y)=\sqrt{xy}$; \quad $(1,4)$.
+\bt{19} $f(x,y)=x^2e^y$; \quad $(1,0)$.
+\bt{20} $f(x,y)=\dfrac{1+y}{1+x}$; \quad $(1,3)$.
+\bt{21} $f(x,y)=4\arctan(xy)$; \quad $(1,1)$.
+\bt{22} $f(x,y)=y+\sin(x/y)$; \quad $(0,3)$.
+\group{23–24.} Kiểm tra xấp xỉ tuyến tính tại $(0,0)$.
+\bt{23} $e^x\cos(xy)\approx x+1$.
+\bt{24} $\dfrac{y-1}{x+1}\approx x+y-1$.
+\bt{25} Biết $f$ là hàm khả vi với $f(2,5)=6$, $f_x(2,5)=1$, $f_y(2,5)=-1$. Dùng xấp xỉ tuyến tính ước lượng $f(2{,}2;4{,}9)$.
+\bt{26} Tìm xấp xỉ tuyến tính của hàm $f(x,y)=1-xy\cos(\pi y)$ tại $(1,1)$ rồi dùng nó xấp xỉ $f(1{,}02;0{,}97)$. Minh họa bằng cách vẽ đồ thị $f$ và mặt phẳng tiếp tuyến. (Dùng công cụ đồ thị.)
+\bt{27} Tìm xấp xỉ tuyến tính của hàm $f(x,y,z)=\sqrt{x^2+y^2+z^2}$ tại $(3,2,6)$ rồi dùng nó xấp xỉ số $\sqrt{(3{,}02)^2+(1{,}97)^2+(5{,}99)^2}$.
+\par\Needspace{18\baselineskip}
+\bt{28} Độ cao sóng $h$ ngoài biển khơi phụ thuộc vào tốc độ gió $v$ và thời gian $t$ gió thổi với tốc độ ấy. Các giá trị của hàm $h=f(v,t)$ được ghi bằng feet trong bảng sau. Dùng bảng tìm xấp xỉ tuyến tính của hàm độ cao sóng khi $v$ gần $40$ hải lý/giờ và $t$ gần $20$ giờ. Sau đó ước lượng độ cao sóng khi gió đã thổi $24$ giờ với tốc độ $43$ hải lý/giờ.
+\begin{center}\begin{minipage}{\linewidth}\centering Thời gian $t$ (giờ); tốc độ gió $v$ (hải lý/giờ); độ cao sóng $h$ (feet).
+
+\small\begin{tabular}{r|rrrrrrr}
+$v\backslash t$&5&10&15&20&30&40&50\\\hline
+20&5&7&8&8&9&9&9\\
+30&9&13&16&17&18&19&19\\
+40&14&21&25&28&31&33&33\\
+50&19&29&36&40&45&48&50\\
+60&24&37&47&54&62&67&69\\
+\end{tabular}\end{minipage}\end{center}
+\bt{29} Dùng bảng ở Ví dụ 3 tìm xấp xỉ tuyến tính của hàm chỉ số nhiệt khi nhiệt độ thực tế gần $94^\circ\mathrm F$ và độ ẩm tương đối gần $80\%$. Sau đó ước lượng chỉ số nhiệt khi nhiệt độ thực tế là $95^\circ\mathrm F$, độ ẩm tương đối bằng $78\%$.
+\bt{30} Chỉ số gió lạnh $W$ là nhiệt độ cảm nhận khi nhiệt độ thực tế là $T$ và tốc độ gió là $v$, nên có thể viết $W=f(T,v)$. Bảng giá trị sau trích từ Bảng 1 ở §14.1. Dùng bảng tìm xấp xỉ tuyến tính của hàm chỉ số gió lạnh khi $T$ gần $-15^\circ\mathrm C$ và $v$ gần $50\,\mathrm{km/h}$. Sau đó ước lượng chỉ số gió lạnh khi nhiệt độ là $-17^\circ\mathrm C$ và tốc độ gió bằng $55\,\mathrm{km/h}$.
+\begin{center}\begin{minipage}{\linewidth}\centering Tốc độ gió $v$ ($\mathrm{km/h}$); nhiệt độ thực tế $T$ ($^\circ\mathrm C$).
+
+\small\begin{tabular}{r|rrrrrr}
+$T\backslash v$&20&30&40&50&60&70\\\hline
+-10&-18&-20&-21&-22&-23&-23\\
+-15&-24&-26&-27&-29&-30&-30\\
+-20&-30&-33&-34&-35&-36&-37\\
+-25&-37&-39&-41&-42&-43&-44\\
+\end{tabular}\end{minipage}\end{center}
+\group{31–38.} Tìm vi phân của hàm.
+\bt{31} $m=p^5q^3$.
+\bt{32} $z=x\ln(y^2+1)$.
+\bt{33} $z=e^{-2x}\cos(2\pi t)$.
+\bt{34} $u=\sqrt{x^2+3y^2}$.
+\bt{35} $H=x^2y^4+y^3z^5$.
+\bt{36} $w=xze^{-y^2-z^2}$.
+\bt{37} $R=\alpha\beta^2\cos\gamma$.
+\bt{38} $T=\dfrac{v}{1+uvw}$.
+\bt{39} Nếu $z=5x^2+y^2$ và $(x,y)$ thay đổi từ $(1,2)$ đến $(1{,}05;2{,}1)$, hãy so sánh $\Delta z$ và $dz$.
+\bt{40} Nếu $z=x^2-xy+3y^2$ và $(x,y)$ thay đổi từ $(3,-1)$ đến $(2{,}96;-0{,}95)$, hãy so sánh $\Delta z$ và $dz$.
+\bt{41} Chiều dài và chiều rộng hình chữ nhật được đo lần lượt là $30\,\mathrm{cm}$ và $24\,\mathrm{cm}$, với sai số đo mỗi đại lượng không quá $0{,}1\,\mathrm{cm}$. Dùng vi phân ước lượng sai số lớn nhất của diện tích tính được.
+\bt{42} Dùng vi phân ước lượng lượng kim loại trong một lon hình trụ kín cao $10\,\mathrm{cm}$, đường kính $4\,\mathrm{cm}$, nếu kim loại ở nắp và đáy dày $0{,}1\,\mathrm{cm}$, còn thành lon dày $0{,}05\,\mathrm{cm}$.
+\bt{43} Dùng vi phân ước lượng lượng thiếc trong một lon thiếc kín có đường kính $8\,\mathrm{cm}$ và chiều cao $12\,\mathrm{cm}$, nếu thiếc dày $0{,}04\,\mathrm{cm}$.
+\bt{44} Đáy và chiều cao tam giác được đo lần lượt là $28$ inch và $16$ inch. Giả sử mỗi phép đo có sai số có thể lên đến $\varepsilon$ inch.
+
+(a) Dùng vi phân ước lượng sai số lớn nhất của diện tích tam giác tính được.
+
+(b) Sai số diện tích lớn nhất ước lượng là bao nhiêu nếu đáy và chiều cao được đo với sai số không quá $\tfrac14$ inch?
+\bt{45} Bán kính hình trụ tròn xoay được đo là $2{,}5$ feet và chiều cao là $12$ feet. Giả sử mỗi phép đo có sai số có thể lên đến $\varepsilon$ feet.
+
+(a) Dùng vi phân ước lượng sai số lớn nhất của thể tích hình trụ tính được.
+
+(b) Nếu thể tích tính được phải chính xác trong phạm vi một foot khối, hãy xác định giá trị $\varepsilon$ lớn nhất cho phép.
+\bt{46} Chỉ số gió lạnh được mô hình hóa bởi hàm
+\[W=13{,}12+0{,}6215T-11{,}37v^{0{,}16}+0{,}3965Tv^{0{,}16},\]
+trong đó $T$ là nhiệt độ thực tế ($^\circ\mathrm C$) và $v$ là tốc độ gió ($\mathrm{km/h}$). Tốc độ gió được đo là $26\,\mathrm{km/h}$, với sai số có thể là $\pm2\,\mathrm{km/h}$; nhiệt độ thực tế được đo là $-11^\circ\mathrm C$, với sai số có thể là $\pm1^\circ\mathrm C$. Dùng vi phân ước lượng sai số lớn nhất của giá trị $W$ tính được do sai số đo $T,v$.
+\bt{47} Lực căng $T$ trong dây của con quay yo-yo ở hình là
+\[T=\frac{mgR^2}{2r^2+R^2},\]
+trong đó $m$ là khối lượng yo-yo và $g$ là gia tốc trọng trường. Dùng vi phân ước lượng độ thay đổi lực căng nếu $R$ tăng từ $3\,\mathrm{cm}$ đến $3{,}1\,\mathrm{cm}$ và $r$ tăng từ $0{,}7\,\mathrm{cm}$ đến $0{,}8\,\mathrm{cm}$. Lực căng tăng hay giảm?
+\fig[.23]{ex47}{Con quay yo-yo ở Bài 47.}
+\bt{48} Áp suất, thể tích và nhiệt độ của một mol khí lý tưởng liên hệ bởi phương trình $PV=8{,}31T$, trong đó $P$ tính bằng kilopascal, $V$ bằng lít, $T$ bằng kelvin. Dùng vi phân tìm độ thay đổi xấp xỉ của áp suất nếu thể tích tăng từ $12$ lít đến $12{,}3$ lít và nhiệt độ giảm từ $310\,\mathrm K$ xuống $305\,\mathrm K$.
+\bt{49} Nếu $R$ là điện trở tương đương của ba điện trở $R_1,R_2,R_3$ mắc song song, thì
+\[\frac1R=\frac1{R_1}+\frac1{R_2}+\frac1{R_3}.\]
+Các điện trở được đo bằng ôm là $R_1=25\,\Omega$, $R_2=40\,\Omega$, $R_3=50\,\Omega$, với sai số có thể bằng $0{,}5\%$ trong mỗi trường hợp. Hãy ước lượng sai số lớn nhất của giá trị $R$ tính được.
+\bt{50} Một mô hình diện tích bề mặt cơ thể người là $S=0{,}1091w^{0{,}425}h^{0{,}725}$, trong đó $w$ là cân nặng (pound), $h$ là chiều cao (inch), $S$ tính bằng feet vuông. Nếu sai số đo $w,h$ không quá $2\%$, hãy dùng vi phân ước lượng sai số phần trăm lớn nhất của diện tích bề mặt tính được.
+\bt{51} Trong Bài 14.1.39 và Ví dụ 14.3.4, chỉ số khối cơ thể được định nghĩa là $B(m,h)=m/h^2$, trong đó $m$ là khối lượng (kilôgam), $h$ là chiều cao (mét).
+
+(a) Xấp xỉ tuyến tính của $B(m,h)$ đối với một trẻ có khối lượng $23\,\mathrm{kg}$ và chiều cao $1{,}10\,\mathrm m$ là gì?
+
+(b) Nếu khối lượng trẻ tăng $1\,\mathrm{kg}$ và chiều cao tăng $3\,\mathrm{cm}$, hãy dùng xấp xỉ tuyến tính ước lượng BMI mới. So sánh với BMI mới thực tế.
+\bt{52} Giả sử cần tìm phương trình mặt phẳng tiếp tuyến với mặt $S$ tại $P(2,1,3)$. Bạn không có phương trình của $S$, nhưng biết hai đường cong
+\[\mathbf r_1(t)=\langle2+3t,1-t^2,3-4t+t^2\rangle,\]
+\[\mathbf r_2(u)=\langle1+u^2,2u^3-1,2u+1\rangle\]
+đều nằm trên $S$. Tìm phương trình mặt phẳng tiếp tuyến tại $P$.
+\bt{53} Chứng minh nếu $f$ là hàm hai biến khả vi tại $(a,b)$, thì $f$ liên tục tại $(a,b)$.
+
+\textit{Gợi ý:} Chứng minh
+\[\lim_{(\Delta x,\Delta y)\to(0,0)}f(a+\Delta x,b+\Delta y)=f(a,b).\]
+\bt{54} (a) Hàm
+\[f(x,y)=\begin{cases}\dfrac{xy}{x^2+y^2},&(x,y)\ne(0,0),\\0,&(x,y)=(0,0)\end{cases}\]
+đã được vẽ ở Hình 4. Chứng minh $f_x(0,0)$ và $f_y(0,0)$ đều tồn tại, nhưng $f$ không khả vi tại $(0,0)$. [Gợi ý: Dùng kết quả Bài 53.]
+
+(b) Giải thích vì sao $f_x,f_y$ không liên tục tại $(0,0)$.
+\clearpage
+\section*{Dự án ứng dụng — Speedo LZR Racer}
+Nhiều tiến bộ công nghệ trong thể thao đã góp phần nâng cao thành tích thi đấu. Một trong những tiến bộ được biết đến nhiều nhất là việc ra mắt bộ đồ bơi Speedo LZR Racer năm 2008. Người ta cho rằng bộ đồ bơi toàn thân này làm giảm lực cản của nước đối với vận động viên. Hình 1 cho thấy số kỷ lục thế giới bị phá ở các nội dung bơi tự do nam và nữ trong bể dài, từ năm 1990 đến 2011.\footnote{L. Foster và cộng sự, “Influence of Full Body Swimsuits on Competitive Performance,” \textit{Procedia Engineering} 34 (2012): 712–17.} Sự gia tăng mạnh năm 2008, khi bộ đồ được giới thiệu, khiến có người cho rằng những bộ đồ như vậy là một dạng doping công nghệ. Do đó, tất cả đồ bơi toàn thân bị cấm thi đấu từ năm 2010.
+\fig[1]{project01}{Hình 1 (dự án). Số kỷ lục thế giới được lập ở các nội dung bơi tự do nam và nữ trong bể dài, 1990–2011. Chú giải: màu đỏ — nữ; màu xanh — nam; trục đứng — tổng số kỷ lục bị phá.}
+Có thể ngạc nhiên rằng chỉ một sự giảm lực cản lại tác động lớn đến thành tích như vậy. Ta có thể tìm hiểu điều này bằng một mô hình toán học đơn giản.\footnote{Phỏng theo \url{http://plus.maths.org/content/swimming}.}
+Tốc độ $v$ của một vật được đẩy qua nước được cho bởi
+\[v(P,C)=\left(\frac{2P}{kC}\right)^{1/3},\]
+trong đó $P$ là công suất dùng để đẩy vật, $C$ là hệ số cản và $k$ là hằng số dương. Vì vậy, vận động viên có thể tăng tốc độ bơi bằng cách tăng công suất hoặc giảm hệ số cản. Nhưng mỗi cách có hiệu quả đến đâu?
+
+Để so sánh tác động của việc tăng công suất với việc giảm lực cản, cần so sánh chúng theo một đơn vị chung. Một cách thường dùng là xác định độ thay đổi phần trăm của tốc độ do một độ thay đổi phần trăm cho trước của công suất và lực cản.
+Nếu biểu diễn phần trăm dưới dạng tỉ phần, khi công suất thay đổi một tỉ phần $x$ (tương ứng $100x$ phần trăm), $P$ thay đổi từ $P$ đến $P+xP$. Tương tự, nếu hệ số cản thay đổi một tỉ phần $y$, thì nó thay đổi từ $C$ đến $C+yC$. Cuối cùng, độ thay đổi tương đối của tốc độ do cả hai tác động là
+\[\frac{v(P+xP,C+yC)-v(P,C)}{v(P,C)}.\tag{1}\]
+\textbf{1.} Biểu thức 1 cho độ thay đổi tương đối của tốc độ do công suất thay đổi một tỉ phần $x$ và lực cản thay đổi một tỉ phần $y$. Chứng minh biểu thức này rút gọn thành hàm
+\[f(x,y)=\left(\frac{1+x}{1+y}\right)^{1/3}-1.\]
+Trong bối cảnh đã cho, miền xác định của $f$ là gì?
+
+\textbf{2.} Giả sử các độ thay đổi có thể có của công suất $x$ và lực cản $y$ đều nhỏ. Tìm xấp xỉ tuyến tính của hàm $f(x,y)$. Xấp xỉ này cho biết gì về tác động của việc tăng công suất một lượng nhỏ so với giảm lực cản một lượng nhỏ?
+
+\textbf{3.} Tính $f_{xx}(x,y)$ và $f_{yy}(x,y)$. Dựa vào dấu của các đạo hàm này, xấp xỉ tuyến tính ở Câu 2 cho ước lượng cao hơn hay thấp hơn khi công suất tăng? Khi lực cản giảm thì sao? Dùng câu trả lời giải thích vì sao, đối với những thay đổi công suất hoặc lực cản không quá nhỏ, giảm lực cản hiệu quả hơn.
+
+\textbf{4.} Vẽ các đường mức của $f(x,y)$. Giải thích hình dạng các đường này liên quan thế nào đến câu trả lời của bạn ở Câu 2 và 3.
+
+\end{document}
