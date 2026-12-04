@@ -1,0 +1,88 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 13 — Hàm vectơ; Bài toán nâng cao}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{2pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 13. Hàm vectơ}\fancyhead[R]{\small Bài toán nâng cao}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\renewcommand{\kn}[1]{\par\Needspace{2\baselineskip}\noindent\textbf{#1.}\ }
+\renewcommand{\ds}[1]{\par\Needspace{2\baselineskip}\noindent\textbf{#1.}\ }
+\AtBeginDocument{\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}}
+\begin{document}
+\begin{center}{\LARGE\bfseries Bài toán nâng cao — Problems Plus}\\[4pt]{\large Chương 13 — Hàm vectơ}\end{center}
+\bt{1} Một chất điểm $P$ chuyển động với tốc độ góc không đổi $\omega$ trên đường tròn có tâm tại gốc tọa độ và bán kính $R$. Ta nói chất điểm thực hiện \textbf{chuyển động tròn đều}. Giả sử chuyển động ngược chiều kim đồng hồ và chất điểm ở vị trí $(R,0)$ khi $t=0$. Vectơ vị trí tại thời điểm $t\ge0$ là
+\[\mathbf r(t)=R\cos\omega t\,\mathbf i+R\sin\omega t\,\mathbf j.\]
+(a) Tìm vectơ vận tốc $\mathbf v$ và chứng minh $\mathbf v\cdot\mathbf r=0$. Kết luận rằng $\mathbf v$ tiếp tuyến với đường tròn và chỉ theo hướng chuyển động.
+
+(b) Chứng minh tốc độ $|\mathbf v|$ của chất điểm là hằng số $\omega R$. \textbf{Chu kỳ} $T$ là thời gian cần để chất điểm đi hết một vòng. Suy ra
+\[T=\frac{2\pi R}{|\mathbf v|}=\frac{2\pi}{\omega}.\]
+(c) Tìm vectơ gia tốc $\mathbf a$. Chứng minh rằng nó tỉ lệ với $\mathbf r$ và hướng về gốc tọa độ. Gia tốc có tính chất này được gọi là \textbf{gia tốc hướng tâm}. Chứng minh độ lớn của vectơ gia tốc là $|\mathbf a|=R\omega^2$.
+
+(d) Giả sử chất điểm có khối lượng $m$. Chứng minh độ lớn của lực $\mathbf F$ cần thiết để tạo ra chuyển động này, gọi là \textbf{lực hướng tâm}, là
+\[|\mathbf F|=\frac{m|\mathbf v|^2}{R}.\]
+\fig[0.34]{ex01}{Hình dùng trong Bài toán 1.}
+\bt{2} Một khúc cua tròn bán kính $R$ trên đường cao tốc được làm nghiêng một góc $\theta$ để ô tô có thể qua cua an toàn mà không trượt ngay cả khi không có ma sát giữa mặt đường và lốp xe. Chẳng hạn, ma sát có thể mất đi khi mặt đường phủ một lớp nước hoặc băng. \textbf{Tốc độ định mức} $v_R$ của khúc cua là tốc độ lớn nhất mà ô tô có thể đạt được mà không trượt. Giả sử ô tô khối lượng $m$ đi qua khúc cua với tốc độ định mức $v_R$. Có hai lực tác dụng lên xe: trọng lực theo phương thẳng đứng có độ lớn $mg$ và lực $\mathbf F$ do mặt đường tác dụng, vuông góc với mặt đường (xem hình).
+Thành phần thẳng đứng của $\mathbf F$ cân bằng trọng lượng của xe, nên $|\mathbf F|\cos\theta=mg$. Thành phần nằm ngang của $\mathbf F$ tạo lực hướng tâm, nên theo định luật II Newton và phần (d) của Bài toán 1,
+\[|\mathbf F|\sin\theta=\frac{mv_R^2}{R}.\]
+(a) Chứng minh $v_R^2=Rg\tan\theta$.
+
+(b) Tìm tốc độ định mức của khúc cua tròn bán kính $400\ \mathrm{ft}$, có góc nghiêng $12^\circ$.
+
+(c) Giả sử các kỹ sư thiết kế muốn giữ góc nghiêng $12^\circ$, nhưng tăng tốc độ định mức thêm $50\%$. Bán kính khúc cua cần bằng bao nhiêu?
+\fig[0.35]{ex02}{Hình dùng trong Bài toán 2.}
+\bt{3} Một vật được phóng từ gốc tọa độ với góc nâng $\alpha$ và tốc độ ban đầu $v_0$. Giả sử bỏ qua sức cản không khí và vật chỉ chịu tác dụng của trọng lực, với gia tốc trọng trường $g$. Trong Ví dụ 13.4.5, ta đã chỉ ra vectơ vị trí của vật là
+\[\mathbf r(t)=(v_0\cos\alpha)t\,\mathbf i+\left[(v_0\sin\alpha)t-\frac12gt^2\right]\mathbf j.\]
+Ta cũng đã chỉ ra rằng khoảng cách theo phương ngang lớn nhất đạt được khi $\alpha=45^\circ$, và khi đó tầm xa là $R=v_0^2/g$.
+
+(a) Cần phóng vật với góc nào để đạt độ cao lớn nhất, và độ cao lớn nhất đó bằng bao nhiêu?
+
+(b) Giữ cố định tốc độ ban đầu $v_0$ và xét parabol $x^2+2Ry-R^2=0$, có đồ thị như hình. Chứng minh rằng vật phóng có thể bắn trúng mọi mục tiêu ở bên trong hoặc trên biên của miền giới hạn bởi parabol và trục $x$, nhưng không thể bắn trúng bất kỳ mục tiêu nào bên ngoài miền này.
+\fig[0.42]{ex03ab}{Hình dùng trong Bài toán 3(a)–(b).}
+(c) Giả sử nòng súng được nâng lên góc $\alpha$ để ngắm một mục tiêu treo ở độ cao $h$, ngay phía trên điểm cách súng một khoảng ngang $D$ (xem hình). Mục tiêu được thả đúng lúc súng khai hỏa. Chứng minh rằng vật phóng luôn trúng mục tiêu, bất kể giá trị $v_0$, miễn là vật không chạm đất ``trước'' vị trí cách súng $D$.
+\fig[0.38]{ex03c}{Hình dùng trong Bài toán 3(c).}
+\bt{4} (a) Một vật được phóng từ gốc tọa độ xuống một mặt phẳng nghiêng tạo góc $\theta$ với phương ngang. Góc nâng của súng và tốc độ ban đầu của vật lần lượt là $\alpha$ và $v_0$. Tìm vectơ vị trí của vật và các phương trình tham số của quỹ đạo theo thời gian $t$. (Bỏ qua sức cản không khí.)
+
+(b) Chứng minh góc nâng $\alpha$ làm tầm xa xuống dốc lớn nhất là góc ứng với hướng nằm chính giữa mặt phẳng nghiêng và phương thẳng đứng.
+
+(c) Giả sử vật được phóng lên một mặt phẳng nghiêng có góc nghiêng $\theta$. Chứng minh rằng để tầm xa lên dốc lớn nhất, cần phóng vật theo hướng nằm chính giữa mặt phẳng nghiêng và phương thẳng đứng.
+
+(d) Trong một bài báo trình bày năm 1686, Edmond Halley đã tổng kết các định luật về hấp dẫn và chuyển động của vật phóng, rồi áp dụng chúng vào thuật bắn pháo. Một bài toán ông nêu ra là phóng vật để bắn trúng mục tiêu cách một khoảng $R$ dọc theo chiều lên của mặt phẳng nghiêng. Chứng minh góc phóng để bắn trúng mục tiêu với năng lượng nhỏ nhất cũng chính là góc trong phần (c). (Dùng dữ kiện năng lượng cần để phóng vật tỉ lệ với bình phương tốc độ ban đầu, nên cực tiểu hóa năng lượng tương đương với cực tiểu hóa tốc độ ban đầu.)
+\fig[0.38]{ex04}{Hình dùng trong Bài toán 4.}
+\bt{5} Một quả bóng lăn khỏi bàn với tốc độ $2\ \mathrm{ft/s}$. Bàn cao $3{,}5\ \mathrm{ft}$.
+
+(a) Xác định điểm bóng chạm sàn và tìm tốc độ tại thời điểm va chạm.
+
+(b) Tìm góc $\theta$ giữa quỹ đạo của bóng và đường thẳng đứng qua điểm va chạm (xem hình).
+
+(c) Giả sử bóng nảy khỏi sàn với góc bằng góc khi chạm sàn, nhưng mất $20\%$ tốc độ do năng lượng bị bóng hấp thụ khi va chạm. Bóng chạm sàn lần thứ hai ở đâu?
+\fig[0.38]{ex05}{Hình dùng trong Bài toán 5.}
+\bt{6} Tìm độ cong của đường cong có phương trình tham số
+\[x=\int_0^t\sin\left(\frac12\pi\theta^2\right)\,d\theta,\qquad
+ y=\int_0^t\cos\left(\frac12\pi\theta^2\right)\,d\theta.\]
+\bt{7} Nếu vật được phóng với góc nâng $\alpha$ và tốc độ ban đầu $v$, thì phương trình tham số của quỹ đạo là
+\[x=(v\cos\alpha)t,\qquad y=(v\sin\alpha)t-\frac12gt^2.\]
+(Xem Ví dụ 13.4.5.) Ta biết tầm xa (khoảng cách theo phương ngang) lớn nhất khi $\alpha=45^\circ$. Giá trị nào của $\alpha$ làm tổng quãng đường vật đi được lớn nhất? (Cho kết quả làm tròn đến độ gần nhất. Dùng công nghệ.)
+\bt{8} Một dây cáp có bán kính $r$, dài $L$, được quấn quanh một ống cuộn bán kính $R$ mà không chồng lên nhau. Chiều dài ngắn nhất dọc theo ống cuộn được dây cáp phủ là bao nhiêu?
+\bt{9} Chứng minh rằng đường cong có phương trình vectơ
+\[\mathbf r(t)=\langle a_1t^2+b_1t+c_1,\ a_2t^2+b_2t+c_2,\ a_3t^2+b_3t+c_3\rangle\]
+nằm trong một mặt phẳng và tìm một phương trình của mặt phẳng đó.
+
+\end{document}
