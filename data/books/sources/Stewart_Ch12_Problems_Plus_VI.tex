@@ -1,0 +1,73 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; Bài toán nâng cao}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small Bài toán nâng cao}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries Bài toán nâng cao — Problems Plus}\\[4pt]{\large Chương 12. Vectơ và hình học không gian}\end{center}
+\bt{1} Một chiếc hộp hình lập phương có mỗi cạnh dài $1$ m. Trong hộp có chín quả cầu cùng bán kính $r$. Tâm của một quả cầu trùng với tâm hình lập phương và quả cầu ấy tiếp xúc với tám quả cầu còn lại. Mỗi quả cầu trong tám quả còn lại tiếp xúc với ba mặt của hộp. Như vậy, các quả cầu được xếp khít trong hộp (xem hình). Tìm $r$. (Nếu gặp khó khăn với bài toán này, hãy đọc chiến lược giải toán mang tên \textit{Sử dụng phép tương tự} trong phần Các nguyên tắc giải toán sau Chương 1.)
+\fig[.32]{problem01}{Hình cho Bài toán 1. Hộp hình lập phương có cạnh $1$ m chứa chín quả cầu bằng nhau.}
+\bt{2} Gọi $B$ là một khối hộp chữ nhật có chiều dài $L$, chiều rộng $W$ và chiều cao $H$. Gọi $S$ là tập hợp tất cả các điểm có khoảng cách không quá $1$ đến ít nhất một điểm thuộc $B$. Biểu diễn thể tích của $S$ theo $L$, $W$ và $H$.
+\bt{3} Gọi $L$ là giao tuyến của các mặt phẳng $cx+y+z=c$ và $x-cy+cz=-1$, trong đó $c$ là một số thực.
+
+(a) Tìm phương trình chính tắc của $L$.
+
+(b) Khi số $c$ thay đổi, đường thẳng $L$ quét nên một mặt $S$. Tìm phương trình của đường giao giữa $S$ và mặt phẳng nằm ngang $z=t$ (thiết diện của $S$ trong mặt phẳng $z=t$).
+
+(c) Tìm thể tích khối giới hạn bởi $S$ và các mặt phẳng $z=0$, $z=1$.
+\bt{4} Một máy bay có thể bay với tốc độ $180$ km/h trong không khí lặng gió. Phi công cất cánh từ một sân bay và điều khiển máy bay hướng chính Bắc theo la bàn của máy bay. Sau $30$ phút bay, phi công nhận thấy rằng do gió, máy bay thực tế đã di chuyển được $80$ km theo hướng N$\,5^\circ\,$E (lệch $5^\circ$ về phía Đông so với hướng Bắc).
+
+(a) Vận tốc của gió là bao nhiêu?
+
+(b) Phi công lẽ ra phải điều khiển máy bay theo hướng nào để đến được địa điểm dự định?
+\bt{5} Giả sử $\mathbf v_1$ và $\mathbf v_2$ là các vectơ với $|\mathbf v_1|=2$, $|\mathbf v_2|=3$ và $\mathbf v_1\cdot\mathbf v_2=5$. Đặt
+\[\mathbf v_3=\operatorname{proj}_{\mathbf v_1}\mathbf v_2,\qquad
+\mathbf v_4=\operatorname{proj}_{\mathbf v_2}\mathbf v_3,\qquad
+\mathbf v_5=\operatorname{proj}_{\mathbf v_3}\mathbf v_4,\quad\ldots\]
+Tính $\displaystyle\sum_{n=1}^{\infty}|\mathbf v_n|$.
+\bt{6} Tìm phương trình của mặt cầu lớn nhất đi qua điểm $(-1,1,4)$ và có tính chất: mọi điểm $(x,y,z)$ nằm bên trong mặt cầu đều thỏa mãn điều kiện
+\[x^2+y^2+z^2<136+2(x+2y+3z).\]
+\bt{7} Giả sử một khối vật có khối lượng $m$ được đặt trên một mặt phẳng nghiêng như trong hình. Ma sát làm chậm chuyển động đi xuống của vật trên mặt phẳng; nếu $\theta$ không quá lớn thì ma sát sẽ ngăn vật chuyển động. Các lực tác dụng lên vật gồm: trọng lực $\mathbf W$, với $|\mathbf W|=mg$ ($g$ là gia tốc trọng trường); lực pháp tuyến $\mathbf N$ (thành phần pháp tuyến của phản lực do mặt phẳng tác dụng lên vật), với $|\mathbf N|=n$; và lực ma sát $\mathbf F$, tác dụng song song với mặt phẳng nghiêng, ngược chiều chuyển động. Nếu vật đang đứng yên và $\theta$ tăng thì $|\mathbf F|$ cũng phải tăng, cho đến khi đạt giá trị cực đại; vượt quá giá trị ấy, vật bắt đầu trượt. Tại góc này, ký hiệu là $\theta_s$, người ta quan sát thấy $|\mathbf F|$ tỉ lệ với $n$. Vì vậy, khi $|\mathbf F|$ đạt cực đại, ta có thể viết $|\mathbf F|=\mu_s n$, trong đó $\mu_s$ được gọi là \textbf{hệ số ma sát tĩnh} và phụ thuộc vào các vật liệu tiếp xúc.
+\fig[.34]{problem07}{Hình cho Bài toán 7. Các lực $\mathbf N$, $\mathbf F$, $\mathbf W$ tác dụng lên vật trên mặt phẳng nghiêng góc $\theta$.}
+(a) Nhận xét rằng $\mathbf N+\mathbf F+\mathbf W=\mathbf0$, rồi suy ra $\mu_s=\tan\theta_s$.
+
+(b) Giả sử khi $\theta>\theta_s$, một ngoại lực bổ sung $\mathbf H$ được tác dụng lên vật theo phương ngang từ bên trái, và đặt $|\mathbf H|=h$. Nếu $h$ nhỏ, vật vẫn có thể trượt xuống mặt phẳng; nếu $h$ đủ lớn, vật sẽ chuyển động lên mặt phẳng. Gọi $h_{\min}$ là giá trị nhỏ nhất của $h$ cho phép vật tiếp tục đứng yên (khi đó $|\mathbf F|$ đạt cực đại).
+
+Chọn các trục tọa độ sao cho $\mathbf F$ nằm dọc theo trục $x$, phân tích mỗi lực thành các thành phần song song và vuông góc với mặt phẳng nghiêng, rồi chứng minh rằng
+\[h_{\min}\sin\theta+mg\cos\theta=n\]
+và
+\[h_{\min}\cos\theta+\mu_s n=mg\sin\theta.\]
+(c) Chứng minh rằng
+\[h_{\min}=mg\tan(\theta-\theta_s).\]
+Phương trình này có vẻ hợp lý không? Nó có hợp lý khi $\theta=\theta_s$ không? Nó có hợp lý khi $\theta\to90^\circ$ không? Giải thích.
+
+(d) Gọi $h_{\max}$ là giá trị lớn nhất của $h$ cho phép vật tiếp tục đứng yên. (Khi đó $\mathbf F$ hướng theo chiều nào?) Chứng minh rằng
+\[h_{\max}=mg\tan(\theta+\theta_s).\]
+Phương trình này có vẻ hợp lý không? Giải thích.
+\bt{8} Một khối có các tính chất sau. Khi được chiếu sáng bởi các tia song song với trục $z$, bóng của nó là một hình tròn. Nếu các tia song song với trục $y$, bóng của nó là một hình vuông. Nếu các tia song song với trục $x$, bóng của nó là một tam giác cân. (Trong Bài tập 52 của §12.1, bạn đã được yêu cầu mô tả và phác họa một ví dụ về khối như vậy, nhưng có nhiều khối có tính chất ấy.) Giả sử hình chiếu lên mặt phẳng $xz$ là một hình vuông có cạnh dài $1$.
+
+(a) Thể tích của khối lớn nhất có các tính chất ấy bằng bao nhiêu?
+
+(b) Có thể tích nhỏ nhất hay không?
+
+\end{document}
