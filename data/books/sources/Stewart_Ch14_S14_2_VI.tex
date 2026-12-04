@@ -1,0 +1,274 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 14 — Đạo hàm riêng; §14.2}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 14. Đạo hàm riêng}\fancyhead[R]{\small §14.2}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\LARGE\bfseries §14.2 — Giới hạn và tính liên tục}\end{center}
+\subsection*{Giới hạn của hàm hai biến}
+Hãy so sánh sự biến thiên của các hàm
+\[f(x,y)=\frac{\sin(x^2+y^2)}{x^2+y^2},\qquad g(x,y)=\frac{x^2-y^2}{x^2+y^2}\]
+khi cả $x$, $y$ tiến về $0$, tức điểm $(x,y)$ tiến về gốc tọa độ.
+Bảng 1 và 2 cho các giá trị $f(x,y)$ và $g(x,y)$, làm tròn đến ba chữ số thập phân, tại các điểm gần gốc. Chú ý rằng cả hai hàm đều không xác định ở gốc.
+\begin{center}\begin{minipage}{\linewidth}\centering\textbf{Bảng 1. Giá trị của $f(x,y)$}\\[3pt]
+\small\begin{tabular}{r|rrrrrrr}
+$x\backslash y$&$-1$&$-0{,}5$&$-0{,}2$&$0$&$0{,}2$&$0{,}5$&$1$\\\hline
+-1&0,455&0,759&0,829&0,841&0,829&0,759&0,455\\
+-0,5&0,759&0,959&0,986&0,990&0,986&0,959&0,759\\
+-0,2&0,829&0,986&0,999&1,000&0,999&0,986&0,829\\
+0&0,841&0,990&1,000&&1,000&0,990&0,841\\
+0,2&0,829&0,986&0,999&1,000&0,999&0,986&0,829\\
+0,5&0,759&0,959&0,986&0,990&0,986&0,959&0,759\\
+1&0,455&0,759&0,829&0,841&0,829&0,759&0,455\\
+\end{tabular}\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\centering\textbf{Bảng 2. Giá trị của $g(x,y)$}\\[3pt]
+\small\begin{tabular}{r|rrrrrrr}
+$x\backslash y$&$-1$&$-0{,}5$&$-0{,}2$&$0$&$0{,}2$&$0{,}5$&$1$\\\hline
+-1&0,000&0,600&0,923&1,000&0,923&0,600&0,000\\
+-0,5&-0,600&0,000&0,724&1,000&0,724&0,000&-0,600\\
+-0,2&-0,923&-0,724&0,000&1,000&0,000&-0,724&-0,923\\
+0&-1,000&-1,000&-1,000&&-1,000&-1,000&-1,000\\
+0,2&-0,923&-0,724&0,000&1,000&0,000&-0,724&-0,923\\
+0,5&-0,600&0,000&0,724&1,000&0,724&0,000&-0,600\\
+1&0,000&0,600&0,923&1,000&0,923&0,600&0,000\\
+\end{tabular}\end{minipage}\end{center}
+Dường như khi $(x,y)$ tiến về $(0,0)$, các giá trị $f(x,y)$ tiến về $1$, còn $g(x,y)$ không tiến về một số cụ thể nào. Những phỏng đoán dựa trên số liệu này thực ra là đúng, và ta viết
+\[\lim_{(x,y)\to(0,0)}\frac{\sin(x^2+y^2)}{x^2+y^2}=1,\qquad
+\lim_{(x,y)\to(0,0)}\frac{x^2-y^2}{x^2+y^2}\ \text{không tồn tại}.\]
+Nói chung, ký hiệu
+\[\lim_{(x,y)\to(a,b)}f(x,y)=L\]
+cho biết các giá trị $f(x,y)$ tiến về số $L$ khi điểm $(x,y)$ tiến về $(a,b)$, luôn nằm trong miền xác định của $f$. Nói cách khác, có thể làm $f(x,y)$ gần $L$ tùy ý bằng cách chọn $(x,y)$ đủ gần, nhưng khác $(a,b)$. Sau đây là định nghĩa chính xác hơn.
+
+\par\Needspace{10\baselineskip}
+\textbf{1. Định nghĩa.} Cho hàm hai biến $f$ có miền xác định $D$ chứa những điểm gần $(a,b)$ tùy ý. Ta nói \textbf{giới hạn của $f(x,y)$ khi $(x,y)$ tiến về $(a,b)$ bằng $L$}, và viết
+\[\lim_{(x,y)\to(a,b)}f(x,y)=L,\]
+nếu với mỗi $\varepsilon>0$, tồn tại $\delta>0$ tương ứng sao cho
+\[(x,y)\in D,\quad0<\sqrt{(x-a)^2+(y-b)^2}<\delta
+\quad\Longrightarrow\quad|f(x,y)-L|<\varepsilon.\]
+Các ký hiệu khác của giới hạn trong Định nghĩa 1 là
+\[\lim_{\substack{x\to a\\y\to b}}f(x,y)=L,\qquad
+f(x,y)\to L\quad\text{khi }(x,y)\to(a,b).\]
+Chú ý $|f(x,y)-L|$ là khoảng cách giữa hai số $f(x,y)$ và $L$, còn $\sqrt{(x-a)^2+(y-b)^2}$ là khoảng cách giữa hai điểm $(x,y)$ và $(a,b)$. Vì vậy, Định nghĩa 1 nói rằng có thể làm khoảng cách giữa $f(x,y)$ và $L$ nhỏ tùy ý bằng cách làm khoảng cách từ $(x,y)$ đến $(a,b)$ đủ nhỏ, nhưng khác $0$. Đối chiếu với định nghĩa giới hạn hàm một biến, Định nghĩa 2.4.2.
+Hình 1 minh họa bằng sơ đồ mũi tên. Với bất kỳ khoảng nhỏ $(L-\varepsilon,L+\varepsilon)$ quanh $L$, ta tìm được hình tròn $D_\delta$ tâm $(a,b)$, bán kính $\delta>0$, sao cho $f$ ánh xạ mọi điểm trong $D_\delta$ (có thể trừ $(a,b)$) vào khoảng đó.
+\fig[.66]{fig01}{Hình 1. Minh họa định nghĩa giới hạn bằng sơ đồ mũi tên.}
+Hình 2 minh họa theo đồ thị: mặt $S$ là đồ thị của $f$. Với $\varepsilon>0$ cho trước, ta tìm được $\delta>0$ sao cho nếu $(x,y)$ nằm trong hình tròn $D_\delta$ và khác $(a,b)$, thì phần tương ứng của $S$ nằm giữa hai mặt phẳng ngang $z=L-\varepsilon$, $z=L+\varepsilon$.
+\fig[.40]{fig02}{Hình 2. Phần đồ thị ứng với các điểm đủ gần $(a,b)$.}
+\subsection*{Chứng minh giới hạn không tồn tại}
+Với hàm một biến, khi $x$ tiến về $a$ chỉ có hai hướng: từ trái hoặc từ phải. Nhớ lại Chương 2, nếu $\lim_{x\to a^-}f(x)\ne\lim_{x\to a^+}f(x)$ thì $\lim_{x\to a}f(x)$ không tồn tại.
+Với hàm hai biến, tình hình phức tạp hơn: có thể cho $(x,y)$ tiến về $(a,b)$ từ vô số hướng, theo bất kỳ cách nào (Hình 3), miễn là $(x,y)$ luôn trong miền xác định.
+\fig[.38]{fig03}{Hình 3. Các đường đi khác nhau tiến về $(a,b)$.}
+Định nghĩa 1 chỉ đề cập khoảng cách giữa $(x,y)$ và $(a,b)$, không đề cập hướng tiến đến. Vì vậy, nếu giới hạn tồn tại, $f(x,y)$ phải tiến về cùng một giới hạn bất kể $(x,y)$ tiến về $(a,b)$ theo cách nào. Một cách chứng minh giới hạn không tồn tại là tìm những đường đi cho các giới hạn khác nhau.
+\textbf{Nếu $f(x,y)\to L_1$ khi $(x,y)\to(a,b)$ dọc đường $C_1$, và $f(x,y)\to L_2$ dọc đường $C_2$, với $L_1\ne L_2$, thì $\lim_{(x,y)\to(a,b)}f(x,y)$ không tồn tại.}
+\ex{1} Chứng minh $\displaystyle\lim_{(x,y)\to(0,0)}\frac{x^2-y^2}{x^2+y^2}$ không tồn tại.
+\sol Đặt $f(x,y)=(x^2-y^2)/(x^2+y^2)$. Trước hết tiến về $(0,0)$ dọc trục $x$: mọi điểm trên đường này có $y=0$, nên $f(x,0)=x^2/x^2=1$ với mọi $x\ne0$. Do đó $f(x,y)\to1$ dọc trục $x$.
+Bây giờ tiến dọc trục $y$ bằng cách cho $x=0$. Khi đó $f(0,y)=-y^2/y^2=-1$ với mọi $y\ne0$, nên $f(x,y)\to-1$ dọc trục $y$ (Hình 4). Vì có hai giới hạn khác nhau trên hai đường thẳng, giới hạn đã cho không tồn tại. Điều này xác nhận phỏng đoán từ số liệu ở đầu mục.
+\fig[.37]{fig04}{Hình 4. Hai giới hạn khác nhau dọc hai trục tọa độ.}
+\ex{2} Nếu $f(x,y)=\dfrac{xy}{x^2+y^2}$, giới hạn $\displaystyle\lim_{(x,y)\to(0,0)}f(x,y)$ có tồn tại không?
+\sol Nếu $y=0$ thì $f(x,0)=0/x^2=0$, nên $f(x,y)\to0$ dọc trục $x$. Nếu $x=0$ thì $f(0,y)=0/y^2=0$, nên $f(x,y)\to0$ dọc trục $y$.
+Mặc dù có cùng giới hạn dọc hai trục, điều đó \textit{không} chứng minh giới hạn bằng $0$. Hãy tiến về gốc dọc một đường khác, chẳng hạn $y=x$. Với mọi $x\ne0$,
+\[f(x,x)=\frac{x^2}{x^2+x^2}=\frac12.\]
+Do đó $f(x,y)\to\tfrac12$ dọc $y=x$ (Hình 5). Các đường đi cho giới hạn khác nhau, nên giới hạn đã cho không tồn tại.
+\fig[.37]{fig05}{Hình 5. Giới hạn dọc $y=x$ khác giới hạn dọc hai trục.}
+Hình 6 giúp hiểu rõ Ví dụ 2. Sống nhô phía trên đường $y=x$ tương ứng với việc $f(x,y)=\tfrac12$ tại mọi điểm trên đường đó, trừ gốc tọa độ.
+\fig[.44]{fig06}{Hình 6. Đồ thị $f(x,y)=xy/(x^2+y^2)$.}
+\ex{3} Nếu $f(x,y)=\dfrac{xy^2}{x^2+y^4}$, giới hạn $\displaystyle\lim_{(x,y)\to(0,0)}f(x,y)$ có tồn tại không?
+\sol Từ Ví dụ 2, ta thử tiết kiệm thời gian bằng cách cho $(x,y)$ tiến về gốc dọc một đường thẳng bất kỳ qua gốc. Nếu đường thẳng không phải trục $y$, nó có dạng $y=mx$, với $m$ là hệ số góc. Khi đó
+\[f(x,mx)=\frac{x(mx)^2}{x^2+(mx)^4}=\frac{m^2x^3}{x^2+m^4x^4}=\frac{m^2x}{1+m^4x^2}.\]
+Vì vậy $f(x,y)\to0$ dọc $y=mx$. Ta cũng có kết quả này dọc $x=0$. Như vậy hàm có cùng giá trị giới hạn trên mọi đường thẳng qua gốc. Nhưng điều đó chưa chứng minh giới hạn bằng $0$: nếu tiến dọc parabol $x=y^2$ thì
+\[f(y^2,y)=\frac{y^2\cdot y^2}{(y^2)^2+y^4}=\frac{y^4}{2y^4}=\frac12.\]
+Do đó $f(x,y)\to\tfrac12$ dọc $x=y^2$. Các đường đi cho giá trị giới hạn khác nhau, nên giới hạn không tồn tại.
+\fig[.42]{fig07}{Hình 7. Đồ thị trong Ví dụ 3; chú ý sống nhô phía trên parabol $x=y^2$.}
+\subsection*{Các tính chất của giới hạn}
+Cũng như hàm một biến, việc tính giới hạn hàm hai biến được đơn giản hóa nhờ các tính chất giới hạn. Các quy tắc ở §2.3 mở rộng được sang hàm hai biến. Giả sử các giới hạn liên quan tồn tại, ta phát biểu:
+\begin{enumerate}
+\item \textbf{Quy tắc tổng:} giới hạn của tổng bằng tổng các giới hạn.
+\item \textbf{Quy tắc hiệu:} giới hạn của hiệu bằng hiệu các giới hạn.
+\item \textbf{Quy tắc nhân hằng số:} giới hạn của hằng số nhân với hàm bằng hằng số nhân với giới hạn của hàm.
+\item \textbf{Quy tắc tích:} giới hạn của tích bằng tích các giới hạn.
+\item \textbf{Quy tắc thương:} giới hạn của thương bằng thương các giới hạn, miễn giới hạn của mẫu khác $0$.
+\end{enumerate}
+Bài tập 54 yêu cầu chứng minh các giới hạn đặc biệt:
+\[\lim_{(x,y)\to(a,b)}x=a,\qquad\lim_{(x,y)\to(a,b)}y=b,\qquad\lim_{(x,y)\to(a,b)}c=c.\tag{2}\]
+Một \textbf{hàm đa thức hai biến} (gọi tắt là đa thức) là tổng các số hạng dạng $cx^my^n$, với $c$ là hằng số, $m$, $n$ là số nguyên không âm. \textbf{Hàm hữu tỉ} là tỉ số của hai đa thức. Chẳng hạn,
+\[p(x,y)=x^4+5x^3y^2+6xy^4-7y+6\]
+là đa thức, còn $q(x,y)=(2xy+1)/(x^2+y^2)$ là hàm hữu tỉ.
+Các giới hạn trong (2) cùng các quy tắc cho phép tính giới hạn của mọi đa thức $p$ bằng phép thế trực tiếp:
+\[\lim_{(x,y)\to(a,b)}p(x,y)=p(a,b).\tag{3}\]
+Tương tự, với hàm hữu tỉ $q(x,y)=p(x,y)/r(x,y)$,
+\[\lim_{(x,y)\to(a,b)}q(x,y)=\lim_{(x,y)\to(a,b)}\frac{p(x,y)}{r(x,y)}=\frac{p(a,b)}{r(a,b)}=q(a,b),\tag{4}\]
+miễn $(a,b)$ thuộc miền xác định của $q$.
+\ex{4} Tính $\displaystyle\lim_{(x,y)\to(1,2)}(x^2y^3-x^3y^2+3x+2y)$.
+\sol Vì $f(x,y)=x^2y^3-x^3y^2+3x+2y$ là đa thức, ta thế trực tiếp:
+\[\lim_{(x,y)\to(1,2)}(x^2y^3-x^3y^2+3x+2y)=1^2\cdot2^3-1^3\cdot2^2+3\cdot1+2\cdot2=11.\]
+\ex{5} Tính $\displaystyle\lim_{(x,y)\to(-2,3)}\frac{x^2y+1}{x^3y^2-2x}$ nếu tồn tại.
+\sol Hàm là hữu tỉ, và điểm $(-2,3)$ thuộc miền xác định vì mẫu tại đó khác $0$. Thế trực tiếp:
+\[\lim_{(x,y)\to(-2,3)}\frac{x^2y+1}{x^3y^2-2x}=\frac{(-2)^2(3)+1}{(-2)^3(3)^2-2(-2)}=-\frac{13}{68}.\]
+Định lý kẹp cũng đúng cho hàm hai hay nhiều biến. Ví dụ sau tìm một giới hạn bằng hai cách: dùng định nghĩa và dùng định lý kẹp.
+\ex{6} Tìm $\displaystyle\lim_{(x,y)\to(0,0)}\frac{3x^2y}{x^2+y^2}$ nếu tồn tại.
+\sol \textbf{Cách 1.} Như Ví dụ 3, có thể chứng minh giới hạn dọc mọi đường thẳng qua gốc bằng $0$. Điều này chưa đủ chứng minh giới hạn đã cho bằng $0$, nhưng giới hạn dọc các parabol $y=x^2$ và $x=y^2$ cũng bằng $0$, nên ta bắt đầu nghi ngờ giới hạn tồn tại và bằng $0$.
+Cho $\varepsilon>0$. Ta muốn tìm $\delta>0$ sao cho
+\[0<\sqrt{x^2+y^2}<\delta\quad\Longrightarrow\quad
+\left|\frac{3x^2y}{x^2+y^2}-0\right|<\varepsilon,\]
+tức là $0<\sqrt{x^2+y^2}<\delta$ kéo theo $3x^2|y|/(x^2+y^2)<\varepsilon$.
+Vì $y^2\ge0$ nên $x^2\le x^2+y^2$, do đó $x^2/(x^2+y^2)\le1$ và
+\[\frac{3x^2|y|}{x^2+y^2}\le3|y|=3\sqrt{y^2}\le3\sqrt{x^2+y^2}.\tag{5}\]
+Chọn $\delta=\varepsilon/3$ và cho $0<\sqrt{x^2+y^2}<\delta$. Theo (5),
+\[\left|\frac{3x^2y}{x^2+y^2}-0\right|\le3\sqrt{x^2+y^2}<3\delta=3\left(\frac\varepsilon3\right)=\varepsilon.\]
+Theo Định nghĩa 1, giới hạn đã cho bằng $0$.
+\textbf{Cách 2.} Như Cách 1,
+\[\left|\frac{3x^2y}{x^2+y^2}\right|=\frac{3x^2|y|}{x^2+y^2}\le3|y|,\]
+nên
+\[-3|y|\le\frac{3x^2y}{x^2+y^2}\le3|y|.\]
+Vì $|y|\to0$ khi $y\to0$, nên theo quy tắc giới hạn 3,
+\[\lim_{(x,y)\to(0,0)}(-3|y|)=0,\qquad\lim_{(x,y)\to(0,0)}3|y|=0.\]
+Định lý kẹp cho $\displaystyle\lim_{(x,y)\to(0,0)}\frac{3x^2y}{x^2+y^2}=0$.
+\subsection*{Tính liên tục}
+Nhớ rằng giới hạn của hàm một biến liên tục được tính dễ dàng bằng phép thế trực tiếp, vì tính chất định nghĩa là $\lim_{x\to a}f(x)=f(a)$. Hàm hai biến liên tục cũng được định nghĩa bằng tính chất thế trực tiếp.
+
+\par\Needspace{7\baselineskip}
+\textbf{6. Định nghĩa.} Hàm hai biến $f$ được gọi là \textbf{liên tục tại $(a,b)$} nếu
+\[\lim_{(x,y)\to(a,b)}f(x,y)=f(a,b).\]
+Ta nói $f$ \textbf{liên tục trên $D$} nếu nó liên tục tại mọi điểm $(a,b)\in D$.
+Ý nghĩa trực quan: nếu điểm $(x,y)$ thay đổi một lượng nhỏ, thì giá trị $f(x,y)$ cũng thay đổi một lượng nhỏ. Mặt là đồ thị của hàm liên tục không có lỗ hổng hay chỗ đứt.
+Ta đã thấy giới hạn đa thức được tính bằng phép thế (3), nên mọi đa thức liên tục trên $\mathbb R^2$. Tương tự, (4) cho thấy mọi hàm hữu tỉ liên tục trên miền xác định của nó. Nói chung, các tính chất giới hạn cho thấy tổng, hiệu, tích và thương của những hàm liên tục đều liên tục trên miền xác định tương ứng.
+\ex{7} Hàm $f(x,y)=\dfrac{x^2-y^2}{x^2+y^2}$ liên tục ở đâu?
+\sol Hàm gián đoạn tại $(0,0)$ vì không xác định ở đó. Vì là hàm hữu tỉ, nó liên tục trên miền xác định $D=\{(x,y)\mid(x,y)\ne(0,0)\}$.
+\ex{8} Cho
+\[g(x,y)=\begin{cases}\dfrac{x^2-y^2}{x^2+y^2},&(x,y)\ne(0,0),\\0,&(x,y)=(0,0).\end{cases}\]
+Ở đây $g$ xác định tại $(0,0)$ nhưng vẫn gián đoạn tại đó vì $\lim_{(x,y)\to(0,0)}g(x,y)$ không tồn tại (Ví dụ 1).
+\ex{9} Cho
+\[f(x,y)=\begin{cases}\dfrac{3x^2y}{x^2+y^2},&(x,y)\ne(0,0),\\0,&(x,y)=(0,0).\end{cases}\]
+Ta biết $f$ liên tục khi $(x,y)\ne(0,0)$, vì ở đó nó bằng một hàm hữu tỉ. Theo Ví dụ 6,
+\[\lim_{(x,y)\to(0,0)}f(x,y)=\lim_{(x,y)\to(0,0)}\frac{3x^2y}{x^2+y^2}=0=f(0,0).\]
+Vì vậy $f$ liên tục tại $(0,0)$, nên liên tục trên $\mathbb R^2$.
+\fig[.42]{fig08}{Hình 8. Đồ thị hàm liên tục trong Ví dụ 9.}
+Cũng như với hàm một biến, phép hợp kết hợp hai hàm liên tục để tạo ra hàm liên tục thứ ba. Có thể chứng minh: nếu $f$ là hàm hai biến liên tục và $g$ là hàm một biến liên tục xác định trên tập giá trị của $f$, thì hàm hợp $h=g\circ f$, xác định bởi $h(x,y)=g(f(x,y))$, cũng liên tục.
+\ex{10} Hàm $h(x,y)=e^{-(x^2+y^2)}$ liên tục ở đâu?
+\sol Hàm $f(x,y)=x^2+y^2$ là đa thức, nên liên tục trên $\mathbb R^2$. Vì $g(t)=e^{-t}$ liên tục với mọi $t$, hàm hợp $h(x,y)=g(f(x,y))=e^{-(x^2+y^2)}$ liên tục trên $\mathbb R^2$. Đồ thị cho ở Hình 9.
+\fig[.59]{fig09}{Hình 9. Hàm $h(x,y)=e^{-(x^2+y^2)}$ liên tục khắp nơi.}
+\ex{11} Hàm $h(x,y)=\arctan(y/x)$ liên tục ở đâu?
+\sol Hàm $f(x,y)=y/x$ là hữu tỉ, nên liên tục ngoài đường thẳng $x=0$. Hàm $g(t)=\arctan t$ liên tục khắp nơi. Do đó hàm hợp $g(f(x,y))=\arctan(y/x)=h(x,y)$ liên tục ngoài $x=0$. Hình 10 cho thấy chỗ đứt của đồ thị phía trên trục $y$.
+\fig[.40]{fig10}{Hình 10. Hàm $h(x,y)=\arctan(y/x)$ gián đoạn tại các điểm có $x=0$.}
+\subsection*{Hàm ba biến hoặc nhiều hơn}
+Mọi kết quả trong mục này mở rộng được cho hàm ba hay nhiều biến. Ký hiệu
+\[\lim_{(x,y,z)\to(a,b,c)}f(x,y,z)=L\]
+nghĩa là $f(x,y,z)$ tiến về $L$ khi điểm $(x,y,z)$ tiến về $(a,b,c)$, luôn trong miền xác định. Vì khoảng cách giữa hai điểm này trong $\mathbb R^3$ là $\sqrt{(x-a)^2+(y-b)^2+(z-c)^2}$, ta định nghĩa chính xác: với mỗi $\varepsilon>0$, có $\delta>0$ tương ứng sao cho nếu $(x,y,z)$ thuộc miền xác định của $f$ và
+\[0<\sqrt{(x-a)^2+(y-b)^2+(z-c)^2}<\delta,\]
+thì $|f(x,y,z)-L|<\varepsilon$. Hàm $f$ liên tục tại $(a,b,c)$ nếu
+\[\lim_{(x,y,z)\to(a,b,c)}f(x,y,z)=f(a,b,c).\]
+Chẳng hạn, $f(x,y,z)=1/(x^2+y^2+z^2-1)$ là hàm hữu tỉ ba biến, nên liên tục tại mọi điểm của $\mathbb R^3$ trừ nơi $x^2+y^2+z^2=1$. Nói cách khác, nó gián đoạn trên mặt cầu tâm gốc tọa độ, bán kính $1$.
+Dùng ký hiệu vectơ ở cuối §14.1, ta viết các định nghĩa giới hạn hàm hai hoặc ba biến dưới một dạng gọn duy nhất:
+
+\par\Needspace{7\baselineskip}
+\textbf{7.} Nếu $f$ xác định trên tập con $D$ của $\mathbb R^n$, thì $\lim_{\mathbf x\to\mathbf a}f(\mathbf x)=L$ có nghĩa là với mỗi $\varepsilon>0$, có $\delta>0$ tương ứng sao cho
+\[\mathbf x\in D,\quad0<|\mathbf x-\mathbf a|<\delta
+\quad\Longrightarrow\quad|f(\mathbf x)-L|<\varepsilon.\]
+Nếu $n=1$, thì $\mathbf x=x$, $\mathbf a=a$, và (7) chính là định nghĩa giới hạn hàm một biến (Định nghĩa 2.4.2). Khi $n=2$, $\mathbf x=\langle x,y\rangle$, $\mathbf a=\langle a,b\rangle$, $|\mathbf x-\mathbf a|=\sqrt{(x-a)^2+(y-b)^2}$, nên (7) trở thành Định nghĩa 1. Khi $n=3$, $\mathbf x=\langle x,y,z\rangle$, $\mathbf a=\langle a,b,c\rangle$, và (7) là định nghĩa giới hạn hàm ba biến. Trong mọi trường hợp, định nghĩa tính liên tục được viết
+\[\lim_{\mathbf x\to\mathbf a}f(\mathbf x)=f(\mathbf a).\]
+\bigskip
+\section*{14.2 — Bài tập}
+\bt{1} Giả sử $\lim_{(x,y)\to(3,1)}f(x,y)=6$. Có thể nói gì về giá trị $f(3,1)$? Nếu $f$ liên tục thì sao?
+\bt{2} Giải thích vì sao mỗi hàm sau liên tục hoặc gián đoạn.
+
+(a) Nhiệt độ ngoài trời theo kinh độ, vĩ độ và thời gian.
+
+(b) Độ cao (so với mực nước biển) theo kinh độ, vĩ độ và thời gian.
+
+(c) Chi phí chuyến taxi theo quãng đường và thời gian.
+\group{3–4.} Dùng bảng giá trị $f(x,y)$ tại các điểm gần gốc để phỏng đoán giới hạn khi $(x,y)\to(0,0)$. Sau đó giải thích vì sao phỏng đoán đúng.
+\bt{3} $f(x,y)=\dfrac{x^2y^3+x^3y^2-5}{2-xy}$.
+\bt{4} $f(x,y)=\dfrac{2xy}{x^2+2y^2}$.
+\group{5–12.} Tìm giới hạn.
+\bt{5} $\displaystyle\lim_{(x,y)\to(3,2)}(x^2y^3-4y^2)$.
+\bt{6} $\displaystyle\lim_{(x,y)\to(5,-2)}(x^2y+3xy^2+4)$.
+\bt{7} $\displaystyle\lim_{(x,y)\to(-3,1)}\frac{x^2y-xy^3}{x-y+2}$.
+\bt{8} $\displaystyle\lim_{(x,y)\to(2,-1)}\frac{x^2y+xy^2}{x^2-y^2}$.
+\bt{9} $\displaystyle\lim_{(x,y)\to(\pi,\pi/2)}y\sin(x-y)$.
+\bt{10} $\displaystyle\lim_{(x,y)\to(3,2)}e^{\sqrt{2x-y}}$.
+\bt{11} $\displaystyle\lim_{(x,y)\to(1,1)}\frac{x^2y^3-x^3y^2}{x^2-y^2}$.
+\bt{12} $\displaystyle\lim_{(x,y)\to(\pi,\pi/2)}\frac{\cos y-\sin2y}{\cos x\cos y}$.
+\group{13–18.} Chứng minh giới hạn không tồn tại.
+\bt{13} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{y^2}{x^2+y^2}$.
+\bt{14} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{2xy}{x^2+3y^2}$.
+\bt{15} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{(x+y)^2}{x^2+y^2}$.
+\bt{16} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{x^2+xy^2}{x^4+y^2}$.
+\bt{17} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{y^2\sin^2x}{x^4+y^4}$.
+\bt{18} $\displaystyle\lim_{(x,y)\to(1,1)}\frac{y-x}{1-y+\ln x}$.
+\group{19–30.} Tìm giới hạn nếu tồn tại, hoặc chứng minh giới hạn không tồn tại.
+\bt{19} $\displaystyle\lim_{(x,y)\to(-1,-2)}(x^2y-xy^2+3)^3$.
+\bt{20} $\displaystyle\lim_{(x,y)\to(\pi,1/2)}e^{xy}\sin(xy)$.
+\bt{21} $\displaystyle\lim_{(x,y)\to(2,3)}\frac{3x-2y}{4x^2-y^2}$.
+\bt{22} $\displaystyle\lim_{(x,y)\to(1,2)}\frac{2x-y}{4x^2-y^2}$.
+\bt{23} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{xy^2\cos y}{x^2+y^4}$.
+\bt{24} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{x^3-y^3}{x^2+xy+y^2}$.
+\bt{25} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{x^2+y^2}{\sqrt{x^2+y^2+1}-1}$.
+\bt{26} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{xy^4}{x^2+y^8}$.
+\bt{27} $\displaystyle\lim_{(x,y,z)\to(6,1,-2)}\sqrt{x+z}\cos(\pi y)$.
+\bt{28} $\displaystyle\lim_{(x,y,z)\to(0,0,0)}\frac{xy+yz}{x^2+y^2+z^2}$.
+\bt{29} $\displaystyle\lim_{(x,y,z)\to(0,0,0)}\frac{xy+yz^2+xz^2}{x^2+y^2+z^4}$.
+\bt{30} $\displaystyle\lim_{(x,y,z)\to(0,0,0)}\frac{x^4+y^2+z^3}{x^4+2y^2+z}$.
+\group{31–34.} Dùng định lý kẹp để tìm giới hạn.
+\bt{31} $\displaystyle\lim_{(x,y)\to(0,0)}xy\sin\frac1{x^2+y^2}$.
+\bt{32} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{xy}{\sqrt{x^2+y^2}}$.
+\bt{33} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{xy^4}{x^4+y^4}$.
+\bt{34} $\displaystyle\lim_{(x,y,z)\to(0,0,0)}\frac{x^2y^2z^2}{x^2+y^2+z^2}$.
+\group{35–36.} Dùng đồ thị của hàm để giải thích vì sao giới hạn không tồn tại. (Dùng công cụ đồ thị.)
+\bt{35} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{2x^2+3xy+4y^2}{3x^2+5y^2}$.
+\bt{36} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{xy^3}{x^2+y^6}$.
+\group{37–38.} Tìm $h(x,y)=g(f(x,y))$ và tập các điểm tại đó $h$ liên tục.
+\bt{37} $g(t)=t^2+\sqrt t$, $f(x,y)=2x+3y-6$.
+\bt{38} $g(t)=t+\ln t$, $f(x,y)=\dfrac{1-xy}{1+x^2y^2}$.
+\group{39–40.} Vẽ đồ thị hàm, quan sát nơi gián đoạn, rồi dùng công thức để giải thích điều quan sát được. (Dùng công cụ đồ thị.)
+\bt{39} $f(x,y)=e^{1/(x-y)}$.
+\bt{40} $f(x,y)=\dfrac1{1-x^2-y^2}$.
+\group{41–50.} Xác định tập các điểm tại đó hàm liên tục.
+\bt{41} $F(x,y)=\dfrac{xy}{1+e^{x-y}}$.
+\bt{42} $F(x,y)=\cos\sqrt{1+x-y}$.
+\bt{43} $F(x,y)=\dfrac{1+x^2+y^2}{1-x^2-y^2}$.
+\bt{44} $H(x,y)=\dfrac{e^x+e^y}{e^{xy}-1}$.
+\bt{45} $G(x,y)=\sqrt x+\sqrt{1-x^2-y^2}$.
+\bt{46} $G(x,y)=\ln(1+x-y)$.
+\bt{47} $f(x,y,z)=\arcsin(x^2+y^2+z^2)$.
+\bt{48} $f(x,y,z)=\sqrt{y-x^2}\,\ln z$.
+\bt{49} $\displaystyle f(x,y)=\begin{cases}\dfrac{x^2y^3}{2x^2+y^2},&(x,y)\ne(0,0),\\1,&(x,y)=(0,0).\end{cases}$
+\bt{50} $\displaystyle f(x,y)=\begin{cases}\dfrac{xy}{x^2+xy+y^2},&(x,y)\ne(0,0),\\0,&(x,y)=(0,0).\end{cases}$
+\group{51–53.} Dùng tọa độ cực để tìm giới hạn. Nếu $(r,\theta)$ là tọa độ cực của $(x,y)$, với $r\ge0$, chú ý rằng $r\to0^+$ khi $(x,y)\to(0,0)$.
+\bt{51} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{x^3+y^3}{x^2+y^2}$.
+\bt{52} $\displaystyle\lim_{(x,y)\to(0,0)}(x^2+y^2)\ln(x^2+y^2)$.
+\bt{53} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{e^{-x^2-y^2}-1}{x^2+y^2}$.
+\bt{54} Chứng minh ba giới hạn đặc biệt trong (2).
+\bt{55} Ở đầu mục này, ta xét hàm $f(x,y)=\sin(x^2+y^2)/(x^2+y^2)$ và phỏng đoán từ số liệu rằng $f(x,y)\to1$ khi $(x,y)\to(0,0)$. Dùng tọa độ cực xác nhận giá trị giới hạn, rồi vẽ đồ thị hàm. (Dùng công cụ đồ thị.)
+\bt{56} Vẽ đồ thị và thảo luận tính liên tục của hàm (dùng công cụ đồ thị)
+\[f(x,y)=\begin{cases}\dfrac{\sin(xy)}{xy},&xy\ne0,\\1,&xy=0.\end{cases}\]
+\bt{57} Cho
+\[f(x,y)=\begin{cases}0,&y\le0\ \text{hoặc }y\ge x^4,\\1,&0<y<x^4.\end{cases}\]
+(a) Chứng minh $f(x,y)\to0$ khi $(x,y)\to(0,0)$ dọc mọi đường qua $(0,0)$ dạng $y=mx^a$, với $0<a<4$.
+
+(b) Mặc dù có kết quả (a), chứng minh $f$ gián đoạn tại $(0,0)$.
+
+(c) Chứng minh $f$ gián đoạn trên toàn bộ hai đường cong.
+\bt{58} Chứng minh hàm $f(\mathbf x)=|\mathbf x|$ liên tục trên $\mathbb R^n$. [Gợi ý: Xét $|\mathbf x-\mathbf a|^2=(\mathbf x-\mathbf a)\cdot(\mathbf x-\mathbf a)$.]
+\bt{59} Nếu $\mathbf c\in V_n$, chứng minh hàm $f(\mathbf x)=\mathbf c\cdot\mathbf x$ liên tục trên $\mathbb R^n$.
+
+\end{document}
