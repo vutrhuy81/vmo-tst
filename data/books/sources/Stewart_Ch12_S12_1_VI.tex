@@ -1,0 +1,209 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; §12.1}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small §12.1}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries Chương 12 — Vectơ và hình học không gian}\end{center}
+\fig[1.0]{chapter}{Các lực do gió và nước tác dụng lên buồm và sống đáy thuyền buồm quyết định hướng chuyển động của thuyền. Những lực này được biểu diễn thuận tiện bằng vectơ vì chúng có cả độ lớn lẫn hướng. Bài tập 12.3.52 yêu cầu tính công do gió thực hiện khi đẩy thuyền buồm đi theo một đường xác định. Ảnh: Gaborturcsi / Shutterstock.com.}
+Trong chương này, ta giới thiệu vectơ và các hệ tọa độ trong không gian ba chiều. Đây sẽ là cơ sở để nghiên cứu giải tích của các đường cong trong không gian và của các hàm hai biến (có đồ thị là các mặt trong không gian) ở Chương 13–16. Ta cũng sẽ thấy vectơ cho phép mô tả đặc biệt đơn giản các đường thẳng và mặt phẳng trong không gian.
+\clearpage
+\begin{center}{\LARGE\bfseries §12.1 — Hệ tọa độ ba chiều}\end{center}
+Để xác định vị trí một điểm trong mặt phẳng, ta cần hai số. Ta biết rằng mỗi điểm trong mặt phẳng có thể được biểu diễn bằng một cặp số thực có thứ tự $(a,b)$, trong đó $a$ là hoành độ (tọa độ $x$), còn $b$ là tung độ (tọa độ $y$). Vì vậy, mặt phẳng được gọi là hai chiều. Để xác định vị trí một điểm trong không gian, cần ba số. Ta biểu diễn mỗi điểm trong không gian bằng một bộ ba số thực có thứ tự $(a,b,c)$.
+\section*{Không gian ba chiều}
+Để biểu diễn các điểm trong không gian, trước hết ta chọn một điểm cố định $O$ (gốc tọa độ) và ba đường thẳng có hướng đi qua $O$, đôi một vuông góc, gọi là các \textbf{trục tọa độ}, ký hiệu là trục $x$, trục $y$ và trục $z$. Thông thường, ta hình dung các trục $x$, $y$ nằm ngang và trục $z$ thẳng đứng, rồi vẽ các trục có hướng như Hình 1. Hướng của trục $z$ được xác định bằng \textbf{quy tắc bàn tay phải} trong Hình 2: nếu khum các ngón tay phải quanh trục $z$ theo chiều quay ngược chiều kim đồng hồ một góc $90^\circ$ từ nửa trục $x$ dương đến nửa trục $y$ dương thì ngón cái chỉ chiều dương của trục $z$.
+\fig[.38]{fig01}{Hình 1. Các trục tọa độ.}
+\fig[.38]{fig02}{Hình 2. Quy tắc bàn tay phải.}
+Ba trục tọa độ xác định ba \textbf{mặt phẳng tọa độ} trong Hình 3(a). Mặt phẳng $xy$ chứa các trục $x$, $y$; mặt phẳng $yz$ chứa các trục $y$, $z$; mặt phẳng $xz$ chứa các trục $x$, $z$. Ba mặt phẳng này chia không gian thành tám phần, gọi là các \textbf{góc phần tám}. \textbf{Góc phần tám thứ nhất}, nằm ở phía trước, được xác định bởi các nửa trục dương.
+\fig[.88]{fig03}{Hình 3. (a) Các mặt phẳng tọa độ. (b) Mô hình góc phòng: tường trái thuộc mặt phẳng $xz$, tường phải thuộc mặt phẳng $yz$, sàn thuộc mặt phẳng $xy$.}
+Vì nhiều người gặp khó khăn khi hình dung hình vẽ ba chiều, cách sau đây có thể hữu ích [xem Hình 3(b)]. Hãy nhìn vào một góc dưới của căn phòng và gọi góc đó là gốc tọa độ. Bức tường bên trái nằm trong mặt phẳng $xz$, bức tường bên phải nằm trong mặt phẳng $yz$, còn sàn nằm trong mặt phẳng $xy$. Trục $x$ chạy dọc giao tuyến của sàn và tường trái. Trục $y$ chạy dọc giao tuyến của sàn và tường phải. Trục $z$ đi từ sàn lên trần dọc giao tuyến của hai bức tường. Bạn đang ở góc phần tám thứ nhất; giờ có thể hình dung bảy căn phòng khác nằm trong bảy góc phần tám còn lại (ba phòng cùng tầng và bốn phòng ở tầng dưới), tất cả cùng chung đỉnh $O$.
+
+Bây giờ, nếu $P$ là một điểm bất kỳ trong không gian, gọi $a$ là khoảng cách có hướng từ mặt phẳng $yz$ đến $P$, $b$ là khoảng cách từ mặt phẳng $xz$ đến $P$, và $c$ là khoảng cách từ mặt phẳng $xy$ đến $P$ (các khoảng cách được lấy theo chiều của trục tương ứng). Ta biểu diễn $P$ bằng bộ ba số thực có thứ tự $(a,b,c)$ và gọi $a,b,c$ là các \textbf{tọa độ} của $P$; $a$ là tọa độ $x$, $b$ là tọa độ $y$, và $c$ là tọa độ $z$. Vì vậy, để xác định điểm $(a,b,c)$, ta có thể xuất phát từ $O$, đi $a$ đơn vị dọc trục $x$, rồi $b$ đơn vị song song với trục $y$, rồi $c$ đơn vị song song với trục $z$, như Hình 4.
+\fig[.42]{fig04}{Hình 4. Xác định điểm $P(a,b,c)$.}
+Điểm $P(a,b,c)$ xác định một hình hộp chữ nhật như Hình 5. Nếu hạ đường vuông góc từ $P$ xuống mặt phẳng $xy$, ta được điểm $Q$ có tọa độ $(a,b,0)$, gọi là \textbf{hình chiếu} của $P$ lên mặt phẳng $xy$. Tương tự, $R(0,b,c)$ và $S(a,0,c)$ lần lượt là hình chiếu của $P$ lên các mặt phẳng $yz$ và $xz$.
+\fig[.47]{fig05}{Hình 5. Hình hộp chữ nhật và các hình chiếu của $P$.}
+Để minh họa bằng số, các điểm $(-4,3,-5)$ và $(3,-2,-6)$ được biểu diễn trong Hình 6.
+\fig[.90]{fig06}{Hình 6. Các điểm $(-4,3,-5)$ và $(3,-2,-6)$.}
+Tích Descartes
+\[\mathbb R\times\mathbb R\times\mathbb R=\{(x,y,z)\mid x,y,z\in\mathbb R\}\]
+là tập hợp tất cả các bộ ba số thực có thứ tự và được ký hiệu là $\mathbb R^3$. Ta đã thiết lập một tương ứng một–một giữa các điểm $P$ trong không gian và các bộ ba có thứ tự $(a,b,c)$ trong $\mathbb R^3$. Đó là một \textbf{hệ tọa độ vuông góc ba chiều}. Theo tọa độ, góc phần tám thứ nhất là tập các điểm có cả ba tọa độ dương.
+\section*{Các mặt và các khối}
+Trong hình học giải tích hai chiều, đồ thị của một phương trình chứa $x$ và $y$ là một đường cong trong $\mathbb R^2$. Trong hình học giải tích ba chiều, một phương trình theo $x,y,z$ biểu diễn một mặt trong $\mathbb R^3$.
+\ex{1} Mỗi phương trình sau biểu diễn mặt nào trong $\mathbb R^3$?
+\[(a)\quad z=3\qquad\qquad (b)\quad y=5.\]
+\sol (a) Phương trình $z=3$ biểu diễn tập $\{(x,y,z)\mid z=3\}$, tức là tất cả các điểm trong $\mathbb R^3$ có tọa độ $z$ bằng 3 ($x$ và $y$ có thể nhận giá trị bất kỳ). Đây là mặt phẳng nằm ngang, song song với mặt phẳng $xy$ và ở phía trên mặt phẳng đó ba đơn vị, như Hình 7(a).
+
+(b) Phương trình $y=5$ biểu diễn tập các điểm trong $\mathbb R^3$ có tọa độ $y$ bằng 5. Đây là mặt phẳng thẳng đứng, song song với mặt phẳng $xz$ và cách mặt phẳng đó năm đơn vị về bên phải, như Hình 7(b).
+\fig[.84]{fig07}{Hình 7. (a) $z=3$, một mặt phẳng trong $\mathbb R^3$. (b) $y=5$, một mặt phẳng trong $\mathbb R^3$.}
+\textbf{Chú ý.} Khi cho một phương trình, ta phải dựa vào ngữ cảnh để biết nó biểu diễn một đường cong trong $\mathbb R^2$ hay một mặt trong $\mathbb R^3$. Chẳng hạn, $x=2$ biểu diễn một mặt phẳng trong $\mathbb R^3$, nhưng cũng có thể biểu diễn một đường thẳng trong $\mathbb R^2$ nếu ta đang xét hình học giải tích hai chiều. Xem Hình 8.
+\fig[.31]{fig08}{Hình 8. (a) Trong $\mathbb R^3$, $x=2$ là một mặt phẳng. (b) Trong $\mathbb R^2$, $x=2$ là một đường thẳng.}
+Nói chung, nếu $k$ là hằng số thì $x=k$ biểu diễn một mặt phẳng song song với mặt phẳng $yz$, $y=k$ là mặt phẳng song song với mặt phẳng $xz$, còn $z=k$ là mặt phẳng song song với mặt phẳng $xy$. Trong Hình 5, các mặt của hình hộp chữ nhật được tạo bởi ba mặt phẳng tọa độ $x=0$ (mặt phẳng $yz$), $y=0$ (mặt phẳng $xz$), $z=0$ (mặt phẳng $xy$) và các mặt phẳng $x=a$, $y=b$, $z=c$.
+\ex{2} (a) Những điểm $(x,y,z)$ nào thỏa mãn các phương trình
+\[x^2+y^2=1\qquad\text{và}\qquad z=3?\]
+(b) Phương trình $x^2+y^2=1$ biểu diễn mặt nào trong $\mathbb R^3$?
+
+(c) Các bất đẳng thức $x^2+y^2\le1$, $2\le z\le4$ biểu diễn miền khối nào trong $\mathbb R^3$?
+\sol (a) Vì $z=3$, các điểm nằm trong mặt phẳng ngang $z=3$ ở Ví dụ 1(a). Vì $x^2+y^2=1$, các điểm nằm trên đường tròn bán kính 1 có tâm trên trục $z$. Xem Hình 9.
+\fig[.33]{fig09}{Hình 9. Đường tròn $x^2+y^2=1$, $z=3$.}
+(b) Khi $x^2+y^2=1$ mà không có ràng buộc đối với $z$, điểm $(x,y,z)$ có thể nằm trên một đường tròn trong bất kỳ mặt phẳng ngang $z=k$ nào. Vì vậy, mặt $x^2+y^2=1$ trong $\mathbb R^3$ gồm mọi đường tròn ngang $x^2+y^2=1$, $z=k$, nên là \textbf{mặt trụ tròn} bán kính 1 có trục là trục $z$. Xem Hình 10.
+\fig[.36]{fig10}{Hình 10. Mặt trụ $x^2+y^2=1$.}
+(c) Vì $x^2+y^2\le1$, mỗi điểm $(x,y,z)$ trong miền phải nằm trên hoặc bên trong đường tròn bán kính 1, tâm trên trục $z$, thuộc một mặt phẳng ngang $z=k$. Do $2\le z\le4$, các bất đẳng thức đã cho biểu diễn phần khối trụ tròn bán kính 1, trục là trục $z$, nằm trên hoặc giữa hai mặt phẳng $z=2$ và $z=4$. Xem Hình 11.
+\fig[.34]{fig11}{Hình 11. Miền khối $x^2+y^2\le1$, $2\le z\le4$.}
+\ex{3} Mô tả và phác họa mặt trong $\mathbb R^3$ được biểu diễn bởi phương trình $y=x$.
+\sol Phương trình biểu diễn tập các điểm trong $\mathbb R^3$ có tọa độ $x$ và $y$ bằng nhau, tức là $\{(x,x,z)\mid x\in\mathbb R,\ z\in\mathbb R\}$. Đây là một mặt phẳng thẳng đứng, cắt mặt phẳng $xy$ theo đường thẳng $y=x$, $z=0$. Phần mặt phẳng này nằm trong góc phần tám thứ nhất được phác họa ở Hình 12.
+\fig[.32]{fig12}{Hình 12. Một phần của mặt phẳng $y=x$.}
+\section*{Khoảng cách và mặt cầu}
+Công thức quen thuộc về khoảng cách giữa hai điểm trong mặt phẳng được mở rộng dễ dàng thành công thức ba chiều sau đây.
+
+\textbf{Công thức khoảng cách trong không gian ba chiều.} Khoảng cách $|P_1P_2|$ giữa hai điểm $P_1(x_1,y_1,z_1)$ và $P_2(x_2,y_2,z_2)$ là
+\[|P_1P_2|=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}.\]
+Để thấy vì sao công thức đúng, ta dựng hình hộp chữ nhật như Hình 13, với $P_1$, $P_2$ là hai đỉnh đối diện và các mặt của hình hộp song song với các mặt phẳng tọa độ. Nếu $A(x_2,y_1,z_1)$ và $B(x_2,y_2,z_1)$ là các đỉnh được chỉ ra trong hình thì
+\[|P_1A|=|x_2-x_1|,\quad |AB|=|y_2-y_1|,\quad |BP_2|=|z_2-z_1|.\]
+\fig[.45]{fig13}{Hình 13. Hình hộp dùng để suy ra công thức khoảng cách.}
+Vì các tam giác $P_1BP_2$ và $P_1AB$ đều vuông, áp dụng định lý Pythagore hai lần, ta được
+\[|P_1P_2|^2=|P_1B|^2+|BP_2|^2\]
+và
+\[|P_1B|^2=|P_1A|^2+|AB|^2.\]
+Kết hợp hai đẳng thức, ta có
+\[\begin{aligned}
+|P_1P_2|^2&=|P_1A|^2+|AB|^2+|BP_2|^2\\
+&=|x_2-x_1|^2+|y_2-y_1|^2+|z_2-z_1|^2\\
+&=(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2.
+\end{aligned}\]
+Do đó
+\[|P_1P_2|=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}.\]
+\ex{4} Khoảng cách từ điểm $P(2,-1,7)$ đến điểm $Q(1,-3,5)$ là
+\[\begin{aligned}
+|PQ|&=\sqrt{(1-2)^2+(-3+1)^2+(5-7)^2}\\
+&=\sqrt{1+4+4}=3.
+\end{aligned}\]
+Một \textbf{mặt cầu} bán kính $r$, tâm $C(h,k,l)$ được định nghĩa là tập các điểm $P(x,y,z)$ có khoảng cách đến $C$ bằng $r$ (xem Hình 14). Vì vậy, $P$ thuộc mặt cầu khi và chỉ khi $|PC|=r$, tức là
+\[\sqrt{(x-h)^2+(y-k)^2+(z-l)^2}=r.\]
+\fig[.42]{fig14}{Hình 14. Mặt cầu tâm $C(h,k,l)$, bán kính $r$.}
+Bình phương hai vế, ta có kết quả sau.
+
+\textbf{Phương trình mặt cầu.} Một phương trình của mặt cầu tâm $C(h,k,l)$, bán kính $r$ là
+\[(x-h)^2+(y-k)^2+(z-l)^2=r^2.\]
+Đặc biệt, nếu tâm là gốc tọa độ $O$ thì một phương trình của mặt cầu là
+\[x^2+y^2+z^2=r^2.\]
+\ex{5} Tìm phương trình mặt cầu tâm $(3,-1,6)$ đi qua điểm $(5,2,3)$.
+\sol Bán kính $r$ là khoảng cách giữa hai điểm $(3,-1,6)$ và $(5,2,3)$:
+\[\begin{aligned}
+r&=\sqrt{(5-3)^2+[2-(-1)]^2+(3-6)^2}\\
+&=\sqrt{22}.
+\end{aligned}\]
+Vậy một phương trình của mặt cầu là
+\[(x-3)^2+[y-(-1)]^2+(z-6)^2=(\sqrt{22})^2,\]
+hay
+\[(x-3)^2+(y+1)^2+(z-6)^2=22.\]
+\ex{6} Chứng minh rằng $x^2+y^2+z^2+4x-6y+2z+6=0$ là phương trình của một mặt cầu, rồi tìm tâm và bán kính của nó.
+\sol Ta có thể viết lại phương trình đã cho dưới dạng phương trình mặt cầu bằng cách hoàn thành bình phương:
+\[(x^2+4x+4)+(y^2-6y+9)+(z^2+2z+1)=-6+4+9+1,\]
+\[(x+2)^2+(y-3)^2+(z+1)^2=8.\]
+So sánh với dạng chuẩn, ta thấy đây là phương trình mặt cầu tâm $(-2,3,-1)$, bán kính $\sqrt8=2\sqrt2$.
+\ex{7} Các bất đẳng thức sau biểu diễn miền nào trong $\mathbb R^3$?
+\[1\le x^2+y^2+z^2\le4,\qquad z\le0.\]
+\sol Các bất đẳng thức
+\[1\le x^2+y^2+z^2\le4\]
+có thể viết lại thành
+\[1\le\sqrt{x^2+y^2+z^2}\le2,\]
+nên biểu diễn các điểm $(x,y,z)$ có khoảng cách đến gốc tọa độ ít nhất bằng 1 và nhiều nhất bằng 2. Nhưng còn có điều kiện $z\le0$, nên các điểm nằm trên hoặc bên dưới mặt phẳng $xy$. Vì vậy, các bất đẳng thức đã cho biểu diễn miền nằm giữa (hoặc trên) hai mặt cầu $x^2+y^2+z^2=1$ và $x^2+y^2+z^2=4$, đồng thời ở bên dưới (hoặc trên) mặt phẳng $xy$. Miền được phác họa trong Hình 15.
+\fig[.46]{fig15}{Hình 15. Miền $1\le x^2+y^2+z^2\le4$, $z\le0$.}
+\clearpage
+\section*{12.1 — Bài tập}
+\bt{1} Giả sử bạn xuất phát từ gốc tọa độ, đi dọc trục $x$ một đoạn 4 đơn vị theo chiều dương, rồi đi xuống 3 đơn vị. Tọa độ vị trí của bạn là gì?
+\bt{2} Biểu diễn các điểm $(1,5,3)$, $(0,2,-3)$, $(-3,0,2)$ và $(2,-2,-1)$ trên cùng một hệ trục tọa độ.
+\bt{3} Trong các điểm $A(-4,0,-1)$, $B(3,1,-5)$ và $C(2,4,6)$, điểm nào gần mặt phẳng $yz$ nhất? Điểm nào thuộc mặt phẳng $xz$?
+\bt{4} Các hình chiếu của điểm $(2,3,5)$ lên các mặt phẳng $xy$, $yz$, $xz$ là gì? Vẽ một hình hộp chữ nhật có gốc tọa độ và $(2,3,5)$ là hai đỉnh đối diện, với các mặt song song với các mặt phẳng tọa độ. Ghi tọa độ tất cả các đỉnh. Tìm độ dài đường chéo của hình hộp.
+\bt{5} Phương trình $x=4$ biểu diễn gì trong $\mathbb R^2$? Nó biểu diễn gì trong $\mathbb R^3$? Minh họa bằng hình phác họa.
+\bt{6} Phương trình $y=3$ biểu diễn gì trong $\mathbb R^3$? Còn $z=5$? Cặp phương trình $y=3$, $z=5$ biểu diễn gì? Nói cách khác, hãy mô tả tập các điểm $(x,y,z)$ sao cho $y=3$ và $z=5$. Minh họa bằng hình phác họa.
+\bt{7} Mô tả và phác họa mặt trong $\mathbb R^3$ được biểu diễn bởi phương trình $x+y=2$.
+\bt{8} Mô tả và phác họa mặt trong $\mathbb R^3$ được biểu diễn bởi phương trình $x^2+z^2=9$.
+\group{9–10. Tìm khoảng cách giữa hai điểm đã cho.}
+\bt{9} $(3,5,-2)$, $(-1,1,-4)$.
+\bt{10} $(-6,-3,0)$, $(2,4,5)$.
+\group{11–12. Tìm độ dài các cạnh của tam giác $PQR$. Đó có phải là tam giác vuông không? Có phải là tam giác cân không?}
+\bt{11} $P(3,-2,-3)$, $Q(7,0,1)$, $R(1,2,1)$.
+\bt{12} $P(2,-1,0)$, $Q(4,1,1)$, $R(4,-5,4)$.
+\bt{13} Xác định xem các điểm sau có thẳng hàng hay không.
+
+(a) $A(2,4,2)$, $B(3,7,-2)$, $C(1,3,3)$.
+
+(b) $D(0,-5,5)$, $E(1,-2,4)$, $F(3,4,2)$.
+\bt{14} Tìm khoảng cách từ $(4,-2,6)$ đến mỗi đối tượng sau.
+
+(a) Mặt phẳng $xy$.\quad (b) Mặt phẳng $yz$.\quad (c) Mặt phẳng $xz$.
+
+(d) Trục $x$.\quad (e) Trục $y$.\quad (f) Trục $z$.
+\bt{15} Tìm phương trình mặt cầu tâm $(-3,2,5)$, bán kính 4. Giao của mặt cầu này với mặt phẳng $yz$ là gì?
+\bt{16} Tìm phương trình mặt cầu tâm $(2,-6,4)$, bán kính 5. Mô tả giao của mặt cầu với từng mặt phẳng tọa độ.
+\bt{17} Tìm phương trình mặt cầu đi qua điểm $(4,3,-1)$ và có tâm $(3,8,1)$.
+\bt{18} Tìm phương trình mặt cầu đi qua gốc tọa độ và có tâm $(1,2,3)$.
+\group{19–22. Chứng minh phương trình biểu diễn một mặt cầu, rồi tìm tâm và bán kính của nó.}
+\bt{19} $x^2+y^2+z^2+8x-2z=8$.
+\bt{20} $x^2+y^2+z^2=6x-4y-10z$.
+\bt{21} $2x^2+2y^2+2z^2-2x+4y+1=0$.
+\bt{22} $4x^2+4y^2+4z^2=16x-6y-12$.
+\bt{23} \textbf{Công thức trung điểm.} Chứng minh rằng trung điểm của đoạn thẳng từ $P_1(x_1,y_1,z_1)$ đến $P_2(x_2,y_2,z_2)$ là
+\[\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2},\frac{z_1+z_2}{2}\right).\]
+\bt{24} Dùng công thức trung điểm ở Bài tập 23 để tìm tâm của một mặt cầu nếu một đường kính của nó có hai đầu mút $(5,4,3)$ và $(1,6,-9)$. Sau đó tìm phương trình mặt cầu.
+\bt{25} Tìm phương trình mặt cầu tâm $(-1,4,5)$ tiếp xúc (chỉ tại một điểm) với (a) mặt phẳng $xy$, (b) mặt phẳng $yz$, và (c) mặt phẳng $xz$.
+\bt{26} Mặt phẳng tọa độ nào gần điểm $(7,3,8)$ nhất? Tìm phương trình mặt cầu tâm $(7,3,8)$ tiếp xúc (tại một điểm) với mặt phẳng tọa độ đó.
+\group{27–42. Mô tả bằng lời miền trong $\mathbb R^3$ được biểu diễn bởi phương trình, các phương trình hoặc các bất đẳng thức.}
+\bt{27} $z=-2$.
+\bt{28} $x=3$.
+\bt{29} $y\ge1$.
+\bt{30} $x<4$.
+\bt{31} $-1\le x\le2$.
+\bt{32} $z=y$.
+\bt{33} $x^2+y^2=4$, $z=-1$.
+\bt{34} $x^2+y^2=4$.
+\bt{35} $y^2+z^2\le25$.
+\bt{36} $x^2+z^2\le25$, $0\le y\le2$.
+\bt{37} $x^2+y^2+z^2=4$.
+\bt{38} $x^2+y^2+z^2\le4$.
+\bt{39} $1\le x^2+y^2+z^2\le5$.
+\bt{40} $1\le x^2+y^2\le5$.
+\bt{41} $0\le x\le3$, $0\le y\le3$, $0\le z\le3$.
+\bt{42} $x^2+y^2+z^2>2z$.
+\group{43–46. Viết các bất đẳng thức để mô tả miền.}
+\bt{43} Miền nằm giữa mặt phẳng $yz$ và mặt phẳng thẳng đứng $x=5$.
+\bt{44} Khối trụ nằm trên mặt phẳng $z=8$ hoặc bên dưới mặt phẳng đó, đồng thời nằm trên hoặc phía trên hình tròn trong mặt phẳng $xy$ có tâm tại gốc tọa độ và bán kính 2.
+\bt{45} Miền gồm tất cả các điểm nằm giữa (nhưng không thuộc) hai mặt cầu bán kính $r$ và $R$, cùng tâm tại gốc tọa độ, trong đó $r<R$.
+\bt{46} Nửa trên của khối cầu bán kính 2, tâm tại gốc tọa độ.
+\bt{47} Hình vẽ cho một đường thẳng $L_1$ trong không gian và đường thẳng thứ hai $L_2$, là hình chiếu của $L_1$ lên mặt phẳng $xy$. (Nói cách khác, các điểm trên $L_2$ nằm ngay bên dưới hoặc bên trên các điểm trên $L_1$.)
+
+(a) Tìm tọa độ điểm $P$ trên đường thẳng $L_1$.
+
+(b) Xác định trên hình các điểm $A$, $B$, $C$ tại đó đường thẳng $L_1$ lần lượt cắt các mặt phẳng $xy$, $yz$, $xz$.
+\fig[.43]{ex47}{Hình dùng trong Bài tập 47.}
+\bt{48} Xét các điểm $P$ sao cho khoảng cách từ $P$ đến $A(-1,5,3)$ gấp đôi khoảng cách từ $P$ đến $B(6,2,-2)$. Chứng minh tập tất cả các điểm như vậy là một mặt cầu, rồi tìm tâm và bán kính của nó.
+\bt{49} Tìm phương trình của tập tất cả các điểm cách đều hai điểm $A(-1,5,3)$ và $B(6,2,-2)$. Mô tả tập hợp đó.
+\bt{50} Tìm thể tích khối nằm bên trong cả hai mặt cầu
+\[x^2+y^2+z^2+4x-2y+4z+5=0\]
+và
+\[x^2+y^2+z^2=4.\]
+\bt{51} Tìm khoảng cách giữa hai mặt cầu $x^2+y^2+z^2=4$ và $x^2+y^2+z^2=4x+4y+4z-11$.
+\bt{52} Mô tả và phác họa một khối có các tính chất sau: khi được chiếu sáng bởi các tia song song với trục $z$, bóng của nó là một hình tròn. Nếu các tia song song với trục $y$, bóng là một hình vuông. Nếu các tia song song với trục $x$, bóng là một tam giác cân.
+
+\end{document}
