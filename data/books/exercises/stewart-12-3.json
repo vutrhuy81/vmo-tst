@@ -1,0 +1,268 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Những biểu thức nào sau đây có nghĩa? Những biểu thức nào vô nghĩa? Giải thích.</p>\n<p>(a) <span class=\"math inline\">\\((\\mathbf a\\cdot\\mathbf b)\\cdot\\mathbf c\\)</span>.(b) <span class=\"math inline\">\\((\\mathbf a\\cdot\\mathbf b)\\mathbf c\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(|\\mathbf a|(\\mathbf b\\cdot\\mathbf c)\\)</span>.(d) <span class=\"math inline\">\\(\\mathbf a\\cdot(\\mathbf b+\\mathbf c)\\)</span>.</p>\n<p>(e) <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b+\\mathbf c\\)</span>.(f) <span class=\"math inline\">\\(|\\mathbf a|\\cdot(\\mathbf b+\\mathbf c)\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle5,-2\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle3,4\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle1.5,0.4\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle-4,6\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle6,-2,3\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle2,5,-1\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle4,1,\\tfrac14\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle6,-3,-8\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle p,-p,2p\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle2q,q,-q\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=2\\mathbf i+\\mathbf j\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\mathbf i-\\mathbf j+\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=3\\mathbf i+2\\mathbf j-\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf b=4\\mathbf i+5\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(|\\mathbf a|=7\\)</span>, <span class=\"math inline\">\\(|\\mathbf b|=4\\)</span>; góc giữa <span class=\"math inline\">\\(\\mathbf a\\)</span>, <span class=\"math inline\">\\(\\mathbf b\\)</span> là <span class=\"math inline\">\\(30^\\circ\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (2–10):</em> Tìm <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b\\)</span>.</p>\n<p><span class=\"math inline\">\\(|\\mathbf a|=80\\)</span>, <span class=\"math inline\">\\(|\\mathbf b|=50\\)</span>; góc giữa <span class=\"math inline\">\\(\\mathbf a\\)</span>, <span class=\"math inline\">\\(\\mathbf b\\)</span> là <span class=\"math inline\">\\(3\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (11–12):</em> Nếu <span class=\"math inline\">\\(\\mathbf u\\)</span> là vectơ đơn vị, hãy tìm <span class=\"math inline\">\\(\\mathbf u\\cdot\\mathbf v\\)</span> và <span class=\"math inline\">\\(\\mathbf u\\cdot\\mathbf w\\)</span>.</p>\n<p>Các vectơ như hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-12-3-2e2745ff/ex11.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 11.</p>\n</div>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (11–12):</em> Nếu <span class=\"math inline\">\\(\\mathbf u\\)</span> là vectơ đơn vị, hãy tìm <span class=\"math inline\">\\(\\mathbf u\\cdot\\mathbf v\\)</span> và <span class=\"math inline\">\\(\\mathbf u\\cdot\\mathbf w\\)</span>.</p>\n<p>Các vectơ như hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-12-3-2e2745ff/ex12.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 12.</p>\n</div>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(\\mathbf i\\cdot\\mathbf j=\\mathbf j\\cdot\\mathbf k=\\mathbf k\\cdot\\mathbf i=0\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(\\mathbf i\\cdot\\mathbf i=\\mathbf j\\cdot\\mathbf j=\\mathbf k\\cdot\\mathbf k=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p>Một người bán hàng rong bán được <span class=\"math inline\">\\(a\\)</span> bánh hamburger, <span class=\"math inline\">\\(b\\)</span> bánh mì xúc xích và <span class=\"math inline\">\\(c\\)</span> chai nước trong một ngày. Giá bán lần lượt là 4 đô la mỗi hamburger, 2.50 đô la mỗi bánh mì xúc xích và 1 đô la mỗi chai nước. Nếu <span class=\"math inline\">\\(\\mathbf A=\\langle a,b,c\\rangle\\)</span> và <span class=\"math inline\">\\(\\mathbf P=\\langle4,2.5,1\\rangle\\)</span>, tích vô hướng <span class=\"math inline\">\\(\\mathbf A\\cdot\\mathbf P\\)</span> có ý nghĩa gì?</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Tìm góc giữa các vectơ. Trước hết tìm biểu thức chính xác, rồi xấp xỉ đến độ gần nhất.</p>\n<p><span class=\"math inline\">\\(\\mathbf u=\\langle5,1\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf v=\\langle3,2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Tìm góc giữa các vectơ. Trước hết tìm biểu thức chính xác, rồi xấp xỉ đến độ gần nhất.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\mathbf i-3\\mathbf j\\)</span>, <span class=\"math inline\">\\(\\mathbf b=-3\\mathbf i+4\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Tìm góc giữa các vectơ. Trước hết tìm biểu thức chính xác, rồi xấp xỉ đến độ gần nhất.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle1,-4,1\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle0,2,-2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Tìm góc giữa các vectơ. Trước hết tìm biểu thức chính xác, rồi xấp xỉ đến độ gần nhất.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle-1,3,4\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle5,2,1\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Tìm góc giữa các vectơ. Trước hết tìm biểu thức chính xác, rồi xấp xỉ đến độ gần nhất.</p>\n<p><span class=\"math inline\">\\(\\mathbf u=\\mathbf i-4\\mathbf j+\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf v=-3\\mathbf i+\\mathbf j+5\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Tìm góc giữa các vectơ. Trước hết tìm biểu thức chính xác, rồi xấp xỉ đến độ gần nhất.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=8\\mathbf i-\\mathbf j+4\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf b=4\\mathbf j+2\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (21–22):</em> Tìm ba góc của tam giác có các đỉnh đã cho, làm tròn đến độ gần nhất.</p>\n<p><span class=\"math inline\">\\(P(2,0)\\)</span>, <span class=\"math inline\">\\(Q(0,3)\\)</span>, <span class=\"math inline\">\\(R(3,4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (21–22):</em> Tìm ba góc của tam giác có các đỉnh đã cho, làm tròn đến độ gần nhất.</p>\n<p><span class=\"math inline\">\\(A(1,0,-1)\\)</span>, <span class=\"math inline\">\\(B(3,-2,0)\\)</span>, <span class=\"math inline\">\\(C(1,3,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–24):</em> Xác định các vectơ đã cho trực giao, song song hay không thuộc cả hai trường hợp.</p>\n<p>(a) <span class=\"math inline\">\\(\\mathbf a=\\langle9,3\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle-2,6\\rangle\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\mathbf a=\\langle4,5,-2\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle3,-1,5\\rangle\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\mathbf a=-8\\mathbf i+12\\mathbf j+4\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf b=6\\mathbf i-9\\mathbf j-3\\mathbf k\\)</span>.</p>\n<p>(d) <span class=\"math inline\">\\(\\mathbf a=3\\mathbf i-\\mathbf j+3\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf b=5\\mathbf i+9\\mathbf j-2\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–24):</em> Xác định các vectơ đã cho trực giao, song song hay không thuộc cả hai trường hợp.</p>\n<p>(a) <span class=\"math inline\">\\(\\mathbf u=\\langle-5,4,-2\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf v=\\langle3,4,-1\\rangle\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\mathbf u=9\\mathbf i-6\\mathbf j+3\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf v=-6\\mathbf i+4\\mathbf j-2\\mathbf k\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(\\mathbf u=\\langle c,c,c\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf v=\\langle c,0,-c\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p>Dùng vectơ để xác định tam giác có các đỉnh <span class=\"math inline\">\\(P(1,-3,-2)\\)</span>, <span class=\"math inline\">\\(Q(2,0,-4)\\)</span>, <span class=\"math inline\">\\(R(6,-2,-5)\\)</span> có vuông hay không.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p>Tìm các giá trị <span class=\"math inline\">\\(x\\)</span> sao cho góc giữa các vectơ <span class=\"math inline\">\\(\\langle2,1,-1\\rangle\\)</span> và <span class=\"math inline\">\\(\\langle1,x,0\\rangle\\)</span> bằng <span class=\"math inline\">\\(45^\\circ\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p>Tìm một vectơ đơn vị trực giao với cả <span class=\"math inline\">\\(\\mathbf i+\\mathbf j\\)</span> và <span class=\"math inline\">\\(\\mathbf i+\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p>Tìm hai vectơ đơn vị tạo với <span class=\"math inline\">\\(\\mathbf v=\\langle3,4\\rangle\\)</span> một góc <span class=\"math inline\">\\(60^\\circ\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> Tìm góc nhọn giữa hai đường thẳng. Dùng đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(y=4-3x\\)</span>, <span class=\"math inline\">\\(y=3x+2\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> Tìm góc nhọn giữa hai đường thẳng. Dùng đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(5x-y=8\\)</span>, <span class=\"math inline\">\\(x+3y=15\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–32):</em> Tìm các góc nhọn giữa các đường cong tại các giao điểm. Dùng đơn vị độ, làm tròn đến một chữ số thập phân. Góc giữa hai đường cong là góc giữa các tiếp tuyến tại giao điểm.</p>\n<p><span class=\"math inline\">\\(y=x^2\\)</span>, <span class=\"math inline\">\\(y=x^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–32):</em> Tìm các góc nhọn giữa các đường cong tại các giao điểm. Dùng đơn vị độ, làm tròn đến một chữ số thập phân. Góc giữa hai đường cong là góc giữa các tiếp tuyến tại giao điểm.</p>\n<p><span class=\"math inline\">\\(y=\\sin x\\)</span>, <span class=\"math inline\">\\(y=\\cos x\\)</span>, <span class=\"math inline\">\\(0\\le x\\le\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (33–37):</em> Tìm các cosin chỉ phương và góc chỉ phương của vectơ. Cho các góc chỉ phương chính xác đến một phần mười độ.</p>\n<p><span class=\"math inline\">\\(\\langle4,1,8\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (33–37):</em> Tìm các cosin chỉ phương và góc chỉ phương của vectơ. Cho các góc chỉ phương chính xác đến một phần mười độ.</p>\n<p><span class=\"math inline\">\\(\\langle-6,2,9\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (33–37):</em> Tìm các cosin chỉ phương và góc chỉ phương của vectơ. Cho các góc chỉ phương chính xác đến một phần mười độ.</p>\n<p><span class=\"math inline\">\\(3\\mathbf i-\\mathbf j-2\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (33–37):</em> Tìm các cosin chỉ phương và góc chỉ phương của vectơ. Cho các góc chỉ phương chính xác đến một phần mười độ.</p>\n<p><span class=\"math inline\">\\(-0.7\\mathbf i+1.2\\mathbf j-0.8\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (33–37):</em> Tìm các cosin chỉ phương và góc chỉ phương của vectơ. Cho các góc chỉ phương chính xác đến một phần mười độ.</p>\n<p><span class=\"math inline\">\\(\\langle c,c,c\\rangle\\)</span>, trong đó <span class=\"math inline\">\\(c&gt;0\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>Nếu một vectơ có các góc chỉ phương <span class=\"math inline\">\\(\\alpha=\\pi/4\\)</span>, <span class=\"math inline\">\\(\\beta=\\pi/3\\)</span>, hãy tìm góc chỉ phương thứ ba <span class=\"math inline\">\\(\\gamma\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (39–44):</em> Tìm hình chiếu vô hướng và hình chiếu vectơ của <span class=\"math inline\">\\(\\mathbf b\\)</span> lên <span class=\"math inline\">\\(\\mathbf a\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle-5,12\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle4,6\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (39–44):</em> Tìm hình chiếu vô hướng và hình chiếu vectơ của <span class=\"math inline\">\\(\\mathbf b\\)</span> lên <span class=\"math inline\">\\(\\mathbf a\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle1,4\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle2,3\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (39–44):</em> Tìm hình chiếu vô hướng và hình chiếu vectơ của <span class=\"math inline\">\\(\\mathbf b\\)</span> lên <span class=\"math inline\">\\(\\mathbf a\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle4,7,-4\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle3,-1,1\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (39–44):</em> Tìm hình chiếu vô hướng và hình chiếu vectơ của <span class=\"math inline\">\\(\\mathbf b\\)</span> lên <span class=\"math inline\">\\(\\mathbf a\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\langle-1,4,8\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle12,1,2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (39–44):</em> Tìm hình chiếu vô hướng và hình chiếu vectơ của <span class=\"math inline\">\\(\\mathbf b\\)</span> lên <span class=\"math inline\">\\(\\mathbf a\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=3\\mathbf i-3\\mathbf j+\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf b=2\\mathbf i+4\\mathbf j-\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (39–44):</em> Tìm hình chiếu vô hướng và hình chiếu vectơ của <span class=\"math inline\">\\(\\mathbf b\\)</span> lên <span class=\"math inline\">\\(\\mathbf a\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf a=\\mathbf i+2\\mathbf j+3\\mathbf k\\)</span>, <span class=\"math inline\">\\(\\mathbf b=5\\mathbf i-\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Chứng minh vectơ <span class=\"math inline\">\\(\\operatorname{orth}_{\\mathbf a}\\mathbf b=\\mathbf b-\\operatorname{proj}_{\\mathbf a}\\mathbf b\\)</span> trực giao với <span class=\"math inline\">\\(\\mathbf a\\)</span>. (Nó được gọi là một hình chiếu trực giao của <span class=\"math inline\">\\(\\mathbf b\\)</span>.)</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Với các vectơ ở Bài tập 40, tìm <span class=\"math inline\">\\(\\operatorname{orth}_{\\mathbf a}\\mathbf b\\)</span> và minh họa bằng cách vẽ các vectơ <span class=\"math inline\">\\(\\mathbf a\\)</span>, <span class=\"math inline\">\\(\\mathbf b\\)</span>, <span class=\"math inline\">\\(\\operatorname{proj}_{\\mathbf a}\\mathbf b\\)</span>, <span class=\"math inline\">\\(\\operatorname{orth}_{\\mathbf a}\\mathbf b\\)</span>.</p>\n<p><em>Dữ kiện Bài 40:</em> <span class=\"math inline\">\\(\\mathbf a=\\langle1,4\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle2,3\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf a=\\langle3,0,-1\\rangle\\)</span>, tìm một vectơ <span class=\"math inline\">\\(\\mathbf b\\)</span> sao cho <span class=\"math inline\">\\(\\operatorname{comp}_{\\mathbf a}\\mathbf b=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(\\mathbf a\\)</span>, <span class=\"math inline\">\\(\\mathbf b\\)</span> là các vectơ khác không.</p>\n<p>(a) Khi nào <span class=\"math inline\">\\(\\operatorname{comp}_{\\mathbf a}\\mathbf b=\\operatorname{comp}_{\\mathbf b}\\mathbf a\\)</span>?</p>\n<p>(b) Khi nào <span class=\"math inline\">\\(\\operatorname{proj}_{\\mathbf a}\\mathbf b=\\operatorname{proj}_{\\mathbf b}\\mathbf a\\)</span>?</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Tìm công của lực <span class=\"math inline\">\\(\\mathbf F=8\\mathbf i-6\\mathbf j+9\\mathbf k\\)</span> làm một vật dịch chuyển từ <span class=\"math inline\">\\((0,10,8)\\)</span> theo đường thẳng đến <span class=\"math inline\">\\((6,12,20)\\)</span>. Khoảng cách đo bằng mét, lực đo bằng newton.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Một xe cứu hộ kéo một ô tô chết máy dọc đường. Sợi xích tạo với mặt đường góc <span class=\"math inline\">\\(30^\\circ\\)</span> và có lực căng 1500 N. Xe cứu hộ thực hiện bao nhiêu công khi kéo ô tô đi 1 km?</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Một xe trượt tuyết được kéo bằng dây trên đường nằm ngang. Lực 30 lb tác dụng ở góc <span class=\"math inline\">\\(40^\\circ\\)</span> phía trên phương ngang làm xe đi 80 ft. Tìm công của lực.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p>Một thuyền buồm đi về phía nam nhờ gió thổi theo hướng S <span class=\"math inline\">\\(36^\\circ\\)</span> E với độ lớn lực 400 lb. Tìm công do gió thực hiện khi thuyền đi 120 ft.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><strong>Khoảng cách từ một điểm đến một đường thẳng.</strong> Dùng hình chiếu vô hướng để chứng minh khoảng cách từ <span class=\"math inline\">\\(P_1(x_1,y_1)\\)</span> đến đường thẳng <span class=\"math inline\">\\(ax+by+c=0\\)</span> là <span class=\"math display\">\\[\\frac{|ax_1+by_1+c|}{\\sqrt{a^2+b^2}}.\\]</span> Dùng công thức này để tìm khoảng cách từ <span class=\"math inline\">\\((-2,3)\\)</span> đến đường thẳng <span class=\"math inline\">\\(3x-4y+5=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf r=\\langle x,y,z\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf a=\\langle a_1,a_2,a_3\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf b=\\langle b_1,b_2,b_3\\rangle\\)</span>, hãy chứng minh phương trình vectơ <span class=\"math inline\">\\((\\mathbf r-\\mathbf a)\\cdot(\\mathbf r-\\mathbf b)=0\\)</span> biểu diễn một mặt cầu, rồi tìm tâm và bán kính.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Tìm góc giữa một đường chéo của hình lập phương và một cạnh của nó, theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Tìm góc giữa một đường chéo của hình lập phương và một đường chéo của một mặt của nó, theo đơn vị độ, làm tròn đến một chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p>Một phân tử methane, <span class=\"math inline\">\\(\\mathrm{CH}_4\\)</span>, có bốn nguyên tử hydrogen ở các đỉnh của một tứ diện đều và nguyên tử carbon ở trọng tâm. Góc liên kết là góc tạo bởi tổ hợp H—C—H, tức góc giữa hai đường nối nguyên tử carbon với hai nguyên tử hydrogen. Chứng minh góc liên kết xấp xỉ <span class=\"math inline\">\\(109.5^\\circ\\)</span>. [<em>Gợi ý:</em> Chọn các đỉnh tứ diện là <span class=\"math inline\">\\((1,0,0)\\)</span>, <span class=\"math inline\">\\((0,1,0)\\)</span>, <span class=\"math inline\">\\((0,0,1)\\)</span>, <span class=\"math inline\">\\((1,1,1)\\)</span> như hình. Khi đó trọng tâm là <span class=\"math inline\">\\((\\frac12,\\frac12,\\frac12)\\)</span>.]</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-12-3-2e2745ff/ex57.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 57.</p>\n</div>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf c=|\\mathbf a|\\mathbf b+|\\mathbf b|\\mathbf a\\)</span>, với <span class=\"math inline\">\\(\\mathbf a\\)</span>, <span class=\"math inline\">\\(\\mathbf b\\)</span>, <span class=\"math inline\">\\(\\mathbf c\\)</span> đều khác không, hãy chứng minh <span class=\"math inline\">\\(\\mathbf c\\)</span> chia đôi góc giữa <span class=\"math inline\">\\(\\mathbf a\\)</span>, <span class=\"math inline\">\\(\\mathbf b\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p>Chứng minh các Tính chất 2, 4, 5 của tích vô hướng (Định lý 2).</p>\n<p><em>Tính chất 2, 4, 5:</em> <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b=\\mathbf b\\cdot\\mathbf a\\)</span>; <span class=\"math inline\">\\((c\\mathbf a)\\cdot\\mathbf b=c(\\mathbf a\\cdot\\mathbf b)=\\mathbf a\\cdot(c\\mathbf b)\\)</span>; <span class=\"math inline\">\\(\\mathbf0\\cdot\\mathbf a=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p>Giả sử một tứ giác có tất cả các cạnh bằng nhau và các cạnh đối song song. Dùng phương pháp vectơ để chứng minh hai đường chéo vuông góc.</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p><strong>Bất đẳng thức Cauchy–Schwarz.</strong> Dùng Định lý 3 để chứng minh bất đẳng thức Cauchy–Schwarz: <span class=\"math display\">\\[|\\mathbf a\\cdot\\mathbf b|\\le|\\mathbf a|\\,|\\mathbf b|.\\]</span></p>\n<p><em>Định lý 3:</em> <span class=\"math inline\">\\(\\mathbf a\\cdot\\mathbf b=|\\mathbf a|\\,|\\mathbf b|\\cos\\theta\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p><strong>Bất đẳng thức tam giác.</strong> Bất đẳng thức tam giác cho vectơ là <span class=\"math display\">\\[|\\mathbf a+\\mathbf b|\\le|\\mathbf a|+|\\mathbf b|.\\]</span> (a) Nêu ý nghĩa hình học của bất đẳng thức tam giác.</p>\n<p>(b) Dùng bất đẳng thức Cauchy–Schwarz ở Bài tập 61 để chứng minh bất đẳng thức tam giác. [<em>Gợi ý:</em> Dùng <span class=\"math inline\">\\(|\\mathbf a+\\mathbf b|^2=(\\mathbf a+\\mathbf b)\\cdot(\\mathbf a+\\mathbf b)\\)</span> và Tính chất 3 của tích vô hướng.]</p>\n<p><em>Bất đẳng thức Cauchy–Schwarz:</em> <span class=\"math inline\">\\(|\\mathbf a\\cdot\\mathbf b|\\le|\\mathbf a|\\,|\\mathbf b|\\)</span>.</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p><strong>Đẳng thức hình bình hành.</strong> Đẳng thức hình bình hành phát biểu rằng <span class=\"math display\">\\[|\\mathbf a+\\mathbf b|^2+|\\mathbf a-\\mathbf b|^2=2|\\mathbf a|^2+2|\\mathbf b|^2.\\]</span> (a) Nêu ý nghĩa hình học của đẳng thức hình bình hành.</p>\n<p>(b) Chứng minh đẳng thức hình bình hành. (Xem gợi ý ở Bài tập 62.)</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p>Chứng minh rằng nếu <span class=\"math inline\">\\(\\mathbf u+\\mathbf v\\)</span> và <span class=\"math inline\">\\(\\mathbf u-\\mathbf v\\)</span> trực giao thì <span class=\"math inline\">\\(\\mathbf u\\)</span>, <span class=\"math inline\">\\(\\mathbf v\\)</span> phải có cùng độ dài.</p>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\theta\\)</span> là góc giữa các vectơ <span class=\"math inline\">\\(\\mathbf a\\)</span>, <span class=\"math inline\">\\(\\mathbf b\\)</span>, hãy chứng minh <span class=\"math display\">\\[\\operatorname{proj}_{\\mathbf a}\\mathbf b\\cdot\\operatorname{proj}_{\\mathbf b}\\mathbf a=(\\mathbf a\\cdot\\mathbf b)\\cos^2\\theta.\\]</span></p>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p>(a) Chứng minh rằng nếu <span class=\"math inline\">\\(\\mathbf u\\)</span>, <span class=\"math inline\">\\(\\mathbf v\\)</span> là các vectơ khác không, trực giao thì <span class=\"math inline\">\\(|\\mathbf u+\\mathbf v|^2=|\\mathbf u|^2+|\\mathbf v|^2\\)</span>.</p>\n<p>(b) Chứng minh mệnh đề đảo của (a) cũng đúng: nếu <span class=\"math inline\">\\(|\\mathbf u+\\mathbf v|^2=|\\mathbf u|^2+|\\mathbf v|^2\\)</span> thì <span class=\"math inline\">\\(\\mathbf u\\)</span>, <span class=\"math inline\">\\(\\mathbf v\\)</span> trực giao.</p>\n"
+    }
+  ]
+}

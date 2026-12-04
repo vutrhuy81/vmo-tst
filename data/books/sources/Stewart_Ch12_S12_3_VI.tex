@@ -1,0 +1,289 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 12 — Vectơ và hình học không gian; §12.3}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 12. Vectơ và hình học không gian}\fancyhead[R]{\small §12.3}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §12.3 — Tích vô hướng}\end{center}
+Đến đây, ta đã biết cách cộng hai vectơ và nhân một vectơ với một vô hướng. Một câu hỏi được đặt ra: có thể nhân hai vectơ để thu được một đại lượng hữu ích hay không? Một phép nhân như vậy là tích vô hướng, được định nghĩa dưới đây. Một phép nhân khác là tích có hướng, sẽ được xét trong mục tiếp theo.
+\section*{Tích vô hướng của hai vectơ}
+Để tìm tích vô hướng của các vectơ $\mathbf a$, $\mathbf b$, ta nhân các thành phần tương ứng rồi cộng các tích đó.
+
+\textbf{1. Định nghĩa tích vô hướng.} Nếu $\mathbf a=\langle a_1,a_2,a_3\rangle$ và $\mathbf b=\langle b_1,b_2,b_3\rangle$ thì \textbf{tích vô hướng} của $\mathbf a$, $\mathbf b$ là số $\mathbf a\cdot\mathbf b$ được cho bởi
+\[\mathbf a\cdot\mathbf b=a_1b_1+a_2b_2+a_3b_3.\]
+Tích vô hướng của hai vectơ là một số thực, không phải vectơ. Vì vậy, phép toán này còn được gọi là \textit{scalar product} (hoặc \textit{inner product}, tích trong). Mặc dù Định nghĩa 1 được phát biểu cho vectơ ba chiều, tích vô hướng của hai vectơ hai chiều được định nghĩa tương tự:
+\[\langle a_1,a_2\rangle\cdot\langle b_1,b_2\rangle=a_1b_1+a_2b_2.\]
+\ex{1} Ta có
+\[\langle2,4\rangle\cdot\langle3,-1\rangle=2(3)+4(-1)=2,\]
+\[\left\langle-1,7,4\right\rangle\cdot\left\langle6,2,-\frac12\right\rangle=(-1)(6)+7(2)+4\left(-\frac12\right)=6,\]
+\[(\mathbf i+2\mathbf j-3\mathbf k)\cdot(2\mathbf j-\mathbf k)=1(0)+2(2)+(-3)(-1)=7.\]
+Tích vô hướng tuân theo nhiều quy tắc giống phép nhân thông thường của các số thực. Chúng được phát biểu trong định lý sau.
+
+\textbf{2. Các tính chất của tích vô hướng.} Nếu $\mathbf a$, $\mathbf b$, $\mathbf c$ là các vectơ trong $V_3$ và $c$ là một vô hướng thì
+\[\begin{aligned}
+1.\quad &\mathbf a\cdot\mathbf a=|\mathbf a|^2,\\
+2.\quad &\mathbf a\cdot\mathbf b=\mathbf b\cdot\mathbf a,\\
+3.\quad &\mathbf a\cdot(\mathbf b+\mathbf c)=\mathbf a\cdot\mathbf b+\mathbf a\cdot\mathbf c,\\
+4.\quad &(c\mathbf a)\cdot\mathbf b=c(\mathbf a\cdot\mathbf b)=\mathbf a\cdot(c\mathbf b),\\
+5.\quad &\mathbf0\cdot\mathbf a=0.
+\end{aligned}\]
+\textit{Chứng minh.} Có thể chứng minh dễ dàng các tính chất này bằng Định nghĩa 1. Chẳng hạn, sau đây là chứng minh các Tính chất 1 và 3:
+\[1.\quad \mathbf a\cdot\mathbf a=a_1^2+a_2^2+a_3^2=|\mathbf a|^2.\]
+\[\begin{aligned}
+3.\quad \mathbf a\cdot(\mathbf b+\mathbf c)&=\langle a_1,a_2,a_3\rangle\cdot\langle b_1+c_1,b_2+c_2,b_3+c_3\rangle\\
+&=a_1(b_1+c_1)+a_2(b_2+c_2)+a_3(b_3+c_3)\\
+&=a_1b_1+a_1c_1+a_2b_2+a_2c_2+a_3b_3+a_3c_3\\
+&=(a_1b_1+a_2b_2+a_3b_3)+(a_1c_1+a_2c_2+a_3c_3)\\
+&=\mathbf a\cdot\mathbf b+\mathbf a\cdot\mathbf c.
+\end{aligned}\]
+Chứng minh các tính chất còn lại được dành làm bài tập.
+
+Có thể giải thích tích vô hướng $\mathbf a\cdot\mathbf b$ bằng hình học thông qua \textbf{góc} $\theta$ \textbf{giữa} $\mathbf a$ và $\mathbf b$, được định nghĩa là góc giữa các biểu diễn của $\mathbf a$, $\mathbf b$ cùng xuất phát từ gốc tọa độ, với $0\le\theta\le\pi$. Nói cách khác, $\theta$ là góc giữa các đoạn thẳng có hướng $\overrightarrow{OA}$, $\overrightarrow{OB}$ trong Hình 1. Nếu $\mathbf a$, $\mathbf b$ song song thì $\theta=0$ hoặc $\theta=\pi$.
+\fig[.43]{fig01}{Hình 1. Góc giữa hai vectơ và tam giác $OAB$.}
+Công thức trong định lý sau được các nhà vật lý dùng làm định nghĩa của tích vô hướng.
+
+\textbf{3. Định lý.} Nếu $\theta$ là góc giữa các vectơ $\mathbf a$, $\mathbf b$ thì
+\[\mathbf a\cdot\mathbf b=|\mathbf a|\,|\mathbf b|\cos\theta.\]
+\textit{Chứng minh.} Áp dụng định lý cosin cho tam giác $OAB$ trong Hình 1, ta có
+\[|AB|^2=|OA|^2+|OB|^2-2|OA|\,|OB|\cos\theta.\tag{4}\]
+(Định lý cosin vẫn đúng trong các trường hợp giới hạn khi $\theta=0$ hoặc $\pi$, hoặc khi $\mathbf a=\mathbf0$ hay $\mathbf b=\mathbf0$.) Vì $|OA|=|\mathbf a|$, $|OB|=|\mathbf b|$, $|AB|=|\mathbf a-\mathbf b|$, phương trình (4) trở thành
+\[|\mathbf a-\mathbf b|^2=|\mathbf a|^2+|\mathbf b|^2-2|\mathbf a|\,|\mathbf b|\cos\theta.\tag{5}\]
+\textit{Ghi chú.} Định lý cosin được ôn lại trong Phụ lục D.
+
+Dùng các Tính chất 1, 2, 3 của tích vô hướng, ta viết lại vế trái:
+\[\begin{aligned}
+|\mathbf a-\mathbf b|^2&=(\mathbf a-\mathbf b)\cdot(\mathbf a-\mathbf b)\\
+&=\mathbf a\cdot\mathbf a-\mathbf a\cdot\mathbf b-\mathbf b\cdot\mathbf a+\mathbf b\cdot\mathbf b\\
+&=|\mathbf a|^2-2\mathbf a\cdot\mathbf b+|\mathbf b|^2.
+\end{aligned}\]
+Do đó, từ (5),
+\[|\mathbf a|^2-2\mathbf a\cdot\mathbf b+|\mathbf b|^2=|\mathbf a|^2+|\mathbf b|^2-2|\mathbf a|\,|\mathbf b|\cos\theta.\]
+Suy ra $-2\mathbf a\cdot\mathbf b=-2|\mathbf a|\,|\mathbf b|\cos\theta$, hay
+\[\mathbf a\cdot\mathbf b=|\mathbf a|\,|\mathbf b|\cos\theta.\]
+\ex{2} Nếu các vectơ $\mathbf a$, $\mathbf b$ có độ dài 4 và 6, góc giữa chúng bằng $\pi/3$, hãy tìm $\mathbf a\cdot\mathbf b$.
+\sol Theo Định lý 3,
+\[\mathbf a\cdot\mathbf b=|\mathbf a|\,|\mathbf b|\cos(\pi/3)=4\cdot6\cdot\frac12=12.\]
+Công thức trong Định lý 3 còn cho phép tìm góc giữa hai vectơ.
+
+\textbf{6. Hệ quả.} Nếu $\theta$ là góc giữa các vectơ khác không $\mathbf a$, $\mathbf b$ thì
+\[\cos\theta=\frac{\mathbf a\cdot\mathbf b}{|\mathbf a|\,|\mathbf b|}.\tag{6}\]
+\ex{3} Tìm góc giữa các vectơ $\mathbf a=\langle2,2,-1\rangle$, $\mathbf b=\langle5,-3,2\rangle$.
+\sol Vì
+\[|\mathbf a|=\sqrt{2^2+2^2+(-1)^2}=3,\qquad |\mathbf b|=\sqrt{5^2+(-3)^2+2^2}=\sqrt{38},\]
+và $\mathbf a\cdot\mathbf b=2(5)+2(-3)+(-1)(2)=2$, từ Hệ quả 6, ta có
+\[\cos\theta=\frac{\mathbf a\cdot\mathbf b}{|\mathbf a|\,|\mathbf b|}=\frac2{3\sqrt{38}}.\]
+Vậy góc giữa $\mathbf a$, $\mathbf b$ là
+\[\theta=\cos^{-1}\left(\frac2{3\sqrt{38}}\right)\approx1.46\quad\text{(hay }84^\circ\text{)}.\]
+Hai vectơ khác không $\mathbf a$, $\mathbf b$ được gọi là \textbf{vuông góc}, hay \textbf{trực giao}, nếu góc giữa chúng bằng $\theta=\pi/2$. Khi đó, Định lý 3 cho
+\[\mathbf a\cdot\mathbf b=|\mathbf a|\,|\mathbf b|\cos(\pi/2)=0.\]
+Ngược lại, nếu $\mathbf a\cdot\mathbf b=0$ thì $\cos\theta=0$, nên $\theta=\pi/2$. Vectơ không $\mathbf0$ được xem là vuông góc với mọi vectơ. Vì vậy, ta có phương pháp sau để xác định hai vectơ có trực giao hay không:
+\[\text{Hai vectơ }\mathbf a,\mathbf b\text{ trực giao khi và chỉ khi }\mathbf a\cdot\mathbf b=0.\tag{7}\]
+\ex{4} Chứng minh $2\mathbf i+2\mathbf j-\mathbf k$ vuông góc với $5\mathbf i-4\mathbf j+2\mathbf k$.
+\sol Vì
+\[(2\mathbf i+2\mathbf j-\mathbf k)\cdot(5\mathbf i-4\mathbf j+2\mathbf k)=2(5)+2(-4)+(-1)(2)=0,\]
+nên các vectơ vuông góc theo (7).
+
+Vì $\cos\theta>0$ nếu $0\le\theta<\pi/2$, còn $\cos\theta<0$ nếu $\pi/2<\theta\le\pi$, ta thấy $\mathbf a\cdot\mathbf b$ dương khi $\theta<\pi/2$ và âm khi $\theta>\pi/2$. Có thể xem tích vô hướng đo mức độ hai vectơ cùng hướng: dương nếu chúng hướng về cùng một phía nói chung, bằng 0 nếu vuông góc, âm nếu chúng hướng về hai phía đối nhau nói chung (Hình 2). Trong trường hợp hai vectơ cùng hướng hoàn toàn, $\theta=0$, nên $\cos\theta=1$ và
+\[\mathbf a\cdot\mathbf b=|\mathbf a|\,|\mathbf b|.\]
+Nếu chúng ngược hướng hoàn toàn thì $\theta=\pi$, $\cos\theta=-1$, nên $\mathbf a\cdot\mathbf b=-|\mathbf a|\,|\mathbf b|$.
+\fig[.36]{fig02}{Hình 2. Tích vô hướng dương khi góc nhọn, bằng 0 khi góc vuông và âm khi góc tù.}
+\section*{Góc chỉ phương và cosin chỉ phương}
+Các \textbf{góc chỉ phương} của vectơ khác không $\mathbf a$ là các góc $\alpha$, $\beta$, $\gamma$ (thuộc $[0,\pi]$) mà $\mathbf a$ lần lượt tạo với các nửa trục $x$, $y$, $z$ dương (Hình 3).
+\fig[.44]{fig03}{Hình 3. Các góc chỉ phương $\alpha$, $\beta$, $\gamma$.}
+Các cosin $\cos\alpha$, $\cos\beta$, $\cos\gamma$ được gọi là các \textbf{cosin chỉ phương} của $\mathbf a$. Dùng Hệ quả 6 với $\mathbf b$ được thay bằng $\mathbf i$, ta có
+\[\cos\alpha=\frac{\mathbf a\cdot\mathbf i}{|\mathbf a|\,|\mathbf i|}=\frac{a_1}{|\mathbf a|}.\tag{8}\]
+(Cũng có thể thấy trực tiếp từ Hình 3.) Tương tự,
+\[\cos\beta=\frac{a_2}{|\mathbf a|},\qquad\cos\gamma=\frac{a_3}{|\mathbf a|}.\tag{9}\]
+Bình phương các biểu thức trong (8), (9) rồi cộng lại, ta thấy
+\[\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1.\tag{10}\]
+Ta cũng có thể dùng (8), (9) để viết
+\[\begin{aligned}
+\mathbf a&=\langle a_1,a_2,a_3\rangle=\langle|\mathbf a|\cos\alpha,|\mathbf a|\cos\beta,|\mathbf a|\cos\gamma\rangle\\
+&=|\mathbf a|\langle\cos\alpha,\cos\beta,\cos\gamma\rangle.
+\end{aligned}\]
+Do đó,
+\[\frac1{|\mathbf a|}\mathbf a=\langle\cos\alpha,\cos\beta,\cos\gamma\rangle.\tag{11}\]
+Điều này cho biết các cosin chỉ phương của $\mathbf a$ là các thành phần của vectơ đơn vị cùng hướng với $\mathbf a$.
+\ex{5} Tìm các góc chỉ phương của vectơ $\mathbf a=\langle1,2,3\rangle$.
+\sol Vì $|\mathbf a|=\sqrt{1^2+2^2+3^2}=\sqrt{14}$, từ (8), (9),
+\[\cos\alpha=\frac1{\sqrt{14}},\quad\cos\beta=\frac2{\sqrt{14}},\quad\cos\gamma=\frac3{\sqrt{14}}.\]
+Vậy
+\[\alpha=\cos^{-1}\left(\frac1{\sqrt{14}}\right)\approx74^\circ,\]
+\[\beta=\cos^{-1}\left(\frac2{\sqrt{14}}\right)\approx58^\circ,\qquad\gamma=\cos^{-1}\left(\frac3{\sqrt{14}}\right)\approx37^\circ.\]
+\section*{Phép chiếu}
+Hình 4 cho các biểu diễn $\overrightarrow{PQ}$, $\overrightarrow{PR}$ của hai vectơ $\mathbf a$, $\mathbf b$ có cùng điểm đầu $P$. Nếu $S$ là chân đường vuông góc từ $R$ xuống đường thẳng chứa $\overrightarrow{PQ}$ thì vectơ có biểu diễn $\overrightarrow{PS}$ được gọi là \textbf{hình chiếu vectơ} của $\mathbf b$ lên $\mathbf a$, ký hiệu $\operatorname{proj}_{\mathbf a}\mathbf b$. (Có thể hình dung nó là bóng của $\mathbf b$.)
+\fig[.30]{fig04}{Hình 4. Các hình chiếu vectơ.}
+\textbf{Hình chiếu vô hướng} của $\mathbf b$ lên $\mathbf a$ (còn gọi là \textbf{thành phần của $\mathbf b$ dọc theo $\mathbf a$}) được định nghĩa là độ lớn có dấu của hình chiếu vectơ, tức số $|\mathbf b|\cos\theta$, trong đó $\theta$ là góc giữa $\mathbf a$, $\mathbf b$ (Hình 5). Ta ký hiệu là $\operatorname{comp}_{\mathbf a}\mathbf b$. Số này âm nếu $\pi/2<\theta\le\pi$.
+\fig[.31]{fig05}{Hình 5. Hình chiếu vô hướng $|\mathbf b|\cos\theta=\operatorname{comp}_{\mathbf a}\mathbf b$.}
+Đẳng thức
+\[\mathbf a\cdot\mathbf b=|\mathbf a|\,|\mathbf b|\cos\theta=|\mathbf a|(|\mathbf b|\cos\theta)\]
+cho thấy tích vô hướng có thể được hiểu là độ dài của $\mathbf a$ nhân với hình chiếu vô hướng của $\mathbf b$ lên $\mathbf a$. Vì
+\[|\mathbf b|\cos\theta=\frac{\mathbf a\cdot\mathbf b}{|\mathbf a|}=\frac{\mathbf a}{|\mathbf a|}\cdot\mathbf b,\]
+nên thành phần của $\mathbf b$ dọc theo $\mathbf a$ được tính bằng tích vô hướng của $\mathbf b$ với vectơ đơn vị cùng hướng với $\mathbf a$. Tóm tắt:
+
+\textbf{Hình chiếu vô hướng của $\mathbf b$ lên $\mathbf a$:}
+\[\operatorname{comp}_{\mathbf a}\mathbf b=\frac{\mathbf a\cdot\mathbf b}{|\mathbf a|}.\]
+\textbf{Hình chiếu vectơ của $\mathbf b$ lên $\mathbf a$:}
+\[\operatorname{proj}_{\mathbf a}\mathbf b=\left(\frac{\mathbf a\cdot\mathbf b}{|\mathbf a|}\right)\frac{\mathbf a}{|\mathbf a|}=\frac{\mathbf a\cdot\mathbf b}{|\mathbf a|^2}\mathbf a.\]
+Chú ý: hình chiếu vectơ bằng hình chiếu vô hướng nhân với vectơ đơn vị cùng hướng với $\mathbf a$.
+\ex{6} Tìm hình chiếu vô hướng và hình chiếu vectơ của $\mathbf b=\langle1,1,2\rangle$ lên $\mathbf a=\langle-2,3,1\rangle$.
+\sol Vì $|\mathbf a|=\sqrt{(-2)^2+3^2+1^2}=\sqrt{14}$, hình chiếu vô hướng là
+\[\operatorname{comp}_{\mathbf a}\mathbf b=\frac{\mathbf a\cdot\mathbf b}{|\mathbf a|}=\frac{(-2)(1)+3(1)+1(2)}{\sqrt{14}}=\frac3{\sqrt{14}}.\]
+Hình chiếu vectơ bằng hình chiếu vô hướng nhân với vectơ đơn vị cùng hướng với $\mathbf a$:
+\[\operatorname{proj}_{\mathbf a}\mathbf b=\frac3{\sqrt{14}}\frac{\mathbf a}{|\mathbf a|}=\frac3{14}\mathbf a=\left\langle-\frac37,\frac9{14},\frac3{14}\right\rangle.\]
+\section*{Ứng dụng tính công}
+Một ứng dụng của phép chiếu trong vật lý là tính công. Trong §6.4, ta định nghĩa công của lực không đổi $F$ làm một vật dịch chuyển quãng đường $d$ là $W=Fd$, nhưng công thức này chỉ áp dụng khi lực cùng hướng với chuyển động. Giả sử lực không đổi là vectơ $\mathbf F=\overrightarrow{PR}$ có hướng khác như Hình 6. Nếu lực làm vật dịch chuyển từ $P$ đến $Q$ thì vectơ độ dời là $\mathbf D=\overrightarrow{PQ}$. Công của lực được định nghĩa là tích của thành phần lực dọc theo $\mathbf D$ và quãng đường dịch chuyển:
+\[W=(|\mathbf F|\cos\theta)|\mathbf D|.\]
+\fig[.43]{fig06}{Hình 6. Lực $\mathbf F$ và vectơ độ dời $\mathbf D$.}
+Theo Định lý 3,
+\[W=|\mathbf F|\,|\mathbf D|\cos\theta=\mathbf F\cdot\mathbf D.\tag{12}\]
+Vậy công của lực không đổi $\mathbf F$ là tích vô hướng $\mathbf F\cdot\mathbf D$, trong đó $\mathbf D$ là vectơ độ dời.
+\ex{7} Một xe kéo được kéo đi 100 m trên đường nằm ngang bởi lực không đổi 70 N. Tay kéo được giữ ở góc $35^\circ$ phía trên phương ngang. Tìm công của lực.
+\fig[.36]{fig07}{Hình 7. Xe kéo và các vectơ lực, độ dời.}
+\sol Nếu $\mathbf F$, $\mathbf D$ là các vectơ lực và độ dời như Hình 7 thì công là
+\[\begin{aligned}
+W&=\mathbf F\cdot\mathbf D=|\mathbf F|\,|\mathbf D|\cos35^\circ\\
+&=(70)(100)\cos35^\circ\approx5734\text{ N}\cdot\text{m}=5734\text{ J}.
+\end{aligned}\]
+\ex{8} Lực được cho bởi vectơ $\mathbf F=3\mathbf i+4\mathbf j+5\mathbf k$ làm một chất điểm dịch chuyển từ $P(2,1,0)$ đến $Q(4,6,2)$. Tìm công thực hiện.
+\sol Vectơ độ dời là $\mathbf D=\overrightarrow{PQ}=\langle2,5,2\rangle$, nên theo (12),
+\[W=\mathbf F\cdot\mathbf D=\langle3,4,5\rangle\cdot\langle2,5,2\rangle=6+20+10=36.\]
+Nếu đơn vị độ dài là mét và độ lớn lực đo bằng newton thì công thực hiện là 36 J.
+\clearpage
+\section*{12.3 — Bài tập}
+\bt{1} Những biểu thức nào sau đây có nghĩa? Những biểu thức nào vô nghĩa? Giải thích.
+
+(a) $(\mathbf a\cdot\mathbf b)\cdot\mathbf c$.\quad (b) $(\mathbf a\cdot\mathbf b)\mathbf c$.
+
+(c) $|\mathbf a|(\mathbf b\cdot\mathbf c)$.\quad (d) $\mathbf a\cdot(\mathbf b+\mathbf c)$.
+
+(e) $\mathbf a\cdot\mathbf b+\mathbf c$.\quad (f) $|\mathbf a|\cdot(\mathbf b+\mathbf c)$.
+\group{2–10. Tìm $\mathbf a\cdot\mathbf b$.}
+\bt{2} $\mathbf a=\langle5,-2\rangle$, $\mathbf b=\langle3,4\rangle$.
+\bt{3} $\mathbf a=\langle1.5,0.4\rangle$, $\mathbf b=\langle-4,6\rangle$.
+\bt{4} $\mathbf a=\langle6,-2,3\rangle$, $\mathbf b=\langle2,5,-1\rangle$.
+\bt{5} $\mathbf a=\langle4,1,\tfrac14\rangle$, $\mathbf b=\langle6,-3,-8\rangle$.
+\bt{6} $\mathbf a=\langle p,-p,2p\rangle$, $\mathbf b=\langle2q,q,-q\rangle$.
+\bt{7} $\mathbf a=2\mathbf i+\mathbf j$, $\mathbf b=\mathbf i-\mathbf j+\mathbf k$.
+\bt{8} $\mathbf a=3\mathbf i+2\mathbf j-\mathbf k$, $\mathbf b=4\mathbf i+5\mathbf k$.
+\bt{9} $|\mathbf a|=7$, $|\mathbf b|=4$; góc giữa $\mathbf a$, $\mathbf b$ là $30^\circ$.
+\bt{10} $|\mathbf a|=80$, $|\mathbf b|=50$; góc giữa $\mathbf a$, $\mathbf b$ là $3\pi/4$.
+\group{11–12. Nếu $\mathbf u$ là vectơ đơn vị, hãy tìm $\mathbf u\cdot\mathbf v$ và $\mathbf u\cdot\mathbf w$.}
+\bt{11} Các vectơ như hình.
+\fig[.26]{ex11}{Hình dùng trong Bài tập 11.}
+\bt{12} Các vectơ như hình.
+\fig[.31]{ex12}{Hình dùng trong Bài tập 12.}
+\bt{13} (a) Chứng minh $\mathbf i\cdot\mathbf j=\mathbf j\cdot\mathbf k=\mathbf k\cdot\mathbf i=0$.
+
+(b) Chứng minh $\mathbf i\cdot\mathbf i=\mathbf j\cdot\mathbf j=\mathbf k\cdot\mathbf k=1$.
+\bt{14} Một người bán hàng rong bán được $a$ bánh hamburger, $b$ bánh mì xúc xích và $c$ chai nước trong một ngày. Giá bán lần lượt là 4 đô la mỗi hamburger, 2.50 đô la mỗi bánh mì xúc xích và 1 đô la mỗi chai nước. Nếu $\mathbf A=\langle a,b,c\rangle$ và $\mathbf P=\langle4,2.5,1\rangle$, tích vô hướng $\mathbf A\cdot\mathbf P$ có ý nghĩa gì?
+\group{15–20. Tìm góc giữa các vectơ. Trước hết tìm biểu thức chính xác, rồi xấp xỉ đến độ gần nhất.}
+\bt{15} $\mathbf u=\langle5,1\rangle$, $\mathbf v=\langle3,2\rangle$.
+\bt{16} $\mathbf a=\mathbf i-3\mathbf j$, $\mathbf b=-3\mathbf i+4\mathbf j$.
+\bt{17} $\mathbf a=\langle1,-4,1\rangle$, $\mathbf b=\langle0,2,-2\rangle$.
+\bt{18} $\mathbf a=\langle-1,3,4\rangle$, $\mathbf b=\langle5,2,1\rangle$.
+\bt{19} $\mathbf u=\mathbf i-4\mathbf j+\mathbf k$, $\mathbf v=-3\mathbf i+\mathbf j+5\mathbf k$.
+\bt{20} $\mathbf a=8\mathbf i-\mathbf j+4\mathbf k$, $\mathbf b=4\mathbf j+2\mathbf k$.
+\group{21–22. Tìm ba góc của tam giác có các đỉnh đã cho, làm tròn đến độ gần nhất.}
+\bt{21} $P(2,0)$, $Q(0,3)$, $R(3,4)$.
+\bt{22} $A(1,0,-1)$, $B(3,-2,0)$, $C(1,3,3)$.
+\group{23–24. Xác định các vectơ đã cho trực giao, song song hay không thuộc cả hai trường hợp.}
+\bt{23} (a) $\mathbf a=\langle9,3\rangle$, $\mathbf b=\langle-2,6\rangle$.
+
+(b) $\mathbf a=\langle4,5,-2\rangle$, $\mathbf b=\langle3,-1,5\rangle$.
+
+(c) $\mathbf a=-8\mathbf i+12\mathbf j+4\mathbf k$, $\mathbf b=6\mathbf i-9\mathbf j-3\mathbf k$.
+
+(d) $\mathbf a=3\mathbf i-\mathbf j+3\mathbf k$, $\mathbf b=5\mathbf i+9\mathbf j-2\mathbf k$.
+\bt{24} (a) $\mathbf u=\langle-5,4,-2\rangle$, $\mathbf v=\langle3,4,-1\rangle$.
+
+(b) $\mathbf u=9\mathbf i-6\mathbf j+3\mathbf k$, $\mathbf v=-6\mathbf i+4\mathbf j-2\mathbf k$.
+
+(c) $\mathbf u=\langle c,c,c\rangle$, $\mathbf v=\langle c,0,-c\rangle$.
+\bt{25} Dùng vectơ để xác định tam giác có các đỉnh $P(1,-3,-2)$, $Q(2,0,-4)$, $R(6,-2,-5)$ có vuông hay không.
+\bt{26} Tìm các giá trị $x$ sao cho góc giữa các vectơ $\langle2,1,-1\rangle$ và $\langle1,x,0\rangle$ bằng $45^\circ$.
+\bt{27} Tìm một vectơ đơn vị trực giao với cả $\mathbf i+\mathbf j$ và $\mathbf i+\mathbf k$.
+\bt{28} Tìm hai vectơ đơn vị tạo với $\mathbf v=\langle3,4\rangle$ một góc $60^\circ$.
+\group{29–30. Tìm góc nhọn giữa hai đường thẳng. Dùng đơn vị độ, làm tròn đến một chữ số thập phân.}
+\bt{29} $y=4-3x$, $y=3x+2$.
+\bt{30} $5x-y=8$, $x+3y=15$.
+\group{31–32. Tìm các góc nhọn giữa các đường cong tại các giao điểm. Dùng đơn vị độ, làm tròn đến một chữ số thập phân. Góc giữa hai đường cong là góc giữa các tiếp tuyến tại giao điểm.}
+\bt{31} $y=x^2$, $y=x^3$.
+\bt{32} $y=\sin x$, $y=\cos x$, $0\le x\le\pi/2$.
+\group{33–37. Tìm các cosin chỉ phương và góc chỉ phương của vectơ. Cho các góc chỉ phương chính xác đến một phần mười độ.}
+\bt{33} $\langle4,1,8\rangle$.
+\bt{34} $\langle-6,2,9\rangle$.
+\bt{35} $3\mathbf i-\mathbf j-2\mathbf k$.
+\bt{36} $-0.7\mathbf i+1.2\mathbf j-0.8\mathbf k$.
+\bt{37} $\langle c,c,c\rangle$, trong đó $c>0$.
+\bt{38} Nếu một vectơ có các góc chỉ phương $\alpha=\pi/4$, $\beta=\pi/3$, hãy tìm góc chỉ phương thứ ba $\gamma$.
+\group{39–44. Tìm hình chiếu vô hướng và hình chiếu vectơ của $\mathbf b$ lên $\mathbf a$.}
+\bt{39} $\mathbf a=\langle-5,12\rangle$, $\mathbf b=\langle4,6\rangle$.
+\bt{40} $\mathbf a=\langle1,4\rangle$, $\mathbf b=\langle2,3\rangle$.
+\bt{41} $\mathbf a=\langle4,7,-4\rangle$, $\mathbf b=\langle3,-1,1\rangle$.
+\bt{42} $\mathbf a=\langle-1,4,8\rangle$, $\mathbf b=\langle12,1,2\rangle$.
+\bt{43} $\mathbf a=3\mathbf i-3\mathbf j+\mathbf k$, $\mathbf b=2\mathbf i+4\mathbf j-\mathbf k$.
+\bt{44} $\mathbf a=\mathbf i+2\mathbf j+3\mathbf k$, $\mathbf b=5\mathbf i-\mathbf k$.
+\bt{45} Chứng minh vectơ $\operatorname{orth}_{\mathbf a}\mathbf b=\mathbf b-\operatorname{proj}_{\mathbf a}\mathbf b$ trực giao với $\mathbf a$. (Nó được gọi là một hình chiếu trực giao của $\mathbf b$.)
+\bt{46} Với các vectơ ở Bài tập 40, tìm $\operatorname{orth}_{\mathbf a}\mathbf b$ và minh họa bằng cách vẽ các vectơ $\mathbf a$, $\mathbf b$, $\operatorname{proj}_{\mathbf a}\mathbf b$, $\operatorname{orth}_{\mathbf a}\mathbf b$.
+\bt{47} Nếu $\mathbf a=\langle3,0,-1\rangle$, tìm một vectơ $\mathbf b$ sao cho $\operatorname{comp}_{\mathbf a}\mathbf b=2$.
+\bt{48} Giả sử $\mathbf a$, $\mathbf b$ là các vectơ khác không.
+
+(a) Khi nào $\operatorname{comp}_{\mathbf a}\mathbf b=\operatorname{comp}_{\mathbf b}\mathbf a$?
+
+(b) Khi nào $\operatorname{proj}_{\mathbf a}\mathbf b=\operatorname{proj}_{\mathbf b}\mathbf a$?
+\bt{49} Tìm công của lực $\mathbf F=8\mathbf i-6\mathbf j+9\mathbf k$ làm một vật dịch chuyển từ $(0,10,8)$ theo đường thẳng đến $(6,12,20)$. Khoảng cách đo bằng mét, lực đo bằng newton.
+\bt{50} Một xe cứu hộ kéo một ô tô chết máy dọc đường. Sợi xích tạo với mặt đường góc $30^\circ$ và có lực căng 1500 N. Xe cứu hộ thực hiện bao nhiêu công khi kéo ô tô đi 1 km?
+\bt{51} Một xe trượt tuyết được kéo bằng dây trên đường nằm ngang. Lực 30 lb tác dụng ở góc $40^\circ$ phía trên phương ngang làm xe đi 80 ft. Tìm công của lực.
+\bt{52} Một thuyền buồm đi về phía nam nhờ gió thổi theo hướng S $36^\circ$ E với độ lớn lực 400 lb. Tìm công do gió thực hiện khi thuyền đi 120 ft.
+\bt{53} \textbf{Khoảng cách từ một điểm đến một đường thẳng.} Dùng hình chiếu vô hướng để chứng minh khoảng cách từ $P_1(x_1,y_1)$ đến đường thẳng $ax+by+c=0$ là
+\[\frac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}.\]
+Dùng công thức này để tìm khoảng cách từ $(-2,3)$ đến đường thẳng $3x-4y+5=0$.
+\bt{54} Nếu $\mathbf r=\langle x,y,z\rangle$, $\mathbf a=\langle a_1,a_2,a_3\rangle$, $\mathbf b=\langle b_1,b_2,b_3\rangle$, hãy chứng minh phương trình vectơ $(\mathbf r-\mathbf a)\cdot(\mathbf r-\mathbf b)=0$ biểu diễn một mặt cầu, rồi tìm tâm và bán kính.
+\bt{55} Tìm góc giữa một đường chéo của hình lập phương và một cạnh của nó, theo đơn vị độ, làm tròn đến một chữ số thập phân.
+\bt{56} Tìm góc giữa một đường chéo của hình lập phương và một đường chéo của một mặt của nó, theo đơn vị độ, làm tròn đến một chữ số thập phân.
+\bt{57} Một phân tử methane, $\mathrm{CH}_4$, có bốn nguyên tử hydrogen ở các đỉnh của một tứ diện đều và nguyên tử carbon ở trọng tâm. Góc liên kết là góc tạo bởi tổ hợp H—C—H, tức góc giữa hai đường nối nguyên tử carbon với hai nguyên tử hydrogen. Chứng minh góc liên kết xấp xỉ $109.5^\circ$. [\textit{Gợi ý:} Chọn các đỉnh tứ diện là $(1,0,0)$, $(0,1,0)$, $(0,0,1)$, $(1,1,1)$ như hình. Khi đó trọng tâm là $(\frac12,\frac12,\frac12)$.]
+\fig[.37]{ex57}{Hình dùng trong Bài tập 57.}
+\bt{58} Nếu $\mathbf c=|\mathbf a|\mathbf b+|\mathbf b|\mathbf a$, với $\mathbf a$, $\mathbf b$, $\mathbf c$ đều khác không, hãy chứng minh $\mathbf c$ chia đôi góc giữa $\mathbf a$, $\mathbf b$.
+\bt{59} Chứng minh các Tính chất 2, 4, 5 của tích vô hướng (Định lý 2).
+\bt{60} Giả sử một tứ giác có tất cả các cạnh bằng nhau và các cạnh đối song song. Dùng phương pháp vectơ để chứng minh hai đường chéo vuông góc.
+\bt{61} \textbf{Bất đẳng thức Cauchy–Schwarz.} Dùng Định lý 3 để chứng minh bất đẳng thức Cauchy–Schwarz:
+\[|\mathbf a\cdot\mathbf b|\le|\mathbf a|\,|\mathbf b|.\]
+\bt{62} \textbf{Bất đẳng thức tam giác.} Bất đẳng thức tam giác cho vectơ là
+\[|\mathbf a+\mathbf b|\le|\mathbf a|+|\mathbf b|.\]
+(a) Nêu ý nghĩa hình học của bất đẳng thức tam giác.
+
+(b) Dùng bất đẳng thức Cauchy–Schwarz ở Bài tập 61 để chứng minh bất đẳng thức tam giác. [\textit{Gợi ý:} Dùng $|\mathbf a+\mathbf b|^2=(\mathbf a+\mathbf b)\cdot(\mathbf a+\mathbf b)$ và Tính chất 3 của tích vô hướng.]
+\bt{63} \textbf{Đẳng thức hình bình hành.} Đẳng thức hình bình hành phát biểu rằng
+\[|\mathbf a+\mathbf b|^2+|\mathbf a-\mathbf b|^2=2|\mathbf a|^2+2|\mathbf b|^2.\]
+(a) Nêu ý nghĩa hình học của đẳng thức hình bình hành.
+
+(b) Chứng minh đẳng thức hình bình hành. (Xem gợi ý ở Bài tập 62.)
+\bt{64} Chứng minh rằng nếu $\mathbf u+\mathbf v$ và $\mathbf u-\mathbf v$ trực giao thì $\mathbf u$, $\mathbf v$ phải có cùng độ dài.
+\bt{65} Nếu $\theta$ là góc giữa các vectơ $\mathbf a$, $\mathbf b$, hãy chứng minh
+\[\operatorname{proj}_{\mathbf a}\mathbf b\cdot\operatorname{proj}_{\mathbf b}\mathbf a=(\mathbf a\cdot\mathbf b)\cos^2\theta.\]
+\bt{66} (a) Chứng minh rằng nếu $\mathbf u$, $\mathbf v$ là các vectơ khác không, trực giao thì $|\mathbf u+\mathbf v|^2=|\mathbf u|^2+|\mathbf v|^2$.
+
+(b) Chứng minh mệnh đề đảo của (a) cũng đúng: nếu $|\mathbf u+\mathbf v|^2=|\mathbf u|^2+|\mathbf v|^2$ thì $\mathbf u$, $\mathbf v$ trực giao.
+
+\end{document}
