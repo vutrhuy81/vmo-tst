@@ -1,0 +1,320 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 14 — Đạo hàm riêng; §14.8}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 14. Đạo hàm riêng}\fancyhead[R]{\small §14.8}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\LARGE\bfseries §14.8 — Nhân tử Lagrange}\end{center}
+Trong Ví dụ 14.7.6, ta đã tìm giá trị lớn nhất của hàm thể tích $V=xyz$ với ràng buộc $2xz+2yz+xy=12$, biểu diễn điều kiện phụ rằng diện tích bề mặt bằng $12\,\mathrm m^2$. Trong mục này, ta trình bày phương pháp Lagrange để tìm giá trị lớn nhất hoặc nhỏ nhất của hàm tổng quát $f(x,y,z)$ với một ràng buộc (hay điều kiện phụ) có dạng $g(x,y,z)=k$.
+\subsection*{Nhân tử Lagrange: Một ràng buộc}
+Trước hết, ta giải thích cơ sở hình học của phương pháp Lagrange đối với hàm hai biến. Bắt đầu bằng việc tìm các giá trị cực trị của $f(x,y)$ với ràng buộc $g(x,y)=k$. Nói cách khác, ta tìm các giá trị cực trị của $f(x,y)$ khi điểm $(x,y)$ bị giới hạn trên đường mức $g(x,y)=k$. Hình 1 cho đường cong này cùng một số đường mức của $f$. Các đường mức đó có phương trình $f(x,y)=c$, với $c=7,8,9,10,11$. Tìm giá trị lớn nhất của $f(x,y)$ với ràng buộc $g(x,y)=k$ nghĩa là tìm giá trị $c$ lớn nhất sao cho đường mức $f(x,y)=c$ cắt $g(x,y)=k$. Từ Hình 1, dường như điều này xảy ra khi hai đường chỉ vừa tiếp xúc, nghĩa là có một tiếp tuyến chung. (Nếu không, còn có thể tăng $c$ hơn nữa.) Khi đó, các đường pháp tuyến tại điểm tiếp xúc $(x_0,y_0)$ trùng nhau. Vì vậy, các vectơ gradient song song, tức là $\nabla f(x_0,y_0)=\lambda\nabla g(x_0,y_0)$ với một số vô hướng $\lambda$ nào đó.
+\fig[.47]{fig01}{Hình 1. Các đường mức của $f$ và đường ràng buộc $g(x,y)=k$.}
+Kiểu lập luận này cũng áp dụng cho bài toán tìm các giá trị cực trị của $f(x,y,z)$ với ràng buộc $g(x,y,z)=k$. Khi đó, điểm $(x,y,z)$ bị giới hạn trên mặt mức $S$ có phương trình $g(x,y,z)=k$. Thay cho các đường mức ở Hình 1, ta xét các mặt mức $f(x,y,z)=c$ và lập luận rằng nếu giá trị lớn nhất của $f$ là $f(x_0,y_0,z_0)=c$, thì mặt mức $f(x,y,z)=c$ tiếp xúc với mặt mức $g(x,y,z)=k$, nên các vectơ gradient tương ứng song song.
+
+Có thể làm chính xác lập luận trực giác ấy như sau. Giả sử $f$ có giá trị cực trị tại điểm $P(x_0,y_0,z_0)$ trên mặt $S$, và $C$ là đường cong có phương trình vectơ $\mathbf r(t)=\langle x(t),y(t),z(t)\rangle$ nằm trên $S$ và đi qua $P$. Nếu $t_0$ là giá trị tham số ứng với $P$, thì $\mathbf r(t_0)=\langle x_0,y_0,z_0\rangle$. Hàm hợp $h(t)=f(x(t),y(t),z(t))$ biểu diễn các giá trị của $f$ trên đường cong $C$. Vì $f$ có giá trị cực trị tại $(x_0,y_0,z_0)$, nên $h$ có cực trị tại $t_0$, do đó $h'(t_0)=0$. Nếu $f$ khả vi, dùng quy tắc dây chuyền ta có
+\[\begin{aligned}0=h'(t_0)&=f_x(x_0,y_0,z_0)x'(t_0)+f_y(x_0,y_0,z_0)y'(t_0)\\&\quad+f_z(x_0,y_0,z_0)z'(t_0)\\&=\nabla f(x_0,y_0,z_0)\cdot\mathbf r'(t_0).\end{aligned}\]
+Điều này cho thấy vectơ gradient $\nabla f(x_0,y_0,z_0)$ vuông góc với vectơ tiếp tuyến $\mathbf r'(t_0)$ của mọi đường cong $C$ như vậy. Nhưng từ §14.6, ta đã biết vectơ gradient của $g$, tức $\nabla g(x_0,y_0,z_0)$, cũng vuông góc với $\mathbf r'(t_0)$ đối với mọi đường cong ấy (xem Phương trình 14.6.18). Điều đó có nghĩa là $\nabla f(x_0,y_0,z_0)$ và $\nabla g(x_0,y_0,z_0)$ phải song song. Vì vậy, nếu $\nabla g(x_0,y_0,z_0)\ne\mathbf0$, thì tồn tại một số $\lambda$ sao cho
+\[\nabla f(x_0,y_0,z_0)=\lambda\nabla g(x_0,y_0,z_0).\tag{1}\]
+Số $\lambda$ trong Phương trình 1 được gọi là \textbf{nhân tử Lagrange}. Quy trình dựa trên Phương trình 1 như sau.
+
+\textit{Ghi chú lịch sử.} Nhân tử Lagrange được đặt theo tên nhà toán học Pháp–Ý Joseph-Louis Lagrange (1736–1813). Xem §4.2 để biết tiểu sử tóm tắt của ông.
+\par\Needspace{14\baselineskip}
+\textbf{Phương pháp nhân tử Lagrange.} Để tìm giá trị lớn nhất và giá trị nhỏ nhất của $f(x,y,z)$ với ràng buộc $g(x,y,z)=k$ [giả sử các giá trị cực trị này tồn tại và $\nabla g\ne\mathbf0$ trên mặt $g(x,y,z)=k$]:
+\begin{enumerate}
+\item Tìm tất cả các giá trị $x,y,z,\lambda$ sao cho
+\[\nabla f(x,y,z)=\lambda\nabla g(x,y,z)\]
+và
+\[g(x,y,z)=k.\]
+\item Tính $f$ tại mọi điểm $(x,y,z)$ thu được ở bước 1. Giá trị lớn nhất trong số đó là giá trị lớn nhất của $f$; giá trị nhỏ nhất là giá trị nhỏ nhất của $f$.
+\end{enumerate}
+\textit{Chú ý.} Khi suy ra phương pháp Lagrange, ta đã giả sử $\nabla g\ne\mathbf0$. Trong mỗi ví dụ dưới đây, có thể kiểm tra $\nabla g\ne\mathbf0$ tại mọi điểm thỏa $g(x,y,z)=k$. Xem Bài 35 để biết điều gì có thể xảy ra nếu $\nabla g=\mathbf0$. Bài 34 cho thấy điều gì có thể xảy ra nếu $\nabla g$ không xác định.
+
+Viết phương trình vectơ $\nabla f=\lambda\nabla g$ theo các thành phần, các phương trình ở bước 1 trở thành
+\[f_x=\lambda g_x,\qquad f_y=\lambda g_y,\qquad f_z=\lambda g_z,\qquad g(x,y,z)=k.\]
+Đây là hệ bốn phương trình theo bốn ẩn $x,y,z,\lambda$, và phải tìm mọi nghiệm có thể (dù không cần các giá trị cụ thể của $\lambda$ để kết luận theo phương pháp này). Nếu $x=x_0$, $y=y_0$, $z=z_0$ là nghiệm của hệ và giá trị $\lambda$ tương ứng khác $0$, thì $\nabla f(x_0,y_0,z_0)$ và $\nabla g(x_0,y_0,z_0)$ song song, như lập luận hình học ở đầu mục. Nếu $\lambda=0$, thì $\nabla f(x_0,y_0,z_0)=\mathbf0$, nên $(x_0,y_0,z_0)$ là điểm tới hạn của $f$. Khi đó, $f(x_0,y_0,z_0)$ là một giá trị có thể là cực trị địa phương của $f$ trên miền xác định, và do đó cũng có thể là giá trị cực trị của $f$ với ràng buộc đã cho (xem Bài 61).
+
+Đối với hàm hai biến, phương pháp nhân tử Lagrange tương tự phương pháp vừa trình bày. Để tìm các giá trị cực trị của $f(x,y)$ với ràng buộc $g(x,y)=k$, ta tìm các giá trị $x,y,\lambda$ sao cho
+\[\nabla f(x,y)=\lambda\nabla g(x,y)\quad\text{và}\quad g(x,y)=k.\]
+Điều này tương đương với giải ba phương trình theo ba ẩn:
+\[f_x=\lambda g_x,\qquad f_y=\lambda g_y,\qquad g(x,y)=k.\]
+\ex{1} Tìm các giá trị cực trị của hàm $f(x,y)=x^2+2y^2$ trên đường tròn $x^2+y^2=1$.
+\sol Ta cần tìm các giá trị cực trị của $f$ với ràng buộc $g(x,y)=x^2+y^2=1$. Dùng nhân tử Lagrange, giải các phương trình $\nabla f=\lambda\nabla g$ và $g(x,y)=1$, có thể viết thành
+\[f_x=\lambda g_x,\qquad f_y=\lambda g_y,\qquad g(x,y)=1,\]
+hay
+\[2x=2x\lambda,\tag{2}\]
+\[4y=2y\lambda,\tag{3}\]
+\[x^2+y^2=1.\tag{4}\]
+Từ (2), ta có $2x(1-\lambda)=0$, nên $x=0$ hoặc $\lambda=1$. Nếu $x=0$, thì (4) cho $y=\pm1$. Nếu $\lambda=1$, từ (3) suy ra $y=0$, nên (4) cho $x=\pm1$. Do đó $f$ có thể có giá trị cực trị tại các điểm $(0,1)$, $(0,-1)$, $(1,0)$ và $(-1,0)$. Tính $f$ tại bốn điểm ấy, ta được
+\[f(0,1)=2,\quad f(0,-1)=2,\quad f(1,0)=1,\quad f(-1,0)=1.\]
+Vì vậy, giá trị lớn nhất của $f$ trên đường tròn $x^2+y^2=1$ là $f(0,\pm1)=2$, và giá trị nhỏ nhất là $f(\pm1,0)=1$. Về mặt hình học, chúng tương ứng với các điểm cao nhất và thấp nhất trên đường cong $C$ ở Hình 2; $C$ gồm các điểm trên paraboloid $z=x^2+2y^2$ nằm thẳng phía trên đường tròn ràng buộc $x^2+y^2=1$.
+\fig[.46]{fig02}{Hình 2. Đường cong $C$ trên paraboloid, nằm phía trên đường tròn ràng buộc.}
+Hình 3 là bản đồ đường mức của $f$. Các giá trị cực trị của $f(x,y)=x^2+2y^2$ tương ứng với những đường mức của $f$ chỉ vừa tiếp xúc với đường tròn $x^2+y^2=1$.
+\fig[.46]{fig03}{Hình 3. Các đường mức của $f$ tiếp xúc với đường tròn ràng buộc tại điểm cực trị.}
+Ví dụ tiếp theo minh họa phương pháp Lagrange bằng cách xét lại bài toán ở Ví dụ 14.7.6.
+
+\textit{Chú ý.} Nhiều bài toán tối ưu hóa ở §4.7 có thể xem là tối ưu hóa hàm hai biến với một ràng buộc. Trong các Bài 17–22, ta sẽ xét lại một số bài ở §4.7 và giải bằng phương pháp nhân tử Lagrange.
+\ex{2} Một hộp chữ nhật không nắp được làm từ $12\,\mathrm m^2$ bìa. Tìm thể tích lớn nhất của hộp.
+\sol Như trong Ví dụ 14.7.6, gọi $x,y,z$ lần lượt là chiều dài, chiều rộng và chiều cao của hộp, tính bằng mét. Ta cần tìm giá trị lớn nhất của
+\[V=xyz\]
+với ràng buộc
+\[g(x,y,z)=2xz+2yz+xy=12.\]
+Dùng phương pháp nhân tử Lagrange, ta tìm $x,y,z,\lambda$ sao cho $\nabla V=\lambda\nabla g$ và $g(x,y,z)=12$. Ta được các phương trình
+\[\begin{aligned}V_x&=\lambda g_x,\\V_y&=\lambda g_y,\\V_z&=\lambda g_z,\\2xz+2yz+xy&=12,\end{aligned}\]
+hay
+\[yz=\lambda(2z+y),\tag{5}\]
+\[xz=\lambda(2z+x),\tag{6}\]
+\[xy=\lambda(2x+2y),\tag{7}\]
+\[2xz+2yz+xy=12.\tag{8}\]
+Không có quy tắc chung để giải các hệ phương trình. Đôi khi cần sự khéo léo. Trong ví dụ này, có thể nhận thấy rằng nếu nhân (5) với $x$, (6) với $y$, và (7) với $z$, thì các vế trái sẽ giống nhau. Làm như vậy, ta có
+\[xyz=\lambda(2xz+xy),\tag{9}\]
+\[xyz=\lambda(2yz+xy),\tag{10}\]
+\[xyz=\lambda(2xz+2yz).\tag{11}\]
+\textit{Cách khác.} Có thể giải mỗi Phương trình 5, 6, 7 theo $\lambda$, rồi cho các biểu thức thu được bằng nhau để giải hệ (5–8).
+
+Nói chung $\lambda$ có thể bằng $0$, nhưng ở đây $\lambda\ne0$, vì nếu $\lambda=0$ thì từ (5), (6), (7) suy ra $yz=xz=xy=0$, mâu thuẫn với (8). Vì vậy, từ (9) và (10), ta có
+\[2xz+xy=2yz+xy,\]
+suy ra $xz=yz$. Nhưng $z\ne0$ (vì $z=0$ cho $V=0$), nên $x=y$. Từ (10) và (11), ta có
+\[2yz+xy=2xz+2yz,\]
+suy ra $2xz=xy$, nên $y=2z$ (vì $x\ne0$). Thay $x=y=2z$ vào (8), ta được
+\[4z^2+4z^2+4z^2=12.\]
+Vì $x,y,z$ đều dương, nên $z=1$, từ đó $x=2$, $y=2$. Như vậy, chỉ có một điểm mà $f$ có thể đạt giá trị cực trị; làm sao biết điểm này ứng với cực đại hay cực tiểu? Như Ví dụ 14.7.6, ta lập luận rằng phải có thể tích lớn nhất, và nó phải đạt tại điểm vừa tìm được.
+\ex{3} Tìm các điểm trên mặt cầu $x^2+y^2+z^2=4$ gần và xa điểm $(3,1,-1)$ nhất.
+\sol Khoảng cách từ điểm $(x,y,z)$ đến $(3,1,-1)$ là
+\[d=\sqrt{(x-3)^2+(y-1)^2+(z+1)^2},\]
+nhưng phép biến đổi đại số sẽ đơn giản hơn nếu tìm giá trị lớn nhất và nhỏ nhất của bình phương khoảng cách:
+\[d^2=f(x,y,z)=(x-3)^2+(y-1)^2+(z+1)^2.\]
+Ràng buộc là $(x,y,z)$ nằm trên mặt cầu, tức là
+\[g(x,y,z)=x^2+y^2+z^2=4.\]
+Theo phương pháp nhân tử Lagrange, ta giải $\nabla f=\lambda\nabla g$, $g=4$. Ta được
+\[2(x-3)=2x\lambda,\tag{12}\]
+\[2(y-1)=2y\lambda,\tag{13}\]
+\[2(z+1)=2z\lambda,\tag{14}\]
+\[x^2+y^2+z^2=4.\tag{15}\]
+Cách đơn giản nhất là giải (12), (13), (14) để biểu diễn $x,y,z$ theo $\lambda$, rồi thay vào (15). Từ (12), ta có
+\[x-3=x\lambda\quad\Longrightarrow\quad x(1-\lambda)=3\quad\Longrightarrow\quad x=\frac3{1-\lambda}.\]
+[Chú ý $1-\lambda\ne0$, vì từ (12) không thể có $\lambda=1$.] Tương tự, (13), (14) cho
+\[y=\frac1{1-\lambda},\qquad z=-\frac1{1-\lambda}.\]
+Vì vậy, từ (15), ta có
+\[\frac{3^2}{(1-\lambda)^2}+\frac{1^2}{(1-\lambda)^2}+\frac{(-1)^2}{(1-\lambda)^2}=4,\]
+suy ra $(1-\lambda)^2=\frac{11}4$, $1-\lambda=\pm\sqrt{11}/2$, nên
+\[\lambda=1\pm\frac{\sqrt{11}}2.\]
+Các giá trị này của $\lambda$ cho những điểm $(x,y,z)$ tương ứng:
+\[\left(\frac6{\sqrt{11}},\frac2{\sqrt{11}},-\frac2{\sqrt{11}}\right)\quad\text{và}\quad\left(-\frac6{\sqrt{11}},-\frac2{\sqrt{11}},\frac2{\sqrt{11}}\right).\]
+Dễ thấy $f$ có giá trị nhỏ hơn tại điểm thứ nhất, nên điểm gần nhất là
+\[\left(\frac6{\sqrt{11}},\frac2{\sqrt{11}},-\frac2{\sqrt{11}}\right),\]
+còn điểm xa nhất là
+\[\left(-\frac6{\sqrt{11}},-\frac2{\sqrt{11}},\frac2{\sqrt{11}}\right).\]
+\fig[.46]{fig04}{Hình 4. Mặt cầu và điểm gần nhất $P$ trong Ví dụ 3. Có thể tìm tọa độ $P$ mà không dùng phép tính vi phân hay không?}
+\ex{4} Tìm các giá trị cực trị của $f(x,y)=x^2+2y^2$ trên hình tròn $D=\{(x,y)\mid x^2+y^2\le1\}$.
+\sol Theo quy trình (14.7.9), ta so sánh các giá trị của $f$ tại những điểm tới hạn thuộc $D$ với các giá trị cực trị của $f$ trên biên $D$. Vì $f_x=2x$ và $f_y=4y$, điểm tới hạn duy nhất là $(0,0)$. So sánh giá trị $f$ tại điểm ấy với các giá trị cực trị trên biên đã tìm trong Ví dụ 1 bằng nhân tử Lagrange:
+\[f(0,0)=0,\qquad f(\pm1,0)=1,\qquad f(0,\pm1)=2.\]
+Do đó, giá trị lớn nhất của $f$ trên $D$ là $f(0,\pm1)=2$, còn giá trị nhỏ nhất là $f(0,0)=0$. Hình 5 cho phần đồ thị của $f$ nằm phía trên hình tròn $D$. Có thể thấy các điểm cao nhất trên mặt đạt tại $(0,\pm1)$ và điểm thấp nhất ở gốc tọa độ. Hình 6 là bản đồ đường mức của $f$ vẽ chồng lên hình tròn $D$.
+\fig[.46]{fig05}{Hình 5. Đồ thị của $f$ trên hình tròn $D$.}
+\fig[.46]{fig06}{Hình 6. Các đường mức của $f$ vẽ chồng lên hình tròn $D$.}
+\subsection*{Nhân tử Lagrange: Hai ràng buộc}
+Giả sử cần tìm giá trị lớn nhất và nhỏ nhất của $f(x,y,z)$ với hai ràng buộc (điều kiện phụ) có dạng $g(x,y,z)=k$ và $h(x,y,z)=c$. Về mặt hình học, ta tìm các giá trị cực trị của $f$ khi $(x,y,z)$ bị giới hạn trên giao tuyến $C$ của hai mặt mức $g(x,y,z)=k$, $h(x,y,z)=c$ (xem Hình 7). Giả sử $f$ có một giá trị cực trị như vậy tại $P(x_0,y_0,z_0)$. Theo lập luận ở đầu mục, $\nabla f$ vuông góc với $C$ tại $P$. Nhưng $\nabla g$ vuông góc với mặt $g(x,y,z)=k$, và $\nabla h$ vuông góc với mặt $h(x,y,z)=c$, nên cả $\nabla g$ và $\nabla h$ đều vuông góc với $C$. Do đó, vectơ gradient $\nabla f(x_0,y_0,z_0)$ nằm trong mặt phẳng xác định bởi $\nabla g(x_0,y_0,z_0)$ và $\nabla h(x_0,y_0,z_0)$. (Ta giả sử các vectơ gradient này khác vectơ không và không song song.) Vì vậy, tồn tại các số $\lambda,\mu$ (đều được gọi là nhân tử Lagrange) sao cho
+\[\nabla f(x_0,y_0,z_0)=\lambda\nabla g(x_0,y_0,z_0)+\mu\nabla h(x_0,y_0,z_0).\tag{16}\]
+\fig[.46]{fig07}{Hình 7. Giao tuyến $C$ của hai mặt ràng buộc và các vectơ gradient tại $P$.}
+Trong trường hợp này, phương pháp Lagrange tìm các giá trị cực trị bằng cách giải năm phương trình theo năm ẩn $x,y,z,\lambda,\mu$. Các phương trình được lập bằng cách viết Phương trình 16 theo các thành phần và dùng hai phương trình ràng buộc:
+\[\begin{aligned}f_x&=\lambda g_x+\mu h_x,\\f_y&=\lambda g_y+\mu h_y,\\f_z&=\lambda g_z+\mu h_z,\\g(x,y,z)&=k,\\h(x,y,z)&=c.\end{aligned}\]
+\ex{5} Tìm giá trị lớn nhất của $f(x,y,z)=x+2y+3z$ trên giao tuyến của mặt phẳng $x-y+z=1$ và mặt trụ $x^2+y^2=1$.
+\sol Ta tìm giá trị lớn nhất của $f(x,y,z)=x+2y+3z$ với các ràng buộc $g(x,y,z)=x-y+z=1$, $h(x,y,z)=x^2+y^2=1$. Điều kiện Lagrange là $\nabla f=\lambda\nabla g+\mu\nabla h$, nên ta giải các phương trình
+\[1=\lambda+2x\mu,\tag{17}\]
+\[2=-\lambda+2y\mu,\tag{18}\]
+\[3=\lambda,\tag{19}\]
+\[x-y+z=1,\tag{20}\]
+\[x^2+y^2=1.\tag{21}\]
+Thay $\lambda=3$ [từ (19)] vào (17), ta được $2x\mu=-2$, nên $x=-1/\mu$. Tương tự, (18) cho $y=5/(2\mu)$. Thay vào (21), ta có
+\[\frac1{\mu^2}+\frac{25}{4\mu^2}=1,\]
+suy ra $\mu^2=\frac{29}4$, $\mu=\pm\sqrt{29}/2$. Khi đó $x=\mp2/\sqrt{29}$, $y=\pm5/\sqrt{29}$, và từ (20), $z=1-x+y=1\pm7/\sqrt{29}$. Các giá trị tương ứng của $f$ là
+\[\mp\frac2{\sqrt{29}}+2\left(\pm\frac5{\sqrt{29}}\right)+3\left(1\pm\frac7{\sqrt{29}}\right)=3\pm\sqrt{29}.\]
+Vậy giá trị lớn nhất của $f$ trên đường cong đã cho là $3+\sqrt{29}$.
+\fig[.34]{fig08}{Hình 8. Mặt trụ $x^2+y^2=1$ cắt mặt phẳng $x-y+z=1$ theo một ellipse. Ví dụ 5 tìm giá trị lớn nhất của $f$ khi $(x,y,z)$ nằm trên ellipse này.}
+\clearpage
+\section*{14.8 — Bài tập}
+\bt{1} Hình vẽ cho bản đồ đường mức của $f$ và một đường cong có phương trình $g(x,y)=8$. Ước lượng giá trị lớn nhất và nhỏ nhất của $f$ với ràng buộc $g(x,y)=8$. Giải thích lập luận.
+\fig[.48]{ex01}{Bản đồ đường mức của $f$ và đường ràng buộc $g(x,y)=8$ ở Bài 1.}
+\bt{2} (a) Dùng máy tính đồ thị hoặc máy tính để vẽ đường tròn $x^2+y^2=1$. Trên cùng màn hình, vẽ một số đường cong có dạng $x^2+y=c$ cho đến khi tìm được hai đường chỉ vừa tiếp xúc với đường tròn. Các giá trị $c$ ứng với hai đường này có ý nghĩa gì?
+
+(b) Dùng nhân tử Lagrange tìm các giá trị cực trị của $f(x,y)=x^2+y$ với ràng buộc $x^2+y^2=1$. So sánh với các kết quả ở câu (a).
+\group{3–16.} Mỗi bài toán cực trị sau đều có nghiệm, gồm cả giá trị lớn nhất và giá trị nhỏ nhất. Dùng nhân tử Lagrange tìm các giá trị cực trị của hàm với ràng buộc đã cho.
+\bt{3} $f(x,y)=x^2-y^2$; $x^2+y^2=1$.
+\bt{4} $f(x,y)=x^2y$; $x^2+y^4=5$.
+\bt{5} $f(x,y)=xy$; $4x^2+y^2=8$.
+\bt{6} $f(x,y)=xe^y$; $x^2+y^2=2$.
+\bt{7} $f(x,y)=2x^2+6y^2$; $x^4+3y^4=1$.
+\bt{8} $f(x,y)=xye^{-x^2-y^2}$; $2x-y=0$.
+\bt{9} $f(x,y,z)=2x+2y+z$; $x^2+y^2+z^2=9$.
+\bt{10} $f(x,y,z)=e^{xyz}$; $2x^2+y^2+z^2=24$.
+\bt{11} $f(x,y,z)=xy^2z$; $x^2+y^2+z^2=4$.
+\bt{12} $f(x,y,z)=x^2+y^2+z^2$; $x^2+y^2+z^2+xy=12$.
+\bt{13} $f(x,y,z)=x^2+y^2+z^2$; $x^4+y^4+z^4=1$.
+\bt{14} $f(x,y,z)=x^4+y^4+z^4$; $x^2+y^2+z^2=1$.
+\bt{15} $f(x,y,z,t)=x+y+z+t$; $x^2+y^2+z^2+t^2=1$.
+\bt{16} $f(x_1,x_2,\ldots,x_n)=x_1+x_2+\cdots+x_n$; $x_1^2+x_2^2+\cdots+x_n^2=1$.
+\group{17–22.} Dùng nhân tử Lagrange để đưa ra lời giải khác cho bài tập được chỉ định ở §4.7.
+\bt{17} Bài 3.
+\bt{18} Bài 8.
+\bt{19} Bài 7.
+\bt{20} Bài 18.
+\bt{21} Bài 25.
+\bt{22} Bài 24.
+\group{23–24.} Phương pháp nhân tử Lagrange giả sử các giá trị cực trị tồn tại, nhưng điều này không phải lúc nào cũng đúng. Chứng minh có thể dùng nhân tử Lagrange giải bài toán tìm giá trị nhỏ nhất của $f$ với ràng buộc đã cho, nhưng $f$ không có giá trị lớn nhất với ràng buộc ấy.
+\bt{23} $f(x,y)=x^2+y^2$; $xy=1$.
+\bt{24} $f(x,y,z)=x^2+2y^2+3z^2$; $x+2y+3z=10$.
+\group{25–26.} Dùng nhân tử Lagrange tìm giá trị lớn nhất của $f$ với ràng buộc đã cho. Sau đó chứng minh $f$ không có giá trị nhỏ nhất với ràng buộc ấy.
+\bt{25} $f(x,y)=e^{xy}$; $x^3+y^3=16$.
+\bt{26} $f(x,y,z)=4x+2y+z$; $x^2+y+z^2=1$.
+\group{27–29.} Tìm các giá trị cực trị của $f$ trên miền được mô tả bởi bất đẳng thức.
+\bt{27} $f(x,y)=x^2+y^2+4x-4y$; $x^2+y^2\le9$.
+\bt{28} $f(x,y)=2x^2+3y^2-4x-5$; $x^2+y^2\le16$.
+\bt{29} $f(x,y)=e^{-xy}$; $x^2+4y^2\le1$.
+\group{30–33.} Tìm các giá trị cực trị của $f$ với cả hai ràng buộc.
+\bt{30} $f(x,y,z)=z$; $x^2+y^2=z^2$, $x+y+z=24$.
+\bt{31} $f(x,y,z)=x+y+z$; $x^2+z^2=2$, $x+y=1$.
+\bt{32} $f(x,y,z)=x^2+y^2+z^2$; $x-y=1$, $y^2-z^2=1$.
+\bt{33} $f(x,y,z)=yz+xy$; $xy=1$, $y^2+z^2=1$.
+\bt{34} Xét bài toán tìm giá trị lớn nhất của $f(x,y)=2x+3y$ với ràng buộc $\sqrt x+\sqrt y=5$.
+
+(a) Thử dùng nhân tử Lagrange giải bài toán.
+
+(b) $f(25,0)$ có cho giá trị lớn hơn giá trị ở câu (a) hay không?
+
+(c) Giải bài toán bằng cách vẽ đường ràng buộc và một số đường mức của $f$. (Dùng công cụ đồ thị.)
+
+(d) Giải thích vì sao phương pháp nhân tử Lagrange không giải được bài toán này.
+
+(e) $f(9,4)$ có ý nghĩa gì?
+\bt{35} Xét bài toán tìm giá trị nhỏ nhất của $f(x,y)=x$ trên đường cong $y^2+x^4-x^3=0$ (một đường cong hình quả lê).
+
+(a) Thử dùng nhân tử Lagrange giải bài toán.
+
+(b) Chứng minh giá trị nhỏ nhất là $f(0,0)=0$, nhưng điều kiện Lagrange $\nabla f(0,0)=\lambda\nabla g(0,0)$ không thỏa mãn với bất kỳ $\lambda$ nào.
+
+(c) Giải thích vì sao trong trường hợp này, nhân tử Lagrange không tìm được giá trị nhỏ nhất.
+\bt{36} (a) Dùng phần mềm vẽ đường cong xác định ẩn để ước lượng bằng đồ thị giá trị nhỏ nhất và lớn nhất của $f(x,y)=x^3+y^3+3xy$ với ràng buộc $(x-3)^2+(y-3)^2=9$.
+
+(b) Giải bài toán ở câu (a) nhờ nhân tử Lagrange. Cần giải các phương trình bằng phương pháp số. So sánh với các kết quả ở câu (a).
+\bt{37} Tổng sản lượng $P$ của một sản phẩm phụ thuộc vào lượng lao động $L$ được sử dụng và lượng vốn đầu tư $K$. Ở §14.1 và dự án sau §14.3, ta đã thảo luận cách mô hình Cobb–Douglas $P=bL^\alpha K^{1-\alpha}$ được suy ra từ một số giả thiết kinh tế, trong đó $b,\alpha$ là các hằng số dương và $\alpha<1$. Nếu chi phí một đơn vị lao động là $m$, chi phí một đơn vị vốn là $n$, và tổng ngân sách công ty chỉ là $p$ đô la, thì bài toán tìm sản lượng lớn nhất $P$ có ràng buộc $mL+nK=p$. Chứng minh sản lượng lớn nhất đạt được khi
+\[L=\frac{\alpha p}m\quad\text{và}\quad K=\frac{(1-\alpha)p}n.\]
+\bt{38} Xét tiếp Bài 37, giả sử sản lượng được ấn định bởi $bL^\alpha K^{1-\alpha}=Q$, trong đó $Q$ là hằng số. Các giá trị $L,K$ nào làm hàm chi phí $C(L,K)=mL+nK$ nhỏ nhất?
+\bt{39} Dùng nhân tử Lagrange chứng minh rằng trong các hình chữ nhật có chu vi cho trước $p$, hình có diện tích lớn nhất là hình vuông.
+\bt{40} Dùng nhân tử Lagrange chứng minh rằng trong các tam giác có chu vi cho trước $p$, tam giác có diện tích lớn nhất là tam giác đều.
+
+[Gợi ý: Dùng công thức Heron tính diện tích:
+\[A=\sqrt{s(s-x)(s-y)(s-z)},\]
+trong đó $s=p/2$ và $x,y,z$ là độ dài các cạnh.]
+\group{41–53.} Dùng nhân tử Lagrange để đưa ra lời giải khác cho bài tập được chỉ định ở §14.7.
+\bt{41} Bài 43.
+\bt{42} Bài 44.
+\bt{43} Bài 45.
+\bt{44} Bài 46.
+\bt{45} Bài 47.
+\bt{46} Bài 48.
+\bt{47} Bài 49.
+\bt{48} Bài 50.
+\bt{49} Bài 51.
+\bt{50} Bài 52.
+\bt{51} Bài 53.
+\bt{52} Bài 54.
+\bt{53} Bài 57.
+\bt{54} Một kiện hàng dạng hình hộp chữ nhật được Bưu chính Hoa Kỳ chấp nhận vận chuyển nếu tổng chiều dài và vòng đai (chu vi của tiết diện vuông góc với chiều dài; xem Bài 4.7.23) không vượt quá $108$ inch. Dùng nhân tử Lagrange tìm kích thước của kiện hàng có thể tích lớn nhất được chấp nhận vận chuyển.
+\bt{55} Một silo chứa ngũ cốc được xây bằng cách gắn mái bán cầu và đáy phẳng vào một mặt trụ tròn. Dùng nhân tử Lagrange chứng minh rằng với diện tích toàn phần $S$, thể tích silo lớn nhất khi bán kính và chiều cao của phần trụ bằng nhau.
+\bt{56} Tìm thể tích lớn nhất và nhỏ nhất của hình hộp chữ nhật có diện tích toàn phần $1500\,\mathrm{cm}^2$ và tổng độ dài các cạnh bằng $200\,\mathrm{cm}$.
+\bt{57} Mặt phẳng $x+y+2z=2$ cắt paraboloid $z=x^2+y^2$ theo một ellipse. Tìm các điểm trên ellipse gần và xa gốc tọa độ nhất.
+\bt{58} Mặt phẳng $4x-3y+8z=5$ cắt mặt nón $z^2=x^2+y^2$ theo một ellipse.
+
+(a) Vẽ mặt nón và mặt phẳng, quan sát giao tuyến ellipse. (Dùng công cụ đồ thị.)
+
+(b) Dùng nhân tử Lagrange tìm các điểm cao nhất và thấp nhất trên ellipse.
+\group{59–60.} Tìm giá trị lớn nhất và nhỏ nhất của $f$ với các ràng buộc đã cho. Dùng hệ đại số máy tính (CAS) giải hệ phương trình xuất hiện khi áp dụng nhân tử Lagrange. (Nếu CAS chỉ tìm được một nghiệm, có thể cần dùng thêm các lệnh khác.)
+\bt{59} $f(x,y,z)=ye^{x-z}$; $9x^2+4y^2+36z^2=36$, $xy+yz=1$.
+\bt{60} $f(x,y,z)=x+y+z$; $x^2-y^2=z$, $x^2+z^2=4$.
+\bt{61} Dùng nhân tử Lagrange tìm các giá trị cực trị của $f(x,y)=3x^2+y^2$ với ràng buộc $x^2+y^2=4y$. Chứng minh giá trị nhỏ nhất tương ứng với $\lambda=0$.
+\bt{62} (a) Tìm giá trị lớn nhất của $\sum_{i=1}^n x_iy_i$ với các ràng buộc $\sum_{i=1}^n x_i^2=1$ và $\sum_{i=1}^n y_i^2=1$.
+
+(b) Đặt
+\[x_i=\frac{a_i}{\sqrt{\sum a_j^2}}\quad\text{và}\quad y_i=\frac{b_i}{\sqrt{\sum b_j^2}}\]
+để chứng minh
+\[\sum a_ib_i\le\sqrt{\sum a_j^2}\sqrt{\sum b_j^2}\]
+với mọi số $a_1,\ldots,a_n,b_1,\ldots,b_n$. Bất đẳng thức này được gọi là \textbf{bất đẳng thức Cauchy–Schwarz}.
+\bt{63} (a) Tìm giá trị lớn nhất của
+\[f(x_1,x_2,\ldots,x_n)=\sqrt[n]{x_1x_2\cdots x_n},\]
+biết $x_1,x_2,\ldots,x_n$ là các số dương và $x_1+x_2+\cdots+x_n=c$, với $c$ là hằng số.
+
+(b) Suy ra từ câu (a) rằng nếu $x_1,x_2,\ldots,x_n$ là các số dương, thì
+\[\sqrt[n]{x_1x_2\cdots x_n}\le\frac{x_1+x_2+\cdots+x_n}n.\]
+Bất đẳng thức này nói rằng trung bình nhân của $n$ số không lớn hơn trung bình cộng của chúng. Hai trung bình này bằng nhau trong trường hợp nào?
+\clearpage
+\section*{Dự án ứng dụng — Khoa học tên lửa}
+Nhiều tên lửa, chẳng hạn Saturn V đã lần đầu đưa con người lên Mặt Trăng, được thiết kế sử dụng ba tầng khi bay lên không gian. Tầng thứ nhất có kích thước lớn ban đầu đẩy tên lửa cho đến khi hết nhiên liệu; lúc đó tầng này được tách bỏ để giảm khối lượng tên lửa. Các tầng thứ hai và thứ ba nhỏ hơn hoạt động tương tự nhằm đưa tải hữu ích vào quỹ đạo quanh Trái Đất. (Với thiết kế này, cần ít nhất hai tầng để đạt các vận tốc cần thiết; dùng ba tầng đã cho thấy là sự dung hòa hợp lý giữa chi phí và hiệu năng.) Mục tiêu ở đây là xác định khối lượng của từng tầng, sao cho tổng khối lượng tên lửa nhỏ nhất mà vẫn đạt vận tốc mong muốn.
+\fig[.46]{rocket1}{Các bộ phận của tên lửa. Ảnh: NASA.}
+Với tên lửa một tầng tiêu thụ nhiên liệu ở tốc độ không đổi, độ biến thiên vận tốc do tên lửa tăng tốc được mô hình hóa bởi
+\[\Delta V=-c\ln\left(1-\frac{(1-S)M_r}{P+M_r}\right),\]
+trong đó $M_r$ là khối lượng động cơ tên lửa, kể cả nhiên liệu ban đầu; $P$ là khối lượng tải hữu ích; $S$ là hệ số kết cấu do thiết kế quyết định (cụ thể, là tỷ số giữa khối lượng tên lửa không có nhiên liệu và tổng khối lượng tên lửa có nhiên liệu); $c$ là tốc độ khí phụt so với tên lửa, được coi là không đổi.
+\fig[.42]{rocket2}{Tên lửa đang hoạt động. Ảnh: NASA/Lori Losey.}
+Bây giờ xét tên lửa ba tầng mang tải hữu ích có khối lượng $A$. Giả sử ngoại lực không đáng kể và $c,S$ giữ nguyên ở mỗi tầng. Nếu $M_i$ là khối lượng tầng thứ $i$, lúc đầu có thể xem động cơ tên lửa có khối lượng $M_1$ và tải hữu ích có khối lượng $M_2+M_3+A$; các tầng thứ hai, thứ ba được xử lý tương tự.
+\prj{1} Chứng minh vận tốc tên lửa đạt được sau khi tách bỏ cả ba tầng là
+\[\begin{aligned}v_f=c\bigg[&\ln\left(\frac{M_1+M_2+M_3+A}{SM_1+M_2+M_3+A}\right)\\&+\ln\left(\frac{M_2+M_3+A}{SM_2+M_3+A}\right)+\ln\left(\frac{M_3+A}{SM_3+A}\right)\bigg].\end{aligned}\]
+\prj{2} Ta muốn làm tổng khối lượng $M=M_1+M_2+M_3$ của động cơ tên lửa nhỏ nhất với ràng buộc đạt vận tốc mong muốn $v_f$ ở Bài 1. Phương pháp nhân tử Lagrange thích hợp ở đây, nhưng khó áp dụng với các biểu thức hiện tại. Để đơn giản hóa, định nghĩa các biến $N_i$ sao cho phương trình ràng buộc viết được dưới dạng $v_f=c(\ln N_1+\ln N_2+\ln N_3)$. Vì lúc này khó biểu diễn $M$ theo các $N_i$, ta muốn dùng một hàm đơn giản hơn đạt giá trị nhỏ nhất tại cùng vị trí với $M$. Chứng minh
+\[\frac{M_1+M_2+M_3+A}{M_2+M_3+A}=\frac{(1-S)N_1}{1-SN_1},\]
+\[\frac{M_2+M_3+A}{M_3+A}=\frac{(1-S)N_2}{1-SN_2},\]
+\[\frac{M_3+A}A=\frac{(1-S)N_3}{1-SN_3},\]
+và kết luận rằng
+\[\frac{M+A}A=\frac{(1-S)^3N_1N_2N_3}{(1-SN_1)(1-SN_2)(1-SN_3)}.\]
+\prj{3} Kiểm chứng rằng $\ln((M+A)/A)$ đạt giá trị nhỏ nhất tại cùng vị trí với $M$; dùng nhân tử Lagrange và kết quả Bài 2 để tìm biểu thức các giá trị $N_i$ tại đó giá trị nhỏ nhất đạt được, với ràng buộc $v_f=c(\ln N_1+\ln N_2+\ln N_3)$. [Gợi ý: Dùng các tính chất của logarit để đơn giản hóa biểu thức.]
+\prj{4} Tìm biểu thức giá trị nhỏ nhất của $M$ theo $v_f$.
+\prj{5} Để đưa tên lửa ba tầng lên quỹ đạo ở độ cao $100$ dặm so với bề mặt Trái Đất, cần vận tốc cuối khoảng $17\,500$ dặm/giờ. Giả sử mỗi tầng có hệ số kết cấu $S=0{,}2$ và tốc độ khí phụt $c=6000$ dặm/giờ.
+
+(a) Tìm tổng khối lượng nhỏ nhất $M$ của các động cơ tên lửa theo $A$.
+
+(b) Tìm khối lượng từng tầng theo $A$. (Các tầng không có kích thước bằng nhau.)
+\prj{6} Cũng tên lửa đó cần vận tốc cuối khoảng $24\,700$ dặm/giờ để thoát khỏi lực hấp dẫn của Trái Đất. Tìm khối lượng từng tầng để tổng khối lượng các động cơ nhỏ nhất mà vẫn đưa được một tàu thăm dò nặng $500$ pound vào không gian sâu.
+\clearpage
+\section*{Dự án ứng dụng — Tối ưu hóa tua-bin thủy điện}
+Tại một nhà máy thủy điện, nước được dẫn bằng đường ống từ đập đến nhà máy. Lưu lượng nước qua ống thay đổi tùy theo điều kiện bên ngoài.
+
+Nhà máy có ba tua-bin thủy điện khác nhau, mỗi tua-bin có một hàm công suất riêng đã biết, biểu diễn công suất điện phát ra theo lưu lượng nước đến tua-bin. Có thể phân phối nước đến từng tua-bin theo các lưu lượng khác nhau. Vì vậy, mục tiêu của dự án là xác định cách phân phối nước giữa các tua-bin để tổng năng lượng phát ra lớn nhất với mỗi lưu lượng đầu vào.
+\fig[.45]{hydro}{Các máy phát tại nhà máy thủy điện. Ảnh: Romaset/Shutterstock.com.}
+Dựa trên dữ liệu thực nghiệm và phương trình Bernoulli, các mô hình bậc hai sau được xác định cho công suất đầu ra của mỗi tua-bin, cùng các lưu lượng vận hành cho phép:
+\[\begin{aligned}\mathrm{KW}_1&=(-18{,}89+0{,}1277Q_1-4{,}08\cdot10^{-5}Q_1^2)(170-1{,}6\cdot10^{-6}Q_T^2),\\\mathrm{KW}_2&=(-24{,}51+0{,}1358Q_2-4{,}69\cdot10^{-5}Q_2^2)(170-1{,}6\cdot10^{-6}Q_T^2),\\\mathrm{KW}_3&=(-27{,}02+0{,}1380Q_3-3{,}84\cdot10^{-5}Q_3^2)(170-1{,}6\cdot10^{-6}Q_T^2),\end{aligned}\]
+\[250\le Q_1\le1110,\qquad250\le Q_2\le1110,\qquad250\le Q_3\le1225,\]
+trong đó
+\begin{itemize}
+\item $Q_i$: lưu lượng qua tua-bin $i$, tính bằng foot khối mỗi giây;
+\item $\mathrm{KW}_i$: công suất tua-bin $i$ phát ra, tính bằng kilowatt;
+\item $Q_T$: tổng lưu lượng qua nhà máy, tính bằng foot khối mỗi giây.
+\end{itemize}
+\ds{1} Nếu cả ba tua-bin đều hoạt động, cần xác định lưu lượng $Q_i$ đến từng tua-bin để tổng năng lượng phát ra lớn nhất. Các ràng buộc là tổng các lưu lượng phải bằng lưu lượng đầu vào, đồng thời phải tuân thủ các giới hạn miền xác định đã cho. Vì vậy, dùng nhân tử Lagrange tìm các lưu lượng riêng (theo $Q_T$) làm tổng năng lượng phát ra
+\[\mathrm{KW}_1+\mathrm{KW}_2+\mathrm{KW}_3\]
+lớn nhất, với ràng buộc
+\[Q_1+Q_2+Q_3=Q_T\]
+và các giới hạn miền xác định của từng $Q_i$.
+\ds{2} Kết quả của bạn đúng với những giá trị $Q_T$ nào?
+\ds{3} Với lưu lượng đầu vào $2500\,\mathrm{ft}^3/\mathrm s$, xác định cách phân phối cho các tua-bin và kiểm chứng (bằng cách thử một số cách phân phối lân cận) rằng kết quả thực sự cho giá trị lớn nhất.
+\ds{4} Đến đây, ta vẫn giả sử cả ba tua-bin đều hoạt động; liệu trong một số tình huống, chỉ dùng một tua-bin có thể phát được công suất lớn hơn không? Vẽ đồ thị ba hàm công suất và dùng chúng để quyết định lưu lượng đầu vào $1000\,\mathrm{ft}^3/\mathrm s$ nên được phân phối cho cả ba tua-bin hay chỉ đưa đến một tua-bin. (Nếu quyết định chỉ dùng một tua-bin, nên chọn tua-bin nào?) Nếu lưu lượng chỉ là $600\,\mathrm{ft}^3/\mathrm s$ thì sao?
+\ds{5} Có thể với một số mức lưu lượng, dùng hai tua-bin sẽ có lợi hơn. Nếu lưu lượng đầu vào là $1500\,\mathrm{ft}^3/\mathrm s$, bạn đề nghị dùng hai tua-bin nào? Dùng nhân tử Lagrange xác định cách phân phối nước giữa hai tua-bin để năng lượng phát ra lớn nhất. Với lưu lượng này, dùng hai tua-bin có hiệu quả hơn dùng cả ba hay không?
+\ds{6} Nếu lưu lượng đầu vào là $3400\,\mathrm{ft}^3/\mathrm s$, bạn đề nghị ban quản lý nhà máy phân phối nước như thế nào?
+
+\end{document}
