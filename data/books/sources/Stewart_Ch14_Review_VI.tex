@@ -1,0 +1,235 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 14 — Đạo hàm riêng; Ôn tập}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 14. Đạo hàm riêng}\fancyhead[R]{\small Ôn tập}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\LARGE\bfseries Ôn tập Chương 14}\end{center}
+\section*{Kiểm tra khái niệm}
+\textit{Theo sách gốc, đáp án phần Kiểm tra khái niệm được cung cấp tại StewartCalculus.com.}
+\kn{1} (a) Hàm hai biến là gì?
+
+(b) Mô tả ba phương pháp trực quan hóa hàm hai biến.
+\kn{2} Hàm ba biến là gì? Có thể trực quan hóa một hàm như vậy bằng cách nào?
+\kn{3} Phát biểu
+\[\lim_{(x,y)\to(a,b)}f(x,y)=L\]
+có nghĩa là gì? Làm thế nào chứng tỏ một giới hạn như vậy không tồn tại?
+\kn{4} (a) Nói $f$ liên tục tại $(a,b)$ có nghĩa là gì?
+
+(b) Nếu $f$ liên tục trên $\mathbb R^2$, có thể nói gì về đồ thị của nó?
+\kn{5} (a) Viết các biểu thức dưới dạng giới hạn cho những đạo hàm riêng $f_x(a,b)$ và $f_y(a,b)$.
+
+(b) Giải thích ý nghĩa hình học của $f_x(a,b)$ và $f_y(a,b)$. Giải thích ý nghĩa của chúng như các tốc độ biến thiên.
+
+(c) Nếu $f(x,y)$ được cho bằng công thức, tính $f_x,f_y$ như thế nào?
+\kn{6} Định lý Clairaut phát biểu điều gì?
+\kn{7} Tìm mặt phẳng tiếp tuyến với mỗi loại mặt sau như thế nào?
+
+(a) Đồ thị của hàm hai biến, $z=f(x,y)$.
+
+(b) Mặt mức của hàm ba biến, $F(x,y,z)=k$.
+\kn{8} Định nghĩa hàm tuyến tính hóa của $f$ tại $(a,b)$. Xấp xỉ tuyến tính tương ứng là gì? Ý nghĩa hình học của xấp xỉ tuyến tính là gì?
+\kn{9} (a) Nói $f$ khả vi tại $(a,b)$ có nghĩa là gì?
+
+(b) Thông thường, kiểm chứng $f$ khả vi bằng cách nào?
+\kn{10} Nếu $z=f(x,y)$, thì các vi phân $dx,dy,dz$ là gì?
+\kn{11} Phát biểu quy tắc dây chuyền khi $z=f(x,y)$ và $x,y$ là các hàm của một biến. Nếu $x,y$ là các hàm của hai biến thì sao?
+\kn{12} Nếu $z$ được xác định ẩn thành hàm của $x,y$ bởi phương trình dạng $F(x,y,z)=0$, tìm $\partial z/\partial x$ và $\partial z/\partial y$ như thế nào?
+\kn{13} (a) Viết biểu thức giới hạn cho đạo hàm theo hướng của $f$ tại $(x_0,y_0)$ theo hướng vectơ đơn vị $\mathbf u=\langle a,b\rangle$. Giải thích nó như một tốc độ biến thiên. Giải thích ý nghĩa hình học của nó.
+
+(b) Nếu $f$ khả vi, viết biểu thức $D_{\mathbf u}f(x_0,y_0)$ theo $f_x,f_y$.
+\kn{14} (a) Định nghĩa vectơ gradient $\nabla f$ của hàm $f$ hai hoặc ba biến.
+
+(b) Biểu diễn $D_{\mathbf u}f$ theo $\nabla f$.
+
+(c) Giải thích ý nghĩa hình học của gradient.
+\kn{15} Các phát biểu sau có nghĩa là gì?
+
+(a) $f$ có cực đại địa phương tại $(a,b)$.
+
+(b) $f$ có cực đại tuyệt đối tại $(a,b)$.
+
+(c) $f$ có cực tiểu địa phương tại $(a,b)$.
+
+(d) $f$ có cực tiểu tuyệt đối tại $(a,b)$.
+
+(e) $f$ có điểm yên ngựa tại $(a,b)$.
+\kn{16} (a) Nếu $f$ có cực đại địa phương tại $(a,b)$, có thể nói gì về các đạo hàm riêng của nó tại $(a,b)$?
+
+(b) Điểm tới hạn của $f$ là gì?
+\kn{17} Phát biểu tiêu chuẩn đạo hàm cấp hai.
+\kn{18} (a) Tập đóng trong $\mathbb R^2$ là gì? Tập bị chặn là gì?
+
+(b) Phát biểu định lý về giá trị lớn nhất và giá trị nhỏ nhất cho hàm hai biến.
+
+(c) Tìm các giá trị mà định lý ấy bảo đảm tồn tại bằng cách nào?
+\kn{19} Giải thích cách phương pháp nhân tử Lagrange tìm các giá trị cực trị của $f(x,y,z)$ với ràng buộc $g(x,y,z)=k$. Nếu có thêm ràng buộc thứ hai $h(x,y,z)=c$ thì sao?
+\section*{Trắc nghiệm đúng–sai}
+Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra phản ví dụ bác bỏ mệnh đề.
+\ds{1} $f_y(a,b)=\displaystyle\lim_{y\to b}\frac{f(a,y)-f(a,b)}{y-b}$.
+\ds{2} Tồn tại hàm $f$ có các đạo hàm riêng cấp hai liên tục sao cho $f_x(x,y)=x+y^2$ và $f_y(x,y)=x-y^2$.
+\ds{3} $f_{xy}=\dfrac{\partial^2 f}{\partial x\,\partial y}$.
+\ds{4} $D_{\mathbf k}f(x,y,z)=f_z(x,y,z)$.
+\ds{5} Nếu $f(x,y)\to L$ khi $(x,y)\to(a,b)$ dọc theo mọi đường thẳng đi qua $(a,b)$, thì $\lim_{(x,y)\to(a,b)}f(x,y)=L$.
+\ds{6} Nếu cả $f_x(a,b)$ và $f_y(a,b)$ đều tồn tại, thì $f$ khả vi tại $(a,b)$.
+\ds{7} Nếu $f$ có cực tiểu địa phương tại $(a,b)$ và khả vi tại $(a,b)$, thì $\nabla f(a,b)=\mathbf0$.
+\ds{8} Nếu $f$ là một hàm, thì
+\[\lim_{(x,y)\to(2,5)}f(x,y)=f(2,5).\]
+\ds{9} Nếu $f(x,y)=\ln y$, thì $\nabla f(x,y)=1/y$.
+\ds{10} Nếu $(2,1)$ là điểm tới hạn của $f$ và
+\[f_{xx}(2,1)f_{yy}(2,1)<[f_{xy}(2,1)]^2,\]
+thì $f$ có điểm yên ngựa tại $(2,1)$.
+\ds{11} Nếu $f(x,y)=\sin x+\sin y$, thì $-\sqrt2\le D_{\mathbf u}f(x,y)\le\sqrt2$.
+\ds{12} Nếu $f(x,y)$ có hai cực đại địa phương, thì $f$ phải có một cực tiểu địa phương.
+\clearpage
+\section*{Bài tập}
+\group{1–2.} Tìm và phác họa miền xác định của hàm.
+\bt{1} $f(x,y)=\ln(x+y+1)$.
+\bt{2} $f(x,y)=\sqrt{4-x^2-y^2}+\sqrt{1-x^2}$.
+\group{3–4.} Phác họa đồ thị của hàm.
+\bt{3} $f(x,y)=1-y^2$.
+\bt{4} $f(x,y)=x^2+(y-2)^2$.
+\group{5–6.} Phác họa một số đường mức của hàm.
+\bt{5} $f(x,y)=\sqrt{4x^2+y^2}$.
+\bt{6} $f(x,y)=e^x+y$.
+\bt{7} Phác họa sơ bộ bản đồ đường mức của hàm có đồ thị như hình.
+\fig[.58]{ex07}{Đồ thị của hàm ở Bài 7.}
+\par\Needspace{26\baselineskip}
+\bt{8} Hình vẽ cho bản đồ đường mức của hàm $f$.
+
+(a) Ước lượng $f(3,2)$.
+
+(b) $f_x(3,2)$ dương hay âm? Giải thích.
+
+(c) Giá trị nào lớn hơn: $f_y(2,1)$ hay $f_y(2,2)$? Giải thích.
+\fig[.53]{ex08}{Bản đồ đường mức của hàm $f$ ở Bài 8.}
+\group{9–10.} Tính giới hạn hoặc chứng minh giới hạn không tồn tại.
+\bt{9} $\displaystyle\lim_{(x,y)\to(1,1)}\frac{2xy}{x^2+2y^2}$.
+\bt{10} $\displaystyle\lim_{(x,y)\to(0,0)}\frac{2xy}{x^2+2y^2}$.
+\bt{11} Một tấm kim loại nằm trong mặt phẳng $xy$ và chiếm hình chữ nhật $0\le x\le10$, $0\le y\le8$, trong đó $x,y$ tính bằng mét. Nhiệt độ tại điểm $(x,y)$ trên tấm là $T(x,y)$, với $T$ tính bằng độ Celsius. Nhiệt độ tại các điểm cách đều nhau đã được đo và ghi trong bảng.
+
+(a) Ước lượng các đạo hàm riêng $T_x(6,4)$ và $T_y(6,4)$. Đơn vị của chúng là gì?
+
+(b) Ước lượng $D_{\mathbf u}T(6,4)$, với $\mathbf u=(\mathbf i+\mathbf j)/\sqrt2$. Giải thích kết quả.
+
+(c) Ước lượng $T_{xy}(6,4)$.
+\begin{center}Nhiệt độ $T$ ($^\circ\mathrm C$); tọa độ $x,y$ (m).
+
+\begin{tabular}{r|rrrrr}\toprule
+$x\backslash y$&0&2&4&6&8\\\midrule
+0&30&38&45&51&55\\
+2&52&56&60&62&61\\
+4&78&74&72&68&66\\
+6&98&87&80&75&71\\
+8&96&90&86&80&75\\
+10&92&92&91&87&78\\
+\bottomrule\end{tabular}\end{center}
+\bt{12} Tìm xấp xỉ tuyến tính của hàm nhiệt độ $T(x,y)$ ở Bài 11 gần điểm $(6,4)$. Sau đó dùng nó để ước lượng nhiệt độ tại $(5,3{,}8)$.
+\group{13–17.} Tìm các đạo hàm riêng cấp một.
+\bt{13} $f(x,y)=(5y^3+2x^2y)^8$.
+\bt{14} $g(u,v)=\dfrac{u+2v}{u^2+v^2}$.
+\bt{15} $F(\alpha,\beta)=\alpha^2\ln(\alpha^2+\beta^2)$.
+\bt{16} $G(x,y,z)=e^{xz}\sin(y/z)$.
+\bt{17} $S(u,v,w)=u\arctan(v\sqrt w)$.
+\bt{18} Tốc độ âm truyền trong nước biển là hàm của nhiệt độ, độ mặn và áp suất, được mô hình hóa bởi
+\[\begin{aligned}C={}&1449{,}2+4{,}6T-0{,}055T^2+0{,}00029T^3\\&+(1{,}34-0{,}01T)(S-35)+0{,}016D,\end{aligned}\]
+trong đó $C$ là tốc độ âm (mét mỗi giây), $T$ là nhiệt độ (độ Celsius), $S$ là độ mặn (nồng độ muối tính bằng phần nghìn, tức số gam chất rắn hòa tan trong $1000$ g nước), và $D$ là độ sâu dưới mặt biển (mét). Tính $\partial C/\partial T$, $\partial C/\partial S$, $\partial C/\partial D$ khi $T=10^\circ\mathrm C$, $S=35$ phần nghìn và $D=100\,\mathrm m$. Giải thích ý nghĩa vật lý của các đạo hàm riêng này.
+\group{19–22.} Tìm tất cả các đạo hàm riêng cấp hai của $f$.
+\bt{19} $f(x,y)=4x^3-xy^2$.
+\bt{20} $z=xe^{-2y}$.
+\bt{21} $f(x,y,z)=x^ky^lz^m$.
+\bt{22} $v=r\cos(s+2t)$.
+\bt{23} Nếu $z=xy+xe^{y/x}$, chứng minh
+\[x\frac{\partial z}{\partial x}+y\frac{\partial z}{\partial y}=xy+z.\]
+\bt{24} Nếu $z=\sin(x+\sin t)$, chứng minh
+\[\frac{\partial z}{\partial x}\frac{\partial^2z}{\partial x\,\partial t}=\frac{\partial z}{\partial t}\frac{\partial^2z}{\partial x^2}.\]
+\group{25–29.} Tìm phương trình (a) mặt phẳng tiếp tuyến và (b) đường pháp tuyến của mặt đã cho tại điểm chỉ định.
+\bt{25} $z=3x^2-y^2+2x$; $(1,-2,1)$.
+\bt{26} $z=e^x\cos y$; $(0,0,1)$.
+\bt{27} $x^2+2y^2-3z^2=3$; $(2,-1,1)$.
+\bt{28} $xy+yz+zx=3$; $(1,1,1)$.
+\bt{29} $\sin(xyz)=x+2y+3z$; $(2,-1,0)$.
+\bt{30} Dùng máy tính vẽ mặt $z=x^2+y^4$ cùng mặt phẳng tiếp tuyến và đường pháp tuyến của nó tại $(1,1,2)$ trên cùng một màn hình. Chọn miền xét và góc nhìn để quan sát rõ cả ba đối tượng.
+\bt{31} Tìm các điểm trên hyperboloid
+\[x^2+4y^2-z^2=4\]
+tại đó mặt phẳng tiếp tuyến song song với mặt phẳng
+\[2x+2y+z=5.\]
+\bt{32} Tìm $du$ nếu $u=\ln(1+se^{2t})$.
+\bt{33} Tìm xấp xỉ tuyến tính của hàm $f(x,y,z)=x^3\sqrt{y^2+z^2}$ tại $(2,3,4)$ và dùng nó để ước lượng số $(1{,}98)^3\sqrt{(3{,}01)^2+(3{,}97)^2}$.
+\bt{34} Hai cạnh góc vuông của một tam giác vuông được đo là $5\,\mathrm m$ và $12\,\mathrm m$, với sai số đo có thể nhiều nhất $0{,}2\,\mathrm{cm}$ ở mỗi cạnh. Dùng vi phân ước lượng sai số lớn nhất của giá trị tính được đối với (a) diện tích tam giác và (b) độ dài cạnh huyền.
+\bt{35} Nếu $u=x^2y^3+z^4$, với $x=p+3p^2$, $y=pe^p$, $z=p\sin p$, dùng quy tắc dây chuyền tìm $du/dp$.
+\bt{36} Nếu $v=x^2\sin y+ye^{xy}$, với $x=s+2t$, $y=st$, dùng quy tắc dây chuyền tìm $\partial v/\partial s$, $\partial v/\partial t$ khi $s=0$, $t=1$.
+\bt{37} Giả sử $z=f(x,y)$, trong đó $x=g(s,t)$, $y=h(s,t)$, và
+\[\begin{aligned}g(1,2)&=3,&g_s(1,2)&=-1,&g_t(1,2)&=4,\\h(1,2)&=6,&h_s(1,2)&=-5,&h_t(1,2)&=10,\\f_x(3,6)&=7,&f_y(3,6)&=8.\end{aligned}\]
+Tìm $\partial z/\partial s$ và $\partial z/\partial t$ khi $s=1$, $t=2$.
+\bt{38} Dùng sơ đồ cây viết quy tắc dây chuyền cho trường hợp $w=f(t,u,v)$, $t=t(p,q,r,s)$, $u=u(p,q,r,s)$, $v=v(p,q,r,s)$ đều là các hàm khả vi.
+\bt{39} Nếu $z=y+f(x^2-y^2)$, với $f$ khả vi, chứng minh
+\[y\frac{\partial z}{\partial x}+x\frac{\partial z}{\partial y}=x.\]
+\bt{40} Độ dài $x$ của một cạnh tam giác đang tăng với tốc độ $3$ inch/giây, độ dài $y$ của cạnh khác đang giảm với tốc độ $2$ inch/giây, và góc xen giữa $\theta$ đang tăng với tốc độ $0{,}05$ radian/giây. Diện tích tam giác biến thiên nhanh như thế nào khi $x=40$ inch, $y=50$ inch và $\theta=\pi/6$?
+\bt{41} Nếu $z=f(u,v)$, với $u=xy$, $v=y/x$, và $f$ có các đạo hàm riêng cấp hai liên tục, chứng minh
+\[x^2\frac{\partial^2z}{\partial x^2}-y^2\frac{\partial^2z}{\partial y^2}=-4uv\frac{\partial^2z}{\partial u\,\partial v}+2v\frac{\partial z}{\partial v}.\]
+\bt{42} Nếu $\cos(xyz)=1+x^2y^2+z^2$, tìm $\partial z/\partial x$ và $\partial z/\partial y$.
+\bt{43} Tìm gradient của hàm $f(x,y,z)=x^2e^{yz^2}$.
+\bt{44} (a) Khi nào đạo hàm theo hướng của $f$ đạt giá trị lớn nhất?
+
+(b) Khi nào đạt giá trị nhỏ nhất?
+
+(c) Khi nào bằng $0$?
+
+(d) Khi nào bằng một nửa giá trị lớn nhất?
+\group{45–46.} Tìm đạo hàm theo hướng của $f$ tại điểm đã cho theo hướng chỉ định.
+\bt{45} $f(x,y)=x^2e^{-y}$; $(-2,0)$; theo hướng đến điểm $(2,-3)$.
+\bt{46} $f(x,y,z)=x^2y+x\sqrt{1+z}$; $(1,2,3)$; theo hướng $\mathbf v=2\mathbf i+\mathbf j-2\mathbf k$.
+\bt{47} Tìm tốc độ biến thiên lớn nhất của $f(x,y)=x^2y+\sqrt y$ tại $(2,1)$. Nó đạt được theo hướng nào?
+\bt{48} Tìm hướng mà $f(x,y,z)=ze^{xy}$ tăng nhanh nhất tại $(0,1,2)$. Tốc độ tăng lớn nhất là bao nhiêu?
+\bt{49} Bản đồ đường mức cho tốc độ gió tính bằng knot trong cơn bão Andrew ngày 24 tháng 8 năm 1992. Dùng bản đồ để ước lượng đạo hàm theo hướng của tốc độ gió tại Homestead, Florida, theo hướng đến tâm bão.
+\fig[.6]{ex49}{Bản đồ tốc độ gió ở Bài 49; thang khoảng cách tính bằng dặm.}
+\bt{50} Tìm phương trình tham số của tiếp tuyến tại $(-2,2,4)$ với giao tuyến của mặt $z=2x^2-y^2$ và mặt phẳng $z=4$.
+\group{51–54.} Tìm các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của hàm. Khuyến khích vẽ đồ thị với miền xét và góc nhìn làm rõ tất cả những đặc điểm quan trọng của hàm.
+\bt{51} $f(x,y)=x^2-xy+y^2+9x-6y+10$.
+\bt{52} $f(x,y)=x^3-6xy+8y^3$.
+\bt{53} $f(x,y)=3xy-x^2y-xy^2$.
+\bt{54} $f(x,y)=(x^2+y)e^{y/2}$.
+\group{55–56.} Tìm giá trị lớn nhất và nhỏ nhất tuyệt đối của $f$ trên tập $D$.
+\bt{55} $f(x,y)=4xy^2-x^2y^2-xy^3$; $D$ là miền tam giác đóng trong mặt phẳng $xy$ có các đỉnh $(0,0)$, $(0,6)$ và $(6,0)$.
+\bt{56} $f(x,y)=e^{-x^2-y^2}(x^2+2y^2)$; $D$ là hình tròn $x^2+y^2\le4$.
+\bt{57} Dùng đồ thị, đường mức hoặc cả hai để ước lượng các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của $f(x,y)=x^3-3x+y^4-2y^2$. Sau đó dùng phép tính vi phân để tìm chính xác các giá trị này. (Dùng công cụ đồ thị.)
+\bt{58} Dùng máy tính đồ thị hoặc máy tính (hoặc phương pháp Newton) tìm các điểm tới hạn của
+\[f(x,y)=12+10y-2x^2-8xy-y^4\]
+chính xác đến ba chữ số thập phân. Sau đó phân loại các điểm tới hạn và tìm điểm cao nhất trên đồ thị.
+\group{59–62.} Dùng nhân tử Lagrange tìm giá trị lớn nhất và nhỏ nhất của $f$ với các ràng buộc đã cho.
+\bt{59} $f(x,y)=x^2y$; $x^2+y^2=1$.
+\bt{60} $f(x,y)=\dfrac1x+\dfrac1y$; $\dfrac1{x^2}+\dfrac1{y^2}=1$.
+\bt{61} $f(x,y,z)=xyz$; $x^2+y^2+z^2=3$.
+\bt{62} $f(x,y,z)=x^2+2y^2+3z^2$; $x+y+z=1$, $x-y+2z=2$.
+\bt{63} Tìm các điểm trên mặt $xy^2z^3=2$ gần gốc tọa độ nhất.
+\bt{64} Trong bài này, ta xác định điểm $(a,b)$ trên đường thẳng $16x+15y=100$ sao cho tổng khoảng cách từ $(-3,0)$ đến $(a,b)$ và từ $(a,b)$ đến $(3,0)$ nhỏ nhất.
+
+(a) Viết hàm $f$ biểu diễn tổng khoảng cách từ $(-3,0)$ đến điểm $(x,y)$ và từ $(x,y)$ đến $(3,0)$. Đặt $g(x,y)=16x+15y$. Theo phương pháp nhân tử Lagrange, ta cần tìm giá trị nhỏ nhất của $f$ với ràng buộc $g(x,y)=100$. Vẽ đường ràng buộc cùng một số đường mức của $f$, rồi dùng đồ thị ước lượng giá trị nhỏ nhất của $f$. Điểm $(a,b)$ nào trên đường thẳng làm $f$ nhỏ nhất? (Dùng công cụ đồ thị.)
+
+(b) Kiểm chứng các vectơ gradient $\nabla f(a,b)$ và $\nabla g(a,b)$ song song.
+\bt{65} Một ngũ giác được tạo thành bằng cách đặt tam giác cân lên hình chữ nhật như hình vẽ. Nếu ngũ giác có chu vi cố định $P$, tìm độ dài các cạnh để diện tích ngũ giác lớn nhất.
+\fig[.33]{ex65}{Ngũ giác gồm một hình chữ nhật và một tam giác cân ở Bài 65.}
+
+\end{document}
