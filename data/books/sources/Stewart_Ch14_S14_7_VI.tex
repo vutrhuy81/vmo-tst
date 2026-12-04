@@ -1,0 +1,352 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 14 — Đạo hàm riêng; §14.7}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 14. Đạo hàm riêng}\fancyhead[R]{\small §14.7}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\LARGE\bfseries §14.7 — Giá trị lớn nhất và giá trị nhỏ nhất}\end{center}
+\subsection*{Giá trị cực đại và cực tiểu địa phương}
+Như đã thấy ở Chương 4, một trong những ứng dụng chính của đạo hàm thông thường là tìm giá trị lớn nhất và giá trị nhỏ nhất (các giá trị cực trị). Trong mục này, ta xem cách dùng đạo hàm riêng để xác định các cực đại và cực tiểu của hàm hai biến. Đặc biệt, trong Ví dụ 6, ta sẽ tìm cách làm cho thể tích một chiếc hộp không nắp lớn nhất khi chỉ có một lượng bìa cho trước.
+
+Hãy quan sát các đỉnh đồi và đáy thung lũng trên đồ thị của $f$ ở Hình 1. Có hai điểm $(a,b)$ tại đó $f$ có cực đại địa phương, nghĩa là $f(a,b)$ lớn hơn các giá trị $f(x,y)$ lân cận. Tương tự, $f$ có hai cực tiểu địa phương, tại đó $f(a,b)$ nhỏ hơn các giá trị lân cận. Giá trị lớn nhất của $f(x,y)$ trên miền xác định của $f$ là giá trị lớn nhất tuyệt đối, và giá trị nhỏ nhất là giá trị nhỏ nhất tuyệt đối.
+\fig[.48]{fig01}{Hình 1. Các cực trị địa phương và tuyệt đối trên đồ thị của $f$.}
+\par\Needspace{8\baselineskip}
+\textbf{1. Định nghĩa.} Hàm hai biến có \textbf{cực đại địa phương} tại $(a,b)$ nếu $f(x,y)\le f(a,b)$ khi $(x,y)$ ở gần $(a,b)$. [Điều này có nghĩa là $f(x,y)\le f(a,b)$ với mọi điểm $(x,y)$ thuộc một hình tròn nào đó có tâm $(a,b)$.] Số $f(a,b)$ được gọi là \textbf{giá trị cực đại địa phương}. Nếu $f(x,y)\ge f(a,b)$ khi $(x,y)$ ở gần $(a,b)$, thì $f$ có \textbf{cực tiểu địa phương} tại $(a,b)$ và $f(a,b)$ là \textbf{giá trị cực tiểu địa phương}.
+
+Định lý Fermat (§4.1) phát biểu rằng đối với hàm một biến, nếu $f$ có cực đại hoặc cực tiểu địa phương tại $c$ và $f'(c)$ tồn tại, thì $f'(c)=0$. Định lý sau cho một kết quả tương tự đối với hàm hai biến.
+\par\Needspace{5\baselineskip}
+\textbf{2. Định lý.} Nếu $f$ có cực đại hoặc cực tiểu địa phương tại $(a,b)$ và các đạo hàm riêng cấp một của $f$ tồn tại tại đó, thì
+\[f_x(a,b)=0\quad\text{và}\quad f_y(a,b)=0.\]
+\textit{Chứng minh.} Đặt $g(x)=f(x,b)$. Nếu $f$ có cực đại (hoặc cực tiểu) địa phương tại $(a,b)$, thì $g$ có cực đại (hoặc cực tiểu) địa phương tại $a$, nên $g'(a)=0$ theo Định lý Fermat (xem Định lý 4.1.4). Nhưng $g'(a)=f_x(a,b)$ (xem Phương trình 14.3.1), do đó $f_x(a,b)=0$. Tương tự, áp dụng Định lý Fermat cho hàm $G(y)=f(a,y)$, ta được $f_y(a,b)=0$. \hfill$\square$
+
+\textit{Chú ý.} Có thể viết kết luận của Định lý 2 bằng ký hiệu vectơ gradient dưới dạng $\nabla f(a,b)=\mathbf0$.
+
+Thay $f_x(a,b)=0$ và $f_y(a,b)=0$ vào phương trình mặt phẳng tiếp tuyến (Phương trình 14.4.2), ta được $z=z_0$. Vì vậy, ý nghĩa hình học của Định lý 2 là: nếu đồ thị của $f$ có mặt phẳng tiếp tuyến tại một cực đại hoặc cực tiểu địa phương, thì mặt phẳng tiếp tuyến ấy phải nằm ngang.
+
+Điểm $(a,b)$ được gọi là \textbf{điểm tới hạn} (hay \textbf{điểm dừng}) của $f$ nếu $f_x(a,b)=0$ và $f_y(a,b)=0$, hoặc nếu một trong các đạo hàm riêng này không tồn tại. Định lý 2 cho biết: nếu $f$ có cực đại hoặc cực tiểu địa phương tại $(a,b)$, thì $(a,b)$ là điểm tới hạn của $f$. Tuy nhiên, cũng như trong giải tích một biến, không phải mọi điểm tới hạn đều cho cực đại hoặc cực tiểu.
+\ex{1} Cho $f(x,y)=x^2+y^2-2x-6y+14$. Khi đó
+\[f_x(x,y)=2x-2,\qquad f_y(x,y)=2y-6.\]
+Các đạo hàm riêng này bằng $0$ khi $x=1$ và $y=3$, nên điểm tới hạn duy nhất là $(1,3)$. Hoàn thành bình phương, ta có
+\[f(x,y)=4+(x-1)^2+(y-3)^2.\]
+Vì $(x-1)^2\ge0$ và $(y-3)^2\ge0$, nên $f(x,y)\ge4$ với mọi $x,y$. Do đó $f(1,3)=4$ là giá trị cực tiểu địa phương; thực ra đó là giá trị nhỏ nhất tuyệt đối của $f$. Về mặt hình học, có thể xác nhận điều này từ đồ thị của $f$, là paraboloid elliptic có đỉnh $(1,3,4)$ ở Hình 2.
+\fig[.42]{fig02}{Hình 2. $z=x^2+y^2-2x-6y+14$.}
+\ex{2} Tìm các giá trị cực trị của $f(x,y)=y^2-x^2$.
+\sol Vì $f_x=-2x$ và $f_y=2y$, điểm tới hạn duy nhất là $(0,0)$. Chú ý rằng trên trục $x$ ta có $y=0$, nên $f(x,y)=-x^2<0$ nếu $x\ne0$. Tuy nhiên, trên trục $y$ ta có $x=0$, nên $f(x,y)=y^2>0$ nếu $y\ne0$. Vì vậy, mọi hình tròn tâm $(0,0)$ đều chứa những điểm tại đó $f$ nhận giá trị dương và những điểm tại đó $f$ nhận giá trị âm. Do đó $f(0,0)=0$ không thể là giá trị cực trị của $f$, nên $f$ không có giá trị cực trị.
+
+Ví dụ 2 minh họa rằng hàm số không nhất thiết có cực đại hoặc cực tiểu tại một điểm tới hạn. Hình 3 cho thấy một tình huống như vậy. Đồ thị của $f$ là paraboloid hyperbolic $z=y^2-x^2$, có mặt phẳng tiếp tuyến nằm ngang $(z=0)$ tại gốc tọa độ. Ta thấy $f(0,0)=0$ là giá trị cực đại theo hướng trục $x$ nhưng là giá trị cực tiểu theo hướng trục $y$.
+\fig[.43]{fig03}{Hình 3. $z=y^2-x^2$.}
+Nhớ rằng đối với hàm một biến, một số tới hạn $c$ thỏa mãn $f'(c)=0$ có thể ứng với cực đại địa phương, cực tiểu địa phương, hoặc không thuộc trường hợp nào trong hai trường hợp đó. Một tình huống tương tự xảy ra với hàm hai biến. Nếu $(a,b)$ là điểm tới hạn của $f$ với $f_x(a,b)=0$ và $f_y(a,b)=0$, thì $f(a,b)$ có thể là giá trị cực đại địa phương, cực tiểu địa phương, hoặc không thuộc trường hợp nào. Trong trường hợp cuối, ta nói $(a,b)$ là \textbf{điểm yên ngựa} của $f$. Tên gọi này gợi ra từ hình dạng của mặt ở Hình 3 gần gốc tọa độ. Nói chung, đồ thị tại điểm yên ngựa không nhất thiết giống một chiếc yên ngựa thực, nhưng đồ thị đi xuyên qua mặt phẳng tiếp tuyến tại điểm ấy.
+\fig[.35]{photo}{Đèo núi cũng có dạng yên ngựa: đối với người đi theo một hướng, điểm yên ngựa là điểm thấp nhất trên lộ trình; còn với người đi theo hướng khác, đó lại là điểm cao nhất. Ảnh: Stan Wagon, Macalester College.}
+Ta cần xác định một hàm có hay không có giá trị cực trị tại điểm tới hạn. Tiêu chuẩn sau, được chứng minh ở cuối mục, tương tự tiêu chuẩn đạo hàm cấp hai cho hàm một biến.
+\par\Needspace{14\baselineskip}
+\textbf{3. Tiêu chuẩn đạo hàm cấp hai.} Giả sử các đạo hàm riêng cấp hai của $f$ liên tục trên một hình tròn tâm $(a,b)$ và $f_x(a,b)=0$, $f_y(a,b)=0$ [nghĩa là $(a,b)$ là điểm tới hạn của $f$]. Đặt
+\[D=D(a,b)=f_{xx}(a,b)f_{yy}(a,b)-[f_{xy}(a,b)]^2.\]
+
+(a) Nếu $D>0$ và $f_{xx}(a,b)>0$, thì $f(a,b)$ là giá trị cực tiểu địa phương.
+\par (b) Nếu $D>0$ và $f_{xx}(a,b)<0$, thì $f(a,b)$ là giá trị cực đại địa phương.
+\par (c) Nếu $D<0$, thì $(a,b)$ là điểm yên ngựa của $f$.
+
+\textbf{Chú ý 1.} Nếu $D=0$, tiêu chuẩn không cho kết luận: $f$ có thể có cực đại hoặc cực tiểu địa phương tại $(a,b)$, hoặc $(a,b)$ có thể là điểm yên ngựa.
+
+\textbf{Chú ý 2.} Để nhớ công thức của $D$, có thể viết nó dưới dạng định thức:
+\[D=\begin{vmatrix}f_{xx}&f_{xy}\\f_{yx}&f_{yy}\end{vmatrix}=f_{xx}f_{yy}-(f_{xy})^2.\]
+\ex{3} Tìm các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của $f(x,y)=x^4+y^4-4xy+1$.
+\sol Trước hết tìm các đạo hàm riêng:
+\[f_x=4x^3-4y,\qquad f_y=4y^3-4x.\]
+Vì các đạo hàm riêng này tồn tại khắp nơi, điểm tới hạn xuất hiện khi cả hai đạo hàm riêng đều bằng $0$:
+\[x^3-y=0\quad\text{và}\quad y^3-x=0.\]
+Để giải hệ, thay $y=x^3$ từ phương trình thứ nhất vào phương trình thứ hai. Ta được
+\[\begin{aligned}0&=x^9-x=x(x^8-1)=x(x^4-1)(x^4+1)\\&=x(x^2-1)(x^2+1)(x^4+1),\end{aligned}\]
+nên có ba nghiệm thực $x=0,1,-1$. Ba điểm tới hạn là $(0,0)$, $(1,1)$ và $(-1,-1)$.
+
+Tiếp theo, tính các đạo hàm riêng cấp hai và $D(x,y)$:
+\[f_{xx}=12x^2,\qquad f_{xy}=-4,\qquad f_{yy}=12y^2,\]
+\[D(x,y)=f_{xx}f_{yy}-(f_{xy})^2=144x^2y^2-16.\]
+Vì $D(0,0)=-16<0$, trường hợp (c) của tiêu chuẩn đạo hàm cấp hai cho biết gốc tọa độ là điểm yên ngựa. Vì $D(1,1)=128>0$ và $f_{xx}(1,1)=12>0$, theo trường hợp (a), $f(1,1)=-1$ là giá trị cực tiểu địa phương. Nghĩa là giá trị cực tiểu địa phương $-1$ đạt tại điểm $(1,1)$. Tương tự, $D(-1,-1)=128>0$ và $f_{xx}(-1,-1)=12>0$, nên $f(-1,-1)=-1$ cũng là giá trị cực tiểu địa phương.
+
+Đồ thị của $f$ được cho ở Hình 4.
+\fig[.44]{fig04}{Hình 4. $z=x^4+y^4-4xy+1$.}
+Bản đồ đường mức của hàm $f$ trong Ví dụ 3 được cho ở Hình 5. Các đường mức gần $(1,1)$ và $(-1,-1)$ có dạng oval và cho thấy khi rời $(1,1)$ hoặc $(-1,-1)$ theo bất kỳ hướng nào, giá trị của $f$ đều tăng. Ngược lại, các đường mức gần $(0,0)$ giống hyperbol. Chúng cho thấy khi rời gốc tọa độ (nơi $f$ có giá trị $1$), giá trị của $f$ giảm theo một số hướng nhưng tăng theo các hướng khác. Vì vậy, bản đồ đường mức gợi ra sự hiện diện của các cực tiểu và điểm yên ngựa đã tìm được trong Ví dụ 3.
+\fig[.6]{fig05}{Hình 5. Bản đồ đường mức của hàm trong Ví dụ 3.}
+\ex{4} Tìm và phân loại các điểm tới hạn của hàm
+\[f(x,y)=10x^2y-5x^2-4y^2-x^4-2y^4.\]
+Đồng thời tìm điểm cao nhất trên đồ thị của $f$.
+\sol Các đạo hàm riêng cấp một là
+\[f_x=20xy-10x-4x^3,\qquad f_y=10x^2-8y-8y^3.\]
+Vì vậy, để tìm điểm tới hạn, cần giải các phương trình
+\[2x(10y-5-2x^2)=0,\tag{4}\]
+\[5x^2-4y-4y^3=0.\tag{5}\]
+Từ Phương trình 4, ta thấy
+\[x=0\quad\text{hoặc}\quad10y-5-2x^2=0.\]
+Trong trường hợp thứ nhất $(x=0)$, Phương trình 5 trở thành $-4y(1+y^2)=0$, nên $y=0$ và ta có điểm tới hạn $(0,0)$.
+
+Trong trường hợp thứ hai $(10y-5-2x^2=0)$, ta được
+\[x^2=5y-2{,}5.\tag{6}\]
+Thay vào Phương trình 5, ta có $25y-12{,}5-4y-4y^3=0$, hay tương đương,
+\[4y^3-21y+12{,}5=0.\]
+Dùng máy tính đồ thị hoặc máy tính để giải gần đúng phương trình này, ta được
+\[y\approx-2{,}5452,\qquad y\approx0{,}6468,\qquad y\approx1{,}8984.\]
+(Cũng có thể vẽ đồ thị hàm $g(y)=4y^3-21y+12{,}5$, như Hình 6, rồi tìm các giao điểm với trục hoành.) Theo Phương trình 6, các giá trị $x$ tương ứng là
+\[x=\pm\sqrt{5y-2{,}5}.\]
+\fig[.44]{fig06}{Hình 6. Đồ thị của $g(y)=4y^3-21y+12{,}5$.}
+Nếu $y\approx-2{,}5452$ thì không có giá trị $x$ thực tương ứng. Nếu $y\approx0{,}6468$ thì $x\approx\pm0{,}8567$. Nếu $y\approx1{,}8984$ thì $x\approx\pm2{,}6442$. Như vậy, có tất cả năm điểm tới hạn, được phân tích trong bảng sau. Mọi đại lượng được làm tròn đến hai chữ số thập phân.
+\begin{center}\small\begin{tabular}{ccrrl}\toprule
+Điểm tới hạn&Giá trị $f$&$f_{xx}$&$D$&Kết luận\\\midrule
+$(0,0)$&$0{,}00$&$-10{,}00$&$80{,}00$&Cực đại địa phương\\
+$(\pm2{,}64,1{,}90)$&$8{,}50$&$-55{,}93$&$2488{,}72$&Cực đại địa phương\\
+$(\pm0{,}86,0{,}65)$&$-1{,}48$&$-5{,}87$&$-187{,}64$&Điểm yên ngựa\\\bottomrule
+\end{tabular}\end{center}
+Hình 7 và Hình 8 cho hai góc nhìn của đồ thị $f$, và ta thấy mặt mở xuống. [Điều này cũng có thể thấy từ biểu thức $f(x,y)$: các số hạng chi phối là $-x^4-2y^4$ khi $|x|$ và $|y|$ lớn.] So sánh các giá trị của $f$ tại những điểm cực đại địa phương, ta thấy giá trị lớn nhất tuyệt đối của $f$ là $f(\pm2{,}64,1{,}90)\approx8{,}50$. Nói cách khác, các điểm cao nhất trên đồ thị của $f$ là $(\pm2{,}64,1{,}90,8{,}50)$.
+\fig[.48]{fig07}{Hình 7. Một góc nhìn của đồ thị trong Ví dụ 4.}
+\fig[.48]{fig08}{Hình 8. Một góc nhìn khác của đồ thị trong Ví dụ 4.}
+Năm điểm tới hạn của hàm $f$ trong Ví dụ 4 được đánh dấu màu đỏ trên bản đồ đường mức ở Hình 9.
+\fig[.64]{fig09}{Hình 9. Bản đồ đường mức và năm điểm tới hạn của hàm trong Ví dụ 4.}
+\ex{5} Tìm khoảng cách ngắn nhất từ điểm $(1,0,-2)$ đến mặt phẳng $x+2y+z=4$.
+\sol Khoảng cách từ điểm bất kỳ $(x,y,z)$ đến $(1,0,-2)$ là
+\[d=\sqrt{(x-1)^2+y^2+(z+2)^2}.\]
+Nhưng nếu $(x,y,z)$ nằm trên mặt phẳng $x+2y+z=4$, thì $z=4-x-2y$, nên
+\[d=\sqrt{(x-1)^2+y^2+(6-x-2y)^2}.\]
+Ta có thể làm cho $d$ nhỏ nhất bằng cách làm cho biểu thức đơn giản hơn sau đây nhỏ nhất:
+\[d^2=f(x,y)=(x-1)^2+y^2+(6-x-2y)^2.\]
+Giải hệ phương trình
+\[\begin{aligned}f_x&=2(x-1)-2(6-x-2y)=4x+4y-14=0,\\f_y&=2y-4(6-x-2y)=4x+10y-24=0,\end{aligned}\]
+ta tìm được điểm tới hạn duy nhất là $\left(\frac{11}6,\frac53\right)$. Vì $f_{xx}=4$, $f_{xy}=4$ và $f_{yy}=10$, ta có
+\[D(x,y)=f_{xx}f_{yy}-(f_{xy})^2=24>0\quad\text{và}\quad f_{xx}>0,\]
+nên theo tiêu chuẩn đạo hàm cấp hai, $f$ có cực tiểu địa phương tại $\left(\frac{11}6,\frac53\right)$. Bằng trực giác, ta thấy cực tiểu địa phương này thực ra là cực tiểu tuyệt đối, vì phải có một điểm trên mặt phẳng đã cho gần $(1,0,-2)$ nhất. Nếu $x=\frac{11}6$ và $y=\frac53$, thì
+\[\begin{aligned}d&=\sqrt{(x-1)^2+y^2+(6-x-2y)^2}\\&=\sqrt{\left(\frac56\right)^2+\left(\frac53\right)^2+\left(\frac56\right)^2}=\frac56\sqrt6.\end{aligned}\]
+Khoảng cách ngắn nhất từ $(1,0,-2)$ đến mặt phẳng $x+2y+z=4$ là $\frac56\sqrt6$.
+
+\textit{Chú ý.} Cũng có thể giải Ví dụ 5 bằng vectơ. Hãy so sánh với các phương pháp ở §12.5.
+\ex{6} Một chiếc hộp chữ nhật không nắp được làm từ $12\,\mathrm m^2$ bìa. Tìm thể tích lớn nhất của hộp.
+\sol Gọi chiều dài, chiều rộng và chiều cao của hộp (tính bằng mét) là $x,y,z$, như Hình 10. Khi đó thể tích hộp là
+\[V=xyz.\]
+\fig[.4]{fig10}{Hình 10. Hộp chữ nhật không nắp, có kích thước $x,y,z$.}
+Có thể biểu diễn $V$ thành hàm chỉ của hai biến $x,y$ nhờ diện tích của bốn mặt bên và đáy hộp:
+\[2xz+2yz+xy=12.\]
+Giải theo $z$, ta được $z=(12-xy)/[2(x+y)]$, nên biểu thức của $V$ trở thành
+\[V=xy\frac{12-xy}{2(x+y)}=\frac{12xy-x^2y^2}{2(x+y)}.\]
+Tính các đạo hàm riêng:
+\[\frac{\partial V}{\partial x}=\frac{y^2(12-2xy-x^2)}{2(x+y)^2},\qquad\frac{\partial V}{\partial y}=\frac{x^2(12-2xy-y^2)}{2(x+y)^2}.\]
+Nếu $V$ đạt cực đại thì $\partial V/\partial x=\partial V/\partial y=0$, nhưng $x=0$ hoặc $y=0$ cho $V=0$. Vì vậy, còn phải giải các phương trình
+\[12-2xy-x^2=0,\qquad12-2xy-y^2=0.\]
+Chúng suy ra $x^2=y^2$, do đó $x=y$. (Chú ý rằng trong bài này, cả $x$ và $y$ đều phải không âm.) Thay $x=y$ vào một trong hai phương trình, ta được $12-3x^2=0$, suy ra
+\[x=2,\qquad y=2,\qquad z=\frac{12-2\cdot2}{2(2+2)}=1.\]
+Có thể dùng tiêu chuẩn đạo hàm cấp hai để chứng minh đây là cực đại địa phương của $V$, hoặc đơn giản lập luận từ bản chất thực tế của bài toán rằng phải có thể tích lớn nhất tuyệt đối, và nó phải đạt tại một điểm tới hạn của $V$. Vì vậy, nó phải đạt khi $x=2$, $y=2$, $z=1$. Khi đó $V=2\cdot2\cdot1=4$, nên thể tích lớn nhất của hộp là $4\,\mathrm m^3$.
+\subsection*{Giá trị lớn nhất và giá trị nhỏ nhất tuyệt đối}
+Cũng như đối với hàm một biến, giá trị lớn nhất và giá trị nhỏ nhất tuyệt đối của hàm hai biến $f$ là các giá trị lớn nhất và nhỏ nhất mà $f$ đạt được trên miền xác định.
+\par\Needspace{7\baselineskip}
+\textbf{7. Định nghĩa.} Cho $(a,b)$ là một điểm thuộc miền xác định $D$ của hàm hai biến $f$. Khi đó $f(a,b)$ là:
+\begin{itemize}
+\item \textbf{giá trị lớn nhất tuyệt đối} của $f$ trên $D$ nếu $f(a,b)\ge f(x,y)$ với mọi $(x,y)\in D$;
+\item \textbf{giá trị nhỏ nhất tuyệt đối} của $f$ trên $D$ nếu $f(a,b)\le f(x,y)$ với mọi $(x,y)\in D$.
+\end{itemize}
+Đối với hàm một biến, định lý về giá trị lớn nhất và giá trị nhỏ nhất khẳng định rằng nếu $f$ liên tục trên đoạn đóng $[a,b]$, thì $f$ có giá trị nhỏ nhất tuyệt đối và giá trị lớn nhất tuyệt đối. Theo phương pháp xét trên đoạn đóng ở §4.1, ta tìm chúng bằng cách tính $f$ không chỉ tại các số tới hạn mà cả tại hai đầu mút $a,b$.
+
+Hàm hai biến có tình huống tương tự. Cũng như đoạn đóng chứa hai đầu mút của nó, một \textbf{tập đóng} trong $\mathbb R^2$ là tập chứa tất cả các điểm biên của nó. [Một \textbf{điểm biên} của $D$ là điểm $(a,b)$ sao cho mọi hình tròn tâm $(a,b)$ đều chứa những điểm thuộc $D$ và cả những điểm không thuộc $D$.] Chẳng hạn, hình tròn
+\[D=\{(x,y)\mid x^2+y^2\le1\},\]
+gồm tất cả các điểm nằm trên hoặc bên trong đường tròn $x^2+y^2=1$, là tập đóng vì chứa mọi điểm biên (các điểm trên đường tròn $x^2+y^2=1$). Nhưng nếu bỏ đi dù chỉ một điểm trên đường biên, tập sẽ không còn đóng. (Xem Hình 11.)
+\fig[.46]{fig11}{Hình 11. (a) Các tập đóng. (b) Các tập không đóng.}
+Một \textbf{tập bị chặn} trong $\mathbb R^2$ là tập nằm trọn trong một hình tròn nào đó. Nói cách khác, nó có phạm vi hữu hạn. Với các khái niệm tập đóng và tập bị chặn, ta có thể phát biểu định lý tương ứng trong hai chiều như sau.
+\par\Needspace{6\baselineskip}
+\textbf{8. Định lý về giá trị lớn nhất và giá trị nhỏ nhất cho hàm hai biến.} Nếu $f$ liên tục trên tập đóng, bị chặn $D\subset\mathbb R^2$, thì $f$ đạt giá trị lớn nhất tuyệt đối $f(x_1,y_1)$ và giá trị nhỏ nhất tuyệt đối $f(x_2,y_2)$ tại những điểm $(x_1,y_1)$, $(x_2,y_2)$ nào đó thuộc $D$.
+
+Để tìm các giá trị cực trị được Định lý 8 bảo đảm, chú ý rằng theo Định lý 2, nếu $f$ có giá trị cực trị tại $(x_1,y_1)$, thì $(x_1,y_1)$ hoặc là điểm tới hạn của $f$, hoặc là điểm biên của $D$. Vì vậy, ta có phần mở rộng sau của phương pháp xét trên đoạn đóng.
+\par\Needspace{10\baselineskip}
+\textbf{9.} Để tìm giá trị lớn nhất và giá trị nhỏ nhất tuyệt đối của hàm liên tục $f$ trên tập đóng, bị chặn $D$:
+\begin{enumerate}
+\item Tìm các giá trị của $f$ tại những điểm tới hạn của $f$ thuộc $D$.
+\item Tìm các giá trị cực trị của $f$ trên biên của $D$.
+\item Giá trị lớn nhất trong các giá trị ở bước 1 và 2 là giá trị lớn nhất tuyệt đối; giá trị nhỏ nhất là giá trị nhỏ nhất tuyệt đối.
+\end{enumerate}
+\ex{7} Tìm giá trị lớn nhất và giá trị nhỏ nhất tuyệt đối của hàm $f(x,y)=x^2-2xy+2y$ trên hình chữ nhật $D=\{(x,y)\mid0\le x\le3,\ 0\le y\le2\}$.
+\sol Vì $f$ là đa thức, nên liên tục trên hình chữ nhật đóng, bị chặn $D$. Do đó, Định lý 8 cho biết cả giá trị lớn nhất và giá trị nhỏ nhất tuyệt đối đều tồn tại. Theo bước 1 trong (9), trước hết tìm điểm tới hạn, xuất hiện khi
+\[f_x=2x-2y=0,\qquad f_y=-2x+2=0.\]
+Vì vậy, điểm tới hạn duy nhất là $(1,1)$. Điểm này thuộc $D$ và giá trị của $f$ tại đó là $f(1,1)=1$.
+
+Ở bước 2, xét các giá trị của $f$ trên biên $D$, gồm bốn đoạn thẳng $L_1,L_2,L_3,L_4$ ở Hình 12. Trên $L_1$, ta có $y=0$ và
+\[f(x,0)=x^2,\qquad0\le x\le3.\]
+Đây là hàm tăng theo $x$, nên giá trị nhỏ nhất là $f(0,0)=0$ và giá trị lớn nhất là $f(3,0)=9$. Trên $L_2$, ta có $x=3$ và
+\[f(3,y)=9-4y,\qquad0\le y\le2.\]
+Đây là hàm giảm theo $y$, nên giá trị lớn nhất là $f(3,0)=9$ và giá trị nhỏ nhất là $f(3,2)=1$. Trên $L_3$, ta có $y=2$ và
+\[f(x,2)=x^2-4x+4,\qquad0\le x\le3.\]
+Bằng các phương pháp ở Chương 4, hoặc chỉ cần nhận ra $f(x,2)=(x-2)^2$, ta thấy giá trị nhỏ nhất của hàm này là $f(2,2)=0$ và giá trị lớn nhất là $f(0,2)=4$. Cuối cùng, trên $L_4$, ta có $x=0$ và
+\[f(0,y)=2y,\qquad0\le y\le2,\]
+với giá trị lớn nhất $f(0,2)=4$ và giá trị nhỏ nhất $f(0,0)=0$. Như vậy, trên biên, giá trị nhỏ nhất của $f$ là $0$ và giá trị lớn nhất là $9$.
+\fig[.46]{fig12}{Hình 12. Miền chữ nhật $D$ và bốn đoạn biên $L_1,L_2,L_3,L_4$.}
+Ở bước 3, so sánh các giá trị này với $f(1,1)=1$ tại điểm tới hạn và kết luận: giá trị lớn nhất tuyệt đối của $f$ trên $D$ là $f(3,0)=9$, còn giá trị nhỏ nhất tuyệt đối là $f(0,0)=f(2,2)=0$. Hình 13 cho đồ thị của $f$.
+\fig[.46]{fig13}{Hình 13. $f(x,y)=x^2-2xy+2y$ trên $D$.}
+\subsection*{Chứng minh tiêu chuẩn đạo hàm cấp hai}
+Kết thúc mục này, ta chứng minh phần thứ nhất của tiêu chuẩn đạo hàm cấp hai. Phần (b) có chứng minh tương tự.
+
+\textit{Chứng minh Định lý 3, phần (a).} Ta tính đạo hàm theo hướng cấp hai của $f$ theo hướng $\mathbf u=\langle h,k\rangle$. Đạo hàm cấp một được cho bởi Định lý 14.6.3:
+\[D_{\mathbf u}f=f_xh+f_yk.\]
+Áp dụng định lý này một lần nữa, ta có
+\[\begin{aligned}D_{\mathbf u}^2f&=D_{\mathbf u}(D_{\mathbf u}f)=\frac{\partial}{\partial x}(D_{\mathbf u}f)h+\frac{\partial}{\partial y}(D_{\mathbf u}f)k\\&=(f_{xx}h+f_{yx}k)h+(f_{xy}h+f_{yy}k)k\\&=f_{xx}h^2+2f_{xy}hk+f_{yy}k^2\qquad\text{(theo Định lý Clairaut).}\end{aligned}\]
+Hoàn thành bình phương trong biểu thức này, ta được
+\[D_{\mathbf u}^2f=f_{xx}\left(h+\frac{f_{xy}}{f_{xx}}k\right)^2+\frac{k^2}{f_{xx}}(f_{xx}f_{yy}-f_{xy}^2).\tag{10}\]
+Theo giả thiết, $f_{xx}(a,b)>0$ và $D(a,b)>0$. Nhưng $f_{xx}$ và $D=f_{xx}f_{yy}-f_{xy}^2$ là các hàm liên tục, nên tồn tại hình tròn $B$ tâm $(a,b)$, bán kính $\delta>0$, sao cho $f_{xx}(x,y)>0$ và $D(x,y)>0$ khi $(x,y)\in B$. Vì vậy, từ Phương trình 10, ta thấy $D_{\mathbf u}^2f(x,y)>0$ khi $(x,y)\in B$. Điều này có nghĩa là nếu $C$ là đường cong thu được khi cắt đồ thị $f$ bởi mặt phẳng đứng đi qua $P(a,b,f(a,b))$ theo hướng $\mathbf u$, thì $C$ lõm lên trên một khoảng có độ dài $2\delta$. Điều này đúng theo hướng của mọi vectơ $\mathbf u$, nên khi giới hạn $(x,y)$ trong $B$, đồ thị của $f$ nằm phía trên mặt phẳng tiếp tuyến nằm ngang tại $P$. Do đó $f(x,y)\ge f(a,b)$ khi $(x,y)\in B$. Vậy $f(a,b)$ là giá trị cực tiểu địa phương. \hfill$\square$
+\clearpage
+\section*{14.7 — Bài tập}
+\bt{1} Giả sử $(1,1)$ là điểm tới hạn của hàm $f$ có các đạo hàm cấp hai liên tục. Trong mỗi trường hợp sau, có thể kết luận gì về $f$?
+
+(a) $f_{xx}(1,1)=4$, $f_{xy}(1,1)=1$, $f_{yy}(1,1)=2$.
+
+(b) $f_{xx}(1,1)=4$, $f_{xy}(1,1)=3$, $f_{yy}(1,1)=2$.
+\bt{2} Giả sử $(0,2)$ là điểm tới hạn của hàm $g$ có các đạo hàm cấp hai liên tục. Trong mỗi trường hợp sau, có thể kết luận gì về $g$?
+
+(a) $g_{xx}(0,2)=-1$, $g_{xy}(0,2)=6$, $g_{yy}(0,2)=1$.
+
+(b) $g_{xx}(0,2)=-1$, $g_{xy}(0,2)=2$, $g_{yy}(0,2)=-8$.
+
+(c) $g_{xx}(0,2)=4$, $g_{xy}(0,2)=6$, $g_{yy}(0,2)=9$.
+\group{3–4.} Dùng các đường mức trong hình để dự đoán vị trí các điểm tới hạn của $f$ và xác định tại mỗi điểm đó, $f$ có điểm yên ngựa, cực đại địa phương hay cực tiểu địa phương. Giải thích lập luận. Sau đó dùng tiêu chuẩn đạo hàm cấp hai để kiểm chứng các dự đoán.
+\bt{3} $f(x,y)=4+x^3+y^3-3xy$.
+\fig[.58]{ex03}{Các đường mức của hàm ở Bài 3.}
+\par\Needspace{16\baselineskip}
+\bt{4} $f(x,y)=3x-x^3-2y^2+y^4$.
+\fig[.53]{ex04}{Các đường mức của hàm ở Bài 4.}
+\group{5–22.} Tìm các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của hàm. Khuyến khích dùng máy tính cầm tay hoặc máy tính để vẽ đồ thị với miền xét và góc nhìn làm rõ tất cả những đặc điểm quan trọng của hàm.
+\bt{5} $f(x,y)=x^2+xy+y^2+y$.
+\bt{6} $f(x,y)=xy-2x-2y-x^2-y^2$.
+\bt{7} $f(x,y)=2x^2-8xy+y^4-4y^3$.
+\bt{8} $f(x,y)=x^3+y^3+3xy$.
+\bt{9} $f(x,y)=(x-y)(1-xy)$.
+\bt{10} $f(x,y)=y(e^x-1)$.
+\bt{11} $f(x,y)=y\sqrt x-y^2-2x+7y$.
+\bt{12} $f(x,y)=2-x^4+2x^2-y^2$.
+\bt{13} $f(x,y)=x^3-3x+3xy^2$.
+\bt{14} $f(x,y)=x^3+y^3-3x^2-3y^2-9x$.
+\bt{15} $f(x,y)=x^4-2x^2+y^3-3y$.
+\bt{16} $f(x,y)=x^2+y^4+2xy$.
+\bt{17} $f(x,y)=xy-x^2y-xy^2$.
+\bt{18} $f(x,y)=(6x-x^2)(4y-y^2)$.
+\bt{19} $f(x,y)=e^x\cos y$.
+\bt{20} $f(x,y)=(x^2+y^2)e^{-x}$.
+\bt{21} $f(x,y)=y^2-2y\cos x$, $-1\le x\le7$.
+\bt{22} $f(x,y)=\sin x\sin y$, $-\pi<x<\pi$, $-\pi<y<\pi$.
+\bt{23} Chứng minh rằng $f(x,y)=x^2+4y^2-4xy+2$ có vô số điểm tới hạn và $D=0$ tại mỗi điểm đó. Sau đó chứng minh $f$ có cực tiểu địa phương (đồng thời là tuyệt đối) tại mỗi điểm tới hạn.
+\bt{24} Chứng minh rằng $f(x,y)=x^2ye^{-x^2-y^2}$ có các cực đại tại $(\pm1,1/\sqrt2)$ và các cực tiểu tại $(\pm1,-1/\sqrt2)$. Đồng thời chứng minh $f$ có vô số điểm tới hạn khác và $D=0$ tại mỗi điểm ấy. Những điểm nào trong số đó cho giá trị cực đại? Giá trị cực tiểu? Điểm yên ngựa?
+\group{25–28.} Dùng đồ thị, đường mức hoặc cả hai để ước lượng các giá trị cực đại, cực tiểu địa phương và các điểm yên ngựa của hàm. Sau đó dùng phép tính vi phân để tìm chính xác các giá trị này. (Dùng công cụ đồ thị.)
+\bt{25} $f(x,y)=x^2+y^2+x^{-2}y^{-2}$.
+\bt{26} $f(x,y)=(x-y)e^{-x^2-y^2}$.
+\bt{27} $f(x,y)=\sin x+\sin y+\sin(x+y)$, $0\le x\le2\pi$, $0\le y\le2\pi$.
+\bt{28} $f(x,y)=\sin x+\sin y+\cos(x+y)$, $0\le x\le\pi/4$, $0\le y\le\pi/4$.
+\group{29–32.} Tìm các điểm tới hạn của $f$ chính xác đến ba chữ số thập phân (như Ví dụ 4). Sau đó phân loại các điểm tới hạn và tìm các điểm cao nhất hoặc thấp nhất trên đồ thị, nếu có. (Dùng công nghệ tính toán.)
+\bt{29} $f(x,y)=x^4+y^4-4x^2y+2y$.
+\bt{30} $f(x,y)=y^6-2y^4+x^2-y^2+y$.
+\bt{31} $f(x,y)=x^4+y^3-3x^2+y^2+x-2y+1$.
+\bt{32} $f(x,y)=20e^{-x^2-y^2}\sin3x\cos3y$, $|x|\le1$, $|y|\le1$.
+\group{33–40.} Tìm giá trị lớn nhất và giá trị nhỏ nhất tuyệt đối của $f$ trên tập $D$.
+\bt{33} $f(x,y)=x^2+y^2-2x$; $D$ là miền tam giác đóng có các đỉnh $(2,0)$, $(0,2)$ và $(0,-2)$.
+\bt{34} $f(x,y)=x+y-xy$; $D$ là miền tam giác đóng có các đỉnh $(0,0)$, $(0,2)$ và $(4,0)$.
+\bt{35} $f(x,y)=x^2+y^2+x^2y+4$; $D=\{(x,y)\mid |x|\le1,\ |y|\le1\}$.
+\bt{36} $f(x,y)=x^2+xy+y^2-6y$; $D=\{(x,y)\mid-3\le x\le3,\ 0\le y\le5\}$.
+\bt{37} $f(x,y)=x^2+2y^2-2x-4y+1$; $D=\{(x,y)\mid0\le x\le2,\ 0\le y\le3\}$.
+\bt{38} $f(x,y)=xy^2$; $D=\{(x,y)\mid x\ge0,\ y\ge0,\ x^2+y^2\le3\}$.
+\bt{39} $f(x,y)=2x^3+y^4$; $D=\{(x,y)\mid x^2+y^2\le1\}$.
+\bt{40} $f(x,y)=x^3-3x-y^3+12y$; $D$ là tứ giác có các đỉnh $(-2,3)$, $(2,3)$, $(2,2)$ và $(-2,-2)$.
+\bt{41} Với hàm một biến, một hàm liên tục không thể có hai cực đại địa phương mà không có cực tiểu địa phương. Nhưng đối với hàm hai biến, có những hàm như vậy. Chứng minh hàm
+\[f(x,y)=-(x^2-1)^2-(x^2y-x-1)^2\]
+chỉ có hai điểm tới hạn và có cực đại địa phương tại cả hai điểm. Sau đó vẽ đồ thị với miền xét và góc nhìn được chọn cẩn thận để thấy điều này có thể xảy ra như thế nào. (Dùng công cụ đồ thị.)
+\bt{42} Nếu hàm một biến liên tục trên một khoảng và chỉ có một số tới hạn, thì một cực đại địa phương phải là cực đại tuyệt đối. Nhưng điều này không đúng với hàm hai biến. Chứng minh hàm
+\[f(x,y)=3xe^y-x^3-e^{3y}\]
+có đúng một điểm tới hạn và có cực đại địa phương tại đó nhưng không phải cực đại tuyệt đối. Vẽ đồ thị với miền xét và góc nhìn được chọn cẩn thận để thấy điều này có thể xảy ra như thế nào. (Dùng công cụ đồ thị.)
+\bt{43} Tìm khoảng cách ngắn nhất từ điểm $(2,0,-3)$ đến mặt phẳng $x+y+z=1$.
+\bt{44} Tìm điểm trên mặt phẳng $x-2y+3z=6$ gần điểm $(0,1,1)$ nhất.
+\bt{45} Tìm các điểm trên mặt nón $z^2=x^2+y^2$ gần điểm $(4,2,0)$ nhất.
+\bt{46} Tìm các điểm trên mặt $y^2=9+xz$ gần gốc tọa độ nhất.
+\bt{47} Tìm ba số dương có tổng bằng $100$ và tích lớn nhất.
+\bt{48} Tìm ba số dương có tổng bằng $12$ và tổng bình phương nhỏ nhất.
+\bt{49} Tìm thể tích lớn nhất của hình hộp chữ nhật nội tiếp mặt cầu bán kính $r$.
+\bt{50} Tìm kích thước của hộp có thể tích $1000\,\mathrm{cm}^3$ và diện tích toàn phần nhỏ nhất.
+\bt{51} Tìm thể tích của hình hộp chữ nhật lớn nhất trong góc phần tám thứ nhất, có ba mặt nằm trong các mặt phẳng tọa độ và một đỉnh nằm trên mặt phẳng $x+2y+3z=6$.
+\bt{52} Tìm kích thước của hình hộp chữ nhật có thể tích lớn nhất nếu diện tích toàn phần bằng $64\,\mathrm{cm}^2$.
+\bt{53} Tìm kích thước của hình hộp chữ nhật có thể tích lớn nhất sao cho tổng độ dài $12$ cạnh là hằng số $c$.
+\bt{54} Đáy của một bể cá có thể tích cho trước $V$ được làm bằng đá phiến, còn các mặt bên làm bằng kính. Nếu chi phí đá phiến trên một đơn vị diện tích gấp năm lần chi phí kính, tìm kích thước bể cá để chi phí vật liệu nhỏ nhất.
+\bt{55} Một hộp bìa không nắp có thể tích $32\,000\,\mathrm{cm}^3$. Tìm kích thước để lượng bìa sử dụng nhỏ nhất.
+\bt{56} Một tòa nhà hình hộp chữ nhật được thiết kế để giảm thiểu tổn thất nhiệt. Tường phía đông và phía tây mất nhiệt với tốc độ $10$ đơn vị trên mét vuông mỗi ngày; tường phía bắc và phía nam mất nhiệt với tốc độ $8$ đơn vị trên mét vuông mỗi ngày; sàn mất nhiệt với tốc độ $1$ đơn vị trên mét vuông mỗi ngày; mái mất nhiệt với tốc độ $5$ đơn vị trên mét vuông mỗi ngày. Mỗi bức tường phải dài ít nhất $30\,\mathrm m$, chiều cao ít nhất $4\,\mathrm m$, và thể tích phải đúng bằng $4000\,\mathrm m^3$.
+
+(a) Tìm và phác họa miền xác định của tổn thất nhiệt khi xem nó là hàm của các độ dài cạnh đáy.
+
+(b) Tìm kích thước làm tổn thất nhiệt nhỏ nhất. (Kiểm tra cả các điểm tới hạn và các điểm trên biên miền xác định.)
+
+(c) Nếu bỏ các ràng buộc về độ dài tường, có thể thiết kế tòa nhà có tổn thất nhiệt còn nhỏ hơn hay không?
+\bt{57} Nếu độ dài đường chéo của hình hộp chữ nhật phải bằng $L$, thì thể tích lớn nhất có thể là bao nhiêu?
+\bt{58} Một mô hình năng suất $Y$ của cây trồng theo hàm lượng nitơ $N$ và phốt pho $P$ trong đất (đo bằng các đơn vị thích hợp) là
+\[Y(N,P)=kNPe^{-N-P},\]
+trong đó $k$ là hằng số dương. Hàm lượng nitơ và phốt pho nào cho năng suất cao nhất?
+\bt{59} Chỉ số Shannon (đôi khi gọi là chỉ số Shannon–Wiener hoặc Shannon–Weaver) là thước đo mức độ đa dạng của một hệ sinh thái. Trong trường hợp có ba loài, chỉ số được định nghĩa bởi
+\[H=-p_1\ln p_1-p_2\ln p_2-p_3\ln p_3,\]
+trong đó $p_i$ là tỷ lệ của loài $i$ trong hệ sinh thái.
+
+(a) Biểu diễn $H$ thành hàm hai biến, dùng điều kiện $p_1+p_2+p_3=1$.
+
+(b) Miền xác định của $H$ là gì?
+
+(c) Tìm giá trị lớn nhất của $H$. Giá trị đó đạt được với những $p_1,p_2,p_3$ nào?
+\bt{60} Ba alen (các dạng khác nhau của một gen) $A,B,O$ quyết định bốn nhóm máu A (AA hoặc AO), B (BB hoặc BO), O (OO) và AB. Định luật Hardy–Weinberg phát biểu rằng tỷ lệ cá thể mang hai alen khác nhau trong một quần thể là
+\[P=2pq+2pr+2rq,\]
+trong đó $p,q,r$ là tỷ lệ của $A,B,O$ trong quần thể. Dùng điều kiện $p+q+r=1$ để chứng minh $P$ không vượt quá $\frac23$.
+\bt{61} \textbf{Phương pháp bình phương tối thiểu.} Giả sử một nhà khoa học có lý do để tin rằng hai đại lượng $x,y$ có quan hệ tuyến tính, nghĩa là $y=mx+b$, ít nhất là gần đúng, với các giá trị $m,b$ nào đó. Nhà khoa học tiến hành thí nghiệm, thu thập dữ liệu dưới dạng các điểm $(x_1,y_1),(x_2,y_2),\ldots,(x_n,y_n)$, rồi biểu diễn các điểm này. Chúng không nằm chính xác trên một đường thẳng, nên cần tìm các hằng số $m,b$ sao cho đường thẳng $y=mx+b$ ``khớp'' các điểm tốt nhất có thể (xem hình).
+\fig[.53]{ex61}{Đường thẳng khớp dữ liệu và độ lệch theo phương thẳng đứng $d_i$.}
+Gọi $d_i=y_i-(mx_i+b)$ là độ lệch theo phương thẳng đứng của điểm $(x_i,y_i)$ so với đường thẳng. Phương pháp bình phương tối thiểu xác định $m,b$ sao cho $\sum_{i=1}^n d_i^2$, tổng bình phương các độ lệch này, nhỏ nhất. Chứng minh rằng theo phương pháp này, đường thẳng khớp tốt nhất thu được khi
+\[m\sum_{i=1}^n x_i+bn=\sum_{i=1}^n y_i\]
+và
+\[m\sum_{i=1}^n x_i^2+b\sum_{i=1}^n x_i=\sum_{i=1}^n x_iy_i.\]
+Như vậy, đường thẳng được tìm bằng cách giải hai phương trình này theo hai ẩn $m,b$. (Xem §1.2 để biết thêm về phương pháp bình phương tối thiểu và các ứng dụng.)
+\bt{62} Tìm phương trình mặt phẳng đi qua điểm $(1,2,3)$ và cắt ra thể tích nhỏ nhất trong góc phần tám thứ nhất.
+\clearpage
+\section*{Dự án khám phá — Xấp xỉ bậc hai và điểm tới hạn}
+Phép xấp xỉ bằng đa thức Taylor cho hàm một biến đã thảo luận ở Chương 11 có thể mở rộng cho hàm hai biến hoặc nhiều biến. Ở đây, ta khảo sát xấp xỉ bậc hai của hàm hai biến và dùng nó để hiểu rõ hơn tiêu chuẩn đạo hàm cấp hai trong việc phân loại các điểm tới hạn.
+
+Ở §14.4, ta đã thảo luận phép tuyến tính hóa của hàm hai biến $f$ tại điểm $(a,b)$:
+\[L(x,y)=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b).\]
+Nhớ rằng đồ thị của $L$ là mặt phẳng tiếp tuyến với mặt $z=f(x,y)$ tại $(a,b,f(a,b))$ và xấp xỉ tuyến tính tương ứng là $f(x,y)\approx L(x,y)$. Hàm tuyến tính hóa $L$ còn được gọi là \textbf{đa thức Taylor bậc nhất} của $f$ tại $(a,b)$.
+\prj{1} Nếu $f$ có các đạo hàm riêng cấp hai liên tục tại $(a,b)$, thì \textbf{đa thức Taylor bậc hai} của $f$ tại $(a,b)$ là
+\[\begin{aligned}Q(x,y)={}&f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)\\&+\tfrac12f_{xx}(a,b)(x-a)^2+f_{xy}(a,b)(x-a)(y-b)\\&+\tfrac12f_{yy}(a,b)(y-b)^2,\end{aligned}\]
+và xấp xỉ $f(x,y)\approx Q(x,y)$ được gọi là \textbf{xấp xỉ bậc hai} của $f$ tại $(a,b)$. Kiểm chứng rằng $Q$ có các đạo hàm riêng cấp một và cấp hai bằng các đạo hàm tương ứng của $f$ tại $(a,b)$.
+\prj{2} (a) Tìm các đa thức Taylor bậc nhất và bậc hai $L,Q$ của $f(x,y)=e^{-x^2-y^2}$ tại $(0,0)$.
+
+(b) Vẽ đồ thị $f,L,Q$. Nhận xét mức độ chính xác của các xấp xỉ $L,Q$ đối với $f$. (Dùng công cụ đồ thị.)
+\prj{3} (a) Tìm các đa thức Taylor bậc nhất và bậc hai $L,Q$ của $f(x,y)=xe^y$ tại $(1,0)$.
+
+(b) So sánh các giá trị của $L,Q,f$ tại $(0{,}9,0{,}1)$.
+
+(c) Vẽ đồ thị $f,L,Q$. Nhận xét mức độ chính xác của các xấp xỉ $L,Q$ đối với $f$. (Dùng công cụ đồ thị.)
+\prj{4} Trong bài này, ta phân tích hành vi của đa thức $f(x,y)=ax^2+bxy+cy^2$ (không dùng tiêu chuẩn đạo hàm cấp hai) bằng cách nhận dạng đồ thị là một paraboloid.
+
+(a) Bằng cách hoàn thành bình phương, chứng minh rằng nếu $a\ne0$, thì
+\[f(x,y)=ax^2+bxy+cy^2=a\left[\left(x+\frac b{2a}y\right)^2+\left(\frac{4ac-b^2}{4a^2}\right)y^2\right].\]
+(b) Đặt $D=4ac-b^2$. Chứng minh rằng nếu $D>0$ và $a>0$, thì $f$ có cực tiểu địa phương tại $(0,0)$.
+
+(c) Chứng minh rằng nếu $D>0$ và $a<0$, thì $f$ có cực đại địa phương tại $(0,0)$.
+
+(d) Chứng minh rằng nếu $D<0$, thì $(0,0)$ là điểm yên ngựa.
+\prj{5} (a) Giả sử $f$ là hàm bất kỳ có các đạo hàm riêng cấp hai liên tục, $f(0,0)=0$ và $(0,0)$ là điểm tới hạn của $f$. Viết biểu thức cho đa thức Taylor bậc hai $Q$ của $f$ tại $(0,0)$.
+
+(b) Từ Bài 4, có thể kết luận gì về $Q$?
+
+(c) Xét xấp xỉ bậc hai $f(x,y)\approx Q(x,y)$, câu (b) gợi ra điều gì về $f$?
+
+\end{document}
