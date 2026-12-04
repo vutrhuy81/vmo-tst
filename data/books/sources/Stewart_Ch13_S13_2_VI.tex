@@ -1,0 +1,279 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 13 — Hàm vectơ; §13.2}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 13. Hàm vectơ}\fancyhead[R]{\small §13.2}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §13.2 — Đạo hàm và tích phân\\của hàm vectơ}\end{center}
+Ở phần sau của chương này, ta sẽ dùng hàm vectơ để mô tả chuyển động của các hành tinh và những vật khác trong không gian. Trong mục này, ta chuẩn bị bằng cách xây dựng phép tính vi phân và tích phân cho hàm vectơ.
+\section*{Đạo hàm}
+\textbf{Đạo hàm} $\mathbf r'$ của hàm vectơ $\mathbf r$ được định nghĩa tương tự như đối với hàm nhận giá trị thực:
+\[\frac{d\mathbf r}{dt}=\mathbf r'(t)=\lim_{h\to0}\frac{\mathbf r(t+h)-\mathbf r(t)}h,\tag{1}\]
+nếu giới hạn này tồn tại. Ý nghĩa hình học của định nghĩa được thể hiện trong Hình 1. Nếu các điểm $P$ và $Q$ có vectơ vị trí $\mathbf r(t)$ và $\mathbf r(t+h)$ thì $\overrightarrow{PQ}$ biểu diễn vectơ $\mathbf r(t+h)-\mathbf r(t)$, do đó có thể xem là một vectơ cát tuyến. Nếu $h>0$, bội vô hướng $(1/h)[\mathbf r(t+h)-\mathbf r(t)]$ có cùng hướng với $\mathbf r(t+h)-\mathbf r(t)$. Khi $h\to0$, vectơ này dường như tiến đến một vectơ nằm trên tiếp tuyến. Vì vậy, vectơ $\mathbf r'(t)$ được gọi là \textbf{vectơ tiếp tuyến} của đường cong do $\mathbf r$ xác định tại điểm $P$, với điều kiện $\mathbf r'(t)$ tồn tại và $\mathbf r'(t)\ne\mathbf0$. \textbf{Tiếp tuyến} của $C$ tại $P$ được định nghĩa là đường thẳng đi qua $P$ và song song với vectơ tiếp tuyến $\mathbf r'(t)$.
+\fig[.92]{fig01}{Hình 1. (a) Vectơ cát tuyến $\overrightarrow{PQ}$. (b) Vectơ tiếp tuyến $\mathbf r'(t)$.}
+Chú ý rằng khi $0<h<1$, nhân vectơ cát tuyến với $1/h$ sẽ kéo dài vectơ ấy như Hình 1(b).
+
+Định lý sau cho ta một phương pháp thuận tiện để tính đạo hàm của hàm vectơ $\mathbf r$: chỉ cần lấy đạo hàm từng thành phần của $\mathbf r$.
+
+\textbf{2. Định lý.} Nếu
+\[\mathbf r(t)=\langle f(t),g(t),h(t)\rangle=f(t)\mathbf i+g(t)\mathbf j+h(t)\mathbf k,\]
+trong đó $f$, $g$, $h$ là các hàm khả vi, thì
+\[\mathbf r'(t)=\langle f'(t),g'(t),h'(t)\rangle
+=f'(t)\mathbf i+g'(t)\mathbf j+h'(t)\mathbf k.\]
+\textit{Chứng minh.}
+\[\begin{aligned}
+\mathbf r'(t)
+&=\lim_{\Delta t\to0}\frac1{\Delta t}[\mathbf r(t+\Delta t)-\mathbf r(t)]\\
+&=\lim_{\Delta t\to0}\frac1{\Delta t}
+ [\langle f(t+\Delta t),g(t+\Delta t),h(t+\Delta t)\rangle
+ -\langle f(t),g(t),h(t)\rangle]\\
+&=\lim_{\Delta t\to0}
+ \left\langle\frac{f(t+\Delta t)-f(t)}{\Delta t},
+ \frac{g(t+\Delta t)-g(t)}{\Delta t},
+ \frac{h(t+\Delta t)-h(t)}{\Delta t}\right\rangle\\
+&=\left\langle\lim_{\Delta t\to0}\frac{f(t+\Delta t)-f(t)}{\Delta t},
+ \lim_{\Delta t\to0}\frac{g(t+\Delta t)-g(t)}{\Delta t},
+ \lim_{\Delta t\to0}\frac{h(t+\Delta t)-h(t)}{\Delta t}\right\rangle\\
+&=\langle f'(t),g'(t),h'(t)\rangle.\qquad\square
+\end{aligned}\]
+Một vectơ đơn vị có cùng hướng với vectơ tiếp tuyến được gọi là \textbf{vectơ tiếp tuyến đơn vị} $\mathbf T$, được xác định bởi
+\[\mathbf T(t)=\frac{\mathbf r'(t)}{|\mathbf r'(t)|}.\]
+\ex{1} (a) Tìm đạo hàm của $\mathbf r(t)=(1+t^3)\mathbf i+te^{-t}\mathbf j+\sin2t\,\mathbf k$.
+
+(b) Tìm vectơ tiếp tuyến đơn vị tại điểm ứng với $t=0$.
+\sol (a) Theo Định lý 2, ta lấy đạo hàm từng thành phần của $\mathbf r$:
+\[\mathbf r'(t)=3t^2\mathbf i+(1-t)e^{-t}\mathbf j+2\cos2t\,\mathbf k.\]
+(b) Vì $\mathbf r(0)=\mathbf i$ và $\mathbf r'(0)=\mathbf j+2\mathbf k$, vectơ tiếp tuyến đơn vị tại điểm $(1,0,0)$ là
+\[\mathbf T(0)=\frac{\mathbf r'(0)}{|\mathbf r'(0)|}
+=\frac{\mathbf j+2\mathbf k}{\sqrt{1+4}}
+=\frac1{\sqrt5}\mathbf j+\frac2{\sqrt5}\mathbf k.\]
+\ex{2} Với đường cong $\mathbf r(t)=\sqrt t\,\mathbf i+(2-t)\mathbf j$, tìm $\mathbf r'(t)$ và phác họa vectơ vị trí $\mathbf r(1)$ cùng vectơ tiếp tuyến $\mathbf r'(1)$.
+\sol Ta có
+\[\mathbf r'(t)=\frac1{2\sqrt t}\mathbf i-\mathbf j,
+\qquad\mathbf r'(1)=\frac12\mathbf i-\mathbf j.\]
+Đây là đường cong phẳng. Khử tham số từ các phương trình $x=\sqrt t$, $y=2-t$, ta được $y=2-x^2$, $x\ge0$. Trong Hình 2, ta vẽ vectơ vị trí $\mathbf r(1)=\mathbf i+\mathbf j$ xuất phát từ gốc tọa độ và vectơ tiếp tuyến $\mathbf r'(1)$ xuất phát từ điểm tương ứng $(1,1)$.
+\fig[.32]{fig02}{Hình 2. Vectơ vị trí $\mathbf r(1)$ và vectơ tiếp tuyến $\mathbf r'(1)$.}
+Từ Hình 2, chú ý rằng vectơ tiếp tuyến hướng theo chiều $t$ tăng. (Xem Bài tập 60.)
+\ex{3} Tìm phương trình tham số của tiếp tuyến với đường xoắn ốc có các phương trình tham số
+\[x=2\cos t,\qquad y=\sin t,\qquad z=t,\]
+tại điểm $(0,1,\pi/2)$.
+\sol Phương trình vectơ của đường xoắn ốc là $\mathbf r(t)=\langle2\cos t,\sin t,t\rangle$, nên
+\[\mathbf r'(t)=\langle-2\sin t,\cos t,1\rangle.\]
+Giá trị tham số tương ứng với điểm $(0,1,\pi/2)$ là $t=\pi/2$, vì vậy vectơ tiếp tuyến tại đó là $\mathbf r'(\pi/2)=\langle-2,0,1\rangle$. Tiếp tuyến là đường thẳng đi qua $(0,1,\pi/2)$ và song song với vectơ $\langle-2,0,1\rangle$. Theo các Công thức (2) ở §12.5, phương trình tham số của tiếp tuyến là
+\[x=-2t,\qquad y=1,\qquad z=\frac\pi2+t.\]
+\fig[.44]{fig03}{Hình 3. Đường xoắn ốc và tiếp tuyến trong Ví dụ 3.}
+Giống như đối với hàm nhận giá trị thực, \textbf{đạo hàm cấp hai} của hàm vectơ $\mathbf r$ là đạo hàm của $\mathbf r'$, tức $\mathbf r''=(\mathbf r')'$. Chẳng hạn, đạo hàm cấp hai của hàm ở Ví dụ 3 là
+\[\mathbf r''(t)=\langle-2\cos t,-\sin t,0\rangle.\]
+Ở §13.4, ta sẽ thấy $\mathbf r'(t)$ và $\mathbf r''(t)$ có thể được diễn giải là các vectơ vận tốc và gia tốc của một chất điểm chuyển động trong không gian có vectơ vị trí $\mathbf r(t)$ tại thời điểm $t$.
+\section*{Các quy tắc tính đạo hàm}
+Định lý tiếp theo cho thấy các công thức tính đạo hàm của hàm nhận giá trị thực có những công thức tương ứng đối với hàm nhận giá trị vectơ.
+
+\textbf{3. Định lý.} Giả sử $\mathbf u$ và $\mathbf v$ là các hàm vectơ khả vi, $c$ là một vô hướng và $f$ là một hàm nhận giá trị thực. Khi đó:
+\[
+\text{1.}\quad\frac d{dt}[\mathbf u(t)+\mathbf v(t)]=\mathbf u'(t)+\mathbf v'(t).
+\]
+\[
+\text{2.}\quad\frac d{dt}[c\mathbf u(t)]=c\mathbf u'(t).
+\]
+\[
+\text{3.}\quad\frac d{dt}[f(t)\mathbf u(t)]=f'(t)\mathbf u(t)+f(t)\mathbf u'(t).
+\]
+\[
+\text{4.}\quad\frac d{dt}[\mathbf u(t)\cdot\mathbf v(t)]
+=\mathbf u'(t)\cdot\mathbf v(t)+\mathbf u(t)\cdot\mathbf v'(t).
+\]
+\[
+\text{5.}\quad\frac d{dt}[\mathbf u(t)\times\mathbf v(t)]
+=\mathbf u'(t)\times\mathbf v(t)+\mathbf u(t)\times\mathbf v'(t).
+\]
+\[
+\text{6.}\quad\frac d{dt}[\mathbf u(f(t))]=f'(t)\mathbf u'(f(t))
+\qquad\text{(quy tắc hàm hợp).}
+\]
+Có thể chứng minh định lý này trực tiếp từ Định nghĩa (1), hoặc dùng Định lý 2 và các công thức tính đạo hàm tương ứng của hàm nhận giá trị thực. Sau đây là chứng minh Công thức 4; các công thức còn lại được dành làm bài tập.
+
+\textit{Chứng minh Công thức 4.} Đặt
+\[\mathbf u(t)=\langle f_1(t),f_2(t),f_3(t)\rangle,
+\qquad\mathbf v(t)=\langle g_1(t),g_2(t),g_3(t)\rangle.\]
+Khi đó,
+\[\mathbf u(t)\cdot\mathbf v(t)
+=f_1(t)g_1(t)+f_2(t)g_2(t)+f_3(t)g_3(t)
+=\sum_{i=1}^3f_i(t)g_i(t).\]
+Vì vậy, quy tắc đạo hàm tích thông thường cho
+\[\begin{aligned}
+\frac d{dt}[\mathbf u(t)\cdot\mathbf v(t)]
+&=\frac d{dt}\sum_{i=1}^3f_i(t)g_i(t)
+=\sum_{i=1}^3\frac d{dt}[f_i(t)g_i(t)]\\
+&=\sum_{i=1}^3[f_i'(t)g_i(t)+f_i(t)g_i'(t)]\\
+&=\sum_{i=1}^3f_i'(t)g_i(t)+\sum_{i=1}^3f_i(t)g_i'(t)\\
+&=\mathbf u'(t)\cdot\mathbf v(t)+\mathbf u(t)\cdot\mathbf v'(t).\qquad\square
+\end{aligned}\]
+Ta dùng Công thức 4 để chứng minh định lý sau.
+
+\textbf{4. Định lý.} Nếu $|\mathbf r(t)|=c$ (một hằng số) thì $\mathbf r'(t)$ trực giao với $\mathbf r(t)$ với mọi $t$.
+
+\textit{Chứng minh.} Vì
+\[\mathbf r(t)\cdot\mathbf r(t)=|\mathbf r(t)|^2=c^2\]
+và $c^2$ là hằng số, Công thức 4 của Định lý 3 cho
+\[0=\frac d{dt}[\mathbf r(t)\cdot\mathbf r(t)]
+=\mathbf r'(t)\cdot\mathbf r(t)+\mathbf r(t)\cdot\mathbf r'(t)
+=2\mathbf r'(t)\cdot\mathbf r(t).\]
+Do đó, $\mathbf r'(t)\cdot\mathbf r(t)=0$, nghĩa là $\mathbf r'(t)$ trực giao với $\mathbf r(t)$. $\square$
+
+Về mặt hình học, Định lý 4 nói rằng nếu một đường cong nằm trên mặt cầu có tâm tại gốc tọa độ thì vectơ tiếp tuyến $\mathbf r'(t)$ luôn vuông góc với vectơ vị trí $\mathbf r(t)$ (xem Hình 4).
+\fig[.36]{fig04}{Hình 4. Vectơ tiếp tuyến vuông góc với vectơ vị trí trên mặt cầu tâm ở gốc tọa độ.}
+\section*{Tích phân}
+\textbf{Tích phân xác định} của hàm vectơ liên tục $\mathbf r(t)$ có thể được định nghĩa tương tự như đối với hàm nhận giá trị thực, nhưng tích phân là một vectơ. Ta có thể biểu diễn tích phân của $\mathbf r$ qua tích phân của các hàm thành phần $f$, $g$, $h$ như sau. (Ta dùng các ký hiệu ở Chương 5.)
+\[\begin{aligned}
+\int_a^b\mathbf r(t)\,dt
+&=\lim_{n\to\infty}\sum_{i=1}^n\mathbf r(t_i^*)\,\Delta t\\
+&=\lim_{n\to\infty}\left[
+ \left(\sum_{i=1}^nf(t_i^*)\,\Delta t\right)\mathbf i
+ +\left(\sum_{i=1}^ng(t_i^*)\,\Delta t\right)\mathbf j
+ +\left(\sum_{i=1}^nh(t_i^*)\,\Delta t\right)\mathbf k\right].
+\end{aligned}\]
+Vì thế,
+\[\int_a^b\mathbf r(t)\,dt
+=\left(\int_a^bf(t)\,dt\right)\mathbf i
++\left(\int_a^bg(t)\,dt\right)\mathbf j
++\left(\int_a^bh(t)\,dt\right)\mathbf k.\]
+Điều này có nghĩa là ta tính tích phân của hàm vectơ bằng cách lấy tích phân từng hàm thành phần.
+
+Ta có thể mở rộng Định lý cơ bản của giải tích cho các hàm vectơ liên tục như sau:
+\[\int_a^b\mathbf r(t)\,dt
+=\left.\mathbf R(t)\right|_a^b
+=\mathbf R(b)-\mathbf R(a),\]
+trong đó $\mathbf R$ là một nguyên hàm của $\mathbf r$, tức $\mathbf R'(t)=\mathbf r(t)$. Ta dùng ký hiệu $\int\mathbf r(t)\,dt$ cho tích phân bất định (nguyên hàm).
+\ex{4} Nếu $\mathbf r(t)=2\cos t\,\mathbf i+\sin t\,\mathbf j+2t\mathbf k$ thì
+\[\begin{aligned}
+\int\mathbf r(t)\,dt
+&=\left(\int2\cos t\,dt\right)\mathbf i
+ +\left(\int\sin t\,dt\right)\mathbf j
+ +\left(\int2t\,dt\right)\mathbf k\\
+&=2\sin t\,\mathbf i-\cos t\,\mathbf j+t^2\mathbf k+\mathbf C,
+\end{aligned}\]
+trong đó $\mathbf C$ là một hằng số tích phân vectơ, và
+\[\begin{aligned}
+\int_0^{\pi/2}\mathbf r(t)\,dt
+&=\left[2\sin t\,\mathbf i-\cos t\,\mathbf j+t^2\mathbf k\right]_0^{\pi/2}\\
+&=2\mathbf i+\mathbf j+\frac{\pi^2}4\mathbf k.
+\end{aligned}\]
+
+\clearpage
+\section*{13.2 — Bài tập}
+\bt{1} Hình vẽ biểu diễn đường cong $C$ được cho bởi hàm vectơ $\mathbf r(t)$.
+
+(a) Vẽ các vectơ $\mathbf r(4.5)-\mathbf r(4)$ và $\mathbf r(4.2)-\mathbf r(4)$.
+
+(b) Vẽ các vectơ
+\[\frac{\mathbf r(4.5)-\mathbf r(4)}{0.5}
+\qquad\text{và}\qquad
+\frac{\mathbf r(4.2)-\mathbf r(4)}{0.2}.\]
+(c) Viết các biểu thức của $\mathbf r'(4)$ và vectơ tiếp tuyến đơn vị $\mathbf T(4)$.
+
+(d) Vẽ vectơ $\mathbf T(4)$.
+\fig[.34]{ex01}{Hình dùng trong Bài tập 1.}
+\bt{2} (a) Vẽ một hình lớn của đường cong được mô tả bởi hàm vectơ $\mathbf r(t)=\langle t^2,t\rangle$, $0\le t\le2$, rồi vẽ các vectơ $\mathbf r(1)$, $\mathbf r(1.1)$ và $\mathbf r(1.1)-\mathbf r(1)$.
+
+(b) Vẽ vectơ $\mathbf r'(1)$ xuất phát từ $(1,1)$ và so sánh với vectơ
+\[\frac{\mathbf r(1.1)-\mathbf r(1)}{0.1}.\]
+Giải thích vì sao các vectơ này rất gần nhau về độ dài và hướng.
+\group{3–8.} (a) Phác họa đường cong phẳng có phương trình vectơ đã cho.
+
+(b) Tìm $\mathbf r'(t)$.
+
+(c) Phác họa vectơ vị trí $\mathbf r(t)$ và vectơ tiếp tuyến $\mathbf r'(t)$ tại giá trị $t$ đã cho.
+\bt{3} $\mathbf r(t)=\langle t-2,t^2+1\rangle$, $t=-1$.
+\bt{4} $\mathbf r(t)=\langle t^2,t^3\rangle$, $t=1$.
+\bt{5} $\mathbf r(t)=e^{2t}\mathbf i+e^t\mathbf j$, $t=0$.
+\bt{6} $\mathbf r(t)=e^t\mathbf i+2t\mathbf j$, $t=0$.
+\bt{7} $\mathbf r(t)=4\sin t\,\mathbf i-2\cos t\,\mathbf j$, $t=3\pi/4$.
+\bt{8} $\mathbf r(t)=(\cos t+1)\mathbf i+(\sin t-1)\mathbf j$, $t=-\pi/3$.
+\group{9–16.} Tìm đạo hàm của hàm vectơ.
+\bt{9} $\mathbf r(t)=\langle\sqrt{t-2},3,1/t^2\rangle$.
+\bt{10} $\mathbf r(t)=\langle e^{-t},t-t^3,\ln t\rangle$.
+\bt{11} $\mathbf r(t)=t^2\mathbf i+\cos(t^2)\mathbf j+\sin^2t\,\mathbf k$.
+\bt{12} $\displaystyle\mathbf r(t)=\frac1{1+t}\mathbf i+\frac t{1+t}\mathbf j+\frac{t^2}{1+t}\mathbf k$.
+\bt{13} $\mathbf r(t)=t\sin t\,\mathbf i+e^t\cos t\,\mathbf j+\sin t\cos t\,\mathbf k$.
+\bt{14} $\mathbf r(t)=\sin^2(at)\mathbf i+te^{bt}\mathbf j+\cos^2(ct)\mathbf k$.
+\bt{15} $\mathbf r(t)=\mathbf a+t\mathbf b+t^2\mathbf c$.
+\bt{16} $\mathbf r(t)=t\mathbf a\times(\mathbf b+t\mathbf c)$.
+\group{17–20.} Tìm vectơ tiếp tuyến đơn vị $\mathbf T(t)$ tại điểm ứng với giá trị tham số $t$ đã cho.
+\bt{17} $\mathbf r(t)=\langle t^2-2t,1+3t,\frac13t^3+\frac12t^2\rangle$, $t=2$.
+\bt{18} $\mathbf r(t)=\langle\tan^{-1}t,2e^{2t},8te^t\rangle$, $t=0$.
+\bt{19} $\mathbf r(t)=\cos t\,\mathbf i+3t\mathbf j+2\sin2t\,\mathbf k$, $t=0$.
+\bt{20} $\mathbf r(t)=\sin^2t\,\mathbf i+\cos^2t\,\mathbf j+\tan^2t\,\mathbf k$, $t=\pi/4$.
+\group{21–22.} Tìm vectơ tiếp tuyến đơn vị $\mathbf T(t)$ tại điểm đã cho trên đường cong.
+\bt{21} $\mathbf r(t)=\langle t^3+1,3t-5,4/t\rangle$; $(2,-2,4)$.
+\bt{22} $\mathbf r(t)=\sin t\,\mathbf i+5t\mathbf j+\cos t\,\mathbf k$; $(0,0,1)$.
+\bt{23} Nếu $\mathbf r(t)=\langle t^4,t,t^2\rangle$, hãy tìm $\mathbf r'(t)$, $\mathbf T(1)$, $\mathbf r''(t)$ và $\mathbf r'(t)\times\mathbf r''(t)$.
+\bt{24} Nếu $\mathbf r(t)=\langle e^{2t},e^{-3t},t\rangle$, hãy tìm $\mathbf r'(0)$, $\mathbf T(0)$, $\mathbf r''(0)$ và $\mathbf r'(0)\times\mathbf r''(0)$.
+\group{25–28.} Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định.
+\bt{25} $x=t^2+1$, $y=4\sqrt t$, $z=e^{t^2-t}$; $(2,4,1)$.
+\bt{26} $x=\ln(t+1)$, $y=t\cos2t$, $z=2^t$; $(0,0,1)$.
+\bt{27} $x=e^{-t}\cos t$, $y=e^{-t}\sin t$, $z=e^{-t}$; $(1,0,1)$.
+\bt{28} $x=\sqrt{t^2+3}$, $y=\ln(t^2+3)$, $z=t$; $(2,\ln4,1)$.
+\bt{29} Tìm phương trình vectơ của tiếp tuyến với đường giao của các mặt trụ $x^2+y^2=25$ và $y^2+z^2=20$ tại điểm $(3,4,2)$.
+\bt{30} Tìm điểm trên đường cong $\mathbf r(t)=\langle2\cos t,2\sin t,e^t\rangle$, $0\le t\le\pi$, tại đó tiếp tuyến song song với mặt phẳng $\sqrt3\,x+y=1$.
+\group{31–33.} Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định. Minh họa bằng cách vẽ cả đường cong lẫn tiếp tuyến trên cùng một màn hình. (Dùng công cụ đồ thị.)
+\bt{31} $x=t$, $y=e^{-t}$, $z=2t-t^2$; $(0,1,0)$.
+\bt{32} $x=2\cos t$, $y=2\sin t$, $z=4\cos2t$; $(\sqrt3,1,2)$.
+\bt{33} $x=t\cos t$, $y=t$, $z=t\sin t$; $(-\pi,\pi,0)$.
+\bt{34} (a) Tìm giao điểm của các tiếp tuyến với đường cong $\mathbf r(t)=\langle\sin\pi t,2\sin\pi t,\cos\pi t\rangle$ tại các điểm ứng với $t=0$ và $t=0.5$.
+
+(b) Minh họa bằng cách vẽ đường cong và cả hai tiếp tuyến. (Dùng công cụ đồ thị.)
+\bt{35} Các đường cong $\mathbf r_1(t)=\langle t,t^2,t^3\rangle$ và $\mathbf r_2(t)=\langle\sin t,\sin2t,t\rangle$ cắt nhau tại gốc tọa độ. Tìm góc giao của chúng, làm tròn đến độ gần nhất.
+\bt{36} Các đường cong $\mathbf r_1(t)=\langle t,1-t,3+t^2\rangle$ và $\mathbf r_2(s)=\langle3-s,s-2,s^2\rangle$ cắt nhau tại điểm nào? Tìm góc giao của chúng, làm tròn đến độ gần nhất.
+\group{37–42.} Tính tích phân.
+\bt{37} $\displaystyle\int_0^2(t\mathbf i-t^3\mathbf j+3t^5\mathbf k)\,dt$.
+\bt{38} $\displaystyle\int_1^4\left(2t^{3/2}\mathbf i+(t+1)\sqrt t\,\mathbf k\right)\,dt$.
+\bt{39} $\displaystyle\int_0^1\left(\frac1{t+1}\mathbf i+\frac1{t^2+1}\mathbf j+\frac t{t^2+1}\mathbf k\right)\,dt$.
+\bt{40} $\displaystyle\int_0^{\pi/4}\left(\sec t\tan t\,\mathbf i+t\cos2t\,\mathbf j+\sin^22t\cos2t\,\mathbf k\right)\,dt$.
+\bt{41} $\displaystyle\int\left(\frac1{1+t^2}\mathbf i+te^{t^2}\mathbf j+\sqrt t\,\mathbf k\right)\,dt$.
+\bt{42} $\displaystyle\int\left(t\cos(t^2)\mathbf i+\frac1t\mathbf j+\sec^2t\,\mathbf k\right)\,dt$.
+\bt{43} Tìm $\mathbf r(t)$ nếu $\mathbf r'(t)=2t\mathbf i+3t^2\mathbf j+\sqrt t\,\mathbf k$ và $\mathbf r(1)=\mathbf i+\mathbf j$.
+\bt{44} Tìm $\mathbf r(t)$ nếu $\mathbf r'(t)=t\mathbf i+e^t\mathbf j+te^t\mathbf k$ và $\mathbf r(0)=\mathbf i+\mathbf j+\mathbf k$.
+\bt{45} Chứng minh Công thức 1 của Định lý 3.
+\bt{46} Chứng minh Công thức 3 của Định lý 3.
+\bt{47} Chứng minh Công thức 5 của Định lý 3.
+\bt{48} Chứng minh Công thức 6 của Định lý 3.
+\bt{49} Nếu $\mathbf u(t)=\langle\sin t,\cos t,t\rangle$ và $\mathbf v(t)=\langle t,\cos t,\sin t\rangle$, hãy dùng Công thức 4 của Định lý 3 để tìm
+\[\frac d{dt}[\mathbf u(t)\cdot\mathbf v(t)].\]
+\bt{50} Nếu $\mathbf u$ và $\mathbf v$ là các hàm vectơ trong Bài tập 49, hãy dùng Công thức 5 của Định lý 3 để tìm
+\[\frac d{dt}[\mathbf u(t)\times\mathbf v(t)].\]
+\bt{51} Tìm $f'(2)$, trong đó $f(t)=\mathbf u(t)\cdot\mathbf v(t)$, $\mathbf u(2)=\langle1,2,-1\rangle$, $\mathbf u'(2)=\langle3,0,4\rangle$ và $\mathbf v(t)=\langle t,t^2,t^3\rangle$.
+\bt{52} Nếu $\mathbf r(t)=\mathbf u(t)\times\mathbf v(t)$, trong đó $\mathbf u$, $\mathbf v$ là các hàm vectơ trong Bài tập 51, hãy tìm $\mathbf r'(2)$.
+\bt{53} Nếu $\mathbf r(t)=\mathbf a\cos\omega t+\mathbf b\sin\omega t$, trong đó $\mathbf a$ và $\mathbf b$ là các vectơ hằng, chứng minh rằng $\mathbf r(t)\times\mathbf r'(t)=\omega\mathbf a\times\mathbf b$.
+\bt{54} Nếu $\mathbf r$ là hàm vectơ trong Bài tập 53, chứng minh rằng $\mathbf r''(t)+\omega^2\mathbf r(t)=\mathbf0$.
+\bt{55} Chứng minh rằng nếu $\mathbf r$ là hàm vectơ có $\mathbf r''$ tồn tại thì
+\[\frac d{dt}[\mathbf r(t)\times\mathbf r'(t)]=\mathbf r(t)\times\mathbf r''(t).\]
+\bt{56} Tìm một biểu thức cho $\displaystyle\frac d{dt}[\mathbf u(t)\cdot(\mathbf v(t)\times\mathbf w(t))]$.
+\bt{57} Nếu $\mathbf r(t)\ne\mathbf0$, chứng minh rằng
+\[\frac d{dt}|\mathbf r(t)|=\frac1{|\mathbf r(t)|}\,\mathbf r(t)\cdot\mathbf r'(t).\]
+\textit{Gợi ý:} $|\mathbf r(t)|^2=\mathbf r(t)\cdot\mathbf r(t)$.
+\bt{58} Chứng minh mệnh đề đảo của Định lý 4: nếu một đường cong có tính chất vectơ vị trí $\mathbf r(t)$ luôn trực giao với vectơ tiếp tuyến $\mathbf r'(t)$ thì $|\mathbf r(t)|$ là hằng số, và do đó đường cong nằm trên một mặt cầu tâm tại gốc tọa độ.
+\bt{59} Nếu $u(t)=\mathbf r(t)\cdot[\mathbf r'(t)\times\mathbf r''(t)]$, chứng minh rằng
+\[u'(t)=\mathbf r(t)\cdot[\mathbf r'(t)\times\mathbf r'''(t)].\]
+\bt{60} Chứng minh rằng vectơ tiếp tuyến của đường cong được xác định bởi hàm vectơ $\mathbf r(t)$ hướng theo chiều $t$ tăng. [\textit{Gợi ý:} Tham khảo Hình 1 và xét riêng các trường hợp $h>0$ và $h<0$.]
+
+\end{document}

@@ -1,0 +1,156 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 13 — Hàm vectơ; Ôn tập Chương 13}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{2pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 13. Hàm vectơ}\fancyhead[R]{\small Ôn tập Chương 13}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\renewcommand{\kn}[1]{\par\Needspace{2\baselineskip}\noindent\textbf{#1.}\ }
+\renewcommand{\ds}[1]{\par\Needspace{2\baselineskip}\noindent\textbf{#1.}\ }
+\AtBeginDocument{\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}}
+\begin{document}
+\begin{center}{\LARGE\bfseries Ôn tập Chương 13}\\[4pt]{\large Hàm vectơ}\end{center}
+\section*{Kiểm tra kiến thức}
+\textit{Đáp án phần Kiểm tra kiến thức có tại StewartCalculus.com.}
+\kn{1} Hàm vectơ là gì? Tìm đạo hàm và tích phân của hàm vectơ như thế nào?
+\kn{2} Hàm vectơ và đường cong trong không gian có mối liên hệ như thế nào?
+\kn{3} Tìm vectơ tiếp tuyến của một đường cong trơn tại một điểm như thế nào? Tìm đường tiếp tuyến như thế nào? Tìm vectơ tiếp tuyến đơn vị như thế nào?
+\kn{4} Nếu $\mathbf u$, $\mathbf v$ là các hàm vectơ khả vi, $c$ là một vô hướng và $f$ là hàm nhận giá trị thực, hãy viết các quy tắc lấy đạo hàm của những hàm vectơ sau:
+
+(a) $\mathbf u(t)+\mathbf v(t)$; \quad (b) $c\mathbf u(t)$; \quad (c) $f(t)\mathbf u(t)$;
+
+(d) $\mathbf u(t)\cdot\mathbf v(t)$; \quad (e) $\mathbf u(t)\times\mathbf v(t)$; \quad (f) $\mathbf u(f(t))$.
+\kn{5} Tìm độ dài của đường cong trong không gian được cho bởi hàm vectơ $\mathbf r(t)$ như thế nào?
+\kn{6} (a) Độ cong được định nghĩa như thế nào?
+
+(b) Viết công thức độ cong theo $\mathbf r'(t)$ và $\mathbf T'(t)$.
+
+(c) Viết công thức độ cong theo $\mathbf r'(t)$ và $\mathbf r''(t)$.
+
+(d) Viết công thức độ cong của đường cong phẳng có phương trình $y=f(x)$.
+\kn{7} (a) Viết các công thức xác định vectơ pháp tuyến đơn vị và vectơ trùng pháp tuyến của đường cong trơn trong không gian $\mathbf r(t)$.
+
+(b) Mặt phẳng pháp tuyến của đường cong tại một điểm là gì? Mặt phẳng mật tiếp là gì? Đường tròn mật tiếp là gì?
+\kn{8} (a) Tìm vận tốc, tốc độ và gia tốc của chất điểm chuyển động dọc theo đường cong trong không gian như thế nào?
+
+(b) Viết gia tốc theo các thành phần tiếp tuyến và pháp tuyến của nó.
+\kn{9} Phát biểu các định luật Kepler.
+\section*{Trắc nghiệm đúng–sai}
+Xác định mỗi mệnh đề sau là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích vì sao hoặc đưa ra một phản ví dụ.
+\ds{1} Đường cong có phương trình vectơ $\mathbf r(t)=t^3\mathbf i+2t^3\mathbf j+3t^3\mathbf k$ là một đường thẳng.
+\ds{2} Đường cong $\mathbf r(t)=\langle0,t^2,4t\rangle$ là một parabol.
+\ds{3} Đường cong $\mathbf r(t)=\langle2t,3-t,0\rangle$ là một đường thẳng đi qua gốc tọa độ.
+\ds{4} Đạo hàm của hàm vectơ được tìm bằng cách lấy đạo hàm của từng hàm thành phần.
+\ds{5} Nếu $\mathbf u(t)$ và $\mathbf v(t)$ là các hàm vectơ khả vi, thì
+\[\frac d{dt}[\mathbf u(t)\times\mathbf v(t)]=\mathbf u'(t)\times\mathbf v'(t).\]
+\ds{6} Nếu $\mathbf r(t)$ là một hàm vectơ khả vi, thì
+\[\frac d{dt}|\mathbf r(t)|=|\mathbf r'(t)|.\]
+\ds{7} Nếu $\mathbf T(t)$ là vectơ tiếp tuyến đơn vị của một đường cong trơn, thì độ cong là $\kappa=|d\mathbf T/dt|$.
+\ds{8} Vectơ trùng pháp tuyến là $\mathbf B(t)=\mathbf N(t)\times\mathbf T(t)$.
+\ds{9} Giả sử $f$ có đạo hàm cấp hai liên tục. Tại một điểm uốn của đường cong $y=f(x)$, độ cong bằng $0$.
+\ds{10} Nếu $\kappa(t)=0$ với mọi $t$, thì đường cong là một đường thẳng.
+\ds{11} Nếu $|\mathbf r(t)|=1$ với mọi $t$, thì $|\mathbf r'(t)|$ là hằng số.
+\ds{12} Nếu $|\mathbf r(t)|=1$ với mọi $t$, thì $\mathbf r'(t)$ trực giao với $\mathbf r(t)$ với mọi $t$.
+\ds{13} Đường tròn mật tiếp của đường cong $C$ tại một điểm có cùng vectơ tiếp tuyến, vectơ pháp tuyến và độ cong với $C$ tại điểm đó.
+\ds{14} Các phép tham số hóa khác nhau của cùng một đường cong cho các vectơ tiếp tuyến giống hệt nhau tại một điểm cho trước trên đường cong.
+\ds{15} Hình chiếu của đường cong $\mathbf r(t)=\langle\cos2t,t,\sin2t\rangle$ lên mặt phẳng $xz$ là một đường tròn.
+\ds{16} Các phương trình vectơ $\mathbf r(t)=\langle t,2t,t+1\rangle$ và $\mathbf r(t)=\langle t-1,2t-2,t\rangle$ là các phép tham số hóa của cùng một đường thẳng.
+\section*{Bài tập}
+\bt{1} (a) Phác họa đường cong có hàm vectơ
+\[\mathbf r(t)=t\mathbf i+\cos\pi t\,\mathbf j+\sin\pi t\,\mathbf k,\qquad t\ge0.\]
+(b) Tìm $\mathbf r'(t)$ và $\mathbf r''(t)$.
+\bt{2} Cho $\mathbf r(t)=\left\langle\sqrt{2-t},\dfrac{e^t-1}t,\ln(t+1)\right\rangle$.
+
+(a) Tìm miền xác định của $\mathbf r$.
+
+(b) Tìm $\displaystyle\lim_{t\to0}\mathbf r(t)$.
+
+(c) Tìm $\mathbf r'(t)$.
+\bt{3} Tìm một hàm vectơ biểu diễn đường giao của mặt trụ $x^2+y^2=16$ và mặt phẳng $x+z=5$.
+\bt{4} Tìm các phương trình tham số của đường tiếp tuyến với đường cong $x=2\sin t$, $y=2\sin2t$, $z=2\sin3t$ tại điểm $(1,\sqrt3,2)$. Vẽ đường cong và đường tiếp tuyến trên cùng một màn hình. (Dùng công cụ đồ thị.)
+\bt{5} Nếu $\mathbf r(t)=t^2\mathbf i+t\cos\pi t\,\mathbf j+\sin\pi t\,\mathbf k$, hãy tính $\displaystyle\int_0^1\mathbf r(t)\,dt$.
+\bt{6} Cho $C$ là đường cong có phương trình $x=2-t^3$, $y=2t-1$, $z=\ln t$. Tìm (a) giao điểm của $C$ với mặt phẳng $xz$, (b) các phương trình tham số của đường tiếp tuyến tại $(1,1,0)$ và (c) một phương trình của mặt phẳng pháp tuyến với $C$ tại $(1,1,0)$.
+\bt{7} Dùng quy tắc Simpson với $n=6$ để ước lượng độ dài cung của đường cong có phương trình $x=t^2$, $y=t^3$, $z=t^4$, $0\le t\le3$.
+\bt{8} Tìm độ dài của đường cong $\mathbf r(t)=\langle2t^{3/2},\cos2t,\sin2t\rangle$, $0\le t\le1$.
+\bt{9} Đường xoắn ốc $\mathbf r_1(t)=\cos t\,\mathbf i+\sin t\,\mathbf j+t\mathbf k$ cắt đường cong $\mathbf r_2(t)=(1+t)\mathbf i+t^2\mathbf j+t^3\mathbf k$ tại điểm $(1,0,0)$. Tìm góc giao của hai đường cong.
+\bt{10} Tham số hóa lại đường cong $\mathbf r(t)=e^t\mathbf i+e^t\sin t\,\mathbf j+e^t\cos t\,\mathbf k$ theo độ dài cung đo từ điểm $(1,0,1)$ theo chiều $t$ tăng.
+\bt{11} Với đường cong được cho bởi $\mathbf r(t)=\langle\sin^3t,\cos^3t,\sin^2t\rangle$, $0\le t\le\pi/2$, hãy tìm:
+
+(a) vectơ tiếp tuyến đơn vị;
+
+(b) vectơ pháp tuyến đơn vị;
+
+(c) vectơ trùng pháp tuyến đơn vị;
+
+(d) độ cong;
+
+(e) độ xoắn.
+\bt{12} Tìm độ cong của elip $x=3\cos t$, $y=4\sin t$ tại các điểm $(3,0)$ và $(0,4)$.
+\bt{13} Tìm độ cong của đường cong $y=x^4$ tại điểm $(1,1)$.
+\bt{14} Tìm một phương trình của đường tròn mật tiếp của đường cong $y=x^4-x^2$ tại gốc tọa độ. Vẽ đường cong và đường tròn mật tiếp của nó. (Dùng công cụ đồ thị.)
+\bt{15} Tìm một phương trình của mặt phẳng mật tiếp của đường cong $x=\sin2t$, $y=t$, $z=\cos2t$ tại điểm $(0,\pi,1)$.
+\bt{16} Hình vẽ cho đường cong $C$ được vạch bởi một chất điểm có vectơ vị trí $\mathbf r(t)$ tại thời điểm $t$.
+
+(a) Vẽ một vectơ biểu diễn vận tốc trung bình của chất điểm trên khoảng thời gian $3\le t\le3{,}2$.
+
+(b) Viết một biểu thức cho vận tốc $\mathbf v(3)$.
+
+(c) Viết một biểu thức cho vectơ tiếp tuyến đơn vị $\mathbf T(3)$ và vẽ vectơ đó.
+\fig[0.43]{ex16}{Hình dùng trong Bài tập 16.}
+\bt{17} Một chất điểm chuyển động với hàm vị trí $\mathbf r(t)=t\ln t\,\mathbf i+t\mathbf j+e^{-t}\mathbf k$. Tìm vận tốc, tốc độ và gia tốc của chất điểm.
+\bt{18} Tìm vận tốc, tốc độ và gia tốc của chất điểm chuyển động với hàm vị trí $\mathbf r(t)=(2t^2-3)\mathbf i+2t\mathbf j$. Phác họa quỹ đạo và vẽ các vectơ vị trí, vận tốc và gia tốc tại $t=1$.
+\bt{19} Một chất điểm xuất phát tại gốc tọa độ với vận tốc ban đầu $\mathbf i-\mathbf j+3\mathbf k$. Gia tốc của nó là $\mathbf a(t)=6t\mathbf i+12t^2\mathbf j-6t\mathbf k$. Tìm hàm vị trí.
+\bt{20} Một vận động viên ném quả tạ với góc $45^\circ$ so với phương ngang, tốc độ ban đầu $43\ \mathrm{ft/s}$. Quả tạ rời tay ở độ cao $7\ \mathrm{ft}$ so với mặt đất.
+
+(a) Sau $2$ giây, quả tạ ở đâu?
+
+(b) Quả tạ lên cao đến mức nào?
+
+(c) Quả tạ rơi xuống ở đâu?
+\bt{21} Một vật được phóng với tốc độ ban đầu $40\ \mathrm{m/s}$ từ sàn một đường hầm cao $30\ \mathrm m$. Cần chọn góc nâng nào để vật có tầm xa theo phương ngang lớn nhất có thể? Tầm xa lớn nhất là bao nhiêu?
+\bt{22} Tìm các thành phần tiếp tuyến và pháp tuyến của vectơ gia tốc của chất điểm có hàm vị trí
+\[\mathbf r(t)=t\mathbf i+2t\mathbf j+t^2\mathbf k.\]
+\bt{23} Một đĩa bán kính $1$ quay ngược chiều kim đồng hồ với tốc độ góc không đổi $\omega$. Một chất điểm xuất phát từ tâm đĩa và chuyển động ra mép đĩa dọc theo một bán kính cố định, sao cho vị trí tại thời điểm $t$, $t\ge0$, được cho bởi $\mathbf r(t)=t\mathbf R(t)$, trong đó
+\[\mathbf R(t)=\cos\omega t\,\mathbf i+\sin\omega t\,\mathbf j.\]
+(a) Chứng minh vận tốc $\mathbf v$ của chất điểm là
+\[\mathbf v=\cos\omega t\,\mathbf i+\sin\omega t\,\mathbf j+t\mathbf v_d,\]
+trong đó $\mathbf v_d=\mathbf R'(t)$ là vận tốc của một điểm trên mép đĩa.
+
+(b) Chứng minh gia tốc $\mathbf a$ của chất điểm là
+\[\mathbf a=2\mathbf v_d+t\mathbf a_d,\]
+trong đó $\mathbf a_d=\mathbf R''(t)$ là gia tốc của một điểm trên mép đĩa. Số hạng bổ sung $2\mathbf v_d$ được gọi là \textbf{gia tốc Coriolis}; nó là kết quả của sự tương tác giữa chuyển động quay của đĩa và chuyển động của chất điểm. Có thể cảm nhận trực tiếp gia tốc này khi đi về phía mép một mâm quay đang chuyển động.
+
+(c) Xác định gia tốc Coriolis của một chất điểm chuyển động trên đĩa quay theo phương trình
+\[\mathbf r(t)=e^{-t}\cos\omega t\,\mathbf i+e^{-t}\sin\omega t\,\mathbf j.\]
+\bt{24} Khi thiết kế các đường cong chuyển tiếp để nối những đoạn đường ray thẳng, cần lưu ý rằng gia tốc của tàu phải liên tục để phản lực do tàu tác dụng lên đường ray cũng liên tục. Theo các công thức về thành phần gia tốc ở §13.4, điều này được bảo đảm nếu độ cong biến thiên liên tục.
+
+(a) Một phương án có vẻ hợp lý để nối các đường ray hiện có $y=1$ khi $x\le0$ và $y=\sqrt2-x$ khi $x\ge1/\sqrt2$ là hàm $f(x)=\sqrt{1-x^2}$, $0<x<1/\sqrt2$, có đồ thị là cung tròn trong hình. Thoạt nhìn, phương án này có vẻ thích hợp. Chứng minh rằng hàm
+\[F(x)=\begin{cases}
+1,&x\le0,\\
+\sqrt{1-x^2},&0<x<1/\sqrt2,\\
+\sqrt2-x,&x\ge1/\sqrt2
+\end{cases}\]
+liên tục và có hệ số góc liên tục, nhưng độ cong không liên tục. Vì vậy $f$ không phải là đường cong chuyển tiếp thích hợp.
+\fig[0.32]{ex24a}{Hình dùng trong Bài tập 24(a).}
+(b) Tìm một đa thức bậc năm làm đường cong chuyển tiếp giữa các đoạn thẳng $y=0$ khi $x\le0$ và $y=x$ khi $x\ge1$. Có thể thực hiện điều này bằng đa thức bậc bốn không? Dùng máy tính đồ họa hoặc máy tính để phác họa đồ thị của hàm đã được ``nối'' và kiểm tra xem đồ thị có dạng như hình vẽ hay không.
+\fig[0.32]{ex24b}{Hình dùng trong Bài tập 24(b). Nhãn \textit{transfer curve}: đường cong chuyển tiếp.}
+
+\end{document}

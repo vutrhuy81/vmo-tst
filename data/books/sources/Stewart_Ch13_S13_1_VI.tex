@@ -1,0 +1,282 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 13 — Hàm vectơ; §13.1}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 13. Hàm vectơ}\fancyhead[R]{\small §13.1}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries Chương 13 — Hàm vectơ}\end{center}
+\fig[.98]{chapter13}{Đường đi của các vật chuyển động trong không gian — như các máy bay trong ảnh — có thể được mô tả bằng hàm vectơ. Ở §13.1, ta sẽ dùng các hàm này để xác định hai vật có va chạm hay không. Ảnh: Magdalena Zeglen / EyeEm / Getty Images.}
+Cho đến nay, các hàm mà ta sử dụng đều là những hàm nhận giá trị thực. Bây giờ, ta nghiên cứu các hàm nhận giá trị là vectơ, vì cần những hàm ấy để mô tả đường cong và mặt trong không gian. Ta cũng sẽ dùng hàm vectơ để mô tả chuyển động của các vật trong không gian. Đặc biệt, ta sẽ dùng chúng để suy ra các định luật Kepler về chuyển động hành tinh.
+
+\clearpage
+\begin{center}{\LARGE\bfseries §13.1 — Hàm vectơ và đường cong\\trong không gian}\end{center}
+\section*{Hàm nhận giá trị vectơ}
+Nói chung, một hàm là một quy tắc gán cho mỗi phần tử trong miền xác định một phần tử thuộc tập giá trị. Một \textbf{hàm nhận giá trị vectơ}, hay \textbf{hàm vectơ}, đơn giản là một hàm có miền xác định là một tập số thực và tập giá trị là một tập vectơ. Ta chủ yếu quan tâm đến các hàm vectơ $\mathbf r$ nhận giá trị là vectơ ba chiều. Điều này có nghĩa là với mỗi số $t$ thuộc miền xác định của $\mathbf r$, có một vectơ duy nhất trong $V_3$ được ký hiệu là $\mathbf r(t)$. Nếu $f(t)$, $g(t)$ và $h(t)$ là các thành phần của vectơ $\mathbf r(t)$ thì $f$, $g$, $h$ là các hàm nhận giá trị thực, gọi là các \textbf{hàm thành phần} của $\mathbf r$, và ta có thể viết
+\[\mathbf r(t)=\langle f(t),g(t),h(t)\rangle=f(t)\mathbf i+g(t)\mathbf j+h(t)\mathbf k.\]
+Ta dùng chữ $t$ để ký hiệu biến độc lập, vì trong phần lớn ứng dụng của hàm vectơ, nó biểu thị thời gian.
+\ex{1} Nếu
+\[\mathbf r(t)=\langle t^3,\ln(3-t),\sqrt t\rangle\]
+thì các hàm thành phần là
+\[f(t)=t^3,\qquad g(t)=\ln(3-t),\qquad h(t)=\sqrt t.\]
+Theo quy ước thường dùng, miền xác định của $\mathbf r$ gồm tất cả các giá trị $t$ để biểu thức $\mathbf r(t)$ có nghĩa. Các biểu thức $t^3$, $\ln(3-t)$ và $\sqrt t$ đều có nghĩa khi $3-t>0$ và $t\ge0$. Vì vậy, miền xác định của $\mathbf r$ là khoảng $[0,3)$.
+\section*{Giới hạn và tính liên tục}
+Giới hạn của một hàm vectơ $\mathbf r$ được định nghĩa bằng cách lấy giới hạn của các hàm thành phần như sau.
+
+\textbf{1. Định nghĩa.} Nếu $\mathbf r(t)=\langle f(t),g(t),h(t)\rangle$ thì
+\[\lim_{t\to a}\mathbf r(t)=\left\langle\lim_{t\to a}f(t),\lim_{t\to a}g(t),\lim_{t\to a}h(t)\right\rangle,\tag{1}\]
+với điều kiện các giới hạn của những hàm thành phần tồn tại.
+
+Nếu $\lim_{t\to a}\mathbf r(t)=\mathbf L$, định nghĩa này tương đương với việc nói rằng độ dài và hướng của vectơ $\mathbf r(t)$ tiến đến độ dài và hướng của vectơ $\mathbf L$.
+
+Ta cũng có thể dùng một định nghĩa $\varepsilon$–$\delta$ tương đương (xem Bài tập 62). Giới hạn của hàm vectơ tuân theo các quy tắc giống như giới hạn của hàm nhận giá trị thực (xem Bài tập 61).
+\ex{2} Tìm $\lim_{t\to0}\mathbf r(t)$, với
+\[\mathbf r(t)=(1+t^3)\mathbf i+te^{-t}\mathbf j+\frac{\sin t}{t}\mathbf k.\]
+\sol Theo Định nghĩa 1, giới hạn của $\mathbf r$ là vectơ có các thành phần bằng giới hạn của những hàm thành phần của $\mathbf r$:
+\[\begin{aligned}
+\lim_{t\to0}\mathbf r(t)
+&=\left[\lim_{t\to0}(1+t^3)\right]\mathbf i
+ +\left[\lim_{t\to0}te^{-t}\right]\mathbf j
+ +\left[\lim_{t\to0}\frac{\sin t}{t}\right]\mathbf k\\
+&=\mathbf i+\mathbf k\qquad\text{(theo Công thức (5) ở §3.3).}
+\end{aligned}\]
+Hàm vectơ $\mathbf r$ \textbf{liên tục tại} $a$ nếu
+\[\lim_{t\to a}\mathbf r(t)=\mathbf r(a).\]
+Theo Định nghĩa 1, $\mathbf r$ liên tục tại $a$ khi và chỉ khi các hàm thành phần $f$, $g$, $h$ liên tục tại $a$.
+\section*{Đường cong trong không gian}
+Có mối liên hệ chặt chẽ giữa các hàm vectơ liên tục và các đường cong trong không gian. Giả sử $f$, $g$, $h$ là các hàm nhận giá trị thực, liên tục trên một khoảng $I$. Khi đó, tập hợp $C$ gồm tất cả các điểm $(x,y,z)$ trong không gian, với
+\[x=f(t),\qquad y=g(t),\qquad z=h(t),\tag{2}\]
+khi $t$ biến thiên trên khoảng $I$, được gọi là một \textbf{đường cong trong không gian}. Các phương trình trong (2) được gọi là \textbf{phương trình tham số} của $C$, và $t$ được gọi là một \textbf{tham số}. Ta có thể hình dung $C$ được vạch nên bởi một chất điểm chuyển động có vị trí tại thời điểm $t$ là $(f(t),g(t),h(t))$.
+
+Xét hàm vectơ $\mathbf r(t)=\langle f(t),g(t),h(t)\rangle$ thì $\mathbf r(t)$ là vectơ vị trí của điểm $P(f(t),g(t),h(t))$ trên $C$. Vì vậy, mỗi hàm vectơ liên tục $\mathbf r$ xác định một đường cong trong không gian $C$, được vạch nên bởi điểm cuối của vectơ chuyển động $\mathbf r(t)$, như Hình 1.
+\fig[.46]{fig01}{Hình 1. $C$ được vạch nên bởi điểm cuối của vectơ vị trí chuyển động $\mathbf r(t)$.}
+\ex{3} Mô tả đường cong được xác định bởi hàm vectơ
+\[\mathbf r(t)=\langle1+t,2+5t,-1+6t\rangle.\]
+\sol Các phương trình tham số tương ứng là
+\[x=1+t,\qquad y=2+5t,\qquad z=-1+6t.\]
+Theo các Công thức (2) ở §12.5, đây là phương trình tham số của đường thẳng qua điểm $(1,2,-1)$ và song song với vectơ $\langle1,5,6\rangle$. Cũng có thể nhận thấy hàm được viết dưới dạng $\mathbf r=\mathbf r_0+t\mathbf v$, với $\mathbf r_0=\langle1,2,-1\rangle$ và $\mathbf v=\langle1,5,6\rangle$; đây là phương trình vectơ của đường thẳng theo Công thức (1) ở §12.5.
+
+Các đường cong phẳng cũng có thể được biểu diễn bằng ký hiệu vectơ. Chẳng hạn, đường cong có các phương trình tham số $x=t^2-2t$, $y=t+1$ (xem Ví dụ 1 ở §10.1) cũng có thể được mô tả bằng phương trình vectơ
+\[\mathbf r(t)=\langle t^2-2t,t+1\rangle=(t^2-2t)\mathbf i+(t+1)\mathbf j,\]
+trong đó $\mathbf i=\langle1,0\rangle$ và $\mathbf j=\langle0,1\rangle$.
+\ex{4} Phác họa đường cong có phương trình vectơ
+\[\mathbf r(t)=\cos t\,\mathbf i+\sin t\,\mathbf j+t\mathbf k.\]
+\sol Các phương trình tham số của đường cong là
+\[x=\cos t,\qquad y=\sin t,\qquad z=t.\]
+Vì $x^2+y^2=\cos^2t+\sin^2t=1$ với mọi $t$, đường cong phải nằm trên mặt trụ tròn $x^2+y^2=1$. Điểm $(x,y,z)$ nằm ngay phía trên điểm $(x,y,0)$, là điểm chuyển động ngược chiều kim đồng hồ quanh đường tròn $x^2+y^2=1$ trong mặt phẳng $xy$. (Hình chiếu của đường cong lên mặt phẳng $xy$ có phương trình vectơ $\mathbf r(t)=\langle\cos t,\sin t,0\rangle$. Xem Ví dụ 2 ở §10.1.) Vì $z=t$, đường cong xoắn dần lên quanh mặt trụ khi $t$ tăng. Đường cong trong Hình 2 được gọi là một \textbf{đường xoắn ốc}.
+\fig[.38]{fig02}{Hình 2. Đường xoắn ốc $\mathbf r(t)=\langle\cos t,\sin t,t\rangle$ nằm trên mặt trụ tròn.}
+Dạng xoắn của đường xoắn ốc trong Ví dụ 4 quen thuộc qua các lò xo cuộn. Nó cũng xuất hiện trong mô hình DNA (axit deoxyribonucleic, vật chất di truyền của tế bào sống). Năm 1953, James Watson và Francis Crick chỉ ra rằng cấu trúc của phân tử DNA gồm hai đường xoắn ốc song song, liên kết và đan xen nhau như Hình 3.
+\fig[.20]{fig03}{Hình 3. Đường xoắn ốc kép.}
+Trong Ví dụ 3 và 4, ta được cho phương trình vectơ của đường cong và được yêu cầu mô tả hình học hoặc phác họa. Trong ba ví dụ tiếp theo, ta được cho mô tả hình học và được yêu cầu tìm phương trình tham số của đường cong.
+\ex{5} Tìm phương trình vectơ và phương trình tham số của đoạn thẳng nối điểm $P(1,3,-2)$ với điểm $Q(2,-1,3)$.
+\sol Ở §12.5, ta đã tìm được phương trình vectơ của đoạn thẳng nối điểm cuối của vectơ $\mathbf r_0$ với điểm cuối của vectơ $\mathbf r_1$:
+\[\mathbf r(t)=(1-t)\mathbf r_0+t\mathbf r_1,\qquad0\le t\le1.\]
+(Xem Công thức (4) ở §12.5.) Ở đây, chọn $\mathbf r_0=\langle1,3,-2\rangle$ và $\mathbf r_1=\langle2,-1,3\rangle$, ta thu được phương trình vectơ của đoạn thẳng từ $P$ đến $Q$:
+\[\mathbf r(t)=(1-t)\langle1,3,-2\rangle+t\langle2,-1,3\rangle,\qquad0\le t\le1,\]
+hay
+\[\mathbf r(t)=\langle1+t,3-4t,-2+5t\rangle,\qquad0\le t\le1.\]
+Các phương trình tham số tương ứng là
+\[x=1+t,\qquad y=3-4t,\qquad z=-2+5t,\qquad0\le t\le1.\]
+\fig[.34]{fig04}{Hình 4. Đoạn thẳng $PQ$ trong Ví dụ 5.}
+\ex{6} Tìm một hàm vectơ biểu diễn đường giao của mặt trụ $x^2+y^2=1$ và mặt phẳng $y+z=2$.
+\sol Hình 5 cho thấy mặt phẳng và mặt trụ cắt nhau như thế nào; Hình 6 biểu diễn đường giao $C$, là một elip.
+\fig[.40]{fig05}{Hình 5. Mặt trụ $x^2+y^2=1$ và mặt phẳng $y+z=2$.}
+\fig[.32]{fig06}{Hình 6. Đường giao $C$ và chiều được vạch nên khi tham số tăng.}
+Hình chiếu của $C$ lên mặt phẳng $xy$ là đường tròn $x^2+y^2=1$, $z=0$. Từ Ví dụ 2 ở §10.1, ta biết có thể viết
+\[x=\cos t,\qquad y=\sin t,\qquad0\le t\le2\pi.\]
+Từ phương trình mặt phẳng,
+\[z=2-y=2-\sin t.\]
+Vì vậy, các phương trình tham số của $C$ có thể viết thành
+\[x=\cos t,\qquad y=\sin t,\qquad z=2-\sin t,\qquad0\le t\le2\pi.\]
+Phương trình vectơ tương ứng là
+\[\mathbf r(t)=\cos t\,\mathbf i+\sin t\,\mathbf j+(2-\sin t)\mathbf k,\qquad0\le t\le2\pi.\]
+Phương trình này được gọi là một \textbf{phép tham số hóa} đường cong $C$. Các mũi tên trong Hình 6 chỉ chiều mà $C$ được vạch nên khi tham số $t$ tăng.
+\ex{7} Tìm phương trình tham số của đường giao giữa mặt paraboloid $4y=x^2+z^2$ và mặt phẳng $y=x$.
+\sol Vì mọi điểm trên đường giao $C$ đều thỏa mãn phương trình của cả hai mặt, ta có thể thay $y=x$ vào phương trình mặt paraboloid, được $4x=x^2+z^2$. Hoàn thành bình phương theo $x$, ta được $(x-2)^2+z^2=4$. Vì vậy, $C$ phải nằm trên mặt trụ tròn $(x-2)^2+z^2=4$, và hình chiếu của $C$ lên mặt phẳng $xz$ là đường tròn $(x-2)^2+z^2=4$, $y=0$ [có tâm $(2,0,0)$ và bán kính $2$]. Theo Ví dụ 4 ở §10.1, ta có thể viết $x=2+2\cos t$, $z=2\sin t$, $0\le t\le2\pi$. Vì $y=x$, phương trình tham số của $C$ là
+\[x=2+2\cos t,\qquad y=2+2\cos t,\qquad z=2\sin t,\qquad0\le t\le2\pi.\]
+\fig[.38]{fig07}{Hình 7. Các mặt trong Ví dụ 7 và đường giao của chúng.}
+\section*{Dùng công nghệ để vẽ đường cong trong không gian}
+Về bản chất, vẽ tay đường cong trong không gian khó hơn vẽ đường cong phẳng; muốn biểu diễn chính xác, ta cần dùng công nghệ. Chẳng hạn, Hình 8 là đồ thị được tạo bằng máy tính của đường cong có các phương trình tham số
+\[\begin{aligned}
+x&=(4+\sin20t)\cos t,\\
+y&=(4+\sin20t)\sin t,\\
+z&=\cos20t.
+\end{aligned}\]
+Nó được gọi là \textbf{đường xoắn trên mặt xuyến} vì nằm trên một mặt xuyến. Một đường cong thú vị khác, \textbf{nút ba lá}, có các phương trình
+\[\begin{aligned}
+x&=(2+\cos1.5t)\cos t,\\
+y&=(2+\cos1.5t)\sin t,\\
+z&=\sin1.5t,
+\end{aligned}\]
+được vẽ trong Hình 9. Vẽ tay một trong hai đường cong này đều không dễ.
+\fig[.43]{fig08}{Hình 8. Đường xoắn trên mặt xuyến.}
+\fig[.43]{fig09}{Hình 9. Nút ba lá.}
+Ngay cả khi dùng máy tính để vẽ một đường cong trong không gian, ảo giác thị giác vẫn khiến ta khó hình dung đúng hình dạng thật của đường cong. (Điều này đặc biệt rõ ở Hình 9. Xem Bài tập 60.) Ví dụ tiếp theo cho thấy cách khắc phục vấn đề ấy.
+\ex{8} Dùng máy tính cầm tay hoặc máy tính để vẽ đường cong có phương trình vectơ $\mathbf r(t)=\langle t,t^2,t^3\rangle$. Đường cong này được gọi là \textbf{đường bậc ba xoắn}.
+\sol Trước hết, vẽ đường cong có các phương trình tham số $x=t$, $y=t^2$, $z=t^3$ với $-2\le t\le2$. Kết quả được trình bày trong Hình 10(a), nhưng chỉ từ đồ thị ấy thì khó thấy được bản chất thật của đường cong. Một số phần mềm vẽ đồ thị ba chiều cho phép đặt đường cong hoặc mặt trong một hình hộp thay vì hiển thị các trục tọa độ. Khi nhìn cùng đường cong ấy trong hình hộp ở Hình 10(b), ta có hình dung rõ ràng hơn nhiều: đường cong đi lên từ một góc phía dưới của hình hộp đến góc phía trên gần người quan sát nhất, đồng thời xoắn khi đi lên.
+\fig[.98]{fig10}{Hình 10. Các góc nhìn của đường bậc ba xoắn: (a) đồ thị với trục tọa độ; (b), (c) đường cong trong hình hộp từ hai điểm nhìn; (d), (e), (f) nhìn trực diện các mặt của hình hộp.}
+Ta hình dung đường cong tốt hơn nữa khi quan sát từ nhiều vị trí khác nhau. Hình 10(c) cho thấy kết quả khi quay hình hộp để có điểm nhìn khác. Các phần (d), (e), (f) biểu diễn những góc nhìn khi nhìn trực diện vào một mặt của hình hộp. Đặc biệt, phần (d) là góc nhìn từ ngay phía trên: đó là hình chiếu của đường cong lên mặt phẳng $xy$, tức parabol $y=x^2$. Phần (e) biểu diễn hình chiếu lên mặt phẳng $xz$, là đường bậc ba $z=x^3$. Lúc này, tên gọi đường bậc ba xoắn đã trở nên rõ ràng.
+
+Một cách khác để hình dung đường cong trong không gian là vẽ nó trên một mặt. Chẳng hạn, đường bậc ba xoắn ở Ví dụ 8 nằm trên mặt trụ parabol $y=x^2$. (Khử tham số từ hai phương trình tham số đầu $x=t$, $y=t^2$.) Hình 11 biểu diễn cả mặt trụ lẫn đường bậc ba xoắn; ta thấy đường cong đi lên qua gốc tọa độ dọc theo mặt trụ. Ta cũng đã dùng phương pháp này ở Ví dụ 4 để hình dung đường xoắn ốc nằm trên mặt trụ tròn (xem Hình 2).
+\fig[.35]{fig11}{Hình 11. Đường bậc ba xoắn nằm trên mặt trụ parabol $y=x^2$.}
+Cách thứ ba để hình dung đường bậc ba xoắn là nhận ra rằng nó cũng nằm trên mặt trụ $z=x^3$. Vì vậy, có thể xem nó là đường giao của các mặt trụ $y=x^2$ và $z=x^3$ (xem Hình 12).
+\fig[.36]{fig12}{Hình 12. Đường bậc ba xoắn là đường giao của hai mặt trụ.}
+Ta đã thấy đường xoắn ốc, một đường cong thú vị trong không gian, xuất hiện trong mô hình DNA. Một ví dụ đáng chú ý khác trong khoa học là quỹ đạo của một hạt mang điện dương trong điện trường $\mathbf E$ và từ trường $\mathbf B$ định hướng vuông góc với nhau. Tùy vận tốc ban đầu truyền cho hạt tại gốc tọa độ, đường đi của hạt là một đường cong trong không gian có hình chiếu lên mặt phẳng nằm ngang là đường cycloid đã học ở §10.1 [Hình 13(a)], hoặc là một đường cong có hình chiếu là đường trochoid đã khảo sát trong Bài tập 49 ở §10.1 [Hình 13(b)].
+\fig[.88]{fig13}{Hình 13. Chuyển động của hạt mang điện trong điện trường và từ trường vuông góc. (a) $\mathbf r(t)=\langle t-\sin t,1-\cos t,t\rangle$. (b) $\mathbf r(t)=\langle t-\frac32\sin t,1-\frac32\cos t,t\rangle$.}
+Một số phần mềm đồ thị cho hình ảnh rõ hơn về đường cong trong không gian bằng cách bao quanh nó một ống. Cách vẽ này cho phép thấy một phần của đường cong đi phía trước hay phía sau phần khác. Chẳng hạn, Hình 14 biểu diễn đường cong ở Hình 13(b) bằng lệnh \texttt{tubeplot} trong Maple.
+\fig[.34]{fig14}{Hình 14. Biểu diễn đường cong ở Hình 13(b) bằng một ống.}
+Để biết thêm chi tiết về vật lý và các hoạt ảnh quỹ đạo của hạt, xem các trang web sau:
+\begin{itemize}
+\item \url{http://www.physics.ucla.edu/plasma-exp/Beam/}
+\item \url{http://www.phy.ntnu.edu.tw/ntnujava/index.php?topic=36}
+\end{itemize}
+
+\clearpage
+\section*{13.1 — Bài tập}
+\group{1–2.} Tìm miền xác định của hàm vectơ.
+\bt{1} $\displaystyle\mathbf r(t)=\left\langle\ln(t+1),\frac{t}{\sqrt{9-t^2}},2^t\right\rangle$.
+\bt{2} $\displaystyle\mathbf r(t)=\cos t\,\mathbf i+\ln t\,\mathbf j+\frac1{t-2}\mathbf k$.
+\group{3–6.} Tìm giới hạn.
+\bt{3} $\displaystyle\lim_{t\to0}\left(e^{-3t}\mathbf i+\frac{t^2}{\sin^2t}\mathbf j+\cos2t\,\mathbf k\right)$.
+\bt{4} $\displaystyle\lim_{t\to1}\left(\frac{t^2-t}{t-1}\mathbf i+\sqrt{t+8}\,\mathbf j+\frac{\sin\pi t}{\ln t}\mathbf k\right)$.
+\bt{5} $\displaystyle\lim_{t\to\infty}\left\langle\frac{1+t^2}{1-t^2},\tan^{-1}t,\frac{1-e^{-2t}}t\right\rangle$.
+\bt{6} $\displaystyle\lim_{t\to\infty}\left\langle te^{-t},\frac{t^3+t}{2t^3-1},t\sin\frac1t\right\rangle$.
+\group{7–16.} Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều $t$ tăng.
+\bt{7} $\mathbf r(t)=\langle-\cos t,t\rangle$.
+\bt{8} $\mathbf r(t)=\langle t^2-1,t\rangle$.
+\bt{9} $\mathbf r(t)=\langle3\sin t,2\cos t\rangle$.
+\bt{10} $\mathbf r(t)=e^t\mathbf i+e^{-t}\mathbf j$.
+\bt{11} $\mathbf r(t)=\langle t,2-t,2t\rangle$.
+\bt{12} $\mathbf r(t)=\langle\sin\pi t,t,\cos\pi t\rangle$.
+\bt{13} $\mathbf r(t)=\langle3,t,2-t^2\rangle$.
+\bt{14} $\mathbf r(t)=2\cos t\,\mathbf i+2\sin t\,\mathbf j+\mathbf k$.
+\bt{15} $\mathbf r(t)=t^2\mathbf i+t^4\mathbf j+t^6\mathbf k$.
+\bt{16} $\mathbf r(t)=\cos t\,\mathbf i-\cos t\,\mathbf j+\sin t\,\mathbf k$.
+\group{17–18.} Vẽ hình chiếu của đường cong lên mặt phẳng đã cho.
+\bt{17} $\mathbf r(t)=\langle t^2,t^3,t^{-3}\rangle$; mặt phẳng $yz$.
+\bt{18} $\mathbf r(t)=\langle t+1,3t+1,\cos(t/2)\rangle$; mặt phẳng $xy$.
+\group{19–20.} Vẽ các hình chiếu của đường cong lên ba mặt phẳng tọa độ. Dùng các hình chiếu này để hỗ trợ phác họa đường cong.
+\bt{19} $\mathbf r(t)=\langle t,\sin t,2\cos t\rangle$.
+\bt{20} $\mathbf r(t)=\langle t,t,t^2\rangle$.
+\group{21–24.} Tìm phương trình vectơ và phương trình tham số của đoạn thẳng nối $P$ với $Q$.
+\bt{21} $P(-2,1,0)$, $Q(5,2,-3)$.
+\bt{22} $P(0,0,0)$, $Q(-7,4,6)$.
+\bt{23} $P(3.5,-1.4,2.1)$, $Q(1.8,0.3,2.1)$.
+\bt{24} $P(a,b,c)$, $Q(u,v,w)$.
+\group{25–30.} Ghép các phương trình tham số với đồ thị tương ứng (ký hiệu I–VI). Giải thích lý do lựa chọn.
+\bt{25} $x=t\cos t$, $y=t$, $z=t\sin t$, $t\ge0$.
+\bt{26} $x=\cos t$, $y=\sin t$, $z=1/(1+t^2)$.
+\bt{27} $x=t$, $y=1/(1+t^2)$, $z=t^2$.
+\bt{28} $x=\cos t$, $y=\sin t$, $z=\cos2t$.
+\bt{29} $x=\cos8t$, $y=\sin8t$, $z=e^{0.8t}$, $t\ge0$.
+\bt{30} $x=\cos^2t$, $y=\sin^2t$, $z=t$.
+\fig[.70]{graphs_I_VI}{Các đồ thị I–VI dùng cho Bài tập 25–30.}
+\group{31–34.} Tìm phương trình của mặt phẳng chứa đường cong có phương trình vectơ đã cho.
+\bt{31} $\mathbf r(t)=\langle t,4,t^2\rangle$.
+\bt{32} $\mathbf r(t)=\langle t,t^2,t\rangle$.
+\bt{33} $\mathbf r(t)=\langle\sin t,\cos t,-\cos t\rangle$.
+\bt{34} $\mathbf r(t)=\langle2t,\sin t,t+1\rangle$.
+\bt{35} Chứng minh rằng đường cong có phương trình tham số $x=t\cos t$, $y=t\sin t$, $z=t$ nằm trên mặt nón $z^2=x^2+y^2$, rồi dùng điều này để hỗ trợ phác họa đường cong.
+\bt{36} Chứng minh rằng đường cong có phương trình tham số $x=\sin t$, $y=\cos t$, $z=\sin^2t$ là đường giao của các mặt $z=x^2$ và $x^2+y^2=1$. Dùng điều này để hỗ trợ phác họa đường cong.
+\bt{37} Tìm ba mặt khác nhau chứa đường cong
+\[\mathbf r(t)=2t\mathbf i+e^t\mathbf j+e^{2t}\mathbf k.\]
+\bt{38} Tìm ba mặt khác nhau chứa đường cong
+\[\mathbf r(t)=t^2\mathbf i+\ln t\,\mathbf j+(1/t)\mathbf k.\]
+\bt{39} Đường cong $\mathbf r(t)=t\mathbf i+(2t-t^2)\mathbf k$ cắt mặt paraboloid $z=x^2+y^2$ tại những điểm nào?
+\bt{40} Đường xoắn ốc $\mathbf r(t)=\langle\sin t,\cos t,t\rangle$ cắt mặt cầu $x^2+y^2+z^2=5$ tại những điểm nào?
+\group{41–45.} Vẽ đường cong có phương trình vectơ đã cho. Chọn miền của tham số và các điểm nhìn sao cho thể hiện rõ bản chất thật của đường cong. (Dùng công cụ đồ thị.)
+\bt{41} $\mathbf r(t)=\langle\cos t\sin2t,\sin t\sin2t,\cos2t\rangle$.
+\bt{42} $\mathbf r(t)=\langle te^t,e^{-t},t\rangle$.
+\bt{43} $\mathbf r(t)=\langle\sin3t\cos t,\frac14t,\sin3t\sin t\rangle$.
+\bt{44} $\mathbf r(t)=\langle\cos(8\cos t)\sin t,\sin(8\cos t)\sin t,\cos t\rangle$.
+\bt{45} $\mathbf r(t)=\langle\cos2t,\cos3t,\cos4t\rangle$.
+\bt{46} Vẽ đường cong có các phương trình tham số
+\[x=\sin t,\qquad y=\sin2t,\qquad z=\cos4t.\]
+Giải thích hình dạng của nó bằng cách vẽ các hình chiếu lên ba mặt phẳng tọa độ. (Dùng công cụ đồ thị.)
+\bt{47} Vẽ đường cong có các phương trình tham số
+\[\begin{aligned}
+x&=(1+\cos16t)\cos t,\\
+y&=(1+\cos16t)\sin t,\\
+z&=1+\cos16t.
+\end{aligned}\]
+Giải thích hình dạng của đồ thị bằng cách chứng minh rằng nó nằm trên một mặt nón. (Dùng công cụ đồ thị.)
+\bt{48} Vẽ đường cong có các phương trình tham số
+\[\begin{aligned}
+x&=\sqrt{1-0.25\cos^2 10t}\,\cos t,\\
+y&=\sqrt{1-0.25\cos^2 10t}\,\sin t,\\
+z&=0.5\cos10t.
+\end{aligned}\]
+Giải thích hình dạng của đồ thị bằng cách chứng minh rằng nó nằm trên một mặt cầu. (Dùng công cụ đồ thị.)
+\bt{49} Chứng minh rằng đường cong có phương trình tham số $x=t^2$, $y=1-3t$, $z=1+t^3$ đi qua các điểm $(1,4,0)$ và $(9,-8,28)$ nhưng không đi qua điểm $(4,7,-6)$.
+\group{50–54.} Tìm một hàm vectơ biểu diễn đường giao của hai mặt.
+\bt{50} Mặt trụ $x^2+y^2=4$ và mặt $z=xy$.
+\bt{51} Mặt nón $z=\sqrt{x^2+y^2}$ và mặt phẳng $z=1+y$.
+\bt{52} Mặt paraboloid $z=4x^2+y^2$ và mặt trụ parabol $y=x^2$.
+\bt{53} Mặt paraboloid hyperbolic $z=x^2-y^2$ và mặt trụ $x^2+y^2=1$.
+\bt{54} Nửa mặt ellipsoid $x^2+y^2+4z^2=4$, $y\ge0$, và mặt trụ $x^2+z^2=1$.
+\bt{55} Thử phác họa bằng tay đường giao của mặt trụ tròn $x^2+y^2=4$ và mặt trụ parabol $z=x^2$. Sau đó tìm phương trình tham số của đường cong này, rồi dùng các phương trình ấy và máy tính để vẽ đồ thị.
+\bt{56} Thử phác họa bằng tay đường giao của mặt trụ parabol $y=x^2$ và nửa trên của mặt ellipsoid $x^2+4y^2+4z^2=16$. Sau đó tìm phương trình tham số của đường cong này, rồi dùng các phương trình ấy và máy tính để vẽ đồ thị.
+\group{57–58. Giao nhau và va chạm.} Nếu hai vật chuyển động trong không gian theo hai đường cong khác nhau, việc biết chúng có va chạm hay không thường rất quan trọng. (Tên lửa có trúng mục tiêu đang chuyển động không? Hai máy bay có va chạm không?) Các đường đi có thể giao nhau, nhưng ta cần biết các vật có ở cùng một vị trí tại cùng một thời điểm hay không. (Xem các Bài tập 55–57 ở §10.1.)
+\bt{57} Quỹ đạo của hai chất điểm được cho bởi các hàm vectơ
+\[\mathbf r_1(t)=\langle t^2,7t-12,t^2\rangle,\qquad
+\mathbf r_2(t)=\langle4t-3,t^2,5t-6\rangle,\]
+với $t\ge0$. Hai chất điểm có va chạm không?
+\bt{58} Hai chất điểm chuyển động theo các đường cong trong không gian
+\[\mathbf r_1(t)=\langle t,t^2,t^3\rangle,\qquad
+\mathbf r_2(t)=\langle1+2t,1+6t,1+14t\rangle.\]
+Hai chất điểm có va chạm không? Các đường đi của chúng có giao nhau không?
+\bt{59} (a) Vẽ đường cong có các phương trình tham số
+\[\begin{aligned}
+x&=\frac{27}{26}\sin8t-\frac8{39}\sin18t,\\
+y&=-\frac{27}{26}\cos8t+\frac8{39}\cos18t,\\
+z&=\frac{144}{65}\sin5t.
+\end{aligned}\]
+(b) Chứng minh rằng đường cong nằm trên mặt hyperboloid một tầng $144x^2+144y^2-25z^2=100$. (Dùng công cụ đồ thị ở câu (a).)
+\bt{60} \textbf{Nút ba lá.} Góc nhìn của nút ba lá trong Hình 9 là chính xác nhưng chưa cho thấy toàn bộ cấu trúc của nó. Dùng các phương trình tham số
+\[\begin{aligned}
+x&=(2+\cos1.5t)\cos t,\\
+y&=(2+\cos1.5t)\sin t,\\
+z&=\sin1.5t
+\end{aligned}\]
+để phác họa bằng tay đường cong khi nhìn từ trên xuống, dùng những khoảng hở để chỉ nơi đường cong đi vượt qua chính nó. Trước hết, chứng minh rằng hình chiếu của đường cong lên mặt phẳng $xy$ có tọa độ cực $r=2+\cos1.5t$ và $\theta=t$, nên $r$ biến thiên từ $1$ đến $3$. Sau đó chứng minh rằng $z$ đạt các giá trị lớn nhất và nhỏ nhất khi hình chiếu nằm ở giữa $r=1$ và $r=3$.
+
+Khi hoàn thành bản phác họa, hãy dùng máy tính để vẽ đường cong với điểm nhìn ngay phía trên và so sánh với bản vẽ của bạn. Sau đó vẽ đường cong từ một số điểm nhìn khác. Có thể hình dung đường cong tốt hơn nếu vẽ một ống bán kính $0.2$ bao quanh nó. (Dùng lệnh \texttt{tubeplot} trong Maple hoặc \texttt{tubecurve} hay \texttt{Tube} trong Mathematica.)
+\bt{61} \textbf{Các tính chất của giới hạn.} Giả sử $\mathbf u$ và $\mathbf v$ là các hàm vectơ có giới hạn khi $t\to a$, và $c$ là một hằng số. Chứng minh các tính chất giới hạn sau.
+\[
+\text{(a)}\quad\lim_{t\to a}[\mathbf u(t)+\mathbf v(t)]
+=\lim_{t\to a}\mathbf u(t)+\lim_{t\to a}\mathbf v(t).
+\]
+\[
+\text{(b)}\quad\lim_{t\to a}c\mathbf u(t)=c\lim_{t\to a}\mathbf u(t).
+\]
+\[
+\text{(c)}\quad\lim_{t\to a}[\mathbf u(t)\cdot\mathbf v(t)]
+=\lim_{t\to a}\mathbf u(t)\cdot\lim_{t\to a}\mathbf v(t).
+\]
+\[
+\text{(d)}\quad\lim_{t\to a}[\mathbf u(t)\times\mathbf v(t)]
+=\lim_{t\to a}\mathbf u(t)\times\lim_{t\to a}\mathbf v(t).
+\]
+\bt{62} Chứng minh rằng $\lim_{t\to a}\mathbf r(t)=\mathbf b$ khi và chỉ khi với mọi $\varepsilon>0$, tồn tại số $\delta>0$ sao cho
+\[\text{nếu }0<|t-a|<\delta\qquad\text{thì }|\mathbf r(t)-\mathbf b|<\varepsilon.\]
+
+\end{document}

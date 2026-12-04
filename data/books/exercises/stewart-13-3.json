@@ -1,0 +1,316 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> (a) Dùng Công thức (2) để tính độ dài đoạn thẳng đã cho.</p>\n<p>(b) Tính độ dài bằng công thức khoảng cách và so sánh với kết quả câu (a).</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle3-t,2t,4t+1\\rangle\\)</span>, <span class=\"math inline\">\\(1\\le t\\le3\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> (a) Dùng Công thức (2) để tính độ dài đoạn thẳng đã cho.</p>\n<p>(b) Tính độ dài bằng công thức khoảng cách và so sánh với kết quả câu (a).</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=(t+2)\\mathbf i-t\\mathbf j+(3t-5)\\mathbf k\\)</span>, <span class=\"math inline\">\\(-1\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,3\\cos t,3\\sin t\\rangle\\)</span>, <span class=\"math inline\">\\(-5\\le t\\le5\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle2t,t^2,\\frac13t^3\\rangle\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\sqrt2\\,t\\mathbf i+e^t\\mathbf j+e^{-t}\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\cos t\\,\\mathbf i+\\sin t\\,\\mathbf j+\\ln(\\cos t)\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\mathbf i+t^2\\mathbf j+t^3\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> Tìm độ dài đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t^2\\mathbf i+9t\\mathbf j+4t^{3/2}\\mathbf k\\)</span>, <span class=\"math inline\">\\(1\\le t\\le4\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (9–11):</em> Tìm độ dài đường cong, chính xác đến bốn chữ số thập phân. (Dùng máy tính cầm tay hoặc máy tính để tính gần đúng tích phân.)</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,t^3,t^4\\rangle\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (9–11):</em> Tìm độ dài đường cong, chính xác đến bốn chữ số thập phân. (Dùng máy tính cầm tay hoặc máy tính để tính gần đúng tích phân.)</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,e^{-t},te^{-t}\\rangle\\)</span>, <span class=\"math inline\">\\(1\\le t\\le3\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (9–11):</em> Tìm độ dài đường cong, chính xác đến bốn chữ số thập phân. (Dùng máy tính cầm tay hoặc máy tính để tính gần đúng tích phân.)</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\cos\\pi t,2t,\\sin2\\pi t\\rangle\\)</span>, từ <span class=\"math inline\">\\((1,0,0)\\)</span> đến <span class=\"math inline\">\\((1,4,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p>Vẽ đường cong có phương trình tham số <span class=\"math inline\">\\(x=\\sin t\\)</span>, <span class=\"math inline\">\\(y=\\sin2t\\)</span>, <span class=\"math inline\">\\(z=\\sin3t\\)</span>. Tìm tổng độ dài của đường cong, chính xác đến bốn chữ số thập phân. (Dùng công nghệ.)</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>Gọi <span class=\"math inline\">\\(C\\)</span> là đường giao của mặt trụ parabol <span class=\"math inline\">\\(x^2=2y\\)</span> và mặt <span class=\"math inline\">\\(3z=xy\\)</span>. Tìm độ dài chính xác của <span class=\"math inline\">\\(C\\)</span> từ gốc tọa độ đến điểm <span class=\"math inline\">\\((6,18,36)\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p>Tìm độ dài đường giao của mặt trụ <span class=\"math inline\">\\(4x^2+y^2=4\\)</span> và mặt phẳng <span class=\"math inline\">\\(x+y+z=2\\)</span>, chính xác đến bốn chữ số thập phân. (Dùng công nghệ.)</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (15–16):</em> (a) Tìm hàm độ dài cung đo từ điểm <span class=\"math inline\">\\(P\\)</span> theo chiều <span class=\"math inline\">\\(t\\)</span> tăng, rồi tham số hóa lại đường cong theo độ dài cung bắt đầu từ <span class=\"math inline\">\\(P\\)</span>.</p>\n<p>(b) Tìm điểm cách <span class=\"math inline\">\\(P\\)</span> một đoạn dài <span class=\"math inline\">\\(4\\)</span> đơn vị dọc theo đường cong, theo chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=(5-t)\\mathbf i+(4t-3)\\mathbf j+3t\\mathbf k\\)</span>, <span class=\"math inline\">\\(P(4,1,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (15–16):</em> (a) Tìm hàm độ dài cung đo từ điểm <span class=\"math inline\">\\(P\\)</span> theo chiều <span class=\"math inline\">\\(t\\)</span> tăng, rồi tham số hóa lại đường cong theo độ dài cung bắt đầu từ <span class=\"math inline\">\\(P\\)</span>.</p>\n<p>(b) Tìm điểm cách <span class=\"math inline\">\\(P\\)</span> một đoạn dài <span class=\"math inline\">\\(4\\)</span> đơn vị dọc theo đường cong, theo chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=e^t\\sin t\\,\\mathbf i+e^t\\cos t\\,\\mathbf j+\\sqrt2e^t\\mathbf k\\)</span>, <span class=\"math inline\">\\(P(0,1,\\sqrt2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p>Giả sử bạn bắt đầu tại <span class=\"math inline\">\\((0,0,3)\\)</span> và đi <span class=\"math inline\">\\(5\\)</span> đơn vị dọc theo đường cong <span class=\"math inline\">\\(x=3\\sin t\\)</span>, <span class=\"math inline\">\\(y=4t\\)</span>, <span class=\"math inline\">\\(z=3\\cos t\\)</span> theo chiều dương. Bây giờ bạn ở đâu?</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p>Tham số hóa lại đường cong <span class=\"math display\">\\[\\mathbf r(t)=\\left(\\frac2{t^2+1}-1\\right)\\mathbf i+\\frac{2t}{t^2+1}\\mathbf j\\]</span> theo độ dài cung đo từ <span class=\"math inline\">\\((1,0)\\)</span> theo chiều <span class=\"math inline\">\\(t\\)</span> tăng. Viết phép tham số hóa lại ở dạng đơn giản nhất. Bạn có thể kết luận gì về đường cong?</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (19–24):</em> (a) Tìm các vectơ tiếp tuyến đơn vị và pháp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf N(t)\\)</span>.</p>\n<p>(b) Dùng Công thức (9) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,\\sin t-t\\cos t,\\cos t+t\\sin t\\rangle\\)</span>, <span class=\"math inline\">\\(t&gt;0\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (19–24):</em> (a) Tìm các vectơ tiếp tuyến đơn vị và pháp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf N(t)\\)</span>.</p>\n<p>(b) Dùng Công thức (9) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle5\\sin t,t,5\\cos t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (19–24):</em> (a) Tìm các vectơ tiếp tuyến đơn vị và pháp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf N(t)\\)</span>.</p>\n<p>(b) Dùng Công thức (9) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,t^2,4\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (19–24):</em> (a) Tìm các vectơ tiếp tuyến đơn vị và pháp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf N(t)\\)</span>.</p>\n<p>(b) Dùng Công thức (9) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,t,\\frac12t^2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (19–24):</em> (a) Tìm các vectơ tiếp tuyến đơn vị và pháp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf N(t)\\)</span>.</p>\n<p>(b) Dùng Công thức (9) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,\\frac12t^2,t^2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (19–24):</em> (a) Tìm các vectơ tiếp tuyến đơn vị và pháp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf N(t)\\)</span>.</p>\n<p>(b) Dùng Công thức (9) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sqrt2t,e^t,e^{-t}\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–27):</em> Dùng Định lý 10 để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t^3\\mathbf j+t^2\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–27):</em> Dùng Định lý 10 để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t\\mathbf i+t^2\\mathbf j+e^t\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (25–27):</em> Dùng Định lý 10 để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\sqrt6\\,t^2\\mathbf i+2t\\mathbf j+2t^3\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p>Tìm độ cong của <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,\\ln t,t\\ln t\\rangle\\)</span> tại <span class=\"math inline\">\\((1,0,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p>Tìm độ cong của <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,t^2,t^3\\rangle\\)</span> tại <span class=\"math inline\">\\((1,1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p>Vẽ đường cong có phương trình tham số <span class=\"math inline\">\\(x=\\cos t\\)</span>, <span class=\"math inline\">\\(y=\\sin t\\)</span>, <span class=\"math inline\">\\(z=\\sin5t\\)</span> và tìm độ cong tại <span class=\"math inline\">\\((1,0,0)\\)</span>. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Dùng Công thức (11) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(y=x^4\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Dùng Công thức (11) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(y=\\tan x\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Dùng Công thức (11) để tìm độ cong.</p>\n<p><span class=\"math inline\">\\(y=xe^x\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (34–35):</em> Đường cong có độ cong lớn nhất tại điểm nào? Độ cong thay đổi thế nào khi <span class=\"math inline\">\\(x\\to\\infty\\)</span>?</p>\n<p><span class=\"math inline\">\\(y=\\ln x\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (34–35):</em> Đường cong có độ cong lớn nhất tại điểm nào? Độ cong thay đổi thế nào khi <span class=\"math inline\">\\(x\\to\\infty\\)</span>?</p>\n<p><span class=\"math inline\">\\(y=e^x\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Tìm phương trình của một parabol có độ cong bằng <span class=\"math inline\">\\(4\\)</span> tại gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p>(a) Độ cong của đường cong <span class=\"math inline\">\\(C\\)</span> trong hình lớn hơn tại <span class=\"math inline\">\\(P\\)</span> hay tại <span class=\"math inline\">\\(Q\\)</span>? Giải thích.</p>\n<p>(b) Ước lượng độ cong tại <span class=\"math inline\">\\(P\\)</span>, <span class=\"math inline\">\\(Q\\)</span> bằng cách phác họa các đường tròn mật tiếp tại những điểm ấy.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-3-bf16ca48/ex37.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 37.</p>\n</div>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (38–39):</em> Dùng máy tính đồ thị hoặc máy tính để vẽ cả đường cong lẫn hàm độ cong <span class=\"math inline\">\\(\\kappa(x)\\)</span> trên cùng một màn hình. Đồ thị của <span class=\"math inline\">\\(\\kappa\\)</span> có đúng như bạn dự đoán không?</p>\n<p><span class=\"math inline\">\\(y=x^4-2x^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (38–39):</em> Dùng máy tính đồ thị hoặc máy tính để vẽ cả đường cong lẫn hàm độ cong <span class=\"math inline\">\\(\\kappa(x)\\)</span> trên cùng một màn hình. Đồ thị của <span class=\"math inline\">\\(\\kappa\\)</span> có đúng như bạn dự đoán không?</p>\n<p><span class=\"math inline\">\\(y=x^{-2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (40–41):</em> Dùng hệ đại số máy tính để tính hàm độ cong <span class=\"math inline\">\\(\\kappa(t)\\)</span>. Sau đó vẽ đường cong trong không gian và hàm độ cong. Nhận xét cách độ cong phản ánh hình dạng của đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t-\\sin t,1-\\cos t,4\\cos(t/2)\\rangle\\)</span>, <span class=\"math inline\">\\(0\\le t\\le8\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (40–41):</em> Dùng hệ đại số máy tính để tính hàm độ cong <span class=\"math inline\">\\(\\kappa(t)\\)</span>. Sau đó vẽ đường cong trong không gian và hàm độ cong. Nhận xét cách độ cong phản ánh hình dạng của đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle te^t,e^{-t},\\sqrt2t\\rangle\\)</span>, <span class=\"math inline\">\\(-5\\le t\\le5\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (42–43):</em> Trong mỗi hình có hai đồ thị <span class=\"math inline\">\\(a\\)</span>, <span class=\"math inline\">\\(b\\)</span>. Một là đường cong <span class=\"math inline\">\\(y=f(x)\\)</span>, đường kia là đồ thị hàm độ cong <span class=\"math inline\">\\(y=\\kappa(x)\\)</span>. Nhận dạng từng đồ thị và giải thích lựa chọn.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-3-bf16ca48/ex42.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 42.</p>\n</div>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (42–43):</em> Trong mỗi hình có hai đồ thị <span class=\"math inline\">\\(a\\)</span>, <span class=\"math inline\">\\(b\\)</span>. Một là đường cong <span class=\"math inline\">\\(y=f(x)\\)</span>, đường kia là đồ thị hàm độ cong <span class=\"math inline\">\\(y=\\kappa(x)\\)</span>. Nhận dạng từng đồ thị và giải thích lựa chọn.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-3-bf16ca48/ex43.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 43.</p>\n</div>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>(a) Vẽ đường cong <span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sin3t,\\sin2t,\\sin3t\\rangle\\)</span>. Có vẻ độ cong đạt cực đại địa phương hoặc giá trị lớn nhất tại bao nhiêu điểm trên đường cong?</p>\n<p>(b) Dùng hệ đại số máy tính để tìm và vẽ hàm độ cong. Đồ thị này có xác nhận kết luận ở câu (a) không?</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Đồ thị của <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t-\\frac32\\sin t,1-\\frac32\\cos t,t\\rangle\\)</span> được vẽ ở Hình 13(b) trong §13.1. Bạn nghĩ độ cong lớn nhất ở đâu? Dùng hệ đại số máy tính để tìm và vẽ hàm độ cong. Độ cong lớn nhất tại những giá trị <span class=\"math inline\">\\(t\\)</span> nào?</p>\n\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/fig13.png\" alt=\"image\" /></p>"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (46–49):</em> Độ cong của đường cong phẳng tham số. Độ cong của đường cong phẳng tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span> được cho bởi <span class=\"math display\">\\[\\kappa=\\frac{|\\dot x\\ddot y-\\dot y\\ddot x|}\n{[\\dot x^2+\\dot y^2]^{3/2}},\\]</span> trong đó các dấu chấm chỉ đạo hàm theo <span class=\"math inline\">\\(t\\)</span>.</p>\n<p>Dùng Định lý 10 để chứng minh công thức độ cong đã cho.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (46–49):</em> Độ cong của đường cong phẳng tham số. Độ cong của đường cong phẳng tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span> được cho bởi <span class=\"math display\">\\[\\kappa=\\frac{|\\dot x\\ddot y-\\dot y\\ddot x|}\n{[\\dot x^2+\\dot y^2]^{3/2}},\\]</span> trong đó các dấu chấm chỉ đạo hàm theo <span class=\"math inline\">\\(t\\)</span>.</p>\n<p>Tìm độ cong của đường cong <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=t^3\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (46–49):</em> Độ cong của đường cong phẳng tham số. Độ cong của đường cong phẳng tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span> được cho bởi <span class=\"math display\">\\[\\kappa=\\frac{|\\dot x\\ddot y-\\dot y\\ddot x|}\n{[\\dot x^2+\\dot y^2]^{3/2}},\\]</span> trong đó các dấu chấm chỉ đạo hàm theo <span class=\"math inline\">\\(t\\)</span>.</p>\n<p>Tìm độ cong của đường cong <span class=\"math inline\">\\(x=a\\cos\\omega t\\)</span>, <span class=\"math inline\">\\(y=b\\sin\\omega t\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (46–49):</em> Độ cong của đường cong phẳng tham số. Độ cong của đường cong phẳng tham số <span class=\"math inline\">\\(x=f(t)\\)</span>, <span class=\"math inline\">\\(y=g(t)\\)</span> được cho bởi <span class=\"math display\">\\[\\kappa=\\frac{|\\dot x\\ddot y-\\dot y\\ddot x|}\n{[\\dot x^2+\\dot y^2]^{3/2}},\\]</span> trong đó các dấu chấm chỉ đạo hàm theo <span class=\"math inline\">\\(t\\)</span>.</p>\n<p>Tìm độ cong của đường cong <span class=\"math inline\">\\(x=e^t\\cos t\\)</span>, <span class=\"math inline\">\\(y=e^t\\sin t\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Xét độ cong tại <span class=\"math inline\">\\(x=0\\)</span> của mỗi hàm trong họ <span class=\"math inline\">\\(f(x)=e^{cx}\\)</span>. Với những hàm nào, <span class=\"math inline\">\\(\\kappa(0)\\)</span> lớn nhất?</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (51–52):</em> Tìm các vectơ <span class=\"math inline\">\\(\\mathbf T\\)</span>, <span class=\"math inline\">\\(\\mathbf N\\)</span>, <span class=\"math inline\">\\(\\mathbf B\\)</span> tại điểm đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,\\frac23t^3,t\\rangle\\)</span>; <span class=\"math inline\">\\((1,\\frac23,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (51–52):</em> Tìm các vectơ <span class=\"math inline\">\\(\\mathbf T\\)</span>, <span class=\"math inline\">\\(\\mathbf N\\)</span>, <span class=\"math inline\">\\(\\mathbf B\\)</span> tại điểm đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\cos t,\\sin t,\\ln(\\cos t)\\rangle\\)</span>; <span class=\"math inline\">\\((1,0,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (53–54):</em> Tìm phương trình của mặt phẳng pháp tuyến và mặt phẳng mật tiếp của đường cong tại điểm đã cho.</p>\n<p><span class=\"math inline\">\\(x=\\sin2t\\)</span>, <span class=\"math inline\">\\(y=-\\cos2t\\)</span>, <span class=\"math inline\">\\(z=4t\\)</span>; <span class=\"math inline\">\\((0,1,2\\pi)\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (53–54):</em> Tìm phương trình của mặt phẳng pháp tuyến và mặt phẳng mật tiếp của đường cong tại điểm đã cho.</p>\n<p><span class=\"math inline\">\\(x=\\ln t\\)</span>, <span class=\"math inline\">\\(y=2t\\)</span>, <span class=\"math inline\">\\(z=t^2\\)</span>; <span class=\"math inline\">\\((0,2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Tìm phương trình các đường tròn mật tiếp của elip <span class=\"math inline\">\\(9x^2+4y^2=36\\)</span> tại các điểm <span class=\"math inline\">\\((2,0)\\)</span>, <span class=\"math inline\">\\((0,3)\\)</span>. Dùng máy tính đồ thị hoặc máy tính để vẽ elip và cả hai đường tròn mật tiếp trên cùng một màn hình.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Tìm phương trình các đường tròn mật tiếp của parabol <span class=\"math inline\">\\(y=\\frac12x^2\\)</span> tại <span class=\"math inline\">\\((0,0)\\)</span> và <span class=\"math inline\">\\((1,\\frac12)\\)</span>. Vẽ cả hai đường tròn mật tiếp và parabol trên cùng một màn hình.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p>Tại điểm nào trên đường cong <span class=\"math inline\">\\(x=t^3\\)</span>, <span class=\"math inline\">\\(y=3t\\)</span>, <span class=\"math inline\">\\(z=t^4\\)</span>, mặt phẳng pháp tuyến song song với mặt phẳng <span class=\"math inline\">\\(6x+6y-8z=1\\)</span>?</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p>Có điểm nào trên đường cong ở Bài tập 57 mà mặt phẳng mật tiếp song song với mặt phẳng <span class=\"math inline\">\\(x+y+z=1\\)</span> không? [<em>Chú ý:</em> Cần dùng hệ đại số máy tính để lấy đạo hàm, rút gọn và tính tích có hướng.]</p>\n<p><em>Dữ kiện tham chiếu (Bài tập 57):</em> Tại điểm nào trên đường cong <span class=\"math inline\">\\(x=t^3\\)</span>, <span class=\"math inline\">\\(y=3t\\)</span>, <span class=\"math inline\">\\(z=t^4\\)</span>, mặt phẳng pháp tuyến song song với mặt phẳng <span class=\"math inline\">\\(6x+6y-8z=1\\)</span>?</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p>Tìm phương trình các mặt phẳng pháp tuyến và mật tiếp của đường giao giữa các mặt trụ parabol <span class=\"math inline\">\\(x=y^2\\)</span>, <span class=\"math inline\">\\(z=x^2\\)</span> tại <span class=\"math inline\">\\((1,1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p>Chứng minh rằng mặt phẳng mật tiếp tại mọi điểm trên đường cong <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t+2,1-t,\\frac12t^2\\rangle\\)</span> đều là cùng một mặt phẳng. Có thể kết luận gì về đường cong?</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p>Chứng minh rằng tại mọi điểm trên đường cong <span class=\"math display\">\\[\\mathbf r(t)=\\langle e^t\\cos t,e^t\\sin t,e^t\\rangle,\\]</span> góc giữa vectơ tiếp tuyến đơn vị và trục <span class=\"math inline\">\\(z\\)</span> là như nhau. Sau đó chứng minh kết quả tương tự cũng đúng với các vectơ pháp tuyến đơn vị và trùng pháp tuyến.</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p><strong>Mặt phẳng trực đạc.</strong> Mặt phẳng trực đạc của đường cong tại một điểm là mặt phẳng chứa các vectơ <span class=\"math inline\">\\(\\mathbf T\\)</span>, <span class=\"math inline\">\\(\\mathbf B\\)</span> tại điểm ấy. Tìm mặt phẳng trực đạc của đường cong <span class=\"math inline\">\\(\\mathbf r(t)=\\sin t\\,\\mathbf i+\\cos t\\,\\mathbf j+\\tan t\\,\\mathbf k\\)</span> tại <span class=\"math inline\">\\((\\sqrt2/2,\\sqrt2/2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p>Chứng minh rằng độ cong <span class=\"math inline\">\\(\\kappa\\)</span> liên hệ với các vectơ tiếp tuyến và pháp tuyến bởi phương trình <span class=\"math display\">\\[\\frac{d\\mathbf T}{ds}=\\kappa\\mathbf N.\\]</span></p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p>Chứng minh rằng độ cong của đường cong phẳng là <span class=\"math inline\">\\(\\kappa=|d\\phi/ds|\\)</span>, trong đó <span class=\"math inline\">\\(\\phi\\)</span> là góc giữa <span class=\"math inline\">\\(\\mathbf T\\)</span> và <span class=\"math inline\">\\(\\mathbf i\\)</span>, tức góc nghiêng của tiếp tuyến. (Điều này cho thấy định nghĩa độ cong phù hợp với định nghĩa đối với đường cong phẳng trong các Bài tập 79–83 ở §10.2.)</p>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(d\\mathbf B/ds\\)</span> vuông góc với <span class=\"math inline\">\\(\\mathbf B\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(d\\mathbf B/ds\\)</span> vuông góc với <span class=\"math inline\">\\(\\mathbf T\\)</span>.</p>\n<p>(c) Từ (a), (b), suy ra <span class=\"math inline\">\\(d\\mathbf B/ds\\)</span> song song với <span class=\"math inline\">\\(\\mathbf N\\)</span>.</p>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p><em>Yêu cầu chung (66–67):</em> Dùng Công thức (14) để tìm độ xoắn tại giá trị <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sin t,3t,\\cos t\\rangle\\)</span>, <span class=\"math inline\">\\(t=\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 67,
+      "content": "<p><strong>67.</strong></p>\n<p><em>Yêu cầu chung (66–67):</em> Dùng Công thức (14) để tìm độ xoắn tại giá trị <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\frac12t^2,2t,t\\rangle\\)</span>, <span class=\"math inline\">\\(t=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 68,
+      "content": "<p><strong>68.</strong></p>\n<p><em>Yêu cầu chung (68–70):</em> Dùng Định lý 15 để tìm độ xoắn của đường cong tại điểm tổng quát và tại điểm ứng với <span class=\"math inline\">\\(t=0\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,\\frac12t^2,\\frac13t^3\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 69,
+      "content": "<p><strong>69.</strong></p>\n<p><em>Yêu cầu chung (68–70):</em> Dùng Định lý 15 để tìm độ xoắn của đường cong tại điểm tổng quát và tại điểm ứng với <span class=\"math inline\">\\(t=0\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle e^t,e^{-t},t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 70,
+      "content": "<p><strong>70.</strong></p>\n<p><em>Yêu cầu chung (68–70):</em> Dùng Định lý 15 để tìm độ xoắn của đường cong tại điểm tổng quát và tại điểm ứng với <span class=\"math inline\">\\(t=0\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\cos t,\\sin t,\\sin t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 71,
+      "content": "<p><strong>71.</strong></p>\n<p><em>Yêu cầu chung (71–72):</em> Các công thức Frenet–Serret. Các công thức sau, gọi là các công thức Frenet–Serret, có vai trò nền tảng trong hình học vi phân: <span class=\"math display\">\\[\\begin{aligned}\n\\text{1.}\\quad\\frac{d\\mathbf T}{ds}&amp;=\\kappa\\mathbf N,\\\\\n\\text{2.}\\quad\\frac{d\\mathbf N}{ds}&amp;=-\\kappa\\mathbf T+\\tau\\mathbf B,\\\\\n\\text{3.}\\quad\\frac{d\\mathbf B}{ds}&amp;=-\\tau\\mathbf N.\n\\end{aligned}\\]</span> (Công thức 1 xuất phát từ Bài tập 63, còn Công thức 3 là (12).)</p>\n<p>Dùng <span class=\"math inline\">\\(\\mathbf N=\\mathbf B\\times\\mathbf T\\)</span> để suy ra Công thức 2 từ Công thức 1 và 3.</p>\n"
+    },
+    {
+      "number": 72,
+      "content": "<p><strong>72.</strong></p>\n<p><em>Yêu cầu chung (71–72):</em> Các công thức Frenet–Serret. Các công thức sau, gọi là các công thức Frenet–Serret, có vai trò nền tảng trong hình học vi phân: <span class=\"math display\">\\[\\begin{aligned}\n\\text{1.}\\quad\\frac{d\\mathbf T}{ds}&amp;=\\kappa\\mathbf N,\\\\\n\\text{2.}\\quad\\frac{d\\mathbf N}{ds}&amp;=-\\kappa\\mathbf T+\\tau\\mathbf B,\\\\\n\\text{3.}\\quad\\frac{d\\mathbf B}{ds}&amp;=-\\tau\\mathbf N.\n\\end{aligned}\\]</span> (Công thức 1 xuất phát từ Bài tập 63, còn Công thức 3 là (12).)</p>\n<p>Dùng các công thức Frenet–Serret để chứng minh từng đẳng thức sau. (Dấu phẩy chỉ đạo hàm theo <span class=\"math inline\">\\(t\\)</span>. Bắt đầu như trong chứng minh Định lý 10.)</p>\n<p>(a) <span class=\"math inline\">\\(\\mathbf r&#39;&#39;=s&#39;&#39;\\mathbf T+\\kappa(s&#39;)^2\\mathbf N\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\mathbf r&#39;\\times\\mathbf r&#39;&#39;=\\kappa(s&#39;)^3\\mathbf B\\)</span>.</p>\n<p>(c) <span class=\"math display\">\\[\\begin{aligned}\n\\mathbf r&#39;&#39;&#39;={}&amp;[s&#39;&#39;&#39;-\\kappa^2(s&#39;)^3]\\mathbf T\n+[3\\kappa s&#39;s&#39;&#39;+\\kappa&#39;(s&#39;)^2]\\mathbf N\\\\\n&amp;+\\kappa\\tau(s&#39;)^3\\mathbf B.\n\\end{aligned}\\]</span> (d) <span class=\"math display\">\\[\\tau=\\frac{(\\mathbf r&#39;\\times\\mathbf r&#39;&#39;)\\cdot\\mathbf r&#39;&#39;&#39;}\n{|\\mathbf r&#39;\\times\\mathbf r&#39;&#39;|^2}.\\]</span></p>\n"
+    },
+    {
+      "number": 73,
+      "content": "<p><strong>73.</strong></p>\n<p>Chứng minh rằng đường xoắn ốc tròn <span class=\"math inline\">\\(\\mathbf r(t)=\\langle a\\cos t,a\\sin t,bt\\rangle\\)</span>, với <span class=\"math inline\">\\(a\\)</span>, <span class=\"math inline\">\\(b\\)</span> là các hằng số dương, có độ cong và độ xoắn không đổi. (Dùng Định lý 15.)</p>\n"
+    },
+    {
+      "number": 74,
+      "content": "<p><strong>74.</strong></p>\n<p>Tìm độ cong và độ xoắn của đường cong <span class=\"math inline\">\\(x=\\sinh t\\)</span>, <span class=\"math inline\">\\(y=\\cosh t\\)</span>, <span class=\"math inline\">\\(z=t\\)</span> tại <span class=\"math inline\">\\((0,1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 75,
+      "content": "<p><strong>75.</strong></p>\n<p><strong>Đường túc bế của đường cong.</strong> Đường túc bế của một đường cong trơn <span class=\"math inline\">\\(C\\)</span> là đường cong được tạo bởi các tâm cong của <span class=\"math inline\">\\(C\\)</span>.</p>\n<p>(a) Giải thích vì sao đường túc bế của đường cong được cho bởi <span class=\"math inline\">\\(\\mathbf r\\)</span> là <span class=\"math display\">\\[\\mathbf r_e(t)=\\mathbf r(t)+\\frac1{\\kappa(t)}\\mathbf N(t),\n\\qquad\\kappa(t)\\ne0.\\]</span> (b) Tìm đường túc bế của đường xoắn ốc ở Ví dụ 6.</p>\n<p>(c) Tìm đường túc bế của parabol ở Ví dụ 5.</p>\n<p><em>Dữ kiện Ví dụ 5:</em> <span class=\"math inline\">\\(y=x^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 76,
+      "content": "<p><strong>76.</strong></p>\n<p><strong>Đường cong phẳng.</strong> Một đường cong trong không gian <span class=\"math inline\">\\(C\\)</span> được cho bởi <span class=\"math inline\">\\(\\mathbf r(t)=\\langle x(t),y(t),z(t)\\rangle\\)</span> được gọi là phẳng nếu nó nằm trong một mặt phẳng.</p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng khi và chỉ khi tồn tại các vô hướng <span class=\"math inline\">\\(a\\)</span>, <span class=\"math inline\">\\(b\\)</span>, <span class=\"math inline\">\\(c\\)</span>, <span class=\"math inline\">\\(d\\)</span> không đồng thời bằng <span class=\"math inline\">\\(0\\)</span>, sao cho <span class=\"math inline\">\\(ax(t)+by(t)+cz(t)=d\\)</span> với mọi <span class=\"math inline\">\\(t\\)</span>.</p>\n<p>(b) Chứng minh nếu <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng thì vectơ trùng pháp tuyến <span class=\"math inline\">\\(\\mathbf B\\)</span> pháp tuyến với mặt phẳng chứa <span class=\"math inline\">\\(C\\)</span>.</p>\n<p>(c) Chứng minh nếu <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng thì độ xoắn của <span class=\"math inline\">\\(C\\)</span> bằng <span class=\"math inline\">\\(0\\)</span> với mọi <span class=\"math inline\">\\(t\\)</span>.</p>\n<p>(d) Chứng minh đường cong <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,2t,t^2\\rangle\\)</span> là phẳng, rồi tìm phương trình của mặt phẳng chứa nó. Dùng phương trình ấy để tìm vectơ trùng pháp tuyến <span class=\"math inline\">\\(\\mathbf B\\)</span>.</p>\n"
+    },
+    {
+      "number": 77,
+      "content": "<p><strong>77.</strong></p>\n<p>Phân tử DNA có dạng xoắn ốc kép (xem Hình 3 ở §13.1). Bán kính mỗi đường xoắn ốc khoảng <span class=\"math inline\">\\(10\\)</span> angstrom (<span class=\"math inline\">\\(1\\)</span> Å <span class=\"math inline\">\\(=10^{-8}\\)</span> cm). Mỗi đường xoắn ốc đi lên khoảng <span class=\"math inline\">\\(34\\)</span> Å sau một vòng đầy đủ, và có khoảng <span class=\"math inline\">\\(2.9\\times10^8\\)</span> vòng đầy đủ. Ước lượng độ dài của mỗi đường xoắn ốc.</p>\n\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/fig03.png\" alt=\"image\" /></p>"
+    },
+    {
+      "number": 78,
+      "content": "<p><strong>78.</strong></p>\n<p>Xét bài toán thiết kế đường ray để chuyển tiếp trơn giữa các đoạn ray thẳng. Đường ray hiện có dọc theo nửa trục <span class=\"math inline\">\\(x\\)</span> âm cần được nối trơn với đường ray dọc theo đường thẳng <span class=\"math inline\">\\(y=1\\)</span> khi <span class=\"math inline\">\\(x\\ge1\\)</span>.</p>\n<p>(a) Tìm đa thức <span class=\"math inline\">\\(P=P(x)\\)</span> bậc <span class=\"math inline\">\\(5\\)</span> sao cho hàm <span class=\"math inline\">\\(F\\)</span> xác định bởi <span class=\"math display\">\\[F(x)=\\begin{cases}\n0,&amp;x\\le0,\\\\\nP(x),&amp;0&lt;x&lt;1,\\\\\n1,&amp;x\\ge1\n\\end{cases}\\]</span> liên tục, có hệ số góc liên tục và độ cong liên tục.</p>\n<p>(b) Vẽ đồ thị <span class=\"math inline\">\\(F\\)</span>. (Dùng công cụ đồ thị.)</p>\n"
+    }
+  ]
+}

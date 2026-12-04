@@ -1,0 +1,446 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 13 — Hàm vectơ; §13.3}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 13. Hàm vectơ}\fancyhead[R]{\small §13.3}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\begin{center}{\LARGE\bfseries §13.3 — Độ dài cung và độ cong}\end{center}
+\section*{Độ dài cung}
+Ở §10.2, ta đã định nghĩa độ dài của đường cong phẳng có phương trình tham số $x=f(t)$, $y=g(t)$, $a\le t\le b$, là giới hạn của độ dài các đường gấp khúc xấp xỉ. Với trường hợp $f'$ và $g'$ liên tục, ta đã thu được công thức
+\[L=\int_a^b\sqrt{[f'(t)]^2+[g'(t)]^2}\,dt
+=\int_a^b\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.\tag{1}\]
+Độ dài của đường cong trong không gian được định nghĩa hoàn toàn tương tự (xem Hình 1). Giả sử đường cong có phương trình vectơ $\mathbf r(t)=\langle f(t),g(t),h(t)\rangle$, $a\le t\le b$, hay tương đương, có phương trình tham số $x=f(t)$, $y=g(t)$, $z=h(t)$, trong đó $f'$, $g'$, $h'$ liên tục. Nếu đường cong được đi qua đúng một lần khi $t$ tăng từ $a$ đến $b$ thì có thể chứng minh độ dài của nó là
+\[\begin{aligned}
+L&=\int_a^b\sqrt{[f'(t)]^2+[g'(t)]^2+[h'(t)]^2}\,dt\\
+&=\int_a^b\sqrt{\left(\frac{dx}{dt}\right)^2+
+\left(\frac{dy}{dt}\right)^2+\left(\frac{dz}{dt}\right)^2}\,dt.
+\end{aligned}\tag{2}\]
+\fig[.41]{fig01}{Hình 1. Độ dài của đường cong trong không gian là giới hạn của độ dài các đường gấp khúc xấp xỉ.}
+Chú ý rằng cả hai công thức độ dài cung (1), (2) đều có thể viết gọn thành
+\[L=\int_a^b|\mathbf r'(t)|\,dt,\tag{3}\]
+vì đối với đường cong phẳng $\mathbf r(t)=f(t)\mathbf i+g(t)\mathbf j$,
+\[|\mathbf r'(t)|=|f'(t)\mathbf i+g'(t)\mathbf j|
+=\sqrt{[f'(t)]^2+[g'(t)]^2},\]
+còn đối với đường cong trong không gian $\mathbf r(t)=f(t)\mathbf i+g(t)\mathbf j+h(t)\mathbf k$,
+\[|\mathbf r'(t)|=|f'(t)\mathbf i+g'(t)\mathbf j+h'(t)\mathbf k|
+=\sqrt{[f'(t)]^2+[g'(t)]^2+[h'(t)]^2}.\]
+Ở §13.4, ta sẽ thấy nếu $\mathbf r(t)$ là vectơ vị trí của một vật chuyển động tại thời điểm $t$ thì $\mathbf r'(t)$ là vectơ vận tốc và $|\mathbf r'(t)|$ là tốc độ. Vì vậy, Công thức (3) nói rằng để tính quãng đường đi được, ta lấy tích phân của tốc độ.
+\ex{1} Tìm độ dài cung của đường xoắn ốc tròn có phương trình vectơ $\mathbf r(t)=\cos t\,\mathbf i+\sin t\,\mathbf j+t\mathbf k$ từ điểm $(1,0,0)$ đến điểm $(1,0,2\pi)$.
+\sol Vì $\mathbf r'(t)=-\sin t\,\mathbf i+\cos t\,\mathbf j+\mathbf k$, ta có
+\[|\mathbf r'(t)|=\sqrt{(-\sin t)^2+\cos^2t+1}=\sqrt2.\]
+Cung từ $(1,0,0)$ đến $(1,0,2\pi)$ được mô tả bởi khoảng tham số $0\le t\le2\pi$. Theo Công thức (3),
+\[L=\int_0^{2\pi}|\mathbf r'(t)|\,dt=\int_0^{2\pi}\sqrt2\,dt=2\sqrt2\,\pi.\]
+\fig[.34]{fig02}{Hình 2. Cung của đường xoắn ốc được tính độ dài trong Ví dụ 1.}
+Một đường cong $C$ có thể được biểu diễn bởi nhiều hàm vectơ. Chẳng hạn, đường bậc ba xoắn
+\[\mathbf r_1(t)=\langle t,t^2,t^3\rangle,\qquad1\le t\le2,\tag{4}\]
+cũng có thể được biểu diễn bởi hàm
+\[\mathbf r_2(u)=\langle e^u,e^{2u},e^{3u}\rangle,\qquad0\le u\le\ln2,\tag{5}\]
+trong đó các tham số $t$, $u$ liên hệ bởi $t=e^u$. Ta nói các phương trình (4), (5) là những phép tham số hóa của đường cong $C$. Nếu dùng Công thức (3) để tính độ dài $C$ theo (4) hoặc (5), ta đều được cùng kết quả. Đó là vì độ dài cung là một tính chất hình học của đường cong, nên không phụ thuộc vào phép tham số hóa được sử dụng.
+\section*{Hàm độ dài cung}
+Giả sử $C$ là đường cong được cho bởi hàm vectơ
+\[\mathbf r(t)=f(t)\mathbf i+g(t)\mathbf j+h(t)\mathbf k,\qquad a\le t\le b,\]
+trong đó $\mathbf r'$ liên tục và $C$ được đi qua đúng một lần khi $t$ tăng từ $a$ đến $b$. Ta định nghĩa \textbf{hàm độ dài cung} $s$ bởi
+\[s(t)=\int_a^t|\mathbf r'(u)|\,du
+=\int_a^t\sqrt{\left(\frac{dx}{du}\right)^2+
+\left(\frac{dy}{du}\right)^2+\left(\frac{dz}{du}\right)^2}\,du.\tag{6}\]
+(So sánh với Công thức (7) ở §10.2.) Như vậy, $s(t)$ là độ dài phần đường cong $C$ nằm giữa $\mathbf r(a)$ và $\mathbf r(t)$ (xem Hình 3). Lấy đạo hàm hai vế của (6) bằng Phần 1 của Định lý cơ bản của giải tích, ta được
+\[\frac{ds}{dt}=|\mathbf r'(t)|.\tag{7}\]
+\fig[.40]{fig03}{Hình 3. Hàm độ dài cung $s(t)$ đo độ dài trên $C$ từ $\mathbf r(a)$ đến $\mathbf r(t)$.}
+Tham số hóa đường cong theo độ dài cung thường hữu ích vì độ dài cung xuất phát tự nhiên từ hình dạng của đường cong và không phụ thuộc vào hệ tọa độ hay phép tham số hóa cụ thể. Nếu đường cong $\mathbf r(t)$ đã được cho theo tham số $t$ và $s(t)$ là hàm độ dài cung trong (6), ta có thể giải tìm $t$ như một hàm của $s$: $t=t(s)$. Sau đó, tham số hóa lại đường cong theo $s$ bằng cách thay $t$: $\mathbf r=\mathbf r(t(s))$. Chẳng hạn, nếu $s=3$ thì $\mathbf r(t(3))$ là vectơ vị trí của điểm cách điểm đầu một đoạn dài $3$ đơn vị, tính dọc theo đường cong.
+\ex{2} Tham số hóa lại đường xoắn ốc $\mathbf r(t)=\cos t\,\mathbf i+\sin t\,\mathbf j+t\mathbf k$ theo độ dài cung đo từ $(1,0,0)$ theo chiều $t$ tăng.
+\sol Điểm đầu $(1,0,0)$ ứng với $t=0$. Từ Ví dụ 1,
+\[\frac{ds}{dt}=|\mathbf r'(t)|=\sqrt2,\]
+nên
+\[s=s(t)=\int_0^t|\mathbf r'(u)|\,du=\int_0^t\sqrt2\,du=\sqrt2\,t.\]
+Vì vậy, $t=s/\sqrt2$. Thay $t$ vào, ta được phép tham số hóa lại cần tìm:
+\[\mathbf r(t(s))=\cos(s/\sqrt2)\mathbf i+\sin(s/\sqrt2)\mathbf j+(s/\sqrt2)\mathbf k.\]
+\section*{Độ cong}
+Một phép tham số hóa $\mathbf r(t)$ được gọi là \textbf{trơn} trên khoảng $I$ nếu $\mathbf r'$ liên tục và $\mathbf r'(t)\ne\mathbf0$ trên $I$. Một đường cong được gọi là \textbf{trơn} nếu có một phép tham số hóa trơn. Đường cong trơn không có góc nhọn hay điểm nhọn; khi vectơ tiếp tuyến đổi hướng, sự thay đổi ấy diễn ra liên tục.
+
+Nếu $C$ là đường cong trơn được xác định bởi hàm vectơ $\mathbf r$, nhớ rằng vectơ tiếp tuyến đơn vị
+\[\mathbf T(t)=\frac{\mathbf r'(t)}{|\mathbf r'(t)|}\]
+chỉ hướng của đường cong. Hình 4 cho thấy $\mathbf T(t)$ đổi hướng rất chậm khi $C$ gần thẳng, nhưng đổi hướng nhanh hơn khi $C$ uốn hoặc xoắn mạnh hơn.
+\fig[.43]{fig04}{Hình 4. Các vectơ tiếp tuyến đơn vị tại những điểm cách đều nhau trên $C$.}
+\textbf{Độ cong} của $C$ tại một điểm đo mức độ đổi hướng của đường cong tại điểm ấy. Cụ thể, ta định nghĩa nó là độ lớn của tốc độ biến thiên của vectơ tiếp tuyến đơn vị theo độ dài cung. (Dùng độ dài cung để định nghĩa không phụ thuộc vào phép tham số hóa.) Vì vectơ tiếp tuyến đơn vị có độ dài không đổi, chỉ sự đổi hướng đóng góp vào tốc độ biến thiên của $\mathbf T$.
+
+\textbf{8. Định nghĩa.} Độ cong của đường cong là
+\[\kappa=\left|\frac{d\mathbf T}{ds}\right|,\tag{8}\]
+trong đó $\mathbf T$ là vectơ tiếp tuyến đơn vị.
+
+Tính độ cong sẽ dễ hơn nếu biểu diễn theo tham số $t$ thay vì $s$. Dùng quy tắc hàm hợp (Công thức 6 của Định lý 3 ở §13.2),
+\[\frac{d\mathbf T}{dt}=\frac{d\mathbf T}{ds}\frac{ds}{dt}
+\quad\Longrightarrow\quad
+\kappa=\left|\frac{d\mathbf T}{ds}\right|
+=\left|\frac{d\mathbf T/dt}{ds/dt}\right|.\]
+Nhưng $ds/dt=|\mathbf r'(t)|$ theo (7), nên
+\[\kappa(t)=\frac{|\mathbf T'(t)|}{|\mathbf r'(t)|}.\tag{9}\]
+\ex{3} Chứng minh rằng độ cong của đường tròn bán kính $a$ bằng $1/a$.
+\sol Có thể chọn đường tròn tâm tại gốc tọa độ và tham số hóa bởi
+\[\mathbf r(t)=a\cos t\,\mathbf i+a\sin t\,\mathbf j.\]
+Khi đó,
+\[\mathbf r'(t)=-a\sin t\,\mathbf i+a\cos t\,\mathbf j,
+\qquad|\mathbf r'(t)|=a,\]
+nên
+\[\mathbf T(t)=\frac{\mathbf r'(t)}{|\mathbf r'(t)|}
+=-\sin t\,\mathbf i+\cos t\,\mathbf j,\]
+và
+\[\mathbf T'(t)=-\cos t\,\mathbf i-\sin t\,\mathbf j.\]
+Do đó $|\mathbf T'(t)|=1$, và theo (9),
+\[\kappa(t)=\frac{|\mathbf T'(t)|}{|\mathbf r'(t)|}=\frac1a.\]
+Kết quả Ví dụ 3 cho thấy đường tròn nhỏ có độ cong lớn, còn đường tròn lớn có độ cong nhỏ, phù hợp với trực giác. Từ định nghĩa, cũng thấy ngay độ cong của đường thẳng luôn bằng $0$ vì vectơ tiếp tuyến là hằng.
+
+Mặc dù có thể dùng (9) trong mọi trường hợp để tính độ cong, công thức trong định lý sau thường thuận tiện hơn.
+
+\textbf{10. Định lý.} Độ cong của đường cong được cho bởi hàm vectơ $\mathbf r$ là
+\[\kappa(t)=\frac{|\mathbf r'(t)\times\mathbf r''(t)|}{|\mathbf r'(t)|^3}.\tag{10}\]
+\textit{Chứng minh.} Vì $\mathbf T=\mathbf r'/|\mathbf r'|$ và $|\mathbf r'|=ds/dt$, ta có
+\[\mathbf r'=|\mathbf r'|\mathbf T=\frac{ds}{dt}\mathbf T.\]
+Quy tắc đạo hàm tích (Công thức 3 của Định lý 3 ở §13.2) cho
+\[\mathbf r''=\frac{d^2s}{dt^2}\mathbf T+\frac{ds}{dt}\mathbf T'.\]
+Dùng $\mathbf T\times\mathbf T=\mathbf0$ (xem Ví dụ 2 ở §12.4), ta được
+\[\mathbf r'\times\mathbf r''=\left(\frac{ds}{dt}\right)^2(\mathbf T\times\mathbf T').\]
+Vì $|\mathbf T(t)|=1$ với mọi $t$, $\mathbf T$ và $\mathbf T'$ trực giao theo Định lý 4 ở §13.2. Theo Định lý 9 ở §12.4,
+\[\begin{aligned}
+|\mathbf r'\times\mathbf r''|
+&=\left(\frac{ds}{dt}\right)^2|\mathbf T\times\mathbf T'|\\
+&=\left(\frac{ds}{dt}\right)^2|\mathbf T||\mathbf T'|
+=\left(\frac{ds}{dt}\right)^2|\mathbf T'|.
+\end{aligned}\]
+Do đó,
+\[|\mathbf T'|=\frac{|\mathbf r'\times\mathbf r''|}{(ds/dt)^2}
+=\frac{|\mathbf r'\times\mathbf r''|}{|\mathbf r'|^2},\]
+và
+\[\kappa=\frac{|\mathbf T'|}{|\mathbf r'|}
+=\frac{|\mathbf r'\times\mathbf r''|}{|\mathbf r'|^3}.\qquad\square\]
+\ex{4} Tìm độ cong của đường bậc ba xoắn $\mathbf r(t)=\langle t,t^2,t^3\rangle$ tại điểm tổng quát và tại $(0,0,0)$.
+\sol Trước hết, tính các đại lượng cần thiết:
+\[\mathbf r'(t)=\langle1,2t,3t^2\rangle,\qquad\mathbf r''(t)=\langle0,2,6t\rangle,\]
+\[|\mathbf r'(t)|=\sqrt{1+4t^2+9t^4},\]
+\[\mathbf r'(t)\times\mathbf r''(t)
+=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\1&2t&3t^2\\0&2&6t\end{vmatrix}
+=6t^2\mathbf i-6t\mathbf j+2\mathbf k,\]
+\[|\mathbf r'(t)\times\mathbf r''(t)|=\sqrt{36t^4+36t^2+4}
+=2\sqrt{9t^4+9t^2+1}.\]
+Theo Định lý 10,
+\[\kappa(t)=\frac{|\mathbf r'(t)\times\mathbf r''(t)|}{|\mathbf r'(t)|^3}
+=\frac{2\sqrt{1+9t^2+9t^4}}{(1+4t^2+9t^4)^{3/2}}.\]
+Tại gốc tọa độ, ứng với $t=0$, độ cong là $\kappa(0)=2$.
+
+Trong trường hợp đặc biệt của đường cong phẳng $y=f(x)$, chọn $x$ làm tham số và viết $\mathbf r(x)=x\mathbf i+f(x)\mathbf j$. Khi đó $\mathbf r'(x)=\mathbf i+f'(x)\mathbf j$ và $\mathbf r''(x)=f''(x)\mathbf j$. Vì $\mathbf i\times\mathbf j=\mathbf k$, $\mathbf j\times\mathbf j=\mathbf0$, suy ra $\mathbf r'(x)\times\mathbf r''(x)=f''(x)\mathbf k$. Đồng thời, $|\mathbf r'(x)|=\sqrt{1+[f'(x)]^2}$, nên theo Định lý 10,
+\[\kappa(x)=\frac{|f''(x)|}{[1+(f'(x))^2]^{3/2}}.\tag{11}\]
+\ex{5} Tìm độ cong của parabol $y=x^2$ tại các điểm $(0,0)$, $(1,1)$ và $(2,4)$.
+\sol Vì $y'=2x$, $y''=2$, Công thức (11) cho
+\[\kappa(x)=\frac{|y''|}{[1+(y')^2]^{3/2}}
+=\frac2{(1+4x^2)^{3/2}}.\]
+Độ cong tại $(0,0)$ là $\kappa(0)=2$. Tại $(1,1)$, $\kappa(1)=2/5^{3/2}\approx0.18$. Tại $(2,4)$, $\kappa(2)=2/17^{3/2}\approx0.03$. Từ biểu thức của $\kappa(x)$ hoặc đồ thị ở Hình 5, thấy rằng $\kappa(x)\to0$ khi $x\to\pm\infty$. Điều này tương ứng với việc parabol có vẻ gần như thẳng khi $x\to\pm\infty$.
+\fig[.38]{fig05}{Hình 5. Parabol $y=x^2$ và hàm độ cong $y=\kappa(x)$.}
+\section*{Vectơ pháp tuyến và vectơ trùng pháp tuyến}
+Tại một điểm trên đường cong trơn trong không gian $\mathbf r(t)$, có nhiều vectơ trực giao với vectơ tiếp tuyến đơn vị $\mathbf T(t)$. Ta chọn một vectơ bằng cách chú ý rằng vì $|\mathbf T(t)|=1$ với mọi $t$ nên $\mathbf T(t)\cdot\mathbf T'(t)=0$ theo Định lý 4 ở §13.2; do đó $\mathbf T'(t)$ trực giao với $\mathbf T(t)$. Chú ý rằng thông thường bản thân $\mathbf T'(t)$ không phải vectơ đơn vị. Tuy nhiên, tại mỗi điểm có $\kappa\ne0$, ta định nghĩa \textbf{vectơ pháp tuyến chính đơn vị} $\mathbf N(t)$ (hay gọi ngắn gọn là \textbf{pháp tuyến đơn vị}) bởi
+\[\mathbf N(t)=\frac{\mathbf T'(t)}{|\mathbf T'(t)|}.\]
+Có thể xem vectơ pháp tuyến đơn vị là vectơ chỉ hướng mà đường cong đang uốn về tại mỗi điểm. Vectơ
+\[\mathbf B(t)=\mathbf T(t)\times\mathbf N(t)\]
+được gọi là \textbf{vectơ trùng pháp tuyến}. Nó vuông góc với cả $\mathbf T$ lẫn $\mathbf N$ và cũng là một vectơ đơn vị (xem Hình 6).
+\fig[.38]{fig06}{Hình 6. Các vectơ $\mathbf T$, $\mathbf N$, $\mathbf B$.}
+\ex{6} Tìm các vectơ pháp tuyến đơn vị và trùng pháp tuyến của đường xoắn ốc tròn
+\[\mathbf r(t)=\cos t\,\mathbf i+\sin t\,\mathbf j+t\mathbf k.\]
+\sol Trước hết, tính các đại lượng cần thiết cho vectơ pháp tuyến đơn vị:
+\[\mathbf r'(t)=-\sin t\,\mathbf i+\cos t\,\mathbf j+\mathbf k,
+\qquad|\mathbf r'(t)|=\sqrt2,\]
+\[\mathbf T(t)=\frac{\mathbf r'(t)}{|\mathbf r'(t)|}
+=\frac1{\sqrt2}(-\sin t\,\mathbf i+\cos t\,\mathbf j+\mathbf k),\]
+\[\mathbf T'(t)=\frac1{\sqrt2}(-\cos t\,\mathbf i-\sin t\,\mathbf j),
+\qquad|\mathbf T'(t)|=\frac1{\sqrt2},\]
+\[\mathbf N(t)=\frac{\mathbf T'(t)}{|\mathbf T'(t)|}
+=-\cos t\,\mathbf i-\sin t\,\mathbf j
+=\langle-\cos t,-\sin t,0\rangle.\]
+Như vậy, vectơ pháp tuyến đơn vị tại mỗi điểm trên đường xoắn ốc nằm ngang và hướng về trục $z$. Vectơ trùng pháp tuyến là
+\[\mathbf B(t)=\mathbf T(t)\times\mathbf N(t)
+=\frac1{\sqrt2}
+\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\-\sin t&\cos t&1\\-\cos t&-\sin t&0\end{vmatrix}
+=\frac1{\sqrt2}\langle\sin t,-\cos t,1\rangle.\]
+Hình 7 minh họa Ví dụ 6 bằng các vectơ $\mathbf T$, $\mathbf N$, $\mathbf B$ tại hai vị trí trên đường xoắn ốc. Nói chung, các vectơ $\mathbf T$, $\mathbf N$, $\mathbf B$ xuất phát từ các điểm trên đường cong tạo thành một hệ vectơ trực giao, gọi là \textbf{hệ TNB}, chuyển động dọc theo đường cong khi $t$ thay đổi. Hệ TNB đóng vai trò quan trọng trong ngành toán học gọi là \textbf{hình học vi phân} và trong ứng dụng vào chuyển động của tàu vũ trụ.
+\fig[.23]{fig07}{Hình 7. Hệ TNB tại hai vị trí trên đường xoắn ốc.}
+\ex{7} Tìm các vectơ tiếp tuyến đơn vị, pháp tuyến đơn vị, trùng pháp tuyến và độ cong của đường cong $\mathbf r(t)=\langle t,\sqrt2\ln t,1/t\rangle$ tại điểm $(1,0,1)$.
+\sol Trước hết, tìm $\mathbf T$, $\mathbf T'$ theo $t$:
+\[\mathbf r'(t)=\langle1,\sqrt2/t,-1/t^2\rangle,\]
+\[\begin{aligned}
+|\mathbf r'(t)|&=\sqrt{1+\frac2{t^2}+\frac1{t^4}}
+=\frac1{t^2}\sqrt{t^4+2t^2+1}\\
+&=\frac1{t^2}\sqrt{(t^2+1)^2}
+=\frac1{t^2}(t^2+1)\qquad\text{(vì }t^2+1>0\text{),}
+\end{aligned}\]
+\[\mathbf T(t)=\frac{\mathbf r'(t)}{|\mathbf r'(t)|}
+=\frac{t^2}{t^2+1}\left\langle1,\frac{\sqrt2}t,-\frac1{t^2}\right\rangle
+=\frac1{t^2+1}\langle t^2,\sqrt2t,-1\rangle.\]
+Dùng Công thức 3 của Định lý 3 ở §13.2 để lấy đạo hàm $\mathbf T$:
+\[\mathbf T'(t)=\frac{-2t}{(t^2+1)^2}\langle t^2,\sqrt2t,-1\rangle
++\frac1{t^2+1}\langle2t,\sqrt2,0\rangle.\]
+Điểm $(1,0,1)$ ứng với $t=1$, do đó
+\[\mathbf T(1)=\frac12\langle1,\sqrt2,-1\rangle,\]
+\[\mathbf T'(1)=-\frac12\langle1,\sqrt2,-1\rangle
++\frac12\langle2,\sqrt2,0\rangle
+=\frac12\langle1,0,1\rangle,\]
+\[\mathbf N(1)=\frac{\mathbf T'(1)}{|\mathbf T'(1)|}
+=\frac{\frac12\langle1,0,1\rangle}{\frac12\sqrt{1+0+1}}
+=\frac1{\sqrt2}\langle1,0,1\rangle,\]
+\[\mathbf B(1)=\mathbf T(1)\times\mathbf N(1)
+=\frac1{2\sqrt2}\langle\sqrt2,-2,-\sqrt2\rangle
+=\frac12\langle1,-\sqrt2,-1\rangle.\]
+Theo (9), độ cong là
+\[\kappa(1)=\frac{|\mathbf T'(1)|}{|\mathbf r'(1)|}
+=\frac{\sqrt2/2}{2}=\frac{\sqrt2}4.\]
+Cũng có thể dùng Định lý 10 để tính $\kappa(1)$; bạn có thể kiểm tra rằng kết quả vẫn như vậy.
+
+Mặt phẳng được xác định bởi các vectơ pháp tuyến và trùng pháp tuyến $\mathbf N$, $\mathbf B$ tại điểm $P$ trên đường cong $C$ được gọi là \textbf{mặt phẳng pháp tuyến} của $C$ tại $P$. Nó gồm tất cả các đường thẳng qua $P$ và trực giao với vectơ tiếp tuyến $\mathbf T$. Mặt phẳng được xác định bởi các vectơ $\mathbf T$, $\mathbf N$ được gọi là \textbf{mặt phẳng mật tiếp} của $C$ tại $P$ (xem Hình 8). Tên gọi xuất phát từ tiếng Latinh \textit{osculum}, nghĩa là “nụ hôn”. Đây là mặt phẳng gần với việc chứa phần đường cong lân cận $P$ nhất. (Với đường cong phẳng, mặt phẳng mật tiếp chính là mặt phẳng chứa đường cong.)
+\fig[.42]{fig08}{Hình 8. Mặt phẳng pháp tuyến (normal plane) chứa $\mathbf N$, $\mathbf B$; mặt phẳng mật tiếp (osculating plane) chứa $\mathbf T$, $\mathbf N$.}
+\textbf{Đường tròn cong}, hay \textbf{đường tròn mật tiếp}, của $C$ tại $P$ là đường tròn trong mặt phẳng mật tiếp, đi qua $P$, có bán kính $1/\kappa$ và tâm cách $P$ một khoảng $1/\kappa$ theo hướng vectơ $\mathbf N$. Tâm của đường tròn được gọi là \textbf{tâm cong} của $C$ tại $P$. Có thể xem đường tròn cong là đường tròn mô tả tốt nhất dáng điệu của $C$ gần $P$: nó có cùng tiếp tuyến, pháp tuyến và độ cong tại $P$. Hình 9 minh họa hai đường tròn cong của một đường cong phẳng.
+\fig[.42]{fig09}{Hình 9. Hai đường tròn cong của một đường cong phẳng.}
+\ex{8} Tìm phương trình của mặt phẳng pháp tuyến và mặt phẳng mật tiếp của đường xoắn ốc trong Ví dụ 6 tại điểm $P(0,1,\pi/2)$.
+\sol Điểm $P$ ứng với $t=\pi/2$, và mặt phẳng pháp tuyến tại đó có vectơ pháp tuyến $\mathbf r'(\pi/2)=\langle-1,0,1\rangle$, nên phương trình là
+\[-(x-0)+0(y-1)+(z-\pi/2)=0,
+\qquad\text{hay}\qquad z=x+\frac\pi2.\]
+Mặt phẳng mật tiếp tại $P$ chứa các vectơ $\mathbf T$, $\mathbf N$, nên một vectơ pháp tuyến của nó là $\mathbf T\times\mathbf N=\mathbf B$. Theo Ví dụ 6,
+\[\mathbf B(t)=\frac1{\sqrt2}\langle\sin t,-\cos t,1\rangle,
+\qquad\mathbf B\left(\frac\pi2\right)=\left\langle\frac1{\sqrt2},0,\frac1{\sqrt2}\right\rangle.\]
+Vectơ $\langle1,0,1\rangle$ song song với $\mathbf B(\pi/2)$, nên cũng pháp tuyến với mặt phẳng mật tiếp. Vì vậy, phương trình của mặt phẳng mật tiếp là
+\[(x-0)+0(y-1)+(z-\pi/2)=0,
+\qquad\text{hay}\qquad z=-x+\frac\pi2.\]
+\fig[.44]{fig10}{Hình 10. Đường xoắn ốc và mặt phẳng mật tiếp trong Ví dụ 8.}
+\ex{9} Tìm và vẽ đường tròn mật tiếp của parabol $y=x^2$ tại gốc tọa độ.
+\sol Theo Ví dụ 5, độ cong tại gốc tọa độ là $\kappa(0)=2$, nên bán kính đường tròn mật tiếp là $1/\kappa=1/2$. Đi theo hướng $\mathbf N=\langle0,1\rangle$ một khoảng ấy (vectơ tiếp tuyến nằm ngang tại gốc tọa độ nên vectơ pháp tuyến thẳng đứng), ta đến tâm cong $(0,1/2)$. Vì vậy, phương trình của đường tròn cong là
+\[x^2+\left(y-\frac12\right)^2=\frac14.\]
+Đường tròn được vẽ ở Hình 11.
+\fig[.38]{fig11}{Hình 11. Đường tròn mật tiếp (osculating circle) và parabol có dáng uốn tương tự ở gốc tọa độ.}
+Sau đây là các công thức tổng hợp về vectơ tiếp tuyến đơn vị, pháp tuyến đơn vị, trùng pháp tuyến và độ cong:
+\[\mathbf T(t)=\frac{\mathbf r'(t)}{|\mathbf r'(t)|},
+\qquad\mathbf N(t)=\frac{\mathbf T'(t)}{|\mathbf T'(t)|},
+\qquad\mathbf B(t)=\mathbf T(t)\times\mathbf N(t),\]
+\[\kappa=\left|\frac{d\mathbf T}{ds}\right|
+=\frac{|\mathbf T'(t)|}{|\mathbf r'(t)|}
+=\frac{|\mathbf r'(t)\times\mathbf r''(t)|}{|\mathbf r'(t)|^3}.\]
+\section*{Độ xoắn}
+Độ cong $\kappa=|d\mathbf T/ds|$ tại điểm $P$ trên đường cong $C$ cho biết đường cong “uốn” mạnh đến mức nào. Vì $\mathbf T$ là vectơ pháp tuyến của mặt phẳng pháp tuyến, $d\mathbf T/ds$ cho biết mặt phẳng pháp tuyến thay đổi như thế nào khi $P$ chuyển động dọc $C$. [Chú ý $d\mathbf T/ds$ song song với $\mathbf N$ (Bài tập 63), nên khi $P$ chuyển động dọc $C$, vectơ tiếp tuyến tại $P$ quay về phía $\mathbf N$. Một đường cong trong không gian cũng có thể nhô lên hoặc “xoắn” ra khỏi mặt phẳng mật tiếp tại $P$.] Vì $\mathbf B$ pháp tuyến với mặt phẳng mật tiếp, $d\mathbf B/ds$ cho thông tin về sự thay đổi của mặt phẳng mật tiếp khi $P$ chuyển động dọc $C$ (xem Hình 12).
+\fig[.39]{fig12}{Hình 12. Sự thay đổi của các vectơ trong hệ TNB dọc đường cong.}
+Trong Bài tập 65, bạn được yêu cầu chứng minh rằng $d\mathbf B/ds$ song song với $\mathbf N$. Vì vậy, tồn tại một vô hướng $\tau$ sao cho
+\[\frac{d\mathbf B}{ds}=-\tau\mathbf N.\tag{12}\]
+(Theo quy ước, người ta dùng dấu trừ trong (12).) Số $\tau$ được gọi là \textbf{độ xoắn} của $C$ tại $P$. Lấy tích vô hướng hai vế (12) với $\mathbf N$ và dùng $\mathbf N\cdot\mathbf N=1$, ta được định nghĩa sau.
+
+\textbf{13. Định nghĩa.} Độ xoắn của đường cong là
+\[\tau=-\frac{d\mathbf B}{ds}\cdot\mathbf N.\tag{13}\]
+Về trực giác, độ xoắn $\tau$ tại điểm $P$ đo mức độ đường cong “xoắn” tại $P$. Nếu $\tau$ dương, đường cong xoắn ra khỏi mặt phẳng mật tiếp tại $P$ theo hướng vectơ trùng pháp tuyến $\mathbf B$; nếu $\tau$ âm, nó xoắn theo hướng ngược lại.
+
+Độ xoắn dễ tính hơn khi được biểu diễn theo tham số $t$ thay vì $s$. Dùng quy tắc hàm hợp,
+\[\frac{d\mathbf B}{dt}=\frac{d\mathbf B}{ds}\frac{ds}{dt},
+\qquad\text{nên}\qquad
+\frac{d\mathbf B}{ds}=\frac{d\mathbf B/dt}{ds/dt}
+=\frac{\mathbf B'(t)}{|\mathbf r'(t)|}.\]
+Theo Định nghĩa 13,
+\[\tau(t)=-\frac{\mathbf B'(t)\cdot\mathbf N(t)}{|\mathbf r'(t)|}.\tag{14}\]
+\ex{10} Tìm độ xoắn của đường xoắn ốc $\mathbf r(t)=\langle\cos t,\sin t,t\rangle$.
+\sol Trong Ví dụ 6, ta đã tính $ds/dt=|\mathbf r'(t)|=\sqrt2$, $\mathbf N(t)=\langle-\cos t,-\sin t,0\rangle$ và $\mathbf B(t)=(1/\sqrt2)\langle\sin t,-\cos t,1\rangle$. Khi đó $\mathbf B'(t)=(1/\sqrt2)\langle\cos t,\sin t,0\rangle$, và (14) cho
+\[\begin{aligned}
+\tau(t)&=-\frac{\mathbf B'(t)\cdot\mathbf N(t)}{|\mathbf r'(t)|}\\
+&=-\frac12\langle\cos t,\sin t,0\rangle\cdot\langle-\cos t,-\sin t,0\rangle
+=\frac12.
+\end{aligned}\]
+Hình 13 biểu diễn đường tròn đơn vị $\mathbf r(t)=\langle\cos t,\sin t,0\rangle$ trong mặt phẳng $xy$, còn Hình 14 biểu diễn đường xoắn ốc ở Ví dụ 10. Cả hai đều có độ cong không đổi, nhưng đường tròn có độ xoắn không đổi bằng $0$, còn đường xoắn ốc có độ xoắn không đổi bằng $1/2$. Có thể hình dung đường tròn uốn ở mỗi điểm nhưng không xoắn, trong khi đường xoắn ốc vừa uốn vừa xoắn lên tại mỗi điểm.
+\fig[.43]{fig13}{Hình 13. Đường tròn đơn vị: $\kappa=1$, $\tau=0$.}
+\fig[.43]{fig14}{Hình 14. Đường xoắn ốc: $\kappa=1/2$, $\tau=1/2$.}
+Có thể chứng minh rằng, dưới một số điều kiện nhất định, hình dạng của đường cong trong không gian được xác định hoàn toàn bởi các giá trị độ cong và độ xoắn tại từng điểm.
+
+Định lý sau cho công thức thường thuận tiện hơn để tính độ xoắn; Bài tập 72 phác thảo một cách chứng minh.
+
+\textbf{15. Định lý.} Độ xoắn của đường cong được cho bởi hàm vectơ $\mathbf r$ là
+\[\tau(t)=\frac{[\mathbf r'(t)\times\mathbf r''(t)]\cdot\mathbf r'''(t)}
+{|\mathbf r'(t)\times\mathbf r''(t)|^2}.\tag{15}\]
+Trong các Bài tập 68–70, bạn được yêu cầu dùng Định lý 15 để tính độ xoắn của một đường cong.
+
+\bigskip
+\section*{13.3 — Bài tập}
+\group{1–2.} (a) Dùng Công thức (2) để tính độ dài đoạn thẳng đã cho.
+
+(b) Tính độ dài bằng công thức khoảng cách và so sánh với kết quả câu (a).
+\bt{1} $\mathbf r(t)=\langle3-t,2t,4t+1\rangle$, $1\le t\le3$.
+\bt{2} $\mathbf r(t)=(t+2)\mathbf i-t\mathbf j+(3t-5)\mathbf k$, $-1\le t\le2$.
+\group{3–8.} Tìm độ dài đường cong.
+\bt{3} $\mathbf r(t)=\langle t,3\cos t,3\sin t\rangle$, $-5\le t\le5$.
+\bt{4} $\mathbf r(t)=\langle2t,t^2,\frac13t^3\rangle$, $0\le t\le1$.
+\bt{5} $\mathbf r(t)=\sqrt2\,t\mathbf i+e^t\mathbf j+e^{-t}\mathbf k$, $0\le t\le1$.
+\bt{6} $\mathbf r(t)=\cos t\,\mathbf i+\sin t\,\mathbf j+\ln(\cos t)\mathbf k$, $0\le t\le\pi/4$.
+\bt{7} $\mathbf r(t)=\mathbf i+t^2\mathbf j+t^3\mathbf k$, $0\le t\le1$.
+\bt{8} $\mathbf r(t)=t^2\mathbf i+9t\mathbf j+4t^{3/2}\mathbf k$, $1\le t\le4$.
+\group{9–11.} Tìm độ dài đường cong, chính xác đến bốn chữ số thập phân. (Dùng máy tính cầm tay hoặc máy tính để tính gần đúng tích phân.)
+\bt{9} $\mathbf r(t)=\langle t^2,t^3,t^4\rangle$, $0\le t\le2$.
+\bt{10} $\mathbf r(t)=\langle t,e^{-t},te^{-t}\rangle$, $1\le t\le3$.
+\bt{11} $\mathbf r(t)=\langle\cos\pi t,2t,\sin2\pi t\rangle$, từ $(1,0,0)$ đến $(1,4,0)$.
+\bt{12} Vẽ đường cong có phương trình tham số $x=\sin t$, $y=\sin2t$, $z=\sin3t$. Tìm tổng độ dài của đường cong, chính xác đến bốn chữ số thập phân. (Dùng công nghệ.)
+\bt{13} Gọi $C$ là đường giao của mặt trụ parabol $x^2=2y$ và mặt $3z=xy$. Tìm độ dài chính xác của $C$ từ gốc tọa độ đến điểm $(6,18,36)$.
+\bt{14} Tìm độ dài đường giao của mặt trụ $4x^2+y^2=4$ và mặt phẳng $x+y+z=2$, chính xác đến bốn chữ số thập phân. (Dùng công nghệ.)
+\group{15–16.} (a) Tìm hàm độ dài cung đo từ điểm $P$ theo chiều $t$ tăng, rồi tham số hóa lại đường cong theo độ dài cung bắt đầu từ $P$.
+
+(b) Tìm điểm cách $P$ một đoạn dài $4$ đơn vị dọc theo đường cong, theo chiều $t$ tăng.
+\bt{15} $\mathbf r(t)=(5-t)\mathbf i+(4t-3)\mathbf j+3t\mathbf k$, $P(4,1,3)$.
+\bt{16} $\mathbf r(t)=e^t\sin t\,\mathbf i+e^t\cos t\,\mathbf j+\sqrt2e^t\mathbf k$, $P(0,1,\sqrt2)$.
+\bt{17} Giả sử bạn bắt đầu tại $(0,0,3)$ và đi $5$ đơn vị dọc theo đường cong $x=3\sin t$, $y=4t$, $z=3\cos t$ theo chiều dương. Bây giờ bạn ở đâu?
+\bt{18} Tham số hóa lại đường cong
+\[\mathbf r(t)=\left(\frac2{t^2+1}-1\right)\mathbf i+\frac{2t}{t^2+1}\mathbf j\]
+theo độ dài cung đo từ $(1,0)$ theo chiều $t$ tăng. Viết phép tham số hóa lại ở dạng đơn giản nhất. Bạn có thể kết luận gì về đường cong?
+\group{19–24.} (a) Tìm các vectơ tiếp tuyến đơn vị và pháp tuyến đơn vị $\mathbf T(t)$, $\mathbf N(t)$.
+
+(b) Dùng Công thức (9) để tìm độ cong.
+\bt{19} $\mathbf r(t)=\langle t^2,\sin t-t\cos t,\cos t+t\sin t\rangle$, $t>0$.
+\bt{20} $\mathbf r(t)=\langle5\sin t,t,5\cos t\rangle$.
+\bt{21} $\mathbf r(t)=\langle t,t^2,4\rangle$.
+\bt{22} $\mathbf r(t)=\langle t,t,\frac12t^2\rangle$.
+\bt{23} $\mathbf r(t)=\langle t,\frac12t^2,t^2\rangle$.
+\bt{24} $\mathbf r(t)=\langle\sqrt2t,e^t,e^{-t}\rangle$.
+\group{25–27.} Dùng Định lý 10 để tìm độ cong.
+\bt{25} $\mathbf r(t)=t^3\mathbf j+t^2\mathbf k$.
+\bt{26} $\mathbf r(t)=t\mathbf i+t^2\mathbf j+e^t\mathbf k$.
+\bt{27} $\mathbf r(t)=\sqrt6\,t^2\mathbf i+2t\mathbf j+2t^3\mathbf k$.
+\bt{28} Tìm độ cong của $\mathbf r(t)=\langle t^2,\ln t,t\ln t\rangle$ tại $(1,0,0)$.
+\bt{29} Tìm độ cong của $\mathbf r(t)=\langle t,t^2,t^3\rangle$ tại $(1,1,1)$.
+\bt{30} Vẽ đường cong có phương trình tham số $x=\cos t$, $y=\sin t$, $z=\sin5t$ và tìm độ cong tại $(1,0,0)$. (Dùng công cụ đồ thị.)
+\group{31–33.} Dùng Công thức (11) để tìm độ cong.
+\bt{31} $y=x^4$.
+\bt{32} $y=\tan x$.
+\bt{33} $y=xe^x$.
+\group{34–35.} Đường cong có độ cong lớn nhất tại điểm nào? Độ cong thay đổi thế nào khi $x\to\infty$?
+\bt{34} $y=\ln x$.
+\bt{35} $y=e^x$.
+\bt{36} Tìm phương trình của một parabol có độ cong bằng $4$ tại gốc tọa độ.
+\bt{37} (a) Độ cong của đường cong $C$ trong hình lớn hơn tại $P$ hay tại $Q$? Giải thích.
+
+(b) Ước lượng độ cong tại $P$, $Q$ bằng cách phác họa các đường tròn mật tiếp tại những điểm ấy.
+\fig[.51]{ex37}{Hình dùng trong Bài tập 37.}
+\group{38–39.} Dùng máy tính đồ thị hoặc máy tính để vẽ cả đường cong lẫn hàm độ cong $\kappa(x)$ trên cùng một màn hình. Đồ thị của $\kappa$ có đúng như bạn dự đoán không?
+\bt{38} $y=x^4-2x^2$.
+\bt{39} $y=x^{-2}$.
+\group{40–41.} Dùng hệ đại số máy tính để tính hàm độ cong $\kappa(t)$. Sau đó vẽ đường cong trong không gian và hàm độ cong. Nhận xét cách độ cong phản ánh hình dạng của đường cong.
+\bt{40} $\mathbf r(t)=\langle t-\sin t,1-\cos t,4\cos(t/2)\rangle$, $0\le t\le8\pi$.
+\bt{41} $\mathbf r(t)=\langle te^t,e^{-t},\sqrt2t\rangle$, $-5\le t\le5$.
+\group{42–43.} Trong mỗi hình có hai đồ thị $a$, $b$. Một là đường cong $y=f(x)$, đường kia là đồ thị hàm độ cong $y=\kappa(x)$. Nhận dạng từng đồ thị và giải thích lựa chọn.
+\bt{42}
+\fig[.35]{ex42}{Hình dùng trong Bài tập 42.}
+\bt{43}
+\fig[.35]{ex43}{Hình dùng trong Bài tập 43.}
+\bt{44} (a) Vẽ đường cong $\mathbf r(t)=\langle\sin3t,\sin2t,\sin3t\rangle$. Có vẻ độ cong đạt cực đại địa phương hoặc giá trị lớn nhất tại bao nhiêu điểm trên đường cong?
+
+(b) Dùng hệ đại số máy tính để tìm và vẽ hàm độ cong. Đồ thị này có xác nhận kết luận ở câu (a) không?
+\bt{45} Đồ thị của $\mathbf r(t)=\langle t-\frac32\sin t,1-\frac32\cos t,t\rangle$ được vẽ ở Hình 13(b) trong §13.1. Bạn nghĩ độ cong lớn nhất ở đâu? Dùng hệ đại số máy tính để tìm và vẽ hàm độ cong. Độ cong lớn nhất tại những giá trị $t$ nào?
+\group{46–49. Độ cong của đường cong phẳng tham số.} Độ cong của đường cong phẳng tham số $x=f(t)$, $y=g(t)$ được cho bởi
+\[\kappa=\frac{|\dot x\ddot y-\dot y\ddot x|}
+{[\dot x^2+\dot y^2]^{3/2}},\]
+trong đó các dấu chấm chỉ đạo hàm theo $t$.
+\bt{46} Dùng Định lý 10 để chứng minh công thức độ cong đã cho.
+\bt{47} Tìm độ cong của đường cong $x=t^2$, $y=t^3$.
+\bt{48} Tìm độ cong của đường cong $x=a\cos\omega t$, $y=b\sin\omega t$.
+\bt{49} Tìm độ cong của đường cong $x=e^t\cos t$, $y=e^t\sin t$.
+\bt{50} Xét độ cong tại $x=0$ của mỗi hàm trong họ $f(x)=e^{cx}$. Với những hàm nào, $\kappa(0)$ lớn nhất?
+\group{51–52.} Tìm các vectơ $\mathbf T$, $\mathbf N$, $\mathbf B$ tại điểm đã cho.
+\bt{51} $\mathbf r(t)=\langle t^2,\frac23t^3,t\rangle$; $(1,\frac23,1)$.
+\bt{52} $\mathbf r(t)=\langle\cos t,\sin t,\ln(\cos t)\rangle$; $(1,0,0)$.
+\group{53–54.} Tìm phương trình của mặt phẳng pháp tuyến và mặt phẳng mật tiếp của đường cong tại điểm đã cho.
+\bt{53} $x=\sin2t$, $y=-\cos2t$, $z=4t$; $(0,1,2\pi)$.
+\bt{54} $x=\ln t$, $y=2t$, $z=t^2$; $(0,2,1)$.
+\bt{55} Tìm phương trình các đường tròn mật tiếp của elip $9x^2+4y^2=36$ tại các điểm $(2,0)$, $(0,3)$. Dùng máy tính đồ thị hoặc máy tính để vẽ elip và cả hai đường tròn mật tiếp trên cùng một màn hình.
+\bt{56} Tìm phương trình các đường tròn mật tiếp của parabol $y=\frac12x^2$ tại $(0,0)$ và $(1,\frac12)$. Vẽ cả hai đường tròn mật tiếp và parabol trên cùng một màn hình.
+\bt{57} Tại điểm nào trên đường cong $x=t^3$, $y=3t$, $z=t^4$, mặt phẳng pháp tuyến song song với mặt phẳng $6x+6y-8z=1$?
+\bt{58} Có điểm nào trên đường cong ở Bài tập 57 mà mặt phẳng mật tiếp song song với mặt phẳng $x+y+z=1$ không? [\textit{Chú ý:} Cần dùng hệ đại số máy tính để lấy đạo hàm, rút gọn và tính tích có hướng.]
+\bt{59} Tìm phương trình các mặt phẳng pháp tuyến và mật tiếp của đường giao giữa các mặt trụ parabol $x=y^2$, $z=x^2$ tại $(1,1,1)$.
+\bt{60} Chứng minh rằng mặt phẳng mật tiếp tại mọi điểm trên đường cong $\mathbf r(t)=\langle t+2,1-t,\frac12t^2\rangle$ đều là cùng một mặt phẳng. Có thể kết luận gì về đường cong?
+\bt{61} Chứng minh rằng tại mọi điểm trên đường cong
+\[\mathbf r(t)=\langle e^t\cos t,e^t\sin t,e^t\rangle,\]
+góc giữa vectơ tiếp tuyến đơn vị và trục $z$ là như nhau. Sau đó chứng minh kết quả tương tự cũng đúng với các vectơ pháp tuyến đơn vị và trùng pháp tuyến.
+\bt{62} \textbf{Mặt phẳng trực đạc.} Mặt phẳng trực đạc của đường cong tại một điểm là mặt phẳng chứa các vectơ $\mathbf T$, $\mathbf B$ tại điểm ấy. Tìm mặt phẳng trực đạc của đường cong $\mathbf r(t)=\sin t\,\mathbf i+\cos t\,\mathbf j+\tan t\,\mathbf k$ tại $(\sqrt2/2,\sqrt2/2,1)$.
+\bt{63} Chứng minh rằng độ cong $\kappa$ liên hệ với các vectơ tiếp tuyến và pháp tuyến bởi phương trình
+\[\frac{d\mathbf T}{ds}=\kappa\mathbf N.\]
+\bt{64} Chứng minh rằng độ cong của đường cong phẳng là $\kappa=|d\phi/ds|$, trong đó $\phi$ là góc giữa $\mathbf T$ và $\mathbf i$, tức góc nghiêng của tiếp tuyến. (Điều này cho thấy định nghĩa độ cong phù hợp với định nghĩa đối với đường cong phẳng trong các Bài tập 79–83 ở §10.2.)
+\bt{65} (a) Chứng minh $d\mathbf B/ds$ vuông góc với $\mathbf B$.
+
+(b) Chứng minh $d\mathbf B/ds$ vuông góc với $\mathbf T$.
+
+(c) Từ (a), (b), suy ra $d\mathbf B/ds$ song song với $\mathbf N$.
+\group{66–67.} Dùng Công thức (14) để tìm độ xoắn tại giá trị $t$ đã cho.
+\bt{66} $\mathbf r(t)=\langle\sin t,3t,\cos t\rangle$, $t=\pi/2$.
+\bt{67} $\mathbf r(t)=\langle\frac12t^2,2t,t\rangle$, $t=1$.
+\group{68–70.} Dùng Định lý 15 để tìm độ xoắn của đường cong tại điểm tổng quát và tại điểm ứng với $t=0$.
+\bt{68} $\mathbf r(t)=\langle t,\frac12t^2,\frac13t^3\rangle$.
+\bt{69} $\mathbf r(t)=\langle e^t,e^{-t},t\rangle$.
+\bt{70} $\mathbf r(t)=\langle\cos t,\sin t,\sin t\rangle$.
+\group{71–72. Các công thức Frenet–Serret.} Các công thức sau, gọi là các công thức Frenet–Serret, có vai trò nền tảng trong hình học vi phân:
+\[\begin{aligned}
+\text{1.}\quad\frac{d\mathbf T}{ds}&=\kappa\mathbf N,\\
+\text{2.}\quad\frac{d\mathbf N}{ds}&=-\kappa\mathbf T+\tau\mathbf B,\\
+\text{3.}\quad\frac{d\mathbf B}{ds}&=-\tau\mathbf N.
+\end{aligned}\]
+(Công thức 1 xuất phát từ Bài tập 63, còn Công thức 3 là (12).)
+\bt{71} Dùng $\mathbf N=\mathbf B\times\mathbf T$ để suy ra Công thức 2 từ Công thức 1 và 3.
+\bt{72} Dùng các công thức Frenet–Serret để chứng minh từng đẳng thức sau. (Dấu phẩy chỉ đạo hàm theo $t$. Bắt đầu như trong chứng minh Định lý 10.)
+
+(a) $\mathbf r''=s''\mathbf T+\kappa(s')^2\mathbf N$.
+
+(b) $\mathbf r'\times\mathbf r''=\kappa(s')^3\mathbf B$.
+
+(c)
+\[\begin{aligned}
+\mathbf r'''={}&[s'''-\kappa^2(s')^3]\mathbf T
++[3\kappa s's''+\kappa'(s')^2]\mathbf N\\
+&+\kappa\tau(s')^3\mathbf B.
+\end{aligned}\]
+(d)
+\[\tau=\frac{(\mathbf r'\times\mathbf r'')\cdot\mathbf r'''}
+{|\mathbf r'\times\mathbf r''|^2}.\]
+\bt{73} Chứng minh rằng đường xoắn ốc tròn $\mathbf r(t)=\langle a\cos t,a\sin t,bt\rangle$, với $a$, $b$ là các hằng số dương, có độ cong và độ xoắn không đổi. (Dùng Định lý 15.)
+\bt{74} Tìm độ cong và độ xoắn của đường cong $x=\sinh t$, $y=\cosh t$, $z=t$ tại $(0,1,0)$.
+\bt{75} \textbf{Đường túc bế của đường cong.} Đường túc bế của một đường cong trơn $C$ là đường cong được tạo bởi các tâm cong của $C$.
+
+(a) Giải thích vì sao đường túc bế của đường cong được cho bởi $\mathbf r$ là
+\[\mathbf r_e(t)=\mathbf r(t)+\frac1{\kappa(t)}\mathbf N(t),
+\qquad\kappa(t)\ne0.\]
+(b) Tìm đường túc bế của đường xoắn ốc ở Ví dụ 6.
+
+(c) Tìm đường túc bế của parabol ở Ví dụ 5.
+\bt{76} \textbf{Đường cong phẳng.} Một đường cong trong không gian $C$ được cho bởi $\mathbf r(t)=\langle x(t),y(t),z(t)\rangle$ được gọi là phẳng nếu nó nằm trong một mặt phẳng.
+
+(a) Chứng minh $C$ là đường cong phẳng khi và chỉ khi tồn tại các vô hướng $a$, $b$, $c$, $d$ không đồng thời bằng $0$, sao cho $ax(t)+by(t)+cz(t)=d$ với mọi $t$.
+
+(b) Chứng minh nếu $C$ là đường cong phẳng thì vectơ trùng pháp tuyến $\mathbf B$ pháp tuyến với mặt phẳng chứa $C$.
+
+(c) Chứng minh nếu $C$ là đường cong phẳng thì độ xoắn của $C$ bằng $0$ với mọi $t$.
+
+(d) Chứng minh đường cong $\mathbf r(t)=\langle t,2t,t^2\rangle$ là phẳng, rồi tìm phương trình của mặt phẳng chứa nó. Dùng phương trình ấy để tìm vectơ trùng pháp tuyến $\mathbf B$.
+\bt{77} Phân tử DNA có dạng xoắn ốc kép (xem Hình 3 ở §13.1). Bán kính mỗi đường xoắn ốc khoảng $10$ angstrom ($1$ Å $=10^{-8}$ cm). Mỗi đường xoắn ốc đi lên khoảng $34$ Å sau một vòng đầy đủ, và có khoảng $2.9\times10^8$ vòng đầy đủ. Ước lượng độ dài của mỗi đường xoắn ốc.
+\bt{78} Xét bài toán thiết kế đường ray để chuyển tiếp trơn giữa các đoạn ray thẳng. Đường ray hiện có dọc theo nửa trục $x$ âm cần được nối trơn với đường ray dọc theo đường thẳng $y=1$ khi $x\ge1$.
+
+(a) Tìm đa thức $P=P(x)$ bậc $5$ sao cho hàm $F$ xác định bởi
+\[F(x)=\begin{cases}
+0,&x\le0,\\
+P(x),&0<x<1,\\
+1,&x\ge1
+\end{cases}\]
+liên tục, có hệ số góc liên tục và độ cong liên tục.
+
+(b) Vẽ đồ thị $F$. (Dùng công cụ đồ thị.)
+
+\end{document}

@@ -1,0 +1,252 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Tìm miền xác định của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\mathbf r(t)=\\left\\langle\\ln(t+1),\\frac{t}{\\sqrt{9-t^2}},2^t\\right\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Tìm miền xác định của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\mathbf r(t)=\\cos t\\,\\mathbf i+\\ln t\\,\\mathbf j+\\frac1{t-2}\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{t\\to0}\\left(e^{-3t}\\mathbf i+\\frac{t^2}{\\sin^2t}\\mathbf j+\\cos2t\\,\\mathbf k\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{t\\to1}\\left(\\frac{t^2-t}{t-1}\\mathbf i+\\sqrt{t+8}\\,\\mathbf j+\\frac{\\sin\\pi t}{\\ln t}\\mathbf k\\right)\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{t\\to\\infty}\\left\\langle\\frac{1+t^2}{1-t^2},\\tan^{-1}t,\\frac{1-e^{-2t}}t\\right\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Tìm giới hạn.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\lim_{t\\to\\infty}\\left\\langle te^{-t},\\frac{t^3+t}{2t^3-1},t\\sin\\frac1t\\right\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle-\\cos t,t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2-1,t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle3\\sin t,2\\cos t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=e^t\\mathbf i+e^{-t}\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,2-t,2t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sin\\pi t,t,\\cos\\pi t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle3,t,2-t^2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=2\\cos t\\,\\mathbf i+2\\sin t\\,\\mathbf j+\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t^2\\mathbf i+t^4\\mathbf j+t^6\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (7–16):</em> Phác họa đường cong có phương trình vectơ đã cho. Dùng mũi tên chỉ chiều <span class=\"math inline\">\\(t\\)</span> tăng.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\cos t\\,\\mathbf i-\\cos t\\,\\mathbf j+\\sin t\\,\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (17–18):</em> Vẽ hình chiếu của đường cong lên mặt phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,t^3,t^{-3}\\rangle\\)</span>; mặt phẳng <span class=\"math inline\">\\(yz\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (17–18):</em> Vẽ hình chiếu của đường cong lên mặt phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t+1,3t+1,\\cos(t/2)\\rangle\\)</span>; mặt phẳng <span class=\"math inline\">\\(xy\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (19–20):</em> Vẽ các hình chiếu của đường cong lên ba mặt phẳng tọa độ. Dùng các hình chiếu này để hỗ trợ phác họa đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,\\sin t,2\\cos t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (19–20):</em> Vẽ các hình chiếu của đường cong lên ba mặt phẳng tọa độ. Dùng các hình chiếu này để hỗ trợ phác họa đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,t,t^2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Tìm phương trình vectơ và phương trình tham số của đoạn thẳng nối <span class=\"math inline\">\\(P\\)</span> với <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(P(-2,1,0)\\)</span>, <span class=\"math inline\">\\(Q(5,2,-3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Tìm phương trình vectơ và phương trình tham số của đoạn thẳng nối <span class=\"math inline\">\\(P\\)</span> với <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(P(0,0,0)\\)</span>, <span class=\"math inline\">\\(Q(-7,4,6)\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Tìm phương trình vectơ và phương trình tham số của đoạn thẳng nối <span class=\"math inline\">\\(P\\)</span> với <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(P(3.5,-1.4,2.1)\\)</span>, <span class=\"math inline\">\\(Q(1.8,0.3,2.1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Tìm phương trình vectơ và phương trình tham số của đoạn thẳng nối <span class=\"math inline\">\\(P\\)</span> với <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(P(a,b,c)\\)</span>, <span class=\"math inline\">\\(Q(u,v,w)\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Ghép các phương trình tham số với đồ thị tương ứng (ký hiệu I–VI). Giải thích lý do lựa chọn.</p>\n<p><span class=\"math inline\">\\(x=t\\cos t\\)</span>, <span class=\"math inline\">\\(y=t\\)</span>, <span class=\"math inline\">\\(z=t\\sin t\\)</span>, <span class=\"math inline\">\\(t\\ge0\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/graphs_i_vi.png\" alt=\"image\" /><br />\nCác đồ thị I–VI dùng cho Bài tập 25–30.</p>\n</div>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Ghép các phương trình tham số với đồ thị tương ứng (ký hiệu I–VI). Giải thích lý do lựa chọn.</p>\n<p><span class=\"math inline\">\\(x=\\cos t\\)</span>, <span class=\"math inline\">\\(y=\\sin t\\)</span>, <span class=\"math inline\">\\(z=1/(1+t^2)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/graphs_i_vi.png\" alt=\"image\" /><br />\nCác đồ thị I–VI dùng cho Bài tập 25–30.</p>\n</div>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Ghép các phương trình tham số với đồ thị tương ứng (ký hiệu I–VI). Giải thích lý do lựa chọn.</p>\n<p><span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=1/(1+t^2)\\)</span>, <span class=\"math inline\">\\(z=t^2\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/graphs_i_vi.png\" alt=\"image\" /><br />\nCác đồ thị I–VI dùng cho Bài tập 25–30.</p>\n</div>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Ghép các phương trình tham số với đồ thị tương ứng (ký hiệu I–VI). Giải thích lý do lựa chọn.</p>\n<p><span class=\"math inline\">\\(x=\\cos t\\)</span>, <span class=\"math inline\">\\(y=\\sin t\\)</span>, <span class=\"math inline\">\\(z=\\cos2t\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/graphs_i_vi.png\" alt=\"image\" /><br />\nCác đồ thị I–VI dùng cho Bài tập 25–30.</p>\n</div>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Ghép các phương trình tham số với đồ thị tương ứng (ký hiệu I–VI). Giải thích lý do lựa chọn.</p>\n<p><span class=\"math inline\">\\(x=\\cos8t\\)</span>, <span class=\"math inline\">\\(y=\\sin8t\\)</span>, <span class=\"math inline\">\\(z=e^{0.8t}\\)</span>, <span class=\"math inline\">\\(t\\ge0\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/graphs_i_vi.png\" alt=\"image\" /><br />\nCác đồ thị I–VI dùng cho Bài tập 25–30.</p>\n</div>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Ghép các phương trình tham số với đồ thị tương ứng (ký hiệu I–VI). Giải thích lý do lựa chọn.</p>\n<p><span class=\"math inline\">\\(x=\\cos^2t\\)</span>, <span class=\"math inline\">\\(y=\\sin^2t\\)</span>, <span class=\"math inline\">\\(z=t\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/graphs_i_vi.png\" alt=\"image\" /><br />\nCác đồ thị I–VI dùng cho Bài tập 25–30.</p>\n</div>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Tìm phương trình của mặt phẳng chứa đường cong có phương trình vectơ đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,4,t^2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Tìm phương trình của mặt phẳng chứa đường cong có phương trình vectơ đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t,t^2,t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Tìm phương trình của mặt phẳng chứa đường cong có phương trình vectơ đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sin t,\\cos t,-\\cos t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (31–34):</em> Tìm phương trình của mặt phẳng chứa đường cong có phương trình vectơ đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle2t,\\sin t,t+1\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Chứng minh rằng đường cong có phương trình tham số <span class=\"math inline\">\\(x=t\\cos t\\)</span>, <span class=\"math inline\">\\(y=t\\sin t\\)</span>, <span class=\"math inline\">\\(z=t\\)</span> nằm trên mặt nón <span class=\"math inline\">\\(z^2=x^2+y^2\\)</span>, rồi dùng điều này để hỗ trợ phác họa đường cong.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Chứng minh rằng đường cong có phương trình tham số <span class=\"math inline\">\\(x=\\sin t\\)</span>, <span class=\"math inline\">\\(y=\\cos t\\)</span>, <span class=\"math inline\">\\(z=\\sin^2t\\)</span> là đường giao của các mặt <span class=\"math inline\">\\(z=x^2\\)</span> và <span class=\"math inline\">\\(x^2+y^2=1\\)</span>. Dùng điều này để hỗ trợ phác họa đường cong.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p>Tìm ba mặt khác nhau chứa đường cong <span class=\"math display\">\\[\\mathbf r(t)=2t\\mathbf i+e^t\\mathbf j+e^{2t}\\mathbf k.\\]</span></p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>Tìm ba mặt khác nhau chứa đường cong <span class=\"math display\">\\[\\mathbf r(t)=t^2\\mathbf i+\\ln t\\,\\mathbf j+(1/t)\\mathbf k.\\]</span></p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>Đường cong <span class=\"math inline\">\\(\\mathbf r(t)=t\\mathbf i+(2t-t^2)\\mathbf k\\)</span> cắt mặt paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span> tại những điểm nào?</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Đường xoắn ốc <span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sin t,\\cos t,t\\rangle\\)</span> cắt mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=5\\)</span> tại những điểm nào?</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (41–45):</em> Vẽ đường cong có phương trình vectơ đã cho. Chọn miền của tham số và các điểm nhìn sao cho thể hiện rõ bản chất thật của đường cong. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\cos t\\sin2t,\\sin t\\sin2t,\\cos2t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (41–45):</em> Vẽ đường cong có phương trình vectơ đã cho. Chọn miền của tham số và các điểm nhìn sao cho thể hiện rõ bản chất thật của đường cong. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle te^t,e^{-t},t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (41–45):</em> Vẽ đường cong có phương trình vectơ đã cho. Chọn miền của tham số và các điểm nhìn sao cho thể hiện rõ bản chất thật của đường cong. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sin3t\\cos t,\\frac14t,\\sin3t\\sin t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (41–45):</em> Vẽ đường cong có phương trình vectơ đã cho. Chọn miền của tham số và các điểm nhìn sao cho thể hiện rõ bản chất thật của đường cong. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\cos(8\\cos t)\\sin t,\\sin(8\\cos t)\\sin t,\\cos t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (41–45):</em> Vẽ đường cong có phương trình vectơ đã cho. Chọn miền của tham số và các điểm nhìn sao cho thể hiện rõ bản chất thật của đường cong. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\cos2t,\\cos3t,\\cos4t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Vẽ đường cong có các phương trình tham số <span class=\"math display\">\\[x=\\sin t,\\qquad y=\\sin2t,\\qquad z=\\cos4t.\\]</span> Giải thích hình dạng của nó bằng cách vẽ các hình chiếu lên ba mặt phẳng tọa độ. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Vẽ đường cong có các phương trình tham số <span class=\"math display\">\\[\\begin{aligned}\nx&amp;=(1+\\cos16t)\\cos t,\\\\\ny&amp;=(1+\\cos16t)\\sin t,\\\\\nz&amp;=1+\\cos16t.\n\\end{aligned}\\]</span> Giải thích hình dạng của đồ thị bằng cách chứng minh rằng nó nằm trên một mặt nón. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Vẽ đường cong có các phương trình tham số <span class=\"math display\">\\[\\begin{aligned}\nx&amp;=\\sqrt{1-0.25\\cos^2 10t}\\,\\cos t,\\\\\ny&amp;=\\sqrt{1-0.25\\cos^2 10t}\\,\\sin t,\\\\\nz&amp;=0.5\\cos10t.\n\\end{aligned}\\]</span> Giải thích hình dạng của đồ thị bằng cách chứng minh rằng nó nằm trên một mặt cầu. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Chứng minh rằng đường cong có phương trình tham số <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=1-3t\\)</span>, <span class=\"math inline\">\\(z=1+t^3\\)</span> đi qua các điểm <span class=\"math inline\">\\((1,4,0)\\)</span> và <span class=\"math inline\">\\((9,-8,28)\\)</span> nhưng không đi qua điểm <span class=\"math inline\">\\((4,7,-6)\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (50–54):</em> Tìm một hàm vectơ biểu diễn đường giao của hai mặt.</p>\n<p>Mặt trụ <span class=\"math inline\">\\(x^2+y^2=4\\)</span> và mặt <span class=\"math inline\">\\(z=xy\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (50–54):</em> Tìm một hàm vectơ biểu diễn đường giao của hai mặt.</p>\n<p>Mặt nón <span class=\"math inline\">\\(z=\\sqrt{x^2+y^2}\\)</span> và mặt phẳng <span class=\"math inline\">\\(z=1+y\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (50–54):</em> Tìm một hàm vectơ biểu diễn đường giao của hai mặt.</p>\n<p>Mặt paraboloid <span class=\"math inline\">\\(z=4x^2+y^2\\)</span> và mặt trụ parabol <span class=\"math inline\">\\(y=x^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (50–54):</em> Tìm một hàm vectơ biểu diễn đường giao của hai mặt.</p>\n<p>Mặt paraboloid hyperbolic <span class=\"math inline\">\\(z=x^2-y^2\\)</span> và mặt trụ <span class=\"math inline\">\\(x^2+y^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (50–54):</em> Tìm một hàm vectơ biểu diễn đường giao của hai mặt.</p>\n<p>Nửa mặt ellipsoid <span class=\"math inline\">\\(x^2+y^2+4z^2=4\\)</span>, <span class=\"math inline\">\\(y\\ge0\\)</span>, và mặt trụ <span class=\"math inline\">\\(x^2+z^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Thử phác họa bằng tay đường giao của mặt trụ tròn <span class=\"math inline\">\\(x^2+y^2=4\\)</span> và mặt trụ parabol <span class=\"math inline\">\\(z=x^2\\)</span>. Sau đó tìm phương trình tham số của đường cong này, rồi dùng các phương trình ấy và máy tính để vẽ đồ thị.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Thử phác họa bằng tay đường giao của mặt trụ parabol <span class=\"math inline\">\\(y=x^2\\)</span> và nửa trên của mặt ellipsoid <span class=\"math inline\">\\(x^2+4y^2+4z^2=16\\)</span>. Sau đó tìm phương trình tham số của đường cong này, rồi dùng các phương trình ấy và máy tính để vẽ đồ thị.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p><em>Yêu cầu chung (57–58):</em> Giao nhau và va chạm. Nếu hai vật chuyển động trong không gian theo hai đường cong khác nhau, việc biết chúng có va chạm hay không thường rất quan trọng. (Tên lửa có trúng mục tiêu đang chuyển động không? Hai máy bay có va chạm không?) Các đường đi có thể giao nhau, nhưng ta cần biết các vật có ở cùng một vị trí tại cùng một thời điểm hay không. (Xem các Bài tập 55–57 ở §10.1.)</p>\n<p>Quỹ đạo của hai chất điểm được cho bởi các hàm vectơ <span class=\"math display\">\\[\\mathbf r_1(t)=\\langle t^2,7t-12,t^2\\rangle,\\qquad\n\\mathbf r_2(t)=\\langle4t-3,t^2,5t-6\\rangle,\\]</span> với <span class=\"math inline\">\\(t\\ge0\\)</span>. Hai chất điểm có va chạm không?</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p><em>Yêu cầu chung (57–58):</em> Giao nhau và va chạm. Nếu hai vật chuyển động trong không gian theo hai đường cong khác nhau, việc biết chúng có va chạm hay không thường rất quan trọng. (Tên lửa có trúng mục tiêu đang chuyển động không? Hai máy bay có va chạm không?) Các đường đi có thể giao nhau, nhưng ta cần biết các vật có ở cùng một vị trí tại cùng một thời điểm hay không. (Xem các Bài tập 55–57 ở §10.1.)</p>\n<p>Hai chất điểm chuyển động theo các đường cong trong không gian <span class=\"math display\">\\[\\mathbf r_1(t)=\\langle t,t^2,t^3\\rangle,\\qquad\n\\mathbf r_2(t)=\\langle1+2t,1+6t,1+14t\\rangle.\\]</span> Hai chất điểm có va chạm không? Các đường đi của chúng có giao nhau không?</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p>(a) Vẽ đường cong có các phương trình tham số <span class=\"math display\">\\[\\begin{aligned}\nx&amp;=\\frac{27}{26}\\sin8t-\\frac8{39}\\sin18t,\\\\\ny&amp;=-\\frac{27}{26}\\cos8t+\\frac8{39}\\cos18t,\\\\\nz&amp;=\\frac{144}{65}\\sin5t.\n\\end{aligned}\\]</span> (b) Chứng minh rằng đường cong nằm trên mặt hyperboloid một tầng <span class=\"math inline\">\\(144x^2+144y^2-25z^2=100\\)</span>. (Dùng công cụ đồ thị ở câu (a).)</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p><strong>Nút ba lá.</strong> Góc nhìn của nút ba lá trong Hình 9 là chính xác nhưng chưa cho thấy toàn bộ cấu trúc của nó. Dùng các phương trình tham số <span class=\"math display\">\\[\\begin{aligned}\nx&amp;=(2+\\cos1.5t)\\cos t,\\\\\ny&amp;=(2+\\cos1.5t)\\sin t,\\\\\nz&amp;=\\sin1.5t\n\\end{aligned}\\]</span> để phác họa bằng tay đường cong khi nhìn từ trên xuống, dùng những khoảng hở để chỉ nơi đường cong đi vượt qua chính nó. Trước hết, chứng minh rằng hình chiếu của đường cong lên mặt phẳng <span class=\"math inline\">\\(xy\\)</span> có tọa độ cực <span class=\"math inline\">\\(r=2+\\cos1.5t\\)</span> và <span class=\"math inline\">\\(\\theta=t\\)</span>, nên <span class=\"math inline\">\\(r\\)</span> biến thiên từ <span class=\"math inline\">\\(1\\)</span> đến <span class=\"math inline\">\\(3\\)</span>. Sau đó chứng minh rằng <span class=\"math inline\">\\(z\\)</span> đạt các giá trị lớn nhất và nhỏ nhất khi hình chiếu nằm ở giữa <span class=\"math inline\">\\(r=1\\)</span> và <span class=\"math inline\">\\(r=3\\)</span>.</p>\n<p>Khi hoàn thành bản phác họa, hãy dùng máy tính để vẽ đường cong với điểm nhìn ngay phía trên và so sánh với bản vẽ của bạn. Sau đó vẽ đường cong từ một số điểm nhìn khác. Có thể hình dung đường cong tốt hơn nếu vẽ một ống bán kính <span class=\"math inline\">\\(0.2\\)</span> bao quanh nó. (Dùng lệnh <code>tubeplot</code> trong Maple hoặc <code>tubecurve</code> hay <code>Tube</code> trong Mathematica.)</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-1-5f45f3fe/fig09.png\" alt=\"image\" /><br />\nHình 9. Nút ba lá.</p>\n</div>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p><strong>Các tính chất của giới hạn.</strong> Giả sử <span class=\"math inline\">\\(\\mathbf u\\)</span> và <span class=\"math inline\">\\(\\mathbf v\\)</span> là các hàm vectơ có giới hạn khi <span class=\"math inline\">\\(t\\to a\\)</span>, và <span class=\"math inline\">\\(c\\)</span> là một hằng số. Chứng minh các tính chất giới hạn sau. <span class=\"math display\">\\[\\text{(a)}\\quad\\lim_{t\\to a}[\\mathbf u(t)+\\mathbf v(t)]\n=\\lim_{t\\to a}\\mathbf u(t)+\\lim_{t\\to a}\\mathbf v(t).\\]</span> <span class=\"math display\">\\[\\text{(b)}\\quad\\lim_{t\\to a}c\\mathbf u(t)=c\\lim_{t\\to a}\\mathbf u(t).\\]</span> <span class=\"math display\">\\[\\text{(c)}\\quad\\lim_{t\\to a}[\\mathbf u(t)\\cdot\\mathbf v(t)]\n=\\lim_{t\\to a}\\mathbf u(t)\\cdot\\lim_{t\\to a}\\mathbf v(t).\\]</span> <span class=\"math display\">\\[\\text{(d)}\\quad\\lim_{t\\to a}[\\mathbf u(t)\\times\\mathbf v(t)]\n=\\lim_{t\\to a}\\mathbf u(t)\\times\\lim_{t\\to a}\\mathbf v(t).\\]</span></p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p>Chứng minh rằng <span class=\"math inline\">\\(\\lim_{t\\to a}\\mathbf r(t)=\\mathbf b\\)</span> khi và chỉ khi với mọi <span class=\"math inline\">\\(\\varepsilon&gt;0\\)</span>, tồn tại số <span class=\"math inline\">\\(\\delta&gt;0\\)</span> sao cho <span class=\"math display\">\\[\\text{nếu }0&lt;|t-a|&lt;\\delta\\qquad\\text{thì }|\\mathbf r(t)-\\mathbf b|&lt;\\varepsilon.\\]</span></p>\n"
+    }
+  ]
+}

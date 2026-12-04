@@ -1,0 +1,244 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Hình vẽ biểu diễn đường cong <span class=\"math inline\">\\(C\\)</span> được cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>.</p>\n<p>(a) Vẽ các vectơ <span class=\"math inline\">\\(\\mathbf r(4.5)-\\mathbf r(4)\\)</span> và <span class=\"math inline\">\\(\\mathbf r(4.2)-\\mathbf r(4)\\)</span>.</p>\n<p>(b) Vẽ các vectơ <span class=\"math display\">\\[\\frac{\\mathbf r(4.5)-\\mathbf r(4)}{0.5}\n\\qquad\\text{và}\\qquad\n\\frac{\\mathbf r(4.2)-\\mathbf r(4)}{0.2}.\\]</span> (c) Viết các biểu thức của <span class=\"math inline\">\\(\\mathbf r&#39;(4)\\)</span> và vectơ tiếp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(4)\\)</span>.</p>\n<p>(d) Vẽ vectơ <span class=\"math inline\">\\(\\mathbf T(4)\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-2-521c3e24/ex01.png\" alt=\"image\" /><br />\nHình dùng trong Bài tập 1.</p>\n</div>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>(a) Vẽ một hình lớn của đường cong được mô tả bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,t\\rangle\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\)</span>, rồi vẽ các vectơ <span class=\"math inline\">\\(\\mathbf r(1)\\)</span>, <span class=\"math inline\">\\(\\mathbf r(1.1)\\)</span> và <span class=\"math inline\">\\(\\mathbf r(1.1)-\\mathbf r(1)\\)</span>.</p>\n<p>(b) Vẽ vectơ <span class=\"math inline\">\\(\\mathbf r&#39;(1)\\)</span> xuất phát từ <span class=\"math inline\">\\((1,1)\\)</span> và so sánh với vectơ <span class=\"math display\">\\[\\frac{\\mathbf r(1.1)-\\mathbf r(1)}{0.1}.\\]</span> Giải thích vì sao các vectơ này rất gần nhau về độ dài và hướng.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> (a) Phác họa đường cong phẳng có phương trình vectơ đã cho.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span>.</p>\n<p>(c) Phác họa vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> và vectơ tiếp tuyến <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span> tại giá trị <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t-2,t^2+1\\rangle\\)</span>, <span class=\"math inline\">\\(t=-1\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> (a) Phác họa đường cong phẳng có phương trình vectơ đã cho.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span>.</p>\n<p>(c) Phác họa vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> và vectơ tiếp tuyến <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span> tại giá trị <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2,t^3\\rangle\\)</span>, <span class=\"math inline\">\\(t=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> (a) Phác họa đường cong phẳng có phương trình vectơ đã cho.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span>.</p>\n<p>(c) Phác họa vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> và vectơ tiếp tuyến <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span> tại giá trị <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=e^{2t}\\mathbf i+e^t\\mathbf j\\)</span>, <span class=\"math inline\">\\(t=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> (a) Phác họa đường cong phẳng có phương trình vectơ đã cho.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span>.</p>\n<p>(c) Phác họa vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> và vectơ tiếp tuyến <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span> tại giá trị <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=e^t\\mathbf i+2t\\mathbf j\\)</span>, <span class=\"math inline\">\\(t=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> (a) Phác họa đường cong phẳng có phương trình vectơ đã cho.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span>.</p>\n<p>(c) Phác họa vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> và vectơ tiếp tuyến <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span> tại giá trị <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=4\\sin t\\,\\mathbf i-2\\cos t\\,\\mathbf j\\)</span>, <span class=\"math inline\">\\(t=3\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–8):</em> (a) Phác họa đường cong phẳng có phương trình vectơ đã cho.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span>.</p>\n<p>(c) Phác họa vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> và vectơ tiếp tuyến <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span> tại giá trị <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=(\\cos t+1)\\mathbf i+(\\sin t-1)\\mathbf j\\)</span>, <span class=\"math inline\">\\(t=-\\pi/3\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (9–16):</em> Tìm đạo hàm của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sqrt{t-2},3,1/t^2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (9–16):</em> Tìm đạo hàm của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle e^{-t},t-t^3,\\ln t\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (9–16):</em> Tìm đạo hàm của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t^2\\mathbf i+\\cos(t^2)\\mathbf j+\\sin^2t\\,\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (9–16):</em> Tìm đạo hàm của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\mathbf r(t)=\\frac1{1+t}\\mathbf i+\\frac t{1+t}\\mathbf j+\\frac{t^2}{1+t}\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (9–16):</em> Tìm đạo hàm của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t\\sin t\\,\\mathbf i+e^t\\cos t\\,\\mathbf j+\\sin t\\cos t\\,\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (9–16):</em> Tìm đạo hàm của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\sin^2(at)\\mathbf i+te^{bt}\\mathbf j+\\cos^2(ct)\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (9–16):</em> Tìm đạo hàm của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\mathbf a+t\\mathbf b+t^2\\mathbf c\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (9–16):</em> Tìm đạo hàm của hàm vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=t\\mathbf a\\times(\\mathbf b+t\\mathbf c)\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (17–20):</em> Tìm vectơ tiếp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span> tại điểm ứng với giá trị tham số <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^2-2t,1+3t,\\frac13t^3+\\frac12t^2\\rangle\\)</span>, <span class=\"math inline\">\\(t=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (17–20):</em> Tìm vectơ tiếp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span> tại điểm ứng với giá trị tham số <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\tan^{-1}t,2e^{2t},8te^t\\rangle\\)</span>, <span class=\"math inline\">\\(t=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (17–20):</em> Tìm vectơ tiếp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span> tại điểm ứng với giá trị tham số <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\cos t\\,\\mathbf i+3t\\mathbf j+2\\sin2t\\,\\mathbf k\\)</span>, <span class=\"math inline\">\\(t=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (17–20):</em> Tìm vectơ tiếp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span> tại điểm ứng với giá trị tham số <span class=\"math inline\">\\(t\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\sin^2t\\,\\mathbf i+\\cos^2t\\,\\mathbf j+\\tan^2t\\,\\mathbf k\\)</span>, <span class=\"math inline\">\\(t=\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (21–22):</em> Tìm vectơ tiếp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span> tại điểm đã cho trên đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^3+1,3t-5,4/t\\rangle\\)</span>; <span class=\"math inline\">\\((2,-2,4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (21–22):</em> Tìm vectơ tiếp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf T(t)\\)</span> tại điểm đã cho trên đường cong.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(t)=\\sin t\\,\\mathbf i+5t\\mathbf j+\\cos t\\,\\mathbf k\\)</span>; <span class=\"math inline\">\\((0,0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^4,t,t^2\\rangle\\)</span>, hãy tìm <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf T(1)\\)</span>, <span class=\"math inline\">\\(\\mathbf r&#39;&#39;(t)\\)</span> và <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\times\\mathbf r&#39;&#39;(t)\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf r(t)=\\langle e^{2t},e^{-3t},t\\rangle\\)</span>, hãy tìm <span class=\"math inline\">\\(\\mathbf r&#39;(0)\\)</span>, <span class=\"math inline\">\\(\\mathbf T(0)\\)</span>, <span class=\"math inline\">\\(\\mathbf r&#39;&#39;(0)\\)</span> và <span class=\"math inline\">\\(\\mathbf r&#39;(0)\\times\\mathbf r&#39;&#39;(0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x=t^2+1\\)</span>, <span class=\"math inline\">\\(y=4\\sqrt t\\)</span>, <span class=\"math inline\">\\(z=e^{t^2-t}\\)</span>; <span class=\"math inline\">\\((2,4,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x=\\ln(t+1)\\)</span>, <span class=\"math inline\">\\(y=t\\cos2t\\)</span>, <span class=\"math inline\">\\(z=2^t\\)</span>; <span class=\"math inline\">\\((0,0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x=e^{-t}\\cos t\\)</span>, <span class=\"math inline\">\\(y=e^{-t}\\sin t\\)</span>, <span class=\"math inline\">\\(z=e^{-t}\\)</span>; <span class=\"math inline\">\\((1,0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x=\\sqrt{t^2+3}\\)</span>, <span class=\"math inline\">\\(y=\\ln(t^2+3)\\)</span>, <span class=\"math inline\">\\(z=t\\)</span>; <span class=\"math inline\">\\((2,\\ln4,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p>Tìm phương trình vectơ của tiếp tuyến với đường giao của các mặt trụ <span class=\"math inline\">\\(x^2+y^2=25\\)</span> và <span class=\"math inline\">\\(y^2+z^2=20\\)</span> tại điểm <span class=\"math inline\">\\((3,4,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p>Tìm điểm trên đường cong <span class=\"math inline\">\\(\\mathbf r(t)=\\langle2\\cos t,2\\sin t,e^t\\rangle\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi\\)</span>, tại đó tiếp tuyến song song với mặt phẳng <span class=\"math inline\">\\(\\sqrt3\\,x+y=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định. Minh họa bằng cách vẽ cả đường cong lẫn tiếp tuyến trên cùng một màn hình. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=e^{-t}\\)</span>, <span class=\"math inline\">\\(z=2t-t^2\\)</span>; <span class=\"math inline\">\\((0,1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định. Minh họa bằng cách vẽ cả đường cong lẫn tiếp tuyến trên cùng một màn hình. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(x=2\\cos t\\)</span>, <span class=\"math inline\">\\(y=2\\sin t\\)</span>, <span class=\"math inline\">\\(z=4\\cos2t\\)</span>; <span class=\"math inline\">\\((\\sqrt3,1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–33):</em> Tìm phương trình tham số của tiếp tuyến với đường cong có các phương trình tham số đã cho tại điểm được chỉ định. Minh họa bằng cách vẽ cả đường cong lẫn tiếp tuyến trên cùng một màn hình. (Dùng công cụ đồ thị.)</p>\n<p><span class=\"math inline\">\\(x=t\\cos t\\)</span>, <span class=\"math inline\">\\(y=t\\)</span>, <span class=\"math inline\">\\(z=t\\sin t\\)</span>; <span class=\"math inline\">\\((-\\pi,\\pi,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>(a) Tìm giao điểm của các tiếp tuyến với đường cong <span class=\"math inline\">\\(\\mathbf r(t)=\\langle\\sin\\pi t,2\\sin\\pi t,\\cos\\pi t\\rangle\\)</span> tại các điểm ứng với <span class=\"math inline\">\\(t=0\\)</span> và <span class=\"math inline\">\\(t=0.5\\)</span>.</p>\n<p>(b) Minh họa bằng cách vẽ đường cong và cả hai tiếp tuyến. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Các đường cong <span class=\"math inline\">\\(\\mathbf r_1(t)=\\langle t,t^2,t^3\\rangle\\)</span> và <span class=\"math inline\">\\(\\mathbf r_2(t)=\\langle\\sin t,\\sin2t,t\\rangle\\)</span> cắt nhau tại gốc tọa độ. Tìm góc giao của chúng, làm tròn đến độ gần nhất.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Các đường cong <span class=\"math inline\">\\(\\mathbf r_1(t)=\\langle t,1-t,3+t^2\\rangle\\)</span> và <span class=\"math inline\">\\(\\mathbf r_2(s)=\\langle3-s,s-2,s^2\\rangle\\)</span> cắt nhau tại điểm nào? Tìm góc giao của chúng, làm tròn đến độ gần nhất.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (37–42):</em> Tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^2(t\\mathbf i-t^3\\mathbf j+3t^5\\mathbf k)\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (37–42):</em> Tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_1^4\\left(2t^{3/2}\\mathbf i+(t+1)\\sqrt t\\,\\mathbf k\\right)\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (37–42):</em> Tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\left(\\frac1{t+1}\\mathbf i+\\frac1{t^2+1}\\mathbf j+\\frac t{t^2+1}\\mathbf k\\right)\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (37–42):</em> Tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^{\\pi/4}\\left(\\sec t\\tan t\\,\\mathbf i+t\\cos2t\\,\\mathbf j+\\sin^22t\\cos2t\\,\\mathbf k\\right)\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (37–42):</em> Tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int\\left(\\frac1{1+t^2}\\mathbf i+te^{t^2}\\mathbf j+\\sqrt t\\,\\mathbf k\\right)\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (37–42):</em> Tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int\\left(t\\cos(t^2)\\mathbf i+\\frac1t\\mathbf j+\\sec^2t\\,\\mathbf k\\right)\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Tìm <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> nếu <span class=\"math inline\">\\(\\mathbf r&#39;(t)=2t\\mathbf i+3t^2\\mathbf j+\\sqrt t\\,\\mathbf k\\)</span> và <span class=\"math inline\">\\(\\mathbf r(1)=\\mathbf i+\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>Tìm <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> nếu <span class=\"math inline\">\\(\\mathbf r&#39;(t)=t\\mathbf i+e^t\\mathbf j+te^t\\mathbf k\\)</span> và <span class=\"math inline\">\\(\\mathbf r(0)=\\mathbf i+\\mathbf j+\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Chứng minh Công thức 1 của Định lý 3.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Chứng minh Công thức 3 của Định lý 3.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Chứng minh Công thức 5 của Định lý 3.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Chứng minh Công thức 6 của Định lý 3.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf u(t)=\\langle\\sin t,\\cos t,t\\rangle\\)</span> và <span class=\"math inline\">\\(\\mathbf v(t)=\\langle t,\\cos t,\\sin t\\rangle\\)</span>, hãy dùng Công thức 4 của Định lý 3 để tìm <span class=\"math display\">\\[\\frac d{dt}[\\mathbf u(t)\\cdot\\mathbf v(t)].\\]</span></p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf u\\)</span> và <span class=\"math inline\">\\(\\mathbf v\\)</span> là các hàm vectơ trong Bài tập 49, hãy dùng Công thức 5 của Định lý 3 để tìm <span class=\"math display\">\\[\\frac d{dt}[\\mathbf u(t)\\times\\mathbf v(t)].\\]</span></p>\n<p><em>Dữ kiện tham chiếu (Bài tập 49):</em> Nếu <span class=\"math inline\">\\(\\mathbf u(t)=\\langle\\sin t,\\cos t,t\\rangle\\)</span> và <span class=\"math inline\">\\(\\mathbf v(t)=\\langle t,\\cos t,\\sin t\\rangle\\)</span>, hãy dùng Công thức 4 của Định lý 3 để tìm <span class=\"math display\">\\[\\frac d{dt}[\\mathbf u(t)\\cdot\\mathbf v(t)].\\]</span></p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Tìm <span class=\"math inline\">\\(f&#39;(2)\\)</span>, trong đó <span class=\"math inline\">\\(f(t)=\\mathbf u(t)\\cdot\\mathbf v(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf u(2)=\\langle1,2,-1\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf u&#39;(2)=\\langle3,0,4\\rangle\\)</span> và <span class=\"math inline\">\\(\\mathbf v(t)=\\langle t,t^2,t^3\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf r(t)=\\mathbf u(t)\\times\\mathbf v(t)\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf u\\)</span>, <span class=\"math inline\">\\(\\mathbf v\\)</span> là các hàm vectơ trong Bài tập 51, hãy tìm <span class=\"math inline\">\\(\\mathbf r&#39;(2)\\)</span>.</p>\n<p><em>Dữ kiện tham chiếu (Bài tập 51):</em> Tìm <span class=\"math inline\">\\(f&#39;(2)\\)</span>, trong đó <span class=\"math inline\">\\(f(t)=\\mathbf u(t)\\cdot\\mathbf v(t)\\)</span>, <span class=\"math inline\">\\(\\mathbf u(2)=\\langle1,2,-1\\rangle\\)</span>, <span class=\"math inline\">\\(\\mathbf u&#39;(2)=\\langle3,0,4\\rangle\\)</span> và <span class=\"math inline\">\\(\\mathbf v(t)=\\langle t,t^2,t^3\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf r(t)=\\mathbf a\\cos\\omega t+\\mathbf b\\sin\\omega t\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf a\\)</span> và <span class=\"math inline\">\\(\\mathbf b\\)</span> là các vectơ hằng, chứng minh rằng <span class=\"math inline\">\\(\\mathbf r(t)\\times\\mathbf r&#39;(t)=\\omega\\mathbf a\\times\\mathbf b\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf r\\)</span> là hàm vectơ trong Bài tập 53, chứng minh rằng <span class=\"math inline\">\\(\\mathbf r&#39;&#39;(t)+\\omega^2\\mathbf r(t)=\\mathbf0\\)</span>.</p>\n<p><em>Dữ kiện tham chiếu (Bài tập 53):</em> Nếu <span class=\"math inline\">\\(\\mathbf r(t)=\\mathbf a\\cos\\omega t+\\mathbf b\\sin\\omega t\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf a\\)</span> và <span class=\"math inline\">\\(\\mathbf b\\)</span> là các vectơ hằng, chứng minh rằng <span class=\"math inline\">\\(\\mathbf r(t)\\times\\mathbf r&#39;(t)=\\omega\\mathbf a\\times\\mathbf b\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>Chứng minh rằng nếu <span class=\"math inline\">\\(\\mathbf r\\)</span> là hàm vectơ có <span class=\"math inline\">\\(\\mathbf r&#39;&#39;\\)</span> tồn tại thì <span class=\"math display\">\\[\\frac d{dt}[\\mathbf r(t)\\times\\mathbf r&#39;(t)]=\\mathbf r(t)\\times\\mathbf r&#39;&#39;(t).\\]</span></p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Tìm một biểu thức cho <span class=\"math inline\">\\(\\displaystyle\\frac d{dt}[\\mathbf u(t)\\cdot(\\mathbf v(t)\\times\\mathbf w(t))]\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf r(t)\\ne\\mathbf0\\)</span>, chứng minh rằng <span class=\"math display\">\\[\\frac d{dt}|\\mathbf r(t)|=\\frac1{|\\mathbf r(t)|}\\,\\mathbf r(t)\\cdot\\mathbf r&#39;(t).\\]</span> <em>Gợi ý:</em> <span class=\"math inline\">\\(|\\mathbf r(t)|^2=\\mathbf r(t)\\cdot\\mathbf r(t)\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p>Chứng minh mệnh đề đảo của Định lý 4: nếu một đường cong có tính chất vectơ vị trí <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> luôn trực giao với vectơ tiếp tuyến <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span> thì <span class=\"math inline\">\\(|\\mathbf r(t)|\\)</span> là hằng số, và do đó đường cong nằm trên một mặt cầu tâm tại gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(u(t)=\\mathbf r(t)\\cdot[\\mathbf r&#39;(t)\\times\\mathbf r&#39;&#39;(t)]\\)</span>, chứng minh rằng <span class=\"math display\">\\[u&#39;(t)=\\mathbf r(t)\\cdot[\\mathbf r&#39;(t)\\times\\mathbf r&#39;&#39;&#39;(t)].\\]</span></p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p>Chứng minh rằng vectơ tiếp tuyến của đường cong được xác định bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span> hướng theo chiều <span class=\"math inline\">\\(t\\)</span> tăng. [<em>Gợi ý:</em> Tham khảo Hình 1 và xét riêng các trường hợp <span class=\"math inline\">\\(h&gt;0\\)</span> và <span class=\"math inline\">\\(h&lt;0\\)</span>.]</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-13-2-521c3e24/fig01.png\" alt=\"image\" /><br />\nHình 1. (a) Vectơ cát tuyến <span class=\"math inline\">\\(\\overrightarrow{PQ}\\)</span>. (b) Vectơ tiếp tuyến <span class=\"math inline\">\\(\\mathbf r&#39;(t)\\)</span>.</p>\n</div>\n"
+    }
+  ]
+}
