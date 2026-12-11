@@ -1,0 +1,332 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–6):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_1^5\\int_0^x(8x-2y)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–6):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^2\\int_0^{y^2}x^2y\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (1–6):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^yxe^{y^3}\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (1–6):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^{\\pi/2}\\int_0^x x\\sin y\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (1–6):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^{s^2}\\cos(s^3)\\,dt\\,ds\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (1–6):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^{e^v}\\sqrt{1+e^v}\\,dw\\,dv\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (7–10):</em> (a) Biểu diễn tích phân kép <span class=\"math inline\">\\(\\iint_Df(x,y)\\,dA\\)</span> thành tích phân lặp với hàm <span class=\"math inline\">\\(f\\)</span> và miền <span class=\"math inline\">\\(D\\)</span> đã cho. (b) Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(f(x,y)=2y\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-2-89b0a15e/ex07.png\" alt=\"image\" /><br />\nMiền <span class=\"math inline\">\\(D\\)</span> ở Bài 7.</p>\n</div>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (7–10):</em> (a) Biểu diễn tích phân kép <span class=\"math inline\">\\(\\iint_Df(x,y)\\,dA\\)</span> thành tích phân lặp với hàm <span class=\"math inline\">\\(f\\)</span> và miền <span class=\"math inline\">\\(D\\)</span> đã cho. (b) Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x+y\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-2-89b0a15e/ex08.png\" alt=\"image\" /><br />\nMiền <span class=\"math inline\">\\(D\\)</span> ở Bài 8.</p>\n</div>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (7–10):</em> (a) Biểu diễn tích phân kép <span class=\"math inline\">\\(\\iint_Df(x,y)\\,dA\\)</span> thành tích phân lặp với hàm <span class=\"math inline\">\\(f\\)</span> và miền <span class=\"math inline\">\\(D\\)</span> đã cho. (b) Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(f(x,y)=xy\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-2-89b0a15e/ex09.png\" alt=\"image\" /><br />\nMiền <span class=\"math inline\">\\(D\\)</span> ở Bài 9.</p>\n</div>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (7–10):</em> (a) Biểu diễn tích phân kép <span class=\"math inline\">\\(\\iint_Df(x,y)\\,dA\\)</span> thành tích phân lặp với hàm <span class=\"math inline\">\\(f\\)</span> và miền <span class=\"math inline\">\\(D\\)</span> đã cho. (b) Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-2-89b0a15e/ex10.png\" alt=\"image\" /><br />\nMiền <span class=\"math inline\">\\(D\\)</span> ở Bài 10.</p>\n</div>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (11–14):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_D\\frac{y}{x^2+1}\\,dA\\)</span>, <span class=\"math inline\">\\(D=\\{(x,y)\\mid0\\le x\\le4,\\ 0\\le y\\le\\sqrt x\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (11–14):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_D(2x+y)\\,dA\\)</span>, <span class=\"math inline\">\\(D=\\{(x,y)\\mid1\\le y\\le2,\\ y-1\\le x\\le1\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (11–14):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_D e^{-y^2}\\,dA\\)</span>, <span class=\"math inline\">\\(D=\\{(x,y)\\mid0\\le y\\le3,\\ 0\\le x\\le y\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (11–14):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_D y\\sqrt{x^2-y^2}\\,dA\\)</span>, <span class=\"math inline\">\\(D=\\{(x,y)\\mid0\\le x\\le2,\\ 0\\le y\\le x\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p>Vẽ một ví dụ về miền: (a) loại I nhưng không phải loại II; (b) loại II nhưng không phải loại I.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p>Vẽ một ví dụ về miền: (a) vừa loại I vừa loại II; (b) không thuộc loại I cũng không thuộc loại II.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (17–18):</em> Biểu diễn <span class=\"math inline\">\\(D\\)</span> như một miền loại I và cũng như một miền loại II. Sau đó tính tích phân kép bằng hai cách.</p>\n<p><span class=\"math inline\">\\(\\iint_Dx\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi các đường thẳng <span class=\"math inline\">\\(y=x\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(x=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (17–18):</em> Biểu diễn <span class=\"math inline\">\\(D\\)</span> như một miền loại I và cũng như một miền loại II. Sau đó tính tích phân kép bằng hai cách.</p>\n<p><span class=\"math inline\">\\(\\iint_Dxy\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi các đường cong <span class=\"math inline\">\\(y=x^2\\)</span>, <span class=\"math inline\">\\(y=3x\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (19–22):</em> Thiết lập các tích phân lặp theo cả hai thứ tự lấy tích phân. Sau đó tính tích phân kép theo thứ tự dễ hơn và giải thích vì sao dễ hơn.</p>\n<p><span class=\"math inline\">\\(\\iint_Dy\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=x-2\\)</span>, <span class=\"math inline\">\\(x=y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (19–22):</em> Thiết lập các tích phân lặp theo cả hai thứ tự lấy tích phân. Sau đó tính tích phân kép theo thứ tự dễ hơn và giải thích vì sao dễ hơn.</p>\n<p><span class=\"math inline\">\\(\\iint_Dy^2e^{xy}\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=x\\)</span>, <span class=\"math inline\">\\(y=4\\)</span>, <span class=\"math inline\">\\(x=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (19–22):</em> Thiết lập các tích phân lặp theo cả hai thứ tự lấy tích phân. Sau đó tính tích phân kép theo thứ tự dễ hơn và giải thích vì sao dễ hơn.</p>\n<p><span class=\"math inline\">\\(\\iint_D\\sin^2x\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=\\cos x\\)</span>, <span class=\"math inline\">\\(0\\le x\\le\\pi/2\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(x=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (19–22):</em> Thiết lập các tích phân lặp theo cả hai thứ tự lấy tích phân. Sau đó tính tích phân kép theo thứ tự dễ hơn và giải thích vì sao dễ hơn.</p>\n<p><span class=\"math inline\">\\(\\iint_D6x^2\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=x^3\\)</span>, <span class=\"math inline\">\\(y=2x+4\\)</span>, <span class=\"math inline\">\\(x=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–28):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_Dx\\cos y\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=x^2\\)</span>, <span class=\"math inline\">\\(x=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–28):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_D(x^2+2y)\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=x\\)</span>, <span class=\"math inline\">\\(y=x^3\\)</span>, <span class=\"math inline\">\\(x\\ge0\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (23–28):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_Dy^2\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> là miền tam giác có các đỉnh <span class=\"math inline\">\\((0,1)\\)</span>, <span class=\"math inline\">\\((1,2)\\)</span>, <span class=\"math inline\">\\((4,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (23–28):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_Dxy\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi một phần tư đường tròn <span class=\"math inline\">\\(y=\\sqrt{1-x^2}\\)</span>, <span class=\"math inline\">\\(x\\ge0\\)</span>, và các trục tọa độ.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (23–28):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_D(2x-y)\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi đường tròn tâm tại gốc tọa độ, bán kính bằng <span class=\"math inline\">\\(2\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (23–28):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_Dy\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> là miền tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,1)\\)</span>, <span class=\"math inline\">\\((4,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> Hình vẽ cho một mặt và một miền <span class=\"math inline\">\\(D\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>. (a) Thiết lập tích phân kép lặp biểu diễn thể tích khối nằm dưới mặt đã cho và trên <span class=\"math inline\">\\(D\\)</span>. (b) Tính tích phân lặp để tìm thể tích khối.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-2-89b0a15e/ex29.png\" alt=\"image\" /><br />\nMặt <span class=\"math inline\">\\(z=1+xy\\)</span> và miền <span class=\"math inline\">\\(D\\)</span> ở Bài 29.</p>\n</div>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> Hình vẽ cho một mặt và một miền <span class=\"math inline\">\\(D\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>. (a) Thiết lập tích phân kép lặp biểu diễn thể tích khối nằm dưới mặt đã cho và trên <span class=\"math inline\">\\(D\\)</span>. (b) Tính tích phân lặp để tìm thể tích khối.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-2-89b0a15e/ex30.png\" alt=\"image\" /><br />\nMặt <span class=\"math inline\">\\(z=x^2+y^2\\)</span> và miền <span class=\"math inline\">\\(D\\)</span> ở Bài 30.</p>\n</div>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Nằm dưới mặt phẳng <span class=\"math inline\">\\(3x+2y-z=0\\)</span> và trên miền giới hạn bởi các parabola <span class=\"math inline\">\\(y=x^2\\)</span>, <span class=\"math inline\">\\(x=y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Nằm dưới mặt <span class=\"math inline\">\\(z=1+x^2y^2\\)</span> và trên miền giới hạn bởi <span class=\"math inline\">\\(x=y^2\\)</span>, <span class=\"math inline\">\\(x=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Nằm dưới mặt <span class=\"math inline\">\\(z=xy\\)</span> và trên tam giác có các đỉnh <span class=\"math inline\">\\((1,1)\\)</span>, <span class=\"math inline\">\\((4,1)\\)</span>, <span class=\"math inline\">\\((1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Giới hạn bởi paraboloid <span class=\"math inline\">\\(z=x^2+y^2+1\\)</span> và các mặt phẳng <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(x+y=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Tứ diện giới hạn bởi các mặt phẳng tọa độ và mặt phẳng <span class=\"math inline\">\\(2x+y+z=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Giới hạn bởi các mặt phẳng <span class=\"math inline\">\\(z=x\\)</span>, <span class=\"math inline\">\\(y=x\\)</span>, <span class=\"math inline\">\\(x+y=2\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Giới hạn bởi các mặt trụ <span class=\"math inline\">\\(z=x^2\\)</span>, <span class=\"math inline\">\\(y=x^2\\)</span> và các mặt phẳng <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(y=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Trong góc phần tám thứ nhất, giới hạn bởi mặt trụ <span class=\"math inline\">\\(y^2+z^2=4\\)</span> và các mặt phẳng <span class=\"math inline\">\\(x=2y\\)</span>, <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Trong góc phần tám thứ nhất, giới hạn bởi mặt trụ <span class=\"math inline\">\\(x^2+y^2=1\\)</span> và các mặt phẳng <span class=\"math inline\">\\(y=z\\)</span>, <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (31–40):</em> Tìm thể tích khối đã cho.</p>\n<p>Giới hạn bởi các mặt trụ <span class=\"math inline\">\\(x^2+y^2=r^2\\)</span> và <span class=\"math inline\">\\(y^2+z^2=r^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Dùng đồ thị ước lượng hoành độ các giao điểm của hai đường cong <span class=\"math inline\">\\(y=x^4\\)</span> và <span class=\"math inline\">\\(y=3x-x^2\\)</span>. Nếu <span class=\"math inline\">\\(D\\)</span> là miền giới hạn bởi hai đường cong ấy, hãy ước lượng <span class=\"math inline\">\\(\\iint_Dx\\,dA\\)</span>. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p>Tìm gần đúng thể tích khối trong góc phần tám thứ nhất, giới hạn bởi các mặt phẳng <span class=\"math inline\">\\(y=x\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(z=x\\)</span> và mặt trụ <span class=\"math inline\">\\(y=\\cos x\\)</span>. (Dùng đồ thị ước lượng các giao điểm.)</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (43–46):</em> Tìm thể tích khối bằng cách lấy hiệu hai thể tích.</p>\n<p>Khối giới hạn bởi các mặt trụ parabol <span class=\"math inline\">\\(y=1-x^2\\)</span>, <span class=\"math inline\">\\(y=x^2-1\\)</span> và các mặt phẳng <span class=\"math inline\">\\(x+y+z=2\\)</span>, <span class=\"math inline\">\\(2x+2y-z+10=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (43–46):</em> Tìm thể tích khối bằng cách lấy hiệu hai thể tích.</p>\n<p>Khối giới hạn bởi mặt trụ parabol <span class=\"math inline\">\\(y=x^2\\)</span> và các mặt phẳng <span class=\"math inline\">\\(z=3y\\)</span>, <span class=\"math inline\">\\(z=2+y\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (43–46):</em> Tìm thể tích khối bằng cách lấy hiệu hai thể tích.</p>\n<p>Khối nằm dưới mặt phẳng <span class=\"math inline\">\\(z=3\\)</span>, trên mặt phẳng <span class=\"math inline\">\\(z=y\\)</span>, và giữa các mặt trụ parabol <span class=\"math inline\">\\(y=x^2\\)</span>, <span class=\"math inline\">\\(y=1-x^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (43–46):</em> Tìm thể tích khối bằng cách lấy hiệu hai thể tích.</p>\n<p>Khối trong góc phần tám thứ nhất, nằm dưới mặt phẳng <span class=\"math inline\">\\(z=x+y\\)</span>, trên mặt <span class=\"math inline\">\\(z=xy\\)</span>, và giới hạn bởi các mặt <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(x^2+y^2=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (47–50):</em> Phác họa khối có thể tích được cho bởi tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^{1-x}(1-x-y)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (47–50):</em> Phác họa khối có thể tích được cho bởi tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^{1-x^2}(1-x)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (47–50):</em> Phác họa khối có thể tích được cho bởi tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^3\\int_0^y\\sqrt{9-x^2}\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (47–50):</em> Phác họa khối có thể tích được cho bởi tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_{-2}^2\\int_{-1}^{3-x^2}e^{-y}\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p><em>Yêu cầu chung (51–54):</em> Dùng hệ đại số máy tính (CAS) tìm thể tích chính xác của khối.</p>\n<p>Nằm dưới mặt <span class=\"math inline\">\\(z=x^3y^4+xy^2\\)</span> và trên miền giới hạn bởi các đường cong <span class=\"math inline\">\\(y=x^3-x\\)</span>, <span class=\"math inline\">\\(y=x^2+x\\)</span>, với <span class=\"math inline\">\\(x\\ge0\\)</span>.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (51–54):</em> Dùng hệ đại số máy tính (CAS) tìm thể tích chính xác của khối.</p>\n<p>Nằm giữa các paraboloid <span class=\"math inline\">\\(z=2x^2+y^2\\)</span>, <span class=\"math inline\">\\(z=8-x^2-2y^2\\)</span> và bên trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (51–54):</em> Dùng hệ đại số máy tính (CAS) tìm thể tích chính xác của khối.</p>\n<p>Giới hạn bởi <span class=\"math inline\">\\(z=1-x^2-y^2\\)</span> và <span class=\"math inline\">\\(z=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (51–54):</em> Dùng hệ đại số máy tính (CAS) tìm thể tích chính xác của khối.</p>\n<p>Giới hạn bởi <span class=\"math inline\">\\(z=x^2+y^2\\)</span> và <span class=\"math inline\">\\(z=2y\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p><em>Yêu cầu chung (55–60):</em> Phác họa miền lấy tích phân và đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^y f(x,y)\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p><em>Yêu cầu chung (55–60):</em> Phác họa miền lấy tích phân và đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^2\\int_{x^2}^4 f(x,y)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p><em>Yêu cầu chung (55–60):</em> Phác họa miền lấy tích phân và đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^{\\pi/2}\\int_{\\sin x}^1 f(x,y)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p><em>Yêu cầu chung (55–60):</em> Phác họa miền lấy tích phân và đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_{-2}^2\\int_0^{\\sqrt{4-y^2}}f(x,y)\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p><em>Yêu cầu chung (55–60):</em> Phác họa miền lấy tích phân và đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_1^2\\int_0^{\\ln x} f(x,y)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p><em>Yêu cầu chung (55–60):</em> Phác họa miền lấy tích phân và đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_{\\arctan x}^{\\pi/4}f(x,y)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Tính tích phân bằng cách đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_{3y}^3 e^{x^2}\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Tính tích phân bằng cách đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_{x^2}^1\\sqrt y\\sin y\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Tính tích phân bằng cách đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_{\\sqrt x}^1\\sqrt{y^3+1}\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Tính tích phân bằng cách đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^2\\int_{y/2}^1 y\\cos(x^3-1)\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 65,
+      "content": "<p><strong>65.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Tính tích phân bằng cách đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_{\\arcsin y}^{\\pi/2}\\cos x\\sqrt{1+\\cos^2x}\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 66,
+      "content": "<p><strong>66.</strong></p>\n<p><em>Yêu cầu chung (61–66):</em> Tính tích phân bằng cách đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^8\\int_{\\sqrt[3]y}^2 e^{x^4}\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 67,
+      "content": "<p><strong>67.</strong></p>\n<p><em>Yêu cầu chung (67–68):</em> Biểu diễn <span class=\"math inline\">\\(D\\)</span> thành hợp của các miền loại I hoặc loại II và tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_Dx^2\\,dA\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-2-89b0a15e/ex67.png\" alt=\"image\" /><br />\nMiền <span class=\"math inline\">\\(D\\)</span> ở Bài 67.</p>\n</div>\n"
+    },
+    {
+      "number": 68,
+      "content": "<p><strong>68.</strong></p>\n<p><em>Yêu cầu chung (67–68):</em> Biểu diễn <span class=\"math inline\">\\(D\\)</span> thành hợp của các miền loại I hoặc loại II và tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_Dy\\,dA\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-2-89b0a15e/ex68.png\" alt=\"image\" /><br />\nMiền <span class=\"math inline\">\\(D\\)</span> ở Bài 68.</p>\n</div>\n"
+    },
+    {
+      "number": 69,
+      "content": "<p><strong>69.</strong></p>\n<p><em>Yêu cầu chung (69–70):</em> Dùng Tính chất 10 để ước lượng giá trị tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S\\sqrt{4-x^2y^2}\\,dA\\)</span>, <span class=\"math inline\">\\(S=\\{(x,y)\\mid x^2+y^2\\le1,\\ x\\ge0\\}\\)</span>.</p>\n<p><em>Tính chất tham chiếu:</em> <strong>10.</strong> Nếu <span class=\"math inline\">\\(m\\le f(x,y)\\le M\\)</span> với mọi <span class=\"math inline\">\\((x,y)\\)</span> thuộc <span class=\"math inline\">\\(D\\)</span>, thì <span class=\"math display\">\\[m\\,A(D)\\le\\iint_D f(x,y)\\,dA\\le M\\,A(D).\\tag{10}\\]</span></p>\n"
+    },
+    {
+      "number": 70,
+      "content": "<p><strong>70.</strong></p>\n<p><em>Yêu cầu chung (69–70):</em> Dùng Tính chất 10 để ước lượng giá trị tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_T\\sin^4(x+y)\\,dA\\)</span>; <span class=\"math inline\">\\(T\\)</span> là tam giác giới hạn bởi các đường thẳng <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=2x\\)</span>, <span class=\"math inline\">\\(x=1\\)</span>.</p>\n<p><em>Tính chất tham chiếu:</em> <strong>10.</strong> Nếu <span class=\"math inline\">\\(m\\le f(x,y)\\le M\\)</span> với mọi <span class=\"math inline\">\\((x,y)\\)</span> thuộc <span class=\"math inline\">\\(D\\)</span>, thì <span class=\"math display\">\\[m\\,A(D)\\le\\iint_D f(x,y)\\,dA\\le M\\,A(D).\\tag{10}\\]</span></p>\n"
+    },
+    {
+      "number": 71,
+      "content": "<p><strong>71.</strong></p>\n<p><em>Yêu cầu chung (71–72):</em> Tìm giá trị trung bình của <span class=\"math inline\">\\(f\\)</span> trên miền <span class=\"math inline\">\\(D\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=xy\\)</span>; <span class=\"math inline\">\\(D\\)</span> là tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span>, <span class=\"math inline\">\\((1,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 72,
+      "content": "<p><strong>72.</strong></p>\n<p><em>Yêu cầu chung (71–72):</em> Tìm giá trị trung bình của <span class=\"math inline\">\\(f\\)</span> trên miền <span class=\"math inline\">\\(D\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x\\sin y\\)</span>; <span class=\"math inline\">\\(D\\)</span> giới hạn bởi các đường cong <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=x^2\\)</span>, <span class=\"math inline\">\\(x=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 73,
+      "content": "<p><strong>73.</strong></p>\n<p>Chứng minh Tính chất 10.</p>\n<p><em>Tính chất tham chiếu:</em> <strong>10.</strong> Nếu <span class=\"math inline\">\\(m\\le f(x,y)\\le M\\)</span> với mọi <span class=\"math inline\">\\((x,y)\\)</span> thuộc <span class=\"math inline\">\\(D\\)</span>, thì <span class=\"math display\">\\[m\\,A(D)\\le\\iint_D f(x,y)\\,dA\\le M\\,A(D).\\tag{10}\\]</span></p>\n"
+    },
+    {
+      "number": 74,
+      "content": "<p><strong>74.</strong></p>\n<p>Khi tính tích phân kép trên một miền <span class=\"math inline\">\\(D\\)</span>, ta thu được tổng các tích phân lặp như sau: <span class=\"math display\">\\[\\iint_D f(x,y)\\,dA=\\int_0^1\\int_0^{2y}f(x,y)\\,dx\\,dy+\\int_1^3\\int_0^{3-y}f(x,y)\\,dx\\,dy.\\]</span> Phác họa miền <span class=\"math inline\">\\(D\\)</span> và biểu diễn tích phân kép thành một tích phân lặp với thứ tự lấy tích phân đảo ngược.</p>\n"
+    },
+    {
+      "number": 75,
+      "content": "<p><strong>75.</strong></p>\n<p><em>Yêu cầu chung (75–79):</em> Dùng hình học, tính đối xứng hoặc cả hai để tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_D(x+2)\\,dA\\)</span>, <span class=\"math inline\">\\(D=\\{(x,y)\\mid0\\le y\\le\\sqrt{9-x^2}\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 76,
+      "content": "<p><strong>76.</strong></p>\n<p><em>Yêu cầu chung (75–79):</em> Dùng hình học, tính đối xứng hoặc cả hai để tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_D\\sqrt{R^2-x^2-y^2}\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> là hình tròn tâm tại gốc tọa độ, bán kính <span class=\"math inline\">\\(R\\)</span>.</p>\n"
+    },
+    {
+      "number": 77,
+      "content": "<p><strong>77.</strong></p>\n<p><em>Yêu cầu chung (75–79):</em> Dùng hình học, tính đối xứng hoặc cả hai để tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_D(2x+3y)\\,dA\\)</span>; <span class=\"math inline\">\\(D\\)</span> là hình chữ nhật <span class=\"math inline\">\\(0\\le x\\le a\\)</span>, <span class=\"math inline\">\\(0\\le y\\le b\\)</span>.</p>\n"
+    },
+    {
+      "number": 78,
+      "content": "<p><strong>78.</strong></p>\n<p><em>Yêu cầu chung (75–79):</em> Dùng hình học, tính đối xứng hoặc cả hai để tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_D(2+x^2y^3-y^2\\sin x)\\,dA\\)</span>, <span class=\"math inline\">\\(D=\\{(x,y)\\mid |x|+|y|\\le1\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 79,
+      "content": "<p><strong>79.</strong></p>\n<p><em>Yêu cầu chung (75–79):</em> Dùng hình học, tính đối xứng hoặc cả hai để tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_D\\left(ax^3+by^3+\\sqrt{a^2-x^2}\\right)dA\\)</span>, <span class=\"math inline\">\\(D=[-a,a]\\times[-b,b]\\)</span>.</p>\n"
+    },
+    {
+      "number": 80,
+      "content": "<p><strong>80.</strong></p>\n<p><em>Yêu cầu chung (80–81):</em> Định lý giá trị trung bình cho tích phân kép. Định lý giá trị trung bình cho tích phân kép phát biểu rằng: nếu <span class=\"math inline\">\\(f\\)</span> là hàm liên tục trên một miền phẳng <span class=\"math inline\">\\(D\\)</span> thuộc loại I hoặc loại II, thì tồn tại một điểm <span class=\"math inline\">\\((x_0,y_0)\\)</span> trong <span class=\"math inline\">\\(D\\)</span> sao cho <span class=\"math display\">\\[\\iint_D f(x,y)\\,dA=f(x_0,y_0)\\,A(D).\\]</span></p>\n<p>Dùng Định lý giá trị lớn nhất và giá trị nhỏ nhất (14.7.8) và Tính chất 15.2.10 của tích phân để chứng minh Định lý giá trị trung bình cho tích phân kép. (Tham khảo chứng minh phiên bản một biến trong §6.5.)</p>\n<p><em>Tính chất tham chiếu:</em> <strong>10.</strong> Nếu <span class=\"math inline\">\\(m\\le f(x,y)\\le M\\)</span> với mọi <span class=\"math inline\">\\((x,y)\\)</span> thuộc <span class=\"math inline\">\\(D\\)</span>, thì <span class=\"math display\">\\[m\\,A(D)\\le\\iint_D f(x,y)\\,dA\\le M\\,A(D).\\tag{10}\\]</span></p>\n"
+    },
+    {
+      "number": 81,
+      "content": "<p><strong>81.</strong></p>\n<p><em>Yêu cầu chung (80–81):</em> Định lý giá trị trung bình cho tích phân kép. Định lý giá trị trung bình cho tích phân kép phát biểu rằng: nếu <span class=\"math inline\">\\(f\\)</span> là hàm liên tục trên một miền phẳng <span class=\"math inline\">\\(D\\)</span> thuộc loại I hoặc loại II, thì tồn tại một điểm <span class=\"math inline\">\\((x_0,y_0)\\)</span> trong <span class=\"math inline\">\\(D\\)</span> sao cho <span class=\"math display\">\\[\\iint_D f(x,y)\\,dA=f(x_0,y_0)\\,A(D).\\]</span></p>\n<p>Giả sử <span class=\"math inline\">\\(f\\)</span> liên tục trên một hình tròn chứa điểm <span class=\"math inline\">\\((a,b)\\)</span>. Gọi <span class=\"math inline\">\\(D_r\\)</span> là hình tròn đóng tâm <span class=\"math inline\">\\((a,b)\\)</span> và bán kính <span class=\"math inline\">\\(r\\)</span>. Dùng Định lý giá trị trung bình cho tích phân kép để chứng minh rằng <span class=\"math display\">\\[\\lim_{r\\to0}\\frac1{\\pi r^2}\\iint_{D_r}f(x,y)\\,dA=f(a,b).\\]</span></p>\n"
+    },
+    {
+      "number": 82,
+      "content": "<p><strong>82.</strong></p>\n<p>Vẽ khối giới hạn bởi mặt phẳng <span class=\"math inline\">\\(x+y+z=1\\)</span> và paraboloid <span class=\"math inline\">\\(z=4-x^2-y^2\\)</span>, rồi tìm thể tích chính xác của khối. (Dùng hệ đại số máy tính tìm phương trình các đường biên của miền lấy tích phân và tính tích phân kép.)</p>\n"
+    }
+  ]
+}
