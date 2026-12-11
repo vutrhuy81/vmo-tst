@@ -1,0 +1,327 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; §15.1}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small §15.1}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\LARGE\bfseries Chương 15 — Tích phân bội}\end{center}
+\fig[.9]{chapter}{Các khối u như hình minh họa đã được mô hình hóa bằng những ``mặt cầu gồ ghề''. Bài 15.8.49 yêu cầu tính thể tích được bao bởi một mặt như vậy. Ảnh: peterschreiber.media/Shutterstock.com.}
+Trong chương này, ta mở rộng khái niệm tích phân xác định sang tích phân kép và tích phân ba của hàm hai hoặc ba biến. Sau đó, các khái niệm này được dùng để tính thể tích, khối lượng và trọng tâm của những miền tổng quát hơn các miền đã xét ở Chương 6 và Chương 8. Ta cũng dùng tích phân kép để tính xác suất khi có hai biến ngẫu nhiên.
+
+Ta sẽ thấy tọa độ cực hữu ích khi tính tích phân kép trên một số loại miền. Tương tự, ta giới thiệu hai hệ tọa độ mới trong không gian ba chiều: tọa độ trụ và tọa độ cầu, giúp đơn giản hóa đáng kể việc tính tích phân ba trên một số miền khối thường gặp.
+\clearpage
+\begin{center}{\LARGE\bfseries §15.1 — Tích phân kép trên hình chữ nhật}\end{center}
+Cũng như việc tìm cách giải bài toán diện tích đã dẫn đến định nghĩa tích phân xác định, bây giờ ta tìm thể tích của một khối và qua đó đi đến định nghĩa tích phân kép.
+\subsection*{Ôn lại tích phân xác định}
+Trước hết, nhắc lại các kiến thức cơ bản về tích phân xác định của hàm một biến. Nếu $f(x)$ xác định với $a\le x\le b$, ta chia đoạn $[a,b]$ thành $n$ đoạn con $[x_{i-1},x_i]$ có cùng độ dài $\Delta x=(b-a)/n$, rồi chọn các điểm lấy mẫu $x_i^*$ trong các đoạn con ấy. Sau đó lập tổng Riemann
+\[\sum_{i=1}^n f(x_i^*)\Delta x\tag{1}\]
+và lấy giới hạn của các tổng này khi $n\to\infty$ để được tích phân xác định của $f$ từ $a$ đến $b$:
+\[\int_a^b f(x)\,dx=\lim_{n\to\infty}\sum_{i=1}^n f(x_i^*)\Delta x.\tag{2}\]
+Trong trường hợp đặc biệt $f(x)\ge0$, tổng Riemann có thể hiểu là tổng diện tích các hình chữ nhật xấp xỉ ở Hình 1, còn $\int_a^b f(x)\,dx$ biểu diễn diện tích dưới đường cong $y=f(x)$ từ $a$ đến $b$.
+\fig[.8]{fig01}{Hình 1. Các hình chữ nhật xấp xỉ diện tích dưới đường cong.}
+\subsection*{Thể tích và tích phân kép}
+Tương tự, xét hàm hai biến $f$ xác định trên hình chữ nhật đóng
+\[R=[a,b]\times[c,d]=\{(x,y)\in\mathbb R^2\mid a\le x\le b,\ c\le y\le d\},\]
+và trước hết giả sử $f(x,y)\ge0$. Đồ thị của $f$ là mặt có phương trình $z=f(x,y)$. Gọi $S$ là khối nằm phía trên $R$ và phía dưới đồ thị của $f$, nghĩa là
+\[S=\{(x,y,z)\in\mathbb R^3\mid0\le z\le f(x,y),\ (x,y)\in R\}.\]
+(Xem Hình 2.) Mục tiêu là tìm thể tích của $S$.
+\fig[.46]{fig02}{Hình 2. Khối $S$ nằm trên $R$ và dưới mặt $z=f(x,y)$.}
+Bước đầu tiên là chia $R$ thành các hình chữ nhật con. Ta chia $[a,b]$ thành $m$ đoạn con $[x_{i-1},x_i]$ có cùng độ dài $\Delta x=(b-a)/m$, và chia $[c,d]$ thành $n$ đoạn con $[y_{j-1},y_j]$ có cùng độ dài $\Delta y=(d-c)/n$. Kẻ các đường thẳng song song với các trục tọa độ qua đầu mút các đoạn con, như Hình 3, ta được những hình chữ nhật con
+\[\begin{aligned}R_{ij}&=[x_{i-1},x_i]\times[y_{j-1},y_j]\\&=\{(x,y)\mid x_{i-1}\le x\le x_i,\ y_{j-1}\le y\le y_j\},\end{aligned}\]
+mỗi hình có diện tích $\Delta A=\Delta x\,\Delta y$.
+\fig[.78]{fig03}{Hình 3. Chia $R$ thành các hình chữ nhật con.}
+Nếu chọn một \textbf{điểm lấy mẫu} $(x_{ij}^*,y_{ij}^*)$ trong mỗi $R_{ij}$, ta có thể xấp xỉ phần khối $S$ nằm trên $R_{ij}$ bằng một hình hộp chữ nhật mảnh (hay ``cột'') có đáy $R_{ij}$ và chiều cao $f(x_{ij}^*,y_{ij}^*)$, như Hình 4. (So sánh với Hình 1.) Thể tích hình hộp bằng chiều cao nhân diện tích đáy:
+\[f(x_{ij}^*,y_{ij}^*)\Delta A.\]
+Làm như vậy cho tất cả các hình chữ nhật rồi cộng thể tích những hình hộp tương ứng, ta được xấp xỉ tổng thể tích $S$:
+\[V\approx\sum_{i=1}^m\sum_{j=1}^n f(x_{ij}^*,y_{ij}^*)\Delta A.\tag{3}\]
+(Xem Hình 5.) Tổng kép này có nghĩa là: với mỗi hình chữ nhật con, tính $f$ tại điểm được chọn rồi nhân với diện tích hình chữ nhật ấy, sau đó cộng các kết quả.
+\fig[.65]{fig04}{Hình 4. Một cột có đáy $R_{ij}$ và chiều cao $f(x_{ij}^*,y_{ij}^*)$.}
+\fig[.65]{fig05}{Hình 5. Tổng thể tích các cột xấp xỉ thể tích khối $S$.}
+Trực giác cho thấy xấp xỉ (3) càng tốt khi $m,n$ càng lớn, nên ta kỳ vọng
+\[V=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n f(x_{ij}^*,y_{ij}^*)\Delta A.\tag{4}\]
+Ta dùng biểu thức trong Phương trình 4 để định nghĩa thể tích khối $S$ nằm dưới đồ thị $f$ và trên hình chữ nhật $R$. (Có thể chứng minh định nghĩa này phù hợp với công thức thể tích ở §6.2.)
+
+\textit{Ý nghĩa của giới hạn kép trong (4).} Có thể làm cho tổng kép gần số $V$ tùy ý [với bất kỳ cách chọn $(x_{ij}^*,y_{ij}^*)$ trong $R_{ij}$] bằng cách lấy $m,n$ đủ lớn.
+
+Các giới hạn dạng Phương trình 4 xuất hiện thường xuyên, không chỉ khi tìm thể tích mà còn trong nhiều tình huống khác, như sẽ thấy ở §15.4, ngay cả khi $f$ không phải hàm dương. Vì vậy, ta đưa ra định nghĩa sau.
+\par\Needspace{7\baselineskip}
+\textbf{5. Định nghĩa.} \textbf{Tích phân kép} của $f$ trên hình chữ nhật $R$ là
+\[\iint_R f(x,y)\,dA=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n f(x_{ij}^*,y_{ij}^*)\Delta A,\]
+nếu giới hạn này tồn tại.
+
+Chú ý sự tương tự giữa Định nghĩa 5 và định nghĩa tích phân một biến trong Phương trình 2.
+
+Ý nghĩa chính xác của giới hạn ở Định nghĩa 5 là: với mọi số $\varepsilon>0$, tồn tại số nguyên $N$ sao cho
+\[\left|\iint_R f(x,y)\,dA-\sum_{i=1}^m\sum_{j=1}^n f(x_{ij}^*,y_{ij}^*)\Delta A\right|<\varepsilon\]
+với mọi số nguyên $m,n>N$ và mọi cách chọn các điểm lấy mẫu $(x_{ij}^*,y_{ij}^*)\in R_{ij}$.
+
+\textit{Chú ý về phép chia.} Dù định nghĩa trên chia $R$ thành các hình chữ nhật con có kích thước bằng nhau, ta cũng có thể dùng các $R_{ij}$ không bằng nhau. Khi đó phải bảo đảm mọi kích thước của chúng đều tiến về $0$ trong quá trình lấy giới hạn.
+
+Hàm $f$ được gọi là \textbf{khả tích} nếu giới hạn ở Định nghĩa 5 tồn tại. Trong các giáo trình giải tích nâng cao, người ta chứng minh mọi hàm liên tục đều khả tích. Thực ra, tích phân kép của $f$ tồn tại miễn là $f$ ``không quá gián đoạn''. Cụ thể, nếu $f$ bị chặn trên $R$ [nghĩa là có hằng số $M$ sao cho $|f(x,y)|\le M$ với mọi $(x,y)\in R$] và liên tục trên đó, ngoại trừ có thể trên hữu hạn đường cong trơn, thì $f$ khả tích trên $R$.
+
+Điểm lấy mẫu $(x_{ij}^*,y_{ij}^*)$ có thể là điểm bất kỳ trong $R_{ij}$, nhưng nếu chọn đỉnh trên bên phải của $R_{ij}$ [tức $(x_i,y_j)$, xem Hình 3], biểu thức tích phân kép đơn giản hơn:
+\[\iint_R f(x,y)\,dA=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n f(x_i,y_j)\Delta A.\tag{6}\]
+So sánh (4) với Định nghĩa 5, ta thấy có thể viết thể tích thành tích phân kép:
+
+\textbf{Nếu $f(x,y)\ge0$, thể tích $V$ của khối nằm trên hình chữ nhật $R$ và dưới mặt $z=f(x,y)$ là}
+\[V=\iint_R f(x,y)\,dA.\]
+Tổng trong Định nghĩa 5,
+\[\sum_{i=1}^m\sum_{j=1}^n f(x_{ij}^*,y_{ij}^*)\Delta A,\]
+được gọi là \textbf{tổng Riemann kép} và được dùng để xấp xỉ giá trị tích phân kép. [Chú ý sự tương tự với tổng Riemann (1) của hàm một biến.] Nếu $f$ là hàm dương, tổng Riemann kép biểu diễn tổng thể tích các cột như Hình 5 và xấp xỉ thể tích dưới đồ thị $f$.
+\ex{1} Ước lượng thể tích khối nằm trên hình vuông $R=[0,2]\times[0,2]$ và dưới paraboloid elliptic $z=16-x^2-2y^2$. Chia $R$ thành bốn hình vuông bằng nhau, chọn điểm lấy mẫu là đỉnh trên bên phải của mỗi $R_{ij}$. Phác họa khối và các hình hộp chữ nhật xấp xỉ.
+\sol Các hình vuông được cho ở Hình 6. Paraboloid là đồ thị của $f(x,y)=16-x^2-2y^2$, và diện tích mỗi hình vuông là $\Delta A=1$. Xấp xỉ thể tích bằng tổng Riemann với $m=n=2$, ta có
+\[\begin{aligned}V&\approx\sum_{i=1}^2\sum_{j=1}^2 f(x_i,y_j)\Delta A\\&=f(1,1)\Delta A+f(1,2)\Delta A+f(2,1)\Delta A+f(2,2)\Delta A\\&=13(1)+7(1)+10(1)+4(1)=34.\end{aligned}\]
+Đây là thể tích các hình hộp chữ nhật xấp xỉ ở Hình 7.
+\fig[.42]{fig06}{Hình 6. Phân hoạch hình vuông $R$ và các đỉnh trên bên phải.}
+\fig[.45]{fig07}{Hình 7. Bốn hình hộp chữ nhật xấp xỉ khối trong Ví dụ 1.}
+Ta được các xấp xỉ tốt hơn nếu tăng số hình vuông. Hình 8 cho thấy khi dùng $16$, $64$, $256$ hình vuông, các cột bắt đầu giống khối thực hơn và các xấp xỉ tương ứng chính xác hơn. Trong Ví dụ 7, ta sẽ tính được thể tích chính xác là $48$.
+\fig[.95]{fig08}{Hình 8. Xấp xỉ tổng Riemann dưới $z=16-x^2-2y^2$ chính xác hơn khi tăng $m,n$: (a) $m=n=4$, $V\approx41{,}5$; (b) $m=n=8$, $V\approx44{,}875$; (c) $m=n=16$, $V\approx46{,}46875$.}
+\ex{2} Với $R=\{(x,y)\mid-1\le x\le1,\ -2\le y\le2\}$, tính tích phân
+\[\iint_R\sqrt{1-x^2}\,dA.\]
+\sol Tính trực tiếp bằng Định nghĩa 5 sẽ rất khó, nhưng vì $\sqrt{1-x^2}\ge0$, có thể tính tích phân bằng cách hiểu nó là thể tích. Nếu $z=\sqrt{1-x^2}$, thì $x^2+z^2=1$ và $z\ge0$, nên tích phân kép đã cho biểu diễn thể tích khối $S$ nằm dưới mặt trụ tròn $x^2+z^2=1$ và trên hình chữ nhật $R$ (Hình 9). Thể tích $S$ bằng diện tích nửa hình tròn bán kính $1$ nhân chiều dài hình trụ. Do đó
+\[\iint_R\sqrt{1-x^2}\,dA=\tfrac12\pi(1)^2\cdot4=2\pi.\]
+\fig[.5]{fig09}{Hình 9. Khối nửa hình trụ trong Ví dụ 2.}
+\subsection*{Quy tắc trung điểm}
+Những phương pháp đã dùng để xấp xỉ tích phân một biến (quy tắc trung điểm, quy tắc hình thang, quy tắc Simpson) đều có dạng tương ứng cho tích phân kép. Ở đây chỉ xét quy tắc trung điểm. Ta dùng tổng Riemann kép để xấp xỉ tích phân kép, với điểm lấy mẫu $(x_{ij}^*,y_{ij}^*)$ trong $R_{ij}$ được chọn là tâm $(\bar x_i,\bar y_j)$ của $R_{ij}$. Nói cách khác, $\bar x_i$ là trung điểm $[x_{i-1},x_i]$, còn $\bar y_j$ là trung điểm $[y_{j-1},y_j]$.
+\par\Needspace{6\baselineskip}
+\textbf{Quy tắc trung điểm cho tích phân kép.}
+\[\iint_R f(x,y)\,dA\approx\sum_{i=1}^m\sum_{j=1}^n f(\bar x_i,\bar y_j)\Delta A,\]
+trong đó $\bar x_i$ là trung điểm $[x_{i-1},x_i]$, $\bar y_j$ là trung điểm $[y_{j-1},y_j]$.
+\ex{3} Dùng quy tắc trung điểm với $m=n=2$ để ước lượng $\iint_R(x-3y^2)\,dA$, trong đó $R=\{(x,y)\mid0\le x\le2,\ 1\le y\le2\}$.
+\sol Với $m=n=2$, ta tính $f(x,y)=x-3y^2$ tại tâm bốn hình chữ nhật con ở Hình 10. Ta có $\bar x_1=\frac12$, $\bar x_2=\frac32$, $\bar y_1=\frac54$, $\bar y_2=\frac74$. Diện tích mỗi hình chữ nhật con là $\Delta A=\frac12$. Vì vậy,
+\[\begin{aligned}\iint_R(x-3y^2)\,dA&\approx\sum_{i=1}^2\sum_{j=1}^2 f(\bar x_i,\bar y_j)\Delta A\\&=f(\bar x_1,\bar y_1)\Delta A+f(\bar x_1,\bar y_2)\Delta A\\&\quad+f(\bar x_2,\bar y_1)\Delta A+f(\bar x_2,\bar y_2)\Delta A\\&=f\left(\tfrac12,\tfrac54\right)\Delta A+f\left(\tfrac12,\tfrac74\right)\Delta A\\&\quad+f\left(\tfrac32,\tfrac54\right)\Delta A+f\left(\tfrac32,\tfrac74\right)\Delta A\\&=\left(-\tfrac{67}{16}\right)\tfrac12+\left(-\tfrac{139}{16}\right)\tfrac12+\left(-\tfrac{51}{16}\right)\tfrac12+\left(-\tfrac{123}{16}\right)\tfrac12\\&=-\tfrac{95}8=-11{,}875.\end{aligned}\]
+Vậy $\iint_R(x-3y^2)\,dA\approx-11{,}875$.
+\fig[.43]{fig10}{Hình 10. Các tâm hình chữ nhật con dùng trong Ví dụ 3.}
+\textbf{Chú ý.} Trong Ví dụ 5, ta sẽ thấy giá trị chính xác của tích phân ở Ví dụ 3 là $-12$. (Nhớ rằng chỉ có thể hiểu tích phân kép là thể tích khi hàm dưới dấu tích phân $f$ dương. Hàm trong Ví dụ 3 không dương, nên tích phân không phải thể tích. Các Ví dụ 5 và 6 sẽ giải thích tích phân của hàm không luôn dương theo thể tích.) Nếu tiếp tục chia mỗi hình chữ nhật ở Hình 10 thành bốn hình nhỏ hơn cùng dạng, ta được các xấp xỉ theo quy tắc trung điểm trong bảng. Chú ý chúng tiến đến giá trị chính xác $-12$.
+\begin{center}\begin{tabular}{rr}\toprule
+Số hình chữ nhật con&Xấp xỉ quy tắc trung điểm\\\midrule
+1&$-11{,}5000$\\4&$-11{,}8750$\\16&$-11{,}9687$\\64&$-11{,}9922$\\256&$-11{,}9980$\\1024&$-11{,}9995$\\\bottomrule
+\end{tabular}\end{center}
+\subsection*{Tích phân lặp}
+Nhớ rằng tính trực tiếp tích phân một biến từ định nghĩa thường khó, nhưng định lý cơ bản của giải tích cho phương pháp dễ hơn nhiều. Tính tích phân kép từ định nghĩa còn khó hơn; ở đây, ta biểu diễn tích phân kép thành tích phân lặp, rồi tính bằng hai tích phân một biến.
+
+Giả sử $f$ là hàm hai biến khả tích trên hình chữ nhật $R=[a,b]\times[c,d]$. Ký hiệu $\int_c^d f(x,y)\,dy$ có nghĩa giữ $x$ cố định và lấy tích phân $f(x,y)$ theo $y$ từ $c$ đến $d$. Quá trình này gọi là \textbf{lấy tích phân riêng theo $y$}. (Chú ý sự tương tự với lấy đạo hàm riêng.) Khi đó $\int_c^d f(x,y)\,dy$ là một số phụ thuộc giá trị $x$, nên xác định một hàm của $x$:
+\[A(x)=\int_c^d f(x,y)\,dy.\]
+Nếu tiếp tục lấy tích phân hàm $A$ theo $x$ từ $a$ đến $b$, ta có
+\[\int_a^b A(x)\,dx=\int_a^b\left[\int_c^d f(x,y)\,dy\right]dx.\tag{7}\]
+Tích phân ở vế phải Phương trình 7 được gọi là \textbf{tích phân lặp}. Thông thường bỏ dấu ngoặc. Vì vậy,
+\[\int_a^b\int_c^d f(x,y)\,dy\,dx=\int_a^b\left[\int_c^d f(x,y)\,dy\right]dx\tag{8}\]
+có nghĩa là trước hết lấy tích phân theo $y$ (giữ $x$ cố định) từ $c$ đến $d$, rồi lấy tích phân hàm của $x$ thu được theo $x$ từ $a$ đến $b$.
+
+Tương tự, tích phân lặp
+\[\int_c^d\int_a^b f(x,y)\,dx\,dy=\int_c^d\left[\int_a^b f(x,y)\,dx\right]dy\tag{9}\]
+có nghĩa là trước hết lấy tích phân theo $x$ (giữ $y$ cố định) từ $a$ đến $b$, rồi lấy tích phân hàm của $y$ thu được theo $y$ từ $c$ đến $d$. Chú ý trong cả (8) và (9), ta tính \textit{từ trong ra ngoài}.
+\ex{4} Tính các tích phân lặp:
+\[(a)\quad\int_0^3\int_1^2 x^2y\,dy\,dx;\qquad(b)\quad\int_1^2\int_0^3 x^2y\,dx\,dy.\]
+\sol (a) Xem $x$ là hằng số, ta được
+\[\int_1^2 x^2y\,dy=\left[\frac{x^2y^2}2\right]_{y=1}^{y=2}=x^2\left(\frac{2^2}2\right)-x^2\left(\frac{1^2}2\right)=\frac32x^2.\]
+Vậy trong ví dụ này, hàm $A$ ở phần trên là $A(x)=\frac32x^2$. Tiếp tục lấy tích phân hàm này theo $x$ từ $0$ đến $3$:
+\[\begin{aligned}\int_0^3\int_1^2x^2y\,dy\,dx&=\int_0^3\left[\int_1^2x^2y\,dy\right]dx\\&=\int_0^3\frac32x^2\,dx=\left[\frac{x^3}2\right]_0^3=\frac{27}2.\end{aligned}\]
+(b) Ở đây, trước hết lấy tích phân theo $x$, xem $y$ là hằng số:
+\[\begin{aligned}\int_1^2\int_0^3x^2y\,dx\,dy&=\int_1^2\left[\int_0^3x^2y\,dx\right]dy\\&=\int_1^2\left[\frac{x^3}3y\right]_{x=0}^{x=3}dy\\&=\int_1^2 9y\,dy=9\left[\frac{y^2}2\right]_1^2=\frac{27}2.\end{aligned}\]
+Chú ý trong Ví dụ 4, ta được cùng kết quả dù lấy tích phân theo $y$ hay $x$ trước. Nói chung (xem Định lý 10), hai tích phân lặp ở (8), (9) luôn bằng nhau; nghĩa là thứ tự lấy tích phân không ảnh hưởng kết quả. (Điều này tương tự định lý Clairaut về sự bằng nhau của các đạo hàm riêng hỗn hợp.)
+
+Định lý sau cho một phương pháp thực hành để tính tích phân kép bằng cách biểu diễn thành tích phân lặp theo một trong hai thứ tự.
+\par\Needspace{10\baselineskip}
+\textbf{10. Định lý Fubini.} Nếu $f$ liên tục trên hình chữ nhật
+\[R=\{(x,y)\mid a\le x\le b,\ c\le y\le d\},\]
+thì
+\[\iint_Rf(x,y)\,dA=\int_a^b\int_c^df(x,y)\,dy\,dx=\int_c^d\int_a^bf(x,y)\,dx\,dy.\]
+Tổng quát hơn, kết luận vẫn đúng nếu $f$ bị chặn trên $R$, chỉ gián đoạn trên hữu hạn đường cong trơn và các tích phân lặp tồn tại.
+
+\textit{Ghi chú lịch sử.} Định lý 10 mang tên nhà toán học Ý Guido Fubini (1879–1943), người đã chứng minh một phiên bản rất tổng quát năm 1907. Tuy nhiên, phiên bản dành cho hàm liên tục đã được nhà toán học Pháp Augustin-Louis Cauchy biết đến gần một thế kỷ trước đó.
+
+Chứng minh định lý Fubini quá khó để đưa vào sách này, nhưng ít nhất ta có thể giải thích trực giác vì sao nó đúng khi $f(x,y)\ge0$. Khi $f$ dương, tích phân kép $\iint_Rf(x,y)\,dA$ biểu diễn thể tích khối $S$ nằm trên $R$ và dưới mặt $z=f(x,y)$. Nhưng ở §6.2, ta có công thức thể tích khác:
+\[V=\int_a^b A(x)\,dx,\]
+trong đó $A(x)$ là diện tích thiết diện của $S$ trong mặt phẳng đi qua $x$ và vuông góc trục $x$. Từ Hình 11, $A(x)$ là diện tích dưới đường cong $C$ có phương trình $z=f(x,y)$, với $x$ cố định và $c\le y\le d$. Do đó,
+\[A(x)=\int_c^d f(x,y)\,dy,\]
+và ta có
+\[\iint_Rf(x,y)\,dA=V=\int_a^b A(x)\,dx=\int_a^b\int_c^df(x,y)\,dy\,dx.\]
+\fig[.46]{fig11}{Hình 11. Thiết diện vuông góc trục $x$, có diện tích $A(x)$.}
+Lập luận tương tự, dùng các thiết diện vuông góc trục $y$ như Hình 12, cho
+\[\iint_Rf(x,y)\,dA=\int_c^d\int_a^bf(x,y)\,dx\,dy.\]
+\fig[.46]{fig12}{Hình 12. Các thiết diện vuông góc trục $y$.}
+\ex{5} Tính $\iint_R(x-3y^2)\,dA$, với $R=\{(x,y)\mid0\le x\le2,\ 1\le y\le2\}$. (So sánh với Ví dụ 3.)
+\sol \textbf{Cách 1.} Định lý Fubini cho
+\[\begin{aligned}\iint_R(x-3y^2)\,dA&=\int_0^2\int_1^2(x-3y^2)\,dy\,dx\\&=\int_0^2[xy-y^3]_{y=1}^{y=2}\,dx\\&=\int_0^2(x-7)\,dx=\left[\frac{x^2}2-7x\right]_0^2=-12.\end{aligned}\]
+\textbf{Cách 2.} Áp dụng định lý Fubini một lần nữa nhưng lấy tích phân theo $x$ trước:
+\[\begin{aligned}\iint_R(x-3y^2)\,dA&=\int_1^2\int_0^2(x-3y^2)\,dx\,dy\\&=\int_1^2\left[\frac{x^2}2-3xy^2\right]_{x=0}^{x=2}dy\\&=\int_1^2(2-6y^2)\,dy=[2y-2y^3]_1^2=-12.\end{aligned}\]
+Chú ý kết quả âm trong Ví dụ 5; điều đó không có gì sai. Hàm $f$ không dương, nên tích phân không biểu diễn thể tích. Từ Hình 13, $f$ luôn âm trên $R$, vì vậy giá trị tích phân bằng số đối của thể tích khối nằm trên đồ thị $f$ và dưới $R$.
+\fig[.48]{fig13}{Hình 13. Đồ thị $z=x-3y^2$ nằm dưới hình chữ nhật $R$.}
+\ex{6} Tính $\iint_R y\sin(xy)\,dA$, với $R=[1,2]\times[0,\pi]$.
+\sol Lấy tích phân theo $x$ trước, ta có
+\[\begin{aligned}\iint_R y\sin(xy)\,dA&=\int_0^\pi\int_1^2 y\sin(xy)\,dx\,dy\\&=\int_0^\pi y\left[-\frac1y\cos(xy)\right]_{x=1}^{x=2}dy\\&=\int_0^\pi(-\cos2y+\cos y)\,dy\\&=\left[-\frac12\sin2y+\sin y\right]_0^\pi=0.\end{aligned}\]
+Với hàm $f$ nhận cả giá trị dương và âm, $\iint_R f(x,y)\,dA$ là hiệu hai thể tích $V_1-V_2$, trong đó $V_1$ là thể tích nằm trên $R$ và dưới đồ thị $f$, còn $V_2$ là thể tích nằm dưới $R$ và trên đồ thị. Tích phân ở Ví dụ 6 bằng $0$ có nghĩa hai thể tích ấy bằng nhau (Hình 14).
+\fig[.5]{fig14}{Hình 14. $z=y\sin(xy)$; hai phần thể tích $V_1,V_2$ bằng nhau.}
+\textbf{Chú ý.} Trong Ví dụ 6, nếu đổi thứ tự và lấy tích phân theo $y$ trước, ta có
+\[\iint_Ry\sin(xy)\,dA=\int_1^2\int_0^\pi y\sin(xy)\,dy\,dx,\]
+nhưng thứ tự này khó hơn nhiều vì phải tích phân từng phần hai lần. Vì vậy, khi tính tích phân kép, nên chọn thứ tự cho các tích phân đơn giản hơn.
+\ex{7} Tìm thể tích khối $S$ được giới hạn bởi paraboloid elliptic $x^2+2y^2+z=16$, hai mặt phẳng $x=2$, $y=2$ và ba mặt phẳng tọa độ.
+\sol Trước hết nhận thấy $S$ nằm dưới mặt $z=16-x^2-2y^2$ và trên hình vuông $R=[0,2]\times[0,2]$ (Hình 15). Khối này đã được xét ở Ví dụ 1, nhưng bây giờ có thể tính tích phân kép bằng định lý Fubini. Vì vậy,
+\[\begin{aligned}V&=\iint_R(16-x^2-2y^2)\,dA=\int_0^2\int_0^2(16-x^2-2y^2)\,dx\,dy\\&=\int_0^2\left[16x-\frac13x^3-2y^2x\right]_{x=0}^{x=2}dy\\&=\int_0^2\left(\frac{88}3-4y^2\right)dy=\left[\frac{88}3y-\frac43y^3\right]_0^2=48.\end{aligned}\]
+\fig[.46]{fig15}{Hình 15. Khối dưới paraboloid và trên $R=[0,2]\times[0,2]$.}
+Trong trường hợp đặc biệt $f(x,y)$ phân tích được thành tích một hàm chỉ phụ thuộc $x$ và một hàm chỉ phụ thuộc $y$, tích phân kép có dạng đặc biệt đơn giản. Cụ thể, giả sử $f(x,y)=g(x)h(y)$ và $R=[a,b]\times[c,d]$. Định lý Fubini cho
+\[\iint_Rf(x,y)\,dA=\int_c^d\int_a^bg(x)h(y)\,dx\,dy=\int_c^d\left[\int_a^bg(x)h(y)\,dx\right]dy.\]
+Trong tích phân bên trong, $y$ là hằng số nên $h(y)$ cũng là hằng số. Ta có thể viết
+\[\begin{aligned}\int_c^d\left[\int_a^bg(x)h(y)\,dx\right]dy&=\int_c^d\left[h(y)\left(\int_a^bg(x)\,dx\right)\right]dy\\&=\left(\int_a^bg(x)\,dx\right)\left(\int_c^dh(y)\,dy\right),\end{aligned}\]
+vì $\int_a^bg(x)\,dx$ là hằng số. Do đó, trong trường hợp này, tích phân kép được viết thành tích hai tích phân một biến:
+\[\iint_Rg(x)h(y)\,dA=\left(\int_a^bg(x)\,dx\right)\left(\int_c^dh(y)\,dy\right),\quad R=[a,b]\times[c,d].\tag{11}\]
+\ex{8} Nếu $R=[0,\pi/2]\times[0,\pi/2]$, theo Phương trình 11,
+\[\begin{aligned}\iint_R\sin x\cos y\,dA&=\left(\int_0^{\pi/2}\sin x\,dx\right)\left(\int_0^{\pi/2}\cos y\,dy\right)\\&=[-\cos x]_0^{\pi/2}[\sin y]_0^{\pi/2}=1\cdot1=1.\end{aligned}\]
+Hàm $f(x,y)=\sin x\cos y$ trong Ví dụ 8 dương trên $R$, nên tích phân biểu diễn thể tích khối nằm trên $R$ và dưới đồ thị $f$ ở Hình 16.
+\fig[.52]{fig16}{Hình 16. Đồ thị $z=\sin x\cos y$ trên $R$.}
+\subsection*{Giá trị trung bình}
+Nhớ lại từ §6.5 rằng giá trị trung bình của hàm một biến $f$ xác định trên đoạn $[a,b]$ là
+\[f_{\mathrm{avg}}=\frac1{b-a}\int_a^bf(x)\,dx.\]
+Tương tự, định nghĩa \textbf{giá trị trung bình} của hàm hai biến $f$ xác định trên hình chữ nhật $R$ là
+\[f_{\mathrm{avg}}=\frac1{A(R)}\iint_Rf(x,y)\,dA,\]
+trong đó $A(R)$ là diện tích $R$.
+
+Nếu $f(x,y)\ge0$, phương trình
+\[A(R)\,f_{\mathrm{avg}}=\iint_Rf(x,y)\,dA\]
+cho biết hình hộp có đáy $R$ và chiều cao $f_{\mathrm{avg}}$ có cùng thể tích với khối dưới đồ thị $f$. [Nếu $z=f(x,y)$ mô tả một miền núi, ta cắt các đỉnh núi ở độ cao $f_{\mathrm{avg}}$ rồi dùng phần cắt để lấp thung lũng, làm miền trở nên hoàn toàn phẳng. Xem Hình 17.]
+\fig[.48]{fig17}{Hình 17. Chiều cao trung bình tương ứng với khối hộp có cùng thể tích.}
+\ex{9} Bản đồ đường mức ở Hình 18 cho lượng tuyết rơi, tính bằng inch, tại bang Colorado trong hai ngày 20 và 21 tháng 12 năm 2006. (Bang có dạng hình chữ nhật, dài $388$ dặm từ tây sang đông và $276$ dặm từ nam lên bắc.) Dùng bản đồ ước lượng lượng tuyết rơi trung bình trên toàn bang trong những ngày đó.
+\fig[.88]{fig18}{Hình 18. Bản đồ đường mức lượng tuyết rơi tại Colorado ngày 20–21/12/2006, đơn vị inch.}
+\sol Đặt gốc tọa độ ở góc tây nam của bang. Khi đó $0\le x\le388$, $0\le y\le276$, và $f(x,y)$ là lượng tuyết rơi, tính bằng inch, tại vị trí cách gốc $x$ dặm về phía đông và $y$ dặm về phía bắc. Nếu $R$ là hình chữ nhật biểu diễn Colorado, lượng tuyết rơi trung bình của bang trong ngày 20–21 tháng 12 là
+\[f_{\mathrm{avg}}=\frac1{A(R)}\iint_Rf(x,y)\,dA,\]
+với $A(R)=388\cdot276$. Để ước lượng tích phân kép, dùng quy tắc trung điểm với $m=n=4$, nghĩa là chia $R$ thành $16$ hình chữ nhật con cùng kích thước như Hình 19. Diện tích mỗi hình là
+\[\Delta A=\frac1{16}(388)(276)=6693\ \text{dặm}^2.\]
+\fig[.88]{fig19}{Hình 19. Chia Colorado thành 16 hình chữ nhật con và lấy mẫu tại tâm.}
+Dùng bản đồ ước lượng $f$ tại tâm mỗi hình chữ nhật con, ta được
+\[\begin{aligned}\iint_Rf(x,y)\,dA&\approx\sum_{i=1}^4\sum_{j=1}^4f(\bar x_i,\bar y_j)\Delta A\\&\approx\Delta A[0+15+8+7+2+25+18{,}5+11\\&\qquad+4{,}5+28+17+13{,}5+12+15+17{,}5+13]\\&=(6693)(207).\end{aligned}\]
+Do đó
+\[f_{\mathrm{avg}}\approx\frac{(6693)(207)}{(388)(276)}\approx12{,}9.\]
+Trong hai ngày 20–21 tháng 12 năm 2006, Colorado nhận lượng tuyết rơi trung bình khoảng $13$ inch.
+\clearpage
+\section*{15.1 — Bài tập}
+\bt{1} (a) Ước lượng thể tích khối nằm dưới mặt $z=xy$ và trên hình chữ nhật
+\[R=\{(x,y)\mid0\le x\le6,\ 0\le y\le4\}.\]
+Dùng tổng Riemann với $m=3$, $n=2$, chọn điểm lấy mẫu là đỉnh trên bên phải của mỗi hình vuông.
+
+(b) Dùng quy tắc trung điểm ước lượng thể tích khối ở câu (a).
+\bt{2} Với $R=[0,4]\times[-1,2]$, dùng tổng Riemann với $m=2$, $n=3$ ước lượng $\iint_R(1-xy^2)\,dA$. Chọn các điểm lấy mẫu là (a) các đỉnh dưới bên phải và (b) các đỉnh trên bên trái của những hình chữ nhật.
+\bt{3} (a) Dùng tổng Riemann với $m=n=2$ ước lượng $\iint_Rxe^{-xy}\,dA$, với $R=[0,2]\times[0,1]$. Chọn điểm lấy mẫu là các đỉnh trên bên phải.
+
+(b) Dùng quy tắc trung điểm ước lượng tích phân ở câu (a).
+\bt{4} (a) Ước lượng thể tích khối nằm dưới mặt $z=1+x^2+3y$ và trên hình chữ nhật $R=[1,2]\times[0,3]$. Dùng tổng Riemann với $m=n=2$, chọn điểm lấy mẫu là các đỉnh dưới bên trái.
+
+(b) Dùng quy tắc trung điểm ước lượng thể tích ở câu (a).
+\bt{5} Gọi $V$ là thể tích khối nằm dưới đồ thị $f(x,y)=\sqrt{52-x^2-y^2}$ và trên hình chữ nhật $R$ xác định bởi $2\le x\le4$, $2\le y\le6$. Dùng các đường $x=3$, $y=4$ chia $R$ thành các hình chữ nhật con. Gọi $L,U$ là những tổng Riemann tính bằng các đỉnh dưới bên trái và các đỉnh trên bên phải tương ứng. Không tính $V,L,U$, hãy sắp xếp chúng theo thứ tự tăng dần và giải thích lập luận.
+\bt{6} Một bể bơi kích thước $20$ foot nhân $30$ foot được đổ đầy nước. Độ sâu được đo tại các điểm cách nhau $5$ foot, bắt đầu từ một góc bể; kết quả ghi trong bảng. Ước lượng thể tích nước trong bể.
+\begin{center}Khoảng cách và độ sâu tính bằng foot.
+
+\begin{tabular}{r|rrrrrrr}\toprule
+&0&5&10&15&20&25&30\\\midrule
+0&2&3&4&6&7&8&8\\
+5&2&3&4&7&8&10&8\\
+10&2&4&6&8&10&12&10\\
+15&2&3&4&5&6&8&7\\
+20&2&2&2&2&3&4&4\\
+\bottomrule\end{tabular}\end{center}
+\bt{7} Hình vẽ cho bản đồ đường mức của hàm $f$ trên hình vuông $R=[0,4]\times[0,4]$.
+
+(a) Dùng quy tắc trung điểm với $m=n=2$ ước lượng $\iint_Rf(x,y)\,dA$.
+
+(b) Ước lượng giá trị trung bình của $f$.
+\fig[.5]{ex07}{Bản đồ đường mức của hàm $f$ ở Bài 7.}
+\bt{8} Bản đồ đường mức cho nhiệt độ, tính bằng độ Fahrenheit, lúc 4 giờ chiều một ngày tháng Hai tại Colorado. (Bang dài $388$ dặm từ tây sang đông và $276$ dặm từ nam lên bắc.) Dùng quy tắc trung điểm với $m=n=4$ ước lượng nhiệt độ trung bình tại Colorado lúc ấy.
+\fig[.75]{ex08}{Bản đồ nhiệt độ Colorado ở Bài 8, đơn vị độ Fahrenheit.}
+\group{9–11.} Tính tích phân kép bằng cách trước hết nhận ra nó là thể tích của một khối.
+\bt{9} $\iint_R\sqrt2\,dA$; $R=\{(x,y)\mid2\le x\le6,\ -1\le y\le5\}$.
+\bt{10} $\iint_R(2x+1)\,dA$; $R=\{(x,y)\mid0\le x\le2,\ 0\le y\le4\}$.
+\bt{11} $\iint_R(4-2y)\,dA$; $R=[0,1]\times[0,1]$.
+\bt{12} Tích phân $\iint_R\sqrt{9-y^2}\,dA$, với $R=[0,4]\times[0,2]$, biểu diễn thể tích một khối. Phác họa khối ấy.
+\group{13–14.} Tìm $\int_0^2f(x,y)\,dx$ và $\int_0^3f(x,y)\,dy$.
+\bt{13} $f(x,y)=x+3x^2y^2$.
+\bt{14} $f(x,y)=y\sqrt{x+2}$.
+\group{15–26.} Tính tích phân lặp.
+\bt{15} $\displaystyle\int_1^4\int_0^2(6x^2y-2x)\,dy\,dx$.
+\bt{16} $\displaystyle\int_0^1\int_0^1(x+y)^2\,dx\,dy$.
+\bt{17} $\displaystyle\int_0^1\int_1^2(x+e^{-y})\,dx\,dy$.
+\bt{18} $\displaystyle\int_{-3}^1\int_1^2(x^2+y^{-2})\,dy\,dx$.
+\bt{19} $\displaystyle\int_{-3}^3\int_0^{\pi/2}(y+y^2\cos x)\,dx\,dy$.
+\bt{20} $\displaystyle\int_1^3\int_1^5\frac{\ln y}{xy}\,dy\,dx$.
+\bt{21} $\displaystyle\int_1^4\int_1^2\left(\frac xy+\frac yx\right)dy\,dx$.
+\bt{22} $\displaystyle\int_0^1\int_0^2ye^{x-y}\,dx\,dy$.
+\bt{23} $\displaystyle\int_0^3\int_0^{\pi/2}t^2\sin^3\phi\,d\phi\,dt$.
+\bt{24} $\displaystyle\int_0^1\int_0^1xy\sqrt{x^2+y^2}\,dy\,dx$.
+\bt{25} $\displaystyle\int_0^1\int_0^1v(u+v^2)^4\,du\,dv$.
+\bt{26} $\displaystyle\int_0^1\int_0^1\sqrt{s+t}\,ds\,dt$.
+\group{27–34.} Tính tích phân kép.
+\bt{27} $\iint_R x\sec^2y\,dA$; $R=\{(x,y)\mid0\le x\le2,\ 0\le y\le\pi/4\}$.
+\bt{28} $\iint_R(y+xy^{-2})\,dA$; $R=\{(x,y)\mid0\le x\le2,\ 1\le y\le2\}$.
+\bt{29} $\displaystyle\iint_R\frac{xy^2}{x^2+1}\,dA$; $R=\{(x,y)\mid0\le x\le1,\ -3\le y\le3\}$.
+\bt{30} $\displaystyle\iint_R\frac{\tan\theta}{\sqrt{1-t^2}}\,dA$; $R=\{(\theta,t)\mid0\le\theta\le\pi/3,\ 0\le t\le1/2\}$.
+\bt{31} $\iint_Rx\sin(x+y)\,dA$; $R=[0,\pi/6]\times[0,\pi/3]$.
+\bt{32} $\displaystyle\iint_R\frac{x}{1+xy}\,dA$; $R=[0,1]\times[0,1]$.
+\bt{33} $\iint_Rye^{-xy}\,dA$; $R=[0,2]\times[0,3]$.
+\bt{34} $\displaystyle\iint_R\frac1{1+x+y}\,dA$; $R=[1,3]\times[1,2]$.
+\group{35–37.} Phác họa khối có thể tích được cho bởi tích phân lặp.
+\bt{35} $\displaystyle\int_0^1\int_0^1(4-x-2y)\,dx\,dy$.
+\bt{36} $\displaystyle\int_0^1\int_0^1(2-x^2-y^2)\,dy\,dx$.
+\bt{37} $\displaystyle\int_{-2}^2\int_{-1}^3(4-x^2)\,dy\,dx$.
+\bt{38} Xét khối $S$ nằm dưới mặt $z=x^2\sqrt y$ và trên hình chữ nhật $R=[0,2]\times[1,4]$.
+
+(a) Tìm công thức diện tích thiết diện của $S$ trong mặt phẳng vuông góc trục $x$ tại $x$, với $0\le x\le2$. Sau đó dùng công thức tính diện tích các thiết diện trong hình.
+\fig[.48]{ex38a}{Các thiết diện vuông góc trục $x$ ở Bài 38(a).}
+(b) Tìm công thức diện tích thiết diện của $S$ trong mặt phẳng vuông góc trục $y$ tại $y$, với $1\le y\le4$. Sau đó dùng công thức tính diện tích các thiết diện trong hình.
+\fig[.48]{ex38b}{Các thiết diện vuông góc trục $y$ ở Bài 38(b).}
+(c) Tìm thể tích $S$.
+\group{39–42.} Hình vẽ cho một mặt và hình chữ nhật $R$ trong mặt phẳng $xy$.
+
+(a) Lập tích phân lặp biểu diễn thể tích khối nằm dưới mặt và trên $R$.
+
+(b) Tính tích phân lặp để tìm thể tích khối.
+\Needspace{17\baselineskip}\bt{39}\fig[.46]{ex39}{Mặt $z=xy$ và miền $R$ ở Bài 39.}
+\Needspace{17\baselineskip}\bt{40}\fig[.46]{ex40}{Mặt $z=\cos x\cos y$ và miền $R$ ở Bài 40.}
+\Needspace{17\baselineskip}\bt{41}\fig[.46]{ex41}{Mặt $z=1+ye^{xy}$ và miền $R$ ở Bài 41.}
+\Needspace{17\baselineskip}\bt{42}\fig[.46]{ex42}{Mặt $z=x^2+y^2$ và miền $R$ ở Bài 42.}
+\bt{43} Tìm thể tích khối nằm dưới mặt phẳng $4x+6y-2z+15=0$ và trên hình chữ nhật $R=\{(x,y)\mid-1\le x\le2,\ -1\le y\le1\}$.
+\bt{44} Tìm thể tích khối nằm dưới paraboloid hyperbolic $z=3y^2-x^2+2$ và trên hình chữ nhật $R=[-1,1]\times[1,2]$.
+\bt{45} Tìm thể tích khối nằm dưới paraboloid elliptic $x^2/4+y^2/9+z=1$ và trên hình chữ nhật $R=[-1,1]\times[-2,2]$.
+\bt{46} Tìm thể tích khối được bao bởi mặt $z=x^2+xy^2$ và các mặt phẳng $z=0$, $x=0$, $x=5$, $y=\pm2$.
+\bt{47} Tìm thể tích khối được bao bởi mặt $z=1+x^2ye^y$ và các mặt phẳng $z=0$, $x=\pm1$, $y=0$, $y=1$.
+\bt{48} Tìm thể tích khối trong góc phần tám thứ nhất, giới hạn bởi mặt trụ $z=16-x^2$ và mặt phẳng $y=5$.
+\bt{49} Tìm thể tích khối được bao bởi paraboloid $z=2+x^2+(y-2)^2$ và các mặt phẳng $z=1$, $x=1$, $x=-1$, $y=0$, $y=4$.
+\bt{50} Vẽ khối nằm giữa mặt $z=2xy/(x^2+1)$ và mặt phẳng $z=x+2y$, giới hạn bởi các mặt phẳng $x=0$, $x=2$, $y=0$, $y=4$. Sau đó tìm thể tích khối. (Dùng công cụ đồ thị.)
+\bt{51} Dùng hệ đại số máy tính (CAS) tìm giá trị chính xác của $\iint_Rx^5y^3e^{xy}\,dA$, với $R=[0,1]\times[0,1]$. Sau đó dùng CAS vẽ khối có thể tích được cho bởi tích phân.
+\bt{52} Vẽ khối nằm giữa hai mặt $z=e^{-x^2}\cos(x^2+y^2)$ và $z=2-x^2-y^2$ với $|x|\le1$, $|y|\le1$. Dùng CAS xấp xỉ thể tích khối chính xác đến bốn chữ số thập phân.
+\group{53–54.} Tìm giá trị trung bình của $f$ trên hình chữ nhật đã cho.
+\bt{53} $f(x,y)=x^2y$; $R$ có các đỉnh $(-1,0)$, $(-1,5)$, $(1,5)$, $(1,0)$.
+\bt{54} $f(x,y)=e^y\sqrt{x+e^y}$; $R=[0,4]\times[0,1]$.
+\group{55–56.} Dùng tính đối xứng để tính tích phân kép.
+\bt{55} $\displaystyle\iint_R\frac{xy}{1+x^4}\,dA$; $R=\{(x,y)\mid-1\le x\le1,\ 0\le y\le1\}$.
+\bt{56} $\iint_R(1+x^2\sin y+y^2\sin x)\,dA$; $R=[-\pi,\pi]\times[-\pi,\pi]$.
+\bt{57} Dùng CAS tính các tích phân lặp
+\[\int_0^1\int_0^1\frac{x-y}{(x+y)^3}\,dy\,dx\quad\text{và}\quad\int_0^1\int_0^1\frac{x-y}{(x+y)^3}\,dx\,dy.\]
+Các kết quả có mâu thuẫn với định lý Fubini hay không? Giải thích điều đang xảy ra.
+\bt{58} (a) Định lý Fubini và định lý Clairaut tương tự nhau ở điểm nào?
+
+(b) Nếu $f(x,y)$ liên tục trên $[a,b]\times[c,d]$ và
+\[g(x,y)=\int_a^x\int_c^y f(s,t)\,dt\,ds\]
+với $a<x<b$, $c<y<d$, chứng minh
+\[g_{xy}=g_{yx}=f(x,y).\]
+
+\end{document}

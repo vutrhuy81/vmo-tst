@@ -1,0 +1,236 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>(a) Ước lượng thể tích khối nằm dưới mặt <span class=\"math inline\">\\(z=xy\\)</span> và trên hình chữ nhật <span class=\"math display\">\\[R=\\{(x,y)\\mid0\\le x\\le6,\\ 0\\le y\\le4\\}.\\]</span> Dùng tổng Riemann với <span class=\"math inline\">\\(m=3\\)</span>, <span class=\"math inline\">\\(n=2\\)</span>, chọn điểm lấy mẫu là đỉnh trên bên phải của mỗi hình vuông.</p>\n<p>(b) Dùng quy tắc trung điểm ước lượng thể tích khối ở câu (a).</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Với <span class=\"math inline\">\\(R=[0,4]\\times[-1,2]\\)</span>, dùng tổng Riemann với <span class=\"math inline\">\\(m=2\\)</span>, <span class=\"math inline\">\\(n=3\\)</span> ước lượng <span class=\"math inline\">\\(\\iint_R(1-xy^2)\\,dA\\)</span>. Chọn các điểm lấy mẫu là (a) các đỉnh dưới bên phải và (b) các đỉnh trên bên trái của những hình chữ nhật.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>(a) Dùng tổng Riemann với <span class=\"math inline\">\\(m=n=2\\)</span> ước lượng <span class=\"math inline\">\\(\\iint_Rxe^{-xy}\\,dA\\)</span>, với <span class=\"math inline\">\\(R=[0,2]\\times[0,1]\\)</span>. Chọn điểm lấy mẫu là các đỉnh trên bên phải.</p>\n<p>(b) Dùng quy tắc trung điểm ước lượng tích phân ở câu (a).</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>(a) Ước lượng thể tích khối nằm dưới mặt <span class=\"math inline\">\\(z=1+x^2+3y\\)</span> và trên hình chữ nhật <span class=\"math inline\">\\(R=[1,2]\\times[0,3]\\)</span>. Dùng tổng Riemann với <span class=\"math inline\">\\(m=n=2\\)</span>, chọn điểm lấy mẫu là các đỉnh dưới bên trái.</p>\n<p>(b) Dùng quy tắc trung điểm ước lượng thể tích ở câu (a).</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>Gọi <span class=\"math inline\">\\(V\\)</span> là thể tích khối nằm dưới đồ thị <span class=\"math inline\">\\(f(x,y)=\\sqrt{52-x^2-y^2}\\)</span> và trên hình chữ nhật <span class=\"math inline\">\\(R\\)</span> xác định bởi <span class=\"math inline\">\\(2\\le x\\le4\\)</span>, <span class=\"math inline\">\\(2\\le y\\le6\\)</span>. Dùng các đường <span class=\"math inline\">\\(x=3\\)</span>, <span class=\"math inline\">\\(y=4\\)</span> chia <span class=\"math inline\">\\(R\\)</span> thành các hình chữ nhật con. Gọi <span class=\"math inline\">\\(L,U\\)</span> là những tổng Riemann tính bằng các đỉnh dưới bên trái và các đỉnh trên bên phải tương ứng. Không tính <span class=\"math inline\">\\(V,L,U\\)</span>, hãy sắp xếp chúng theo thứ tự tăng dần và giải thích lập luận.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>Một bể bơi kích thước <span class=\"math inline\">\\(20\\)</span> foot nhân <span class=\"math inline\">\\(30\\)</span> foot được đổ đầy nước. Độ sâu được đo tại các điểm cách nhau <span class=\"math inline\">\\(5\\)</span> foot, bắt đầu từ một góc bể; kết quả ghi trong bảng. Ước lượng thể tích nước trong bể.</p>\n<div class=\"center\">\n<p>Khoảng cách và độ sâu tính bằng foot.</p>\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: right;\"></th>\n<th style=\"text-align: right;\">0</th>\n<th style=\"text-align: right;\">5</th>\n<th style=\"text-align: right;\">10</th>\n<th style=\"text-align: right;\">15</th>\n<th style=\"text-align: right;\">20</th>\n<th style=\"text-align: right;\">25</th>\n<th style=\"text-align: right;\">30</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">0</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">7</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">8</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">7</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">10</td>\n<td style=\"text-align: right;\">8</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">10</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">10</td>\n<td style=\"text-align: right;\">12</td>\n<td style=\"text-align: right;\">10</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: right;\">15</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">5</td>\n<td style=\"text-align: right;\">6</td>\n<td style=\"text-align: right;\">8</td>\n<td style=\"text-align: right;\">7</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: right;\">20</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">2</td>\n<td style=\"text-align: right;\">3</td>\n<td style=\"text-align: right;\">4</td>\n<td style=\"text-align: right;\">4</td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p>Hình vẽ cho bản đồ đường mức của hàm <span class=\"math inline\">\\(f\\)</span> trên hình vuông <span class=\"math inline\">\\(R=[0,4]\\times[0,4]\\)</span>.</p>\n<p>(a) Dùng quy tắc trung điểm với <span class=\"math inline\">\\(m=n=2\\)</span> ước lượng <span class=\"math inline\">\\(\\iint_Rf(x,y)\\,dA\\)</span>.</p>\n<p>(b) Ước lượng giá trị trung bình của <span class=\"math inline\">\\(f\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-1-96b032cc/ex07.png\" alt=\"image\" /><br />\nBản đồ đường mức của hàm <span class=\"math inline\">\\(f\\)</span> ở Bài 7.</p>\n</div>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p>Bản đồ đường mức cho nhiệt độ, tính bằng độ Fahrenheit, lúc 4 giờ chiều một ngày tháng Hai tại Colorado. (Bang dài <span class=\"math inline\">\\(388\\)</span> dặm từ tây sang đông và <span class=\"math inline\">\\(276\\)</span> dặm từ nam lên bắc.) Dùng quy tắc trung điểm với <span class=\"math inline\">\\(m=n=4\\)</span> ước lượng nhiệt độ trung bình tại Colorado lúc ấy.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-1-96b032cc/ex08.png\" alt=\"image\" /><br />\nBản đồ nhiệt độ Colorado ở Bài 8, đơn vị độ Fahrenheit.</p>\n</div>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (9–11):</em> Tính tích phân kép bằng cách trước hết nhận ra nó là thể tích của một khối.</p>\n<p><span class=\"math inline\">\\(\\iint_R\\sqrt2\\,dA\\)</span>; <span class=\"math inline\">\\(R=\\{(x,y)\\mid2\\le x\\le6,\\ -1\\le y\\le5\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (9–11):</em> Tính tích phân kép bằng cách trước hết nhận ra nó là thể tích của một khối.</p>\n<p><span class=\"math inline\">\\(\\iint_R(2x+1)\\,dA\\)</span>; <span class=\"math inline\">\\(R=\\{(x,y)\\mid0\\le x\\le2,\\ 0\\le y\\le4\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (9–11):</em> Tính tích phân kép bằng cách trước hết nhận ra nó là thể tích của một khối.</p>\n<p><span class=\"math inline\">\\(\\iint_R(4-2y)\\,dA\\)</span>; <span class=\"math inline\">\\(R=[0,1]\\times[0,1]\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p>Tích phân <span class=\"math inline\">\\(\\iint_R\\sqrt{9-y^2}\\,dA\\)</span>, với <span class=\"math inline\">\\(R=[0,4]\\times[0,2]\\)</span>, biểu diễn thể tích một khối. Phác họa khối ấy.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (13–14):</em> Tìm <span class=\"math inline\">\\(\\int_0^2f(x,y)\\,dx\\)</span> và <span class=\"math inline\">\\(\\int_0^3f(x,y)\\,dy\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x+3x^2y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (13–14):</em> Tìm <span class=\"math inline\">\\(\\int_0^2f(x,y)\\,dx\\)</span> và <span class=\"math inline\">\\(\\int_0^3f(x,y)\\,dy\\)</span>.</p>\n<p><span class=\"math inline\">\\(f(x,y)=y\\sqrt{x+2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_1^4\\int_0^2(6x^2y-2x)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1(x+y)^2\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_1^2(x+e^{-y})\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_{-3}^1\\int_1^2(x^2+y^{-2})\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_{-3}^3\\int_0^{\\pi/2}(y+y^2\\cos x)\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_1^3\\int_1^5\\frac{\\ln y}{xy}\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_1^4\\int_1^2\\left(\\frac xy+\\frac yx\\right)dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^2ye^{x-y}\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^3\\int_0^{\\pi/2}t^2\\sin^3\\phi\\,d\\phi\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1xy\\sqrt{x^2+y^2}\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1v(u+v^2)^4\\,du\\,dv\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (15–26):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1\\sqrt{s+t}\\,ds\\,dt\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_R x\\sec^2y\\,dA\\)</span>; <span class=\"math inline\">\\(R=\\{(x,y)\\mid0\\le x\\le2,\\ 0\\le y\\le\\pi/4\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_R(y+xy^{-2})\\,dA\\)</span>; <span class=\"math inline\">\\(R=\\{(x,y)\\mid0\\le x\\le2,\\ 1\\le y\\le2\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_R\\frac{xy^2}{x^2+1}\\,dA\\)</span>; <span class=\"math inline\">\\(R=\\{(x,y)\\mid0\\le x\\le1,\\ -3\\le y\\le3\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_R\\frac{\\tan\\theta}{\\sqrt{1-t^2}}\\,dA\\)</span>; <span class=\"math inline\">\\(R=\\{(\\theta,t)\\mid0\\le\\theta\\le\\pi/3,\\ 0\\le t\\le1/2\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_Rx\\sin(x+y)\\,dA\\)</span>; <span class=\"math inline\">\\(R=[0,\\pi/6]\\times[0,\\pi/3]\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_R\\frac{x}{1+xy}\\,dA\\)</span>; <span class=\"math inline\">\\(R=[0,1]\\times[0,1]\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_Rye^{-xy}\\,dA\\)</span>; <span class=\"math inline\">\\(R=[0,2]\\times[0,3]\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (27–34):</em> Tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_R\\frac1{1+x+y}\\,dA\\)</span>; <span class=\"math inline\">\\(R=[1,3]\\times[1,2]\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (35–37):</em> Phác họa khối có thể tích được cho bởi tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1(4-x-2y)\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (35–37):</em> Phác họa khối có thể tích được cho bởi tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1(2-x^2-y^2)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (35–37):</em> Phác họa khối có thể tích được cho bởi tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_{-2}^2\\int_{-1}^3(4-x^2)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>Xét khối <span class=\"math inline\">\\(S\\)</span> nằm dưới mặt <span class=\"math inline\">\\(z=x^2\\sqrt y\\)</span> và trên hình chữ nhật <span class=\"math inline\">\\(R=[0,2]\\times[1,4]\\)</span>.</p>\n<p>(a) Tìm công thức diện tích thiết diện của <span class=\"math inline\">\\(S\\)</span> trong mặt phẳng vuông góc trục <span class=\"math inline\">\\(x\\)</span> tại <span class=\"math inline\">\\(x\\)</span>, với <span class=\"math inline\">\\(0\\le x\\le2\\)</span>. Sau đó dùng công thức tính diện tích các thiết diện trong hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-1-96b032cc/ex38a.png\" alt=\"image\" /><br />\nCác thiết diện vuông góc trục <span class=\"math inline\">\\(x\\)</span> ở Bài 38(a).</p>\n</div>\n<p>(b) Tìm công thức diện tích thiết diện của <span class=\"math inline\">\\(S\\)</span> trong mặt phẳng vuông góc trục <span class=\"math inline\">\\(y\\)</span> tại <span class=\"math inline\">\\(y\\)</span>, với <span class=\"math inline\">\\(1\\le y\\le4\\)</span>. Sau đó dùng công thức tính diện tích các thiết diện trong hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-1-96b032cc/ex38b.png\" alt=\"image\" /><br />\nCác thiết diện vuông góc trục <span class=\"math inline\">\\(y\\)</span> ở Bài 38(b).</p>\n</div>\n<p>(c) Tìm thể tích <span class=\"math inline\">\\(S\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (39–42):</em> Hình vẽ cho một mặt và hình chữ nhật <span class=\"math inline\">\\(R\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>.</p>\n<p>(a) Lập tích phân lặp biểu diễn thể tích khối nằm dưới mặt và trên <span class=\"math inline\">\\(R\\)</span>.</p>\n<p>(b) Tính tích phân lặp để tìm thể tích khối.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-1-96b032cc/ex39.png\" alt=\"image\" /><br />\nMặt <span class=\"math inline\">\\(z=xy\\)</span> và miền <span class=\"math inline\">\\(R\\)</span> ở Bài 39.</p>\n</div>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (39–42):</em> Hình vẽ cho một mặt và hình chữ nhật <span class=\"math inline\">\\(R\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>.</p>\n<p>(a) Lập tích phân lặp biểu diễn thể tích khối nằm dưới mặt và trên <span class=\"math inline\">\\(R\\)</span>.</p>\n<p>(b) Tính tích phân lặp để tìm thể tích khối.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-1-96b032cc/ex40.png\" alt=\"image\" /><br />\nMặt <span class=\"math inline\">\\(z=\\cos x\\cos y\\)</span> và miền <span class=\"math inline\">\\(R\\)</span> ở Bài 40.</p>\n</div>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (39–42):</em> Hình vẽ cho một mặt và hình chữ nhật <span class=\"math inline\">\\(R\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>.</p>\n<p>(a) Lập tích phân lặp biểu diễn thể tích khối nằm dưới mặt và trên <span class=\"math inline\">\\(R\\)</span>.</p>\n<p>(b) Tính tích phân lặp để tìm thể tích khối.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-1-96b032cc/ex41.png\" alt=\"image\" /><br />\nMặt <span class=\"math inline\">\\(z=1+ye^{xy}\\)</span> và miền <span class=\"math inline\">\\(R\\)</span> ở Bài 41.</p>\n</div>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (39–42):</em> Hình vẽ cho một mặt và hình chữ nhật <span class=\"math inline\">\\(R\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>.</p>\n<p>(a) Lập tích phân lặp biểu diễn thể tích khối nằm dưới mặt và trên <span class=\"math inline\">\\(R\\)</span>.</p>\n<p>(b) Tính tích phân lặp để tìm thể tích khối.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-1-96b032cc/ex42.png\" alt=\"image\" /><br />\nMặt <span class=\"math inline\">\\(z=x^2+y^2\\)</span> và miền <span class=\"math inline\">\\(R\\)</span> ở Bài 42.</p>\n</div>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Tìm thể tích khối nằm dưới mặt phẳng <span class=\"math inline\">\\(4x+6y-2z+15=0\\)</span> và trên hình chữ nhật <span class=\"math inline\">\\(R=\\{(x,y)\\mid-1\\le x\\le2,\\ -1\\le y\\le1\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>Tìm thể tích khối nằm dưới paraboloid hyperbolic <span class=\"math inline\">\\(z=3y^2-x^2+2\\)</span> và trên hình chữ nhật <span class=\"math inline\">\\(R=[-1,1]\\times[1,2]\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Tìm thể tích khối nằm dưới paraboloid elliptic <span class=\"math inline\">\\(x^2/4+y^2/9+z=1\\)</span> và trên hình chữ nhật <span class=\"math inline\">\\(R=[-1,1]\\times[-2,2]\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Tìm thể tích khối được bao bởi mặt <span class=\"math inline\">\\(z=x^2+xy^2\\)</span> và các mặt phẳng <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(x=5\\)</span>, <span class=\"math inline\">\\(y=\\pm2\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Tìm thể tích khối được bao bởi mặt <span class=\"math inline\">\\(z=1+x^2ye^y\\)</span> và các mặt phẳng <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(x=\\pm1\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Tìm thể tích khối trong góc phần tám thứ nhất, giới hạn bởi mặt trụ <span class=\"math inline\">\\(z=16-x^2\\)</span> và mặt phẳng <span class=\"math inline\">\\(y=5\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>Tìm thể tích khối được bao bởi paraboloid <span class=\"math inline\">\\(z=2+x^2+(y-2)^2\\)</span> và các mặt phẳng <span class=\"math inline\">\\(z=1\\)</span>, <span class=\"math inline\">\\(x=1\\)</span>, <span class=\"math inline\">\\(x=-1\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Vẽ khối nằm giữa mặt <span class=\"math inline\">\\(z=2xy/(x^2+1)\\)</span> và mặt phẳng <span class=\"math inline\">\\(z=x+2y\\)</span>, giới hạn bởi các mặt phẳng <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(x=2\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=4\\)</span>. Sau đó tìm thể tích khối. (Dùng công cụ đồ thị.)</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Dùng hệ đại số máy tính (CAS) tìm giá trị chính xác của <span class=\"math inline\">\\(\\iint_Rx^5y^3e^{xy}\\,dA\\)</span>, với <span class=\"math inline\">\\(R=[0,1]\\times[0,1]\\)</span>. Sau đó dùng CAS vẽ khối có thể tích được cho bởi tích phân.</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p>Vẽ khối nằm giữa hai mặt <span class=\"math inline\">\\(z=e^{-x^2}\\cos(x^2+y^2)\\)</span> và <span class=\"math inline\">\\(z=2-x^2-y^2\\)</span> với <span class=\"math inline\">\\(|x|\\le1\\)</span>, <span class=\"math inline\">\\(|y|\\le1\\)</span>. Dùng CAS xấp xỉ thể tích khối chính xác đến bốn chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (53–54):</em> Tìm giá trị trung bình của <span class=\"math inline\">\\(f\\)</span> trên hình chữ nhật đã cho.</p>\n<p><span class=\"math inline\">\\(f(x,y)=x^2y\\)</span>; <span class=\"math inline\">\\(R\\)</span> có các đỉnh <span class=\"math inline\">\\((-1,0)\\)</span>, <span class=\"math inline\">\\((-1,5)\\)</span>, <span class=\"math inline\">\\((1,5)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p><em>Yêu cầu chung (53–54):</em> Tìm giá trị trung bình của <span class=\"math inline\">\\(f\\)</span> trên hình chữ nhật đã cho.</p>\n<p><span class=\"math inline\">\\(f(x,y)=e^y\\sqrt{x+e^y}\\)</span>; <span class=\"math inline\">\\(R=[0,4]\\times[0,1]\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p><em>Yêu cầu chung (55–56):</em> Dùng tính đối xứng để tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_R\\frac{xy}{1+x^4}\\,dA\\)</span>; <span class=\"math inline\">\\(R=\\{(x,y)\\mid-1\\le x\\le1,\\ 0\\le y\\le1\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p><em>Yêu cầu chung (55–56):</em> Dùng tính đối xứng để tính tích phân kép.</p>\n<p><span class=\"math inline\">\\(\\iint_R(1+x^2\\sin y+y^2\\sin x)\\,dA\\)</span>; <span class=\"math inline\">\\(R=[-\\pi,\\pi]\\times[-\\pi,\\pi]\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p>Dùng CAS tính các tích phân lặp <span class=\"math display\">\\[\\int_0^1\\int_0^1\\frac{x-y}{(x+y)^3}\\,dy\\,dx\\quad\\text{và}\\quad\\int_0^1\\int_0^1\\frac{x-y}{(x+y)^3}\\,dx\\,dy.\\]</span> Các kết quả có mâu thuẫn với định lý Fubini hay không? Giải thích điều đang xảy ra.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p>(a) Định lý Fubini và định lý Clairaut tương tự nhau ở điểm nào?</p>\n<p>(b) Nếu <span class=\"math inline\">\\(f(x,y)\\)</span> liên tục trên <span class=\"math inline\">\\([a,b]\\times[c,d]\\)</span> và <span class=\"math display\">\\[g(x,y)=\\int_a^x\\int_c^y f(s,t)\\,dt\\,ds\\]</span> với <span class=\"math inline\">\\(a&lt;x&lt;b\\)</span>, <span class=\"math inline\">\\(c&lt;y&lt;d\\)</span>, chứng minh <span class=\"math display\">\\[g_{xy}=g_{yx}=f(x,y).\\]</span></p>\n"
+    }
+  ]
+}
