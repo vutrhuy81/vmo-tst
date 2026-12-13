@@ -1,0 +1,404 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; §15.6}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small §15.6}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§15.6 — Tích phân ba}
+Cũng như ta đã định nghĩa tích phân đơn cho hàm một biến và tích phân kép cho hàm hai biến, ta có thể định nghĩa \textbf{tích phân ba} cho hàm ba biến.
+
+\subsection*{Tích phân ba trên hình hộp chữ nhật}
+Trước hết, xét trường hợp đơn giản nhất: hàm $f$ được xác định trên hình hộp chữ nhật
+\[B=\{(x,y,z)\mid a\le x\le b,\ c\le y\le d,\ r\le z\le s\}.\tag{1}\]
+Bước đầu tiên là chia $B$ thành các hình hộp con. Ta chia đoạn $[a,b]$ thành $l$ đoạn con $[x_{i-1},x_i]$ có cùng độ dài $\Delta x$, chia $[c,d]$ thành $m$ đoạn con có độ dài $\Delta y$, và chia $[r,s]$ thành $n$ đoạn con có độ dài $\Delta z$. Các mặt phẳng đi qua những đầu mút của các đoạn con này và song song với các mặt phẳng tọa độ chia hình hộp $B$ thành $lmn$ hình hộp con
+\[B_{ijk}=[x_{i-1},x_i]\times[y_{j-1},y_j]\times[z_{k-1},z_k],\]
+được minh họa ở Hình 1. Mỗi hình hộp con có thể tích $\Delta V=\Delta x\,\Delta y\,\Delta z$. Khi đó, ta lập \textbf{tổng Riemann ba}
+\[\sum_{i=1}^l\sum_{j=1}^m\sum_{k=1}^n f(x_{ijk}^*,y_{ijk}^*,z_{ijk}^*)\,\Delta V,\tag{2}\]
+trong đó điểm mẫu $(x_{ijk}^*,y_{ijk}^*,z_{ijk}^*)$ thuộc $B_{ijk}$. Tương tự định nghĩa tích phân kép (15.1.5), ta định nghĩa tích phân ba là giới hạn của tổng Riemann ba trong (2).
+\fig[.35]{fig01}{Hình 1. Chia hình hộp $B$ thành các hình hộp con $B_{ijk}$.}
+\textbf{3. Định nghĩa.} \textbf{Tích phân ba} của $f$ trên hình hộp $B$ là
+\[\iiint_B f(x,y,z)\,dV=\lim_{l,m,n\to\infty}\sum_{i=1}^l\sum_{j=1}^m\sum_{k=1}^n f(x_{ijk}^*,y_{ijk}^*,z_{ijk}^*)\,\Delta V,\tag{3}\]
+nếu giới hạn này tồn tại.
+
+Một lần nữa, tích phân ba luôn tồn tại nếu $f$ liên tục. Có thể chọn điểm mẫu tùy ý trong mỗi hình hộp con; nhưng nếu chọn điểm $(x_i,y_j,z_k)$ thì ta được biểu thức đơn giản hơn:
+\[\iiint_B f(x,y,z)\,dV=\lim_{l,m,n\to\infty}\sum_{i=1}^l\sum_{j=1}^m\sum_{k=1}^n f(x_i,y_j,z_k)\,\Delta V.\]
+Cũng như đối với tích phân kép, phương pháp thực tế để tính tích phân ba là biểu diễn nó dưới dạng tích phân lặp như sau.
+
+\textbf{4. Định lý Fubini cho tích phân ba.} Nếu $f$ liên tục trên hình hộp chữ nhật $B=[a,b]\times[c,d]\times[r,s]$ thì
+\[\iiint_B f(x,y,z)\,dV=\int_r^s\int_c^d\int_a^b f(x,y,z)\,dx\,dy\,dz.\tag{4}\]
+Tích phân lặp ở vế phải có nghĩa là trước tiên ta lấy tích phân theo $x$ (giữ $y$ và $z$ cố định), rồi theo $y$ (giữ $z$ cố định), và cuối cùng theo $z$. Có năm thứ tự lấy tích phân khác, tất cả đều cho cùng một giá trị. Chẳng hạn, nếu lấy tích phân theo $y$, rồi $z$, rồi $x$ thì
+\[\iiint_B f(x,y,z)\,dV=\int_a^b\int_r^s\int_c^d f(x,y,z)\,dy\,dz\,dx.\]
+
+\ex{1} Tính tích phân ba $\iiint_B xyz^2\,dV$, trong đó $B$ là hình hộp chữ nhật
+\[B=\{(x,y,z)\mid0\le x\le1,\ -1\le y\le2,\ 0\le z\le3\}.\]
+\sol Có thể dùng bất kỳ thứ tự nào trong sáu thứ tự lấy tích phân. Nếu chọn lấy tích phân theo $x$, rồi $y$, rồi $z$, ta được
+\[\begin{aligned}
+\iiint_B xyz^2\,dV&=\int_0^3\int_{-1}^2\int_0^1 xyz^2\,dx\,dy\,dz\\
+&=\int_0^3\int_{-1}^2\left[\frac{x^2yz^2}{2}\right]_{x=0}^{x=1}\,dy\,dz\\
+&=\int_0^3\int_{-1}^2\frac{yz^2}{2}\,dy\,dz
+=\int_0^3\left[\frac{y^2z^2}{4}\right]_{y=-1}^{y=2}\,dz\\
+&=\int_0^3\frac{3z^2}{4}\,dz
+=\left[\frac{z^3}{4}\right]_0^3=\frac{27}{4}.
+\end{aligned}\]
+
+\subsection*{Tích phân ba trên miền tổng quát}
+Bây giờ, ta định nghĩa \textbf{tích phân ba trên một miền bị chặn tổng quát} $E$ trong không gian ba chiều (một khối) theo cách gần giống như đã dùng cho tích phân kép (15.2.2). Bao $E$ trong một hình hộp $B$ có dạng như ở Phương trình 1. Sau đó, định nghĩa $F$ sao cho $F$ trùng với $f$ trên $E$ và bằng $0$ tại những điểm thuộc $B$ nhưng nằm ngoài $E$. Theo định nghĩa,
+\[\iiint_E f(x,y,z)\,dV=\iiint_B F(x,y,z)\,dV.\]
+Tích phân này tồn tại nếu $f$ liên tục và biên của $E$ “đủ trơn”. Tích phân ba về cơ bản có cùng các tính chất với tích phân kép (các Tính chất 5–8 trong §15.2).
+
+Ta chỉ xét các hàm $f$ liên tục và một số loại miền nhất định. Miền khối $E$ được gọi là \textbf{loại 1} nếu nằm giữa đồ thị của hai hàm liên tục theo $x,y$, tức là
+\[E=\{(x,y,z)\mid(x,y)\in D,\ u_1(x,y)\le z\le u_2(x,y)\},\tag{5}\]
+trong đó $D$ là hình chiếu của $E$ lên mặt phẳng $xy$, như ở Hình 2. Chú ý rằng biên trên của khối $E$ là mặt $z=u_2(x,y)$, còn biên dưới là mặt $z=u_1(x,y)$.
+\fig[.36]{fig02}{Hình 2. Miền khối loại 1.}
+Bằng lập luận tương tự lập luận dẫn đến (15.2.3), có thể chứng minh rằng nếu $E$ là miền loại 1 như ở Phương trình 5 thì
+\[\iiint_E f(x,y,z)\,dV=\iint_D\left[\int_{u_1(x,y)}^{u_2(x,y)}f(x,y,z)\,dz\right]dA.\tag{6}\]
+Ý nghĩa của tích phân trong ở vế phải là giữ $x,y$ cố định; do đó, coi $u_1(x,y)$ và $u_2(x,y)$ là các hằng số, còn $f(x,y,z)$ được lấy tích phân theo $z$.
+
+Đặc biệt, nếu hình chiếu $D$ của $E$ lên mặt phẳng $xy$ là miền phẳng loại I (như ở Hình 3) thì
+\[E=\{(x,y,z)\mid a\le x\le b,\ g_1(x)\le y\le g_2(x),\ u_1(x,y)\le z\le u_2(x,y)\},\]
+và Phương trình 6 trở thành
+\[\iiint_E f(x,y,z)\,dV=\int_a^b\int_{g_1(x)}^{g_2(x)}\int_{u_1(x,y)}^{u_2(x,y)}f(x,y,z)\,dz\,dy\,dx.\tag{7}\]
+\fig[.36]{fig03}{Hình 3. Miền khối loại 1 có hình chiếu là miền phẳng loại I.}
+Ngược lại, nếu $D$ là miền phẳng loại II (như ở Hình 4) thì
+\[E=\{(x,y,z)\mid c\le y\le d,\ h_1(y)\le x\le h_2(y),\ u_1(x,y)\le z\le u_2(x,y)\},\]
+và Phương trình 6 trở thành
+\[\iiint_E f(x,y,z)\,dV=\int_c^d\int_{h_1(y)}^{h_2(y)}\int_{u_1(x,y)}^{u_2(x,y)}f(x,y,z)\,dz\,dx\,dy.\tag{8}\]
+\fig[.36]{fig04}{Hình 4. Miền khối loại 1 có hình chiếu là miền phẳng loại II.}
+
+\ex{2} Tính $\iiint_E z\,dV$, trong đó $E$ là khối thuộc góc phần tám thứ nhất, được giới hạn bởi mặt $z=12xy$ và các mặt phẳng $y=x$, $x=1$.
+\sol Khi thiết lập một tích phân ba, nên vẽ hai hình: một hình biểu diễn miền khối $E$ (Hình 5) và, đối với miền loại 1, một hình biểu diễn hình chiếu $D$ của nó lên mặt phẳng $xy$ (Hình 6). Biên dưới của khối $E$ là mặt phẳng $z=0$, còn biên trên là mặt $z=12xy$, nên dùng $u_1(x,y)=0$ và $u_2(x,y)=12xy$ trong Công thức 7. Chú ý rằng hình chiếu của $E$ lên mặt phẳng $xy$ là miền tam giác ở Hình 6; ta có
+\[E=\{(x,y,z)\mid0\le x\le1,\ 0\le y\le x,\ 0\le z\le12xy\}.\tag{9}\]
+\fig[.39]{fig05}{Hình 5. Miền khối $E$ trong Ví dụ 2.}
+\fig[.34]{fig06}{Hình 6. Hình chiếu $D$ của $E$ lên mặt phẳng $xy$.}
+Mô tả $E$ như một miền loại 1 cho phép tính tích phân như sau:
+\[\begin{aligned}
+\iiint_E z\,dV&=\int_0^1\int_0^x\int_0^{12xy}z\,dz\,dy\,dx
+=\int_0^1\int_0^x\left[\frac{z^2}{2}\right]_{z=0}^{z=12xy}\,dy\,dx\\
+&=\frac12\int_0^1\int_0^x(12xy)^2\,dy\,dx
+=72\int_0^1\int_0^x x^2y^2\,dy\,dx\\
+&=72\int_0^1x^2\left[\frac{y^3}{3}\right]_{y=0}^{y=x}\,dx
+=24\int_0^1x^5\,dx
+=24\left[\frac{x^6}{6}\right]_0^1=4.
+\end{aligned}\]
+Hình 7 cho thấy khối $E$ của Ví dụ 2 được quét ra như thế nào bởi tích phân ba lặp nếu lấy tích phân theo $z$, rồi $y$, rồi $x$.
+\fig[.95]{fig07}{Hình 7. Từ trái sang phải: $z$ biến thiên từ $0$ đến $12xy$ khi $x,y$ cố định; $y$ biến thiên từ $0$ đến $x$ khi $x$ cố định; $x$ biến thiên từ $0$ đến $1$.}
+\textit{Ghi chú biên tập.} Chú thích thứ nhất của Hình 7 trong bản nguồn in $xy$; ở đây dùng $12xy$ cho nhất quán với mặt biên và Phương trình 9 của Ví dụ 2.
+
+Miền khối $E$ là \textbf{loại 2} nếu có dạng
+\[E=\{(x,y,z)\mid(y,z)\in D,\ u_1(y,z)\le x\le u_2(y,z)\},\]
+trong đó lần này $D$ là hình chiếu của $E$ lên mặt phẳng $yz$ (xem Hình 8). Mặt phía sau là $x=u_1(y,z)$, mặt phía trước là $x=u_2(y,z)$, và ta có
+\[\iiint_E f(x,y,z)\,dV=\iint_D\left[\int_{u_1(y,z)}^{u_2(y,z)}f(x,y,z)\,dx\right]dA.\tag{10}\]
+\fig[.36]{fig08}{Hình 8. Miền loại 2.}
+Cuối cùng, miền $E$ là \textbf{loại 3} nếu có dạng
+\[E=\{(x,y,z)\mid(x,z)\in D,\ u_1(x,z)\le y\le u_2(x,z)\},\]
+trong đó $D$ là hình chiếu của $E$ lên mặt phẳng $xz$, $y=u_1(x,z)$ là mặt bên trái và $y=u_2(x,z)$ là mặt bên phải (xem Hình 9). Với miền loại này, ta có
+\[\iiint_E f(x,y,z)\,dV=\iint_D\left[\int_{u_1(x,z)}^{u_2(x,z)}f(x,y,z)\,dy\right]dA.\tag{11}\]
+\fig[.36]{fig09}{Hình 9. Miền loại 3.}
+Trong mỗi Phương trình 10 và 11, tích phân có thể có hai cách biểu diễn tùy theo $D$ là miền phẳng loại I hay loại II (tương ứng với các Phương trình 7 và 8).
+
+\ex{3} Tính $\iiint_E\sqrt{x^2+z^2}\,dV$, trong đó $E$ là miền giới hạn bởi paraboloid $y=x^2+z^2$ và mặt phẳng $y=4$.
+\sol Khối $E$ được vẽ ở Hình 10. Nếu coi $E$ là miền loại 1 thì cần xét hình chiếu $D_1$ của nó lên mặt phẳng $xy$, là miền parabol ở Hình 10 và 11. (Vết của $y=x^2+z^2$ trên mặt phẳng $z=0$ là parabola $y=x^2$.)
+\fig[.40]{fig10}{Hình 10. Miền lấy tích phân.}
+\fig[.36]{fig11}{Hình 11. Hình chiếu lên mặt phẳng $xy$.}
+Từ $y=x^2+z^2$, suy ra $z=\pm\sqrt{y-x^2}$, nên mặt biên dưới của $E$ là $z=-\sqrt{y-x^2}$ và mặt biên trên là $z=\sqrt{y-x^2}$. Do đó, mô tả $E$ như miền loại 1 là
+\[E=\{(x,y,z)\mid-2\le x\le2,\ x^2\le y\le4,\ -\sqrt{y-x^2}\le z\le\sqrt{y-x^2}\},\]
+và ta được
+\[\iiint_E\sqrt{x^2+z^2}\,dV=\int_{-2}^2\int_{x^2}^4\int_{-\sqrt{y-x^2}}^{\sqrt{y-x^2}}\sqrt{x^2+z^2}\,dz\,dy\,dx.\]
+Tuy tích phân này đúng, nhưng tính toán rất khó. Vì vậy, thay vào đó, hãy coi $E$ là một miền thuộc loại khác. Nếu coi $E$ là miền loại 3 thì cần xét hình chiếu $D_3$ của nó lên mặt phẳng $xz$, là hình tròn $x^2+z^2\le4$ ở Hình 12 và 13. (Vết của $y=x^2+z^2$ trên mặt phẳng $y=4$ là đường tròn $x^2+z^2=4$.)
+\fig[.40]{fig12}{Hình 12. Miền lấy tích phân.}
+\fig[.36]{fig13}{Hình 13. Hình chiếu lên mặt phẳng $xz$.}
+Khi đó, biên trái của $E$ là paraboloid $y=x^2+z^2$, còn biên phải là mặt phẳng $y=4$. Dùng $u_1(x,z)=x^2+z^2$ và $u_2(x,z)=4$ trong Phương trình 11, ta có
+\[\begin{aligned}
+\iiint_E\sqrt{x^2+z^2}\,dV
+&=\iint_{D_3}\left[\int_{x^2+z^2}^4\sqrt{x^2+z^2}\,dy\right]dA\\
+&=\iint_{D_3}(4-x^2-z^2)\sqrt{x^2+z^2}\,dA.
+\end{aligned}\]
+Mặc dù tích phân này có thể viết thành
+\[\int_{-2}^2\int_{-\sqrt{4-x^2}}^{\sqrt{4-x^2}}(4-x^2-z^2)\sqrt{x^2+z^2}\,dz\,dx,\]
+nhưng sẽ dễ hơn nếu đổi sang tọa độ cực trên mặt phẳng $xz$: $x=r\cos\theta$, $z=r\sin\theta$. Khi đó,
+\[\begin{aligned}
+\iiint_E\sqrt{x^2+z^2}\,dV
+&=\iint_{D_3}(4-x^2-z^2)\sqrt{x^2+z^2}\,dA\\
+&=\int_0^{2\pi}\int_0^2(4-r^2)r\cdot r\,dr\,d\theta
+=\int_0^{2\pi}d\theta\int_0^2(4r^2-r^4)\,dr\\
+&=2\pi\left[\frac{4r^3}{3}-\frac{r^5}{5}\right]_0^2=\frac{128\pi}{15}.
+\end{aligned}\]
+
+\subsection*{Đổi thứ tự lấy tích phân}
+Định lý Fubini cho tích phân ba cho phép biểu diễn một tích phân ba dưới dạng tích phân lặp; có sáu thứ tự lấy tích phân khác nhau. Với một tích phân lặp đã cho, đôi khi nên đổi thứ tự lấy tích phân, vì tính theo một thứ tự có thể đơn giản hơn theo thứ tự khác. Trong ví dụ tiếp theo, ta khảo sát các tích phân lặp tương đương ứng với những thứ tự lấy tích phân khác nhau.
+
+\textit{Lưu ý.} Bước khó nhất khi tính tích phân ba là lập biểu thức mô tả miền lấy tích phân (chẳng hạn Phương trình 9 trong Ví dụ 2). Nhớ rằng các cận của tích phân trong chứa nhiều nhất hai biến, các cận của tích phân giữa chứa nhiều nhất một biến, còn các cận của tích phân ngoài phải là hằng số.
+
+\ex{4} Biểu diễn tích phân lặp $\int_0^1\int_0^{x^2}\int_0^y f(x,y,z)\,dz\,dy\,dx$ dưới dạng tích phân ba, rồi viết lại dưới dạng tích phân lặp theo các thứ tự sau.
+
+(a) Lấy tích phân theo $x$, rồi $z$, rồi $y$.
+
+(b) Lấy tích phân theo $y$, rồi $x$, rồi $z$.
+\sol Ta có thể viết
+\[\int_0^1\int_0^{x^2}\int_0^y f(x,y,z)\,dz\,dy\,dx=\iiint_E f(x,y,z)\,dV,\]
+trong đó $E=\{(x,y,z)\mid0\le x\le1,\ 0\le y\le x^2,\ 0\le z\le y\}$. Từ mô tả này của $E$ như miền loại 1, ta thấy $E$ nằm giữa mặt biên dưới $z=0$ và mặt biên trên $z=y$, còn hình chiếu của nó lên mặt phẳng $xy$ là $\{(x,y)\mid0\le x\le1,\ 0\le y\le x^2\}$, được vẽ ở Hình 14 và 15. Vậy $E$ là khối giới hạn bởi các mặt phẳng $z=0$, $x=1$, $y=z$ và mặt trụ parabol $y=x^2$ (hay $x=\sqrt y$).
+\fig[.39]{fig14}{Hình 14. Khối $E$.}
+Dùng Hình 14 làm căn cứ, ta có thể viết các hình chiếu lên ba mặt phẳng tọa độ như sau (xem Hình 15).
+
+Trên mặt phẳng $xy$:
+\[\begin{aligned}
+D_1&=\{(x,y)\mid0\le x\le1,\ 0\le y\le x^2\}\\
+&=\{(x,y)\mid0\le y\le1,\ \sqrt y\le x\le1\}.
+\end{aligned}\]
+Trên mặt phẳng $yz$:
+\[\begin{aligned}
+D_2&=\{(y,z)\mid0\le y\le1,\ 0\le z\le y\}\\
+&=\{(y,z)\mid0\le z\le1,\ z\le y\le1\}.
+\end{aligned}\]
+Trên mặt phẳng $xz$:
+\[\begin{aligned}
+D_3&=\{(x,z)\mid0\le x\le1,\ 0\le z\le x^2\}\\
+&=\{(x,z)\mid0\le z\le1,\ \sqrt z\le x\le1\}.
+\end{aligned}\]
+\fig[.88]{fig15}{Hình 15. Các hình chiếu của $E$.}
+(a) Muốn lấy tích phân theo $x$, rồi $z$, rồi $y$, ta cần coi $E$ là miền loại 2, có biên sau là mặt $x=\sqrt y$ và biên trước là mặt phẳng $x=1$; hình chiếu lên mặt phẳng $yz$ là $D_2$. Mô tả $E$ là
+\[E=\{(x,y,z)\mid0\le y\le1,\ 0\le z\le y,\ \sqrt y\le x\le1\},\]
+và khi đó
+\[\iiint_E f(x,y,z)\,dV=\int_0^1\int_0^y\int_{\sqrt y}^1 f(x,y,z)\,dx\,dz\,dy.\]
+(b) Muốn lấy tích phân theo $y$, rồi $x$, rồi $z$, ta cần coi $E$ là miền loại 3, có biên trái là mặt phẳng $y=z$ và biên phải là mặt $y=x^2$. Hình chiếu của $E$ lên mặt phẳng $xz$ là $D_3$, và
+\[E=\{(x,y,z)\mid0\le z\le1,\ \sqrt z\le x\le1,\ z\le y\le x^2\}.\]
+Vậy
+\[\iiint_E f(x,y,z)\,dV=\int_0^1\int_{\sqrt z}^1\int_z^{x^2}f(x,y,z)\,dy\,dx\,dz.\]
+
+\subsection*{Ứng dụng của tích phân ba}
+Nhắc lại rằng nếu $f(x)\ge0$ thì tích phân đơn $\int_a^b f(x)\,dx$ biểu thị diện tích dưới đường cong $y=f(x)$ từ $a$ đến $b$; còn nếu $f(x,y)\ge0$ thì tích phân kép $\iint_D f(x,y)\,dA$ biểu thị thể tích dưới mặt $z=f(x,y)$ và phía trên $D$. Ý nghĩa hình học tương ứng cho tích phân ba $\iiint_E f(x,y,z)\,dV$, với $f(x,y,z)\ge0$, không thật hữu ích vì đó sẽ là “siêu thể tích” của một đối tượng bốn chiều, vốn rất khó hình dung. (Nhớ rằng $E$ chỉ là miền xác định của hàm $f$; đồ thị của $f$ nằm trong không gian bốn chiều.) Tuy vậy, tích phân ba $\iiint_E f(x,y,z)\,dV$ có thể được diễn giải theo nhiều cách trong những tình huống vật lý khác nhau, tùy theo ý nghĩa vật lý của $x,y,z$ và $f(x,y,z)$.
+
+Trước hết, xét trường hợp đặc biệt $f(x,y,z)=1$ tại mọi điểm của $E$. Khi đó, tích phân ba biểu thị \textbf{thể tích} của $E$:
+\[V(E)=\iiint_E dV.\tag{12}\]
+Chẳng hạn, có thể thấy điều này với miền loại 1 bằng cách đặt $f(x,y,z)=1$ trong Công thức 6:
+\[\iiint_E 1\,dV=\iint_D\left[\int_{u_1(x,y)}^{u_2(x,y)}dz\right]dA=\iint_D[u_2(x,y)-u_1(x,y)]\,dA,\]
+mà theo §15.2, ta biết biểu thức cuối là thể tích nằm giữa các mặt $z=u_1(x,y)$ và $z=u_2(x,y)$.
+
+\ex{5} Dùng tích phân ba để tìm thể tích tứ diện $T$ giới hạn bởi các mặt phẳng $x+2y+z=2$, $x=2y$, $x=0$ và $z=0$.
+\sol Tứ diện $T$ và hình chiếu của nó lên mặt phẳng $xy$ được vẽ ở Hình 16 và 17. Biên dưới của $T$ là mặt phẳng $z=0$, còn biên trên là mặt phẳng $x+2y+z=2$, tức $z=2-x-2y$.
+\fig[.39]{fig16}{Hình 16. Tứ diện $T$.}
+\fig[.40]{fig17}{Hình 17. Hình chiếu của $T$ lên mặt phẳng $xy$.}
+Do đó,
+\[\begin{aligned}
+V(T)&=\iiint_T dV
+=\int_0^1\int_{x/2}^{1-x/2}\int_0^{2-x-2y}dz\,dy\,dx\\
+&=\int_0^1\int_{x/2}^{1-x/2}(2-x-2y)\,dy\,dx=\frac13,
+\end{aligned}\]
+theo cùng phép tính như trong Ví dụ 15.2.4.
+
+(Chú ý rằng không nhất thiết phải dùng tích phân ba để tính thể tích. Nó chỉ cung cấp một phương pháp khác để thiết lập phép tính.)
+
+Mọi ứng dụng của tích phân kép trong §15.4 đều có thể mở rộng sang tích phân ba bằng lập luận tương tự. Chẳng hạn, giả sử một vật thể chiếm miền $E$ có khối lượng riêng $\rho(x,y,z)$, tính bằng khối lượng trên một đơn vị thể tích, tại mỗi điểm $(x,y,z)$ thuộc $E$. Để tìm tổng khối lượng $m$ của $E$, ta chia một hình hộp chữ nhật $B$ chứa $E$ thành các hình hộp con $B_{ijk}$ có cùng kích thước (như ở Hình 18), và coi $\rho(x,y,z)=0$ ở ngoài $E$. Nếu chọn điểm $(x_{ijk}^*,y_{ijk}^*,z_{ijk}^*)$ trong $B_{ijk}$ thì khối lượng của phần $E$ chiếm trong $B_{ijk}$ xấp xỉ bằng $\rho(x_{ijk}^*,y_{ijk}^*,z_{ijk}^*)\Delta V$, trong đó $\Delta V$ là thể tích của $B_{ijk}$. Ta xấp xỉ tổng khối lượng bằng cách cộng khối lượng của tất cả các hình hộp con. Khi tăng số hình hộp con, tổng khối lượng của $E$ là giới hạn của những xấp xỉ này:
+\[\begin{aligned}
+m&=\lim_{l,m,n\to\infty}\sum_{i=1}^l\sum_{j=1}^m\sum_{k=1}^n\rho(x_{ijk}^*,y_{ijk}^*,z_{ijk}^*)\,\Delta V\\
+&=\iiint_E\rho(x,y,z)\,dV.
+\end{aligned}\tag{13}\]
+\fig[.38]{fig18}{Hình 18. Khối lượng của mỗi hình hộp con $B_{ijk}$ xấp xỉ bằng $\rho(x_{ijk}^*,y_{ijk}^*,z_{ijk}^*)\Delta V$.}
+Tương tự, các \textbf{mômen} của $E$ đối với ba mặt phẳng tọa độ là
+\[\begin{aligned}
+M_{yz}&=\iiint_E x\rho(x,y,z)\,dV,\qquad
+M_{xz}=\iiint_E y\rho(x,y,z)\,dV,\\
+M_{xy}&=\iiint_E z\rho(x,y,z)\,dV.
+\end{aligned}\tag{14}\]
+\textbf{Khối tâm} nằm tại điểm $(\bar x,\bar y,\bar z)$, trong đó
+\[\bar x=\frac{M_{yz}}m,\qquad\bar y=\frac{M_{xz}}m,\qquad\bar z=\frac{M_{xy}}m.\tag{15}\]
+Nếu khối lượng riêng không đổi, khối tâm của khối được gọi là \textbf{trọng tâm hình học} của $E$. Các \textbf{mômen quán tính} đối với ba trục tọa độ là
+\[\begin{aligned}
+I_x&=\iiint_E(y^2+z^2)\rho(x,y,z)\,dV,\\
+I_y&=\iiint_E(x^2+z^2)\rho(x,y,z)\,dV,\\
+I_z&=\iiint_E(x^2+y^2)\rho(x,y,z)\,dV.
+\end{aligned}\tag{16}\]
+Như trong §15.4, tổng \textbf{điện tích} của một vật thể chiếm miền $E$ và có mật độ điện tích $\sigma(x,y,z)$ là
+\[Q=\iiint_E\sigma(x,y,z)\,dV.\]
+Nếu có ba biến ngẫu nhiên liên tục $X,Y,Z$ thì \textbf{hàm mật độ đồng thời} của chúng là một hàm ba biến sao cho xác suất điểm $(X,Y,Z)$ nằm trong $E$ là
+\[P((X,Y,Z)\in E)=\iiint_E f(x,y,z)\,dV.\]
+Đặc biệt,
+\[P(a\le X\le b,\ c\le Y\le d,\ r\le Z\le s)=\int_a^b\int_c^d\int_r^s f(x,y,z)\,dz\,dy\,dx.\]
+Hàm mật độ đồng thời thỏa mãn
+\[f(x,y,z)\ge0,\qquad\int_{-\infty}^{\infty}\int_{-\infty}^{\infty}\int_{-\infty}^{\infty}f(x,y,z)\,dz\,dy\,dx=1.\]
+
+\ex{6} Tìm khối tâm của một khối có khối lượng riêng không đổi, được giới hạn bởi mặt trụ parabol $x=y^2$ và các mặt phẳng $x=z$, $z=0$, $x=1$.
+\sol Khối $E$ và hình chiếu của nó lên mặt phẳng $xy$ được vẽ ở Hình 19. Các mặt biên dưới và trên của $E$ là $z=0$ và $z=x$, nên ta mô tả $E$ như miền loại 1:
+\[E=\{(x,y,z)\mid-1\le y\le1,\ y^2\le x\le1,\ 0\le z\le x\}.\]
+\fig[.38]{fig19}{Hình 19. Khối $E$ và hình chiếu lên mặt phẳng $xy$.}
+Khi đó, nếu khối lượng riêng là $\rho(x,y,z)=\rho$ thì khối lượng bằng
+\[\begin{aligned}
+m&=\iiint_E\rho\,dV=\int_{-1}^1\int_{y^2}^1\int_0^x\rho\,dz\,dx\,dy\\
+&=\rho\int_{-1}^1\int_{y^2}^1x\,dx\,dy
+=\rho\int_{-1}^1\left[\frac{x^2}{2}\right]_{x=y^2}^{x=1}\,dy\\
+&=\frac\rho2\int_{-1}^1(1-y^4)\,dy
+=\rho\int_0^1(1-y^4)\,dy\\
+&=\rho\left[y-\frac{y^5}{5}\right]_0^1=\frac{4\rho}{5}.
+\end{aligned}\]
+Do $E$ và $\rho$ đối xứng qua mặt phẳng $xz$, ta có ngay $M_{xz}=0$ và do đó $\bar y=0$. Các mômen còn lại là
+\[\begin{aligned}
+M_{yz}&=\iiint_E x\rho\,dV=\int_{-1}^1\int_{y^2}^1\int_0^x x\rho\,dz\,dx\,dy\\
+&=\rho\int_{-1}^1\int_{y^2}^1x^2\,dx\,dy
+=\rho\int_{-1}^1\left[\frac{x^3}{3}\right]_{x=y^2}^{x=1}\,dy\\
+&=\frac{2\rho}{3}\int_0^1(1-y^6)\,dy
+=\frac{2\rho}{3}\left[y-\frac{y^7}{7}\right]_0^1=\frac{4\rho}{7},
+\end{aligned}\]
+\[\begin{aligned}
+M_{xy}&=\iiint_E z\rho\,dV=\int_{-1}^1\int_{y^2}^1\int_0^x z\rho\,dz\,dx\,dy\\
+&=\rho\int_{-1}^1\int_{y^2}^1\left[\frac{z^2}{2}\right]_{z=0}^{z=x}\,dx\,dy
+=\frac\rho2\int_{-1}^1\int_{y^2}^1x^2\,dx\,dy\\
+&=\frac\rho3\int_0^1(1-y^6)\,dy=\frac{2\rho}{7}.
+\end{aligned}\]
+Vì vậy, khối tâm là
+\[(\bar x,\bar y,\bar z)=\left(\frac{M_{yz}}m,\frac{M_{xz}}m,\frac{M_{xy}}m\right)=\left(\frac57,0,\frac5{14}\right).\]
+
+\clearpage
+\section*{15.6 — Bài tập}
+\bt{1} Tính tích phân trong Ví dụ 1 bằng cách lấy tích phân theo $y$, rồi $z$, rồi $x$.
+\bt{2} Tính tích phân $\iiint_E(xy+z^2)\,dV$, trong đó
+\[E=\{(x,y,z)\mid0\le x\le2,\ 0\le y\le1,\ 0\le z\le3\},\]
+theo ba thứ tự lấy tích phân khác nhau.
+\group{3–8.} Tính tích phân lặp.
+\bt{3} $\displaystyle\int_0^2\int_0^{z^2}\int_0^{y-z}(2x-y)\,dx\,dy\,dz$.
+\bt{4} $\displaystyle\int_0^1\int_y^{2y}\int_0^{x+y}6xy\,dz\,dx\,dy$.
+\bt{5} $\displaystyle\int_1^2\int_0^{2z}\int_0^{\ln x}xe^{-y}\,dy\,dx\,dz$.
+\bt{6} $\displaystyle\int_0^{\pi/2}\int_0^{2x}\int_0^{x+z}\cos(x-2y+z)\,dy\,dz\,dx$.
+\bt{7} $\displaystyle\int_1^3\int_{-1}^2\int_{-y}^z\frac zy\,dx\,dz\,dy$.
+\bt{8} $\displaystyle\int_0^1\int_0^1\int_0^{2-x^2-y^2}xye^z\,dz\,dy\,dx$.
+\group{9–12.} (a) Biểu diễn tích phân $\iiint_E f(x,y,z)\,dV$ dưới dạng tích phân lặp với hàm $f$ và miền khối $E$ đã cho. (b) Tính tích phân lặp đó.
+\Needspace{15\baselineskip}\bt{9} $f(x,y,z)=x$.
+\fig[.39]{ex09}{Miền $E$ ở Bài 9.}
+\Needspace{15\baselineskip}\bt{10} $f(x,y,z)=xy$.
+\fig[.35]{ex10}{Miền $E$ ở Bài 10.}
+\Needspace{15\baselineskip}\bt{11} $f(x,y,z)=x+y$.
+\fig[.32]{ex11}{Miền $E$ ở Bài 11.}
+\Needspace{15\baselineskip}\bt{12} $f(x,y,z)=2$.
+\fig[.36]{ex12}{Miền $E$ ở Bài 12.}
+\group{13–22.} Tính tích phân ba.
+\bt{13} $\iiint_E y\,dV$, trong đó
+\[E=\{(x,y,z)\mid0\le x\le3,\ 0\le y\le x,\ x-y\le z\le x+y\}.\]
+\bt{14} $\iiint_E e^{z/y}\,dV$, trong đó
+\[E=\{(x,y,z)\mid0\le y\le1,\ y\le x\le1,\ 0\le z\le xy\}.\]
+\bt{15} $\iiint_E(1/x^3)\,dV$, trong đó
+\[E=\{(x,y,z)\mid0\le y\le1,\ 0\le z\le y^2,\ 1\le x\le z+1\}.\]
+\bt{16} $\iiint_E\sin y\,dV$, trong đó $E$ nằm dưới mặt phẳng $z=x$ và phía trên miền tam giác có các đỉnh $(0,0,0)$, $(\pi,0,0)$, $(0,\pi,0)$.
+\bt{17} $\iiint_E6xy\,dV$, trong đó $E$ nằm dưới mặt phẳng $z=1+x+y$ và phía trên miền trong mặt phẳng $xy$ được giới hạn bởi các đường $y=\sqrt x$, $y=0$, $x=1$.
+\bt{18} $\iiint_E(x-y)\,dV$, trong đó $E$ được giới hạn bởi các mặt $z=x^2-1$, $z=1-x^2$, $y=0$, $y=2$.
+\bt{19} $\iiint_T y^2\,dV$, trong đó $T$ là khối tứ diện có các đỉnh $(0,0,0)$, $(2,0,0)$, $(0,2,0)$, $(0,0,2)$.
+\bt{20} $\iiint_T xz\,dV$, trong đó $T$ là khối tứ diện có các đỉnh $(0,0,0)$, $(1,0,1)$, $(0,1,1)$, $(0,0,1)$.
+\bt{21} $\iiint_E x\,dV$, trong đó $E$ được giới hạn bởi paraboloid $x=4y^2+4z^2$ và mặt phẳng $x=4$.
+\bt{22} $\iiint_E z\,dV$, trong đó $E$ được giới hạn bởi mặt trụ $y^2+z^2=9$ và các mặt phẳng $x=0$, $y=3x$, $z=0$ trong góc phần tám thứ nhất.
+\group{23–26.} Dùng tích phân ba để tìm thể tích của khối đã cho.
+\bt{23} Tứ diện được giới hạn bởi các mặt phẳng tọa độ và mặt phẳng $2x+y+z=4$.
+\bt{24} Khối được giới hạn bởi các paraboloid $y=x^2+z^2$ và $y=8-x^2-z^2$.
+\bt{25} Khối được giới hạn bởi mặt trụ $y=x^2$ và các mặt phẳng $z=0$, $y+z=1$.
+\bt{26} Khối được giới hạn bởi mặt trụ $x^2+z^2=4$ và các mặt phẳng $y=-1$, $y+z=4$.
+\bt{27} (a) Biểu diễn dưới dạng tích phân ba thể tích của khối nêm trong góc phần tám thứ nhất, được cắt ra từ mặt trụ $y^2+z^2=1$ bởi các mặt phẳng $y=x$ và $x=1$.
+
+(b) Dùng Bảng tích phân (ở các trang Tham khảo 6–10) hoặc hệ đại số máy tính để tìm giá trị chính xác của tích phân ba ở câu (a).
+\group{28–30. Quy tắc trung điểm cho tích phân ba.} Trong quy tắc trung điểm cho tích phân ba, ta dùng tổng Riemann ba để xấp xỉ một tích phân ba trên hình hộp $B$, trong đó $f(x,y,z)$ được tính tại tâm $(\bar x_i,\bar y_j,\bar z_k)$ của hình hộp $B_{ijk}$. Dùng quy tắc trung điểm để ước lượng giá trị tích phân. Chia $B$ thành tám hình hộp con có cùng kích thước.
+\bt{28} $\iiint_B\sqrt{x^2+y^2+z^2}\,dV$, trong đó
+\[B=\{(x,y,z)\mid0\le x\le4,\ 0\le y\le4,\ 0\le z\le4\}.\]
+\bt{29} $\iiint_B\cos(xyz)\,dV$, trong đó
+\[B=\{(x,y,z)\mid0\le x\le1,\ 0\le y\le1,\ 0\le z\le1\}.\]
+\bt{30} $\iiint_B\sqrt x\,e^{xyz}\,dV$, trong đó
+\[B=\{(x,y,z)\mid0\le x\le4,\ 0\le y\le1,\ 0\le z\le2\}.\]
+\group{31–32.} Phác họa khối có thể tích được cho bởi tích phân lặp.
+\bt{31} $\displaystyle\int_0^1\int_0^{1-x}\int_0^{2-2z}dy\,dz\,dx$.
+\bt{32} $\displaystyle\int_0^2\int_0^{2-y}\int_0^{4-y^2}dx\,dz\,dy$.
+\group{33–36.} Biểu diễn tích phân $\iiint_E f(x,y,z)\,dV$ dưới dạng tích phân lặp theo sáu cách khác nhau, trong đó $E$ là khối được giới hạn bởi các mặt đã cho.
+\bt{33} $y=4-x^2-4z^2$, $y=0$.
+\bt{34} $y^2+z^2=9$, $x=-2$, $x=2$.
+\bt{35} $y=x^2$, $z=0$, $y+2z=4$.
+\bt{36} $x=2$, $y=2$, $z=0$, $x+y-2z=2$.
+\Needspace{15\baselineskip}\bt{37} Hình vẽ cho biết miền lấy tích phân của tích phân
+\[\int_0^1\int_{\sqrt x}^1\int_0^{1-y}f(x,y,z)\,dz\,dy\,dx.\]
+Viết lại tích phân này dưới dạng tích phân lặp tương đương theo năm thứ tự còn lại.
+\fig[.38]{ex37}{Miền lấy tích phân ở Bài 37.}
+\Needspace{15\baselineskip}\bt{38} Hình vẽ cho biết miền lấy tích phân của tích phân
+\[\int_0^1\int_0^{1-x^2}\int_0^{1-x}f(x,y,z)\,dy\,dz\,dx.\]
+Viết lại tích phân này dưới dạng tích phân lặp tương đương theo năm thứ tự còn lại.
+\fig[.38]{ex38}{Miền lấy tích phân ở Bài 38.}
+\group{39–40.} Viết năm tích phân lặp khác bằng tích phân lặp đã cho.
+\bt{39} $\displaystyle\int_0^1\int_y^1\int_0^y f(x,y,z)\,dz\,dx\,dy$.
+\bt{40} $\displaystyle\int_0^1\int_y^1\int_0^z f(x,y,z)\,dx\,dz\,dy$.
+\group{41–42.} Tính tích phân ba chỉ bằng cách dùng ý nghĩa hình học và tính đối xứng.
+\bt{41} $\iiint_C(4+5x^2yz^2)\,dV$, trong đó $C$ là miền trụ $x^2+y^2\le4$, $-2\le z\le2$.
+\bt{42} $\iiint_B(z^3+\sin y+3)\,dV$, trong đó $B$ là khối cầu đơn vị $x^2+y^2+z^2\le1$.
+\group{43–46.} Tìm khối lượng và khối tâm của khối $E$ với hàm khối lượng riêng $\rho$ đã cho.
+\bt{43} $E$ nằm trên mặt phẳng $xy$ và dưới paraboloid $z=1-x^2-y^2$; $\rho(x,y,z)=3$.
+\bt{44} $E$ được giới hạn bởi mặt trụ parabol $z=1-y^2$ và các mặt phẳng $x+z=1$, $x=0$, $z=0$; $\rho(x,y,z)=4$.
+\bt{45} $E$ là hình lập phương $0\le x\le a$, $0\le y\le a$, $0\le z\le a$; $\rho(x,y,z)=x^2+y^2+z^2$.
+\bt{46} $E$ là tứ diện được giới hạn bởi các mặt phẳng $x=0$, $y=0$, $z=0$, $x+y+z=1$; $\rho(x,y,z)=y$.
+\group{47–50.} Giả sử khối có khối lượng riêng không đổi bằng $k$.
+\bt{47} Tìm các mômen quán tính của một hình lập phương cạnh $L$, có một đỉnh tại gốc tọa độ và ba cạnh nằm dọc theo các trục tọa độ.
+\bt{48} Tìm các mômen quán tính của một khối hộp chữ nhật có kích thước $a,b,c$ và khối lượng $M$, nếu tâm của khối hộp nằm tại gốc tọa độ và các cạnh song song với các trục tọa độ.
+\bt{49} Tìm mômen quán tính đối với trục $z$ của khối trụ $x^2+y^2\le a^2$, $0\le z\le h$.
+\bt{50} Tìm mômen quán tính đối với trục $z$ của khối nón $\sqrt{x^2+y^2}\le z\le h$.
+\group{51–52.} Lập các biểu thức tích phân, nhưng không tính, cho (a) khối lượng, (b) khối tâm và (c) mômen quán tính đối với trục $z$.
+\bt{51} Khối ở Bài 25; $\rho(x,y,z)=\sqrt{x^2+y^2}$.
+\bt{52} Bán cầu $x^2+y^2+z^2\le1$, $z\ge0$; $\rho(x,y,z)=\sqrt{x^2+y^2+z^2}$.
+\bt{53} Gọi $E$ là khối trong góc phần tám thứ nhất, được giới hạn bởi mặt trụ $x^2+y^2=1$ và các mặt phẳng $y=z$, $x=0$, $z=0$, với hàm khối lượng riêng $\rho(x,y,z)=1+x+y+z$. Dùng hệ đại số máy tính để tìm các giá trị chính xác sau đây của $E$.
+
+(a) Khối lượng.\quad (b) Khối tâm.\quad (c) Mômen quán tính đối với trục $z$.
+\bt{54} Nếu $E$ là khối ở Bài 22 với hàm khối lượng riêng $\rho(x,y,z)=x^2+y^2$, tìm các đại lượng sau, chính xác đến ba chữ số thập phân.
+
+(a) Khối lượng.\quad (b) Khối tâm.\quad (c) Mômen quán tính đối với trục $z$.
+\bt{55} Hàm mật độ đồng thời của các biến ngẫu nhiên $X,Y,Z$ là $f(x,y,z)=Cxyz$ nếu $0\le x\le2$, $0\le y\le2$, $0\le z\le2$, và $f(x,y,z)=0$ trong các trường hợp còn lại.
+
+(a) Tìm giá trị của hằng số $C$.
+
+(b) Tìm $P(X\le1,\ Y\le1,\ Z\le1)$.
+
+(c) Tìm $P(X+Y+Z\le1)$.
+\bt{56} Giả sử $X,Y,Z$ là các biến ngẫu nhiên có hàm mật độ đồng thời $f(x,y,z)=Ce^{-0.5x-0.2y-0.1z}$ nếu $x\ge0$, $y\ge0$, $z\ge0$, và $f(x,y,z)=0$ trong các trường hợp còn lại.
+
+(a) Tìm giá trị của hằng số $C$.
+
+(b) Tìm $P(X\le1,\ Y\le1)$.
+
+(c) Tìm $P(X\le1,\ Y\le1,\ Z\le1)$.
+\group{57–58. Giá trị trung bình.} Giá trị trung bình của một hàm $f(x,y,z)$ trên miền khối $E$ được định nghĩa là
+\[f_{\mathrm{avg}}=\frac1{V(E)}\iiint_E f(x,y,z)\,dV,\]
+trong đó $V(E)$ là thể tích của $E$. Chẳng hạn, nếu $\rho$ là hàm khối lượng riêng thì $\rho_{\mathrm{avg}}$ là khối lượng riêng trung bình của $E$.
+\bt{57} Tìm giá trị trung bình của hàm $f(x,y,z)=xyz$ trên hình lập phương cạnh $L$ trong góc phần tám thứ nhất, có một đỉnh tại gốc tọa độ và các cạnh song song với các trục tọa độ.
+\bt{58} Tìm độ cao trung bình của các điểm thuộc bán cầu đặc $x^2+y^2+z^2\le1$, $z\ge0$.
+\bt{59} (a) Tìm miền $E$ để tích phân ba
+\[\iiint_E(1-x^2-2y^2-3z^2)\,dV\]
+đạt giá trị lớn nhất.
+
+(b) Dùng hệ đại số máy tính để tính chính xác giá trị lớn nhất của tích phân ba ở câu (a).
+
+\clearpage
+\section*{Dự án khám phá — Thể tích siêu cầu}
+Trong dự án này, hãy tìm các công thức tính thể tích được bao bởi một siêu cầu trong không gian $n$ chiều. Siêu cầu bán kính $r$, tâm tại gốc tọa độ trong $\mathbb R^n$, có phương trình
+\[x_1^2+x_2^2+x_3^2+\cdots+x_n^2=r^2.\]
+Gọi $V_n(r)$ là thể tích được bao bởi siêu cầu này. Trong $\mathbb R^2$, siêu cầu là đường tròn; trong $\mathbb R^3$, siêu cầu là mặt cầu.
+
+\textbf{1.} Dùng tích phân kép và phép thế lượng giác, cùng với Công thức 64 trong Bảng tích phân, để tìm diện tích được bao bởi đường tròn bán kính $r$ trong $\mathbb R^2$.
+
+\textbf{2.} Dùng tích phân ba và phép thế lượng giác để tìm thể tích $V_3(r)$ được bao bởi mặt cầu bán kính $r$ trong $\mathbb R^3$.
+
+\textbf{3.} Dùng tích phân bốn lớp để tìm thể tích (bốn chiều) $V_4(r)$ được bao bởi siêu cầu bán kính $r$ trong $\mathbb R^4$. (Chỉ dùng phép thế lượng giác và các công thức truy hồi cho $\int\sin^n x\,dx$ hoặc $\int\cos^n x\,dx$.)
+
+\textbf{4.} Dùng tích phân $n$ lớp để tìm thể tích $V_n(r)$ được bao bởi siêu cầu bán kính $r$ trong $\mathbb R^n$. [\textit{Gợi ý:} Các công thức khác nhau tùy theo $n$ chẵn hay lẻ.]
+
+\textbf{5.} Chứng minh rằng thể tích $V_n(1)$ được bao bởi siêu cầu đơn vị trong $\mathbb R^n$ tiến về $0$ khi $n$ tăng.
+
+\end{document}
