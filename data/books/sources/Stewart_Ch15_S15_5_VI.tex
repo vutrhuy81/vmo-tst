@@ -1,0 +1,138 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; §15.5}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small §15.5}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§15.5 — Diện tích mặt}
+Trong mục này, ta áp dụng tích phân kép vào bài toán tính diện tích một mặt. Trong §8.2, ta đã tìm diện tích của một loại mặt rất đặc biệt — mặt tròn xoay — bằng các phương pháp giải tích một biến. Ở đây, ta tính diện tích mặt có phương trình $z=f(x,y)$, tức là đồ thị của một hàm hai biến.
+
+\textit{Ghi chú.} Trong §16.6, ta sẽ xét diện tích của các mặt tổng quát hơn, gọi là mặt tham số. Vì vậy, có thể bỏ qua mục này nếu sẽ học mục đó.
+
+Gọi $S$ là mặt có phương trình $z=f(x,y)$, trong đó $f$ có các đạo hàm riêng liên tục. Để đơn giản khi suy ra công thức diện tích mặt, ta giả sử $f(x,y)\ge0$ và miền xác định $D$ của $f$ là hình chữ nhật. Chia $D$ thành những hình chữ nhật nhỏ $R_{ij}$ có diện tích $\Delta A=\Delta x\,\Delta y$. Nếu $(x_i,y_j)$ là đỉnh của $R_{ij}$ gần gốc tọa độ nhất, gọi $P_{ij}(x_i,y_j,f(x_i,y_j))$ là điểm trên $S$ nằm ngay phía trên đỉnh ấy (xem Hình 1).
+\fig[.43]{fig01}{Hình 1. Xấp xỉ một phần mặt $S$ bằng một phần mặt phẳng tiếp tuyến.}
+Mặt phẳng tiếp tuyến của $S$ tại $P_{ij}$ xấp xỉ $S$ ở gần $P_{ij}$. Vì vậy, diện tích $\Delta T_{ij}$ của phần mặt phẳng tiếp tuyến (một hình bình hành) nằm ngay trên $R_{ij}$ là một xấp xỉ của diện tích $\Delta S_{ij}$ của phần mặt $S$ nằm ngay trên $R_{ij}$. Tổng $\sum\sum\Delta T_{ij}$ do đó xấp xỉ tổng diện tích của $S$, và xấp xỉ này có vẻ tốt hơn khi số hình chữ nhật tăng lên. Vì vậy, ta định nghĩa \textbf{diện tích mặt} $S$ là
+\[A(S)=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n\Delta T_{ij}.\tag{1}\]
+Để tìm một công thức thuận tiện hơn Phương trình 1 cho việc tính toán, gọi $\mathbf a$ và $\mathbf b$ là các vectơ xuất phát từ $P_{ij}$, nằm dọc theo hai cạnh của hình bình hành có diện tích $\Delta T_{ij}$ (xem Hình 2). Khi đó, $\Delta T_{ij}=|\mathbf a\times\mathbf b|$. Nhớ lại từ §14.3 rằng $f_x(x_i,y_j)$ và $f_y(x_i,y_j)$ là hệ số góc của các tiếp tuyến qua $P_{ij}$ theo hướng của $\mathbf a$ và $\mathbf b$. Do đó
+\[\mathbf a=\Delta x\,\mathbf i+f_x(x_i,y_j)\Delta x\,\mathbf k,\]
+\[\mathbf b=\Delta y\,\mathbf j+f_y(x_i,y_j)\Delta y\,\mathbf k,\]
+và
+\[\begin{aligned}
+\mathbf a\times\mathbf b
+&=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\\Delta x&0&f_x(x_i,y_j)\Delta x\\0&\Delta y&f_y(x_i,y_j)\Delta y\end{vmatrix}\\
+&=-f_x(x_i,y_j)\Delta x\Delta y\,\mathbf i-f_y(x_i,y_j)\Delta x\Delta y\,\mathbf j+\Delta x\Delta y\,\mathbf k\\
+&=[-f_x(x_i,y_j)\mathbf i-f_y(x_i,y_j)\mathbf j+\mathbf k]\Delta A.
+\end{aligned}\]
+\fig[.43]{fig02}{Hình 2. Hai vectơ cạnh $\mathbf a$, $\mathbf b$ của hình bình hành tiếp tuyến.}
+Vậy
+\[\Delta T_{ij}=|\mathbf a\times\mathbf b|=\sqrt{[f_x(x_i,y_j)]^2+[f_y(x_i,y_j)]^2+1}\,\Delta A.\]
+Từ Định nghĩa 1, ta có
+\[\begin{aligned}
+A(S)&=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n\Delta T_{ij}\\
+&=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n\sqrt{[f_x(x_i,y_j)]^2+[f_y(x_i,y_j)]^2+1}\,\Delta A,
+\end{aligned}\]
+và theo định nghĩa tích phân kép, ta được công thức sau.
+
+\textbf{2.} Diện tích của mặt có phương trình $z=f(x,y)$, $(x,y)\in D$, trong đó $f_x$ và $f_y$ liên tục, là
+\[A(S)=\iint_D\sqrt{[f_x(x,y)]^2+[f_y(x,y)]^2+1}\,dA.\tag{2}\]
+Trong §16.6, ta sẽ kiểm tra rằng công thức này phù hợp với công thức diện tích mặt tròn xoay đã biết. Dùng ký hiệu khác của đạo hàm riêng, ta có thể viết lại Công thức 2 thành
+\[A(S)=\iint_D\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}\,dA.\tag{3}\]
+Chú ý sự tương tự giữa công thức diện tích mặt trong Phương trình 3 và công thức độ dài cung từ §8.1:
+\[L=\int_a^b\sqrt{1+\left(\frac{dy}{dx}\right)^2}\,dx.\]
+
+\ex{1} Tìm diện tích của phần mặt $z=x^2+2y+2$ nằm trên miền tam giác $T$ trong mặt phẳng $xy$, có các đỉnh $(0,0)$, $(1,0)$ và $(1,1)$.
+\sol Miền $T$ được vẽ ở Hình 3 và được mô tả bởi
+\[T=\{(x,y)\mid0\le x\le1,\ 0\le y\le x\}.\]
+\fig[.36]{fig03}{Hình 3. Miền tam giác $T$.}
+Dùng Công thức 2 với $f(x,y)=x^2+2y+2$, ta được
+\[\begin{aligned}
+A&=\iint_T\sqrt{(2x)^2+(2)^2+1}\,dA
+=\int_0^1\int_0^x\sqrt{4x^2+5}\,dy\,dx\\
+&=\int_0^1x\sqrt{4x^2+5}\,dx
+=\frac18\left[\frac23(4x^2+5)^{3/2}\right]_0^1\\
+&=\frac1{12}(27-5\sqrt5).
+\end{aligned}\]
+Hình 4 cho thấy phần mặt có diện tích vừa được tính.
+\fig[.33]{fig04}{Hình 4. Phần mặt $z=x^2+2y+2$ nằm trên $T$.}
+
+\ex{2} Tìm diện tích của phần paraboloid $z=x^2+y^2$ nằm dưới mặt phẳng $z=9$.
+\sol Mặt phẳng cắt paraboloid theo đường tròn $x^2+y^2=9$, $z=9$. Vì vậy, phần mặt đã cho nằm trên hình tròn $D$ có tâm tại gốc tọa độ và bán kính bằng $3$ (xem Hình 5). Dùng Công thức 3, ta có
+\[\begin{aligned}
+A&=\iint_D\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}\,dA\\
+&=\iint_D\sqrt{1+(2x)^2+(2y)^2}\,dA
+=\iint_D\sqrt{1+4(x^2+y^2)}\,dA.
+\end{aligned}\]
+\fig[.33]{fig05}{Hình 5. Phần paraboloid $z=x^2+y^2$ nằm dưới $z=9$.}
+Đổi sang tọa độ cực, ta được
+\[\begin{aligned}
+A&=\int_0^{2\pi}\int_0^3\sqrt{1+4r^2}\,r\,dr\,d\theta\\
+&=\int_0^{2\pi}d\theta\int_0^3\frac18\sqrt{1+4r^2}\,(8r)\,dr\\
+&=2\pi\left(\frac18\right)\left[\frac23(1+4r^2)^{3/2}\right]_0^3
+=\frac\pi6(37\sqrt{37}-1).
+\end{aligned}\]
+
+\clearpage
+\section*{15.5 — Bài tập}
+\group{1–2.} Tìm diện tích của phần mặt được chỉ ra trong hình (nằm trên miền $D$).
+\Needspace{15\baselineskip}\bt{1}
+\fig[.39]{ex01}{Mặt $z=10+x+y^2$ và miền $D$ ở Bài 1.}
+\Needspace{15\baselineskip}\bt{2}
+\fig[.39]{ex02}{Mặt $z=3+xy$ và miền $D$ ở Bài 2.}
+
+\group{3–14.} Tìm diện tích mặt.
+\bt{3} Phần mặt phẳng $5x+3y-z+6=0$ nằm trên hình chữ nhật $[1,4]\times[2,6]$.
+\bt{4} Phần mặt phẳng $6x+4y+2z=1$ nằm bên trong mặt trụ $x^2+y^2=25$.
+\bt{5} Phần mặt phẳng $3x+2y+z=6$ nằm trong góc phần tám thứ nhất.
+\bt{6} Phần mặt $2y+4z-x^2=5$ nằm trên tam giác có các đỉnh $(0,0)$, $(2,0)$ và $(2,4)$.
+\bt{7} Phần paraboloid $z=1-x^2-y^2$ nằm trên mặt phẳng $z=-2$.
+\bt{8} Phần mặt trụ $x^2+z^2=4$ nằm trên hình vuông có các đỉnh $(0,0)$, $(1,0)$, $(0,1)$ và $(1,1)$.
+\bt{9} Phần paraboloid hyperbolic $z=y^2-x^2$ nằm giữa các mặt trụ $x^2+y^2=1$ và $x^2+y^2=4$.
+\bt{10} Mặt $z=\tfrac23(x^{3/2}+y^{3/2})$, $0\le x\le1$, $0\le y\le1$.
+\bt{11} Phần mặt $z=xy$ nằm trong mặt trụ $x^2+y^2=1$.
+\bt{12} Phần mặt cầu $x^2+y^2+z^2=4$ nằm trên mặt phẳng $z=1$.
+\bt{13} Phần mặt cầu $x^2+y^2+z^2=a^2$ nằm trong mặt trụ $x^2+y^2=ax$ và trên mặt phẳng $xy$.
+\bt{14} Phần mặt cầu $x^2+y^2+z^2=4z$ nằm trong paraboloid $z=x^2+y^2$.
+
+\group{15–16.} Tìm diện tích mặt chính xác đến bốn chữ số thập phân: trước hết rút gọn biểu thức diện tích thành một tích phân một biến, rồi tính tích phân bằng phương pháp số.
+\bt{15} Phần mặt $z=1/(1+x^2+y^2)$ nằm trên hình tròn $x^2+y^2\le1$.
+\bt{16} Phần mặt $z=\cos(x^2+y^2)$ nằm trong mặt trụ $x^2+y^2=1$.
+\bt{17} (a) Dùng quy tắc trung điểm cho tích phân kép (xem §15.1) với bốn hình vuông để ước lượng diện tích phần paraboloid $z=x^2+y^2$ nằm trên hình vuông $[0,1]\times[0,1]$.
+
+(b) Dùng hệ đại số máy tính tính gần đúng diện tích mặt ở câu (a), chính xác đến bốn chữ số thập phân. So sánh với kết quả câu (a).
+\bt{18} (a) Dùng quy tắc trung điểm cho tích phân kép với $m=n=2$ để ước lượng diện tích mặt $z=xy+x^2+y^2$, $0\le x\le2$, $0\le y\le2$.
+
+(b) Dùng hệ đại số máy tính tính gần đúng diện tích mặt ở câu (a), chính xác đến bốn chữ số thập phân. So sánh với kết quả câu (a).
+\bt{19} Dùng hệ đại số máy tính tìm diện tích chính xác của mặt $z=1+2x+3y+4y^2$, $1\le x\le4$, $0\le y\le1$.
+\bt{20} Dùng hệ đại số máy tính tìm diện tích chính xác của mặt
+\[z=1+x+y+x^2,\qquad-2\le x\le1,\quad-1\le y\le1.\]
+Minh họa bằng cách vẽ đồ thị mặt.
+\bt{21} Dùng hệ đại số máy tính tìm diện tích phần mặt $z=1+x^2y^2$ nằm trên hình tròn $x^2+y^2\le1$, chính xác đến bốn chữ số thập phân.
+\bt{22} Dùng hệ đại số máy tính tìm diện tích phần mặt $z=(1+x^2)/(1+y^2)$ nằm trên hình vuông $|x|+|y|\le1$, chính xác đến bốn chữ số thập phân. Minh họa bằng cách vẽ đồ thị phần mặt này.
+\bt{23} Chứng minh rằng diện tích phần mặt phẳng $z=ax+by+c$ có hình chiếu lên miền $D$ trong mặt phẳng $xy$, với diện tích $A(D)$, bằng $\sqrt{a^2+b^2+1}\,A(D)$.
+\bt{24} Nếu dùng Công thức 2 để tìm diện tích nửa trên của mặt cầu $x^2+y^2+z^2=a^2$, ta gặp một khó khăn nhỏ vì tích phân kép là tích phân suy rộng. Thật vậy, hàm dưới dấu tích phân có gián đoạn vô hạn tại mọi điểm trên đường tròn biên $x^2+y^2=a^2$. Tuy nhiên, có thể tính tích phân bằng giới hạn của tích phân trên hình tròn $x^2+y^2\le t^2$ khi $t\to a^-$. Dùng phương pháp này chứng minh rằng diện tích mặt cầu bán kính $a$ là $4\pi a^2$.
+\bt{25} Tìm diện tích phần hữu hạn của paraboloid $y=x^2+z^2$ bị cắt bởi mặt phẳng $y=25$. [Gợi ý: Chiếu mặt lên mặt phẳng $xz$.]
+\bt{26} Hình vẽ cho thấy mặt tạo thành khi mặt trụ $y^2+z^2=1$ giao với mặt trụ $x^2+z^2=1$. Tìm diện tích mặt này.
+\fig[.56]{ex26}{Mặt giao của hai mặt trụ ở Bài 26.}
+
+\end{document}
