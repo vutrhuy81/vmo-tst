@@ -1,0 +1,389 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Kiểm tra khái niệm — Câu 1",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 1.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>Giả sử <span class=\"math inline\">\\(f\\)</span> là hàm liên tục được xác định trên hình chữ nhật <span class=\"math inline\">\\(R=[a,b]\\times[c,d]\\)</span>.</p>\n<p>(a) Viết biểu thức của một tổng Riemann kép của <span class=\"math inline\">\\(f\\)</span>. Nếu <span class=\"math inline\">\\(f(x,y)\\ge0\\)</span> thì tổng đó biểu thị điều gì?</p>\n<p>(b) Viết định nghĩa của <span class=\"math inline\">\\(\\iint_R f(x,y)\\,dA\\)</span> dưới dạng một giới hạn.</p>\n<p>(c) Ý nghĩa hình học của <span class=\"math inline\">\\(\\iint_R f(x,y)\\,dA\\)</span> là gì nếu <span class=\"math inline\">\\(f(x,y)\\ge0\\)</span>? Nếu <span class=\"math inline\">\\(f\\)</span> nhận cả giá trị dương lẫn giá trị âm thì sao?</p>\n<p>(d) Tính <span class=\"math inline\">\\(\\iint_R f(x,y)\\,dA\\)</span> như thế nào?</p>\n<p>(e) Quy tắc trung điểm cho tích phân kép phát biểu như thế nào?</p>\n<p>(f) Viết biểu thức cho giá trị trung bình của <span class=\"math inline\">\\(f\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "title": "Kiểm tra khái niệm — Câu 2",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 2.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>(a) Định nghĩa <span class=\"math inline\">\\(\\iint_D f(x,y)\\,dA\\)</span> như thế nào nếu <span class=\"math inline\">\\(D\\)</span> là một miền bị chặn không phải hình chữ nhật?</p>\n<p>(b) Miền loại I là gì? Tính <span class=\"math inline\">\\(\\iint_D f(x,y)\\,dA\\)</span> như thế nào nếu <span class=\"math inline\">\\(D\\)</span> là miền loại I?</p>\n<p>(c) Miền loại II là gì? Tính <span class=\"math inline\">\\(\\iint_D f(x,y)\\,dA\\)</span> như thế nào nếu <span class=\"math inline\">\\(D\\)</span> là miền loại II?</p>\n<p>(d) Tích phân kép có những tính chất nào?</p>\n"
+    },
+    {
+      "number": 3,
+      "title": "Kiểm tra khái niệm — Câu 3",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 3.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>Đổi từ tọa độ Descartes sang tọa độ cực trong một tích phân kép như thế nào? Vì sao ta muốn thực hiện phép đổi này?</p>\n"
+    },
+    {
+      "number": 4,
+      "title": "Kiểm tra khái niệm — Câu 4",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 4.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>Nếu một bản mỏng chiếm miền phẳng <span class=\"math inline\">\\(D\\)</span> và có hàm khối lượng riêng <span class=\"math inline\">\\(\\rho(x,y)\\)</span>, hãy viết biểu thức bằng tích phân kép cho các đại lượng sau.</p>\n<p>(a) Khối lượng.</p>\n<p>(b) Các mômen đối với các trục tọa độ.</p>\n<p>(c) Khối tâm.</p>\n<p>(d) Các mômen quán tính đối với các trục tọa độ và gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 5,
+      "title": "Kiểm tra khái niệm — Câu 5",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 5.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>Gọi <span class=\"math inline\">\\(f\\)</span> là hàm mật độ đồng thời của cặp biến ngẫu nhiên liên tục <span class=\"math inline\">\\(X,Y\\)</span>.</p>\n<p>(a) Viết một tích phân kép cho xác suất <span class=\"math inline\">\\(X\\)</span> nằm giữa <span class=\"math inline\">\\(a,b\\)</span> và <span class=\"math inline\">\\(Y\\)</span> nằm giữa <span class=\"math inline\">\\(c,d\\)</span>.</p>\n<p>(b) Hàm <span class=\"math inline\">\\(f\\)</span> có những tính chất nào?</p>\n<p>(c) Kỳ vọng của <span class=\"math inline\">\\(X,Y\\)</span> là gì?</p>\n"
+    },
+    {
+      "number": 6,
+      "title": "Kiểm tra khái niệm — Câu 6",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 6.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>Viết biểu thức cho diện tích của mặt có phương trình <span class=\"math inline\">\\(z=f(x,y)\\)</span>, <span class=\"math inline\">\\((x,y)\\in D\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "title": "Kiểm tra khái niệm — Câu 7",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 7.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>(a) Viết định nghĩa tích phân ba của <span class=\"math inline\">\\(f\\)</span> trên hình hộp chữ nhật <span class=\"math inline\">\\(B\\)</span>.</p>\n<p>(b) Tính <span class=\"math inline\">\\(\\iiint_B f(x,y,z)\\,dV\\)</span> như thế nào?</p>\n<p>(c) Định nghĩa <span class=\"math inline\">\\(\\iiint_E f(x,y,z)\\,dV\\)</span> như thế nào nếu <span class=\"math inline\">\\(E\\)</span> là một miền khối bị chặn không phải hình hộp?</p>\n<p>(d) Miền khối loại 1 là gì? Tính <span class=\"math inline\">\\(\\iiint_E f(x,y,z)\\,dV\\)</span> như thế nào nếu <span class=\"math inline\">\\(E\\)</span> là miền như vậy?</p>\n<p>(e) Miền khối loại 2 là gì? Tính <span class=\"math inline\">\\(\\iiint_E f(x,y,z)\\,dV\\)</span> như thế nào nếu <span class=\"math inline\">\\(E\\)</span> là miền như vậy?</p>\n<p>(f) Miền khối loại 3 là gì? Tính <span class=\"math inline\">\\(\\iiint_E f(x,y,z)\\,dV\\)</span> như thế nào nếu <span class=\"math inline\">\\(E\\)</span> là miền như vậy?</p>\n"
+    },
+    {
+      "number": 8,
+      "title": "Kiểm tra khái niệm — Câu 8",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 8.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>Giả sử một vật thể chiếm miền <span class=\"math inline\">\\(E\\)</span> và có hàm khối lượng riêng <span class=\"math inline\">\\(\\rho(x,y,z)\\)</span>. Viết biểu thức cho các đại lượng sau.</p>\n<p>(a) Khối lượng.</p>\n<p>(b) Các mômen đối với các mặt phẳng tọa độ.</p>\n<p>(c) Các tọa độ của khối tâm.</p>\n<p>(d) Các mômen quán tính đối với các trục tọa độ.</p>\n"
+    },
+    {
+      "number": 9,
+      "title": "Kiểm tra khái niệm — Câu 9",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 9.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>(a) Đổi từ tọa độ Descartes sang tọa độ trụ trong một tích phân ba như thế nào?</p>\n<p>(b) Đổi từ tọa độ Descartes sang tọa độ cầu trong một tích phân ba như thế nào?</p>\n<p>(c) Trong những tình huống nào nên đổi sang tọa độ trụ hoặc tọa độ cầu?</p>\n"
+    },
+    {
+      "number": 10,
+      "title": "Kiểm tra khái niệm — Câu 10",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 10.</strong> <em>Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.</em></p>\n<p>(a) Nếu phép biến đổi <span class=\"math inline\">\\(T\\)</span> được cho bởi <span class=\"math display\">\\[x=g(u,v),\\qquad y=h(u,v),\\]</span> thì định thức Jacobi của <span class=\"math inline\">\\(T\\)</span> là gì?</p>\n<p>(b) Đổi biến trong một tích phân kép như thế nào?</p>\n<p>(c) Đổi biến trong một tích phân ba như thế nào?</p>\n"
+    },
+    {
+      "number": 11,
+      "title": "Đúng–sai — Câu 1",
+      "content": "<p><strong>Đúng–sai — Câu 1.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề.</p>\n<p><span class=\"math display\">\\[\\int_{-1}^2\\int_0^6x^2\\sin(x-y)\\,dx\\,dy=\\int_0^6\\int_{-1}^2x^2\\sin(x-y)\\,dy\\,dx.\\]</span></p>\n"
+    },
+    {
+      "number": 12,
+      "title": "Đúng–sai — Câu 2",
+      "content": "<p><strong>Đúng–sai — Câu 2.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề.</p>\n<p><span class=\"math display\">\\[\\int_0^1\\int_0^x\\sqrt{x+y^2}\\,dy\\,dx=\\int_0^x\\int_0^1\\sqrt{x+y^2}\\,dx\\,dy.\\]</span></p>\n"
+    },
+    {
+      "number": 13,
+      "title": "Đúng–sai — Câu 3",
+      "content": "<p><strong>Đúng–sai — Câu 3.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề.</p>\n<p><span class=\"math display\">\\[\\int_1^2\\int_3^4x^2e^y\\,dy\\,dx=\\int_1^2x^2\\,dx\\int_3^4e^y\\,dy.\\]</span></p>\n"
+    },
+    {
+      "number": 14,
+      "title": "Đúng–sai — Câu 4",
+      "content": "<p><strong>Đúng–sai — Câu 4.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề.</p>\n<p><span class=\"math display\">\\[\\int_{-1}^1\\int_0^1e^{x^2+y^2}\\sin y\\,dx\\,dy=0.\\]</span></p>\n"
+    },
+    {
+      "number": 15,
+      "title": "Đúng–sai — Câu 5",
+      "content": "<p><strong>Đúng–sai — Câu 5.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\(f\\)</span> liên tục trên <span class=\"math inline\">\\([0,1]\\)</span> thì <span class=\"math display\">\\[\\int_0^1\\int_0^1f(x)f(y)\\,dy\\,dx=\\left[\\int_0^1f(x)\\,dx\\right]^2.\\]</span></p>\n"
+    },
+    {
+      "number": 16,
+      "title": "Đúng–sai — Câu 6",
+      "content": "<p><strong>Đúng–sai — Câu 6.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề.</p>\n<p><span class=\"math display\">\\[\\int_1^4\\int_0^1(x^2+\\sqrt y)\\sin(x^2y^2)\\,dx\\,dy\\le9.\\]</span></p>\n"
+    },
+    {
+      "number": 17,
+      "title": "Đúng–sai — Câu 7",
+      "content": "<p><strong>Đúng–sai — Câu 7.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề. Nếu <span class=\"math inline\">\\(D\\)</span> là hình tròn <span class=\"math inline\">\\(x^2+y^2\\le4\\)</span> thì <span class=\"math display\">\\[\\iint_D\\sqrt{4-x^2-y^2}\\,dA=\\frac{16\\pi}{3}.\\]</span></p>\n"
+    },
+    {
+      "number": 18,
+      "title": "Đúng–sai — Câu 8",
+      "content": "<p><strong>Đúng–sai — Câu 8.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề. Tích phân <span class=\"math inline\">\\(\\iiint_E kr^3\\,dz\\,dr\\,d\\theta\\)</span> biểu thị mômen quán tính đối với trục <span class=\"math inline\">\\(z\\)</span> của một khối <span class=\"math inline\">\\(E\\)</span> có khối lượng riêng không đổi bằng <span class=\"math inline\">\\(k\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "title": "Đúng–sai — Câu 9",
+      "content": "<p><strong>Đúng–sai — Câu 9.</strong> Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề. Tích phân <span class=\"math display\">\\[\\int_0^{2\\pi}\\int_0^2\\int_r^2dz\\,dr\\,d\\theta\\]</span> biểu thị thể tích được giới hạn bởi mặt nón <span class=\"math inline\">\\(z=\\sqrt{x^2+y^2}\\)</span> và mặt phẳng <span class=\"math inline\">\\(z=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "title": "Bài tập 1",
+      "content": "<p><strong>Bài tập 1.</strong> Hình vẽ là bản đồ đường mức của một hàm <span class=\"math inline\">\\(f\\)</span> trên hình vuông <span class=\"math inline\">\\(R=[0,3]\\times[0,3]\\)</span>. Dùng tổng Riemann gồm chín số hạng để ước lượng giá trị của <span class=\"math inline\">\\(\\iint_R f(x,y)\\,dA\\)</span>. Chọn các điểm mẫu là các đỉnh trên bên phải của các hình vuông.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-review-b5a5326f/ex01.png\" alt=\"image\" /><br />\nBản đồ đường mức dùng cho Bài 1–2.</p>\n</div>\n"
+    },
+    {
+      "number": 21,
+      "title": "Bài tập 2",
+      "content": "<p><strong>Bài tập 2.</strong> Dùng quy tắc trung điểm để ước lượng tích phân ở Bài 1.</p>\n<p><em>Dữ kiện Bài 1:</em> Ước lượng <span class=\"math inline\">\\(\\iint_R f(x,y)\\,dA\\)</span> trên hình vuông <span class=\"math inline\">\\(R=[0,3]\\times[0,3]\\)</span>, chia thành chín hình vuông con.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-review-b5a5326f/ex01.png\" alt=\"image\" /><br />\nBản đồ đường mức dùng cho Bài 1–2.</p>\n</div>\n"
+    },
+    {
+      "number": 22,
+      "title": "Bài tập 3",
+      "content": "<p><strong>Bài tập 3.</strong> <em>Yêu cầu chung (3–8):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_1^2\\int_0^2(y+2xe^y)\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "title": "Bài tập 4",
+      "content": "<p><strong>Bài tập 4.</strong> <em>Yêu cầu chung (3–8):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1ye^{xy}\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "title": "Bài tập 5",
+      "content": "<p><strong>Bài tập 5.</strong> <em>Yêu cầu chung (3–8):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^x\\cos(x^2)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "title": "Bài tập 6",
+      "content": "<p><strong>Bài tập 6.</strong> <em>Yêu cầu chung (3–8):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_x^{e^x}3xy^2\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "title": "Bài tập 7",
+      "content": "<p><strong>Bài tập 7.</strong> <em>Yêu cầu chung (3–8):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^\\pi\\int_0^1\\int_0^{\\sqrt{1-y^2}}y\\sin x\\,dz\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "title": "Bài tập 8",
+      "content": "<p><strong>Bài tập 8.</strong> <em>Yêu cầu chung (3–8):</em> Tính tích phân lặp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^y\\int_x^{1}6xyz\\,dz\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "title": "Bài tập 9",
+      "content": "<p><strong>Bài tập 9.</strong> <em>Yêu cầu chung (9–10):</em> Viết <span class=\"math inline\">\\(\\iint_R f(x,y)\\,dA\\)</span> dưới dạng tích phân lặp, trong đó <span class=\"math inline\">\\(R\\)</span> là miền trong hình và <span class=\"math inline\">\\(f\\)</span> là một hàm liên tục tùy ý trên <span class=\"math inline\">\\(R\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-review-b5a5326f/ex09.png\" alt=\"image\" /><br />\nMiền <span class=\"math inline\">\\(R\\)</span> ở Bài 9.</p>\n</div>\n"
+    },
+    {
+      "number": 29,
+      "title": "Bài tập 10",
+      "content": "<p><strong>Bài tập 10.</strong> <em>Yêu cầu chung (9–10):</em> Viết <span class=\"math inline\">\\(\\iint_R f(x,y)\\,dA\\)</span> dưới dạng tích phân lặp, trong đó <span class=\"math inline\">\\(R\\)</span> là miền trong hình và <span class=\"math inline\">\\(f\\)</span> là một hàm liên tục tùy ý trên <span class=\"math inline\">\\(R\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-review-b5a5326f/ex10.png\" alt=\"image\" /><br />\nMiền <span class=\"math inline\">\\(R\\)</span> ở Bài 10.</p>\n</div>\n"
+    },
+    {
+      "number": 30,
+      "title": "Bài tập 11",
+      "content": "<p><strong>Bài tập 11.</strong> Tọa độ trụ của một điểm là <span class=\"math inline\">\\((2\\sqrt3,\\pi/3,2)\\)</span>. Tìm tọa độ Descartes và tọa độ cầu của điểm đó.</p>\n"
+    },
+    {
+      "number": 31,
+      "title": "Bài tập 12",
+      "content": "<p><strong>Bài tập 12.</strong> Tọa độ Descartes của một điểm là <span class=\"math inline\">\\((2,2,-1)\\)</span>. Tìm tọa độ trụ và tọa độ cầu của điểm đó.</p>\n"
+    },
+    {
+      "number": 32,
+      "title": "Bài tập 13",
+      "content": "<p><strong>Bài tập 13.</strong> Tọa độ cầu của một điểm là <span class=\"math inline\">\\((8,\\pi/4,\\pi/6)\\)</span>. Tìm tọa độ Descartes và tọa độ trụ của điểm đó.</p>\n"
+    },
+    {
+      "number": 33,
+      "title": "Bài tập 14",
+      "content": "<p><strong>Bài tập 14.</strong> Nhận dạng các mặt có phương trình đã cho.</p>\n<p>(a) <span class=\"math inline\">\\(\\theta=\\pi/4\\)</span>.(b) <span class=\"math inline\">\\(\\phi=\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "title": "Bài tập 15",
+      "content": "<p><strong>Bài tập 15.</strong> Viết phương trình trong tọa độ trụ và trong tọa độ cầu.</p>\n<p>(a) <span class=\"math inline\">\\(x^2+y^2+z^2=4\\)</span>.(b) <span class=\"math inline\">\\(x^2+y^2=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "title": "Bài tập 16",
+      "content": "<p><strong>Bài tập 16.</strong> Phác họa khối gồm tất cả các điểm có tọa độ cầu <span class=\"math inline\">\\((\\rho,\\theta,\\phi)\\)</span> thỏa mãn <span class=\"math inline\">\\(0\\le\\theta\\le\\pi/2\\)</span>, <span class=\"math inline\">\\(0\\le\\phi\\le\\pi/6\\)</span> và <span class=\"math inline\">\\(0\\le\\rho\\le2\\cos\\phi\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "title": "Bài tập 17",
+      "content": "<p><strong>Bài tập 17.</strong> Mô tả miền có diện tích được cho bởi tích phân <span class=\"math display\">\\[\\int_0^{\\pi/2}\\int_0^{\\sin2\\theta}r\\,dr\\,d\\theta.\\]</span></p>\n"
+    },
+    {
+      "number": 37,
+      "title": "Bài tập 18",
+      "content": "<p><strong>Bài tập 18.</strong> Mô tả khối có thể tích được cho bởi tích phân <span class=\"math display\">\\[\\int_0^{\\pi/2}\\int_0^{\\pi/2}\\int_1^2\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta,\\]</span> rồi tính tích phân đó.</p>\n"
+    },
+    {
+      "number": 38,
+      "title": "Bài tập 19",
+      "content": "<p><strong>Bài tập 19.</strong> <em>Yêu cầu chung (19–20):</em> Tính tích phân lặp bằng cách trước hết đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_x^1\\cos(y^2)\\,dy\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "title": "Bài tập 20",
+      "content": "<p><strong>Bài tập 20.</strong> <em>Yêu cầu chung (19–20):</em> Tính tích phân lặp bằng cách trước hết đổi thứ tự lấy tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_{\\sqrt y}^1\\frac{ye^{x^2}}{x^3}\\,dx\\,dy\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "title": "Bài tập 21",
+      "content": "<p><strong>Bài tập 21.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iint_R ye^{xy}\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R=\\{(x,y)\\mid0\\le x\\le2,\\ 0\\le y\\le3\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "title": "Bài tập 22",
+      "content": "<p><strong>Bài tập 22.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iint_D xy\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(D=\\{(x,y)\\mid0\\le y\\le1,\\ y^2\\le x\\le y+2\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "title": "Bài tập 23",
+      "content": "<p><strong>Bài tập 23.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_D\\frac{y}{1+x^2}\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(D\\)</span> được giới hạn bởi <span class=\"math inline\">\\(y=\\sqrt x\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(x=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "title": "Bài tập 24",
+      "content": "<p><strong>Bài tập 24.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_D\\frac1{1+x^2}\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(D\\)</span> là miền tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,1)\\)</span>, <span class=\"math inline\">\\((0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "title": "Bài tập 25",
+      "content": "<p><strong>Bài tập 25.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iint_D y\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(D\\)</span> là miền ở góc phần tư thứ nhất được giới hạn bởi các parabola <span class=\"math inline\">\\(x=y^2\\)</span> và <span class=\"math inline\">\\(x=8-y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "title": "Bài tập 26",
+      "content": "<p><strong>Bài tập 26.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iint_D y\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(D\\)</span> là miền ở góc phần tư thứ nhất, nằm trên hyperbol <span class=\"math inline\">\\(xy=1\\)</span> và đường thẳng <span class=\"math inline\">\\(y=x\\)</span>, đồng thời nằm dưới đường thẳng <span class=\"math inline\">\\(y=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "title": "Bài tập 27",
+      "content": "<p><strong>Bài tập 27.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iint_D(x^2+y^2)^{3/2}\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(D\\)</span> là miền ở góc phần tư thứ nhất được giới hạn bởi các đường thẳng <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=\\sqrt3\\,x\\)</span> và đường tròn <span class=\"math inline\">\\(x^2+y^2=9\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "title": "Bài tập 28",
+      "content": "<p><strong>Bài tập 28.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iint_D x\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(D\\)</span> là miền ở góc phần tư thứ nhất, nằm giữa các đường tròn <span class=\"math inline\">\\(x^2+y^2=1\\)</span> và <span class=\"math inline\">\\(x^2+y^2=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "title": "Bài tập 29",
+      "content": "<p><strong>Bài tập 29.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iiint_E xy\\,dV\\)</span>, trong đó <span class=\"math display\">\\[E=\\{(x,y,z)\\mid0\\le x\\le3,\\ 0\\le y\\le x,\\ 0\\le z\\le x+y\\}.\\]</span></p>\n"
+    },
+    {
+      "number": 49,
+      "title": "Bài tập 30",
+      "content": "<p><strong>Bài tập 30.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iiint_T xy\\,dV\\)</span>, trong đó <span class=\"math inline\">\\(T\\)</span> là khối tứ diện có các đỉnh <span class=\"math inline\">\\((0,0,0)\\)</span>, <span class=\"math inline\">\\((1/3,0,0)\\)</span>, <span class=\"math inline\">\\((0,1,0)\\)</span>, <span class=\"math inline\">\\((0,0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "title": "Bài tập 31",
+      "content": "<p><strong>Bài tập 31.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iiint_E y^2z^2\\,dV\\)</span>, trong đó <span class=\"math inline\">\\(E\\)</span> được giới hạn bởi paraboloid <span class=\"math inline\">\\(x=1-y^2-z^2\\)</span> và mặt phẳng <span class=\"math inline\">\\(x=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "title": "Bài tập 32",
+      "content": "<p><strong>Bài tập 32.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iiint_E z\\,dV\\)</span>, trong đó <span class=\"math inline\">\\(E\\)</span> được giới hạn bởi các mặt phẳng <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(x+y=2\\)</span> và mặt trụ <span class=\"math inline\">\\(y^2+z^2=1\\)</span> trong góc phần tám thứ nhất.</p>\n"
+    },
+    {
+      "number": 52,
+      "title": "Bài tập 33",
+      "content": "<p><strong>Bài tập 33.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iiint_E yz\\,dV\\)</span>, trong đó <span class=\"math inline\">\\(E\\)</span> nằm trên mặt phẳng <span class=\"math inline\">\\(z=0\\)</span>, dưới mặt phẳng <span class=\"math inline\">\\(z=y\\)</span> và trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "title": "Bài tập 34",
+      "content": "<p><strong>Bài tập 34.</strong> <em>Yêu cầu chung (21–34):</em> Tính giá trị của tích phân bội.</p>\n<p><span class=\"math inline\">\\(\\iiint_H z^3\\sqrt{x^2+y^2+z^2}\\,dV\\)</span>, trong đó <span class=\"math inline\">\\(H\\)</span> là bán cầu đặc nằm trên mặt phẳng <span class=\"math inline\">\\(xy\\)</span>, có tâm tại gốc tọa độ và bán kính <span class=\"math inline\">\\(1\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "title": "Bài tập 35",
+      "content": "<p><strong>Bài tập 35.</strong> <em>Yêu cầu chung (35–40):</em> Tìm thể tích của khối đã cho.</p>\n<p>Nằm dưới paraboloid <span class=\"math inline\">\\(z=x^2+4y^2\\)</span> và phía trên hình chữ nhật <span class=\"math inline\">\\(R=[0,2]\\times[1,4]\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "title": "Bài tập 36",
+      "content": "<p><strong>Bài tập 36.</strong> <em>Yêu cầu chung (35–40):</em> Tìm thể tích của khối đã cho.</p>\n<p>Nằm dưới mặt <span class=\"math inline\">\\(z=x^2y\\)</span> và phía trên tam giác trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> có các đỉnh <span class=\"math inline\">\\((1,0)\\)</span>, <span class=\"math inline\">\\((2,1)\\)</span>, <span class=\"math inline\">\\((4,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 56,
+      "title": "Bài tập 37",
+      "content": "<p><strong>Bài tập 37.</strong> <em>Yêu cầu chung (35–40):</em> Tìm thể tích của khối đã cho.</p>\n<p>Khối tứ diện có các đỉnh <span class=\"math inline\">\\((0,0,0)\\)</span>, <span class=\"math inline\">\\((0,0,1)\\)</span>, <span class=\"math inline\">\\((0,2,0)\\)</span>, <span class=\"math inline\">\\((2,2,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "title": "Bài tập 38",
+      "content": "<p><strong>Bài tập 38.</strong> <em>Yêu cầu chung (35–40):</em> Tìm thể tích của khối đã cho.</p>\n<p>Được giới hạn bởi mặt trụ <span class=\"math inline\">\\(x^2+y^2=4\\)</span> và các mặt phẳng <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(y+z=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "title": "Bài tập 39",
+      "content": "<p><strong>Bài tập 39.</strong> <em>Yêu cầu chung (35–40):</em> Tìm thể tích của khối đã cho.</p>\n<p>Một trong các khối nêm được cắt ra từ mặt trụ <span class=\"math inline\">\\(x^2+9y^2=a^2\\)</span> bởi các mặt phẳng <span class=\"math inline\">\\(z=0\\)</span> và <span class=\"math inline\">\\(z=mx\\)</span>.</p>\n"
+    },
+    {
+      "number": 59,
+      "title": "Bài tập 40",
+      "content": "<p><strong>Bài tập 40.</strong> <em>Yêu cầu chung (35–40):</em> Tìm thể tích của khối đã cho.</p>\n<p>Nằm trên paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span> và dưới nửa mặt nón <span class=\"math inline\">\\(z=\\sqrt{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 60,
+      "title": "Bài tập 41",
+      "content": "<p><strong>Bài tập 41.</strong> Xét một bản mỏng chiếm miền <span class=\"math inline\">\\(D\\)</span> được giới hạn bởi parabola <span class=\"math inline\">\\(x=1-y^2\\)</span> và các trục tọa độ trong góc phần tư thứ nhất, với hàm khối lượng riêng <span class=\"math inline\">\\(\\rho(x,y)=y\\)</span>.</p>\n<p>(a) Tìm khối lượng của bản mỏng.</p>\n<p>(b) Tìm khối tâm.</p>\n<p>(c) Tìm các mômen quán tính và bán kính quán tính đối với các trục <span class=\"math inline\">\\(x,y\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "title": "Bài tập 42",
+      "content": "<p><strong>Bài tập 42.</strong> Một bản mỏng chiếm phần của hình tròn <span class=\"math inline\">\\(x^2+y^2\\le a^2\\)</span> nằm trong góc phần tư thứ nhất.</p>\n<p>(a) Tìm trọng tâm hình học của bản mỏng.</p>\n<p>(b) Tìm khối tâm của bản mỏng nếu hàm khối lượng riêng là <span class=\"math inline\">\\(\\rho(x,y)=xy^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "title": "Bài tập 43",
+      "content": "<p><strong>Bài tập 43.</strong> (a) Tìm trọng tâm hình học của một khối nón tròn xoay đặc có chiều cao <span class=\"math inline\">\\(h\\)</span> và bán kính đáy <span class=\"math inline\">\\(a\\)</span>. (Đặt khối nón sao cho đáy nằm trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>, tâm đáy tại gốc tọa độ và trục nằm dọc theo nửa trục <span class=\"math inline\">\\(z\\)</span> dương.)</p>\n<p>(b) Nếu khối nón có hàm khối lượng riêng <span class=\"math inline\">\\(\\rho(x,y,z)=\\sqrt{x^2+y^2}\\)</span>, tìm mômen quán tính của khối nón đối với trục của nó (trục <span class=\"math inline\">\\(z\\)</span>).</p>\n"
+    },
+    {
+      "number": 63,
+      "title": "Bài tập 44",
+      "content": "<p><strong>Bài tập 44.</strong> Tìm diện tích phần mặt nón <span class=\"math inline\">\\(z^2=a^2(x^2+y^2)\\)</span> nằm giữa các mặt phẳng <span class=\"math inline\">\\(z=1\\)</span> và <span class=\"math inline\">\\(z=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 64,
+      "title": "Bài tập 45",
+      "content": "<p><strong>Bài tập 45.</strong> Tìm diện tích phần mặt <span class=\"math inline\">\\(z=x^2+y\\)</span> nằm phía trên tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span>, <span class=\"math inline\">\\((0,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 65,
+      "title": "Bài tập 46",
+      "content": "<p><strong>Bài tập 46.</strong> Dùng hệ đại số máy tính để vẽ mặt <span class=\"math inline\">\\(z=x\\sin y\\)</span>, <span class=\"math inline\">\\(-3\\le x\\le3\\)</span>, <span class=\"math inline\">\\(-\\pi\\le y\\le\\pi\\)</span>, và tìm diện tích mặt của nó, chính xác đến bốn chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 66,
+      "title": "Bài tập 47",
+      "content": "<p><strong>Bài tập 47.</strong> Dùng tọa độ cực để tính <span class=\"math display\">\\[\\int_0^3\\int_{-\\sqrt{9-x^2}}^{\\sqrt{9-x^2}}(x^3+xy^2)\\,dy\\,dx.\\]</span></p>\n"
+    },
+    {
+      "number": 67,
+      "title": "Bài tập 48",
+      "content": "<p><strong>Bài tập 48.</strong> Dùng tọa độ cầu để tính <span class=\"math display\">\\[\\int_{-2}^2\\int_0^{\\sqrt{4-y^2}}\\int_{-\\sqrt{4-x^2-y^2}}^{\\sqrt{4-x^2-y^2}}y^2\\sqrt{x^2+y^2+z^2}\\,dz\\,dx\\,dy.\\]</span></p>\n"
+    },
+    {
+      "number": 68,
+      "title": "Bài tập 49",
+      "content": "<p><strong>Bài tập 49.</strong> Nếu <span class=\"math inline\">\\(D\\)</span> là miền được giới hạn bởi các đường <span class=\"math inline\">\\(y=1-x^2\\)</span> và <span class=\"math inline\">\\(y=e^x\\)</span>, tìm giá trị gần đúng của tích phân <span class=\"math inline\">\\(\\iint_D y^2\\,dA\\)</span>. (Dùng đồ thị để ước lượng các giao điểm của hai đường.)</p>\n"
+    },
+    {
+      "number": 69,
+      "title": "Bài tập 50",
+      "content": "<p><strong>Bài tập 50.</strong> Dùng hệ đại số máy tính để tìm khối tâm của khối tứ diện có các đỉnh <span class=\"math inline\">\\((0,0,0)\\)</span>, <span class=\"math inline\">\\((1,0,0)\\)</span>, <span class=\"math inline\">\\((0,2,0)\\)</span>, <span class=\"math inline\">\\((0,0,3)\\)</span> và hàm khối lượng riêng <span class=\"math inline\">\\(\\rho(x,y,z)=x^2+y^2+z^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 70,
+      "title": "Bài tập 51",
+      "content": "<p><strong>Bài tập 51.</strong> Hàm mật độ đồng thời của các biến ngẫu nhiên <span class=\"math inline\">\\(X,Y\\)</span> là <span class=\"math display\">\\[f(x,y)=\\begin{cases}C(x+y),&amp;0\\le x\\le3,\\ 0\\le y\\le2,\\\\0,&amp;\\text{trong các trường hợp còn lại}.\\end{cases}\\]</span> (a) Tìm giá trị của hằng số <span class=\"math inline\">\\(C\\)</span>.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(P(X\\le2,\\ Y\\ge1)\\)</span>.</p>\n<p>(c) Tìm <span class=\"math inline\">\\(P(X+Y\\le1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 71,
+      "title": "Bài tập 52",
+      "content": "<p><strong>Bài tập 52.</strong> Một đèn có ba bóng, mỗi bóng thuộc loại có tuổi thọ trung bình <span class=\"math inline\">\\(800\\)</span> giờ. Nếu mô hình hóa xác suất hỏng của một bóng bằng hàm mật độ mũ có kỳ vọng <span class=\"math inline\">\\(800\\)</span>, hãy tìm xác suất để cả ba bóng hỏng trong tổng thời gian không quá <span class=\"math inline\">\\(1000\\)</span> giờ.</p>\n"
+    },
+    {
+      "number": 72,
+      "title": "Bài tập 53",
+      "content": "<p><strong>Bài tập 53.</strong> Viết lại tích phân <span class=\"math display\">\\[\\int_{-1}^1\\int_{x^2}^1\\int_0^{1-y}f(x,y,z)\\,dz\\,dy\\,dx\\]</span> dưới dạng tích phân lặp theo thứ tự <span class=\"math inline\">\\(dx\\,dy\\,dz\\)</span>.</p>\n"
+    },
+    {
+      "number": 73,
+      "title": "Bài tập 54",
+      "content": "<p><strong>Bài tập 54.</strong> Viết năm tích phân lặp khác bằng tích phân <span class=\"math display\">\\[\\int_0^2\\int_0^{y^3}\\int_0^{y^2}f(x,y,z)\\,dz\\,dx\\,dy.\\]</span></p>\n"
+    },
+    {
+      "number": 74,
+      "title": "Bài tập 55",
+      "content": "<p><strong>Bài tập 55.</strong> Dùng phép biến đổi <span class=\"math inline\">\\(u=x-y\\)</span>, <span class=\"math inline\">\\(v=x+y\\)</span> để tính <span class=\"math display\">\\[\\iint_R\\frac{x-y}{x+y}\\,dA,\\]</span> trong đó <span class=\"math inline\">\\(R\\)</span> là hình vuông có các đỉnh <span class=\"math inline\">\\((0,2)\\)</span>, <span class=\"math inline\">\\((1,1)\\)</span>, <span class=\"math inline\">\\((2,2)\\)</span>, <span class=\"math inline\">\\((1,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 75,
+      "title": "Bài tập 56",
+      "content": "<p><strong>Bài tập 56.</strong> Dùng phép biến đổi <span class=\"math inline\">\\(x=u^2\\)</span>, <span class=\"math inline\">\\(y=v^2\\)</span>, <span class=\"math inline\">\\(z=w^2\\)</span> để tìm thể tích miền được giới hạn bởi mặt <span class=\"math inline\">\\(\\sqrt x+\\sqrt y+\\sqrt z=1\\)</span> và các mặt phẳng tọa độ.</p>\n"
+    },
+    {
+      "number": 76,
+      "title": "Bài tập 57",
+      "content": "<p><strong>Bài tập 57.</strong> Dùng công thức đổi biến và một phép biến đổi thích hợp để tính <span class=\"math inline\">\\(\\iint_R xy\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là hình vuông có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,1)\\)</span>, <span class=\"math inline\">\\((2,0)\\)</span>, <span class=\"math inline\">\\((1,-1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 77,
+      "title": "Bài tập 58",
+      "content": "<p><strong>Bài tập 58.</strong> (a) Tính <span class=\"math display\">\\[\\iint_D\\frac1{(x^2+y^2)^{n/2}}\\,dA,\\]</span> trong đó <span class=\"math inline\">\\(n\\)</span> là số nguyên và <span class=\"math inline\">\\(D\\)</span> là miền được giới hạn bởi các đường tròn tâm tại gốc tọa độ, bán kính <span class=\"math inline\">\\(r,R\\)</span>, <span class=\"math inline\">\\(0&lt;r&lt;R\\)</span>.</p>\n<p>(b) Với những giá trị nào của <span class=\"math inline\">\\(n\\)</span>, tích phân ở câu (a) có giới hạn khi <span class=\"math inline\">\\(r\\to0^+\\)</span>?</p>\n<p>(c) Tính <span class=\"math display\">\\[\\iiint_E\\frac1{(x^2+y^2+z^2)^{n/2}}\\,dV,\\]</span> trong đó <span class=\"math inline\">\\(E\\)</span> là miền được giới hạn bởi các mặt cầu tâm tại gốc tọa độ, bán kính <span class=\"math inline\">\\(r,R\\)</span>, <span class=\"math inline\">\\(0&lt;r&lt;R\\)</span>.</p>\n<p>(d) Với những giá trị nào của <span class=\"math inline\">\\(n\\)</span>, tích phân ở câu (c) có giới hạn khi <span class=\"math inline\">\\(r\\to0^+\\)</span>?</p>\n"
+    }
+  ]
+}
