@@ -1,0 +1,310 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; §15.9}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small §15.9}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§15.9 — Đổi biến trong tích phân bội}
+Trong giải tích một biến, ta thường dùng phép đổi biến (phép thế) để đơn giản hóa một tích phân. Đổi vai trò của $x$ và $u$, ta có thể viết Quy tắc đổi biến (5.5.6) thành
+\[\int_a^b f(x)\,dx=\int_c^d f(g(u))g'(u)\,du,\tag{1}\]
+trong đó $x=g(u)$ và $a=g(c)$, $b=g(d)$. Một cách viết khác của Công thức 1 là
+\[\int_a^b f(x)\,dx=\int_c^d f(x(u))\frac{dx}{du}\,du.\tag{2}\]
+Phép đổi biến cũng có thể hữu ích khi tính tích phân kép và tích phân ba.
+
+\subsection*{Đổi biến trong tích phân kép}
+Ta đã gặp một ví dụ về phép đổi biến trong tích phân kép: đổi sang tọa độ cực. Các biến mới $r,\theta$ liên hệ với các biến cũ $x,y$ qua các phương trình
+\[x=r\cos\theta,\qquad y=r\sin\theta,\]
+và công thức đổi biến (15.3.2) có thể viết thành
+\[\iint_R f(x,y)\,dA=\iint_S f(r\cos\theta,r\sin\theta)\,r\,dr\,d\theta,\]
+trong đó $S$ là miền trong mặt phẳng $r\theta$ tương ứng với miền $R$ trong mặt phẳng $xy$.
+
+Tổng quát hơn, ta xét phép đổi biến được cho bởi một \textbf{phép biến đổi} $T$ từ mặt phẳng $uv$ sang mặt phẳng $xy$:
+\[T(u,v)=(x,y),\]
+trong đó $x,y$ liên hệ với $u,v$ qua các phương trình
+\[x=g(u,v),\qquad y=h(u,v),\tag{3}\]
+hoặc đôi khi ta viết
+\[x=x(u,v),\qquad y=y(u,v).\]
+Thông thường, ta giả sử $T$ là một \textbf{phép biến đổi lớp $C^1$}, nghĩa là $g,h$ có các đạo hàm riêng cấp một liên tục.
+
+Thực chất, phép biến đổi $T$ chỉ là một hàm có miền xác định và tập giá trị đều là các tập con của $\mathbb R^2$. Nếu $T(u_1,v_1)=(x_1,y_1)$ thì điểm $(x_1,y_1)$ được gọi là \textbf{ảnh} của điểm $(u_1,v_1)$. Nếu không có hai điểm khác nhau nào có cùng ảnh thì $T$ được gọi là \textbf{đơn ánh}. Hình 1 cho thấy tác động của phép biến đổi $T$ lên một miền $S$ trong mặt phẳng $uv$. Phép biến đổi $T$ biến $S$ thành miền $R$ trong mặt phẳng $xy$, gọi là \textbf{ảnh của $S$}, gồm ảnh của tất cả các điểm thuộc $S$.
+\fig[.88]{fig01}{Hình 1. Phép biến đổi $T$ và ảnh $R=T(S)$.}
+Nếu $T$ là phép biến đổi đơn ánh thì nó có một \textbf{phép biến đổi ngược} $T^{-1}$ từ mặt phẳng $xy$ sang mặt phẳng $uv$, và có thể giải các Phương trình 3 để biểu diễn $u,v$ theo $x,y$:
+\[u=G(x,y),\qquad v=H(x,y).\]
+
+\ex{1} Một phép biến đổi được xác định bởi các phương trình
+\[x=u^2-v^2,\qquad y=2uv.\]
+Tìm ảnh của hình vuông $S=\{(u,v)\mid0\le u\le1,\ 0\le v\le1\}$.
+\sol Phép biến đổi này ánh xạ biên của $S$ thành biên của ảnh. Vì vậy, trước hết ta tìm ảnh của các cạnh của $S$. Cạnh thứ nhất, $S_1$, được cho bởi $v=0$ ($0\le u\le1$). (Xem Hình 2.) Từ các phương trình đã cho, ta có $x=u^2$, $y=0$, nên $0\le x\le1$. Vậy $S_1$ được ánh xạ lên đoạn thẳng từ $(0,0)$ đến $(1,0)$ trong mặt phẳng $xy$.
+
+Cạnh thứ hai, $S_2$, là $u=1$ ($0\le v\le1$). Thay $u=1$ vào các phương trình đã cho, ta được
+\[x=1-v^2,\qquad y=2v.\]
+Khử $v$, ta có
+\[x=1-\frac{y^2}{4},\qquad0\le x\le1,\tag{4}\]
+là một phần của parabola. Tương tự, cạnh $S_3$ được cho bởi $v=1$ ($0\le u\le1$), có ảnh là cung parabol
+\[x=\frac{y^2}{4}-1,\qquad-1\le x\le0.\tag{5}\]
+Cuối cùng, cạnh $S_4$ được cho bởi $u=0$ ($0\le v\le1$), có ảnh $x=-v^2$, $y=0$, tức $-1\le x\le0$. (Chú ý rằng khi đi quanh hình vuông theo chiều ngược kim đồng hồ, ta cũng đi quanh miền parabol theo chiều ngược kim đồng hồ.) Ảnh của $S$ là miền $R$ (Hình 2), được giới hạn bởi trục $x$ và các parabola ở Phương trình 4, 5.
+\fig[.39]{fig02}{Hình 2. Ảnh của hình vuông $S$ qua $x=u^2-v^2$, $y=2uv$.}
+
+Bây giờ, hãy xét ảnh hưởng của phép đổi biến lên một tích phân kép. Ta bắt đầu với hình chữ nhật nhỏ $S$ trong mặt phẳng $uv$, có đỉnh dưới bên trái $(u_0,v_0)$ và kích thước $\Delta u$, $\Delta v$. (Xem Hình 3.)
+\fig[.92]{fig03}{Hình 3. Hình chữ nhật nhỏ $S$ và miền ảnh $R=T(S)$.}
+Ảnh của $S$ là miền $R$ trong mặt phẳng $xy$, có một điểm biên $(x_0,y_0)=T(u_0,v_0)$. Vectơ
+\[\mathbf r(u,v)=g(u,v)\,\mathbf i+h(u,v)\,\mathbf j\]
+là vectơ vị trí của ảnh của điểm $(u,v)$. Phương trình cạnh dưới của $S$ là $v=v_0$, có đường cong ảnh được cho bởi hàm vectơ $\mathbf r(u,v_0)$. Vectơ tiếp tuyến tại $(x_0,y_0)$ của đường cong ảnh này là
+\[\mathbf r_u=g_u(u_0,v_0)\,\mathbf i+h_u(u_0,v_0)\,\mathbf j
+=\frac{\partial x}{\partial u}\,\mathbf i+\frac{\partial y}{\partial u}\,\mathbf j.\]
+Tương tự, vectơ tiếp tuyến tại $(x_0,y_0)$ của đường cong ảnh của cạnh trái của $S$ (tức $u=u_0$) là
+\[\mathbf r_v=g_v(u_0,v_0)\,\mathbf i+h_v(u_0,v_0)\,\mathbf j
+=\frac{\partial x}{\partial v}\,\mathbf i+\frac{\partial y}{\partial v}\,\mathbf j.\]
+Ta có thể xấp xỉ miền ảnh $R=T(S)$ bằng hình bình hành xác định bởi các vectơ cát tuyến
+\[\mathbf a=\mathbf r(u_0+\Delta u,v_0)-\mathbf r(u_0,v_0),\]
+\[\mathbf b=\mathbf r(u_0,v_0+\Delta v)-\mathbf r(u_0,v_0),\]
+được vẽ ở Hình 4. Nhưng
+\[\mathbf r_u=\lim_{\Delta u\to0}\frac{\mathbf r(u_0+\Delta u,v_0)-\mathbf r(u_0,v_0)}{\Delta u},\]
+nên
+\[\mathbf r(u_0+\Delta u,v_0)-\mathbf r(u_0,v_0)\approx\Delta u\,\mathbf r_u.\]
+Tương tự,
+\[\mathbf r(u_0,v_0+\Delta v)-\mathbf r(u_0,v_0)\approx\Delta v\,\mathbf r_v.\]
+\fig[.41]{fig04}{Hình 4. Hình bình hành xác định bởi các vectơ cát tuyến $\mathbf a$, $\mathbf b$.}
+Điều này có nghĩa là ta có thể xấp xỉ $R$ bằng hình bình hành xác định bởi các vectơ $\Delta u\,\mathbf r_u$ và $\Delta v\,\mathbf r_v$. (Xem Hình 5.) Do đó, có thể xấp xỉ diện tích của $R$ bằng diện tích hình bình hành này; theo §12.4, diện tích ấy bằng
+\[|(\Delta u\,\mathbf r_u)\times(\Delta v\,\mathbf r_v)|=|\mathbf r_u\times\mathbf r_v|\,\Delta u\,\Delta v.\tag{6}\]
+\fig[.41]{fig05}{Hình 5. Xấp xỉ $R$ bằng hình bình hành tiếp tuyến.}
+Tính tích có hướng, ta được
+\[\begin{aligned}
+\mathbf r_u\times\mathbf r_v
+&=\begin{vmatrix}
+\mathbf i&\mathbf j&\mathbf k\\
+\dfrac{\partial x}{\partial u}&\dfrac{\partial y}{\partial u}&0\\
+\dfrac{\partial x}{\partial v}&\dfrac{\partial y}{\partial v}&0
+\end{vmatrix}\\
+&=\begin{vmatrix}
+\dfrac{\partial x}{\partial u}&\dfrac{\partial y}{\partial u}\\
+\dfrac{\partial x}{\partial v}&\dfrac{\partial y}{\partial v}
+\end{vmatrix}\mathbf k
+=\begin{vmatrix}
+\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}\\
+\dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}
+\end{vmatrix}\mathbf k.
+\end{aligned}\]
+Định thức xuất hiện trong phép tính này được gọi là định thức Jacobi của phép biến đổi và được ký hiệu riêng như sau.
+
+\textbf{7. Định nghĩa.} \textbf{Định thức Jacobi} của phép biến đổi $T$ cho bởi $x=g(u,v)$, $y=h(u,v)$ là
+\[\frac{\partial(x,y)}{\partial(u,v)}
+=\begin{vmatrix}
+\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}\\
+\dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}
+\end{vmatrix}
+=\frac{\partial x}{\partial u}\frac{\partial y}{\partial v}-\frac{\partial x}{\partial v}\frac{\partial y}{\partial u}.\tag{7}\]
+\textit{Ghi chú lịch sử.} Định thức Jacobi được đặt theo tên nhà toán học Đức Carl Gustav Jacob Jacobi (1804–1851). Mặc dù nhà toán học Pháp Cauchy là người đầu tiên sử dụng những định thức đặc biệt chứa đạo hàm riêng này, Jacobi đã phát triển chúng thành một phương pháp tính tích phân bội.
+
+Với ký hiệu này, dùng Phương trình 6, ta có xấp xỉ cho diện tích $\Delta A$ của $R$:
+\[\Delta A\approx\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\Delta u\,\Delta v,\tag{8}\]
+trong đó định thức Jacobi được tính tại $(u_0,v_0)$.
+
+Tiếp theo, chia một miền $S$ trong mặt phẳng $uv$ thành các hình chữ nhật $S_{ij}$ và gọi ảnh của chúng trong mặt phẳng $xy$ là $R_{ij}$. (Xem Hình 6.)
+\fig[.94]{fig06}{Hình 6. Chia $S$ thành các hình chữ nhật $S_{ij}$ và xét các miền ảnh $R_{ij}$.}
+Áp dụng xấp xỉ (8) cho từng $R_{ij}$, ta xấp xỉ tích phân kép của $f$ trên $R$ như sau:
+\[\begin{aligned}
+\iint_R f(x,y)\,dA
+&\approx\sum_{i=1}^m\sum_{j=1}^n f(x_i,y_j)\,\Delta A\\
+&\approx\sum_{i=1}^m\sum_{j=1}^n f(g(u_i,v_j),h(u_i,v_j))\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\Delta u\,\Delta v,
+\end{aligned}\]
+trong đó định thức Jacobi được tính tại $(u_i,v_j)$. Chú ý rằng tổng kép này là tổng Riemann của tích phân
+\[\iint_S f(g(u,v),h(u,v))\left|\frac{\partial(x,y)}{\partial(u,v)}\right|du\,dv.\]
+Lập luận trên gợi ý rằng định lý sau đúng. (Chứng minh đầy đủ được trình bày trong các sách giải tích nâng cao.)
+
+\textbf{9. Đổi biến trong tích phân kép.} Giả sử $T$ là phép biến đổi lớp $C^1$ có định thức Jacobi khác không, ánh xạ miền $S$ trong mặt phẳng $uv$ lên miền $R$ trong mặt phẳng $xy$. Giả sử $f$ liên tục trên $R$, đồng thời $R,S$ là các miền phẳng loại I hoặc loại II. Ngoài ra, giả sử $T$ đơn ánh, có thể ngoại trừ trên biên của $S$. Khi đó,
+\[\iint_R f(x,y)\,dA=\iint_S f(x(u,v),y(u,v))\left|\frac{\partial(x,y)}{\partial(u,v)}\right|du\,dv.\tag{9}\]
+Định lý 9 cho biết rằng để đổi tích phân theo $x,y$ sang tích phân theo $u,v$, ta biểu diễn $x,y$ theo $u,v$ và viết
+\[dA=\left|\frac{\partial(x,y)}{\partial(u,v)}\right|du\,dv.\]
+Chú ý sự tương tự giữa Định lý 9 và công thức một biến trong Phương trình 2. Thay cho đạo hàm $dx/du$, ta có giá trị tuyệt đối của định thức Jacobi, tức $|\partial(x,y)/\partial(u,v)|$.
+
+Để minh họa đầu tiên cho Định lý 9, ta chỉ ra rằng công thức tích phân trong tọa độ cực là một trường hợp riêng. Ở đây, phép biến đổi $T$ từ mặt phẳng $r\theta$ sang mặt phẳng $xy$ được cho bởi
+\[x=g(r,\theta)=r\cos\theta,\qquad y=h(r,\theta)=r\sin\theta.\]
+Hình học của phép biến đổi được minh họa ở Hình 7: $T$ ánh xạ một hình chữ nhật thông thường trong mặt phẳng $r\theta$ thành một hình chữ nhật cực trong mặt phẳng $xy$. Định thức Jacobi của $T$ là
+\[\begin{aligned}
+\frac{\partial(x,y)}{\partial(r,\theta)}
+&=\begin{vmatrix}
+\dfrac{\partial x}{\partial r}&\dfrac{\partial x}{\partial\theta}\\
+\dfrac{\partial y}{\partial r}&\dfrac{\partial y}{\partial\theta}
+\end{vmatrix}
+=\begin{vmatrix}\cos\theta&-r\sin\theta\\\sin\theta&r\cos\theta\end{vmatrix}\\
+&=r\cos^2\theta+r\sin^2\theta=r>0.
+\end{aligned}\]
+\fig[.39]{fig07}{Hình 7. Phép biến đổi tọa độ cực.}
+Do đó, Định lý 9 cho
+\[\begin{aligned}
+\iint_R f(x,y)\,dx\,dy
+&=\iint_S f(r\cos\theta,r\sin\theta)\left|\frac{\partial(x,y)}{\partial(r,\theta)}\right|dr\,d\theta\\
+&=\int_\alpha^\beta\int_a^b f(r\cos\theta,r\sin\theta)\,r\,dr\,d\theta,
+\end{aligned}\]
+đúng như Công thức 15.3.2.
+
+\ex{2} Dùng phép đổi biến $x=u^2-v^2$, $y=2uv$ để tính tích phân $\iint_R y\,dA$, trong đó $R$ là miền được giới hạn bởi trục $x$ và các parabola $y^2=4-4x$, $y^2=4+4x$, $y\ge0$.
+\sol Miền $R$ được vẽ ở Hình 8. Đó là miền trong Ví dụ 1 (xem Hình 2); trong ví dụ ấy, ta đã thấy $T(S)=R$, với $S$ là hình vuông $[0,1]\times[0,1]$. Thật vậy, lý do dùng phép đổi biến để tính tích phân là $S$ đơn giản hơn nhiều so với $R$. Trước hết, cần tính định thức Jacobi:
+\[\frac{\partial(x,y)}{\partial(u,v)}
+=\begin{vmatrix}
+\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}\\
+\dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}
+\end{vmatrix}
+=\begin{vmatrix}2u&-2v\\2v&2u\end{vmatrix}
+=4u^2+4v^2>0.\]
+\fig[.40]{fig08}{Hình 8. Miền $R$ trong Ví dụ 2.}
+Vậy, theo Định lý 9,
+\[\begin{aligned}
+\iint_R y\,dA
+&=\iint_S2uv\left|\frac{\partial(x,y)}{\partial(u,v)}\right|dA
+=\int_0^1\int_0^1(2uv)4(u^2+v^2)\,du\,dv\\
+&=8\int_0^1\int_0^1(u^3v+uv^3)\,du\,dv\\
+&=8\int_0^1\left[\frac14u^4v+\frac12u^2v^3\right]_{u=0}^{u=1}\,dv\\
+&=\int_0^1(2v+4v^3)\,dv=[v^2+v^4]_0^1=2.
+\end{aligned}\]
+\textit{Chú ý.} Ví dụ 2 không quá khó vì ta đã được cho sẵn một phép đổi biến thích hợp. Nếu chưa có phép biến đổi thì bước đầu tiên là nghĩ ra một phép đổi biến phù hợp. Nếu $f(x,y)$ khó lấy tích phân thì dạng của $f(x,y)$ có thể gợi ý phép biến đổi. Nếu miền lấy tích phân $R$ khó mô tả thì nên chọn phép biến đổi sao cho miền tương ứng $S$ trong mặt phẳng $uv$ có mô tả thuận tiện.
+
+\ex{3} Tính tích phân $\iint_R e^{(x+y)/(x-y)}\,dA$, trong đó $R$ là miền hình thang có các đỉnh $(1,0)$, $(2,0)$, $(0,-2)$, $(0,-1)$.
+\sol Vì không dễ lấy tích phân của $e^{(x+y)/(x-y)}$, ta dùng phép đổi biến được gợi ý bởi dạng của hàm này:
+\[u=x+y,\qquad v=x-y.\tag{10}\]
+Các phương trình này xác định phép biến đổi $T^{-1}$ từ mặt phẳng $xy$ sang mặt phẳng $uv$. Định lý 9 nói về phép biến đổi $T$ từ mặt phẳng $uv$ sang mặt phẳng $xy$. Ta tìm $T$ bằng cách giải các Phương trình 10 theo $x,y$:
+\[x=\frac12(u+v),\qquad y=\frac12(u-v).\tag{11}\]
+Định thức Jacobi của $T$ là
+\[\frac{\partial(x,y)}{\partial(u,v)}
+=\begin{vmatrix}
+\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}\\
+\dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}
+\end{vmatrix}
+=\begin{vmatrix}\frac12&\frac12\\\frac12&-\frac12\end{vmatrix}=-\frac12.\]
+Để tìm miền $S$ trong mặt phẳng $uv$ tương ứng với $R$, chú ý rằng các cạnh của $R$ nằm trên các đường thẳng
+\[y=0,\qquad x-y=2,\qquad x=0,\qquad x-y=1;\]
+từ các Phương trình 10 hoặc 11, các đường ảnh trong mặt phẳng $uv$ là
+\[u=v,\qquad v=2,\qquad u=-v,\qquad v=1.\]
+Vậy $S$ là miền hình thang có các đỉnh $(1,1)$, $(2,2)$, $(-2,2)$, $(-1,1)$, được vẽ ở Hình 9. Vì
+\[S=\{(u,v)\mid1\le v\le2,\ -v\le u\le v\},\]
+nên Định lý 9 cho
+\[\begin{aligned}
+\iint_R e^{(x+y)/(x-y)}\,dA
+&=\iint_S e^{u/v}\left|\frac{\partial(x,y)}{\partial(u,v)}\right|du\,dv\\
+&=\int_1^2\int_{-v}^v e^{u/v}\left(\frac12\right)du\,dv
+=\frac12\int_1^2[ve^{u/v}]_{u=-v}^{u=v}\,dv\\
+&=\frac12\int_1^2(e-e^{-1})v\,dv=\frac34(e-e^{-1}).
+\end{aligned}\]
+\fig[.40]{fig09}{Hình 9. Các miền $S$, $R$ và các phép biến đổi $T$, $T^{-1}$.}
+
+\subsection*{Đổi biến trong tích phân ba}
+Có một công thức đổi biến tương tự cho tích phân ba. Gọi $T$ là một phép biến đổi đơn ánh, ánh xạ miền $S$ trong không gian $uvw$ lên miền $R$ trong không gian $xyz$ bằng các phương trình
+\[x=g(u,v,w),\qquad y=h(u,v,w),\qquad z=k(u,v,w).\]
+Định thức Jacobi của $T$ là định thức $3\times3$ sau:
+\[\frac{\partial(x,y,z)}{\partial(u,v,w)}
+=\begin{vmatrix}
+\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}&\dfrac{\partial x}{\partial w}\\
+\dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}&\dfrac{\partial y}{\partial w}\\
+\dfrac{\partial z}{\partial u}&\dfrac{\partial z}{\partial v}&\dfrac{\partial z}{\partial w}
+\end{vmatrix}.\tag{12}\]
+Với các giả thiết tương tự trong Định lý 9, ta có công thức sau cho tích phân ba:
+\[\begin{aligned}
+\iiint_R f(x,y,z)\,dV
+&=\iiint_S f(x(u,v,w),y(u,v,w),z(u,v,w))
+\left|\frac{\partial(x,y,z)}{\partial(u,v,w)}\right|du\,dv\,dw.
+\end{aligned}\tag{13}\]
+
+\ex{4} Dùng Công thức 13 để suy ra công thức tích phân ba trong tọa độ cầu.
+\sol Ở đây, phép đổi biến được cho bởi
+\[x=\rho\sin\phi\cos\theta,\qquad y=\rho\sin\phi\sin\theta,\qquad z=\rho\cos\phi.\]
+Ta tính định thức Jacobi như sau:
+\[\begin{aligned}
+\frac{\partial(x,y,z)}{\partial(\rho,\theta,\phi)}
+&=\begin{vmatrix}
+\sin\phi\cos\theta&-\rho\sin\phi\sin\theta&\rho\cos\phi\cos\theta\\
+\sin\phi\sin\theta&\rho\sin\phi\cos\theta&\rho\cos\phi\sin\theta\\
+\cos\phi&0&-\rho\sin\phi
+\end{vmatrix}\\
+&=\cos\phi\begin{vmatrix}
+-\rho\sin\phi\sin\theta&\rho\cos\phi\cos\theta\\
+\rho\sin\phi\cos\theta&\rho\cos\phi\sin\theta
+\end{vmatrix}\\
+&\qquad-\rho\sin\phi\begin{vmatrix}
+\sin\phi\cos\theta&-\rho\sin\phi\sin\theta\\
+\sin\phi\sin\theta&\rho\sin\phi\cos\theta
+\end{vmatrix}\\
+&=\cos\phi(-\rho^2\sin\phi\cos\phi\sin^2\theta-\rho^2\sin\phi\cos\phi\cos^2\theta)\\
+&\qquad-\rho\sin\phi(\rho\sin^2\phi\cos^2\theta+\rho\sin^2\phi\sin^2\theta)\\
+&=-\rho^2\sin\phi\cos^2\phi-\rho^2\sin\phi\sin^2\phi=-\rho^2\sin\phi.
+\end{aligned}\]
+Vì $0\le\phi\le\pi$, ta có $\sin\phi\ge0$. Do đó,
+\[\left|\frac{\partial(x,y,z)}{\partial(\rho,\theta,\phi)}\right|=|-\rho^2\sin\phi|=\rho^2\sin\phi,\]
+và Công thức 13 cho
+\[\iiint_R f(x,y,z)\,dV=\iiint_S f(\rho\sin\phi\cos\theta,\rho\sin\phi\sin\theta,\rho\cos\phi)\,\rho^2\sin\phi\,d\rho\,d\theta\,d\phi,\]
+tương đương với Công thức 15.8.3.
+
+\clearpage
+\section*{15.9 — Bài tập}
+\Needspace{15\baselineskip}\bt{1} Ghép mỗi phép biến đổi đã cho với ảnh tương ứng (được ký hiệu I–VI) của tập $S=\{(u,v)\mid0\le u\le1,\ 0\le v\le1\}$ qua phép biến đổi đó. Giải thích lựa chọn của bạn.
+
+(a) $x=u+v$, $y=u-v$.\qquad (b) $x=u-v$, $y=uv$.
+
+(c) $x=u\cos v$, $y=u\sin v$.\qquad (d) $x=u-v$, $y=u+v^2$.
+
+(e) $x=u+v$, $y=2v$.\qquad (f) $x=uv$, $y=u^3-v^3$.
+\fig[.72]{ex01}{Các ảnh I–VI dùng cho Bài 1.}
+\group{2–6.} Tìm ảnh của tập $S$ qua phép biến đổi đã cho.
+\bt{2} $S=\{(u,v)\mid0\le u\le1,\ 0\le v\le2\}$; $x=u+v$, $y=2v$.
+\bt{3} $S=\{(u,v)\mid0\le u\le3,\ 0\le v\le2\}$; $x=2u+3v$, $y=u-v$.
+\bt{4} $S$ là hình vuông được giới hạn bởi các đường $u=0$, $u=1$, $v=0$, $v=1$; $x=v$, $y=u(1+v^2)$.
+\bt{5} $S$ là miền tam giác có các đỉnh $(0,0)$, $(1,1)$, $(0,1)$; $x=u^2$, $y=v$.
+\bt{6} $S$ là hình tròn $u^2+v^2\le1$; $x=au$, $y=bv$.
+\group{7–10.} Cho miền $R$ trong mặt phẳng $xy$. Tìm các phương trình của một phép biến đổi $T$ ánh xạ một miền hình chữ nhật $S$ trong mặt phẳng $uv$ lên $R$, trong đó các cạnh của $S$ song song với các trục $u,v$.
+\bt{7} $R$ được giới hạn bởi $y=2x-1$, $y=2x+1$, $y=1-x$, $y=3-x$.
+\bt{8} $R$ là hình bình hành có các đỉnh $(0,0)$, $(4,3)$, $(2,4)$, $(-2,1)$.
+\bt{9} $R$ nằm giữa các đường tròn $x^2+y^2=1$, $x^2+y^2=2$ trong góc phần tư thứ nhất.
+\bt{10} $R$ được giới hạn bởi các hyperbol $y=1/x$, $y=4/x$ và các đường thẳng $y=x$, $y=4x$ trong góc phần tư thứ nhất.
+\group{11–16.} Tìm định thức Jacobi của phép biến đổi.
+\bt{11} $x=2u+v$, $y=4u-v$.
+\bt{12} $x=u^2+uv$, $y=uv^2$.
+\bt{13} $x=s\cos t$, $y=s\sin t$.
+\bt{14} $x=pe^q$, $y=qe^p$.
+\bt{15} $x=uv$, $y=vw$, $z=wu$.
+\bt{16} $x=u+vw$, $y=v+wu$, $z=w+uv$.
+\group{17–22.} Dùng phép biến đổi đã cho để tính tích phân.
+\bt{17} $\iint_R(x-3y)\,dA$, trong đó $R$ là miền tam giác có các đỉnh $(0,0)$, $(2,1)$, $(1,2)$; $x=2u+v$, $y=u+2v$.
+\bt{18} $\iint_R(4x+8y)\,dA$, trong đó $R$ là hình bình hành có các đỉnh $(-1,3)$, $(1,-3)$, $(3,-1)$, $(1,5)$; $x=\frac14(u+v)$, $y=\frac14(v-3u)$.
+\bt{19} $\iint_R x^2\,dA$, trong đó $R$ là miền được giới hạn bởi elip $9x^2+4y^2=36$; $x=2u$, $y=3v$.
+\bt{20} $\iint_R(x^2-xy+y^2)\,dA$, trong đó $R$ là miền được giới hạn bởi elip $x^2-xy+y^2=2$;
+\[x=\sqrt2\,u-\sqrt{2/3}\,v,\qquad y=\sqrt2\,u+\sqrt{2/3}\,v.\]
+\bt{21} $\iint_R xy\,dA$, trong đó $R$ là miền ở góc phần tư thứ nhất, được giới hạn bởi các đường thẳng $y=x$, $y=3x$ và các hyperbol $xy=1$, $xy=3$; $x=u/v$, $y=v$.
+\bt{22} $\iint_R y^2\,dA$, trong đó $R$ là miền được giới hạn bởi các đường $xy=1$, $xy=2$, $xy^2=1$, $xy^2=2$; $u=xy$, $v=xy^2$. Minh họa bằng cách dùng máy tính đồ thị hoặc máy tính để vẽ $R$.
+\bt{23} (a) Tính $\iiint_E dV$, trong đó $E$ là khối được bao bởi ellipsoid $x^2/a^2+y^2/b^2+z^2/c^2=1$. Dùng phép biến đổi $x=au$, $y=bv$, $z=cw$.
+
+(b) Trái Đất không phải là một khối cầu hoàn hảo; sự quay làm nó dẹt ở hai cực. Vì vậy, có thể xấp xỉ hình dạng của Trái Đất bằng một ellipsoid với $a=b=6378\,\mathrm{km}$, $c=6356\,\mathrm{km}$. Dùng câu (a) để ước lượng thể tích Trái Đất.
+
+(c) Nếu khối ở câu (a) có khối lượng riêng không đổi bằng $k$, tìm mômen quán tính của nó đối với trục $z$.
+\bt{24} Một bài toán quan trọng trong nhiệt động lực học là tìm công do một động cơ Carnot lý tưởng thực hiện. Một chu trình gồm các quá trình giãn nở và nén khí luân phiên trong một pít-tông. Công do động cơ thực hiện bằng diện tích miền $R$ được giới hạn bởi hai đường đẳng nhiệt $xy=a$, $xy=b$ và hai đường đoạn nhiệt $xy^{1.4}=c$, $xy^{1.4}=d$, trong đó $0<a<b$, $0<c<d$. Tính công thực hiện bằng cách xác định diện tích của $R$.
+\group{25–30.} Tính tích phân bằng một phép đổi biến thích hợp.
+\bt{25} $\displaystyle\iint_R\frac{x-2y}{3x-y}\,dA$, trong đó $R$ là hình bình hành được giới hạn bởi các đường $x-2y=0$, $x-2y=4$, $3x-y=1$, $3x-y=8$.
+\bt{26} $\iint_R(x+y)e^{x^2-y^2}\,dA$, trong đó $R$ là hình chữ nhật được giới hạn bởi các đường $x-y=0$, $x-y=2$, $x+y=0$, $x+y=3$.
+\bt{27} $\displaystyle\iint_R\cos\left(\frac{y-x}{y+x}\right)dA$, trong đó $R$ là miền hình thang có các đỉnh $(1,0)$, $(2,0)$, $(0,2)$, $(0,1)$.
+\bt{28} $\iint_R\sin(9x^2+4y^2)\,dA$, trong đó $R$ là miền ở góc phần tư thứ nhất, được giới hạn bởi elip $9x^2+4y^2=1$.
+\bt{29} $\iint_R e^{x+y}\,dA$, trong đó $R$ được cho bởi bất đẳng thức $|x|+|y|\le1$.
+\bt{30} $\displaystyle\iint_R\frac yx\,dA$, trong đó $R$ là miền được giới hạn bởi các đường $x+y=1$, $x+y=3$, $y=2x$, $y=x/2$.
+\bt{31} Cho $f$ liên tục trên $[0,1]$ và $R$ là miền tam giác có các đỉnh $(0,0)$, $(1,0)$, $(0,1)$. Chứng minh rằng
+\[\iint_R f(x+y)\,dA=\int_0^1u f(u)\,du.\]
+
+\end{document}

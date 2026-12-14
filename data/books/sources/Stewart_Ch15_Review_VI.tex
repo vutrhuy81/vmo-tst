@@ -1,0 +1,237 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; Ôn tập Chương 15}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small Ôn tập Chương 15}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{Ôn tập Chương 15 — Tích phân bội}
+\subsection*{Kiểm tra khái niệm}
+\textit{Đáp án phần Kiểm tra khái niệm có tại StewartCalculus.com.}
+
+\kn{1} Giả sử $f$ là hàm liên tục được xác định trên hình chữ nhật $R=[a,b]\times[c,d]$.
+
+(a) Viết biểu thức của một tổng Riemann kép của $f$. Nếu $f(x,y)\ge0$ thì tổng đó biểu thị điều gì?
+
+(b) Viết định nghĩa của $\iint_R f(x,y)\,dA$ dưới dạng một giới hạn.
+
+(c) Ý nghĩa hình học của $\iint_R f(x,y)\,dA$ là gì nếu $f(x,y)\ge0$? Nếu $f$ nhận cả giá trị dương lẫn giá trị âm thì sao?
+
+(d) Tính $\iint_R f(x,y)\,dA$ như thế nào?
+
+(e) Quy tắc trung điểm cho tích phân kép phát biểu như thế nào?
+
+(f) Viết biểu thức cho giá trị trung bình của $f$.
+\kn{2} (a) Định nghĩa $\iint_D f(x,y)\,dA$ như thế nào nếu $D$ là một miền bị chặn không phải hình chữ nhật?
+
+(b) Miền loại I là gì? Tính $\iint_D f(x,y)\,dA$ như thế nào nếu $D$ là miền loại I?
+
+(c) Miền loại II là gì? Tính $\iint_D f(x,y)\,dA$ như thế nào nếu $D$ là miền loại II?
+
+(d) Tích phân kép có những tính chất nào?
+\kn{3} Đổi từ tọa độ Descartes sang tọa độ cực trong một tích phân kép như thế nào? Vì sao ta muốn thực hiện phép đổi này?
+\kn{4} Nếu một bản mỏng chiếm miền phẳng $D$ và có hàm khối lượng riêng $\rho(x,y)$, hãy viết biểu thức bằng tích phân kép cho các đại lượng sau.
+
+(a) Khối lượng.
+
+(b) Các mômen đối với các trục tọa độ.
+
+(c) Khối tâm.
+
+(d) Các mômen quán tính đối với các trục tọa độ và gốc tọa độ.
+\kn{5} Gọi $f$ là hàm mật độ đồng thời của cặp biến ngẫu nhiên liên tục $X,Y$.
+
+(a) Viết một tích phân kép cho xác suất $X$ nằm giữa $a,b$ và $Y$ nằm giữa $c,d$.
+
+(b) Hàm $f$ có những tính chất nào?
+
+(c) Kỳ vọng của $X,Y$ là gì?
+\kn{6} Viết biểu thức cho diện tích của mặt có phương trình $z=f(x,y)$, $(x,y)\in D$.
+\Needspace{20\baselineskip}\kn{7} (a) Viết định nghĩa tích phân ba của $f$ trên hình hộp chữ nhật $B$.
+
+(b) Tính $\iiint_B f(x,y,z)\,dV$ như thế nào?
+
+(c) Định nghĩa $\iiint_E f(x,y,z)\,dV$ như thế nào nếu $E$ là một miền khối bị chặn không phải hình hộp?
+
+(d) Miền khối loại 1 là gì? Tính $\iiint_E f(x,y,z)\,dV$ như thế nào nếu $E$ là miền như vậy?
+
+(e) Miền khối loại 2 là gì? Tính $\iiint_E f(x,y,z)\,dV$ như thế nào nếu $E$ là miền như vậy?
+
+(f) Miền khối loại 3 là gì? Tính $\iiint_E f(x,y,z)\,dV$ như thế nào nếu $E$ là miền như vậy?
+\kn{8} Giả sử một vật thể chiếm miền $E$ và có hàm khối lượng riêng $\rho(x,y,z)$. Viết biểu thức cho các đại lượng sau.
+
+(a) Khối lượng.
+
+(b) Các mômen đối với các mặt phẳng tọa độ.
+
+(c) Các tọa độ của khối tâm.
+
+(d) Các mômen quán tính đối với các trục tọa độ.
+\kn{9} (a) Đổi từ tọa độ Descartes sang tọa độ trụ trong một tích phân ba như thế nào?
+
+(b) Đổi từ tọa độ Descartes sang tọa độ cầu trong một tích phân ba như thế nào?
+
+(c) Trong những tình huống nào nên đổi sang tọa độ trụ hoặc tọa độ cầu?
+\kn{10} (a) Nếu phép biến đổi $T$ được cho bởi
+\[x=g(u,v),\qquad y=h(u,v),\]
+thì định thức Jacobi của $T$ là gì?
+
+(b) Đổi biến trong một tích phân kép như thế nào?
+
+(c) Đổi biến trong một tích phân ba như thế nào?
+
+\clearpage
+\subsection*{Câu hỏi đúng–sai}
+Xác định mỗi mệnh đề sau đúng hay sai. Nếu đúng, giải thích vì sao. Nếu sai, giải thích vì sao hoặc đưa ra một ví dụ bác bỏ mệnh đề.
+\ds{1}
+\[\int_{-1}^2\int_0^6x^2\sin(x-y)\,dx\,dy=\int_0^6\int_{-1}^2x^2\sin(x-y)\,dy\,dx.\]
+\ds{2}
+\[\int_0^1\int_0^x\sqrt{x+y^2}\,dy\,dx=\int_0^x\int_0^1\sqrt{x+y^2}\,dx\,dy.\]
+\ds{3}
+\[\int_1^2\int_3^4x^2e^y\,dy\,dx=\int_1^2x^2\,dx\int_3^4e^y\,dy.\]
+\ds{4}
+\[\int_{-1}^1\int_0^1e^{x^2+y^2}\sin y\,dx\,dy=0.\]
+\ds{5} Nếu $f$ liên tục trên $[0,1]$ thì
+\[\int_0^1\int_0^1f(x)f(y)\,dy\,dx=\left[\int_0^1f(x)\,dx\right]^2.\]
+\ds{6}
+\[\int_1^4\int_0^1(x^2+\sqrt y)\sin(x^2y^2)\,dx\,dy\le9.\]
+\ds{7} Nếu $D$ là hình tròn $x^2+y^2\le4$ thì
+\[\iint_D\sqrt{4-x^2-y^2}\,dA=\frac{16\pi}{3}.\]
+\ds{8} Tích phân $\iiint_E kr^3\,dz\,dr\,d\theta$ biểu thị mômen quán tính đối với trục $z$ của một khối $E$ có khối lượng riêng không đổi bằng $k$.
+\ds{9} Tích phân
+\[\int_0^{2\pi}\int_0^2\int_r^2dz\,dr\,d\theta\]
+biểu thị thể tích được giới hạn bởi mặt nón $z=\sqrt{x^2+y^2}$ và mặt phẳng $z=2$.
+
+\clearpage
+\subsection*{Bài tập}
+\Needspace{15\baselineskip}\bt{1} Hình vẽ là bản đồ đường mức của một hàm $f$ trên hình vuông $R=[0,3]\times[0,3]$. Dùng tổng Riemann gồm chín số hạng để ước lượng giá trị của $\iint_R f(x,y)\,dA$. Chọn các điểm mẫu là các đỉnh trên bên phải của các hình vuông.
+\fig[.52]{ex01}{Bản đồ đường mức dùng cho Bài 1–2.}
+\bt{2} Dùng quy tắc trung điểm để ước lượng tích phân ở Bài 1.
+\group{3–8.} Tính tích phân lặp.
+\bt{3} $\displaystyle\int_1^2\int_0^2(y+2xe^y)\,dx\,dy$.
+\bt{4} $\displaystyle\int_0^1\int_0^1ye^{xy}\,dx\,dy$.
+\bt{5} $\displaystyle\int_0^1\int_0^x\cos(x^2)\,dy\,dx$.
+\bt{6} $\displaystyle\int_0^1\int_x^{e^x}3xy^2\,dy\,dx$.
+\bt{7} $\displaystyle\int_0^\pi\int_0^1\int_0^{\sqrt{1-y^2}}y\sin x\,dz\,dy\,dx$.
+\bt{8} $\displaystyle\int_0^1\int_0^y\int_x^{1}6xyz\,dz\,dx\,dy$.
+\group{9–10.} Viết $\iint_R f(x,y)\,dA$ dưới dạng tích phân lặp, trong đó $R$ là miền trong hình và $f$ là một hàm liên tục tùy ý trên $R$.
+\Needspace{15\baselineskip}\bt{9}
+\fig[.40]{ex09}{Miền $R$ ở Bài 9.}
+\Needspace{15\baselineskip}\bt{10}
+\fig[.40]{ex10}{Miền $R$ ở Bài 10.}
+\bt{11} Tọa độ trụ của một điểm là $(2\sqrt3,\pi/3,2)$. Tìm tọa độ Descartes và tọa độ cầu của điểm đó.
+\bt{12} Tọa độ Descartes của một điểm là $(2,2,-1)$. Tìm tọa độ trụ và tọa độ cầu của điểm đó.
+\bt{13} Tọa độ cầu của một điểm là $(8,\pi/4,\pi/6)$. Tìm tọa độ Descartes và tọa độ trụ của điểm đó.
+\bt{14} Nhận dạng các mặt có phương trình đã cho.
+
+(a) $\theta=\pi/4$.\qquad (b) $\phi=\pi/4$.
+\bt{15} Viết phương trình trong tọa độ trụ và trong tọa độ cầu.
+
+(a) $x^2+y^2+z^2=4$.\qquad (b) $x^2+y^2=4$.
+\bt{16} Phác họa khối gồm tất cả các điểm có tọa độ cầu $(\rho,\theta,\phi)$ thỏa mãn $0\le\theta\le\pi/2$, $0\le\phi\le\pi/6$ và $0\le\rho\le2\cos\phi$.
+\bt{17} Mô tả miền có diện tích được cho bởi tích phân
+\[\int_0^{\pi/2}\int_0^{\sin2\theta}r\,dr\,d\theta.\]
+\bt{18} Mô tả khối có thể tích được cho bởi tích phân
+\[\int_0^{\pi/2}\int_0^{\pi/2}\int_1^2\rho^2\sin\phi\,d\rho\,d\phi\,d\theta,\]
+rồi tính tích phân đó.
+\group{19–20.} Tính tích phân lặp bằng cách trước hết đổi thứ tự lấy tích phân.
+\bt{19} $\displaystyle\int_0^1\int_x^1\cos(y^2)\,dy\,dx$.
+\bt{20} $\displaystyle\int_0^1\int_{\sqrt y}^1\frac{ye^{x^2}}{x^3}\,dx\,dy$.
+\group{21–34.} Tính giá trị của tích phân bội.
+\bt{21} $\iint_R ye^{xy}\,dA$, trong đó $R=\{(x,y)\mid0\le x\le2,\ 0\le y\le3\}$.
+\bt{22} $\iint_D xy\,dA$, trong đó $D=\{(x,y)\mid0\le y\le1,\ y^2\le x\le y+2\}$.
+\bt{23} $\displaystyle\iint_D\frac{y}{1+x^2}\,dA$, trong đó $D$ được giới hạn bởi $y=\sqrt x$, $y=0$, $x=1$.
+\bt{24} $\displaystyle\iint_D\frac1{1+x^2}\,dA$, trong đó $D$ là miền tam giác có các đỉnh $(0,0)$, $(1,1)$, $(0,1)$.
+\bt{25} $\iint_D y\,dA$, trong đó $D$ là miền ở góc phần tư thứ nhất được giới hạn bởi các parabola $x=y^2$ và $x=8-y^2$.
+\bt{26} $\iint_D y\,dA$, trong đó $D$ là miền ở góc phần tư thứ nhất, nằm trên hyperbol $xy=1$ và đường thẳng $y=x$, đồng thời nằm dưới đường thẳng $y=2$.
+\bt{27} $\iint_D(x^2+y^2)^{3/2}\,dA$, trong đó $D$ là miền ở góc phần tư thứ nhất được giới hạn bởi các đường thẳng $y=0$, $y=\sqrt3\,x$ và đường tròn $x^2+y^2=9$.
+\bt{28} $\iint_D x\,dA$, trong đó $D$ là miền ở góc phần tư thứ nhất, nằm giữa các đường tròn $x^2+y^2=1$ và $x^2+y^2=2$.
+\bt{29} $\iiint_E xy\,dV$, trong đó
+\[E=\{(x,y,z)\mid0\le x\le3,\ 0\le y\le x,\ 0\le z\le x+y\}.\]
+\bt{30} $\iiint_T xy\,dV$, trong đó $T$ là khối tứ diện có các đỉnh $(0,0,0)$, $(1/3,0,0)$, $(0,1,0)$, $(0,0,1)$.
+\bt{31} $\iiint_E y^2z^2\,dV$, trong đó $E$ được giới hạn bởi paraboloid $x=1-y^2-z^2$ và mặt phẳng $x=0$.
+\bt{32} $\iiint_E z\,dV$, trong đó $E$ được giới hạn bởi các mặt phẳng $y=0$, $z=0$, $x+y=2$ và mặt trụ $y^2+z^2=1$ trong góc phần tám thứ nhất.
+\bt{33} $\iiint_E yz\,dV$, trong đó $E$ nằm trên mặt phẳng $z=0$, dưới mặt phẳng $z=y$ và trong mặt trụ $x^2+y^2=4$.
+\bt{34} $\iiint_H z^3\sqrt{x^2+y^2+z^2}\,dV$, trong đó $H$ là bán cầu đặc nằm trên mặt phẳng $xy$, có tâm tại gốc tọa độ và bán kính $1$.
+\group{35–40.} Tìm thể tích của khối đã cho.
+\bt{35} Nằm dưới paraboloid $z=x^2+4y^2$ và phía trên hình chữ nhật $R=[0,2]\times[1,4]$.
+\bt{36} Nằm dưới mặt $z=x^2y$ và phía trên tam giác trong mặt phẳng $xy$ có các đỉnh $(1,0)$, $(2,1)$, $(4,0)$.
+\bt{37} Khối tứ diện có các đỉnh $(0,0,0)$, $(0,0,1)$, $(0,2,0)$, $(2,2,0)$.
+\bt{38} Được giới hạn bởi mặt trụ $x^2+y^2=4$ và các mặt phẳng $z=0$, $y+z=3$.
+\bt{39} Một trong các khối nêm được cắt ra từ mặt trụ $x^2+9y^2=a^2$ bởi các mặt phẳng $z=0$ và $z=mx$.
+\bt{40} Nằm trên paraboloid $z=x^2+y^2$ và dưới nửa mặt nón $z=\sqrt{x^2+y^2}$.
+\bt{41} Xét một bản mỏng chiếm miền $D$ được giới hạn bởi parabola $x=1-y^2$ và các trục tọa độ trong góc phần tư thứ nhất, với hàm khối lượng riêng $\rho(x,y)=y$.
+
+(a) Tìm khối lượng của bản mỏng.
+
+(b) Tìm khối tâm.
+
+(c) Tìm các mômen quán tính và bán kính quán tính đối với các trục $x,y$.
+\bt{42} Một bản mỏng chiếm phần của hình tròn $x^2+y^2\le a^2$ nằm trong góc phần tư thứ nhất.
+
+(a) Tìm trọng tâm hình học của bản mỏng.
+
+(b) Tìm khối tâm của bản mỏng nếu hàm khối lượng riêng là $\rho(x,y)=xy^2$.
+\bt{43} (a) Tìm trọng tâm hình học của một khối nón tròn xoay đặc có chiều cao $h$ và bán kính đáy $a$. (Đặt khối nón sao cho đáy nằm trong mặt phẳng $xy$, tâm đáy tại gốc tọa độ và trục nằm dọc theo nửa trục $z$ dương.)
+
+(b) Nếu khối nón có hàm khối lượng riêng $\rho(x,y,z)=\sqrt{x^2+y^2}$, tìm mômen quán tính của khối nón đối với trục của nó (trục $z$).
+\bt{44} Tìm diện tích phần mặt nón $z^2=a^2(x^2+y^2)$ nằm giữa các mặt phẳng $z=1$ và $z=2$.
+\bt{45} Tìm diện tích phần mặt $z=x^2+y$ nằm phía trên tam giác có các đỉnh $(0,0)$, $(1,0)$, $(0,2)$.
+\bt{46} Dùng hệ đại số máy tính để vẽ mặt $z=x\sin y$, $-3\le x\le3$, $-\pi\le y\le\pi$, và tìm diện tích mặt của nó, chính xác đến bốn chữ số thập phân.
+\bt{47} Dùng tọa độ cực để tính
+\[\int_0^3\int_{-\sqrt{9-x^2}}^{\sqrt{9-x^2}}(x^3+xy^2)\,dy\,dx.\]
+\bt{48} Dùng tọa độ cầu để tính
+\[\int_{-2}^2\int_0^{\sqrt{4-y^2}}\int_{-\sqrt{4-x^2-y^2}}^{\sqrt{4-x^2-y^2}}y^2\sqrt{x^2+y^2+z^2}\,dz\,dx\,dy.\]
+\bt{49} Nếu $D$ là miền được giới hạn bởi các đường $y=1-x^2$ và $y=e^x$, tìm giá trị gần đúng của tích phân $\iint_D y^2\,dA$. (Dùng đồ thị để ước lượng các giao điểm của hai đường.)
+\bt{50} Dùng hệ đại số máy tính để tìm khối tâm của khối tứ diện có các đỉnh $(0,0,0)$, $(1,0,0)$, $(0,2,0)$, $(0,0,3)$ và hàm khối lượng riêng $\rho(x,y,z)=x^2+y^2+z^2$.
+\bt{51} Hàm mật độ đồng thời của các biến ngẫu nhiên $X,Y$ là
+\[f(x,y)=\begin{cases}C(x+y),&0\le x\le3,\ 0\le y\le2,\\0,&\text{trong các trường hợp còn lại}.\end{cases}\]
+(a) Tìm giá trị của hằng số $C$.
+
+(b) Tìm $P(X\le2,\ Y\ge1)$.
+
+(c) Tìm $P(X+Y\le1)$.
+\bt{52} Một đèn có ba bóng, mỗi bóng thuộc loại có tuổi thọ trung bình $800$ giờ. Nếu mô hình hóa xác suất hỏng của một bóng bằng hàm mật độ mũ có kỳ vọng $800$, hãy tìm xác suất để cả ba bóng hỏng trong tổng thời gian không quá $1000$ giờ.
+\bt{53} Viết lại tích phân
+\[\int_{-1}^1\int_{x^2}^1\int_0^{1-y}f(x,y,z)\,dz\,dy\,dx\]
+dưới dạng tích phân lặp theo thứ tự $dx\,dy\,dz$.
+\bt{54} Viết năm tích phân lặp khác bằng tích phân
+\[\int_0^2\int_0^{y^3}\int_0^{y^2}f(x,y,z)\,dz\,dx\,dy.\]
+\bt{55} Dùng phép biến đổi $u=x-y$, $v=x+y$ để tính
+\[\iint_R\frac{x-y}{x+y}\,dA,\]
+trong đó $R$ là hình vuông có các đỉnh $(0,2)$, $(1,1)$, $(2,2)$, $(1,3)$.
+\bt{56} Dùng phép biến đổi $x=u^2$, $y=v^2$, $z=w^2$ để tìm thể tích miền được giới hạn bởi mặt $\sqrt x+\sqrt y+\sqrt z=1$ và các mặt phẳng tọa độ.
+\bt{57} Dùng công thức đổi biến và một phép biến đổi thích hợp để tính $\iint_R xy\,dA$, trong đó $R$ là hình vuông có các đỉnh $(0,0)$, $(1,1)$, $(2,0)$, $(1,-1)$.
+\bt{58} (a) Tính
+\[\iint_D\frac1{(x^2+y^2)^{n/2}}\,dA,\]
+trong đó $n$ là số nguyên và $D$ là miền được giới hạn bởi các đường tròn tâm tại gốc tọa độ, bán kính $r,R$, $0<r<R$.
+
+(b) Với những giá trị nào của $n$, tích phân ở câu (a) có giới hạn khi $r\to0^+$?
+
+(c) Tính
+\[\iiint_E\frac1{(x^2+y^2+z^2)^{n/2}}\,dV,\]
+trong đó $E$ là miền được giới hạn bởi các mặt cầu tâm tại gốc tọa độ, bán kính $r,R$, $0<r<R$.
+
+(d) Với những giá trị nào của $n$, tích phân ở câu (c) có giới hạn khi $r\to0^+$?
+
+\end{document}

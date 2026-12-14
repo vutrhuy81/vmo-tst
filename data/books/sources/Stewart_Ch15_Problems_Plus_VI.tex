@@ -1,0 +1,92 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; Bài toán nâng cao}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small Bài toán nâng cao}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{Bài toán nâng cao — Problems Plus}
+\bt{1} Nếu $\lfloor x\rfloor$ ký hiệu số nguyên lớn nhất không vượt quá $x$, hãy tính tích phân
+\[\iint_R\lfloor x+y\rfloor\,dA,\]
+trong đó $R=\{(x,y)\mid 1\le x\le3,\ 2\le y\le5\}$.
+
+\bt{2} Tính tích phân
+\[\int_0^1\int_0^1 e^{\max\{x^2,y^2\}}\,dy\,dx,\]
+trong đó $\max\{x^2,y^2\}$ là số lớn hơn trong hai số $x^2$ và $y^2$.
+
+\bt{3} Tìm giá trị trung bình của hàm số $f(x)=\displaystyle\int_x^1\cos(t^2)\,dt$ trên đoạn $[0,1]$.
+
+\bt{4} Chứng minh rằng
+\[\int_0^2\int_0^x2e^{x^2-y^2}\,dy\,dx=\int_0^2\int_y^{4-y}e^{xy}\,dx\,dy.\]
+
+\bt{5} Tích phân kép $\displaystyle\int_0^1\int_0^1\frac{1}{1-xy}\,dx\,dy$ là một tích phân suy rộng và có thể được định nghĩa là giới hạn của các tích phân kép trên hình chữ nhật $[0,t]\times[0,t]$ khi $t\to1^-$. Tuy nhiên, nếu khai triển hàm dưới dấu tích phân thành một chuỗi hình học, ta có thể biểu diễn tích phân dưới dạng tổng của một chuỗi vô hạn. Chứng minh rằng
+\[\int_0^1\int_0^1\frac{1}{1-xy}\,dx\,dy=\sum_{n=1}^{\infty}\frac{1}{n^2}.\]
+
+\bt{6} Leonhard Euler đã tìm được tổng chính xác của chuỗi ở Bài 5. Năm 1736, ông chứng minh rằng
+\[\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}.\]
+Trong bài này, hãy chứng minh kết quả đó bằng cách tính tích phân kép ở Bài 5. Bắt đầu bằng phép đổi biến
+\[x=\frac{u-v}{\sqrt2},\qquad y=\frac{u+v}{\sqrt2}.\]
+Phép biến đổi này là một phép quay quanh gốc tọa độ một góc $\pi/4$. Cần phác họa miền tương ứng trong mặt phẳng $uv$.
+
+[\textit{Gợi ý:} Nếu khi tính tích phân, gặp một trong hai biểu thức $(1-\sin\theta)/\cos\theta$ hoặc $(\cos\theta)/(1+\sin\theta)$, bạn có thể sử dụng đồng nhất thức $\cos\theta=\sin((\pi/2)-\theta)$ và đồng nhất thức tương ứng cho $\sin\theta$.]
+
+\bt{7} (a) Chứng minh rằng
+\[\int_0^1\int_0^1\int_0^1\frac{1}{1-xyz}\,dx\,dy\,dz=\sum_{n=1}^{\infty}\frac{1}{n^3}.\]
+(Chưa ai tìm được giá trị chính xác của tổng chuỗi này.)
+
+(b) Chứng minh rằng
+\[\int_0^1\int_0^1\int_0^1\frac{1}{1+xyz}\,dx\,dy\,dz=\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^3}.\]
+Dùng đẳng thức này để tính tích phân ba chính xác đến hai chữ số thập phân.
+
+\bt{8} Chứng minh rằng
+\[\int_0^{\infty}\frac{\arctan(\pi x)-\arctan x}{x}\,dx=\frac{\pi}{2}\ln\pi\]
+bằng cách trước hết biểu diễn tích phân này dưới dạng một tích phân lặp.
+
+\bt{9} (a) Chứng minh rằng khi viết phương trình Laplace
+\[\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}+\frac{\partial^2u}{\partial z^2}=0\]
+trong tọa độ trụ, ta được
+\[\frac{\partial^2u}{\partial r^2}+\frac1r\frac{\partial u}{\partial r}+\frac1{r^2}\frac{\partial^2u}{\partial\theta^2}+\frac{\partial^2u}{\partial z^2}=0.\]
+
+(b) Chứng minh rằng khi viết phương trình Laplace trong tọa độ cầu, ta được
+\[\frac{\partial^2u}{\partial\rho^2}+\frac2\rho\frac{\partial u}{\partial\rho}+\frac{\cot\phi}{\rho^2}\frac{\partial u}{\partial\phi}+\frac1{\rho^2}\frac{\partial^2u}{\partial\phi^2}+\frac1{\rho^2\sin^2\phi}\frac{\partial^2u}{\partial\theta^2}=0.\]
+
+\bt{10} (a) Một bản mỏng có khối lượng riêng không đổi $\rho$, dạng hình tròn tâm tại gốc tọa độ và bán kính $R$. Dùng định luật vạn vật hấp dẫn của Newton (xem §13.4) để chứng minh rằng độ lớn của lực hút do bản mỏng tác dụng lên một vật có khối lượng $m$, đặt tại điểm $(0,0,d)$ trên nửa trục $z$ dương, là
+\[F=2\pi Gm\rho d\left(\frac1d-\frac1{\sqrt{R^2+d^2}}\right).\]
+[\textit{Gợi ý:} Chia hình tròn như trong Hình 15.3.4 và trước hết tính thành phần thẳng đứng của lực do hình chữ nhật con trong tọa độ cực $R_{ij}$ tác dụng.]
+
+(b) Chứng minh rằng độ lớn của lực hút do một bản mỏng có khối lượng riêng $\rho$, chiếm toàn bộ một mặt phẳng, tác dụng lên một vật có khối lượng $m$, đặt cách mặt phẳng một khoảng $d$, là
+\[F=2\pi Gm\rho.\]
+Chú ý rằng biểu thức này không phụ thuộc vào $d$.
+
+\bt{11} Nếu $f$ liên tục, hãy chứng minh rằng
+\[\int_0^x\int_0^y\int_0^z f(t)\,dt\,dz\,dy=\frac12\int_0^x(x-t)^2f(t)\,dt.\]
+
+\bt{12} Tính $\displaystyle\lim_{n\to\infty}n^{-2}\sum_{i=1}^n\sum_{j=1}^{n^2}\frac1{\sqrt{n^2+ni+j}}$.
+
+\bt{13} Mặt phẳng
+\[\frac xa+\frac yb+\frac zc=1,\qquad a>0,\quad b>0,\quad c>0,\]
+chia khối ellipsoid
+\[\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}\le1\]
+thành hai phần. Tìm thể tích của phần nhỏ hơn.
+
+\end{document}

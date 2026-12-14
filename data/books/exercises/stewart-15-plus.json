@@ -1,0 +1,56 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\lfloor x\\rfloor\\)</span> ký hiệu số nguyên lớn nhất không vượt quá <span class=\"math inline\">\\(x\\)</span>, hãy tính tích phân <span class=\"math display\">\\[\\iint_R\\lfloor x+y\\rfloor\\,dA,\\]</span> trong đó <span class=\"math inline\">\\(R=\\{(x,y)\\mid 1\\le x\\le3,\\ 2\\le y\\le5\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Tính tích phân <span class=\"math display\">\\[\\int_0^1\\int_0^1 e^{\\max\\{x^2,y^2\\}}\\,dy\\,dx,\\]</span> trong đó <span class=\"math inline\">\\(\\max\\{x^2,y^2\\}\\)</span> là số lớn hơn trong hai số <span class=\"math inline\">\\(x^2\\)</span> và <span class=\"math inline\">\\(y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Tìm giá trị trung bình của hàm số <span class=\"math inline\">\\(f(x)=\\displaystyle\\int_x^1\\cos(t^2)\\,dt\\)</span> trên đoạn <span class=\"math inline\">\\([0,1]\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p>Chứng minh rằng <span class=\"math display\">\\[\\int_0^2\\int_0^x2e^{x^2-y^2}\\,dy\\,dx=\\int_0^2\\int_y^{4-y}e^{xy}\\,dx\\,dy.\\]</span></p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>Tích phân kép <span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1\\frac{1}{1-xy}\\,dx\\,dy\\)</span> là một tích phân suy rộng và có thể được định nghĩa là giới hạn của các tích phân kép trên hình chữ nhật <span class=\"math inline\">\\([0,t]\\times[0,t]\\)</span> khi <span class=\"math inline\">\\(t\\to1^-\\)</span>. Tuy nhiên, nếu khai triển hàm dưới dấu tích phân thành một chuỗi hình học, ta có thể biểu diễn tích phân dưới dạng tổng của một chuỗi vô hạn. Chứng minh rằng <span class=\"math display\">\\[\\int_0^1\\int_0^1\\frac{1}{1-xy}\\,dx\\,dy=\\sum_{n=1}^{\\infty}\\frac{1}{n^2}.\\]</span></p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>Leonhard Euler đã tìm được tổng chính xác của chuỗi ở Bài 5. Năm 1736, ông chứng minh rằng <span class=\"math display\">\\[\\sum_{n=1}^{\\infty}\\frac{1}{n^2}=\\frac{\\pi^2}{6}.\\]</span> Trong bài này, hãy chứng minh kết quả đó bằng cách tính tích phân kép ở Bài 5. Bắt đầu bằng phép đổi biến <span class=\"math display\">\\[x=\\frac{u-v}{\\sqrt2},\\qquad y=\\frac{u+v}{\\sqrt2}.\\]</span> Phép biến đổi này là một phép quay quanh gốc tọa độ một góc <span class=\"math inline\">\\(\\pi/4\\)</span>. Cần phác họa miền tương ứng trong mặt phẳng <span class=\"math inline\">\\(uv\\)</span>.</p>\n<p>[<em>Gợi ý:</em> Nếu khi tính tích phân, gặp một trong hai biểu thức <span class=\"math inline\">\\((1-\\sin\\theta)/\\cos\\theta\\)</span> hoặc <span class=\"math inline\">\\((\\cos\\theta)/(1+\\sin\\theta)\\)</span>, bạn có thể sử dụng đồng nhất thức <span class=\"math inline\">\\(\\cos\\theta=\\sin((\\pi/2)-\\theta)\\)</span> và đồng nhất thức tương ứng cho <span class=\"math inline\">\\(\\sin\\theta\\)</span>.]</p>\n<p><em>Dữ kiện Bài 5:</em> <span class=\"math inline\">\\(\\displaystyle\\int_0^1\\int_0^1\\frac{1}{1-xy}\\,dx\\,dy=\\sum_{n=1}^{\\infty}\\frac{1}{n^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p>(a) Chứng minh rằng <span class=\"math display\">\\[\\int_0^1\\int_0^1\\int_0^1\\frac{1}{1-xyz}\\,dx\\,dy\\,dz=\\sum_{n=1}^{\\infty}\\frac{1}{n^3}.\\]</span> (Chưa ai tìm được giá trị chính xác của tổng chuỗi này.)</p>\n<p>(b) Chứng minh rằng <span class=\"math display\">\\[\\int_0^1\\int_0^1\\int_0^1\\frac{1}{1+xyz}\\,dx\\,dy\\,dz=\\sum_{n=1}^{\\infty}\\frac{(-1)^{n-1}}{n^3}.\\]</span> Dùng đẳng thức này để tính tích phân ba chính xác đến hai chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p>Chứng minh rằng <span class=\"math display\">\\[\\int_0^{\\infty}\\frac{\\arctan(\\pi x)-\\arctan x}{x}\\,dx=\\frac{\\pi}{2}\\ln\\pi\\]</span> bằng cách trước hết biểu diễn tích phân này dưới dạng một tích phân lặp.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p>(a) Chứng minh rằng khi viết phương trình Laplace <span class=\"math display\">\\[\\frac{\\partial^2u}{\\partial x^2}+\\frac{\\partial^2u}{\\partial y^2}+\\frac{\\partial^2u}{\\partial z^2}=0\\]</span> trong tọa độ trụ, ta được <span class=\"math display\">\\[\\frac{\\partial^2u}{\\partial r^2}+\\frac1r\\frac{\\partial u}{\\partial r}+\\frac1{r^2}\\frac{\\partial^2u}{\\partial\\theta^2}+\\frac{\\partial^2u}{\\partial z^2}=0.\\]</span></p>\n<p>(b) Chứng minh rằng khi viết phương trình Laplace trong tọa độ cầu, ta được <span class=\"math display\">\\[\\frac{\\partial^2u}{\\partial\\rho^2}+\\frac2\\rho\\frac{\\partial u}{\\partial\\rho}+\\frac{\\cot\\phi}{\\rho^2}\\frac{\\partial u}{\\partial\\phi}+\\frac1{\\rho^2}\\frac{\\partial^2u}{\\partial\\phi^2}+\\frac1{\\rho^2\\sin^2\\phi}\\frac{\\partial^2u}{\\partial\\theta^2}=0.\\]</span></p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p>(a) Một bản mỏng có khối lượng riêng không đổi <span class=\"math inline\">\\(\\rho\\)</span>, dạng hình tròn tâm tại gốc tọa độ và bán kính <span class=\"math inline\">\\(R\\)</span>. Dùng định luật vạn vật hấp dẫn của Newton (xem §13.4) để chứng minh rằng độ lớn của lực hút do bản mỏng tác dụng lên một vật có khối lượng <span class=\"math inline\">\\(m\\)</span>, đặt tại điểm <span class=\"math inline\">\\((0,0,d)\\)</span> trên nửa trục <span class=\"math inline\">\\(z\\)</span> dương, là <span class=\"math display\">\\[F=2\\pi Gm\\rho d\\left(\\frac1d-\\frac1{\\sqrt{R^2+d^2}}\\right).\\]</span> [<em>Gợi ý:</em> Chia hình tròn như trong Hình 15.3.4 và trước hết tính thành phần thẳng đứng của lực do hình chữ nhật con trong tọa độ cực <span class=\"math inline\">\\(R_{ij}\\)</span> tác dụng.]</p>\n<p>(b) Chứng minh rằng độ lớn của lực hút do một bản mỏng có khối lượng riêng <span class=\"math inline\">\\(\\rho\\)</span>, chiếm toàn bộ một mặt phẳng, tác dụng lên một vật có khối lượng <span class=\"math inline\">\\(m\\)</span>, đặt cách mặt phẳng một khoảng <span class=\"math inline\">\\(d\\)</span>, là <span class=\"math display\">\\[F=2\\pi Gm\\rho.\\]</span> Chú ý rằng biểu thức này không phụ thuộc vào <span class=\"math inline\">\\(d\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(f\\)</span> liên tục, hãy chứng minh rằng <span class=\"math display\">\\[\\int_0^x\\int_0^y\\int_0^z f(t)\\,dt\\,dz\\,dy=\\frac12\\int_0^x(x-t)^2f(t)\\,dt.\\]</span></p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p>Tính <span class=\"math inline\">\\(\\displaystyle\\lim_{n\\to\\infty}n^{-2}\\sum_{i=1}^n\\sum_{j=1}^{n^2}\\frac1{\\sqrt{n^2+ni+j}}\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>Mặt phẳng <span class=\"math display\">\\[\\frac xa+\\frac yb+\\frac zc=1,\\qquad a&gt;0,\\quad b&gt;0,\\quad c&gt;0,\\]</span> chia khối ellipsoid <span class=\"math display\">\\[\\frac{x^2}{a^2}+\\frac{y^2}{b^2}+\\frac{z^2}{c^2}\\le1\\]</span> thành hai phần. Tìm thể tích của phần nhỏ hơn.</p>\n"
+    }
+  ]
+}

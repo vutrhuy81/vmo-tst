@@ -1,0 +1,128 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Ghép mỗi phép biến đổi đã cho với ảnh tương ứng (được ký hiệu I–VI) của tập <span class=\"math inline\">\\(S=\\{(u,v)\\mid0\\le u\\le1,\\ 0\\le v\\le1\\}\\)</span> qua phép biến đổi đó. Giải thích lựa chọn của bạn.</p>\n<p>(a) <span class=\"math inline\">\\(x=u+v\\)</span>, <span class=\"math inline\">\\(y=u-v\\)</span>.(b) <span class=\"math inline\">\\(x=u-v\\)</span>, <span class=\"math inline\">\\(y=uv\\)</span>.</p>\n<p>(c) <span class=\"math inline\">\\(x=u\\cos v\\)</span>, <span class=\"math inline\">\\(y=u\\sin v\\)</span>.(d) <span class=\"math inline\">\\(x=u-v\\)</span>, <span class=\"math inline\">\\(y=u+v^2\\)</span>.</p>\n<p>(e) <span class=\"math inline\">\\(x=u+v\\)</span>, <span class=\"math inline\">\\(y=2v\\)</span>.(f) <span class=\"math inline\">\\(x=uv\\)</span>, <span class=\"math inline\">\\(y=u^3-v^3\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-9-e35f9027/ex01.png\" alt=\"image\" /><br />\nCác ảnh I–VI dùng cho Bài 1.</p>\n</div>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (2–6):</em> Tìm ảnh của tập <span class=\"math inline\">\\(S\\)</span> qua phép biến đổi đã cho.</p>\n<p><span class=\"math inline\">\\(S=\\{(u,v)\\mid0\\le u\\le1,\\ 0\\le v\\le2\\}\\)</span>; <span class=\"math inline\">\\(x=u+v\\)</span>, <span class=\"math inline\">\\(y=2v\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (2–6):</em> Tìm ảnh của tập <span class=\"math inline\">\\(S\\)</span> qua phép biến đổi đã cho.</p>\n<p><span class=\"math inline\">\\(S=\\{(u,v)\\mid0\\le u\\le3,\\ 0\\le v\\le2\\}\\)</span>; <span class=\"math inline\">\\(x=2u+3v\\)</span>, <span class=\"math inline\">\\(y=u-v\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (2–6):</em> Tìm ảnh của tập <span class=\"math inline\">\\(S\\)</span> qua phép biến đổi đã cho.</p>\n<p><span class=\"math inline\">\\(S\\)</span> là hình vuông được giới hạn bởi các đường <span class=\"math inline\">\\(u=0\\)</span>, <span class=\"math inline\">\\(u=1\\)</span>, <span class=\"math inline\">\\(v=0\\)</span>, <span class=\"math inline\">\\(v=1\\)</span>; <span class=\"math inline\">\\(x=v\\)</span>, <span class=\"math inline\">\\(y=u(1+v^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (2–6):</em> Tìm ảnh của tập <span class=\"math inline\">\\(S\\)</span> qua phép biến đổi đã cho.</p>\n<p><span class=\"math inline\">\\(S\\)</span> là miền tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,1)\\)</span>, <span class=\"math inline\">\\((0,1)\\)</span>; <span class=\"math inline\">\\(x=u^2\\)</span>, <span class=\"math inline\">\\(y=v\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (2–6):</em> Tìm ảnh của tập <span class=\"math inline\">\\(S\\)</span> qua phép biến đổi đã cho.</p>\n<p><span class=\"math inline\">\\(S\\)</span> là hình tròn <span class=\"math inline\">\\(u^2+v^2\\le1\\)</span>; <span class=\"math inline\">\\(x=au\\)</span>, <span class=\"math inline\">\\(y=bv\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (7–10):</em> Cho miền <span class=\"math inline\">\\(R\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>. Tìm các phương trình của một phép biến đổi <span class=\"math inline\">\\(T\\)</span> ánh xạ một miền hình chữ nhật <span class=\"math inline\">\\(S\\)</span> trong mặt phẳng <span class=\"math inline\">\\(uv\\)</span> lên <span class=\"math inline\">\\(R\\)</span>, trong đó các cạnh của <span class=\"math inline\">\\(S\\)</span> song song với các trục <span class=\"math inline\">\\(u,v\\)</span>.</p>\n<p><span class=\"math inline\">\\(R\\)</span> được giới hạn bởi <span class=\"math inline\">\\(y=2x-1\\)</span>, <span class=\"math inline\">\\(y=2x+1\\)</span>, <span class=\"math inline\">\\(y=1-x\\)</span>, <span class=\"math inline\">\\(y=3-x\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (7–10):</em> Cho miền <span class=\"math inline\">\\(R\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>. Tìm các phương trình của một phép biến đổi <span class=\"math inline\">\\(T\\)</span> ánh xạ một miền hình chữ nhật <span class=\"math inline\">\\(S\\)</span> trong mặt phẳng <span class=\"math inline\">\\(uv\\)</span> lên <span class=\"math inline\">\\(R\\)</span>, trong đó các cạnh của <span class=\"math inline\">\\(S\\)</span> song song với các trục <span class=\"math inline\">\\(u,v\\)</span>.</p>\n<p><span class=\"math inline\">\\(R\\)</span> là hình bình hành có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((4,3)\\)</span>, <span class=\"math inline\">\\((2,4)\\)</span>, <span class=\"math inline\">\\((-2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (7–10):</em> Cho miền <span class=\"math inline\">\\(R\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>. Tìm các phương trình của một phép biến đổi <span class=\"math inline\">\\(T\\)</span> ánh xạ một miền hình chữ nhật <span class=\"math inline\">\\(S\\)</span> trong mặt phẳng <span class=\"math inline\">\\(uv\\)</span> lên <span class=\"math inline\">\\(R\\)</span>, trong đó các cạnh của <span class=\"math inline\">\\(S\\)</span> song song với các trục <span class=\"math inline\">\\(u,v\\)</span>.</p>\n<p><span class=\"math inline\">\\(R\\)</span> nằm giữa các đường tròn <span class=\"math inline\">\\(x^2+y^2=1\\)</span>, <span class=\"math inline\">\\(x^2+y^2=2\\)</span> trong góc phần tư thứ nhất.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (7–10):</em> Cho miền <span class=\"math inline\">\\(R\\)</span> trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span>. Tìm các phương trình của một phép biến đổi <span class=\"math inline\">\\(T\\)</span> ánh xạ một miền hình chữ nhật <span class=\"math inline\">\\(S\\)</span> trong mặt phẳng <span class=\"math inline\">\\(uv\\)</span> lên <span class=\"math inline\">\\(R\\)</span>, trong đó các cạnh của <span class=\"math inline\">\\(S\\)</span> song song với các trục <span class=\"math inline\">\\(u,v\\)</span>.</p>\n<p><span class=\"math inline\">\\(R\\)</span> được giới hạn bởi các hyperbol <span class=\"math inline\">\\(y=1/x\\)</span>, <span class=\"math inline\">\\(y=4/x\\)</span> và các đường thẳng <span class=\"math inline\">\\(y=x\\)</span>, <span class=\"math inline\">\\(y=4x\\)</span> trong góc phần tư thứ nhất.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Tìm định thức Jacobi của phép biến đổi.</p>\n<p><span class=\"math inline\">\\(x=2u+v\\)</span>, <span class=\"math inline\">\\(y=4u-v\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Tìm định thức Jacobi của phép biến đổi.</p>\n<p><span class=\"math inline\">\\(x=u^2+uv\\)</span>, <span class=\"math inline\">\\(y=uv^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Tìm định thức Jacobi của phép biến đổi.</p>\n<p><span class=\"math inline\">\\(x=s\\cos t\\)</span>, <span class=\"math inline\">\\(y=s\\sin t\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Tìm định thức Jacobi của phép biến đổi.</p>\n<p><span class=\"math inline\">\\(x=pe^q\\)</span>, <span class=\"math inline\">\\(y=qe^p\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Tìm định thức Jacobi của phép biến đổi.</p>\n<p><span class=\"math inline\">\\(x=uv\\)</span>, <span class=\"math inline\">\\(y=vw\\)</span>, <span class=\"math inline\">\\(z=wu\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (11–16):</em> Tìm định thức Jacobi của phép biến đổi.</p>\n<p><span class=\"math inline\">\\(x=u+vw\\)</span>, <span class=\"math inline\">\\(y=v+wu\\)</span>, <span class=\"math inline\">\\(z=w+uv\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Dùng phép biến đổi đã cho để tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_R(x-3y)\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là miền tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((2,1)\\)</span>, <span class=\"math inline\">\\((1,2)\\)</span>; <span class=\"math inline\">\\(x=2u+v\\)</span>, <span class=\"math inline\">\\(y=u+2v\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Dùng phép biến đổi đã cho để tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_R(4x+8y)\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là hình bình hành có các đỉnh <span class=\"math inline\">\\((-1,3)\\)</span>, <span class=\"math inline\">\\((1,-3)\\)</span>, <span class=\"math inline\">\\((3,-1)\\)</span>, <span class=\"math inline\">\\((1,5)\\)</span>; <span class=\"math inline\">\\(x=\\frac14(u+v)\\)</span>, <span class=\"math inline\">\\(y=\\frac14(v-3u)\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Dùng phép biến đổi đã cho để tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_R x^2\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là miền được giới hạn bởi elip <span class=\"math inline\">\\(9x^2+4y^2=36\\)</span>; <span class=\"math inline\">\\(x=2u\\)</span>, <span class=\"math inline\">\\(y=3v\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Dùng phép biến đổi đã cho để tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_R(x^2-xy+y^2)\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là miền được giới hạn bởi elip <span class=\"math inline\">\\(x^2-xy+y^2=2\\)</span>; <span class=\"math display\">\\[x=\\sqrt2\\,u-\\sqrt{2/3}\\,v,\\qquad y=\\sqrt2\\,u+\\sqrt{2/3}\\,v.\\]</span></p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Dùng phép biến đổi đã cho để tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_R xy\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là miền ở góc phần tư thứ nhất, được giới hạn bởi các đường thẳng <span class=\"math inline\">\\(y=x\\)</span>, <span class=\"math inline\">\\(y=3x\\)</span> và các hyperbol <span class=\"math inline\">\\(xy=1\\)</span>, <span class=\"math inline\">\\(xy=3\\)</span>; <span class=\"math inline\">\\(x=u/v\\)</span>, <span class=\"math inline\">\\(y=v\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (17–22):</em> Dùng phép biến đổi đã cho để tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\iint_R y^2\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là miền được giới hạn bởi các đường <span class=\"math inline\">\\(xy=1\\)</span>, <span class=\"math inline\">\\(xy=2\\)</span>, <span class=\"math inline\">\\(xy^2=1\\)</span>, <span class=\"math inline\">\\(xy^2=2\\)</span>; <span class=\"math inline\">\\(u=xy\\)</span>, <span class=\"math inline\">\\(v=xy^2\\)</span>. Minh họa bằng cách dùng máy tính đồ thị hoặc máy tính để vẽ <span class=\"math inline\">\\(R\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p>(a) Tính <span class=\"math inline\">\\(\\iiint_E dV\\)</span>, trong đó <span class=\"math inline\">\\(E\\)</span> là khối được bao bởi ellipsoid <span class=\"math inline\">\\(x^2/a^2+y^2/b^2+z^2/c^2=1\\)</span>. Dùng phép biến đổi <span class=\"math inline\">\\(x=au\\)</span>, <span class=\"math inline\">\\(y=bv\\)</span>, <span class=\"math inline\">\\(z=cw\\)</span>.</p>\n<p>(b) Trái Đất không phải là một khối cầu hoàn hảo; sự quay làm nó dẹt ở hai cực. Vì vậy, có thể xấp xỉ hình dạng của Trái Đất bằng một ellipsoid với <span class=\"math inline\">\\(a=b=6378\\,\\mathrm{km}\\)</span>, <span class=\"math inline\">\\(c=6356\\,\\mathrm{km}\\)</span>. Dùng câu (a) để ước lượng thể tích Trái Đất.</p>\n<p>(c) Nếu khối ở câu (a) có khối lượng riêng không đổi bằng <span class=\"math inline\">\\(k\\)</span>, tìm mômen quán tính của nó đối với trục <span class=\"math inline\">\\(z\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p>Một bài toán quan trọng trong nhiệt động lực học là tìm công do một động cơ Carnot lý tưởng thực hiện. Một chu trình gồm các quá trình giãn nở và nén khí luân phiên trong một pít-tông. Công do động cơ thực hiện bằng diện tích miền <span class=\"math inline\">\\(R\\)</span> được giới hạn bởi hai đường đẳng nhiệt <span class=\"math inline\">\\(xy=a\\)</span>, <span class=\"math inline\">\\(xy=b\\)</span> và hai đường đoạn nhiệt <span class=\"math inline\">\\(xy^{1.4}=c\\)</span>, <span class=\"math inline\">\\(xy^{1.4}=d\\)</span>, trong đó <span class=\"math inline\">\\(0&lt;a&lt;b\\)</span>, <span class=\"math inline\">\\(0&lt;c&lt;d\\)</span>. Tính công thực hiện bằng cách xác định diện tích của <span class=\"math inline\">\\(R\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Tính tích phân bằng một phép đổi biến thích hợp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_R\\frac{x-2y}{3x-y}\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là hình bình hành được giới hạn bởi các đường <span class=\"math inline\">\\(x-2y=0\\)</span>, <span class=\"math inline\">\\(x-2y=4\\)</span>, <span class=\"math inline\">\\(3x-y=1\\)</span>, <span class=\"math inline\">\\(3x-y=8\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Tính tích phân bằng một phép đổi biến thích hợp.</p>\n<p><span class=\"math inline\">\\(\\iint_R(x+y)e^{x^2-y^2}\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là hình chữ nhật được giới hạn bởi các đường <span class=\"math inline\">\\(x-y=0\\)</span>, <span class=\"math inline\">\\(x-y=2\\)</span>, <span class=\"math inline\">\\(x+y=0\\)</span>, <span class=\"math inline\">\\(x+y=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Tính tích phân bằng một phép đổi biến thích hợp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_R\\cos\\left(\\frac{y-x}{y+x}\\right)dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là miền hình thang có các đỉnh <span class=\"math inline\">\\((1,0)\\)</span>, <span class=\"math inline\">\\((2,0)\\)</span>, <span class=\"math inline\">\\((0,2)\\)</span>, <span class=\"math inline\">\\((0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Tính tích phân bằng một phép đổi biến thích hợp.</p>\n<p><span class=\"math inline\">\\(\\iint_R\\sin(9x^2+4y^2)\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là miền ở góc phần tư thứ nhất, được giới hạn bởi elip <span class=\"math inline\">\\(9x^2+4y^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Tính tích phân bằng một phép đổi biến thích hợp.</p>\n<p><span class=\"math inline\">\\(\\iint_R e^{x+y}\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> được cho bởi bất đẳng thức <span class=\"math inline\">\\(|x|+|y|\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (25–30):</em> Tính tích phân bằng một phép đổi biến thích hợp.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_R\\frac yx\\,dA\\)</span>, trong đó <span class=\"math inline\">\\(R\\)</span> là miền được giới hạn bởi các đường <span class=\"math inline\">\\(x+y=1\\)</span>, <span class=\"math inline\">\\(x+y=3\\)</span>, <span class=\"math inline\">\\(y=2x\\)</span>, <span class=\"math inline\">\\(y=x/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p>Cho <span class=\"math inline\">\\(f\\)</span> liên tục trên <span class=\"math inline\">\\([0,1]\\)</span> và <span class=\"math inline\">\\(R\\)</span> là miền tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span>, <span class=\"math inline\">\\((0,1)\\)</span>. Chứng minh rằng <span class=\"math display\">\\[\\iint_R f(x+y)\\,dA=\\int_0^1u f(u)\\,du.\\]</span></p>\n"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; §15.3}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small §15.3}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§15.3 — Tích phân kép trong tọa độ cực}
+Giả sử ta muốn tính tích phân kép $\iint_R f(x,y)\,dA$, trong đó miền $R$ là một hình tròn tâm tại gốc tọa độ. Khi đó, việc mô tả $R$ bằng tọa độ Descartes khá phức tạp, trong khi có thể mô tả $R$ dễ dàng bằng tọa độ cực. Nói chung, nếu $R$ được mô tả đơn giản hơn bằng tọa độ cực, thì thường có lợi khi đổi sang tọa độ cực trước khi tính tích phân kép.
+
+\subsection*{Ôn lại tọa độ cực}
+Tọa độ cực đã được giới thiệu trong §10.3. Nhớ lại từ Hình 1 rằng tọa độ cực $(r,\theta)$ của một điểm liên hệ với tọa độ Descartes $(x,y)$ của điểm đó qua các phương trình
+\[r^2=x^2+y^2,\qquad x=r\cos\theta,\qquad y=r\sin\theta.\]
+\fig[.37]{fig01}{Hình 1. Liên hệ giữa tọa độ cực và tọa độ Descartes.}
+Phương trình của những đường tròn tâm tại gốc tọa độ đặc biệt đơn giản trong tọa độ cực. Đường tròn đơn vị có phương trình $r=1$; miền giới hạn bởi đường tròn này được vẽ ở Hình 2(a). Hình 2(b) minh họa một miền khác cũng thuận tiện để mô tả bằng tọa độ cực.
+\fig[.88]{fig02}{Hình 2. (a) $R=\{(r,\theta)\mid0\le r\le1,\ 0\le\theta\le2\pi\}$. (b) $R=\{(r,\theta)\mid1\le r\le2,\ 0\le\theta\le\pi\}$.}
+Có thể xem lại Bảng 10.3.1 về những đường cong thông dụng khác thích hợp để mô tả bằng tọa độ cực.
+
+\subsection*{Tích phân kép trong tọa độ cực}
+Các miền ở Hình 2 là những trường hợp riêng của một \textbf{hình chữ nhật cực}
+\[R=\{(r,\theta)\mid a\le r\le b,\ \alpha\le\theta\le\beta\},\]
+được vẽ ở Hình 3. Để tính tích phân kép $\iint_R f(x,y)\,dA$ trên hình chữ nhật cực $R$, ta chia đoạn $[a,b]$ thành $m$ đoạn con $[r_{i-1},r_i]$ có cùng độ dài $\Delta r=(b-a)/m$, và chia đoạn $[\alpha,\beta]$ thành $n$ đoạn con $[\theta_{j-1},\theta_j]$ có cùng độ dài $\Delta\theta=(\beta-\alpha)/n$. Khi đó, các đường tròn $r=r_i$ và các tia $\theta=\theta_j$ chia hình chữ nhật cực $R$ thành những hình chữ nhật cực nhỏ $R_{ij}$ như ở Hình 4.
+\fig[.42]{fig03}{Hình 3. Hình chữ nhật cực.}
+\fig[.46]{fig04}{Hình 4. Chia $R$ thành các hình chữ nhật cực con.}
+So sánh Hình 4 với Hình 15.1.3.
+
+“Tâm” của hình chữ nhật cực con
+\[R_{ij}=\{(r,\theta)\mid r_{i-1}\le r\le r_i,\ \theta_{j-1}\le\theta\le\theta_j\}\]
+có tọa độ cực
+\[r_i^*=\tfrac12(r_{i-1}+r_i),\qquad\theta_j^*=\tfrac12(\theta_{j-1}+\theta_j).\]
+Ta tính diện tích $R_{ij}$ bằng cách dùng công thức diện tích hình quạt tròn có bán kính $r$ và góc ở tâm $\theta$ là $\tfrac12r^2\theta$. Lấy hiệu diện tích của hai hình quạt như vậy, đều có góc ở tâm $\Delta\theta=\theta_j-\theta_{j-1}$, ta được diện tích của $R_{ij}$ là
+\[\begin{aligned}
+\Delta A_i&=\tfrac12r_i^2\Delta\theta-\tfrac12r_{i-1}^2\Delta\theta
+=\tfrac12(r_i^2-r_{i-1}^2)\Delta\theta\\
+&=\tfrac12(r_i+r_{i-1})(r_i-r_{i-1})\Delta\theta
+=r_i^*\Delta r\,\Delta\theta.
+\end{aligned}\]
+Mặc dù tích phân kép $\iint_R f(x,y)\,dA$ được định nghĩa bằng các hình chữ nhật thông thường, có thể chứng minh rằng với hàm liên tục $f$, ta luôn thu được cùng kết quả khi dùng các hình chữ nhật cực. Tọa độ Descartes của tâm $R_{ij}$ là $(r_i^*\cos\theta_j^*,r_i^*\sin\theta_j^*)$, nên một tổng Riemann điển hình là
+\[\begin{aligned}
+&\sum_{i=1}^m\sum_{j=1}^n f(r_i^*\cos\theta_j^*,r_i^*\sin\theta_j^*)\,\Delta A_i\\
+&\qquad=\sum_{i=1}^m\sum_{j=1}^n f(r_i^*\cos\theta_j^*,r_i^*\sin\theta_j^*)\,r_i^*\Delta r\,\Delta\theta.
+\end{aligned}\tag{1}\]
+Nếu đặt $g(r,\theta)=r f(r\cos\theta,r\sin\theta)$, thì tổng Riemann trong Phương trình 1 có thể viết thành
+\[\sum_{i=1}^m\sum_{j=1}^n g(r_i^*,\theta_j^*)\,\Delta r\,\Delta\theta,\]
+là một tổng Riemann của tích phân kép
+\[\int_\alpha^\beta\int_a^b g(r,\theta)\,dr\,d\theta.\]
+Do đó,
+\[\begin{aligned}
+\iint_R f(x,y)\,dA
+&=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n f(r_i^*\cos\theta_j^*,r_i^*\sin\theta_j^*)\,\Delta A_i\\
+&=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n g(r_i^*,\theta_j^*)\,\Delta r\,\Delta\theta\\
+&=\int_\alpha^\beta\int_a^b g(r,\theta)\,dr\,d\theta\\
+&=\int_\alpha^\beta\int_a^b f(r\cos\theta,r\sin\theta)\,r\,dr\,d\theta.
+\end{aligned}\]
+
+\textbf{2. Đổi sang tọa độ cực trong tích phân kép.} Nếu $f$ liên tục trên hình chữ nhật cực $R$ cho bởi $0\le a\le r\le b$, $\alpha\le\theta\le\beta$, trong đó $0\le\beta-\alpha\le2\pi$, thì
+\[\iint_R f(x,y)\,dA=\int_\alpha^\beta\int_a^b f(r\cos\theta,r\sin\theta)\,r\,dr\,d\theta.\tag{2}\]
+Công thức (2) cho biết: để đổi từ tọa độ Descartes sang tọa độ cực trong tích phân kép, ta đặt $x=r\cos\theta$, $y=r\sin\theta$, dùng các cận thích hợp cho $r$ và $\theta$, đồng thời thay $dA$ bằng $r\,dr\,d\theta$. \textbf{Cần chú ý không bỏ quên thừa số $r$ ở vế phải Công thức 2.} Một cách ghi nhớ cổ điển được minh họa ở Hình 5: hình chữ nhật cực “vô cùng bé” có thể được xem như một hình chữ nhật thông thường với hai kích thước $r\,d\theta$ và $dr$, nên có “diện tích” $dA=r\,dr\,d\theta$.
+\fig[.38]{fig05}{Hình 5. Phần tử diện tích trong tọa độ cực.}
+
+\ex{1} Tính $\iint_R(3x+4y^2)\,dA$, trong đó $R$ là miền ở nửa mặt phẳng phía trên, giới hạn bởi các đường tròn $x^2+y^2=1$ và $x^2+y^2=4$.
+\sol Có thể mô tả miền $R$ bởi
+\[R=\{(x,y)\mid y\ge0,\ 1\le x^2+y^2\le4\}.\]
+Đó là nửa vành khăn ở Hình 2(b); trong tọa độ cực, miền được cho bởi $1\le r\le2$, $0\le\theta\le\pi$. Theo Công thức 2,
+\[\begin{aligned}
+\iint_R(3x+4y^2)\,dA
+&=\int_0^\pi\int_1^2[3(r\cos\theta)+4(r\sin\theta)^2]r\,dr\,d\theta\\
+&=\int_0^\pi\int_1^2(3r^2\cos\theta+4r^3\sin^2\theta)\,dr\,d\theta\\
+&=\int_0^\pi[r^3\cos\theta+r^4\sin^2\theta]_{r=1}^{r=2}\,d\theta\\
+&=\int_0^\pi(7\cos\theta+15\sin^2\theta)\,d\theta\\
+&=\int_0^\pi\left[7\cos\theta+\frac{15}2(1-\cos2\theta)\right]d\theta\\
+&=\left[7\sin\theta+\frac{15\theta}2-\frac{15}4\sin2\theta\right]_0^\pi
+=\frac{15\pi}2.
+\end{aligned}\]
+Ở đây ta dùng đồng nhất thức lượng giác $\sin^2\theta=\tfrac12(1-\cos2\theta)$. Xem §7.2 về phương pháp tính tích phân các hàm lượng giác.
+
+\ex{2} Tính tích phân kép
+\[\int_{-1}^1\int_0^{\sqrt{1-x^2}}(x^2+y^2)\,dy\,dx.\]
+\sol Tích phân lặp này là tích phân kép trên miền $R$ ở Hình 6, được mô tả bởi
+\[R=\{(x,y)\mid-1\le x\le1,\ 0\le y\le\sqrt{1-x^2}\}.\]
+\fig[.37]{fig06}{Hình 6. Miền nửa hình tròn $R$.}
+Đây là nửa hình tròn, nên có thể mô tả đơn giản hơn bằng tọa độ cực:
+\[R=\{(r,\theta)\mid0\le\theta\le\pi,\ 0\le r\le1\}.\]
+Vì vậy,
+\[\begin{aligned}
+\int_{-1}^1\int_0^{\sqrt{1-x^2}}(x^2+y^2)\,dy\,dx
+&=\int_0^\pi\int_0^1(r^2)r\,dr\,d\theta\\
+&=\int_0^\pi\left[\frac{r^4}4\right]_{r=0}^{r=1}\,d\theta
+=\frac14\int_0^\pi d\theta=\frac\pi4.
+\end{aligned}\]
+
+\ex{3} Tìm thể tích khối giới hạn bởi mặt phẳng $z=0$ và paraboloid $z=1-x^2-y^2$.
+\sol Đặt $z=0$ vào phương trình paraboloid, ta được $x^2+y^2=1$. Điều này có nghĩa là mặt phẳng cắt paraboloid theo đường tròn $x^2+y^2=1$, nên khối nằm dưới paraboloid và trên hình tròn $D$ cho bởi $x^2+y^2\le1$ [xem Hình 7 và Hình 2(a)]. Trong tọa độ cực, $D$ được cho bởi $0\le r\le1$, $0\le\theta\le2\pi$. Vì $1-x^2-y^2=1-r^2$, thể tích là
+\[\begin{aligned}
+V&=\iint_D(1-x^2-y^2)\,dA=\int_0^{2\pi}\int_0^1(1-r^2)r\,dr\,d\theta\\
+&=\int_0^{2\pi}d\theta\int_0^1(r-r^3)\,dr
+=2\pi\left[\frac{r^2}2-\frac{r^4}4\right]_0^1=\frac\pi2.
+\end{aligned}\]
+\fig[.34]{fig07}{Hình 7. Khối nằm dưới paraboloid và trên hình tròn $D$.}
+Trong Ví dụ 3, nếu dùng tọa độ Descartes thay cho tọa độ cực, ta sẽ có
+\[V=\iint_D(1-x^2-y^2)\,dA
+=\int_{-1}^1\int_{-\sqrt{1-x^2}}^{\sqrt{1-x^2}}(1-x^2-y^2)\,dy\,dx,\]
+tích phân này không dễ tính vì đòi hỏi tìm $\int(1-x^2)^{3/2}\,dx$.
+
+Những điều vừa thực hiện có thể mở rộng cho loại miền phức tạp hơn ở Hình 8. Miền này tương tự các miền loại II mô tả bằng tọa độ Descartes đã xét trong §15.2. Thật vậy, kết hợp Công thức 2 của mục này với Công thức 15.2.4, ta được công thức sau.
+\fig[.38]{fig08}{Hình 8. $D=\{(r,\theta)\mid\alpha\le\theta\le\beta,\ h_1(\theta)\le r\le h_2(\theta)\}$.}
+\Needspace{10\baselineskip}\textbf{3.} Nếu $f$ liên tục trên một miền cực có dạng
+\[D=\{(r,\theta)\mid\alpha\le\theta\le\beta,\ h_1(\theta)\le r\le h_2(\theta)\},\]
+thì
+\[\iint_D f(x,y)\,dA=\int_\alpha^\beta\int_{h_1(\theta)}^{h_2(\theta)} f(r\cos\theta,r\sin\theta)\,r\,dr\,d\theta.\tag{3}\]
+Đặc biệt, lấy $f(x,y)=1$, $h_1(\theta)=0$ và $h_2(\theta)=h(\theta)$ trong công thức này, ta thấy diện tích miền $D$ giới hạn bởi $\theta=\alpha$, $\theta=\beta$ và $r=h(\theta)$ là
+\[\begin{aligned}
+A(D)&=\iint_D1\,dA=\int_\alpha^\beta\int_0^{h(\theta)}r\,dr\,d\theta\\
+&=\int_\alpha^\beta\left[\frac{r^2}2\right]_0^{h(\theta)}d\theta
+=\int_\alpha^\beta\frac12[h(\theta)]^2\,d\theta,
+\end{aligned}\]
+phù hợp với Công thức 10.4.3.
+
+\ex{4} Dùng tích phân kép tìm diện tích giới hạn bởi một cánh của đường hoa hồng bốn cánh $r=\cos2\theta$.
+\sol Từ hình phác họa đường cong ở Hình 9, ta thấy một cánh được cho bởi miền
+\[D=\{(r,\theta)\mid-\pi/4\le\theta\le\pi/4,\ 0\le r\le\cos2\theta\}.\]
+\fig[.36]{fig09}{Hình 9. Một cánh của đường hoa hồng $r=\cos2\theta$.}
+Do đó diện tích là
+\[\begin{aligned}
+A(D)&=\iint_DdA=\int_{-\pi/4}^{\pi/4}\int_0^{\cos2\theta}r\,dr\,d\theta\\
+&=\int_{-\pi/4}^{\pi/4}\left[\tfrac12r^2\right]_0^{\cos2\theta}d\theta
+=\frac12\int_{-\pi/4}^{\pi/4}\cos^22\theta\,d\theta\\
+&=\frac14\int_{-\pi/4}^{\pi/4}(1+\cos4\theta)\,d\theta
+=\frac14\left[\theta+\frac14\sin4\theta\right]_{-\pi/4}^{\pi/4}=\frac\pi8.
+\end{aligned}\]
+
+\ex{5} Tìm thể tích khối nằm dưới paraboloid $z=x^2+y^2$, trên mặt phẳng $xy$, và bên trong mặt trụ $x^2+y^2=2x$.
+\sol Khối nằm trên hình tròn $D$ có đường biên là đường tròn $x^2+y^2=2x$, hay sau khi hoàn thành bình phương,
+\[(x-1)^2+y^2=1.\]
+(Xem Hình 10 và 11.)
+\fig[.32]{fig10}{Hình 10. Hình tròn $D$ có đường biên $r=2\cos\theta$.}
+\fig[.40]{fig11}{Hình 11. Khối nằm dưới paraboloid và bên trong mặt trụ.}
+Trong tọa độ cực, $x^2+y^2=r^2$ và $x=r\cos\theta$, nên đường tròn biên $x^2+y^2=2x$ trở thành $r^2=2r\cos\theta$, hay $r=2\cos\theta$. Vì vậy, hình tròn $D$ được cho bởi
+\[D=\{(r,\theta)\mid-\pi/2\le\theta\le\pi/2,\ 0\le r\le2\cos\theta\},\]
+và theo Công thức 3,
+\[\begin{aligned}
+V&=\iint_D(x^2+y^2)\,dA
+=\int_{-\pi/2}^{\pi/2}\int_0^{2\cos\theta}r^2r\,dr\,d\theta\\
+&=\int_{-\pi/2}^{\pi/2}\left[\frac{r^4}4\right]_0^{2\cos\theta}d\theta
+=4\int_{-\pi/2}^{\pi/2}\cos^4\theta\,d\theta\\
+&=8\int_0^{\pi/2}\cos^4\theta\,d\theta
+=8\int_0^{\pi/2}\left(\frac{1+\cos2\theta}2\right)^2d\theta\\
+&=2\int_0^{\pi/2}\left[1+2\cos2\theta+\frac12(1+\cos4\theta)\right]d\theta\\
+&=2\left[\frac32\theta+\sin2\theta+\frac18\sin4\theta\right]_0^{\pi/2}
+=2\left(\frac32\right)\left(\frac\pi2\right)=\frac{3\pi}2.
+\end{aligned}\]
+
+\clearpage
+\section*{15.3 — Bài tập}
+\group{1–6.} Miền $R$ được cho trong hình. Hãy quyết định nên dùng tọa độ cực hay tọa độ Descartes, và viết $\iint_Rf(x,y)\,dA$ thành một tích phân lặp, trong đó $f$ là hàm liên tục tùy ý trên $R$.
+\Needspace{15\baselineskip}\bt{1}
+\fig[.34]{ex01}{Miền $R$ ở Bài 1.}
+\Needspace{15\baselineskip}\bt{2}
+\fig[.34]{ex02}{Miền $R$ ở Bài 2.}
+\Needspace{15\baselineskip}\bt{3}
+\fig[.34]{ex03}{Miền $R$ ở Bài 3.}
+\Needspace{15\baselineskip}\bt{4}
+\fig[.34]{ex04}{Miền $R$ ở Bài 4.}
+\Needspace{15\baselineskip}\bt{5}
+\fig[.34]{ex05}{Miền $R$ ở Bài 5.}
+\Needspace{15\baselineskip}\bt{6}
+\fig[.34]{ex06}{Miền $R$ ở Bài 6.}
+
+\group{7–8.} Phác họa miền có diện tích được cho bởi tích phân và tính tích phân đó.
+\bt{7} $\displaystyle\int_{\pi/4}^{3\pi/4}\int_1^2r\,dr\,d\theta$.
+\bt{8} $\displaystyle\int_{\pi/2}^\pi\int_0^{2\sin\theta}r\,dr\,d\theta$.
+
+\group{9–16.} Tính tích phân đã cho bằng cách đổi sang tọa độ cực.
+\bt{9} $\iint_Dx^2y\,dA$, trong đó $D$ là nửa trên của hình tròn tâm tại gốc tọa độ, bán kính bằng $5$.
+\bt{10} $\iint_R(2x-y)\,dA$, trong đó $R$ là miền trong góc phần tư thứ nhất, giới hạn bởi đường tròn $x^2+y^2=4$ và các đường thẳng $x=0$, $y=x$.
+\bt{11} $\iint_R\sin(x^2+y^2)\,dA$, trong đó $R$ là miền trong góc phần tư thứ nhất, nằm giữa các đường tròn tâm tại gốc tọa độ, bán kính lần lượt bằng $1$ và $3$.
+\bt{12} $\displaystyle\iint_R\frac{y^2}{x^2+y^2}\,dA$, trong đó $R$ là miền nằm giữa các đường tròn $x^2+y^2=a^2$ và $x^2+y^2=b^2$, với $0<a<b$.
+\bt{13} $\iint_De^{-x^2-y^2}\,dA$, trong đó $D$ là miền giới hạn bởi nửa đường tròn $x=\sqrt{4-y^2}$ và trục $y$.
+\bt{14} $\displaystyle\iint_D\cos\sqrt{x^2+y^2}\,dA$, trong đó $D$ là hình tròn tâm tại gốc tọa độ, bán kính bằng $2$.
+\bt{15} $\iint_R\arctan(y/x)\,dA$, trong đó $R=\{(x,y)\mid1\le x^2+y^2\le4,\ 0\le y\le x\}$.
+\bt{16} $\iint_Dx\,dA$, trong đó $D$ là miền trong góc phần tư thứ nhất, nằm giữa các đường tròn $x^2+y^2=4$ và $x^2+y^2=2x$.
+
+\group{17–22.} Dùng tích phân kép tìm diện tích miền $D$.
+\Needspace{15\baselineskip}\bt{17}
+\fig[.36]{ex17}{Miền $D$ ở Bài 17.}
+\Needspace{15\baselineskip}\bt{18}
+\fig[.34]{ex18}{Miền $D$ ở Bài 18.}
+\Needspace{15\baselineskip}\bt{19}
+\fig[.36]{ex19}{Miền $D$ ở Bài 19.}
+\Needspace{15\baselineskip}\bt{20}
+\fig[.36]{ex20}{Miền $D$ ở Bài 20.}
+\bt{21} $D$ là cánh của đường hoa hồng $r=\sin3\theta$ nằm trong góc phần tư thứ nhất.
+\bt{22} $D$ là miền nằm trong đường tròn $(x-1)^2+y^2=1$ và ngoài đường tròn $x^2+y^2=1$.
+
+\group{23–24.} (a) Thiết lập một tích phân lặp trong tọa độ cực biểu diễn thể tích khối nằm dưới mặt đã cho và trên miền $D$. (b) Tính tích phân lặp để tìm thể tích khối.
+\Needspace{15\baselineskip}\bt{23}
+\fig[.46]{ex23}{Mặt $z=1+xy$ và miền $D$ ở Bài 23.}
+\Needspace{15\baselineskip}\bt{24}
+\fig[.42]{ex24}{Mặt $z=x^2+y^2$ và miền $D$ ở Bài 24.}
+
+\group{25–28.} (a) Thiết lập một tích phân lặp trong tọa độ cực biểu diễn thể tích khối nằm dưới đồ thị hàm đã cho và trên miền $D$. (b) Tính tích phân lặp để tìm thể tích khối.
+\Needspace{15\baselineskip}\bt{25} $f(x,y)=y$.
+\fig[.34]{ex25}{Miền $D$ ở Bài 25.}
+\Needspace{15\baselineskip}\bt{26} $f(x,y)=xy^2$.
+\fig[.34]{ex26}{Miền $D$ ở Bài 26.}
+\Needspace{15\baselineskip}\bt{27} $f(x,y)=x$.
+\fig[.30]{ex27}{Miền $D$ ở Bài 27.}
+\Needspace{15\baselineskip}\bt{28} $f(x,y)=1$.
+\fig[.34]{ex28}{Miền $D$ ở Bài 28.}
+
+\group{29–37.} Dùng tọa độ cực tìm thể tích khối đã cho.
+\bt{29} Nằm dưới paraboloid $z=x^2+y^2$ và trên hình tròn $x^2+y^2\le25$.
+\bt{30} Nằm dưới mặt nón $z=\sqrt{x^2+y^2}$ và trên vành khăn $1\le x^2+y^2\le4$.
+\bt{31} Nằm dưới mặt phẳng $2x+y+z=4$ và trên hình tròn $x^2+y^2\le1$.
+\bt{32} Nằm trong mặt cầu $x^2+y^2+z^2=16$ và ngoài mặt trụ $x^2+y^2=4$.
+\bt{33} Khối cầu bán kính $a$.
+\bt{34} Trong góc phần tám thứ nhất, giới hạn bởi paraboloid $z=1+2x^2+2y^2$ và mặt phẳng $z=7$.
+\bt{35} Nằm trên mặt nón $z=\sqrt{x^2+y^2}$ và dưới mặt cầu $x^2+y^2+z^2=1$.
+\bt{36} Giới hạn bởi các paraboloid $z=6-x^2-y^2$ và $z=2x^2+2y^2$.
+\bt{37} Nằm bên trong cả mặt trụ $x^2+y^2=4$ và ellipsoid $4x^2+4y^2+z^2=64$.
+\bt{38} (a) Dùng một mũi khoan hình trụ có bán kính $r_1$ khoan một lỗ xuyên qua tâm khối cầu bán kính $r_2$. Tìm thể tích khối dạng vành còn lại.
+
+(b) Biểu diễn thể tích ở câu (a) theo chiều cao $h$ của khối dạng vành. Nhận thấy thể tích chỉ phụ thuộc $h$, không phụ thuộc $r_1$ hay $r_2$.
+
+\group{39–42.} Tính tích phân lặp bằng cách đổi sang tọa độ cực.
+\bt{39} $\displaystyle\int_0^2\int_0^{\sqrt{4-x^2}}e^{-x^2-y^2}\,dy\,dx$.
+\bt{40} $\displaystyle\int_0^a\int_{-\sqrt{a^2-y^2}}^{\sqrt{a^2-y^2}}(2x+y)\,dx\,dy$.
+\bt{41} $\displaystyle\int_0^{1/2}\int_{\sqrt3\,y}^{\sqrt{1-y^2}}xy^2\,dx\,dy$.
+\bt{42} $\displaystyle\int_0^2\int_0^{\sqrt{2x-x^2}}\sqrt{x^2+y^2}\,dy\,dx$.
+
+\group{43–44.} Biểu diễn tích phân kép thành một tích phân một biến theo $r$. Sau đó dùng máy tính cầm tay (hoặc máy tính) tính tích phân chính xác đến bốn chữ số thập phân.
+\bt{43} $\iint_De^{(x^2+y^2)^2}\,dA$, trong đó $D$ là hình tròn tâm tại gốc tọa độ, bán kính bằng $1$.
+\bt{44} $\displaystyle\iint_Dxy\sqrt{1+x^2+y^2}\,dA$, trong đó $D$ là phần của hình tròn $x^2+y^2\le1$ nằm trong góc phần tư thứ nhất.
+\bt{45} Một bể bơi hình tròn có đường kính $40$ foot. Độ sâu không đổi dọc theo các đường theo hướng đông–tây và tăng tuyến tính từ $2$ foot ở đầu phía nam lên $7$ foot ở đầu phía bắc. Tìm thể tích nước trong bể.
+\bt{46} Một vòi phun tưới nông nghiệp phân phối nước trong một vùng hình tròn bán kính $100$ foot. Tại điểm cách vòi phun $r$ foot, vòi cung cấp nước với độ sâu $e^{-r}$ foot mỗi giờ.
+
+(a) Nếu $0<R\le100$, tổng lượng nước cung cấp mỗi giờ cho miền bên trong đường tròn bán kính $R$, tâm tại vòi phun, là bao nhiêu?
+
+(b) Tìm một biểu thức cho lượng nước trung bình mỗi giờ trên mỗi foot vuông được cung cấp cho miền bên trong đường tròn bán kính $R$.
+\bt{47} Tìm giá trị trung bình của hàm $f(x,y)=1/\sqrt{x^2+y^2}$ trên miền vành khăn $a^2\le x^2+y^2\le b^2$, trong đó $0<a<b$.
+\bt{48} Gọi $D$ là hình tròn tâm tại gốc tọa độ, bán kính $a$. Khoảng cách trung bình từ các điểm trong $D$ đến gốc tọa độ bằng bao nhiêu?
+\bt{49} Dùng tọa độ cực gộp tổng
+\[\begin{aligned}
+&\int_{1/\sqrt2}^1\int_{\sqrt{1-x^2}}^{x}xy\,dy\,dx
++\int_1^{\sqrt2}\int_0^{x}xy\,dy\,dx\\
+&\qquad+\int_{\sqrt2}^2\int_0^{\sqrt{4-x^2}}xy\,dy\,dx
+\end{aligned}\]
+thành một tích phân kép. Sau đó tính tích phân kép đó.
+\bt{50} (a) Ta định nghĩa tích phân suy rộng (trên toàn mặt phẳng $\mathbb R^2$)
+\[\begin{aligned}
+I&=\iint_{\mathbb R^2}e^{-(x^2+y^2)}\,dA\\
+&=\int_{-\infty}^{\infty}\int_{-\infty}^{\infty}e^{-(x^2+y^2)}\,dy\,dx\\
+&=\lim_{a\to\infty}\iint_{D_a}e^{-(x^2+y^2)}\,dA,
+\end{aligned}\]
+trong đó $D_a$ là hình tròn bán kính $a$ và tâm tại gốc tọa độ. Chứng minh rằng
+\[\int_{-\infty}^{\infty}\int_{-\infty}^{\infty}e^{-(x^2+y^2)}\,dA=\pi.\]
+(b) Một định nghĩa tương đương của tích phân suy rộng ở câu (a) là
+\[\iint_{\mathbb R^2}e^{-(x^2+y^2)}\,dA=\lim_{a\to\infty}\iint_{S_a}e^{-(x^2+y^2)}\,dA,\]
+trong đó $S_a$ là hình vuông có các đỉnh $(\pm a,\pm a)$. Dùng điều này để chứng minh rằng
+\[\left(\int_{-\infty}^{\infty}e^{-x^2}\,dx\right)\left(\int_{-\infty}^{\infty}e^{-y^2}\,dy\right)=\pi.\]
+(c) Suy ra rằng
+\[\int_{-\infty}^{\infty}e^{-x^2}\,dx=\sqrt\pi.\]
+(d) Bằng phép đổi biến $t=\sqrt2\,x$, chứng minh rằng
+\[\int_{-\infty}^{\infty}e^{-x^2/2}\,dx=\sqrt{2\pi}.\]
+(Đây là một kết quả cơ bản trong xác suất và thống kê.)
+\bt{51} Dùng kết quả của Bài 50(c) tính các tích phân sau.
+\[(a)\quad\int_0^\infty x^2e^{-x^2}\,dx;\qquad(b)\quad\int_0^\infty\sqrt x\,e^{-x}\,dx.\]
+
+\end{document}

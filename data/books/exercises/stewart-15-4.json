@@ -1,0 +1,144 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Điện tích phân bố trên hình chữ nhật <span class=\"math inline\">\\(0\\le x\\le5\\)</span>, <span class=\"math inline\">\\(2\\le y\\le5\\)</span> sao cho mật độ điện tích tại <span class=\"math inline\">\\((x,y)\\)</span> là <span class=\"math inline\">\\(\\sigma(x,y)=2x+4y\\)</span> (tính bằng coulomb trên mét vuông). Tìm tổng điện tích trên hình chữ nhật.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Điện tích phân bố trên hình tròn <span class=\"math inline\">\\(x^2+y^2\\le1\\)</span> sao cho mật độ điện tích tại <span class=\"math inline\">\\((x,y)\\)</span> là <span class=\"math inline\">\\(\\sigma(x,y)=\\sqrt{x^2+y^2}\\)</span> (tính bằng coulomb trên mét vuông). Tìm tổng điện tích trên hình tròn.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–4):</em> Hình vẽ cho một tấm được tô màu theo hàm mật độ đã cho: màu càng đậm thì mật độ càng lớn. Ước lượng vị trí khối tâm của tấm, rồi tính chính xác vị trí đó.</p>\n<p><span class=\"math inline\">\\(\\rho(x,y)=x^2\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-4-7d07e89a/ex03.png\" alt=\"image\" /><br />\nTấm và mật độ ở Bài 3.</p>\n</div>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–4):</em> Hình vẽ cho một tấm được tô màu theo hàm mật độ đã cho: màu càng đậm thì mật độ càng lớn. Ước lượng vị trí khối tâm của tấm, rồi tính chính xác vị trí đó.</p>\n<p><span class=\"math inline\">\\(\\rho(x,y)=xy\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-15-4-7d07e89a/ex04.png\" alt=\"image\" /><br />\nTấm và mật độ ở Bài 4.</p>\n</div>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm khối lượng và khối tâm của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span> và có hàm mật độ <span class=\"math inline\">\\(\\rho\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(D=\\{(x,y)\\mid1\\le x\\le3,\\ 1\\le y\\le4\\}\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=ky^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm khối lượng và khối tâm của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span> và có hàm mật độ <span class=\"math inline\">\\(\\rho\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(D=\\{(x,y)\\mid0\\le x\\le a,\\ 0\\le y\\le b\\}\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=1+x^2+y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm khối lượng và khối tâm của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span> và có hàm mật độ <span class=\"math inline\">\\(\\rho\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(D\\)</span> là miền tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((2,1)\\)</span>, <span class=\"math inline\">\\((0,3)\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=x+y\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm khối lượng và khối tâm của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span> và có hàm mật độ <span class=\"math inline\">\\(\\rho\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(D\\)</span> là miền tam giác giới hạn bởi các đường thẳng <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=2x\\)</span>, <span class=\"math inline\">\\(x+2y=1\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=x\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm khối lượng và khối tâm của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span> và có hàm mật độ <span class=\"math inline\">\\(\\rho\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=1-x^2\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=ky\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm khối lượng và khối tâm của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span> và có hàm mật độ <span class=\"math inline\">\\(\\rho\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=x+2\\)</span>, <span class=\"math inline\">\\(y=x^2\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=kx^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm khối lượng và khối tâm của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span> và có hàm mật độ <span class=\"math inline\">\\(\\rho\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(D\\)</span> giới hạn bởi các đường <span class=\"math inline\">\\(y=e^{-x}\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(x=1\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=xy\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Tìm khối lượng và khối tâm của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span> và có hàm mật độ <span class=\"math inline\">\\(\\rho\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(D\\)</span> giới hạn bởi <span class=\"math inline\">\\(y=0\\)</span> và <span class=\"math inline\">\\(y=\\cos x\\)</span>, với <span class=\"math inline\">\\(-\\pi/2\\le x\\le\\pi/2\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=y\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>Một tấm chiếm phần của hình tròn <span class=\"math inline\">\\(x^2+y^2\\le1\\)</span> trong góc phần tư thứ nhất. Tìm khối tâm nếu mật độ tại mỗi điểm tỉ lệ thuận với khoảng cách đến trục <span class=\"math inline\">\\(x\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p>Tìm khối tâm của tấm ở Bài 13 nếu mật độ tại mỗi điểm tỉ lệ thuận với bình phương khoảng cách đến gốc tọa độ.</p>\n<p><em>Dữ kiện Bài 13:</em> Tấm chiếm phần của hình tròn <span class=\"math inline\">\\(x^2+y^2\\le1\\)</span> trong góc phần tư thứ nhất.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p>Biên của một tấm gồm hai nửa đường tròn <span class=\"math inline\">\\(y=\\sqrt{1-x^2}\\)</span>, <span class=\"math inline\">\\(y=\\sqrt{4-x^2}\\)</span> và các đoạn của trục <span class=\"math inline\">\\(x\\)</span> nối chúng. Tìm khối tâm nếu mật độ tại mỗi điểm tỉ lệ thuận với khoảng cách đến gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p>Tìm khối tâm của tấm ở Bài 15 nếu mật độ tại mỗi điểm tỉ lệ nghịch với khoảng cách đến gốc tọa độ.</p>\n<p><em>Dữ kiện Bài 15:</em> Biên của tấm gồm hai nửa đường tròn <span class=\"math inline\">\\(y=\\sqrt{1-x^2}\\)</span>, <span class=\"math inline\">\\(y=\\sqrt{4-x^2}\\)</span> và các đoạn của trục <span class=\"math inline\">\\(x\\)</span> nối chúng.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p>Tìm khối tâm của một tấm dạng tam giác vuông cân có hai cạnh góc vuông dài <span class=\"math inline\">\\(a\\)</span>, nếu mật độ tại mỗi điểm tỉ lệ thuận với bình phương khoảng cách đến đỉnh đối diện cạnh huyền.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p>Một tấm chiếm miền nằm trong đường tròn <span class=\"math inline\">\\(x^2+y^2=2y\\)</span> nhưng ngoài đường tròn <span class=\"math inline\">\\(x^2+y^2=1\\)</span>. Tìm khối tâm nếu mật độ tại mỗi điểm tỉ lệ nghịch với khoảng cách đến gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p>Tìm các mômen quán tính <span class=\"math inline\">\\(I_x\\)</span>, <span class=\"math inline\">\\(I_y\\)</span>, <span class=\"math inline\">\\(I_0\\)</span> của tấm trong Bài 5.</p>\n<p><em>Dữ kiện Bài 5:</em> <span class=\"math inline\">\\(D=\\{(x,y)\\mid1\\le x\\le3,\\ 1\\le y\\le4\\}\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=ky^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p>Tìm các mômen quán tính <span class=\"math inline\">\\(I_x\\)</span>, <span class=\"math inline\">\\(I_y\\)</span>, <span class=\"math inline\">\\(I_0\\)</span> của tấm trong Bài 8.</p>\n<p><em>Dữ kiện Bài 8:</em> <span class=\"math inline\">\\(D\\)</span> là miền tam giác giới hạn bởi các đường thẳng <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=2x\\)</span>, <span class=\"math inline\">\\(x+2y=1\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=x\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p>Tìm các mômen quán tính <span class=\"math inline\">\\(I_x\\)</span>, <span class=\"math inline\">\\(I_y\\)</span>, <span class=\"math inline\">\\(I_0\\)</span> của tấm trong Bài 17.</p>\n<p><em>Dữ kiện Bài 17:</em> Tấm là tam giác vuông cân có hai cạnh góc vuông dài <span class=\"math inline\">\\(a\\)</span>. Mật độ tỉ lệ thuận với bình phương khoảng cách đến đỉnh góc vuông.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p>Xét một cánh quạt hình vuông cạnh dài <span class=\"math inline\">\\(2\\)</span>, có góc dưới bên trái đặt tại gốc tọa độ. Nếu mật độ cánh quạt là <span class=\"math inline\">\\(\\rho(x,y)=1+0{,}1x\\)</span>, thì quay cánh quanh trục <span class=\"math inline\">\\(x\\)</span> hay quanh trục <span class=\"math inline\">\\(y\\)</span> khó hơn?</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–26):</em> Một tấm có mật độ không đổi <span class=\"math inline\">\\(\\rho(x,y)=\\rho\\)</span> chiếm miền đã cho. Tìm các mômen quán tính <span class=\"math inline\">\\(I_x\\)</span>, <span class=\"math inline\">\\(I_y\\)</span> và các bán kính quán tính <span class=\"math inline\">\\(\\bar{\\bar x}\\)</span>, <span class=\"math inline\">\\(\\bar{\\bar y}\\)</span>.</p>\n<p>Hình chữ nhật <span class=\"math inline\">\\(0\\le x\\le b\\)</span>, <span class=\"math inline\">\\(0\\le y\\le h\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–26):</em> Một tấm có mật độ không đổi <span class=\"math inline\">\\(\\rho(x,y)=\\rho\\)</span> chiếm miền đã cho. Tìm các mômen quán tính <span class=\"math inline\">\\(I_x\\)</span>, <span class=\"math inline\">\\(I_y\\)</span> và các bán kính quán tính <span class=\"math inline\">\\(\\bar{\\bar x}\\)</span>, <span class=\"math inline\">\\(\\bar{\\bar y}\\)</span>.</p>\n<p>Tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((b,0)\\)</span>, <span class=\"math inline\">\\((0,h)\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (23–26):</em> Một tấm có mật độ không đổi <span class=\"math inline\">\\(\\rho(x,y)=\\rho\\)</span> chiếm miền đã cho. Tìm các mômen quán tính <span class=\"math inline\">\\(I_x\\)</span>, <span class=\"math inline\">\\(I_y\\)</span> và các bán kính quán tính <span class=\"math inline\">\\(\\bar{\\bar x}\\)</span>, <span class=\"math inline\">\\(\\bar{\\bar y}\\)</span>.</p>\n<p>Phần của hình tròn <span class=\"math inline\">\\(x^2+y^2\\le a^2\\)</span> trong góc phần tư thứ nhất.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (23–26):</em> Một tấm có mật độ không đổi <span class=\"math inline\">\\(\\rho(x,y)=\\rho\\)</span> chiếm miền đã cho. Tìm các mômen quán tính <span class=\"math inline\">\\(I_x\\)</span>, <span class=\"math inline\">\\(I_y\\)</span> và các bán kính quán tính <span class=\"math inline\">\\(\\bar{\\bar x}\\)</span>, <span class=\"math inline\">\\(\\bar{\\bar y}\\)</span>.</p>\n<p>Miền dưới đường cong <span class=\"math inline\">\\(y=\\sin x\\)</span> từ <span class=\"math inline\">\\(x=0\\)</span> đến <span class=\"math inline\">\\(x=\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (27–28):</em> Dùng hệ đại số máy tính tìm khối lượng, khối tâm và các mômen quán tính của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span>, có hàm mật độ đã cho.</p>\n<p><span class=\"math inline\">\\(D\\)</span> giới hạn bởi cánh bên phải của đường hoa hồng bốn cánh <span class=\"math inline\">\\(r=\\cos2\\theta\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=x^2+y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (27–28):</em> Dùng hệ đại số máy tính tìm khối lượng, khối tâm và các mômen quán tính của tấm chiếm miền <span class=\"math inline\">\\(D\\)</span>, có hàm mật độ đã cho.</p>\n<p><span class=\"math inline\">\\(D=\\{(x,y)\\mid0\\le y\\le xe^{-x},\\ 0\\le x\\le2\\}\\)</span>; <span class=\"math inline\">\\(\\rho(x,y)=x^2y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p>Hàm mật độ đồng thời của cặp biến ngẫu nhiên <span class=\"math inline\">\\(X\\)</span>, <span class=\"math inline\">\\(Y\\)</span> là <span class=\"math display\">\\[f(x,y)=\\begin{cases}Cx(1+y),&amp;\\text{nếu }0\\le x\\le1,\\ 0\\le y\\le2,\\\\0,&amp;\\text{trong các trường hợp khác}.\\end{cases}\\]</span> (a) Tìm giá trị hằng số <span class=\"math inline\">\\(C\\)</span>.</p>\n<p>(b) Tìm <span class=\"math inline\">\\(P(X\\le1,Y\\le1)\\)</span>.</p>\n<p>(c) Tìm <span class=\"math inline\">\\(P(X+Y\\le1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p>(a) Kiểm tra rằng <span class=\"math display\">\\[f(x,y)=\\begin{cases}4xy,&amp;\\text{nếu }0\\le x\\le1,\\ 0\\le y\\le1,\\\\0,&amp;\\text{trong các trường hợp khác}\\end{cases}\\]</span> là một hàm mật độ đồng thời.</p>\n<p>(b) Nếu <span class=\"math inline\">\\(X\\)</span>, <span class=\"math inline\">\\(Y\\)</span> có hàm mật độ đồng thời <span class=\"math inline\">\\(f\\)</span> ở câu (a), tìm: (i) <span class=\"math inline\">\\(P(X\\ge\\tfrac12)\\)</span>; (ii) <span class=\"math inline\">\\(P(X\\ge\\tfrac12,Y\\le\\tfrac12)\\)</span>.</p>\n<p>(c) Tìm kỳ vọng của <span class=\"math inline\">\\(X\\)</span> và <span class=\"math inline\">\\(Y\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(X\\)</span>, <span class=\"math inline\">\\(Y\\)</span> là các biến ngẫu nhiên có hàm mật độ đồng thời <span class=\"math display\">\\[f(x,y)=\\begin{cases}0{,}1e^{-(0{,}5x+0{,}2y)},&amp;\\text{nếu }x\\ge0,\\ y\\ge0,\\\\0,&amp;\\text{trong các trường hợp khác}.\\end{cases}\\]</span> (a) Kiểm tra rằng <span class=\"math inline\">\\(f\\)</span> thực sự là một hàm mật độ đồng thời.</p>\n<p>(b) Tìm các xác suất: (i) <span class=\"math inline\">\\(P(Y\\ge1)\\)</span>; (ii) <span class=\"math inline\">\\(P(X\\le2,Y\\le4)\\)</span>.</p>\n<p>(c) Tìm kỳ vọng của <span class=\"math inline\">\\(X\\)</span> và <span class=\"math inline\">\\(Y\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p>(a) Một chiếc đèn có hai bóng, mỗi bóng thuộc loại có tuổi thọ trung bình <span class=\"math inline\">\\(1000\\)</span> giờ. Giả sử có thể mô hình hóa xác suất hỏng của một bóng bằng hàm mật độ mũ với trung bình <span class=\"math inline\">\\(\\mu=1000\\)</span>, tìm xác suất để cả hai bóng đều hỏng trong vòng <span class=\"math inline\">\\(1000\\)</span> giờ.</p>\n<p>(b) Một chiếc đèn khác chỉ có một bóng cùng loại như ở câu (a). Nếu một bóng cháy và được thay bằng một bóng cùng loại, tìm xác suất để hai bóng hỏng trong tổng thời gian <span class=\"math inline\">\\(1000\\)</span> giờ.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(X\\)</span>, <span class=\"math inline\">\\(Y\\)</span> là các biến ngẫu nhiên độc lập, trong đó <span class=\"math inline\">\\(X\\)</span> có phân phối chuẩn với trung bình <span class=\"math inline\">\\(45\\)</span>, độ lệch chuẩn <span class=\"math inline\">\\(0{,}5\\)</span>, và <span class=\"math inline\">\\(Y\\)</span> có phân phối chuẩn với trung bình <span class=\"math inline\">\\(20\\)</span>, độ lệch chuẩn <span class=\"math inline\">\\(0{,}1\\)</span>. Tính tích phân kép bằng phương pháp số để tìm các xác suất sau, chính xác đến ba chữ số thập phân.</p>\n<p>(a) <span class=\"math inline\">\\(P(40\\le X\\le50,\\ 20\\le Y\\le25)\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(P(4(X-45)^2+100(Y-20)^2\\le2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Xavier và Yolanda đều kết thúc buổi học lúc <span class=\"math inline\">\\(12\\)</span> giờ trưa và đồng ý gặp nhau mỗi ngày sau giờ học. Họ đến quán cà phê độc lập với nhau. Thời điểm đến của Xavier là <span class=\"math inline\">\\(X\\)</span>, của Yolanda là <span class=\"math inline\">\\(Y\\)</span>, trong đó <span class=\"math inline\">\\(X\\)</span>, <span class=\"math inline\">\\(Y\\)</span> tính bằng phút sau <span class=\"math inline\">\\(12\\)</span> giờ trưa. Các hàm mật độ riêng là <span class=\"math display\">\\[f_1(x)=\\begin{cases}e^{-x},&amp;\\text{nếu }x\\ge0,\\\\0,&amp;\\text{nếu }x&lt;0,\\end{cases}\\qquad\nf_2(y)=\\begin{cases}\\tfrac1{50}y,&amp;\\text{nếu }0\\le y\\le10,\\\\0,&amp;\\text{trong các trường hợp khác}.\\end{cases}\\]</span> (Xavier đến sau <span class=\"math inline\">\\(12\\)</span> giờ và có khả năng đến sớm cao hơn đến muộn. Yolanda luôn đến trước hoặc đúng <span class=\"math inline\">\\(12\\)</span> giờ <span class=\"math inline\">\\(10\\)</span> phút và có khả năng đến muộn cao hơn đến sớm.) Sau khi đến, Yolanda sẽ chờ Xavier tối đa nửa giờ, nhưng Xavier không chờ cô. Tìm xác suất để họ gặp nhau.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Khi nghiên cứu sự lây lan của một dịch bệnh, ta giả sử xác suất một người nhiễm bệnh truyền bệnh cho một người chưa nhiễm là hàm của khoảng cách giữa họ. Xét một thành phố hình tròn bán kính <span class=\"math inline\">\\(10\\)</span> dặm, dân cư phân bố đều. Với một người chưa nhiễm ở điểm cố định <span class=\"math inline\">\\(A(x_0,y_0)\\)</span>, giả sử hàm xác suất là <span class=\"math display\">\\[f(P)=\\frac1{20}[20-d(P,A)],\\]</span> trong đó <span class=\"math inline\">\\(d(P,A)\\)</span> là khoảng cách giữa <span class=\"math inline\">\\(P\\)</span> và <span class=\"math inline\">\\(A\\)</span>.</p>\n<p>(a) Giả sử mức phơi nhiễm của một người với bệnh là tổng các xác suất bị lây bệnh từ tất cả thành viên của dân cư. Giả sử người nhiễm phân bố đều trong toàn thành phố, với <span class=\"math inline\">\\(k\\)</span> người nhiễm trên mỗi dặm vuông. Tìm một tích phân kép biểu diễn mức phơi nhiễm của người sống tại <span class=\"math inline\">\\(A\\)</span>.</p>\n<p>(b) Tính tích phân khi <span class=\"math inline\">\\(A\\)</span> là tâm thành phố và khi <span class=\"math inline\">\\(A\\)</span> nằm trên rìa thành phố. Bạn muốn sống ở đâu hơn?</p>\n"
+    }
+  ]
+}

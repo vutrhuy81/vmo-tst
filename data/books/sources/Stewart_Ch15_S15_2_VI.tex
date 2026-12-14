@@ -1,0 +1,334 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; §15.2}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small §15.2}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§15.2 — Tích phân kép trên miền tổng quát}
+Đối với tích phân một biến, miền lấy tích phân luôn là một đoạn. Nhưng đối với tích phân kép, ta muốn lấy tích phân của một hàm không chỉ trên hình chữ nhật mà còn trên những miền có hình dạng tổng quát hơn.
+
+\subsection*{Miền tổng quát}
+Xét một miền tổng quát $D$ như miền minh họa ở Hình 1. Giả sử $D$ là một \textbf{miền bị chặn}, nghĩa là có thể đặt $D$ bên trong một miền hình chữ nhật $R$ như ở Hình 2. Để lấy tích phân của hàm $f$ trên $D$, ta định nghĩa một hàm mới $F$, có miền xác định là $R$, bởi
+\[F(x,y)=\begin{cases}f(x,y),&\text{nếu }(x,y)\text{ thuộc }D,\\0,&\text{nếu }(x,y)\text{ thuộc }R\text{ nhưng không thuộc }D.\end{cases}\tag{1}\]
+\fig[.36]{fig01}{Hình 1. Miền tổng quát $D$.}
+\fig[.36]{fig02}{Hình 2. Miền $D$ nằm trong hình chữ nhật $R$.}
+Nếu $F$ khả tích trên $R$, ta định nghĩa \textbf{tích phân kép của $f$ trên $D$} bởi
+\[\iint_D f(x,y)\,dA=\iint_R F(x,y)\,dA,\tag{2}\]
+trong đó $F$ được cho bởi Phương trình 1.
+
+Định nghĩa 2 có nghĩa vì $R$ là hình chữ nhật, nên $\iint_R F(x,y)\,dA$ đã được định nghĩa trong §15.1. Cách làm này hợp lý vì $F(x,y)=0$ khi $(x,y)$ nằm ngoài $D$, do đó các giá trị ấy không đóng góp vào tích phân. Điều này cũng có nghĩa là việc chọn hình chữ nhật $R$ nào không quan trọng, miễn là $R$ chứa $D$.
+
+Khi $f(x,y)\ge0$, ta vẫn có thể hiểu $\iint_D f(x,y)\,dA$ là thể tích khối nằm trên $D$ và dưới mặt $z=f(x,y)$ (đồ thị của $f$). Có thể thấy điều này bằng cách so sánh đồ thị của $f$ và $F$ ở Hình 3 và 4, đồng thời nhớ rằng $\iint_R F(x,y)\,dA$ là thể tích dưới đồ thị của $F$.
+\fig[.38]{fig03}{Hình 3. Đồ thị của $f$ trên $D$.}
+\fig[.38]{fig04}{Hình 4. Đồ thị của hàm mở rộng $F$ trên $R$.}
+Hình 4 cũng cho thấy $F$ có thể gián đoạn tại những điểm trên biên của $D$. Tuy nhiên, nếu $f$ liên tục trên $D$ và đường biên của $D$ “đủ tốt” (theo một nghĩa nằm ngoài phạm vi cuốn sách này), thì có thể chứng minh rằng $\iint_R F(x,y)\,dA$ tồn tại, và do đó $\iint_D f(x,y)\,dA$ tồn tại. Đặc biệt, điều này đúng với hai loại miền sau.
+
+Một miền phẳng $D$ được gọi là \textbf{miền loại I} nếu nó nằm giữa đồ thị của hai hàm liên tục theo $x$, tức là
+\[D=\{(x,y)\mid a\le x\le b,\ g_1(x)\le y\le g_2(x)\},\]
+trong đó $g_1$ và $g_2$ liên tục trên $[a,b]$. Hình 5 cho một số ví dụ về miền loại I.
+\fig[.97]{fig05}{Hình 5. Một số miền loại I.}
+\textbf{Chú ý.} Đối với miền loại I, các hàm $g_1$ và $g_2$ phải liên tục nhưng không nhất thiết được xác định bởi một công thức duy nhất. Chẳng hạn, ở miền thứ ba trong Hình 5, $g_2$ là một hàm liên tục được cho bằng từng công thức trên từng phần.
+
+Để tính $\iint_D f(x,y)\,dA$ khi $D$ là miền loại I, ta chọn hình chữ nhật $R=[a,b]\times[c,d]$ chứa $D$ như ở Hình 6, và lấy $F$ là hàm cho bởi Phương trình 1; nghĩa là $F$ trùng với $f$ trên $D$ và bằng $0$ ngoài $D$. Theo định lý Fubini,
+\[\iint_D f(x,y)\,dA=\iint_R F(x,y)\,dA=\int_a^b\int_c^d F(x,y)\,dy\,dx.\]
+\fig[.37]{fig06}{Hình 6. Miền loại I $D$ trong hình chữ nhật $R$.}
+Nhận thấy $F(x,y)=0$ nếu $y<g_1(x)$ hoặc $y>g_2(x)$, vì khi đó $(x,y)$ nằm ngoài $D$. Do đó
+\[\int_c^d F(x,y)\,dy=\int_{g_1(x)}^{g_2(x)}F(x,y)\,dy=\int_{g_1(x)}^{g_2(x)}f(x,y)\,dy,\]
+vì $F(x,y)=f(x,y)$ khi $g_1(x)\le y\le g_2(x)$. Như vậy, ta có công thức sau để tính tích phân kép bằng tích phân lặp.
+
+\textbf{3.} Nếu $f$ liên tục trên miền loại I $D$ được mô tả bởi
+\[D=\{(x,y)\mid a\le x\le b,\ g_1(x)\le y\le g_2(x)\},\]
+thì
+\[\iint_D f(x,y)\,dA=\int_a^b\int_{g_1(x)}^{g_2(x)}f(x,y)\,dy\,dx.\tag{3}\]
+Tích phân ở vế phải của (3) là một tích phân lặp tương tự các tích phân đã xét trong §15.1, chỉ khác là trong tích phân bên trong, ta xem $x$ là hằng số không chỉ trong $f(x,y)$ mà cả trong các cận tích phân $g_1(x)$ và $g_2(x)$.
+
+Ta cũng xét các miền phẳng \textbf{loại II}, có thể biểu diễn dưới dạng
+\[D=\{(x,y)\mid c\le y\le d,\ h_1(y)\le x\le h_2(y)\},\]
+trong đó $h_1$ và $h_2$ liên tục. Hình 7 minh họa ba miền như vậy.
+\fig[.97]{fig07}{Hình 7. Một số miền loại II.}
+Bằng phương pháp tương tự phương pháp thiết lập (3), ta có thể chứng minh kết quả sau.
+
+\textbf{4.} Nếu $f$ liên tục trên miền loại II $D$ được mô tả bởi
+\[D=\{(x,y)\mid c\le y\le d,\ h_1(y)\le x\le h_2(y)\},\]
+thì
+\[\iint_D f(x,y)\,dA=\int_c^d\int_{h_1(y)}^{h_2(y)}f(x,y)\,dx\,dy.\tag{4}\]
+
+\ex{1} Tính $\iint_D(x+2y)\,dA$, trong đó $D$ là miền giới hạn bởi hai parabola $y=2x^2$ và $y=1+x^2$.
+\sol Hai parabola cắt nhau khi $2x^2=1+x^2$, tức là $x^2=1$, nên $x=\pm1$. Miền $D$ được phác họa ở Hình 8 là miền loại I nhưng không phải miền loại II, và ta có thể viết
+\[D=\{(x,y)\mid-1\le x\le1,\ 2x^2\le y\le1+x^2\}.\]
+\fig[.38]{fig08}{Hình 8. Miền nằm giữa hai parabola trong Ví dụ 1.}
+Vì biên dưới là $y=2x^2$ và biên trên là $y=1+x^2$, Phương trình 3 cho
+\[\begin{aligned}
+\iint_D(x+2y)\,dA&=\int_{-1}^1\int_{2x^2}^{1+x^2}(x+2y)\,dy\,dx\\
+&=\int_{-1}^1[xy+y^2]_{y=2x^2}^{y=1+x^2}\,dx\\
+&=\int_{-1}^1[x(1+x^2)+(1+x^2)^2-x(2x^2)-(2x^2)^2]\,dx\\
+&=\int_{-1}^1(-3x^4-x^3+2x^2+x+1)\,dx\\
+&=\left[-\frac{3x^5}{5}-\frac{x^4}{4}+\frac{2x^3}{3}+\frac{x^2}{2}+x\right]_{-1}^1=\frac{32}{15}.
+\end{aligned}\]
+\textbf{Chú ý.} Khi thiết lập tích phân kép như trong Ví dụ 1, việc vẽ hình là rất cần thiết. Thường nên vẽ một mũi tên thẳng đứng như ở Hình 8. Khi đó, có thể đọc các cận của tích phân bên trong từ hình: mũi tên bắt đầu tại biên dưới $y=g_1(x)$, cho cận dưới, và kết thúc tại biên trên $y=g_2(x)$, cho cận trên. Với miền loại II, mũi tên được vẽ nằm ngang từ biên trái sang biên phải.
+
+\ex{2} Tìm thể tích khối nằm dưới paraboloid $z=x^2+y^2$ và trên miền $D$ trong mặt phẳng $xy$, giới hạn bởi đường thẳng $y=2x$ và parabola $y=x^2$.
+\sol \textbf{Cách 1.} Từ Hình 9, ta thấy $D$ là miền loại I và
+\[D=\{(x,y)\mid0\le x\le2,\ x^2\le y\le2x\}.\]
+\fig[.34]{fig09}{Hình 9. $D$ được mô tả như miền loại I.}
+Do đó thể tích dưới $z=x^2+y^2$ và trên $D$ là
+\[\begin{aligned}
+V&=\iint_D(x^2+y^2)\,dA=\int_0^2\int_{x^2}^{2x}(x^2+y^2)\,dy\,dx\\
+&=\int_0^2\left[x^2y+\frac{y^3}{3}\right]_{y=x^2}^{y=2x}\,dx\\
+&=\int_0^2\left[x^2(2x)+\frac{(2x)^3}{3}-x^2x^2-\frac{(x^2)^3}{3}\right]dx\\
+&=\int_0^2\left(-\frac{x^6}{3}-x^4+\frac{14x^3}{3}\right)dx\\
+&=\left[-\frac{x^7}{21}-\frac{x^5}{5}+\frac{7x^4}{6}\right]_0^2=\frac{216}{35}.
+\end{aligned}\]
+\textbf{Cách 2.} Từ Hình 10, ta thấy cũng có thể viết $D$ dưới dạng miền loại II:
+\[D=\{(x,y)\mid0\le y\le4,\ \tfrac12y\le x\le\sqrt y\}.\]
+\fig[.34]{fig10}{Hình 10. $D$ được mô tả như miền loại II.}
+Vì vậy, một biểu thức khác của $V$ là
+\[\begin{aligned}
+V&=\iint_D(x^2+y^2)\,dA=\int_0^4\int_{y/2}^{\sqrt y}(x^2+y^2)\,dx\,dy\\
+&=\int_0^4\left[\frac{x^3}{3}+y^2x\right]_{x=y/2}^{x=\sqrt y}\,dy\\
+&=\int_0^4\left(\frac{y^{3/2}}3+y^{5/2}-\frac{y^3}{24}-\frac{y^3}2\right)dy\\
+&=\left[\frac{2}{15}y^{5/2}+\frac27y^{7/2}-\frac{13}{96}y^4\right]_0^4=\frac{216}{35}.
+\end{aligned}\]
+\fig[.40]{fig11}{Hình 11. Khối có thể tích được tính trong Ví dụ 2.}
+Hình 11 cho thấy khối có thể tích vừa tính trong Ví dụ 2. Khối nằm trên mặt phẳng $xy$, dưới paraboloid $z=x^2+y^2$, và giữa mặt phẳng $y=2x$ với mặt trụ parabol $y=x^2$.
+
+\ex{3} Tính $\iint_Dxy\,dA$, trong đó $D$ là miền giới hạn bởi đường thẳng $y=x-1$ và parabola $y^2=2x+6$.
+\sol Miền $D$ được vẽ ở Hình 12. Một lần nữa, $D$ vừa là miền loại I vừa là miền loại II, nhưng mô tả theo loại I phức tạp hơn vì biên dưới gồm hai phần. Vì vậy, ta chọn biểu diễn $D$ như miền loại II:
+\[D=\{(x,y)\mid-2\le y\le4,\ \tfrac12y^2-3\le x\le y+1\}.\]
+\fig[.90]{fig12}{Hình 12. (a) $D$ là miền loại I; (b) $D$ là miền loại II.}
+Khi đó, (4) cho
+\[\begin{aligned}
+\iint_Dxy\,dA&=\int_{-2}^4\int_{y^2/2-3}^{y+1}xy\,dx\,dy
+=\int_{-2}^4\left[\frac{x^2}2y\right]_{x=y^2/2-3}^{x=y+1}\,dy\\
+&=\frac12\int_{-2}^4 y\left[(y+1)^2-\left(\tfrac12y^2-3\right)^2\right]dy\\
+&=\frac12\int_{-2}^4\left(-\frac{y^5}4+4y^3+2y^2-8y\right)dy\\
+&=\frac12\left[-\frac{y^6}{24}+y^4+\frac{2y^3}3-4y^2\right]_{-2}^4=36.
+\end{aligned}\]
+Trong Ví dụ 3, nếu biểu diễn $D$ là miền loại I theo Hình 12(a), thì đường biên dưới sẽ là
+\[g_1(x)=\begin{cases}-\sqrt{2x+6},&\text{nếu }-3\le x\le-1,\\x-1,&\text{nếu }-1<x\le5,\end{cases}\]
+và ta thu được
+\[\iint_Dxy\,dA=\int_{-3}^{-1}\int_{-\sqrt{2x+6}}^{\sqrt{2x+6}}xy\,dy\,dx
++\int_{-1}^5\int_{x-1}^{\sqrt{2x+6}}xy\,dy\,dx,\]
+cách này đòi hỏi nhiều tính toán hơn phương pháp kia.
+
+\ex{4} Tìm thể tích tứ diện giới hạn bởi các mặt phẳng $x+2y+z=2$, $x=2y$, $x=0$ và $z=0$.
+\sol Với bài toán như thế này, nên vẽ hai hình: một hình của khối ba chiều và một hình của miền phẳng $D$ mà khối nằm trên đó. Hình 13 cho thấy tứ diện $T$ giới hạn bởi các mặt phẳng tọa độ $x=0$, $z=0$, mặt phẳng thẳng đứng $x=2y$ và mặt phẳng $x+2y+z=2$.
+\fig[.40]{fig13}{Hình 13. Tứ diện $T$.}
+Vì mặt phẳng $x+2y+z=2$ cắt mặt phẳng $xy$ (có phương trình $z=0$) theo đường thẳng $x+2y=2$, ta thấy $T$ nằm trên miền tam giác $D$ trong mặt phẳng $xy$, giới hạn bởi các đường thẳng $x=2y$, $x+2y=2$ và $x=0$ (xem Hình 14).
+\fig[.40]{fig14}{Hình 14. Hình chiếu $D$ của tứ diện lên mặt phẳng $xy$.}
+Mặt phẳng $x+2y+z=2$ có thể viết thành $z=2-x-2y$, nên thể tích cần tìm nằm dưới đồ thị của hàm $z=2-x-2y$ và trên miền
+\[D=\{(x,y)\mid0\le x\le1,\ x/2\le y\le1-x/2\}.\]
+Do đó
+\[\begin{aligned}
+V&=\iint_D(2-x-2y)\,dA=\int_0^1\int_{x/2}^{1-x/2}(2-x-2y)\,dy\,dx\\
+&=\int_0^1[2y-xy-y^2]_{y=x/2}^{y=1-x/2}\,dx\\
+&=\int_0^1\left[2-x-x\left(1-\frac x2\right)-\left(1-\frac x2\right)^2-x+\frac{x^2}2+\frac{x^2}4\right]dx\\
+&=\int_0^1(x^2-2x+1)\,dx=\left[\frac{x^3}3-x^2+x\right]_0^1=\frac13.
+\end{aligned}\]
+
+\subsection*{Đổi thứ tự lấy tích phân}
+Định lý Fubini cho biết có thể biểu diễn tích phân kép thành tích phân lặp theo hai thứ tự khác nhau. Đôi khi, việc tính theo một thứ tự khó hơn nhiều so với thứ tự kia, thậm chí không thể thực hiện được. Ví dụ sau cho thấy cách đổi thứ tự lấy tích phân khi gặp một tích phân lặp khó tính.
+
+\ex{5} Tính tích phân lặp $\displaystyle\int_0^1\int_x^1\sin(y^2)\,dy\,dx$.
+\sol Nếu tính tích phân theo dạng đã cho, trước hết ta phải tính $\int\sin(y^2)\,dy$. Nhưng không thể biểu diễn nguyên hàm này bằng một biểu thức hữu hạn của các hàm sơ cấp, vì $\int\sin(y^2)\,dy$ không phải là một hàm sơ cấp (xem cuối §7.5). Vì vậy, ta phải đổi thứ tự lấy tích phân. Trước hết, viết tích phân lặp đã cho thành tích phân kép. Áp dụng (3) theo chiều ngược lại, ta có
+\[\int_0^1\int_x^1\sin(y^2)\,dy\,dx=\iint_D\sin(y^2)\,dA,\]
+trong đó
+\[D=\{(x,y)\mid0\le x\le1,\ x\le y\le1\}.\]
+Ta phác họa miền $D$ ở Hình 15. Từ Hình 16, một cách mô tả khác của $D$ là
+\[D=\{(x,y)\mid0\le y\le1,\ 0\le x\le y\}.\]
+\fig[.36]{fig15}{Hình 15. $D$ được mô tả như miền loại I.}
+\fig[.36]{fig16}{Hình 16. $D$ được mô tả như miền loại II.}
+Nhờ đó, dùng (4) để biểu diễn tích phân kép thành tích phân lặp theo thứ tự ngược lại:
+\[\begin{aligned}
+\int_0^1\int_x^1\sin(y^2)\,dy\,dx&=\iint_D\sin(y^2)\,dA\\
+&=\int_0^1\int_0^y\sin(y^2)\,dx\,dy\\
+&=\int_0^1[x\sin(y^2)]_{x=0}^{x=y}\,dy\\
+&=\int_0^1y\sin(y^2)\,dy
+=\left[-\frac12\cos(y^2)\right]_0^1=\frac12(1-\cos1).
+\end{aligned}\]
+
+\subsection*{Các tính chất của tích phân kép}
+Ta giả sử mọi tích phân sau đây đều tồn tại. Với miền hình chữ nhật $D$, ba tính chất đầu có thể được chứng minh tương tự như trong §5.2. Với miền tổng quát, các tính chất suy ra từ Định nghĩa 2.
+\[\iint_D[f(x,y)+g(x,y)]\,dA=\iint_D f(x,y)\,dA+\iint_D g(x,y)\,dA.\tag{5}\]
+\[\iint_D cf(x,y)\,dA=c\iint_D f(x,y)\,dA,\qquad c\text{ là hằng số}.\tag{6}\]
+Nếu $f(x,y)\ge g(x,y)$ với mọi $(x,y)$ thuộc $D$, thì
+\[\iint_D f(x,y)\,dA\ge\iint_D g(x,y)\,dA.\tag{7}\]
+Tính chất tiếp theo của tích phân kép tương tự tính chất của tích phân một biến cho bởi đẳng thức $\int_a^b f(x)\,dx=\int_a^c f(x)\,dx+\int_c^b f(x)\,dx$ (Tính chất 5 trong §5.2).
+
+Nếu $D=D_1\cup D_2$, trong đó $D_1$ và $D_2$ không chồng lấn nhau, ngoại trừ có thể trên biên (xem Hình 17), thì
+\[\iint_D f(x,y)\,dA=\iint_{D_1}f(x,y)\,dA+\iint_{D_2}f(x,y)\,dA.\tag{8}\]
+\fig[.37]{fig17}{Hình 17. Phân chia miền $D$ thành $D_1$ và $D_2$.}
+Có thể dùng Tính chất 8 để tính tích phân kép trên những miền $D$ không thuộc loại I cũng không thuộc loại II, nhưng có thể biểu diễn thành hợp của các miền loại I hoặc loại II. Hình 18 minh họa cách làm này (xem Bài 67 và 68).
+\fig[.84]{fig18}{Hình 18. (a) $D$ không thuộc loại I cũng không thuộc loại II. (b) $D=D_1\cup D_2$, với $D_1$ loại I, $D_2$ loại II.}
+Tính chất tiếp theo cho biết: nếu lấy tích phân của hàm hằng $f(x,y)=1$ trên miền $D$, ta thu được diện tích của $D$:
+\[\iint_D1\,dA=A(D).\tag{9}\]
+Hình 19 minh họa vì sao Phương trình 9 đúng: một khối trụ có đáy là $D$ và chiều cao bằng $1$ có thể tích $A(D)\cdot1=A(D)$; mặt khác, ta cũng có thể viết thể tích ấy là $\iint_D1\,dA$.
+\fig[.38]{fig19}{Hình 19. Khối trụ có đáy $D$ và chiều cao bằng $1$.}
+Cuối cùng, kết hợp các Tính chất 6, 7 và 9, ta có thể chứng minh tính chất sau (xem Bài 73).
+
+\textbf{10.} Nếu $m\le f(x,y)\le M$ với mọi $(x,y)$ thuộc $D$, thì
+\[m\,A(D)\le\iint_D f(x,y)\,dA\le M\,A(D).\tag{10}\]
+Hình 20 minh họa Tính chất 10 trong trường hợp $m>0$. Thể tích khối nằm dưới đồ thị $z=f(x,y)$ và trên $D$ nằm giữa thể tích của hai khối trụ có đáy $D$, với các chiều cao lần lượt là $m$ và $M$. (So sánh với Hình 5.2.17 minh họa tính chất tương tự của tích phân một biến.)
+\fig[.42]{fig20}{Hình 20. So sánh thể tích với các khối trụ cao $m$ và $M$.}
+
+\ex{6} Dùng Tính chất 10 để ước lượng tích phân $\iint_D e^{\sin x\cos y}\,dA$, trong đó $D$ là hình tròn tâm tại gốc tọa độ và bán kính bằng $2$.
+\sol Vì $-1\le\sin x\le1$ và $-1\le\cos y\le1$, nên $-1\le\sin x\cos y\le1$. Do hàm mũ tự nhiên đồng biến, ta có
+\[e^{-1}\le e^{\sin x\cos y}\le e^1=e.\]
+Vậy, lấy $m=e^{-1}=1/e$, $M=e$ và $A(D)=\pi(2)^2$ trong Tính chất 10, ta thu được
+\[\frac{4\pi}{e}\le\iint_D e^{\sin x\cos y}\,dA\le4\pi e.\]
+
+\clearpage
+\section*{15.2 — Bài tập}
+\group{1–6.} Tính tích phân lặp.
+\bt{1} $\displaystyle\int_1^5\int_0^x(8x-2y)\,dy\,dx$.
+\bt{2} $\displaystyle\int_0^2\int_0^{y^2}x^2y\,dx\,dy$.
+\bt{3} $\displaystyle\int_0^1\int_0^yxe^{y^3}\,dx\,dy$.
+\bt{4} $\displaystyle\int_0^{\pi/2}\int_0^x x\sin y\,dy\,dx$.
+\bt{5} $\displaystyle\int_0^1\int_0^{s^2}\cos(s^3)\,dt\,ds$.
+\bt{6} $\displaystyle\int_0^1\int_0^{e^v}\sqrt{1+e^v}\,dw\,dv$.
+
+\group{7–10.} (a) Biểu diễn tích phân kép $\iint_Df(x,y)\,dA$ thành tích phân lặp với hàm $f$ và miền $D$ đã cho. (b) Tính tích phân lặp.
+\Needspace{15\baselineskip}\bt{7} $f(x,y)=2y$.
+\fig[.36]{ex07}{Miền $D$ ở Bài 7.}
+\Needspace{15\baselineskip}\bt{8} $f(x,y)=x+y$.
+\fig[.32]{ex08}{Miền $D$ ở Bài 8.}
+\Needspace{15\baselineskip}\bt{9} $f(x,y)=xy$.
+\fig[.34]{ex09}{Miền $D$ ở Bài 9.}
+\Needspace{15\baselineskip}\bt{10} $f(x,y)=x$.
+\fig[.34]{ex10}{Miền $D$ ở Bài 10.}
+
+\group{11–14.} Tính tích phân kép.
+\bt{11} $\displaystyle\iint_D\frac{y}{x^2+1}\,dA$, $D=\{(x,y)\mid0\le x\le4,\ 0\le y\le\sqrt x\}$.
+\bt{12} $\displaystyle\iint_D(2x+y)\,dA$, $D=\{(x,y)\mid1\le y\le2,\ y-1\le x\le1\}$.
+\bt{13} $\displaystyle\iint_D e^{-y^2}\,dA$, $D=\{(x,y)\mid0\le y\le3,\ 0\le x\le y\}$.
+\bt{14} $\displaystyle\iint_D y\sqrt{x^2-y^2}\,dA$, $D=\{(x,y)\mid0\le x\le2,\ 0\le y\le x\}$.
+\bt{15} Vẽ một ví dụ về miền: (a) loại I nhưng không phải loại II; (b) loại II nhưng không phải loại I.
+\bt{16} Vẽ một ví dụ về miền: (a) vừa loại I vừa loại II; (b) không thuộc loại I cũng không thuộc loại II.
+
+\group{17–18.} Biểu diễn $D$ như một miền loại I và cũng như một miền loại II. Sau đó tính tích phân kép bằng hai cách.
+\bt{17} $\iint_Dx\,dA$; $D$ giới hạn bởi các đường thẳng $y=x$, $y=0$, $x=1$.
+\bt{18} $\iint_Dxy\,dA$; $D$ giới hạn bởi các đường cong $y=x^2$, $y=3x$.
+
+\group{19–22.} Thiết lập các tích phân lặp theo cả hai thứ tự lấy tích phân. Sau đó tính tích phân kép theo thứ tự dễ hơn và giải thích vì sao dễ hơn.
+\bt{19} $\iint_Dy\,dA$; $D$ giới hạn bởi $y=x-2$, $x=y^2$.
+\bt{20} $\iint_Dy^2e^{xy}\,dA$; $D$ giới hạn bởi $y=x$, $y=4$, $x=0$.
+\bt{21} $\iint_D\sin^2x\,dA$; $D$ giới hạn bởi $y=\cos x$, $0\le x\le\pi/2$, $y=0$, $x=0$.
+\bt{22} $\iint_D6x^2\,dA$; $D$ giới hạn bởi $y=x^3$, $y=2x+4$, $x=0$.
+
+\group{23–28.} Tính tích phân kép.
+\bt{23} $\iint_Dx\cos y\,dA$; $D$ giới hạn bởi $y=0$, $y=x^2$, $x=1$.
+\bt{24} $\iint_D(x^2+2y)\,dA$; $D$ giới hạn bởi $y=x$, $y=x^3$, $x\ge0$.
+\bt{25} $\iint_Dy^2\,dA$; $D$ là miền tam giác có các đỉnh $(0,1)$, $(1,2)$, $(4,1)$.
+\bt{26} $\iint_Dxy\,dA$; $D$ giới hạn bởi một phần tư đường tròn $y=\sqrt{1-x^2}$, $x\ge0$, và các trục tọa độ.
+\bt{27} $\iint_D(2x-y)\,dA$; $D$ giới hạn bởi đường tròn tâm tại gốc tọa độ, bán kính bằng $2$.
+\bt{28} $\iint_Dy\,dA$; $D$ là miền tam giác có các đỉnh $(0,0)$, $(1,1)$, $(4,0)$.
+
+\group{29–30.} Hình vẽ cho một mặt và một miền $D$ trong mặt phẳng $xy$. (a) Thiết lập tích phân kép lặp biểu diễn thể tích khối nằm dưới mặt đã cho và trên $D$. (b) Tính tích phân lặp để tìm thể tích khối.
+\Needspace{15\baselineskip}\bt{29}
+\fig[.40]{ex29}{Mặt $z=1+xy$ và miền $D$ ở Bài 29.}
+\Needspace{15\baselineskip}\bt{30}
+\fig[.46]{ex30}{Mặt $z=x^2+y^2$ và miền $D$ ở Bài 30.}
+
+\group{31–40.} Tìm thể tích khối đã cho.
+\bt{31} Nằm dưới mặt phẳng $3x+2y-z=0$ và trên miền giới hạn bởi các parabola $y=x^2$, $x=y^2$.
+\bt{32} Nằm dưới mặt $z=1+x^2y^2$ và trên miền giới hạn bởi $x=y^2$, $x=4$.
+\bt{33} Nằm dưới mặt $z=xy$ và trên tam giác có các đỉnh $(1,1)$, $(4,1)$, $(1,2)$.
+\bt{34} Giới hạn bởi paraboloid $z=x^2+y^2+1$ và các mặt phẳng $x=0$, $y=0$, $z=0$, $x+y=2$.
+\bt{35} Tứ diện giới hạn bởi các mặt phẳng tọa độ và mặt phẳng $2x+y+z=4$.
+\bt{36} Giới hạn bởi các mặt phẳng $z=x$, $y=x$, $x+y=2$, $z=0$.
+\bt{37} Giới hạn bởi các mặt trụ $z=x^2$, $y=x^2$ và các mặt phẳng $z=0$, $y=4$.
+\bt{38} Trong góc phần tám thứ nhất, giới hạn bởi mặt trụ $y^2+z^2=4$ và các mặt phẳng $x=2y$, $x=0$, $z=0$.
+\bt{39} Trong góc phần tám thứ nhất, giới hạn bởi mặt trụ $x^2+y^2=1$ và các mặt phẳng $y=z$, $x=0$, $z=0$.
+\bt{40} Giới hạn bởi các mặt trụ $x^2+y^2=r^2$ và $y^2+z^2=r^2$.
+\bt{41} Dùng đồ thị ước lượng hoành độ các giao điểm của hai đường cong $y=x^4$ và $y=3x-x^2$. Nếu $D$ là miền giới hạn bởi hai đường cong ấy, hãy ước lượng $\iint_Dx\,dA$. (Dùng công cụ đồ thị.)
+\bt{42} Tìm gần đúng thể tích khối trong góc phần tám thứ nhất, giới hạn bởi các mặt phẳng $y=x$, $z=0$, $z=x$ và mặt trụ $y=\cos x$. (Dùng đồ thị ước lượng các giao điểm.)
+
+\group{43–46.} Tìm thể tích khối bằng cách lấy hiệu hai thể tích.
+\bt{43} Khối giới hạn bởi các mặt trụ parabol $y=1-x^2$, $y=x^2-1$ và các mặt phẳng $x+y+z=2$, $2x+2y-z+10=0$.
+\bt{44} Khối giới hạn bởi mặt trụ parabol $y=x^2$ và các mặt phẳng $z=3y$, $z=2+y$.
+\bt{45} Khối nằm dưới mặt phẳng $z=3$, trên mặt phẳng $z=y$, và giữa các mặt trụ parabol $y=x^2$, $y=1-x^2$.
+\bt{46} Khối trong góc phần tám thứ nhất, nằm dưới mặt phẳng $z=x+y$, trên mặt $z=xy$, và giới hạn bởi các mặt $x=0$, $y=0$, $x^2+y^2=4$.
+
+\group{47–50.} Phác họa khối có thể tích được cho bởi tích phân lặp.
+\bt{47} $\displaystyle\int_0^1\int_0^{1-x}(1-x-y)\,dy\,dx$.
+\bt{48} $\displaystyle\int_0^1\int_0^{1-x^2}(1-x)\,dy\,dx$.
+\bt{49} $\displaystyle\int_0^3\int_0^y\sqrt{9-x^2}\,dx\,dy$.
+\bt{50} $\displaystyle\int_{-2}^2\int_{-1}^{3-x^2}e^{-y}\,dy\,dx$.
+
+\group{51–54.} Dùng hệ đại số máy tính (CAS) tìm thể tích chính xác của khối.
+\bt{51} Nằm dưới mặt $z=x^3y^4+xy^2$ và trên miền giới hạn bởi các đường cong $y=x^3-x$, $y=x^2+x$, với $x\ge0$.
+\bt{52} Nằm giữa các paraboloid $z=2x^2+y^2$, $z=8-x^2-2y^2$ và bên trong mặt trụ $x^2+y^2=1$.
+\bt{53} Giới hạn bởi $z=1-x^2-y^2$ và $z=0$.
+\bt{54} Giới hạn bởi $z=x^2+y^2$ và $z=2y$.
+
+\group{55–60.} Phác họa miền lấy tích phân và đổi thứ tự lấy tích phân.
+\bt{55} $\displaystyle\int_0^1\int_0^y f(x,y)\,dx\,dy$.
+\bt{56} $\displaystyle\int_0^2\int_{x^2}^4 f(x,y)\,dy\,dx$.
+\bt{57} $\displaystyle\int_0^{\pi/2}\int_{\sin x}^1 f(x,y)\,dy\,dx$.
+\bt{58} $\displaystyle\int_{-2}^2\int_0^{\sqrt{4-y^2}}f(x,y)\,dx\,dy$.
+\bt{59} $\displaystyle\int_1^2\int_0^{\ln x} f(x,y)\,dy\,dx$.
+\bt{60} $\displaystyle\int_0^1\int_{\arctan x}^{\pi/4}f(x,y)\,dy\,dx$.
+
+\group{61–66.} Tính tích phân bằng cách đổi thứ tự lấy tích phân.
+\bt{61} $\displaystyle\int_0^1\int_{3y}^3 e^{x^2}\,dx\,dy$.
+\bt{62} $\displaystyle\int_0^1\int_{x^2}^1\sqrt y\sin y\,dy\,dx$.
+\bt{63} $\displaystyle\int_0^1\int_{\sqrt x}^1\sqrt{y^3+1}\,dy\,dx$.
+\bt{64} $\displaystyle\int_0^2\int_{y/2}^1 y\cos(x^3-1)\,dx\,dy$.
+\bt{65} $\displaystyle\int_0^1\int_{\arcsin y}^{\pi/2}\cos x\sqrt{1+\cos^2x}\,dx\,dy$.
+\bt{66} $\displaystyle\int_0^8\int_{\sqrt[3]y}^2 e^{x^4}\,dx\,dy$.
+
+\group{67–68.} Biểu diễn $D$ thành hợp của các miền loại I hoặc loại II và tính tích phân.
+\Needspace{15\baselineskip}\bt{67} $\iint_Dx^2\,dA$.
+\fig[.34]{ex67}{Miền $D$ ở Bài 67.}
+\Needspace{15\baselineskip}\bt{68} $\iint_Dy\,dA$.
+\fig[.34]{ex68}{Miền $D$ ở Bài 68.}
+
+\group{69–70.} Dùng Tính chất 10 để ước lượng giá trị tích phân.
+\bt{69} $\displaystyle\iint_S\sqrt{4-x^2y^2}\,dA$, $S=\{(x,y)\mid x^2+y^2\le1,\ x\ge0\}$.
+\bt{70} $\iint_T\sin^4(x+y)\,dA$; $T$ là tam giác giới hạn bởi các đường thẳng $y=0$, $y=2x$, $x=1$.
+
+\group{71–72.} Tìm giá trị trung bình của $f$ trên miền $D$.
+\bt{71} $f(x,y)=xy$; $D$ là tam giác có các đỉnh $(0,0)$, $(1,0)$, $(1,3)$.
+\bt{72} $f(x,y)=x\sin y$; $D$ giới hạn bởi các đường cong $y=0$, $y=x^2$, $x=1$.
+\bt{73} Chứng minh Tính chất 10.
+\bt{74} Khi tính tích phân kép trên một miền $D$, ta thu được tổng các tích phân lặp như sau:
+\[\iint_D f(x,y)\,dA=\int_0^1\int_0^{2y}f(x,y)\,dx\,dy+\int_1^3\int_0^{3-y}f(x,y)\,dx\,dy.\]
+Phác họa miền $D$ và biểu diễn tích phân kép thành một tích phân lặp với thứ tự lấy tích phân đảo ngược.
+
+\group{75–79.} Dùng hình học, tính đối xứng hoặc cả hai để tính tích phân kép.
+\bt{75} $\iint_D(x+2)\,dA$, $D=\{(x,y)\mid0\le y\le\sqrt{9-x^2}\}$.
+\bt{76} $\displaystyle\iint_D\sqrt{R^2-x^2-y^2}\,dA$; $D$ là hình tròn tâm tại gốc tọa độ, bán kính $R$.
+\bt{77} $\iint_D(2x+3y)\,dA$; $D$ là hình chữ nhật $0\le x\le a$, $0\le y\le b$.
+\bt{78} $\iint_D(2+x^2y^3-y^2\sin x)\,dA$, $D=\{(x,y)\mid |x|+|y|\le1\}$.
+\bt{79} $\displaystyle\iint_D\left(ax^3+by^3+\sqrt{a^2-x^2}\right)dA$, $D=[-a,a]\times[-b,b]$.
+
+\group{80–81. Định lý giá trị trung bình cho tích phân kép.}
+Định lý giá trị trung bình cho tích phân kép phát biểu rằng: nếu $f$ là hàm liên tục trên một miền phẳng $D$ thuộc loại I hoặc loại II, thì tồn tại một điểm $(x_0,y_0)$ trong $D$ sao cho
+\[\iint_D f(x,y)\,dA=f(x_0,y_0)\,A(D).\]
+\bt{80} Dùng Định lý giá trị lớn nhất và giá trị nhỏ nhất (14.7.8) và Tính chất 15.2.10 của tích phân để chứng minh Định lý giá trị trung bình cho tích phân kép. (Tham khảo chứng minh phiên bản một biến trong §6.5.)
+\bt{81} Giả sử $f$ liên tục trên một hình tròn chứa điểm $(a,b)$. Gọi $D_r$ là hình tròn đóng tâm $(a,b)$ và bán kính $r$. Dùng Định lý giá trị trung bình cho tích phân kép để chứng minh rằng
+\[\lim_{r\to0}\frac1{\pi r^2}\iint_{D_r}f(x,y)\,dA=f(a,b).\]
+\bt{82} Vẽ khối giới hạn bởi mặt phẳng $x+y+z=1$ và paraboloid $z=4-x^2-y^2$, rồi tìm thể tích chính xác của khối. (Dùng hệ đại số máy tính tìm phương trình các đường biên của miền lấy tích phân và tính tích phân kép.)
+
+\end{document}

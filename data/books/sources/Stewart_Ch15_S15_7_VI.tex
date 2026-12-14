@@ -1,0 +1,203 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 15 — Tích phân bội; §15.7}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 15. Tích phân bội}\fancyhead[R]{\small §15.7}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§15.7 — Tích phân ba trong tọa độ trụ}
+Trong hình học phẳng, hệ tọa độ cực được dùng để mô tả thuận tiện một số đường cong và miền. (Xem §10.3.) Hình 1 giúp ta nhớ lại mối liên hệ giữa tọa độ cực và tọa độ Descartes. Nếu điểm $P$ có tọa độ Descartes $(x,y)$ và tọa độ cực $(r,\theta)$ thì, từ hình vẽ,
+\[x=r\cos\theta,\qquad y=r\sin\theta,\]
+\[r^2=x^2+y^2,\qquad\tan\theta=\frac yx.\]
+\fig[.38]{fig01}{Hình 1. Mối liên hệ giữa tọa độ cực và tọa độ Descartes.}
+Trong không gian ba chiều, có một hệ tọa độ gọi là \textbf{tọa độ trụ}, tương tự tọa độ cực và cho phép mô tả thuận tiện một số mặt và khối thường gặp. Như sẽ thấy, một số tích phân ba dễ tính hơn nhiều khi dùng tọa độ trụ.
+
+\subsection*{Tọa độ trụ}
+Trong \textbf{hệ tọa độ trụ}, một điểm $P$ trong không gian ba chiều được biểu diễn bởi bộ ba có thứ tự $(r,\theta,z)$, trong đó $r,\theta$ là tọa độ cực của hình chiếu của $P$ lên mặt phẳng $xy$, còn $z$ là khoảng cách có hướng từ mặt phẳng $xy$ đến $P$. (Xem Hình 2.)
+\fig[.38]{fig02}{Hình 2. Tọa độ trụ của một điểm.}
+Để đổi từ tọa độ trụ sang tọa độ Descartes, ta dùng các phương trình
+\[x=r\cos\theta,\qquad y=r\sin\theta,\qquad z=z.\tag{1}\]
+Ngược lại, để đổi từ tọa độ Descartes sang tọa độ trụ, ta dùng
+\[r^2=x^2+y^2,\qquad\tan\theta=\frac yx,\qquad z=z.\tag{2}\]
+
+\ex{1} (a) Biểu diễn điểm có tọa độ trụ $(2,2\pi/3,1)$ và tìm tọa độ Descartes của nó.
+
+(b) Tìm tọa độ trụ của điểm có tọa độ Descartes $(3,-3,-7)$.
+\sol (a) Điểm có tọa độ trụ $(2,2\pi/3,1)$ được biểu diễn ở Hình 3. Từ các Phương trình 1, tọa độ Descartes của nó là
+\[\begin{aligned}
+x&=2\cos\frac{2\pi}{3}=2\left(-\frac12\right)=-1,\\
+y&=2\sin\frac{2\pi}{3}=2\left(\frac{\sqrt3}{2}\right)=\sqrt3,\\
+z&=1.
+\end{aligned}\]
+Vậy trong tọa độ Descartes, điểm đó là $(-1,\sqrt3,1)$.
+\fig[.38]{fig03}{Hình 3. Điểm có tọa độ trụ $(2,2\pi/3,1)$.}
+(b) Từ các Phương trình 2 và chú ý rằng $\theta$ thuộc góc phần tư IV của mặt phẳng $xy$, ta có
+\[r=\sqrt{3^2+(-3)^2}=3\sqrt2,\]
+\[\tan\theta=\frac{-3}{3}=-1,\qquad\text{nên}\quad\theta=\frac{7\pi}{4}+2n\pi,\]
+\[z=-7.\]
+Do đó, một bộ tọa độ trụ là $(3\sqrt2,7\pi/4,-7)$. Một bộ khác là $(3\sqrt2,-\pi/4,-7)$. Cũng như với tọa độ cực, có vô số cách chọn.
+
+Tọa độ trụ hữu ích trong các bài toán có tính đối xứng quanh một trục; ta chọn trục $z$ trùng với trục đối xứng này. Chẳng hạn, trục của mặt trụ tròn có phương trình Descartes $x^2+y^2=c^2$ là trục $z$. Trong tọa độ trụ, mặt trụ này có phương trình rất đơn giản $r=c$. (Xem Hình 4.) Đó là lý do của tên gọi tọa độ “trụ”. Đồ thị của phương trình $\theta=c$ là một mặt phẳng đứng đi qua gốc tọa độ (xem Hình 5), còn đồ thị của phương trình $z=c$ là một mặt phẳng nằm ngang (xem Hình 6).
+\fig[.40]{fig04}{Hình 4. $r=c$: mặt trụ.}
+\fig[.30]{fig05}{Hình 5. $\theta=c$: mặt phẳng đứng.}
+\fig[.36]{fig06}{Hình 6. $z=c$: mặt phẳng nằm ngang.}
+
+\ex{2} Mô tả mặt có phương trình trong tọa độ trụ là $z=r$.
+\sol Phương trình cho biết giá trị $z$, tức độ cao, của mỗi điểm trên mặt bằng $r$, là khoảng cách từ điểm đó đến trục $z$. Vì $\theta$ không xuất hiện nên nó có thể biến thiên. Do đó, mọi vết nằm ngang trong mặt phẳng $z=k$ ($k>0$) đều là đường tròn bán kính $k$. Các vết này gợi ý rằng mặt đang xét là một mặt nón. Có thể kiểm tra dự đoán này bằng cách đổi phương trình sang tọa độ Descartes. Từ phương trình thứ nhất trong (2), ta có
+\[z^2=r^2=x^2+y^2.\]
+Đối chiếu với Bảng 1 trong §12.6, ta nhận ra $z^2=x^2+y^2$ là phương trình của mặt nón tròn có trục là trục $z$ (xem Hình 7).
+\fig[.36]{fig07}{Hình 7. Mặt nón trong hình nguồn.}
+\textit{Lưu ý biên tập về miền tọa độ.} Với quy ước $r\ge0$, đồ thị $\theta=c$ chính xác là một nửa mặt phẳng đứng có bờ là trục $z$. Tương tự, $z=r$ chỉ cho nửa trên của mặt nón, tức $z=\sqrt{x^2+y^2}\ge0$. Phương trình sau khi bình phương $z^2=x^2+y^2$ và Hình 7 của bản nguồn biểu diễn cả hai nửa mặt nón.
+
+\subsection*{Tích phân ba trong tọa độ trụ}
+Giả sử $E$ là miền loại 1 có hình chiếu $D$ lên mặt phẳng $xy$ được mô tả thuận tiện bằng tọa độ cực (xem Hình 8). Cụ thể, giả sử $f$ liên tục và
+\[E=\{(x,y,z)\mid(x,y)\in D,\ u_1(x,y)\le z\le u_2(x,y)\},\]
+trong đó $D$ được cho trong tọa độ cực bởi
+\[D=\{(r,\theta)\mid\alpha\le\theta\le\beta,\ h_1(\theta)\le r\le h_2(\theta)\}.\]
+\fig[.43]{fig08}{Hình 8. Miền loại 1 có hình chiếu được mô tả bằng tọa độ cực.}
+Từ Phương trình 15.6.6, ta biết rằng
+\[\iiint_E f(x,y,z)\,dV=\iint_D\left[\int_{u_1(x,y)}^{u_2(x,y)}f(x,y,z)\,dz\right]dA.\tag{3}\]
+Nhưng ta cũng đã biết cách tính tích phân kép trong tọa độ cực. Thật vậy, kết hợp Phương trình 3 với Phương trình 15.3.3, ta được
+\[\begin{aligned}\iiint_E f(x,y,z)\,dV\\&=\int_\alpha^\beta\int_{h_1(\theta)}^{h_2(\theta)}\int_{u_1(r\cos\theta,r\sin\theta)}^{u_2(r\cos\theta,r\sin\theta)}f(r\cos\theta,r\sin\theta,z)\,r\,dz\,dr\,d\theta.\end{aligned}\tag{4}\]
+Công thức 4 là \textbf{công thức tính tích phân ba trong tọa độ trụ}. Theo đó, để đổi tích phân ba từ tọa độ Descartes sang tọa độ trụ, ta viết $x=r\cos\theta$, $y=r\sin\theta$, giữ nguyên $z$, dùng các cận thích hợp cho $z,r,\theta$ và thay $dV$ bằng $r\,dz\,dr\,d\theta$. (Hình 9 cho biết cách ghi nhớ điều này.) Công thức hữu ích khi $E$ là miền khối dễ mô tả bằng tọa độ trụ, đặc biệt khi hàm $f(x,y,z)$ chứa biểu thức $x^2+y^2$.
+\fig[.35]{fig09}{Hình 9. Phần tử thể tích trong tọa độ trụ: $dV=r\,dz\,dr\,d\theta$.}
+
+\ex{3} Tính $\iiint_E x^2\,dV$, trong đó $E$ là khối nằm dưới paraboloid $z=4-x^2-y^2$ và phía trên mặt phẳng $xy$ (xem Hình 10).
+\sol Vì $E$ đối xứng quanh trục $z$, ta dùng tọa độ trụ. Ngoài ra, tọa độ trụ còn phù hợp vì paraboloid $z=4-x^2-y^2=4-(x^2+y^2)$ dễ dàng được biểu diễn thành $z=4-r^2$. Paraboloid cắt mặt phẳng $xy$ theo đường tròn $r^2=4$, hay tương đương $r=2$, nên hình chiếu của $E$ lên mặt phẳng $xy$ là hình tròn $r\le2$. Vậy miền $E$ được cho bởi
+\[\{(r,\theta,z)\mid0\le\theta\le2\pi,\ 0\le r\le2,\ 0\le z\le4-r^2\},\]
+và theo Công thức 4,
+\[\begin{aligned}
+\iiint_E x^2\,dV
+&=\int_0^{2\pi}\int_0^2\int_0^{4-r^2}(r\cos\theta)^2r\,dz\,dr\,d\theta\\
+&=\int_0^{2\pi}\int_0^2(r^3\cos^2\theta)(4-r^2)\,dr\,d\theta\\
+&=\int_0^{2\pi}\cos^2\theta\,d\theta\int_0^2(4r^3-r^5)\,dr\\
+&=\frac12\left[\theta+\frac12\sin2\theta\right]_0^{2\pi}\left[r^4-\frac16r^6\right]_0^2\\
+&=\frac12(2\pi)\left(16-\frac{32}{3}\right)=\frac{16\pi}{3}.
+\end{aligned}\]
+\fig[.40]{fig10}{Hình 10. Khối $E$ trong Ví dụ 3.}
+Hình 11 cho thấy khối $E$ trong Ví dụ 3 được quét ra như thế nào bởi tích phân ba lặp nếu lấy tích phân theo $z$, rồi $r$, rồi $\theta$.
+\fig[.95]{fig11}{Hình 11. Từ trái sang phải: $z$ biến thiên từ $0$ đến $4-r^2$ khi $r,\theta$ cố định; $r$ biến thiên từ $0$ đến $2$ khi $\theta$ cố định; $\theta$ biến thiên từ $0$ đến $2\pi$.}
+
+\ex{4} Khối $E$ nằm trong mặt trụ $x^2+y^2=1$, ở bên phải mặt phẳng $xz$, phía dưới mặt phẳng $z=4$ và phía trên paraboloid $z=1-x^2-y^2$. (Xem Hình 12.) Khối lượng riêng tại mỗi điểm tỉ lệ với khoảng cách từ điểm đó đến trục của mặt trụ. Tìm khối lượng của $E$.
+\sol Trong tọa độ trụ, mặt trụ là $r=1$, còn paraboloid là $z=1-r^2$, nên ta có thể viết
+\[E=\{(r,\theta,z)\mid0\le\theta\le\pi,\ 0\le r\le1,\ 1-r^2\le z\le4\}.\]
+Vì khối lượng riêng tại $(x,y,z)$ tỉ lệ với khoảng cách đến trục $z$, hàm khối lượng riêng là
+\[\rho(x,y,z)=K\sqrt{x^2+y^2}=Kr,\]
+trong đó $K$ là hằng số tỉ lệ. Do đó, theo Công thức 15.6.13, khối lượng của $E$ là
+\[\begin{aligned}
+m&=\iiint_E K\sqrt{x^2+y^2}\,dV
+=\int_0^\pi\int_0^1\int_{1-r^2}^4(Kr)r\,dz\,dr\,d\theta\\
+&=\int_0^\pi\int_0^1Kr^2[4-(1-r^2)]\,dr\,d\theta
+=K\int_0^\pi d\theta\int_0^1(3r^2+r^4)\,dr\\
+&=\pi K\left[r^3+\frac{r^5}{5}\right]_0^1=\frac{6\pi K}{5}.
+\end{aligned}\]
+\fig[.36]{fig12}{Hình 12. Khối $E$ trong Ví dụ 4, thuộc nửa không gian $y\ge0$.}
+
+\ex{5} Tính
+\[\int_{-2}^2\int_{-\sqrt{4-x^2}}^{\sqrt{4-x^2}}\int_{\sqrt{x^2+y^2}}^2(x^2+y^2)\,dz\,dy\,dx.\]
+\sol Tích phân lặp này là tích phân ba trên miền khối
+\[\begin{aligned}E=\{(x,y,z)\mid{}&-2\le x\le2,\ -\sqrt{4-x^2}\le y\le\sqrt{4-x^2},\\&\sqrt{x^2+y^2}\le z\le2\},\end{aligned}\]
+và hình chiếu của $E$ lên mặt phẳng $xy$ là hình tròn $x^2+y^2\le4$. Mặt dưới của $E$ là mặt nón $z=\sqrt{x^2+y^2}$, còn mặt trên là mặt phẳng $z=2$. (Xem Hình 13.) Miền này có mô tả đơn giản hơn nhiều trong tọa độ trụ:
+\[E=\{(r,\theta,z)\mid0\le\theta\le2\pi,\ 0\le r\le2,\ r\le z\le2\}.\]
+Do đó, ta có
+\[\begin{aligned}
+&\int_{-2}^2\int_{-\sqrt{4-x^2}}^{\sqrt{4-x^2}}\int_{\sqrt{x^2+y^2}}^2(x^2+y^2)\,dz\,dy\,dx\\
+&\qquad=\iiint_E(x^2+y^2)\,dV
+=\int_0^{2\pi}\int_0^2\int_r^2 r^2r\,dz\,dr\,d\theta\\
+&\qquad=\int_0^{2\pi}d\theta\int_0^2r^3(2-r)\,dr\\
+&\qquad=2\pi\left[\frac12r^4-\frac15r^5\right]_0^2=\frac{16\pi}{5}.
+\end{aligned}\]
+\fig[.40]{fig13}{Hình 13. Khối nằm trên mặt nón $z=\sqrt{x^2+y^2}$ và dưới mặt phẳng $z=2$.}
+
+\par\Needspace{8\baselineskip}
+\section*{15.7 — Bài tập}
+\group{1–2.} Biểu diễn điểm có tọa độ trụ đã cho. Sau đó, tìm tọa độ Descartes của điểm đó.
+\bt{1} (a) $(5,\pi/2,2)$.\qquad (b) $(6,-\pi/4,-3)$.
+\bt{2} (a) $(2,5\pi/6,1)$.\qquad (b) $(8,-2\pi/3,5)$.
+\group{3–4.} Đổi từ tọa độ Descartes sang tọa độ trụ.
+\bt{3} (a) $(4,4,-3)$.\qquad (b) $(5\sqrt3,-5,\sqrt3)$.
+\bt{4} (a) $(0,-2,9)$.\qquad (b) $(-1,\sqrt3,6)$.
+\group{5–6.} Mô tả bằng lời mặt có phương trình đã cho.
+\bt{5} $r=2$.
+\bt{6} $\theta=\pi/6$.
+\group{7–8.} Nhận dạng mặt có phương trình đã cho.
+\bt{7} $r^2+z^2=4$.
+\bt{8} $r=2\sin\theta$.
+\group{9–10.} Viết các phương trình trong tọa độ trụ.
+\bt{9} (a) $x^2-x+y^2+z^2=1$.\qquad (b) $z=x^2-y^2$.
+\bt{10} (a) $2x^2+2y^2-z^2=4$.\qquad (b) $2x-y+z=1$.
+\group{11–12.} Phác họa khối được mô tả bởi các bất đẳng thức đã cho.
+\bt{11} $r^2\le z\le8-r^2$.
+\bt{12} $0\le\theta\le\pi/2$, $r\le z\le2$.
+\bt{13} Một vỏ trụ dài $20\,\mathrm{cm}$, có bán kính trong $6\,\mathrm{cm}$ và bán kính ngoài $7\,\mathrm{cm}$. Viết các bất đẳng thức mô tả vỏ trụ trong một hệ tọa độ thích hợp. Giải thích cách đặt hệ tọa độ so với vỏ trụ.
+\bt{14} Dùng phần mềm vẽ đồ thị để vẽ khối được giới hạn bởi các paraboloid $z=x^2+y^2$ và $z=5-x^2-y^2$.
+\group{15–16.} (a) Biểu diễn tích phân ba $\iiint_E f(x,y,z)\,dV$ dưới dạng tích phân lặp trong tọa độ trụ với hàm $f$ và miền khối $E$ đã cho. (b) Tính tích phân lặp đó.
+\Needspace{15\baselineskip}\bt{15} $f(x,y,z)=x^2+y^2$.
+\fig[.40]{ex15}{Miền $E$ ở Bài 15.}
+\Needspace{15\baselineskip}\bt{16} $f(x,y,z)=xy$.
+\fig[.40]{ex16}{Miền $E$ ở Bài 16.}
+\group{17–18.} Phác họa khối có thể tích được cho bởi tích phân, rồi tính tích phân đó.
+\bt{17} $\displaystyle\int_{\pi/2}^{3\pi/2}\int_0^3\int_{r^2}^9 r\,dz\,dr\,d\theta$.
+\bt{18} $\displaystyle\int_0^2\int_0^{2\pi}\int_0^r r\,dz\,d\theta\,dr$.
+\group{19–30.} Dùng tọa độ trụ.
+\bt{19} Tính $\iiint_E\sqrt{x^2+y^2}\,dV$, trong đó $E$ là miền nằm trong mặt trụ $x^2+y^2=16$ và giữa các mặt phẳng $z=-5$, $z=4$.
+\bt{20} Tính $\iiint_E z\,dV$, trong đó $E$ được giới hạn bởi paraboloid $z=x^2+y^2$ và mặt phẳng $z=4$.
+\bt{21} Tính $\iiint_E(x+y+z)\,dV$, trong đó $E$ là khối thuộc góc phần tám thứ nhất, nằm dưới paraboloid $z=4-x^2-y^2$.
+\bt{22} Tính $\iiint_E(x-y)\,dV$, trong đó $E$ là khối nằm giữa các mặt trụ $x^2+y^2=1$, $x^2+y^2=16$, phía trên mặt phẳng $xy$ và phía dưới mặt phẳng $z=y+4$.
+\bt{23} Tính $\iiint_E x^2\,dV$, trong đó $E$ là khối nằm trong mặt trụ $x^2+y^2=1$, phía trên mặt phẳng $z=0$ và phía dưới mặt nón $z^2=4x^2+4y^2$.
+\bt{24} Tìm thể tích của khối nằm đồng thời trong mặt trụ $x^2+y^2=1$ và mặt cầu $x^2+y^2+z^2=4$.
+\bt{25} Tìm thể tích của khối được giới hạn bởi mặt nón $z=\sqrt{x^2+y^2}$ và mặt cầu $x^2+y^2+z^2=2$.
+\bt{26} Tìm thể tích của khối nằm giữa paraboloid $z=x^2+y^2$ và mặt cầu $x^2+y^2+z^2=2$.
+\bt{27} (a) Tìm thể tích của miền $E$ nằm giữa paraboloid $z=24-x^2-y^2$ và mặt nón $z=2\sqrt{x^2+y^2}$.
+
+(b) Tìm trọng tâm hình học của $E$ (khối tâm trong trường hợp khối lượng riêng không đổi).
+\bt{28} (a) Tìm thể tích phần khối cầu bán kính $a$, tâm tại gốc tọa độ, nằm bên trong mặt trụ $r=a\cos\theta$.
+
+(b) Minh họa khối ở câu (a) bằng cách vẽ mặt cầu và mặt trụ trên cùng một màn hình.
+\bt{29} Tìm khối lượng và khối tâm của khối $S$ được giới hạn bởi paraboloid $z=4x^2+4y^2$ và mặt phẳng $z=a$ ($a>0$), nếu $S$ có khối lượng riêng không đổi bằng $K$.
+\bt{30} Tìm khối lượng của khối cầu $B$ cho bởi $x^2+y^2+z^2\le a^2$, nếu khối lượng riêng tại mỗi điểm tỉ lệ với khoảng cách từ điểm đó đến trục $z$.
+\group{31–32.} Tính tích phân bằng cách đổi sang tọa độ trụ.
+\bt{31} $\displaystyle\int_{-2}^2\int_{-\sqrt{4-y^2}}^{\sqrt{4-y^2}}\int_{\sqrt{x^2+y^2}}^2 xz\,dz\,dx\,dy$.
+\bt{32} $\displaystyle\int_{-3}^3\int_0^{\sqrt{9-x^2}}\int_0^{9-x^2-y^2}\sqrt{x^2+y^2}\,dz\,dy\,dx$.
+\Needspace{15\baselineskip}\bt{33} Khi nghiên cứu sự hình thành các dãy núi, các nhà địa chất ước lượng công cần thiết để nâng một ngọn núi từ mực nước biển. Xét một ngọn núi có hình dạng về cơ bản là khối nón tròn xoay. Giả sử trọng lượng riêng của vật liệu ở lân cận điểm $P$ là $g(P)$ và độ cao là $h(P)$.
+
+(a) Tìm một tích phân xác định biểu thị tổng công thực hiện để hình thành ngọn núi.
+
+(b) Giả sử núi Phú Sĩ ở Nhật Bản có dạng khối nón tròn xoay, với bán kính $62\,000\,\mathrm{ft}$, chiều cao $12\,400\,\mathrm{ft}$ và trọng lượng riêng không đổi $200\,\mathrm{lb/ft^3}$. Công thực hiện để hình thành núi Phú Sĩ là bao nhiêu nếu ban đầu mặt đất ở mực nước biển?
+\fig[.70]{ex33}{Núi Phú Sĩ, minh họa cho Bài 33.}
+
+\clearpage
+\section*{Dự án khám phá — Giao của ba mặt trụ}
+Hình vẽ cho thấy khối được giới hạn bởi ba mặt trụ tròn có cùng đường kính, giao nhau theo các phương vuông góc. Trong dự án này, ta tính thể tích của khối và xác định hình dạng của nó thay đổi như thế nào nếu các mặt trụ có đường kính khác nhau.
+\fig[.95]{project}{Ba mặt trụ giao nhau và khối giao chung của chúng.}
+\textbf{1.} Phác họa cẩn thận khối được giới hạn bởi ba mặt trụ $x^2+y^2=1$, $x^2+z^2=1$, $y^2+z^2=1$. Chỉ rõ vị trí các trục tọa độ và ghi trên mỗi mặt phương trình của mặt trụ tương ứng.
+
+\textbf{2.} Tìm thể tích của khối ở Bài 1.
+
+\textbf{3.} Dùng phần mềm vẽ đồ thị để vẽ các cạnh của khối.
+
+\textbf{4.} Điều gì xảy ra với khối ở Bài 1 nếu bán kính của mặt trụ thứ nhất khác $1$? Minh họa bằng hình phác họa tay hoặc đồ thị máy tính.
+
+\textbf{5.} Nếu mặt trụ thứ nhất là $x^2+y^2=a^2$, trong đó $a<1$, hãy thiết lập tích phân kép tính thể tích của khối, nhưng không tính. Trường hợp $a>1$ thì sao?
+
+\end{document}
