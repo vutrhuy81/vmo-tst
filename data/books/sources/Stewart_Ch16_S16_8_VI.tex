@@ -1,0 +1,156 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.8 — Định lý Stokes}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.8 — Định lý Stokes}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§16.8 — Định lý Stokes}
+Định lý Stokes có thể được xem là một phiên bản ở số chiều cao hơn của định lý Green. Trong khi định lý Green liên hệ tích phân kép trên miền phẳng $D$ với tích phân đường quanh đường biên phẳng của nó, định lý Stokes liên hệ tích phân mặt trên mặt $S$ với tích phân đường quanh đường biên của $S$ (là một đường cong trong không gian).
+Hình 1 biểu diễn một mặt định hướng có vectơ pháp tuyến đơn vị $\mathbf n$. Hướng của $S$ sinh ra \textbf{hướng dương của đường biên} $C$ như trong hình. Điều đó có nghĩa là nếu bạn đi theo hướng dương quanh $C$, đầu hướng theo $\mathbf n$, thì mặt luôn ở bên trái bạn.
+\fig[.48]{fig01}{Hình 1. Hướng của mặt $S$ và hướng dương cảm sinh trên đường biên $C$.}
+\paragraph*{Định lý Stokes} Cho $S$ là mặt định hướng, trơn từng mảnh, được giới hạn bởi đường biên $C$ đơn, kín, trơn từng khúc và có hướng dương. Cho $\mathbf F$ là trường vectơ có các hàm thành phần có đạo hàm riêng liên tục trên một miền mở trong $\mathbb R^3$ chứa $S$. Khi đó
+\[\int_C\mathbf F\cdot d\mathbf r=\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S.\]
+Vì
+\[\int_C\mathbf F\cdot d\mathbf r=\int_C\mathbf F\cdot\mathbf T\,ds,\qquad\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=\iint_S\operatorname{curl}\mathbf F\cdot\mathbf n\,dS,\]
+định lý Stokes phát biểu rằng tích phân đường quanh biên của $S$ của thành phần tiếp tuyến của $\mathbf F$ bằng tích phân mặt trên $S$ của thành phần pháp tuyến của độ xoáy của $\mathbf F$.
+Đường biên định hướng dương của mặt định hướng $S$ thường được ký hiệu là $\partial S$, nên định lý Stokes có thể viết thành
+\[\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=\int_{\partial S}\mathbf F\cdot d\mathbf r.\tag{1}\]
+Có sự tương tự giữa định lý Stokes, định lý Green và định lý cơ bản của giải tích. Như trước, vế trái Phương trình 1 là tích phân có chứa đạo hàm (nhớ rằng $\operatorname{curl}\mathbf F$ là một dạng đạo hàm của $\mathbf F$), còn vế phải chỉ liên quan đến các giá trị của $\mathbf F$ trên biên của $S$.
+Thực vậy, trong trường hợp đặc biệt khi $S$ phẳng, nằm trong mặt phẳng $xy$ và hướng lên trên, pháp tuyến đơn vị là $\mathbf k$, tích phân mặt trở thành tích phân kép và định lý Stokes trở thành
+\[\int_C\mathbf F\cdot d\mathbf r=\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=\iint_S(\operatorname{curl}\mathbf F)\cdot\mathbf k\,dA.\]
+Đây chính là dạng vectơ của định lý Green trong Phương trình 16.5.12. Vì vậy, định lý Green thực sự là một trường hợp đặc biệt của định lý Stokes.
+\paragraph*{George Stokes} Định lý Stokes mang tên nhà vật lý toán người Ireland, Sir George Stokes (1819–1903). Stokes là giáo sư Đại học Cambridge (thực ra ông giữ cùng chức vụ với Newton: Giáo sư Toán học Lucas) và đặc biệt nổi tiếng với các nghiên cứu về dòng chảy chất lưu và ánh sáng. Điều ta gọi là định lý Stokes thực ra do nhà vật lý Scotland Sir William Thomson (1824–1907, còn gọi là Lord Kelvin) phát hiện. Stokes biết định lý qua một bức thư Thomson gửi năm 1850 và đã yêu cầu sinh viên chứng minh trong một kỳ thi tại Đại học Cambridge năm 1854. Ta không biết có sinh viên nào khi ấy làm được hay không.
+Mặc dù chứng minh định lý Stokes trong trường hợp tổng quát là quá khó đối với phạm vi này, ta có thể chứng minh khi $S$ là đồ thị và $\mathbf F,S,C$ có những tính chất đủ tốt.
+\paragraph*{Chứng minh một trường hợp đặc biệt của định lý Stokes} Giả sử $S$ có phương trình $z=g(x,y)$, $(x,y)\in D$, trong đó $g$ có các đạo hàm riêng cấp hai liên tục, $D$ là miền phẳng đơn có đường biên $C_1$ tương ứng với $C$. Nếu $S$ hướng lên trên, hướng dương của $C$ tương ứng với hướng dương của $C_1$ (xem Hình 2). Đồng thời, $\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k$, với các đạo hàm riêng của $P,Q,R$ liên tục.
+\fig[.48]{fig02}{Hình 2. Mặt là đồ thị và đường biên chiếu $C_1$ trên mặt phẳng $xy$.}
+Vì $S$ là đồ thị của một hàm, ta áp dụng Công thức 16.7.10, thay $\mathbf F$ bởi $\operatorname{curl}\mathbf F$. Kết quả là
+\[\begin{aligned}\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=\iint_D\bigg[&-\left(\frac{\partial R}{\partial y}-\frac{\partial Q}{\partial z}\right)\frac{\partial z}{\partial x}\\&-\left(\frac{\partial P}{\partial z}-\frac{\partial R}{\partial x}\right)\frac{\partial z}{\partial y}+\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\bigg]dA,\end{aligned}\tag{2}\]
+trong đó các đạo hàm riêng của $P,Q,R$ được tính tại $(x,y,g(x,y))$. Nếu
+\[x=x(t),\qquad y=y(t),\qquad a\le t\le b\]
+là biểu diễn tham số của $C_1$, thì một biểu diễn tham số của $C$ là
+\[x=x(t),\qquad y=y(t),\qquad z=g(x(t),y(t)),\qquad a\le t\le b.\]
+Nhờ đó, dùng quy tắc dây chuyền, ta tính tích phân đường như sau:
+\[\begin{aligned}\int_C\mathbf F\cdot d\mathbf r&=\int_a^b\left(P\frac{dx}{dt}+Q\frac{dy}{dt}+R\frac{dz}{dt}\right)dt\\&=\int_a^b\left[P\frac{dx}{dt}+Q\frac{dy}{dt}+R\left(\frac{\partial z}{\partial x}\frac{dx}{dt}+\frac{\partial z}{\partial y}\frac{dy}{dt}\right)\right]dt\\&=\int_a^b\left[\left(P+R\frac{\partial z}{\partial x}\right)\frac{dx}{dt}+\left(Q+R\frac{\partial z}{\partial y}\right)\frac{dy}{dt}\right]dt\\&=\int_{C_1}\left(P+R\frac{\partial z}{\partial x}\right)dx+\left(Q+R\frac{\partial z}{\partial y}\right)dy\\&=\iint_D\left[\frac{\partial}{\partial x}\left(Q+R\frac{\partial z}{\partial y}\right)-\frac{\partial}{\partial y}\left(P+R\frac{\partial z}{\partial x}\right)\right]dA.\end{aligned}\]
+Ở bước cuối, ta dùng định lý Green. Tiếp tục dùng quy tắc dây chuyền và nhớ rằng $P,Q,R$ là các hàm của $x,y,z$, còn $z$ là hàm của $x,y$, ta được
+\[\begin{aligned}\int_C\mathbf F\cdot d\mathbf r=\iint_D\bigg[&\left(\frac{\partial Q}{\partial x}+\frac{\partial Q}{\partial z}\frac{\partial z}{\partial x}+\frac{\partial R}{\partial x}\frac{\partial z}{\partial y}+\frac{\partial R}{\partial z}\frac{\partial z}{\partial x}\frac{\partial z}{\partial y}+R\frac{\partial^2z}{\partial x\,\partial y}\right)\\&-\left(\frac{\partial P}{\partial y}+\frac{\partial P}{\partial z}\frac{\partial z}{\partial y}+\frac{\partial R}{\partial y}\frac{\partial z}{\partial x}+\frac{\partial R}{\partial z}\frac{\partial z}{\partial y}\frac{\partial z}{\partial x}+R\frac{\partial^2z}{\partial y\,\partial x}\right)\bigg]dA.\end{aligned}\]
+Bốn số hạng trong tích phân kép này triệt tiêu, còn sáu số hạng có thể sắp xếp lại để trùng với vế phải Phương trình 2. Vì vậy,
+\[\int_C\mathbf F\cdot d\mathbf r=\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S.\]
+\hfill$\square$
+\ex{1} Tính $\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y,z)=-y^2\mathbf i+x\mathbf j+z^2\mathbf k$, và $C$ là giao tuyến của mặt phẳng $y+z=2$ với mặt trụ $x^2+y^2=1$. (Định hướng $C$ ngược chiều kim đồng hồ khi nhìn từ trên xuống.)
+\sol Đường cong $C$ (một ellipse) được vẽ trong Hình 3. Mặc dù có thể tính trực tiếp tích phân đường, dùng định lý Stokes sẽ dễ hơn. Trước hết, ta tính
+\[\operatorname{curl}\mathbf F=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\\dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\-y^2&x&z^2\end{vmatrix}=(1+2y)\mathbf k.\]
+\fig[.45]{fig03}{Hình 3. Đường cong $C$ và miền ellipse $S$ của Ví dụ 1.}
+Định lý Stokes cho phép chọn bất kỳ mặt định hướng, trơn từng mảnh nào có đường biên $C$. Trong nhiều mặt như vậy, lựa chọn thuận tiện nhất là miền ellipse $S$ trong mặt phẳng $y+z=2$ được giới hạn bởi $C$. Nếu định hướng $S$ lên trên, thì $C$ có hướng dương cảm sinh. Hình chiếu $D$ của $S$ lên mặt phẳng $xy$ là hình tròn $x^2+y^2\le1$. Dùng Phương trình 16.7.10 với $z=g(x,y)=2-y$, ta có
+\[\begin{aligned}\int_C\mathbf F\cdot d\mathbf r&=\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=\iint_D(1+2y)\,dA\\&=\int_0^{2\pi}\int_0^1(1+2r\sin\theta)r\,dr\,d\theta\\&=\int_0^{2\pi}\left[\frac{r^2}2+\frac{2r^3}3\sin\theta\right]_0^1d\theta\\&=\int_0^{2\pi}\left(\tfrac12+\tfrac23\sin\theta\right)d\theta=\tfrac12(2\pi)+0=\pi.\end{aligned}\]
+\paragraph*{Chú ý} Định lý Stokes cho phép tính tích phân mặt chỉ bằng các giá trị của $\mathbf F$ trên đường biên $C$. Điều đó có nghĩa là nếu có một mặt định hướng khác cùng đường biên $C$, ta sẽ nhận được đúng cùng một giá trị tích phân mặt. Nói chung, nếu $S_1,S_2$ là hai mặt định hướng có cùng đường biên định hướng $C$ và đều thỏa mãn các giả thiết của định lý Stokes, thì
+\[\iint_{S_1}\operatorname{curl}\mathbf F\cdot d\mathbf S=\int_C\mathbf F\cdot d\mathbf r=\iint_{S_2}\operatorname{curl}\mathbf F\cdot d\mathbf S.\tag{3}\]
+Sự kiện này hữu ích khi tích phân trên một mặt khó, nhưng trên mặt kia lại dễ.
+\ex{2} Dùng định lý Stokes tính $\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S$, trong đó $\mathbf F(x,y,z)=xz\mathbf i+yz\mathbf j+xy\mathbf k$, và $S$ là phần mặt cầu $x^2+y^2+z^2=4$ nằm bên trong mặt trụ $x^2+y^2=1$ và phía trên mặt phẳng $xy$ (xem Hình 4).
+\fig[.48]{fig04}{Hình 4. Phần mặt cầu $S$ và đường biên $C$.}
+\sol\textbf{Cách 1.} Để tìm đường biên $C$, ta giải các phương trình $x^2+y^2+z^2=4$ và $x^2+y^2=1$. Lấy hiệu, ta được $z^2=3$, nên $z=\sqrt3$ (vì $z>0$). Vậy $C$ là đường tròn $x^2+y^2=1$, $z=\sqrt3$. Một phương trình vectơ của $C$ là
+\[\mathbf r(t)=\cos t\mathbf i+\sin t\mathbf j+\sqrt3\mathbf k,\qquad0\le t\le2\pi,\]
+nên
+\[\mathbf r'(t)=-\sin t\mathbf i+\cos t\mathbf j.\]
+Đồng thời,
+\[\mathbf F(\mathbf r(t))=\sqrt3\cos t\mathbf i+\sqrt3\sin t\mathbf j+\cos t\sin t\mathbf k.\]
+Do đó, theo định lý Stokes,
+\[\begin{aligned}\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S&=\int_C\mathbf F\cdot d\mathbf r=\int_0^{2\pi}\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\\&=\int_0^{2\pi}(-\sqrt3\cos t\sin t+\sqrt3\sin t\cos t)\,dt\\&=\sqrt3\int_0^{2\pi}0\,dt=0.\end{aligned}\]
+\textbf{Cách 2.} Cho $S_1$ là hình tròn trong mặt phẳng $z=\sqrt3$ nằm bên trong mặt trụ $x^2+y^2=1$, như Hình 5. Vì $S_1,S$ có cùng đường biên $C$, theo định lý Stokes,
+\[\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=\iint_{S_1}\operatorname{curl}\mathbf F\cdot d\mathbf S.\]
+\fig[.48]{fig05}{Hình 5. Thay phần mặt cầu bằng hình tròn $S_1$ có cùng đường biên.}
+Vì $S_1$ nằm trong một mặt phẳng ngang, pháp tuyến hướng lên của nó là $\mathbf k$. Ta tính được $\operatorname{curl}\mathbf F=(x-y)\mathbf i+(x-y)\mathbf j$, nên
+\[\begin{aligned}\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S&=\iint_{S_1}\operatorname{curl}\mathbf F\cdot d\mathbf S\\&=\iint_{S_1}\operatorname{curl}\mathbf F\cdot\mathbf n\,dS\\&=\iint_{S_1}[(x-y)\mathbf i+(x-y)\mathbf j]\cdot\mathbf k\,dS\\&=\iint_{S_1}0\,dS=0.\end{aligned}\]
+Bây giờ, ta dùng định lý Stokes để làm sáng tỏ ý nghĩa của vectơ độ xoáy. Giả sử $C$ là đường cong kín định hướng và $\mathbf v$ biểu diễn trường vận tốc trong dòng chảy chất lưu. Xét tích phân đường
+\[\int_C\mathbf v\cdot d\mathbf r=\int_C\mathbf v\cdot\mathbf T\,ds,\]
+và nhớ rằng $\mathbf v\cdot\mathbf T$ là thành phần của $\mathbf v$ theo hướng vectơ tiếp tuyến đơn vị $\mathbf T$. Điều đó có nghĩa là hướng của $\mathbf v$ càng gần hướng của $\mathbf T$, thì $\mathbf v\cdot\mathbf T$ càng lớn. (Nếu $\mathbf v,\mathbf T$ nhìn chung hướng ngược nhau, thì tích vô hướng âm.) Vì vậy, $\int_C\mathbf v\cdot d\mathbf r$ đo xu hướng chất lưu chuyển động quanh $C$ theo cùng hướng định hướng của $C$, và được gọi là \textbf{lưu số} của $\mathbf v$ quanh $C$ (xem Hình 6).
+\fig[.98]{fig06}{Hình 6. $\int_{C_1}\mathbf v\cdot d\mathbf r>0$: lưu số dương; $\int_{C_2}\mathbf v\cdot d\mathbf r<0$: lưu số âm.}
+Cho $P_0(x_0,y_0,z_0)$ là một điểm trong chất lưu, và $S_a$ là hình tròn nhỏ bán kính $a$, tâm $P_0$. Vì độ xoáy liên tục, giá trị tại mọi điểm $P$ trên $S_a$ xấp xỉ giá trị tại $P_0$. Theo định lý Stokes, ta có phép xấp xỉ sau cho lưu số quanh đường tròn biên $C_a$:
+\[\begin{aligned}\int_{C_a}\mathbf v\cdot d\mathbf r&=\iint_{S_a}\operatorname{curl}\mathbf v\cdot d\mathbf S=\iint_{S_a}\operatorname{curl}\mathbf v\cdot\mathbf n\,dS\\&\approx\iint_{S_a}\operatorname{curl}\mathbf v(P_0)\cdot\mathbf n(P_0)\,dS\\&=\operatorname{curl}\mathbf v(P_0)\cdot\mathbf n(P_0)\pi a^2.\end{aligned}\]
+Phép xấp xỉ càng tốt khi $a\to0$, và ta có
+\[\operatorname{curl}\mathbf v(P_0)\cdot\mathbf n(P_0)=\lim_{a\to0}\frac1{\pi a^2}\int_{C_a}\mathbf v\cdot d\mathbf r.\tag{4}\]
+Phương trình 4 cho mối liên hệ giữa độ xoáy và lưu số. Nó cho thấy $\operatorname{curl}\mathbf v\cdot\mathbf n$ đo tác động quay của chất lưu quanh trục $\mathbf n$. Tác động xoáy lớn nhất quanh trục song song với $\operatorname{curl}\mathbf v$.
+Hình dung đặt một bánh xe guồng rất nhỏ trong chất lưu tại điểm $P$, như Hình 7; bánh xe quay nhanh nhất khi trục của nó song song với $\operatorname{curl}\mathbf v$.
+\fig[.48]{fig07}{Hình 7. Bánh xe guồng và hướng của vectơ độ xoáy.}
+Cuối cùng, định lý Stokes có thể dùng để chứng minh Định lý 16.5.4 (phát biểu rằng nếu $\operatorname{curl}\mathbf F=\mathbf0$ trên toàn bộ $\mathbb R^3$, thì $\mathbf F$ bảo toàn). Từ các Định lý 16.3.3 và 16.3.4, ta biết $\mathbf F$ bảo toàn nếu $\int_C\mathbf F\cdot d\mathbf r=0$ với mọi đường kín $C$. Cho $C$, giả sử tìm được một mặt định hướng được $S$ có đường biên $C$. (Có thể làm điều này, nhưng chứng minh cần các kỹ thuật nâng cao.) Khi đó, định lý Stokes cho
+\[\int_C\mathbf F\cdot d\mathbf r=\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=\iint_S\mathbf0\cdot d\mathbf S=0.\]
+Một đường cong không đơn có thể tách thành một số đường cong đơn, và các tích phân quanh những đường cong đơn đều bằng $0$. Cộng lại, ta được $\int_C\mathbf F\cdot d\mathbf r=0$ với mọi đường cong kín $C$.
+\newpage
+\section*{Bài tập §16.8}
+\bt{1} Hình vẽ cho một hình tròn $D$, một bán cầu $H$ và một phần paraboloid $P$. Giả sử $\mathbf F$ là trường vectơ trên $\mathbb R^3$ có các hàm thành phần có đạo hàm riêng liên tục. Giải thích vì sao mệnh đề sau đúng:
+\[\iint_D\operatorname{curl}\mathbf F\cdot d\mathbf S=\iint_H\operatorname{curl}\mathbf F\cdot d\mathbf S=\iint_P\operatorname{curl}\mathbf F\cdot d\mathbf S.\]
+\fig[.95]{ex01}{Ba mặt $D,H,P$ trong Bài 1.}
+\group{2–6} Dùng định lý Stokes tính $\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S$.
+\bt{2} $\mathbf F(x,y,z)=x^2\sin z\mathbf i+y^2\mathbf j+xy\mathbf k$; $S$ là phần paraboloid $z=1-x^2-y^2$ nằm phía trên mặt phẳng $xy$, hướng lên trên.
+\bt{3} $\mathbf F(x,y,z)=ze^y\mathbf i+x\cos y\mathbf j+xz\sin y\mathbf k$; $S$ là bán cầu $x^2+y^2+z^2=16$, $y\ge0$, định hướng theo chiều dương của trục $y$.
+\bt{4} $\mathbf F(x,y,z)=\arctan(x^2yz^2)\mathbf i+x^2y\mathbf j+x^2z^2\mathbf k$; $S$ là mặt nón $x=\sqrt{y^2+z^2}$, $0\le x\le2$, định hướng theo chiều dương của trục $x$.
+\bt{5} $\mathbf F(x,y,z)=xyz\mathbf i+xy\mathbf j+x^2yz\mathbf k$; $S$ gồm mặt trên và bốn mặt bên (không gồm mặt đáy) của khối lập phương có các đỉnh $(\pm1,\pm1,\pm1)$, hướng ra ngoài.
+\bt{6} $\mathbf F(x,y,z)=e^{xy}\mathbf i+e^{xz}\mathbf j+x^2z\mathbf k$; $S$ là nửa ellipsoid $4x^2+y^2+4z^2=4$ nằm bên phải mặt phẳng $xz$, định hướng theo chiều dương của trục $y$.
+\fig[.55]{ex06}{Mặt $S$ trong Bài 6.}
+\group{7–14} Dùng định lý Stokes tính $\int_C\mathbf F\cdot d\mathbf r$. Trong mỗi trường hợp, $C$ định hướng ngược chiều kim đồng hồ khi nhìn từ trên xuống, trừ khi có chỉ dẫn khác.
+\bt{7} $\mathbf F(x,y,z)=(x+y^2)\mathbf i+(y+z^2)\mathbf j+(z+x^2)\mathbf k$; $C$ là đường tam giác có các đỉnh $(1,0,0)$, $(0,1,0)$, $(0,0,1)$.
+\bt{8} $\mathbf F(x,y,z)=\mathbf i+(x+yz)\mathbf j+(xy-\sqrt z)\mathbf k$; $C$ là biên của phần mặt phẳng $3x+2y+z=1$ trong góc phần tám thứ nhất.
+\bt{9} $\mathbf F(x,y,z)=xy\mathbf i+yz\mathbf j+zx\mathbf k$; $C$ là biên của phần paraboloid $z=1-x^2-y^2$ trong góc phần tám thứ nhất.
+\fig[.48]{ex09}{Đường biên $C$ trong Bài 9.}
+\bt{10} $\mathbf F(x,y,z)=2y\mathbf i+xz\mathbf j+(x+y)\mathbf k$; $C$ là giao tuyến của mặt phẳng $z=y+2$ và mặt trụ $x^2+y^2=1$.
+\bt{11} $\mathbf F(x,y,z)=\langle-yx^2,xy^2,e^{xy}\rangle$; $C$ là đường tròn bán kính $2$, tâm tại gốc tọa độ, nằm trong mặt phẳng $xy$.
+\bt{12} $\mathbf F(x,y,z)=ze^x\mathbf i+(z-y^3)\mathbf j+(x-z^3)\mathbf k$; $C$ là đường tròn $y^2+z^2=4$, $x=3$, định hướng cùng chiều kim đồng hồ khi nhìn từ gốc tọa độ.
+\bt{13} $\mathbf F(x,y,z)=x^2y\mathbf i+x^3\mathbf j+e^z\arctan z\mathbf k$; $C$ là đường cong có các phương trình tham số $x=\cos t$, $y=\sin t$, $z=\sin t$, $0\le t\le2\pi$.
+\fig[.48]{ex13}{Đường cong $C$ trong Bài 13.}
+\bt{14} $\mathbf F(x,y,z)=\langle x^3-z,xy,y+z^2\rangle$; $C$ là giao tuyến của paraboloid $z=x^2+y^2$ và mặt phẳng $z=x$.
+\fig[.55]{ex14}{Giao tuyến trong Bài 14.}
+\bt{15} (a) Dùng định lý Stokes tính $\int_C\mathbf F\cdot d\mathbf r$, trong đó
+\[\mathbf F(x,y,z)=x^2z\mathbf i+xy^2\mathbf j+z^2\mathbf k,\]
+và $C$ là giao tuyến của mặt phẳng $x+y+z=1$ với mặt trụ $x^2+y^2=9$, định hướng ngược chiều kim đồng hồ khi nhìn từ trên xuống.
+
+(b) Vẽ cả mặt phẳng và mặt trụ với các miền được chọn sao cho có thể thấy đường cong $C$ và mặt đã dùng trong (a).
+
+(c) Tìm các phương trình tham số của $C$ và dùng chúng để vẽ $C$.
+\bt{16} (a) Dùng định lý Stokes tính $\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y,z)=x^2y\mathbf i+\tfrac13x^3\mathbf j+xy\mathbf k$ và $C$ là giao tuyến của paraboloid hyperbolic $z=y^2-x^2$ với mặt trụ $x^2+y^2=1$, định hướng ngược chiều kim đồng hồ khi nhìn từ trên xuống.
+
+(b) Vẽ cả paraboloid hyperbolic và mặt trụ với các miền được chọn sao cho có thể thấy đường cong $C$ và mặt đã dùng trong (a).
+
+(c) Tìm các phương trình tham số của $C$ và dùng chúng để vẽ $C$.
+\group{17–19} Kiểm chứng định lý Stokes đúng với trường vectơ $\mathbf F$ và mặt $S$ đã cho.
+\bt{17} $\mathbf F(x,y,z)=-y\mathbf i+x\mathbf j-2\mathbf k$; $S$ là mặt nón $z^2=x^2+y^2$, $0\le z\le4$, hướng xuống dưới.
+\bt{18} $\mathbf F(x,y,z)=-2yz\mathbf i+y\mathbf j+3x\mathbf k$; $S$ là phần paraboloid $z=5-x^2-y^2$ nằm phía trên mặt phẳng $z=1$, hướng lên trên.
+\bt{19} $\mathbf F(x,y,z)=y\mathbf i+z\mathbf j+x\mathbf k$; $S$ là bán cầu $x^2+y^2+z^2=1$, $y\ge0$, định hướng theo chiều dương của trục $y$.
+\bt{20} Cho $C$ là đường cong đơn, kín, trơn, nằm trong mặt phẳng $x+y+z=1$. Chứng tỏ tích phân đường
+\[\int_Cz\,dx-2x\,dy+3y\,dz\]
+chỉ phụ thuộc vào diện tích miền được giới hạn bởi $C$, không phụ thuộc hình dạng của $C$ hoặc vị trí của nó trong mặt phẳng.
+\bt{21} Một hạt chuyển động dọc các đoạn thẳng từ gốc tọa độ lần lượt đến các điểm $(1,0,0)$, $(1,2,1)$, $(0,2,1)$ rồi trở về gốc tọa độ dưới tác dụng của trường lực
+\[\mathbf F(x,y,z)=z^2\mathbf i+2xy\mathbf j+4y^2\mathbf k.\]
+Tìm công thực hiện.
+\bt{22} Tính
+\[\int_C(y+\sin x)\,dx+(z^2+\cos y)\,dy+x^3\,dz,\]
+trong đó $C$ là đường cong $\mathbf r(t)=\langle\sin t,\cos t,\sin2t\rangle$, $0\le t\le2\pi$. [\textit{Gợi ý:} Nhận xét rằng $C$ nằm trên mặt $z=2xy$.]
+\bt{23} Nếu $S$ là một mặt cầu và $\mathbf F$ thỏa mãn các giả thiết của định lý Stokes, chứng tỏ $\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=0$.
+\bt{24} Giả sử $S,C$ thỏa mãn các giả thiết của định lý Stokes và $f,g$ có các đạo hàm riêng cấp hai liên tục. Dùng Bài 26 và 28 trong §16.5 để chứng minh:
+
+(a) $\displaystyle\int_C(f\nabla g)\cdot d\mathbf r=\iint_S(\nabla f\times\nabla g)\cdot d\mathbf S$;
+
+(b) $\displaystyle\int_C(f\nabla f)\cdot d\mathbf r=0$;
+
+(c) $\displaystyle\int_C(f\nabla g+g\nabla f)\cdot d\mathbf r=0$.
+
+\end{document}
