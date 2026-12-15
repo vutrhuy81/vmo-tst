@@ -1,0 +1,168 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=xy^2z^2\\mathbf i+x^2yz^2\\mathbf j+x^2y^2z\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=x^3yz^2\\mathbf j+y^4z^3\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=xye^z\\mathbf i+yze^x\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\sin(yz)\\mathbf i+\\sin(zx)\\mathbf j+\\sin(xy)\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\mathbf F(x,y,z)=\\frac{\\sqrt x}{1+z}\\mathbf i+\\frac{\\sqrt y}{1+x}\\mathbf j+\\frac{\\sqrt z}{1+y}\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\ln(2y+3z)\\mathbf i+\\ln(x+3z)\\mathbf j+\\ln(x+2y)\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\langle e^x\\sin y,e^y\\sin z,e^z\\sin x\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\langle\\arctan(xy),\\arctan(yz),\\arctan(zx)\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (9–12):</em> Trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> được vẽ trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> và có cùng dạng trên mọi mặt phẳng ngang khác. (Nói cách khác, <span class=\"math inline\">\\(\\mathbf F\\)</span> không phụ thuộc <span class=\"math inline\">\\(z\\)</span> và thành phần theo <span class=\"math inline\">\\(z\\)</span> bằng <span class=\"math inline\">\\(0\\)</span>.)</p>\n<p>(a) <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> tại <span class=\"math inline\">\\(P\\)</span> dương, âm hay bằng <span class=\"math inline\">\\(0\\)</span>? Giải thích.</p>\n<p>(b) Xác định xem <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F=\\mathbf0\\)</span> hay không. Nếu không, tại <span class=\"math inline\">\\(P\\)</span>, <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F\\)</span> hướng theo chiều nào?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-5-1123247a/ex09.png\" alt=\"image\" /><br />\nTrường vectơ của Bài 9.</p>\n</div>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (9–12):</em> Trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> được vẽ trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> và có cùng dạng trên mọi mặt phẳng ngang khác. (Nói cách khác, <span class=\"math inline\">\\(\\mathbf F\\)</span> không phụ thuộc <span class=\"math inline\">\\(z\\)</span> và thành phần theo <span class=\"math inline\">\\(z\\)</span> bằng <span class=\"math inline\">\\(0\\)</span>.)</p>\n<p>(a) <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> tại <span class=\"math inline\">\\(P\\)</span> dương, âm hay bằng <span class=\"math inline\">\\(0\\)</span>? Giải thích.</p>\n<p>(b) Xác định xem <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F=\\mathbf0\\)</span> hay không. Nếu không, tại <span class=\"math inline\">\\(P\\)</span>, <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F\\)</span> hướng theo chiều nào?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-5-1123247a/ex10.png\" alt=\"image\" /><br />\nTrường vectơ của Bài 10.</p>\n</div>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (9–12):</em> Trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> được vẽ trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> và có cùng dạng trên mọi mặt phẳng ngang khác. (Nói cách khác, <span class=\"math inline\">\\(\\mathbf F\\)</span> không phụ thuộc <span class=\"math inline\">\\(z\\)</span> và thành phần theo <span class=\"math inline\">\\(z\\)</span> bằng <span class=\"math inline\">\\(0\\)</span>.)</p>\n<p>(a) <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> tại <span class=\"math inline\">\\(P\\)</span> dương, âm hay bằng <span class=\"math inline\">\\(0\\)</span>? Giải thích.</p>\n<p>(b) Xác định xem <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F=\\mathbf0\\)</span> hay không. Nếu không, tại <span class=\"math inline\">\\(P\\)</span>, <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F\\)</span> hướng theo chiều nào?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-5-1123247a/ex11.png\" alt=\"image\" /><br />\nTrường vectơ của Bài 11.</p>\n</div>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (9–12):</em> Trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> được vẽ trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> và có cùng dạng trên mọi mặt phẳng ngang khác. (Nói cách khác, <span class=\"math inline\">\\(\\mathbf F\\)</span> không phụ thuộc <span class=\"math inline\">\\(z\\)</span> và thành phần theo <span class=\"math inline\">\\(z\\)</span> bằng <span class=\"math inline\">\\(0\\)</span>.)</p>\n<p>(a) <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> tại <span class=\"math inline\">\\(P\\)</span> dương, âm hay bằng <span class=\"math inline\">\\(0\\)</span>? Giải thích.</p>\n<p>(b) Xác định xem <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F=\\mathbf0\\)</span> hay không. Nếu không, tại <span class=\"math inline\">\\(P\\)</span>, <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F\\)</span> hướng theo chiều nào?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-5-1123247a/ex12.png\" alt=\"image\" /><br />\nTrường vectơ của Bài 12.</p>\n</div>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>(a) Kiểm chứng Công thức 3 với <span class=\"math inline\">\\(f(x,y,z)=\\sin(xyz)\\)</span>.</p>\n<p>(b) Kiểm chứng Công thức 11 với <span class=\"math inline\">\\(\\mathbf F(x,y,z)=xyz^2\\mathbf i+x^2yz^3\\mathbf j+y^2\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p>Cho <span class=\"math inline\">\\(f\\)</span> là một trường vô hướng và <span class=\"math inline\">\\(\\mathbf F\\)</span> là một trường vectơ. Cho biết mỗi biểu thức sau có nghĩa hay không. Nếu không, giải thích vì sao. Nếu có, cho biết nó là trường vô hướng hay trường vectơ.</p>\n<p>(a) <span class=\"math inline\">\\(\\operatorname{curl}f\\)</span>; (b) <span class=\"math inline\">\\(\\operatorname{grad}f\\)</span>;</p>\n<p>(c) <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span>; (d) <span class=\"math inline\">\\(\\operatorname{curl}(\\operatorname{grad}f)\\)</span>;</p>\n<p>(e) <span class=\"math inline\">\\(\\operatorname{grad}\\mathbf F\\)</span>; (f) <span class=\"math inline\">\\(\\operatorname{grad}(\\operatorname{div}\\mathbf F)\\)</span>;</p>\n<p>(g) <span class=\"math inline\">\\(\\operatorname{div}(\\operatorname{grad}f)\\)</span>; (h) <span class=\"math inline\">\\(\\operatorname{grad}(\\operatorname{div}f)\\)</span>;</p>\n<p>(i) <span class=\"math inline\">\\(\\operatorname{curl}(\\operatorname{curl}\\mathbf F)\\)</span>; (j) <span class=\"math inline\">\\(\\operatorname{div}(\\operatorname{div}\\mathbf F)\\)</span>;</p>\n<p>(k) <span class=\"math inline\">\\((\\operatorname{grad}f)\\times(\\operatorname{div}\\mathbf F)\\)</span>; (l) <span class=\"math inline\">\\(\\operatorname{div}(\\operatorname{curl}(\\operatorname{grad}f))\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Xác định trường vectơ có bảo toàn hay không. Nếu bảo toàn, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\langle2xy^3z^2,3x^2y^2z^2,2x^2y^3z\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Xác định trường vectơ có bảo toàn hay không. Nếu bảo toàn, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\langle yz,xz+y,xy-x\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Xác định trường vectơ có bảo toàn hay không. Nếu bảo toàn, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\langle\\ln y,(x/y)+\\ln z,y/z\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Xác định trường vectơ có bảo toàn hay không. Nếu bảo toàn, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=yz\\sin(xy)\\mathbf i+xz\\sin(xy)\\mathbf j-\\cos(xy)\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Xác định trường vectơ có bảo toàn hay không. Nếu bảo toàn, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=yz^2e^{xz}\\mathbf i+ze^{xz}\\mathbf j+xyze^{xz}\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (15–20):</em> Xác định trường vectơ có bảo toàn hay không. Nếu bảo toàn, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=e^z\\cos x\\mathbf i+e^y\\cos z\\mathbf j+(e^z\\sin x-e^y\\sin z)\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p>Có tồn tại trường vectơ <span class=\"math inline\">\\(\\mathbf G\\)</span> trên <span class=\"math inline\">\\(\\mathbb R^3\\)</span> sao cho <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf G=\\langle x\\sin y,\\cos y,z-xy\\rangle\\)</span> hay không? Giải thích.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p>Có tồn tại trường vectơ <span class=\"math inline\">\\(\\mathbf G\\)</span> trên <span class=\"math inline\">\\(\\mathbb R^3\\)</span> sao cho <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf G=\\langle x,y,z\\rangle\\)</span> hay không? Giải thích.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p>Chứng tỏ mọi trường vectơ có dạng <span class=\"math display\">\\[\\mathbf F(x,y,z)=f(x)\\mathbf i+g(y)\\mathbf j+h(z)\\mathbf k,\\]</span> trong đó <span class=\"math inline\">\\(f,g,h\\)</span> là các hàm khả vi, đều không xoáy.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p>Chứng tỏ mọi trường vectơ có dạng <span class=\"math display\">\\[\\mathbf F(x,y,z)=f(y,z)\\mathbf i+g(x,z)\\mathbf j+h(x,y)\\mathbf k\\]</span> đều không nén được.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–31):</em> Chứng minh đồng nhất thức, giả sử các đạo hàm riêng cần thiết đều tồn tại và liên tục. Nếu <span class=\"math inline\">\\(f\\)</span> là một trường vô hướng và <span class=\"math inline\">\\(\\mathbf F,\\mathbf G\\)</span> là các trường vectơ, thì <span class=\"math inline\">\\(f\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf F\\cdot\\mathbf G\\)</span> và <span class=\"math inline\">\\(\\mathbf F\\times\\mathbf G\\)</span> được định nghĩa bởi <span class=\"math display\">\\[(f\\mathbf F)(x,y,z)=f(x,y,z)\\mathbf F(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\cdot\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\cdot\\mathbf G(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\times\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\times\\mathbf G(x,y,z).\\]</span></p>\n<p><span class=\"math inline\">\\(\\operatorname{div}(\\mathbf F+\\mathbf G)=\\operatorname{div}\\mathbf F+\\operatorname{div}\\mathbf G\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–31):</em> Chứng minh đồng nhất thức, giả sử các đạo hàm riêng cần thiết đều tồn tại và liên tục. Nếu <span class=\"math inline\">\\(f\\)</span> là một trường vô hướng và <span class=\"math inline\">\\(\\mathbf F,\\mathbf G\\)</span> là các trường vectơ, thì <span class=\"math inline\">\\(f\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf F\\cdot\\mathbf G\\)</span> và <span class=\"math inline\">\\(\\mathbf F\\times\\mathbf G\\)</span> được định nghĩa bởi <span class=\"math display\">\\[(f\\mathbf F)(x,y,z)=f(x,y,z)\\mathbf F(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\cdot\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\cdot\\mathbf G(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\times\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\times\\mathbf G(x,y,z).\\]</span></p>\n<p><span class=\"math inline\">\\(\\operatorname{curl}(\\mathbf F+\\mathbf G)=\\operatorname{curl}\\mathbf F+\\operatorname{curl}\\mathbf G\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (25–31):</em> Chứng minh đồng nhất thức, giả sử các đạo hàm riêng cần thiết đều tồn tại và liên tục. Nếu <span class=\"math inline\">\\(f\\)</span> là một trường vô hướng và <span class=\"math inline\">\\(\\mathbf F,\\mathbf G\\)</span> là các trường vectơ, thì <span class=\"math inline\">\\(f\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf F\\cdot\\mathbf G\\)</span> và <span class=\"math inline\">\\(\\mathbf F\\times\\mathbf G\\)</span> được định nghĩa bởi <span class=\"math display\">\\[(f\\mathbf F)(x,y,z)=f(x,y,z)\\mathbf F(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\cdot\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\cdot\\mathbf G(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\times\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\times\\mathbf G(x,y,z).\\]</span></p>\n<p><span class=\"math inline\">\\(\\operatorname{div}(f\\mathbf F)=f\\operatorname{div}\\mathbf F+\\mathbf F\\cdot\\nabla f\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (25–31):</em> Chứng minh đồng nhất thức, giả sử các đạo hàm riêng cần thiết đều tồn tại và liên tục. Nếu <span class=\"math inline\">\\(f\\)</span> là một trường vô hướng và <span class=\"math inline\">\\(\\mathbf F,\\mathbf G\\)</span> là các trường vectơ, thì <span class=\"math inline\">\\(f\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf F\\cdot\\mathbf G\\)</span> và <span class=\"math inline\">\\(\\mathbf F\\times\\mathbf G\\)</span> được định nghĩa bởi <span class=\"math display\">\\[(f\\mathbf F)(x,y,z)=f(x,y,z)\\mathbf F(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\cdot\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\cdot\\mathbf G(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\times\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\times\\mathbf G(x,y,z).\\]</span></p>\n<p><span class=\"math inline\">\\(\\operatorname{curl}(f\\mathbf F)=f\\operatorname{curl}\\mathbf F+(\\nabla f)\\times\\mathbf F\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (25–31):</em> Chứng minh đồng nhất thức, giả sử các đạo hàm riêng cần thiết đều tồn tại và liên tục. Nếu <span class=\"math inline\">\\(f\\)</span> là một trường vô hướng và <span class=\"math inline\">\\(\\mathbf F,\\mathbf G\\)</span> là các trường vectơ, thì <span class=\"math inline\">\\(f\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf F\\cdot\\mathbf G\\)</span> và <span class=\"math inline\">\\(\\mathbf F\\times\\mathbf G\\)</span> được định nghĩa bởi <span class=\"math display\">\\[(f\\mathbf F)(x,y,z)=f(x,y,z)\\mathbf F(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\cdot\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\cdot\\mathbf G(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\times\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\times\\mathbf G(x,y,z).\\]</span></p>\n<p><span class=\"math inline\">\\(\\operatorname{div}(\\mathbf F\\times\\mathbf G)=\\mathbf G\\cdot\\operatorname{curl}\\mathbf F-\\mathbf F\\cdot\\operatorname{curl}\\mathbf G\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (25–31):</em> Chứng minh đồng nhất thức, giả sử các đạo hàm riêng cần thiết đều tồn tại và liên tục. Nếu <span class=\"math inline\">\\(f\\)</span> là một trường vô hướng và <span class=\"math inline\">\\(\\mathbf F,\\mathbf G\\)</span> là các trường vectơ, thì <span class=\"math inline\">\\(f\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf F\\cdot\\mathbf G\\)</span> và <span class=\"math inline\">\\(\\mathbf F\\times\\mathbf G\\)</span> được định nghĩa bởi <span class=\"math display\">\\[(f\\mathbf F)(x,y,z)=f(x,y,z)\\mathbf F(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\cdot\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\cdot\\mathbf G(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\times\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\times\\mathbf G(x,y,z).\\]</span></p>\n<p><span class=\"math inline\">\\(\\operatorname{div}(\\nabla f\\times\\nabla g)=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (25–31):</em> Chứng minh đồng nhất thức, giả sử các đạo hàm riêng cần thiết đều tồn tại và liên tục. Nếu <span class=\"math inline\">\\(f\\)</span> là một trường vô hướng và <span class=\"math inline\">\\(\\mathbf F,\\mathbf G\\)</span> là các trường vectơ, thì <span class=\"math inline\">\\(f\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf F\\cdot\\mathbf G\\)</span> và <span class=\"math inline\">\\(\\mathbf F\\times\\mathbf G\\)</span> được định nghĩa bởi <span class=\"math display\">\\[(f\\mathbf F)(x,y,z)=f(x,y,z)\\mathbf F(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\cdot\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\cdot\\mathbf G(x,y,z),\\]</span> <span class=\"math display\">\\[(\\mathbf F\\times\\mathbf G)(x,y,z)=\\mathbf F(x,y,z)\\times\\mathbf G(x,y,z).\\]</span></p>\n<p><span class=\"math inline\">\\(\\operatorname{curl}(\\operatorname{curl}\\mathbf F)=\\operatorname{grad}(\\operatorname{div}\\mathbf F)-\\nabla^2\\mathbf F\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (32–34):</em> Cho <span class=\"math inline\">\\(\\mathbf r=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span> và <span class=\"math inline\">\\(r=|\\mathbf r|\\)</span>.</p>\n<p>Kiểm chứng từng đồng nhất thức.</p>\n<p>(a) <span class=\"math inline\">\\(\\nabla\\cdot\\mathbf r=3\\)</span>; (b) <span class=\"math inline\">\\(\\nabla\\cdot(r\\mathbf r)=4r\\)</span>;</p>\n<p>(c) <span class=\"math inline\">\\(\\nabla^2r^3=12r\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (32–34):</em> Cho <span class=\"math inline\">\\(\\mathbf r=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span> và <span class=\"math inline\">\\(r=|\\mathbf r|\\)</span>.</p>\n<p>Kiểm chứng từng đồng nhất thức.</p>\n<p>(a) <span class=\"math inline\">\\(\\nabla r=\\mathbf r/r\\)</span>; (b) <span class=\"math inline\">\\(\\nabla\\times\\mathbf r=\\mathbf0\\)</span>;</p>\n<p>(c) <span class=\"math inline\">\\(\\nabla(1/r)=-\\mathbf r/r^3\\)</span>; (d) <span class=\"math inline\">\\(\\nabla\\ln r=\\mathbf r/r^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (32–34):</em> Cho <span class=\"math inline\">\\(\\mathbf r=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span> và <span class=\"math inline\">\\(r=|\\mathbf r|\\)</span>.</p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf F=\\mathbf r/r^p\\)</span>, tìm <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span>. Có giá trị nào của <span class=\"math inline\">\\(p\\)</span> để <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F=0\\)</span> hay không?</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Dùng định lý Green dưới dạng Phương trình 13 để chứng minh <strong>đồng nhất thức Green thứ nhất</strong>: <span class=\"math display\">\\[\\iint_D f\\nabla^2g\\,dA=\\oint_C f(\\nabla g)\\cdot\\mathbf n\\,ds-\\iint_D\\nabla f\\cdot\\nabla g\\,dA,\\]</span> trong đó <span class=\"math inline\">\\(D,C\\)</span> thỏa mãn những giả thiết của định lý Green và các đạo hàm riêng cần thiết của <span class=\"math inline\">\\(f,g\\)</span> tồn tại và liên tục. (Đại lượng <span class=\"math inline\">\\(\\nabla g\\cdot\\mathbf n=D_{\\mathbf n}g\\)</span> xuất hiện trong tích phân đường là đạo hàm theo hướng của vectơ pháp tuyến <span class=\"math inline\">\\(\\mathbf n\\)</span>, được gọi là <strong>đạo hàm pháp tuyến</strong> của <span class=\"math inline\">\\(g\\)</span>.)</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Dùng đồng nhất thức Green thứ nhất (Bài 35) để chứng minh <strong>đồng nhất thức Green thứ hai</strong>: <span class=\"math display\">\\[\\iint_D(f\\nabla^2g-g\\nabla^2f)\\,dA=\\oint_C(f\\nabla g-g\\nabla f)\\cdot\\mathbf n\\,ds,\\]</span> trong đó <span class=\"math inline\">\\(D,C\\)</span> thỏa mãn những giả thiết của định lý Green và các đạo hàm riêng cần thiết của <span class=\"math inline\">\\(f,g\\)</span> tồn tại và liên tục.</p>\n<p><em>Đồng nhất thức Green thứ nhất (Bài 35):</em> <span class=\"math inline\">\\(\\iint_D f\\nabla^2g\\,dA=\\oint_C f(\\nabla g)\\cdot\\mathbf n\\,ds-\\iint_D\\nabla f\\cdot\\nabla g\\,dA\\)</span>, với <span class=\"math inline\">\\(\\mathbf n\\)</span> là pháp tuyến đơn vị hướng ra ngoài và <span class=\"math inline\">\\(D_{\\mathbf n}g=\\nabla g\\cdot\\mathbf n\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p>Nhớ lại ở §14.3 rằng hàm <span class=\"math inline\">\\(g\\)</span> được gọi là <em>điều hòa</em> trên <span class=\"math inline\">\\(D\\)</span> nếu thỏa mãn phương trình Laplace, tức là <span class=\"math inline\">\\(\\nabla^2g=0\\)</span> trên <span class=\"math inline\">\\(D\\)</span>. Dùng đồng nhất thức Green thứ nhất (với cùng những giả thiết như trong Bài 35) để chứng tỏ rằng nếu <span class=\"math inline\">\\(g\\)</span> điều hòa trên <span class=\"math inline\">\\(D\\)</span>, thì <span class=\"math inline\">\\(\\oint_C D_{\\mathbf n}g\\,ds=0\\)</span>. Ở đây <span class=\"math inline\">\\(D_{\\mathbf n}g\\)</span> là đạo hàm pháp tuyến của <span class=\"math inline\">\\(g\\)</span>, được định nghĩa trong Bài 35.</p>\n<p><em>Đồng nhất thức Green thứ nhất (Bài 35):</em> <span class=\"math inline\">\\(\\iint_D f\\nabla^2g\\,dA=\\oint_C f(\\nabla g)\\cdot\\mathbf n\\,ds-\\iint_D\\nabla f\\cdot\\nabla g\\,dA\\)</span>, với <span class=\"math inline\">\\(\\mathbf n\\)</span> là pháp tuyến đơn vị hướng ra ngoài và <span class=\"math inline\">\\(D_{\\mathbf n}g=\\nabla g\\cdot\\mathbf n\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>Dùng đồng nhất thức Green thứ nhất để chứng tỏ rằng nếu <span class=\"math inline\">\\(f\\)</span> điều hòa trên <span class=\"math inline\">\\(D\\)</span> và <span class=\"math inline\">\\(f(x,y)=0\\)</span> trên đường biên <span class=\"math inline\">\\(C\\)</span>, thì <span class=\"math inline\">\\(\\iint_D|\\nabla f|^2\\,dA=0\\)</span>. (Giả sử các giả thiết giống như trong Bài 35.)</p>\n<p><em>Đồng nhất thức Green thứ nhất (Bài 35):</em> <span class=\"math inline\">\\(\\iint_D f\\nabla^2g\\,dA=\\oint_C f(\\nabla g)\\cdot\\mathbf n\\,ds-\\iint_D\\nabla f\\cdot\\nabla g\\,dA\\)</span>, với <span class=\"math inline\">\\(\\mathbf n\\)</span> là pháp tuyến đơn vị hướng ra ngoài và <span class=\"math inline\">\\(D_{\\mathbf n}g=\\nabla g\\cdot\\mathbf n\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>Bài tập này minh họa một mối liên hệ giữa vectơ độ xoáy và các chuyển động quay. Cho <span class=\"math inline\">\\(B\\)</span> là một vật rắn quay quanh trục <span class=\"math inline\">\\(z\\)</span>. Chuyển động quay có thể được mô tả bởi vectơ <span class=\"math inline\">\\(\\mathbf w=\\omega\\mathbf k\\)</span>, trong đó <span class=\"math inline\">\\(\\omega\\)</span> là tốc độ góc của <span class=\"math inline\">\\(B\\)</span>, tức là tốc độ tiếp tuyến của một điểm <span class=\"math inline\">\\(P\\)</span> bất kỳ thuộc <span class=\"math inline\">\\(B\\)</span> chia cho khoảng cách <span class=\"math inline\">\\(d\\)</span> đến trục quay. Cho <span class=\"math inline\">\\(\\mathbf r=\\langle x,y,z\\rangle\\)</span> là vectơ vị trí của <span class=\"math inline\">\\(P\\)</span>.</p>\n<p>(a) Bằng cách xét góc <span class=\"math inline\">\\(\\theta\\)</span> trong hình, chứng tỏ trường vận tốc của <span class=\"math inline\">\\(B\\)</span> được cho bởi <span class=\"math inline\">\\(\\mathbf v=\\mathbf w\\times\\mathbf r\\)</span>.</p>\n<p>(b) Chứng tỏ <span class=\"math inline\">\\(\\mathbf v=-\\omega y\\mathbf i+\\omega x\\mathbf j\\)</span>.</p>\n<p>(c) Chứng tỏ <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf v=2\\mathbf w\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-5-1123247a/ex39.png\" alt=\"image\" /><br />\nVật rắn quay quanh trục <span class=\"math inline\">\\(z\\)</span> trong Bài 39.</p>\n</div>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Các phương trình Maxwell liên hệ điện trường <span class=\"math inline\">\\(\\mathbf E\\)</span> và từ trường <span class=\"math inline\">\\(\\mathbf H\\)</span> biến thiên theo thời gian trong một miền không có điện tích và dòng điện có thể được phát biểu như sau: <span class=\"math display\">\\[\\operatorname{div}\\mathbf E=0,\\qquad\\operatorname{div}\\mathbf H=0,\\]</span> <span class=\"math display\">\\[\\operatorname{curl}\\mathbf E=-\\frac1c\\frac{\\partial\\mathbf H}{\\partial t},\\qquad\\operatorname{curl}\\mathbf H=\\frac1c\\frac{\\partial\\mathbf E}{\\partial t},\\]</span> trong đó <span class=\"math inline\">\\(c\\)</span> là tốc độ ánh sáng. Dùng các phương trình này để chứng minh:</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\nabla\\times(\\nabla\\times\\mathbf E)=-\\frac1{c^2}\\frac{\\partial^2\\mathbf E}{\\partial t^2}\\)</span>;</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle\\nabla\\times(\\nabla\\times\\mathbf H)=-\\frac1{c^2}\\frac{\\partial^2\\mathbf H}{\\partial t^2}\\)</span>;</p>\n<p>(c) <span class=\"math inline\">\\(\\displaystyle\\nabla^2\\mathbf E=\\frac1{c^2}\\frac{\\partial^2\\mathbf E}{\\partial t^2}\\)</span>; [<em>Gợi ý:</em> Dùng Bài 31.]</p>\n<p>(d) <span class=\"math inline\">\\(\\displaystyle\\nabla^2\\mathbf H=\\frac1{c^2}\\frac{\\partial^2\\mathbf H}{\\partial t^2}\\)</span>.</p>\n<p><em>Đồng nhất thức Bài 31:</em> <span class=\"math inline\">\\(\\nabla\\times(\\nabla\\times\\mathbf F)=\\nabla(\\nabla\\cdot\\mathbf F)-\\nabla^2\\mathbf F\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Ta đã thấy mọi trường vectơ dạng <span class=\"math inline\">\\(\\mathbf F=\\nabla g\\)</span> đều thỏa mãn phương trình <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F=\\mathbf0\\)</span>, và mọi trường vectơ dạng <span class=\"math inline\">\\(\\mathbf F=\\operatorname{curl}\\mathbf G\\)</span> đều thỏa mãn phương trình <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F=0\\)</span> (giả sử các đạo hàm riêng cần thiết liên tục). Điều này gợi ra câu hỏi: Có phương trình nào mà mọi hàm dạng <span class=\"math inline\">\\(f=\\operatorname{div}\\mathbf G\\)</span> đều phải thỏa mãn hay không? Chứng tỏ câu trả lời là “không” bằng cách chứng minh rằng mọi hàm liên tục <span class=\"math inline\">\\(f\\)</span> trên <span class=\"math inline\">\\(\\mathbb R^3\\)</span> đều là độ phân kỳ của một trường vectơ nào đó.</p>\n<p>[<em>Gợi ý:</em> Đặt <span class=\"math inline\">\\(\\mathbf G(x,y,z)=\\langle g(x,y,z),0,0\\rangle\\)</span>, trong đó <span class=\"math inline\">\\(g(x,y,z)=\\int_0^x f(t,y,z)\\,dt\\)</span>.]</p>\n"
+    }
+  ]
+}

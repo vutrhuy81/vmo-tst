@@ -1,0 +1,259 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.5 — Độ xoáy và độ phân kỳ}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.5 — Độ xoáy và độ phân kỳ}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§16.5 — Độ xoáy và độ phân kỳ}
+Trong mục này, ta định nghĩa hai phép toán thực hiện trên các trường vectơ, có vai trò cơ bản trong những ứng dụng của giải tích vectơ vào dòng chảy chất lưu, điện học và từ học. Mỗi phép toán đều tương tự phép lấy đạo hàm, nhưng một phép cho một trường vectơ, còn phép kia cho một trường vô hướng.
+\subsection*{Độ xoáy}
+Nếu $\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k$ là một trường vectơ trên $\mathbb R^3$ và tất cả các đạo hàm riêng của $P,Q,R$ đều tồn tại, thì \textbf{độ xoáy} của $\mathbf F$ là trường vectơ trên $\mathbb R^3$ được định nghĩa bởi
+\[\begin{aligned}\operatorname{curl}\mathbf F={}&\left(\frac{\partial R}{\partial y}-\frac{\partial Q}{\partial z}\right)\mathbf i+\left(\frac{\partial P}{\partial z}-\frac{\partial R}{\partial x}\right)\mathbf j\\&+\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathbf k.\end{aligned}\tag{1}\]
+Để dễ nhớ, ta viết lại Phương trình 1 bằng ký hiệu toán tử. Đưa vào \textbf{toán tử vi phân vectơ} $\nabla$ (đọc là ``nabla'', tiếng Anh là ``del'') như sau:
+\[\nabla=\mathbf i\frac{\partial}{\partial x}+\mathbf j\frac{\partial}{\partial y}+\mathbf k\frac{\partial}{\partial z}.\]
+Toán tử này có ý nghĩa khi tác dụng lên một hàm vô hướng $f$ để cho gradient của $f$:
+\[\begin{aligned}\nabla f&=\mathbf i\frac{\partial f}{\partial x}+\mathbf j\frac{\partial f}{\partial y}+\mathbf k\frac{\partial f}{\partial z}\\&=\frac{\partial f}{\partial x}\mathbf i+\frac{\partial f}{\partial y}\mathbf j+\frac{\partial f}{\partial z}\mathbf k.\end{aligned}\]
+Nếu xem $\nabla$ như một vectơ có các thành phần $\partial/\partial x$, $\partial/\partial y$ và $\partial/\partial z$, ta cũng có thể xét tích có hướng hình thức của $\nabla$ với trường vectơ $\mathbf F$ như sau:
+\[\nabla\times\mathbf F=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\\dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\P&Q&R\end{vmatrix}.\]
+\[\begin{aligned}\nabla\times\mathbf F={}&\left(\frac{\partial R}{\partial y}-\frac{\partial Q}{\partial z}\right)\mathbf i+\left(\frac{\partial P}{\partial z}-\frac{\partial R}{\partial x}\right)\mathbf j\\&+\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathbf k=\operatorname{curl}\mathbf F.\end{aligned}\]
+Vì vậy, cách dễ nhất để nhớ Định nghĩa 1 là dùng biểu thức ký hiệu
+\[\operatorname{curl}\mathbf F=\nabla\times\mathbf F.\tag{2}\]
+\ex{1} Cho $\mathbf F(x,y,z)=xz\mathbf i+xyz\mathbf j-y^2\mathbf k$. Tìm $\operatorname{curl}\mathbf F$.
+\sol Dùng Phương trình 2, ta có
+\[\operatorname{curl}\mathbf F=\nabla\times\mathbf F=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\\dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\xz&xyz&-y^2\end{vmatrix}.\]
+\[\begin{aligned}\operatorname{curl}\mathbf F={}&\left[\frac{\partial}{\partial y}(-y^2)-\frac{\partial}{\partial z}(xyz)\right]\mathbf i\\&-\left[\frac{\partial}{\partial x}(-y^2)-\frac{\partial}{\partial z}(xz)\right]\mathbf j\\&+\left[\frac{\partial}{\partial x}(xyz)-\frac{\partial}{\partial y}(xz)\right]\mathbf k\\={}&(-2y-xy)\mathbf i-(0-x)\mathbf j+(yz-0)\mathbf k\\={}&-y(2+x)\mathbf i+x\mathbf j+yz\mathbf k.\end{aligned}\]
+Nhớ rằng gradient của một hàm $f$ ba biến là một trường vectơ trên $\mathbb R^3$, nên ta có thể tính độ xoáy của nó. Định lý sau cho biết độ xoáy của một trường gradient bằng $\mathbf0$.
+\paragraph*{3. Định lý} Nếu $f$ là một hàm ba biến có các đạo hàm riêng cấp hai liên tục, thì
+\[\operatorname{curl}(\nabla f)=\mathbf0.\]
+\textit{Chú ý.} Hầu hết các hệ đại số máy tính đều có lệnh tính độ xoáy và độ phân kỳ của trường vectơ. Nếu có thể sử dụng một hệ như vậy, hãy dùng các lệnh này để kiểm tra các kết quả trong những ví dụ và bài tập của mục này.
+\paragraph*{Chứng minh} Ta có
+\[\operatorname{curl}(\nabla f)=\nabla\times(\nabla f)=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\\dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\\dfrac{\partial f}{\partial x}&\dfrac{\partial f}{\partial y}&\dfrac{\partial f}{\partial z}\end{vmatrix}.\]
+\[\begin{aligned}\operatorname{curl}(\nabla f)={}&\left(\frac{\partial^2f}{\partial y\,\partial z}-\frac{\partial^2f}{\partial z\,\partial y}\right)\mathbf i\\&+\left(\frac{\partial^2f}{\partial z\,\partial x}-\frac{\partial^2f}{\partial x\,\partial z}\right)\mathbf j\\&+\left(\frac{\partial^2f}{\partial x\,\partial y}-\frac{\partial^2f}{\partial y\,\partial x}\right)\mathbf k\\={}&0\mathbf i+0\mathbf j+0\mathbf k=\mathbf0,\end{aligned}\]
+theo định lý Clairaut.\hfill$\square$
+Chú ý sự tương tự với điều đã biết ở §12.4: $\mathbf a\times\mathbf a=\mathbf0$ với mọi vectơ ba chiều $\mathbf a$.
+Vì trường vectơ bảo toàn là trường có dạng $\mathbf F=\nabla f$, Định lý 3 có thể phát biểu lại như sau:
+\begin{quote}Nếu $\mathbf F$ bảo toàn, thì $\operatorname{curl}\mathbf F=\mathbf0$.\end{quote}
+Điều này cho ta một cách xác nhận một trường vectơ không bảo toàn.
+\ex{2} Chứng tỏ trường vectơ $\mathbf F(x,y,z)=xz\mathbf i+xyz\mathbf j-y^2\mathbf k$ không bảo toàn.
+\sol Trong Ví dụ 1, ta đã chỉ ra rằng
+\[\operatorname{curl}\mathbf F=-y(2+x)\mathbf i+x\mathbf j+yz\mathbf k.\]
+Do đó $\operatorname{curl}\mathbf F\ne\mathbf0$, nên theo nhận xét trước ví dụ này, $\mathbf F$ không bảo toàn.
+Mệnh đề đảo của Định lý 3 nói chung không đúng, nhưng định lý sau cho biết mệnh đề đảo đúng nếu $\mathbf F$ được xác định khắp nơi. (Tổng quát hơn, nó đúng nếu miền xác định đơn liên, tức là ``không có lỗ''.) Định lý 4 là phiên bản ba chiều của Định lý 16.3.6. Chứng minh của nó cần đến định lý Stokes và được phác thảo ở cuối §16.8.
+\paragraph*{4. Định lý} Nếu $\mathbf F$ là trường vectơ xác định trên toàn bộ $\mathbb R^3$, các hàm thành phần có đạo hàm riêng liên tục và $\operatorname{curl}\mathbf F=\mathbf0$, thì $\mathbf F$ là trường vectơ bảo toàn.
+So sánh với Bài tập 16.3.35.
+\ex{3} (a) Chứng tỏ
+\[\mathbf F(x,y,z)=y^2z^3\mathbf i+2xyz^3\mathbf j+3xy^2z^2\mathbf k\]
+là một trường vectơ bảo toàn.
+
+(b) Tìm một hàm $f$ sao cho $\mathbf F=\nabla f$.
+\sol (a) Ta tính độ xoáy của $\mathbf F$:
+\[\operatorname{curl}\mathbf F=\nabla\times\mathbf F=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\\dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\y^2z^3&2xyz^3&3xy^2z^2\end{vmatrix}.\]
+\[\begin{aligned}\operatorname{curl}\mathbf F={}&(6xyz^2-6xyz^2)\mathbf i-(3y^2z^2-3y^2z^2)\mathbf j\\&+(2yz^3-2yz^3)\mathbf k=\mathbf0.\end{aligned}\]
+Vì $\operatorname{curl}\mathbf F=\mathbf0$ và miền xác định của $\mathbf F$ là $\mathbb R^3$, theo Định lý 4, $\mathbf F$ là trường vectơ bảo toàn.
+
+(b) Phương pháp tìm $f$ đã được trình bày trong §16.3. Ta có
+\[f_x(x,y,z)=y^2z^3,\tag{5}\]
+\[f_y(x,y,z)=2xyz^3,\tag{6}\]
+\[f_z(x,y,z)=3xy^2z^2.\tag{7}\]
+Lấy tích phân (5) theo $x$, ta được
+\[f(x,y,z)=xy^2z^3+g(y,z).\tag{8}\]
+Lấy đạo hàm (8) theo $y$, ta có $f_y(x,y,z)=2xyz^3+g_y(y,z)$; so sánh với (6) cho $g_y(y,z)=0$. Do đó $g(y,z)=h(z)$ và
+\[f_z(x,y,z)=3xy^2z^2+h'(z).\]
+Từ (7), suy ra $h'(z)=0$. Vậy
+\[f(x,y,z)=xy^2z^3+K.\]
+Tên gọi \textit{độ xoáy} xuất phát từ sự liên hệ của vectơ độ xoáy với các chuyển động quay. Một mối liên hệ được giải thích trong Bài 39. Một mối liên hệ khác xuất hiện khi $\mathbf F$ biểu diễn trường vận tốc của dòng chảy chất lưu (xem Ví dụ 16.1.3). Trong §16.8, ta sẽ chỉ ra rằng các hạt chất lưu gần $(x,y,z)$ có xu hướng quay quanh trục theo hướng của $\operatorname{curl}\mathbf F(x,y,z)$, tuân theo quy tắc bàn tay phải; độ dài của vectơ độ xoáy này đo mức độ nhanh của chuyển động quanh trục (xem Hình 1). Nếu $\operatorname{curl}\mathbf F=\mathbf0$ tại điểm $P$, chất lưu không có chuyển động quay tại $P$ và $\mathbf F$ được gọi là \textbf{không xoáy} tại $P$. Khi đó, một bánh xe guồng nhỏ chuyển động cùng chất lưu nhưng không quay quanh trục của nó. Nếu $\operatorname{curl}\mathbf F\ne\mathbf0$, bánh xe guồng quay quanh trục.
+\fig[.38]{fig01}{Hình 1. Hướng của vectơ độ xoáy và chuyển động quay của chất lưu.}
+Để minh họa, mỗi trường vectơ $\mathbf F$ trong Hình 2 biểu diễn trường vận tốc của một chất lưu. Trong Hình 2(a), $\operatorname{curl}\mathbf F\ne\mathbf0$ tại hầu hết các điểm, kể cả $P_1$ và $P_2$. Một bánh xe guồng nhỏ đặt tại $P_1$ sẽ quay ngược chiều kim đồng hồ quanh trục (chất lưu gần $P_1$ chảy gần như cùng hướng, nhưng vận tốc ở một phía của điểm lớn hơn phía kia), nên vectơ độ xoáy tại $P_1$ hướng theo $\mathbf k$. Tương tự, bánh xe guồng tại $P_2$ quay cùng chiều kim đồng hồ và vectơ độ xoáy ở đó hướng theo $-\mathbf k$. Trong Hình 2(b), $\operatorname{curl}\mathbf F=\mathbf0$ khắp nơi. Bánh xe guồng đặt tại $P$ chuyển động cùng chất lưu nhưng không quay quanh trục.
+\fig[.98]{fig02}{Hình 2. Các trường vận tốc của dòng chảy chất lưu. Chỉ vẽ phần của $\mathbf F$ trong mặt phẳng $xy$; trường vectơ giống nhau trên mọi mặt phẳng ngang vì $\mathbf F$ không phụ thuộc $z$ và thành phần theo $z$ bằng $0$.}
+Trong §16.8, ta sẽ giải thích chi tiết hơn về độ xoáy và ý nghĩa của nó như một hệ quả của định lý Stokes.
+\subsection*{Độ phân kỳ}
+Nếu $\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k$ là một trường vectơ trên $\mathbb R^3$ và $\partial P/\partial x$, $\partial Q/\partial y$, $\partial R/\partial z$ tồn tại, thì \textbf{độ phân kỳ} của $\mathbf F$ là hàm ba biến được định nghĩa bởi
+\[\operatorname{div}\mathbf F=\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}.\tag{9}\]
+(Nếu $\mathbf F$ là trường vectơ trên $\mathbb R^2$, thì $\operatorname{div}\mathbf F$ là hàm hai biến được định nghĩa tương tự trường hợp ba biến.) Chú ý rằng $\operatorname{curl}\mathbf F$ là một trường vectơ, còn $\operatorname{div}\mathbf F$ là một trường vô hướng. Dùng toán tử gradient $\nabla=(\partial/\partial x)\mathbf i+(\partial/\partial y)\mathbf j+(\partial/\partial z)\mathbf k$, ta có thể viết độ phân kỳ của $\mathbf F$ dưới dạng ký hiệu là tích vô hướng của $\nabla$ và $\mathbf F$:
+\[\operatorname{div}\mathbf F=\nabla\cdot\mathbf F.\tag{10}\]
+\ex{4} Cho $\mathbf F(x,y,z)=xz\mathbf i+xyz\mathbf j-y^2\mathbf k$. Tìm $\operatorname{div}\mathbf F$.
+\sol Theo định nghĩa độ phân kỳ (Phương trình 9 hoặc 10), ta có
+\[\begin{aligned}\operatorname{div}\mathbf F&=\nabla\cdot\mathbf F\\&=\frac{\partial}{\partial x}(xz)+\frac{\partial}{\partial y}(xyz)+\frac{\partial}{\partial z}(-y^2)=z+xz.\end{aligned}\]
+Nếu $\mathbf F$ là trường vectơ trên $\mathbb R^3$, thì $\operatorname{curl}\mathbf F$ cũng là trường vectơ trên $\mathbb R^3$. Vì thế, ta có thể tính độ phân kỳ của nó. Định lý tiếp theo cho biết kết quả bằng $0$.
+\paragraph*{11. Định lý} Nếu $\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k$ là một trường vectơ trên $\mathbb R^3$ và $P,Q,R$ có các đạo hàm riêng cấp hai liên tục, thì
+\[\operatorname{div}\operatorname{curl}\mathbf F=0.\]
+\paragraph*{Chứng minh} Dùng các định nghĩa độ phân kỳ và độ xoáy, ta có
+\[\begin{aligned}\operatorname{div}\operatorname{curl}\mathbf F&=\nabla\cdot(\nabla\times\mathbf F)\\&=\frac{\partial}{\partial x}\left(\frac{\partial R}{\partial y}-\frac{\partial Q}{\partial z}\right)+\frac{\partial}{\partial y}\left(\frac{\partial P}{\partial z}-\frac{\partial R}{\partial x}\right)\\&\quad+\frac{\partial}{\partial z}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\\&=\frac{\partial^2R}{\partial x\,\partial y}-\frac{\partial^2Q}{\partial x\,\partial z}+\frac{\partial^2P}{\partial y\,\partial z}\\&\quad-\frac{\partial^2R}{\partial y\,\partial x}+\frac{\partial^2Q}{\partial z\,\partial x}-\frac{\partial^2P}{\partial z\,\partial y}\\&=0,\end{aligned}\]
+vì các số hạng triệt tiêu từng đôi theo định lý Clairaut.\hfill$\square$
+Chú ý sự tương tự với tích hỗn tạp: $\mathbf a\cdot(\mathbf a\times\mathbf b)=0$.
+\ex{5} Chứng tỏ trường vectơ $\mathbf F(x,y,z)=xz\mathbf i+xyz\mathbf j-y^2\mathbf k$ không thể viết dưới dạng độ xoáy của một trường vectơ khác, tức là $\mathbf F\ne\operatorname{curl}\mathbf G$ với mọi trường vectơ $\mathbf G$.
+\sol Trong Ví dụ 4, ta đã chỉ ra rằng
+\[\operatorname{div}\mathbf F=z+xz,\]
+nên $\operatorname{div}\mathbf F\ne0$. Nếu $\mathbf F=\operatorname{curl}\mathbf G$, thì Định lý 11 cho
+\[\operatorname{div}\mathbf F=\operatorname{div}\operatorname{curl}\mathbf G=0,\]
+mâu thuẫn với $\operatorname{div}\mathbf F\ne0$. Vì vậy, $\mathbf F$ không phải là độ xoáy của một trường vectơ khác.
+Tên gọi \textit{độ phân kỳ} cũng có thể được hiểu trong bối cảnh dòng chảy chất lưu. Nếu $\mathbf F(x,y,z)$ là vận tốc của chất lưu (hoặc chất khí), thì $\operatorname{div}\mathbf F(x,y,z)$ biểu diễn tốc độ biến thiên thuần (theo thời gian) của khối lượng chất lưu (hoặc chất khí) chảy ra từ điểm $(x,y,z)$ trên một đơn vị thể tích. Nói cách khác, $\operatorname{div}\mathbf F(x,y,z)$ đo xu hướng chất lưu phân tán ra khỏi điểm $(x,y,z)$. Nếu $\operatorname{div}\mathbf F=0$, thì $\mathbf F$ được gọi là \textbf{không nén được}.
+Để minh họa, mỗi trường vectơ $\mathbf F$ trong Hình 3 biểu diễn trường vận tốc của một chất lưu. Trong Hình 3(a), nói chung $\operatorname{div}\mathbf F\ne0$. Chẳng hạn, tại $P_1$, độ phân kỳ âm (các vectơ xuất phát gần $P_1$ ngắn hơn các vectơ kết thúc gần $P_1$, nên dòng thuần ở đó hướng vào trong). Tại $P_2$, độ phân kỳ dương (các vectơ xuất phát gần $P_2$ dài hơn các vectơ kết thúc gần $P_2$, nên dòng thuần ở đó hướng ra ngoài). Trong Hình 3(b), $\operatorname{div}\mathbf F=0$ khắp nơi (các vectơ xuất phát và kết thúc gần một điểm $P$ bất kỳ có độ dài gần bằng nhau).
+\fig[.98]{fig03}{Hình 3. Các trường vận tốc của dòng chảy chất lưu. Chỉ vẽ phần của $\mathbf F$ trong mặt phẳng $xy$; trường vectơ giống nhau trên mọi mặt phẳng ngang vì $\mathbf F$ không phụ thuộc $z$ và thành phần theo $z$ bằng $0$.}
+Cơ sở của cách giải thích $\operatorname{div}\mathbf F$ này sẽ được trình bày ở cuối §16.9 như một hệ quả của định lý phân kỳ.
+Một toán tử vi phân khác xuất hiện khi ta tính độ phân kỳ của trường gradient $\nabla f$. Nếu $f$ là hàm ba biến, ta có
+\[\operatorname{div}(\nabla f)=\nabla\cdot(\nabla f)=\frac{\partial^2f}{\partial x^2}+\frac{\partial^2f}{\partial y^2}+\frac{\partial^2f}{\partial z^2}.\]
+Biểu thức này xuất hiện thường xuyên đến mức ta viết tắt là $\nabla^2f$. Toán tử
+\[\nabla^2=\nabla\cdot\nabla\]
+được gọi là \textbf{toán tử Laplace} do liên hệ của nó với phương trình Laplace
+\[\nabla^2f=\frac{\partial^2f}{\partial x^2}+\frac{\partial^2f}{\partial y^2}+\frac{\partial^2f}{\partial z^2}=0.\]
+Ta cũng có thể áp dụng toán tử Laplace $\nabla^2$ cho một trường vectơ $\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k$ theo từng thành phần:
+\[\nabla^2\mathbf F=(\nabla^2P)\mathbf i+(\nabla^2Q)\mathbf j+(\nabla^2R)\mathbf k.\]
+\subsection*{Các dạng vectơ của định lý Green}
+Các toán tử độ xoáy và độ phân kỳ cho phép ta viết lại định lý Green dưới những dạng hữu ích cho các phần sau. Giả sử miền phẳng $D$, đường biên $C$ và các hàm $P,Q$ thỏa mãn những giả thiết của định lý Green. Xét trường vectơ $\mathbf F=P\mathbf i+Q\mathbf j$. Tích phân đường của nó là
+\[\oint_C\mathbf F\cdot d\mathbf r=\oint_C P\,dx+Q\,dy.\]
+Xem $\mathbf F$ là trường vectơ trên $\mathbb R^3$ có thành phần thứ ba bằng $0$, ta có
+\[\operatorname{curl}\mathbf F=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\\dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\P(x,y)&Q(x,y)&0\end{vmatrix}=\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathbf k.\]
+Do đó
+\[(\operatorname{curl}\mathbf F)\cdot\mathbf k=\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathbf k\cdot\mathbf k=\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}.\]
+Bây giờ, ta có thể viết phương trình trong định lý Green dưới dạng vectơ
+\[\oint_C\mathbf F\cdot d\mathbf r=\oint_C\mathbf F\cdot\mathbf T\,ds=\iint_D(\operatorname{curl}\mathbf F)\cdot\mathbf k\,dA.\tag{12}\]
+Phương trình 12 biểu diễn tích phân đường của thành phần tiếp tuyến của $\mathbf F$ dọc theo $C$ bằng tích phân kép của thành phần thẳng đứng của $\operatorname{curl}\mathbf F$ trên miền $D$ được bao bởi $C$. Tiếp theo, ta suy ra một công thức tương tự liên quan đến thành phần pháp tuyến của $\mathbf F$.
+Nếu $C$ được cho bởi phương trình vectơ
+\[\mathbf r(t)=x(t)\mathbf i+y(t)\mathbf j,\qquad a\le t\le b,\]
+thì vectơ tiếp tuyến đơn vị (xem §13.2) là
+\[\mathbf T(t)=\frac{x'(t)}{|\mathbf r'(t)|}\mathbf i+\frac{y'(t)}{|\mathbf r'(t)|}\mathbf j.\]
+Bạn có thể kiểm tra rằng vectơ pháp tuyến đơn vị hướng ra ngoài của $C$ được cho bởi
+\[\mathbf n(t)=\frac{y'(t)}{|\mathbf r'(t)|}\mathbf i-\frac{x'(t)}{|\mathbf r'(t)|}\mathbf j.\]
+\fig[.45]{fig04}{Hình 4. Vectơ tiếp tuyến đơn vị $\mathbf T(t)$ và pháp tuyến đơn vị hướng ra ngoài $\mathbf n(t)$.}
+Từ Phương trình 16.2.3, ta có
+\[\begin{aligned}\oint_C\mathbf F\cdot\mathbf n\,ds&=\int_a^b(\mathbf F\cdot\mathbf n)(t)|\mathbf r'(t)|\,dt\\&=\int_a^b\left[\frac{P(x(t),y(t))y'(t)}{|\mathbf r'(t)|}-\frac{Q(x(t),y(t))x'(t)}{|\mathbf r'(t)|}\right]|\mathbf r'(t)|\,dt\\&=\int_a^b\big[P(x(t),y(t))y'(t)-Q(x(t),y(t))x'(t)\big]\,dt\\&=\oint_C P\,dy-Q\,dx\\&=\iint_D\left(\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}\right)dA,\end{aligned}\]
+theo định lý Green. Nhưng hàm dưới dấu tích phân kép chính là độ phân kỳ của $\mathbf F$. Vì vậy, ta có dạng vectơ thứ hai của định lý Green:
+\[\oint_C\mathbf F\cdot\mathbf n\,ds=\iint_D\operatorname{div}\mathbf F(x,y)\,dA.\tag{13}\]
+Dạng này phát biểu rằng tích phân đường của thành phần pháp tuyến của $\mathbf F$ dọc theo $C$ bằng tích phân kép của độ phân kỳ của $\mathbf F$ trên miền $D$ được bao bởi $C$.
+\newpage
+\section*{Bài tập §16.5}
+\group{1–8} Tìm (a) độ xoáy và (b) độ phân kỳ của trường vectơ.
+\bt{1} $\mathbf F(x,y,z)=xy^2z^2\mathbf i+x^2yz^2\mathbf j+x^2y^2z\mathbf k$.
+\bt{2} $\mathbf F(x,y,z)=x^3yz^2\mathbf j+y^4z^3\mathbf k$.
+\bt{3} $\mathbf F(x,y,z)=xye^z\mathbf i+yze^x\mathbf k$.
+\bt{4} $\mathbf F(x,y,z)=\sin(yz)\mathbf i+\sin(zx)\mathbf j+\sin(xy)\mathbf k$.
+\bt{5} $\displaystyle\mathbf F(x,y,z)=\frac{\sqrt x}{1+z}\mathbf i+\frac{\sqrt y}{1+x}\mathbf j+\frac{\sqrt z}{1+y}\mathbf k$.
+\bt{6} $\mathbf F(x,y,z)=\ln(2y+3z)\mathbf i+\ln(x+3z)\mathbf j+\ln(x+2y)\mathbf k$.
+\bt{7} $\mathbf F(x,y,z)=\langle e^x\sin y,e^y\sin z,e^z\sin x\rangle$.
+\bt{8} $\mathbf F(x,y,z)=\langle\arctan(xy),\arctan(yz),\arctan(zx)\rangle$.
+\group{9–12} Trường vectơ $\mathbf F$ được vẽ trong mặt phẳng $xy$ và có cùng dạng trên mọi mặt phẳng ngang khác. (Nói cách khác, $\mathbf F$ không phụ thuộc $z$ và thành phần theo $z$ bằng $0$.)
+
+(a) $\operatorname{div}\mathbf F$ tại $P$ dương, âm hay bằng $0$? Giải thích.
+
+(b) Xác định xem $\operatorname{curl}\mathbf F=\mathbf0$ hay không. Nếu không, tại $P$, $\operatorname{curl}\mathbf F$ hướng theo chiều nào?
+\Needspace{19\baselineskip}
+\bt{9}\mbox{}
+\fig[.38]{ex09}{Trường vectơ của Bài 9.}
+\Needspace{19\baselineskip}
+\bt{10}\mbox{}
+\fig[.38]{ex10}{Trường vectơ của Bài 10.}
+\Needspace{19\baselineskip}
+\bt{11}\mbox{}
+\fig[.38]{ex11}{Trường vectơ của Bài 11.}
+\Needspace{19\baselineskip}
+\bt{12}\mbox{}
+\fig[.38]{ex12}{Trường vectơ của Bài 12.}
+\bt{13} (a) Kiểm chứng Công thức 3 với $f(x,y,z)=\sin(xyz)$.
+
+(b) Kiểm chứng Công thức 11 với $\mathbf F(x,y,z)=xyz^2\mathbf i+x^2yz^3\mathbf j+y^2\mathbf k$.
+\bt{14} Cho $f$ là một trường vô hướng và $\mathbf F$ là một trường vectơ. Cho biết mỗi biểu thức sau có nghĩa hay không. Nếu không, giải thích vì sao. Nếu có, cho biết nó là trường vô hướng hay trường vectơ.
+
+(a) $\operatorname{curl}f$; \quad (b) $\operatorname{grad}f$;
+
+(c) $\operatorname{div}\mathbf F$; \quad (d) $\operatorname{curl}(\operatorname{grad}f)$;
+
+(e) $\operatorname{grad}\mathbf F$; \quad (f) $\operatorname{grad}(\operatorname{div}\mathbf F)$;
+
+(g) $\operatorname{div}(\operatorname{grad}f)$; \quad (h) $\operatorname{grad}(\operatorname{div}f)$;
+
+(i) $\operatorname{curl}(\operatorname{curl}\mathbf F)$; \quad (j) $\operatorname{div}(\operatorname{div}\mathbf F)$;
+
+(k) $(\operatorname{grad}f)\times(\operatorname{div}\mathbf F)$; \quad (l) $\operatorname{div}(\operatorname{curl}(\operatorname{grad}f))$.
+\group{15–20} Xác định trường vectơ có bảo toàn hay không. Nếu bảo toàn, tìm một hàm $f$ sao cho $\mathbf F=\nabla f$.
+\bt{15} $\mathbf F(x,y,z)=\langle2xy^3z^2,3x^2y^2z^2,2x^2y^3z\rangle$.
+\bt{16} $\mathbf F(x,y,z)=\langle yz,xz+y,xy-x\rangle$.
+\bt{17} $\mathbf F(x,y,z)=\langle\ln y,(x/y)+\ln z,y/z\rangle$.
+\bt{18} $\mathbf F(x,y,z)=yz\sin(xy)\mathbf i+xz\sin(xy)\mathbf j-\cos(xy)\mathbf k$.
+\bt{19} $\mathbf F(x,y,z)=yz^2e^{xz}\mathbf i+ze^{xz}\mathbf j+xyze^{xz}\mathbf k$.
+\bt{20} $\mathbf F(x,y,z)=e^z\cos x\mathbf i+e^y\cos z\mathbf j+(e^z\sin x-e^y\sin z)\mathbf k$.
+\bt{21} Có tồn tại trường vectơ $\mathbf G$ trên $\mathbb R^3$ sao cho $\operatorname{curl}\mathbf G=\langle x\sin y,\cos y,z-xy\rangle$ hay không? Giải thích.
+\bt{22} Có tồn tại trường vectơ $\mathbf G$ trên $\mathbb R^3$ sao cho $\operatorname{curl}\mathbf G=\langle x,y,z\rangle$ hay không? Giải thích.
+\bt{23} Chứng tỏ mọi trường vectơ có dạng
+\[\mathbf F(x,y,z)=f(x)\mathbf i+g(y)\mathbf j+h(z)\mathbf k,\]
+trong đó $f,g,h$ là các hàm khả vi, đều không xoáy.
+\bt{24} Chứng tỏ mọi trường vectơ có dạng
+\[\mathbf F(x,y,z)=f(y,z)\mathbf i+g(x,z)\mathbf j+h(x,y)\mathbf k\]
+đều không nén được.
+\group{25–31} Chứng minh đồng nhất thức, giả sử các đạo hàm riêng cần thiết đều tồn tại và liên tục. Nếu $f$ là một trường vô hướng và $\mathbf F,\mathbf G$ là các trường vectơ, thì $f\mathbf F$, $\mathbf F\cdot\mathbf G$ và $\mathbf F\times\mathbf G$ được định nghĩa bởi
+\[(f\mathbf F)(x,y,z)=f(x,y,z)\mathbf F(x,y,z),\]
+\[(\mathbf F\cdot\mathbf G)(x,y,z)=\mathbf F(x,y,z)\cdot\mathbf G(x,y,z),\]
+\[(\mathbf F\times\mathbf G)(x,y,z)=\mathbf F(x,y,z)\times\mathbf G(x,y,z).\]
+\bt{25} $\operatorname{div}(\mathbf F+\mathbf G)=\operatorname{div}\mathbf F+\operatorname{div}\mathbf G$.
+\bt{26} $\operatorname{curl}(\mathbf F+\mathbf G)=\operatorname{curl}\mathbf F+\operatorname{curl}\mathbf G$.
+\bt{27} $\operatorname{div}(f\mathbf F)=f\operatorname{div}\mathbf F+\mathbf F\cdot\nabla f$.
+\bt{28} $\operatorname{curl}(f\mathbf F)=f\operatorname{curl}\mathbf F+(\nabla f)\times\mathbf F$.
+\bt{29} $\operatorname{div}(\mathbf F\times\mathbf G)=\mathbf G\cdot\operatorname{curl}\mathbf F-\mathbf F\cdot\operatorname{curl}\mathbf G$.
+\bt{30} $\operatorname{div}(\nabla f\times\nabla g)=0$.
+\bt{31} $\operatorname{curl}(\operatorname{curl}\mathbf F)=\operatorname{grad}(\operatorname{div}\mathbf F)-\nabla^2\mathbf F$.
+\group{32–34} Cho $\mathbf r=x\mathbf i+y\mathbf j+z\mathbf k$ và $r=|\mathbf r|$.
+\bt{32} Kiểm chứng từng đồng nhất thức.
+
+(a) $\nabla\cdot\mathbf r=3$; \quad (b) $\nabla\cdot(r\mathbf r)=4r$;
+
+(c) $\nabla^2r^3=12r$.
+\bt{33} Kiểm chứng từng đồng nhất thức.
+
+(a) $\nabla r=\mathbf r/r$; \quad (b) $\nabla\times\mathbf r=\mathbf0$;
+
+(c) $\nabla(1/r)=-\mathbf r/r^3$; \quad (d) $\nabla\ln r=\mathbf r/r^2$.
+\bt{34} Nếu $\mathbf F=\mathbf r/r^p$, tìm $\operatorname{div}\mathbf F$. Có giá trị nào của $p$ để $\operatorname{div}\mathbf F=0$ hay không?
+\bt{35} Dùng định lý Green dưới dạng Phương trình 13 để chứng minh \textbf{đồng nhất thức Green thứ nhất}:
+\[\iint_D f\nabla^2g\,dA=\oint_C f(\nabla g)\cdot\mathbf n\,ds-\iint_D\nabla f\cdot\nabla g\,dA,\]
+trong đó $D,C$ thỏa mãn những giả thiết của định lý Green và các đạo hàm riêng cần thiết của $f,g$ tồn tại và liên tục. (Đại lượng $\nabla g\cdot\mathbf n=D_{\mathbf n}g$ xuất hiện trong tích phân đường là đạo hàm theo hướng của vectơ pháp tuyến $\mathbf n$, được gọi là \textbf{đạo hàm pháp tuyến} của $g$.)
+\bt{36} Dùng đồng nhất thức Green thứ nhất (Bài 35) để chứng minh \textbf{đồng nhất thức Green thứ hai}:
+\[\iint_D(f\nabla^2g-g\nabla^2f)\,dA=\oint_C(f\nabla g-g\nabla f)\cdot\mathbf n\,ds,\]
+trong đó $D,C$ thỏa mãn những giả thiết của định lý Green và các đạo hàm riêng cần thiết của $f,g$ tồn tại và liên tục.
+\bt{37} Nhớ lại ở §14.3 rằng hàm $g$ được gọi là \textit{điều hòa} trên $D$ nếu thỏa mãn phương trình Laplace, tức là $\nabla^2g=0$ trên $D$. Dùng đồng nhất thức Green thứ nhất (với cùng những giả thiết như trong Bài 35) để chứng tỏ rằng nếu $g$ điều hòa trên $D$, thì $\oint_C D_{\mathbf n}g\,ds=0$. Ở đây $D_{\mathbf n}g$ là đạo hàm pháp tuyến của $g$, được định nghĩa trong Bài 35.
+\bt{38} Dùng đồng nhất thức Green thứ nhất để chứng tỏ rằng nếu $f$ điều hòa trên $D$ và $f(x,y)=0$ trên đường biên $C$, thì $\iint_D|\nabla f|^2\,dA=0$. (Giả sử các giả thiết giống như trong Bài 35.)
+\bt{39} Bài tập này minh họa một mối liên hệ giữa vectơ độ xoáy và các chuyển động quay. Cho $B$ là một vật rắn quay quanh trục $z$. Chuyển động quay có thể được mô tả bởi vectơ $\mathbf w=\omega\mathbf k$, trong đó $\omega$ là tốc độ góc của $B$, tức là tốc độ tiếp tuyến của một điểm $P$ bất kỳ thuộc $B$ chia cho khoảng cách $d$ đến trục quay. Cho $\mathbf r=\langle x,y,z\rangle$ là vectơ vị trí của $P$.
+
+(a) Bằng cách xét góc $\theta$ trong hình, chứng tỏ trường vận tốc của $B$ được cho bởi $\mathbf v=\mathbf w\times\mathbf r$.
+
+(b) Chứng tỏ $\mathbf v=-\omega y\mathbf i+\omega x\mathbf j$.
+
+(c) Chứng tỏ $\operatorname{curl}\mathbf v=2\mathbf w$.
+\fig[.48]{ex39}{Vật rắn quay quanh trục $z$ trong Bài 39.}
+\bt{40} Các phương trình Maxwell liên hệ điện trường $\mathbf E$ và từ trường $\mathbf H$ biến thiên theo thời gian trong một miền không có điện tích và dòng điện có thể được phát biểu như sau:
+\[\operatorname{div}\mathbf E=0,\qquad\operatorname{div}\mathbf H=0,\]
+\[\operatorname{curl}\mathbf E=-\frac1c\frac{\partial\mathbf H}{\partial t},\qquad\operatorname{curl}\mathbf H=\frac1c\frac{\partial\mathbf E}{\partial t},\]
+trong đó $c$ là tốc độ ánh sáng. Dùng các phương trình này để chứng minh:
+
+(a) $\displaystyle\nabla\times(\nabla\times\mathbf E)=-\frac1{c^2}\frac{\partial^2\mathbf E}{\partial t^2}$;
+
+(b) $\displaystyle\nabla\times(\nabla\times\mathbf H)=-\frac1{c^2}\frac{\partial^2\mathbf H}{\partial t^2}$;
+
+(c) $\displaystyle\nabla^2\mathbf E=\frac1{c^2}\frac{\partial^2\mathbf E}{\partial t^2}$; [\textit{Gợi ý:} Dùng Bài 31.]
+
+(d) $\displaystyle\nabla^2\mathbf H=\frac1{c^2}\frac{\partial^2\mathbf H}{\partial t^2}$.
+\bt{41} Ta đã thấy mọi trường vectơ dạng $\mathbf F=\nabla g$ đều thỏa mãn phương trình $\operatorname{curl}\mathbf F=\mathbf0$, và mọi trường vectơ dạng $\mathbf F=\operatorname{curl}\mathbf G$ đều thỏa mãn phương trình $\operatorname{div}\mathbf F=0$ (giả sử các đạo hàm riêng cần thiết liên tục). Điều này gợi ra câu hỏi: Có phương trình nào mà mọi hàm dạng $f=\operatorname{div}\mathbf G$ đều phải thỏa mãn hay không? Chứng tỏ câu trả lời là ``không'' bằng cách chứng minh rằng mọi hàm liên tục $f$ trên $\mathbb R^3$ đều là độ phân kỳ của một trường vectơ nào đó.
+
+[\textit{Gợi ý:} Đặt $\mathbf G(x,y,z)=\langle g(x,y,z),0,0\rangle$, trong đó $g(x,y,z)=\int_0^x f(t,y,z)\,dt$.]
+
+\end{document}
