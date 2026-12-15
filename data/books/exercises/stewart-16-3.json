@@ -1,0 +1,172 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p>Hình vẽ cho thấy một đường cong <span class=\"math inline\">\\(C\\)</span> và bản đồ đường mức của một hàm <span class=\"math inline\">\\(f\\)</span> có gradient liên tục. Tìm <span class=\"math inline\">\\(\\displaystyle\\int_C\\nabla f\\cdot d\\mathbf r\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-3-a5144838/ex01.png\" alt=\"image\" /><br />\nĐường cong và bản đồ đường mức dùng cho Bài 1.</p>\n</div>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Bảng giá trị của một hàm <span class=\"math inline\">\\(f\\)</span> có gradient liên tục được cho dưới đây. Tìm <span class=\"math inline\">\\(\\displaystyle\\int_C\\nabla f\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> có phương trình tham số <span class=\"math display\">\\[x=t^2+1,\\qquad y=t^3+t,\\qquad0\\le t\\le1.\\]</span></p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: center;\"><span class=\"math inline\">\\(x\\backslash y\\)</span></th>\n<th style=\"text-align: center;\"><span class=\"math inline\">\\(0\\)</span></th>\n<th style=\"text-align: center;\"><span class=\"math inline\">\\(1\\)</span></th>\n<th style=\"text-align: center;\"><span class=\"math inline\">\\(2\\)</span></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(0\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(1\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(6\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(4\\)</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(1\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(3\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(5\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(7\\)</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(2\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(8\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(2\\)</span></td>\n<td style=\"text-align: center;\"><span class=\"math inline\">\\(9\\)</span></td>\n</tr>\n</tbody>\n</table>\n</div>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(xy+y^2)\\mathbf i+(x^2+2xy)\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(y^2-2x)\\mathbf i+2xy\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=y^2e^{xy}\\mathbf i+(1+xy)e^{xy}\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=ye^x\\mathbf i+(e^x+e^y)\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(ye^x+\\sin y)\\mathbf i+(e^x+x\\cos y)\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(2xy+y^{-2})\\mathbf i+(x^2-2xy^{-3})\\mathbf j\\)</span>, <span class=\"math inline\">\\(y&gt;0\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(y^2\\cos x+\\cos y)\\mathbf i+(2y\\sin x-x\\sin y)\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (3–10):</em> Xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(\\ln y+y/x)\\mathbf i+(\\ln x+x/y)\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p>Hình vẽ cho thấy trường vectơ <span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle2xy,x^2\\rangle\\)</span> và ba đường cong cùng bắt đầu tại <span class=\"math inline\">\\((1,2)\\)</span> và kết thúc tại <span class=\"math inline\">\\((3,2)\\)</span>.</p>\n<p>(a) Giải thích tại sao <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> có cùng giá trị trên cả ba đường cong.</p>\n<p>(b) Giá trị chung đó là bao nhiêu?</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-3-a5144838/ex11.png\" alt=\"image\" /><br />\nTrường vectơ và ba đường cong dùng cho Bài 11.</p>\n</div>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p>Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> đối với trường vectơ <span class=\"math inline\">\\(\\mathbf F(x,y)=2xy\\mathbf i+(x^2+\\sin y)\\mathbf j\\)</span> và đường cong <span class=\"math inline\">\\(C\\)</span> trong hình, ở mỗi trường hợp (a), (b).</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-3-a5144838/ex12.png\" alt=\"image\" /><br />\nHai đường cong dùng cho Bài 12(a), (b).</p>\n</div>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p>Cho <span class=\"math inline\">\\(\\mathbf F(x,y)=(3x^2+y^2)\\mathbf i+2xy\\mathbf j\\)</span> và <span class=\"math inline\">\\(C\\)</span> là đường cong trong hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-3-a5144838/ex13.png\" alt=\"image\" /><br />\nĐường cong <span class=\"math inline\">\\(C\\)</span> dùng cho Bài 13.</p>\n</div>\n<p>(a) Tính trực tiếp <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(\\mathbf F\\)</span> bảo toàn và tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p>(c) Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> bằng Định lý 2.</p>\n<p>(d) Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> bằng cách trước hết thay <span class=\"math inline\">\\(C\\)</span> bằng một đường cong đơn giản hơn, có cùng điểm đầu và điểm cuối.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (14–15):</em> Cho trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> và đường cong <span class=\"math inline\">\\(C\\)</span>.</p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(\\mathbf F\\)</span> bảo toàn và tìm một hàm thế <span class=\"math inline\">\\(f\\)</span>.</p>\n<p>(b) Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> bằng Định lý 2.</p>\n<p>(c) Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> bằng cách trước hết thay <span class=\"math inline\">\\(C\\)</span> bằng đoạn thẳng có cùng điểm đầu và điểm cuối.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle\\sin y+e^x,x\\cos y\\rangle\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=t(3-t)\\)</span>, <span class=\"math inline\">\\(0\\le t\\le3\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (14–15):</em> Cho trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> và đường cong <span class=\"math inline\">\\(C\\)</span>.</p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(\\mathbf F\\)</span> bảo toàn và tìm một hàm thế <span class=\"math inline\">\\(f\\)</span>.</p>\n<p>(b) Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> bằng Định lý 2.</p>\n<p>(c) Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> bằng cách trước hết thay <span class=\"math inline\">\\(C\\)</span> bằng đoạn thẳng có cùng điểm đầu và điểm cuối.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle ye^{xy},xe^{xy}\\rangle\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=\\sin(\\pi t/2)\\)</span>, <span class=\"math inline\">\\(y=e^{t-1}(1-\\cos\\pi t)\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p>Tính <span class=\"math inline\">\\(\\int_C\\nabla f\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(f(x,y,z)=xy^2z+x^2\\)</span> và <span class=\"math inline\">\\(C\\)</span> là đường cong <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=e^{t^2-1}\\)</span>, <span class=\"math inline\">\\(z=t^2+t\\)</span>, <span class=\"math inline\">\\(-1\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (17–24):</em> (a) Tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span> và (b) dùng phần (a) để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle2x,4y\\rangle\\)</span>; <span class=\"math inline\">\\(C\\)</span> là cung parabola <span class=\"math inline\">\\(x=y^2\\)</span> từ <span class=\"math inline\">\\((4,-2)\\)</span> đến <span class=\"math inline\">\\((1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (17–24):</em> (a) Tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span> và (b) dùng phần (a) để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(3+2xy^2)\\mathbf i+2x^2y\\mathbf j\\)</span>; <span class=\"math inline\">\\(C\\)</span> là cung hyperbol <span class=\"math inline\">\\(y=1/x\\)</span> từ <span class=\"math inline\">\\((1,1)\\)</span> đến <span class=\"math inline\">\\((4,\\frac14)\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (17–24):</em> (a) Tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span> và (b) dùng phần (a) để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=x^2y^3\\mathbf i+x^3y^2\\mathbf j\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(\\mathbf r(t)=\\langle t^3-2t,t^3+2t\\rangle\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (17–24):</em> (a) Tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span> và (b) dùng phần (a) để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(1+xy)e^{xy}\\mathbf i+x^2e^{xy}\\mathbf j\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(\\mathbf r(t)=\\cos t\\mathbf i+2\\sin t\\mathbf j\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (17–24):</em> (a) Tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span> và (b) dùng phần (a) để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=2xy\\mathbf i+(x^2+2yz)\\mathbf j+y^2\\mathbf k\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đoạn thẳng từ <span class=\"math inline\">\\((2,-3,1)\\)</span> đến <span class=\"math inline\">\\((-5,1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (17–24):</em> (a) Tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span> và (b) dùng phần (a) để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=(y^2z+2xz^2)\\mathbf i+2xyz\\mathbf j+(xy^2+2x^2z)\\mathbf k\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=\\sqrt t\\)</span>, <span class=\"math inline\">\\(y=t+1\\)</span>, <span class=\"math inline\">\\(z=t^2\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (17–24):</em> (a) Tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span> và (b) dùng phần (a) để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=yze^{xz}\\mathbf i+e^{xz}\\mathbf j+xye^{xz}\\mathbf k\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(\\mathbf r(t)=(t^2+1)\\mathbf i+(t^2-1)\\mathbf j+(t^2-2t)\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (17–24):</em> (a) Tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span> và (b) dùng phần (a) để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\sin y\\mathbf i+(x\\cos y+\\cos z)\\mathbf j-y\\sin z\\mathbf k\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(\\mathbf r(t)=\\sin t\\mathbf i+t\\mathbf j+2t\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–26):</em> Chứng minh tích phân đường không phụ thuộc đường đi và tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C2xe^{-y}\\,dx+(2y-x^2e^{-y})\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đường đi bất kỳ từ <span class=\"math inline\">\\((1,0)\\)</span> đến <span class=\"math inline\">\\((2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–26):</em> Chứng minh tích phân đường không phụ thuộc đường đi và tính tích phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C\\sin y\\,dx+(x\\cos y-\\sin y)\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đường đi bất kỳ từ <span class=\"math inline\">\\((2,0)\\)</span> đến <span class=\"math inline\">\\((1,\\pi)\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p>Giả sử bạn được yêu cầu xác định đường cong đòi hỏi ít công nhất để một trường lực <span class=\"math inline\">\\(\\mathbf F\\)</span> di chuyển một hạt từ điểm này đến điểm khác. Bạn quyết định trước hết kiểm tra <span class=\"math inline\">\\(\\mathbf F\\)</span> có bảo toàn hay không, và kết quả cho thấy trường thực sự bảo toàn. Bạn sẽ trả lời yêu cầu đó như thế nào?</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p>Giả sử một thí nghiệm xác định rằng công cần để trường lực <span class=\"math inline\">\\(\\mathbf F\\)</span> di chuyển một hạt từ <span class=\"math inline\">\\((1,2)\\)</span> đến <span class=\"math inline\">\\((5,-3)\\)</span> dọc theo đường cong <span class=\"math inline\">\\(C_1\\)</span> là <span class=\"math inline\">\\(1{,}2\\,\\mathrm J\\)</span>, còn công của <span class=\"math inline\">\\(\\mathbf F\\)</span> khi di chuyển hạt dọc theo đường cong khác <span class=\"math inline\">\\(C_2\\)</span> giữa cùng hai điểm là <span class=\"math inline\">\\(1{,}4\\,\\mathrm J\\)</span>. Bạn có thể kết luận gì về <span class=\"math inline\">\\(\\mathbf F\\)</span>? Vì sao?</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> Tìm công của trường lực <span class=\"math inline\">\\(\\mathbf F\\)</span> khi di chuyển một vật từ <span class=\"math inline\">\\(P\\)</span> đến <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=x^3\\mathbf i+y^3\\mathbf j\\)</span>; <span class=\"math inline\">\\(P(1,0)\\)</span>, <span class=\"math inline\">\\(Q(2,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> Tìm công của trường lực <span class=\"math inline\">\\(\\mathbf F\\)</span> khi di chuyển một vật từ <span class=\"math inline\">\\(P\\)</span> đến <span class=\"math inline\">\\(Q\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(2x+y)\\mathbf i+x\\mathbf j\\)</span>; <span class=\"math inline\">\\(P(1,1)\\)</span>, <span class=\"math inline\">\\(Q(4,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (31–32):</em> Trường vectơ trong hình có bảo toàn hay không? Giải thích.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-3-a5144838/ex31.png\" alt=\"image\" /><br />\nTrường vectơ ở Bài 31.</p>\n</div>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (31–32):</em> Trường vectơ trong hình có bảo toàn hay không? Giải thích.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-3-a5144838/ex32.png\" alt=\"image\" /><br />\nTrường vectơ ở Bài 32.</p>\n</div>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p>[Dùng phần mềm đồ thị] Nếu <span class=\"math inline\">\\(\\mathbf F(x,y)=\\sin y\\mathbf i+(1+x\\cos y)\\mathbf j\\)</span>, hãy dùng đồ thị để dự đoán <span class=\"math inline\">\\(\\mathbf F\\)</span> có bảo toàn hay không. Sau đó xác định dự đoán của bạn có đúng hay không.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>, trong đó <span class=\"math inline\">\\(f(x,y)=\\sin(x-2y)\\)</span>. Tìm các đường cong <span class=\"math inline\">\\(C_1,C_2\\)</span> không kín và thỏa mãn các đẳng thức sau.</p>\n<p>(a) <span class=\"math inline\">\\(\\displaystyle\\int_{C_1}\\mathbf F\\cdot d\\mathbf r=0\\)</span>.</p>\n<p>(b) <span class=\"math inline\">\\(\\displaystyle\\int_{C_2}\\mathbf F\\cdot d\\mathbf r=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Chứng minh rằng nếu trường vectơ <span class=\"math inline\">\\(\\mathbf F=P\\mathbf i+Q\\mathbf j+R\\mathbf k\\)</span> bảo toàn và <span class=\"math inline\">\\(P,Q,R\\)</span> có các đạo hàm riêng cấp một liên tục, thì <span class=\"math display\">\\[\\frac{\\partial P}{\\partial y}=\\frac{\\partial Q}{\\partial x},\\qquad\\frac{\\partial P}{\\partial z}=\\frac{\\partial R}{\\partial x},\\qquad\\frac{\\partial Q}{\\partial z}=\\frac{\\partial R}{\\partial y}.\\]</span></p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Dùng Bài 35 để chứng minh tích phân đường <span class=\"math inline\">\\(\\int_Cy\\,dx+x\\,dy+xyz\\,dz\\)</span> phụ thuộc đường đi.</p>\n<p><em>Kết quả Bài 35:</em> Nếu <span class=\"math inline\">\\(\\mathbf F=P\\mathbf i+Q\\mathbf j+R\\mathbf k\\)</span> bảo toàn và có các đạo hàm riêng cấp một liên tục thì <span class=\"math inline\">\\(P_y=Q_x\\)</span>, <span class=\"math inline\">\\(P_z=R_x\\)</span> và <span class=\"math inline\">\\(Q_z=R_y\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Xác định tập đã cho có (a) mở, (b) liên thông, và (c) đơn liên hay không.</p>\n<p><span class=\"math inline\">\\(\\{(x,y)\\mid0&lt;y&lt;3\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Xác định tập đã cho có (a) mở, (b) liên thông, và (c) đơn liên hay không.</p>\n<p><span class=\"math inline\">\\(\\{(x,y)\\mid1&lt;|x|&lt;2\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Xác định tập đã cho có (a) mở, (b) liên thông, và (c) đơn liên hay không.</p>\n<p><span class=\"math inline\">\\(\\{(x,y)\\mid1\\le x^2+y^2\\le4,\\ y\\ge0\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (37–40):</em> Xác định tập đã cho có (a) mở, (b) liên thông, và (c) đơn liên hay không.</p>\n<p><span class=\"math inline\">\\(\\{(x,y)\\mid(x,y)\\ne(2,3)\\}\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Cho <span class=\"math inline\">\\(\\mathbf F(x,y)=\\dfrac{-y\\mathbf i+x\\mathbf j}{x^2+y^2}\\)</span>.</p>\n<p>(a) Chứng minh <span class=\"math inline\">\\(\\partial P/\\partial y=\\partial Q/\\partial x\\)</span>.</p>\n<p>(b) Chứng minh <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> phụ thuộc đường đi. [<em>Gợi ý:</em> Tính <span class=\"math inline\">\\(\\int_{C_1}\\mathbf F\\cdot d\\mathbf r\\)</span> và <span class=\"math inline\">\\(\\int_{C_2}\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(C_1,C_2\\)</span> là nửa trên và nửa dưới của đường tròn <span class=\"math inline\">\\(x^2+y^2=1\\)</span>, đi từ <span class=\"math inline\">\\((1,0)\\)</span> đến <span class=\"math inline\">\\((-1,0)\\)</span>.] Điều này có mâu thuẫn với Định lý 6 không?</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><strong>Trường nghịch đảo bình phương.</strong> Giả sử <span class=\"math inline\">\\(\\mathbf F\\)</span> là một trường lực nghịch đảo bình phương, tức là <span class=\"math display\">\\[\\mathbf F(\\mathbf r)=\\frac{c\\mathbf r}{|\\mathbf r|^3}\\]</span> với một hằng số <span class=\"math inline\">\\(c\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf r=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span>.</p>\n<p>(a) Tìm công của <span class=\"math inline\">\\(\\mathbf F\\)</span> khi di chuyển một vật từ điểm <span class=\"math inline\">\\(P_1\\)</span> dọc theo một đường đi đến điểm <span class=\"math inline\">\\(P_2\\)</span>, theo các khoảng cách <span class=\"math inline\">\\(d_1,d_2\\)</span> từ hai điểm đó đến gốc tọa độ.</p>\n<p>(b) Một ví dụ về trường nghịch đảo bình phương là trường hấp dẫn <span class=\"math inline\">\\(\\mathbf F=-mMG\\mathbf r/|\\mathbf r|^3\\)</span> đã xét ở Ví dụ 16.1.4. Dùng phần (a) để tìm công của trường hấp dẫn khi Trái Đất đi từ viễn nhật, ở khoảng cách lớn nhất <span class=\"math inline\">\\(1{,}52\\times10^8\\,\\mathrm{km}\\)</span> đến Mặt Trời, tới cận nhật, ở khoảng cách nhỏ nhất <span class=\"math inline\">\\(1{,}47\\times10^8\\,\\mathrm{km}\\)</span>. Dùng các giá trị <span class=\"math inline\">\\(m=5{,}97\\times10^{24}\\,\\mathrm{kg}\\)</span>, <span class=\"math inline\">\\(M=1{,}99\\times10^{30}\\,\\mathrm{kg}\\)</span> và <span class=\"math inline\">\\(G=6{,}67\\times10^{-11}\\,\\mathrm{N\\!\\cdot m^2/kg^2}\\)</span>.</p>\n<p>(c) Một ví dụ khác về trường nghịch đảo bình phương là trường lực điện <span class=\"math inline\">\\(\\mathbf F=\\varepsilon qQ\\mathbf r/|\\mathbf r|^3\\)</span> đã xét ở Ví dụ 16.1.5. Giả sử một electron có điện tích <span class=\"math inline\">\\(-1{,}6\\times10^{-19}\\,\\mathrm C\\)</span> được đặt tại gốc tọa độ. Một điện tích dương đơn vị được đặt cách electron <span class=\"math inline\">\\(10^{-12}\\,\\mathrm m\\)</span>, rồi chuyển đến vị trí có khoảng cách bằng một nửa khoảng cách đó. Dùng phần (a) để tìm công của trường lực điện. Dùng giá trị <span class=\"math inline\">\\(\\varepsilon=8{,}985\\times10^9\\)</span>.</p>\n"
+    }
+  ]
+}
