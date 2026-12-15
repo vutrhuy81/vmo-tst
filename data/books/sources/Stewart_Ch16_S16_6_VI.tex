@@ -1,0 +1,336 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.6 — Mặt tham số và diện tích}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.6 — Mặt tham số và diện tích}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§16.6 — Mặt tham số và diện tích của chúng}
+Đến nay, ta đã xét những loại mặt đặc biệt: mặt trụ, mặt bậc hai, đồ thị của hàm hai biến và mặt mức của hàm ba biến. Ở đây, ta dùng các hàm vectơ để mô tả những mặt tổng quát hơn, gọi là mặt tham số, và tính diện tích của chúng. Sau đó, ta xét công thức diện tích mặt tổng quát và cách áp dụng công thức ấy cho những mặt đặc biệt.
+\subsection*{Mặt tham số}
+Tương tự như việc mô tả một đường cong trong không gian bằng hàm vectơ $\mathbf r(t)$ của một tham số $t$, ta có thể mô tả một mặt bằng hàm vectơ $\mathbf r(u,v)$ của hai tham số $u,v$. Giả sử
+\[\mathbf r(u,v)=x(u,v)\mathbf i+y(u,v)\mathbf j+z(u,v)\mathbf k\tag{1}\]
+là một hàm nhận giá trị vectơ, xác định trên miền $D$ trong mặt phẳng $uv$. Như vậy, $x,y,z$, các hàm thành phần của $\mathbf r$, là những hàm của hai biến $u,v$ có miền xác định $D$. Tập hợp tất cả các điểm $(x,y,z)$ trong $\mathbb R^3$ sao cho
+\[x=x(u,v),\qquad y=y(u,v),\qquad z=z(u,v),\tag{2}\]
+khi $(u,v)$ biến thiên khắp $D$, được gọi là một \textbf{mặt tham số} $S$; các Phương trình 2 được gọi là \textbf{phương trình tham số} của $S$. Mỗi lựa chọn $u,v$ cho một điểm trên $S$; xét tất cả các lựa chọn, ta được toàn bộ $S$. Nói cách khác, mặt $S$ được vạch nên bởi đầu mút của vectơ vị trí $\mathbf r(u,v)$ khi $(u,v)$ di chuyển khắp miền $D$ (xem Hình 1).
+\fig[.95]{fig01}{Hình 1. Một mặt tham số.}
+\ex{1} Nhận dạng và phác họa mặt có phương trình vectơ
+\[\mathbf r(u,v)=2\cos u\mathbf i+v\mathbf j+2\sin u\mathbf k.\]
+\sol Các phương trình tham số của mặt này là
+\[x=2\cos u,\qquad y=v,\qquad z=2\sin u.\]
+Vì vậy, với một điểm $(x,y,z)$ bất kỳ trên mặt, ta có
+\[x^2+z^2=4\cos^2u+4\sin^2u=4.\]
+Điều này có nghĩa là các thiết diện thẳng đứng song song với mặt phẳng $xz$ (tức là khi $y$ không đổi) đều là những đường tròn bán kính $2$. Vì $y=v$ và $v$ không bị hạn chế, mặt ấy là một mặt trụ tròn bán kính $2$, có trục là trục $y$ (xem Hình 2).
+\fig[.42]{fig02}{Hình 2. Mặt trụ $x^2+z^2=4$.}
+Trong Ví dụ 1, ta không hạn chế các tham số $u,v$, nên thu được toàn bộ mặt trụ. Chẳng hạn, nếu hạn chế $u,v$ bằng cách viết miền tham số là
+\[0\le u\le\pi/2,\qquad0\le v\le3,\]
+thì $x\ge0$, $z\ge0$, $0\le y\le3$, và ta được một phần tư mặt trụ có chiều dài $3$, như Hình 3.
+\fig[.42]{fig03}{Hình 3. Một phần tư mặt trụ có chiều dài $3$.}
+Nếu mặt tham số $S$ được cho bởi hàm vectơ $\mathbf r(u,v)$, thì có hai họ đường cong hữu ích nằm trên $S$: một họ ứng với $u$ không đổi, họ kia ứng với $v$ không đổi. Chúng tương ứng với các đường thẳng đứng và ngang trong mặt phẳng $uv$. Nếu giữ $u$ không đổi bằng cách đặt $u=u_0$, thì $\mathbf r(u_0,v)$ trở thành hàm vectơ của một tham số $v$ và xác định một đường cong $C_1$ nằm trên $S$ (xem Hình 4).
+\fig[.95]{fig04}{Hình 4. Các đường $u=u_0$, $v=v_0$ và những đường cong tương ứng trên mặt.}
+Tương tự, nếu giữ $v$ không đổi bằng cách đặt $v=v_0$, ta được đường cong $C_2$ cho bởi $\mathbf r(u,v_0)$ nằm trên $S$. Ta gọi chúng là những \textbf{đường lưới}. (Chẳng hạn, trong Ví dụ 1, các đường lưới ứng với $u$ không đổi là các đường thẳng nằm ngang, còn các đường lưới ứng với $v$ không đổi là các đường tròn.) Thực tế, khi máy tính vẽ một mặt tham số, đôi khi nó thể hiện mặt bằng cách vẽ các đường lưới này, như ví dụ sau.
+\ex{2} Dùng máy tính vẽ mặt
+\[\mathbf r(u,v)=\langle(2+\sin v)\cos u,(2+\sin v)\sin u,u+\cos v\rangle.\]
+Những đường lưới nào ứng với $u$ không đổi? Những đường nào ứng với $v$ không đổi?
+\sol Hình 5 biểu diễn phần mặt có miền tham số $0\le u\le4\pi$, $0\le v\le2\pi$. Mặt có dạng một ống xoắn. Để nhận dạng các đường lưới, ta viết những phương trình tham số tương ứng:
+\[x=(2+\sin v)\cos u,\qquad y=(2+\sin v)\sin u,\qquad z=u+\cos v.\]
+Nếu $v$ không đổi, thì $\sin v,\cos v$ không đổi, nên các phương trình tham số giống phương trình đường xoắn ốc trong Ví dụ 13.1.4. Do đó, các đường lưới ứng với $v$ không đổi là những đường xoắn trong Hình 5. Ta suy ra các đường lưới ứng với $u$ không đổi phải là những đường trông giống đường tròn trong hình. Một căn cứ nữa cho nhận định này là khi giữ $u=u_0$ không đổi, phương trình $z=u_0+\cos v$ cho thấy các giá trị của $z$ biến thiên từ $u_0-1$ đến $u_0+1$.
+\fig[.38]{fig05}{Hình 5. Ống xoắn. Các nhãn ``$v$ constant'', ``$u$ constant'' lần lượt chỉ $v$ không đổi và $u$ không đổi.}
+Trong Ví dụ 1 và 2, ta được cho phương trình vectơ và yêu cầu vẽ mặt tham số tương ứng. Tuy nhiên, trong các ví dụ sau, ta xét bài toán khó hơn: tìm hàm vectơ biểu diễn một mặt cho trước. Trong phần còn lại của chương, ta sẽ thường xuyên cần làm việc này.
+\ex{3} Tìm hàm vectơ biểu diễn mặt phẳng đi qua điểm $P_0$ có vectơ vị trí $\mathbf r_0$ và chứa hai vectơ không song song $\mathbf a,\mathbf b$.
+\sol Nếu $P$ là một điểm bất kỳ trong mặt phẳng, ta có thể đi từ $P_0$ đến $P$ bằng cách di chuyển một đoạn theo hướng $\mathbf a$ và một đoạn khác theo hướng $\mathbf b$. Vì thế, tồn tại các số vô hướng $u,v$ sao cho $\overrightarrow{P_0P}=u\mathbf a+v\mathbf b$. (Hình 6 minh họa điều này bằng quy tắc hình bình hành khi $u,v$ dương. Xem thêm Bài tập 12.2.46.) Nếu $\mathbf r$ là vectơ vị trí của $P$, thì
+\[\mathbf r=\overrightarrow{OP_0}+\overrightarrow{P_0P}=\mathbf r_0+u\mathbf a+v\mathbf b.\]
+Vậy phương trình vectơ của mặt phẳng có thể viết là
+\[\mathbf r(u,v)=\mathbf r_0+u\mathbf a+v\mathbf b,\]
+trong đó $u,v$ là các số thực.
+\fig[.45]{fig06}{Hình 6. Biểu diễn vectơ trong mặt phẳng bằng hai vectơ không song song.}
+Nếu viết $\mathbf r=\langle x,y,z\rangle$, $\mathbf r_0=\langle x_0,y_0,z_0\rangle$, $\mathbf a=\langle a_1,a_2,a_3\rangle$, $\mathbf b=\langle b_1,b_2,b_3\rangle$, thì các phương trình tham số của mặt phẳng qua $(x_0,y_0,z_0)$ là
+\[\begin{aligned}x&=x_0+ua_1+vb_1,\\y&=y_0+ua_2+vb_2,\\z&=z_0+ua_3+vb_3.\end{aligned}\]
+\ex{4} Tìm biểu diễn tham số của mặt cầu
+\[x^2+y^2+z^2=a^2.\]
+\sol Mặt cầu có biểu diễn đơn giản $\rho=a$ trong tọa độ cầu, nên ta chọn các góc $\phi,\theta$ của tọa độ cầu làm tham số (xem §15.8). Đặt $\rho=a$ trong các công thức chuyển từ tọa độ cầu sang tọa độ Descartes (các Phương trình 15.8.1), ta được
+\[x=a\sin\phi\cos\theta,\qquad y=a\sin\phi\sin\theta,\qquad z=a\cos\phi\]
+là các phương trình tham số của mặt cầu. Phương trình vectơ tương ứng là
+\[\mathbf r(\phi,\theta)=a\sin\phi\cos\theta\mathbf i+a\sin\phi\sin\theta\mathbf j+a\cos\phi\mathbf k.\]
+Ta có $0\le\phi\le\pi$, $0\le\theta\le2\pi$, nên miền tham số là hình chữ nhật $D=[0,\pi]\times[0,2\pi]$. Các đường lưới ứng với $\phi$ không đổi là những đường tròn có vĩ độ không đổi (kể cả đường xích đạo). Các đường lưới ứng với $\theta$ không đổi là các kinh tuyến (nửa đường tròn), nối cực Bắc với cực Nam (xem Hình 7).
+\fig[.90]{fig07}{Hình 7. Tham số hóa mặt cầu bằng các góc $\phi,\theta$.}
+\paragraph*{Chú ý} Trong Ví dụ 4, ta đã thấy các đường lưới trên mặt cầu là các đường có vĩ độ hoặc kinh độ không đổi. Với một mặt tham số tổng quát, thực chất ta đang lập một bản đồ, và các đường lưới tương tự các đường vĩ tuyến, kinh tuyến. Mô tả một điểm trên mặt tham số (như mặt trong Hình 5) bằng các giá trị cụ thể của $u,v$ cũng giống như cho vĩ độ và kinh độ của một điểm.
+Một ứng dụng của mặt tham số là trong đồ họa máy tính. Hình 8 cho thấy kết quả khi thử vẽ mặt cầu $x^2+y^2+z^2=1$ bằng cách giải phương trình theo $z$ rồi vẽ riêng hai bán cầu trên và dưới. Một phần mặt cầu dường như bị thiếu do hệ lưới chữ nhật mà phần mềm sử dụng. Hình 9 tốt hơn nhiều, được máy tính tạo bằng các phương trình tham số tìm được trong Ví dụ 4.
+\fig[.32]{fig08}{Hình 8. Vẽ riêng hai bán cầu dưới dạng đồ thị theo $x,y$.}
+\fig[.32]{fig09}{Hình 9. Vẽ mặt cầu bằng phương trình tham số.}
+\ex{5} Tìm biểu diễn tham số của mặt trụ
+\[x^2+y^2=4,\qquad0\le z\le1.\]
+\sol Mặt trụ có biểu diễn đơn giản $r=2$ trong tọa độ trụ, nên ta chọn $\theta,z$ của tọa độ trụ làm tham số. Các phương trình tham số là
+\[x=2\cos\theta,\qquad y=2\sin\theta,\qquad z=z,\]
+với $0\le\theta\le2\pi$, $0\le z\le1$. Dưới dạng vectơ,
+\[\mathbf r(\theta,z)=2\cos\theta\mathbf i+2\sin\theta\mathbf j+z\mathbf k,\]
+và hàm vectơ $\mathbf r$ ánh xạ miền tham số
+\[D=\{(\theta,z)\mid0\le\theta\le2\pi,\ 0\le z\le1\}\]
+lên một mặt trụ, như Hình 10.
+\fig[.90]{fig10}{Hình 10. Miền tham số và phần mặt trụ tương ứng.}
+\ex{6} Tìm hàm vectơ biểu diễn paraboloid elliptic $z=x^2+2y^2$.
+\sol Nếu lấy $x,y$ làm tham số, thì các phương trình tham số đơn giản là
+\[x=x,\qquad y=y,\qquad z=x^2+2y^2,\]
+và phương trình vectơ là
+\[\mathbf r(x,y)=x\mathbf i+y\mathbf j+(x^2+2y^2)\mathbf k.\]
+Nói chung, một mặt là đồ thị của hàm theo $x,y$, tức có phương trình $z=f(x,y)$, luôn có thể xem là một mặt tham số bằng cách lấy $x,y$ làm tham số và viết
+\[x=x,\qquad y=y,\qquad z=f(x,y).\]
+Biểu diễn tham số (còn gọi là \textbf{tham số hóa}) của một mặt không duy nhất. Ví dụ tiếp theo cho hai cách tham số hóa một mặt nón.
+\ex{7} Tìm biểu diễn tham số của mặt $z=2\sqrt{x^2+y^2}$, tức nửa trên của mặt nón $z^2=4x^2+4y^2$.
+\sol\textbf{Cách 1.} Một biểu diễn có thể thu được bằng cách chọn $x,y$ làm tham số:
+\[x=x,\qquad y=y,\qquad z=2\sqrt{x^2+y^2}.\]
+Vì vậy, phương trình vectơ là
+\[\mathbf r(x,y)=x\mathbf i+y\mathbf j+2\sqrt{x^2+y^2}\mathbf k.\]
+\textbf{Cách 2.} Một biểu diễn khác thu được bằng cách chọn tọa độ cực $r,\theta$ làm tham số. Điểm $(x,y,z)$ trên mặt nón thỏa mãn $x=r\cos\theta$, $y=r\sin\theta$, $z=2\sqrt{x^2+y^2}=2r$. Vậy một phương trình vectơ của mặt nón là
+\[\mathbf r(r,\theta)=r\cos\theta\mathbf i+r\sin\theta\mathbf j+2r\mathbf k,\]
+trong đó $r\ge0$, $0\le\theta\le2\pi$.
+Đối với một số mục đích, hai biểu diễn tham số trong Cách 1 và Cách 2 đều tốt như nhau; tuy nhiên, Cách 2 có thể thuận tiện hơn trong những tình huống nhất định. Chẳng hạn, nếu chỉ xét phần mặt nón nằm dưới mặt phẳng $z=1$, trong Cách 2 ta chỉ cần đổi miền tham số thành
+\[D=\{(r,\theta)\mid0\le r\le\tfrac12,\ 0\le\theta\le2\pi\}.\]
+Khi đó, hàm vectơ $\mathbf r$ ánh xạ miền $D$ lên phần của nửa mặt nón trong Hình 11.
+\fig[.90]{fig11}{Hình 11. Miền tham số và phần mặt nón nằm dưới $z=1$.}
+\subsection*{Mặt tròn xoay}
+Mặt tròn xoay có thể được biểu diễn bằng tham số. Chẳng hạn, xét mặt $S$ tạo thành khi quay đường cong $y=f(x)$, $a\le x\le b$, quanh trục $x$, với $f(x)\ge0$. Gọi $\theta$ là góc quay như Hình 12. Nếu $(x,y,z)$ là một điểm trên $S$, thì
+\[x=x,\qquad y=f(x)\cos\theta,\qquad z=f(x)\sin\theta.\tag{3}\]
+Vì vậy, ta lấy $x,\theta$ làm tham số và xem các Phương trình 3 là phương trình tham số của $S$. Miền tham số được cho bởi $a\le x\le b$, $0\le\theta\le2\pi$.
+\fig[.48]{fig12}{Hình 12. Mặt tạo thành khi quay $y=f(x)$ quanh trục $x$.}
+\ex{8} Tìm các phương trình tham số của mặt tạo thành khi quay đường cong $y=\sin x$, $0\le x\le2\pi$, quanh trục $x$. Dùng chúng để vẽ mặt tròn xoay.
+\sol Theo các Phương trình 3, các phương trình tham số là
+\[x=x,\qquad y=\sin x\cos\theta,\qquad z=\sin x\sin\theta,\]
+với miền tham số $0\le x\le2\pi$, $0\le\theta\le2\pi$. Dùng máy tính vẽ các phương trình này, ta được đồ thị trong Hình 13.
+\fig[.52]{fig13}{Hình 13. Mặt tròn xoay của Ví dụ 8.}
+Ta có thể điều chỉnh các Phương trình 3 để biểu diễn mặt tạo thành khi quay quanh trục $y$ hoặc $z$ (xem Bài 30).
+\subsection*{Mặt phẳng tiếp tuyến}
+Bây giờ, ta tìm mặt phẳng tiếp tuyến của mặt tham số $S$ được vạch nên bởi hàm vectơ
+\[\mathbf r(u,v)=x(u,v)\mathbf i+y(u,v)\mathbf j+z(u,v)\mathbf k\]
+tại điểm $P_0$ có vectơ vị trí $\mathbf r(u_0,v_0)$. Nếu giữ $u=u_0$ không đổi, thì $\mathbf r(u_0,v)$ trở thành hàm vectơ của một tham số $v$ và xác định đường lưới $C_1$ nằm trên $S$ (xem Hình 14). Vectơ tiếp tuyến của $C_1$ tại $P_0$ được tính bằng cách lấy đạo hàm riêng của $\mathbf r$ theo $v$:
+\[\mathbf r_v=\frac{\partial x}{\partial v}(u_0,v_0)\mathbf i+\frac{\partial y}{\partial v}(u_0,v_0)\mathbf j+\frac{\partial z}{\partial v}(u_0,v_0)\mathbf k.\tag{4}\]
+\fig[.95]{fig14}{Hình 14. Các vectơ tiếp tuyến $\mathbf r_u,\mathbf r_v$ tại $P_0$.}
+Tương tự, giữ $v=v_0$ không đổi, ta được đường lưới $C_2$ cho bởi $\mathbf r(u,v_0)$ nằm trên $S$, với vectơ tiếp tuyến tại $P_0$ là
+\[\mathbf r_u=\frac{\partial x}{\partial u}(u_0,v_0)\mathbf i+\frac{\partial y}{\partial u}(u_0,v_0)\mathbf j+\frac{\partial z}{\partial u}(u_0,v_0)\mathbf k.\tag{5}\]
+Nếu $\mathbf r_u\times\mathbf r_v$ không bao giờ bằng $\mathbf0$, thì mặt $S$ được gọi là \textbf{trơn} (không có ``góc''). Với một mặt trơn, mặt phẳng tiếp tuyến là mặt phẳng chứa các vectơ tiếp tuyến $\mathbf r_u,\mathbf r_v$, và vectơ $\mathbf r_u\times\mathbf r_v$ là một vectơ pháp tuyến của mặt phẳng tiếp tuyến.
+\ex{9} Tìm mặt phẳng tiếp tuyến của mặt có các phương trình tham số $x=u^2$, $y=v^2$, $z=u+2v$ tại điểm $(1,1,3)$.
+\sol Trước hết, ta tính các vectơ tiếp tuyến:
+\[\mathbf r_u=\frac{\partial x}{\partial u}\mathbf i+\frac{\partial y}{\partial u}\mathbf j+\frac{\partial z}{\partial u}\mathbf k=2u\mathbf i+\mathbf k,\]
+\[\mathbf r_v=\frac{\partial x}{\partial v}\mathbf i+\frac{\partial y}{\partial v}\mathbf j+\frac{\partial z}{\partial v}\mathbf k=2v\mathbf j+2\mathbf k.\]
+Vậy một vectơ pháp tuyến của mặt phẳng tiếp tuyến là
+\[\mathbf r_u\times\mathbf r_v=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\2u&0&1\\0&2v&2\end{vmatrix}=-2v\mathbf i-4u\mathbf j+4uv\mathbf k.\]
+Chú ý rằng điểm $(1,1,3)$ tương ứng với $u=1$, $v=1$, nên vectơ pháp tuyến ở đó là
+\[-2\mathbf i-4\mathbf j+4\mathbf k.\]
+Do đó, một phương trình mặt phẳng tiếp tuyến tại $(1,1,3)$ là
+\[-2(x-1)-4(y-1)+4(z-3)=0,\]
+hay
+\[x+2y-2z+3=0.\]
+Hình 15 biểu diễn mặt tự cắt trong Ví dụ 9 và mặt phẳng tiếp tuyến của nó tại $(1,1,3)$.
+\fig[.48]{fig15}{Hình 15. Mặt và mặt phẳng tiếp tuyến trong Ví dụ 9.}
+\subsection*{Diện tích mặt}
+Bây giờ, ta định nghĩa diện tích của một mặt tham số tổng quát cho bởi Phương trình 1. Để đơn giản, trước hết xét mặt $S$ có miền tham số $D$ là một hình chữ nhật; chia $D$ thành các hình chữ nhật con $R_{ij}$. Chọn $(u_i^*,v_j^*)$ là đỉnh dưới bên trái của $R_{ij}$ (xem Hình 16).
+\fig[.95]{fig16}{Hình 16. Ảnh của hình chữ nhật con $R_{ij}$ là mảnh mặt $S_{ij}$.}
+Phần $S_{ij}$ của mặt $S$ tương ứng với $R_{ij}$ được gọi là một \textbf{mảnh mặt}; một đỉnh của nó là điểm $P_{ij}$ có vectơ vị trí $\mathbf r(u_i^*,v_j^*)$. Đặt
+\[\mathbf r_u^*=\mathbf r_u(u_i^*,v_j^*),\qquad\mathbf r_v^*=\mathbf r_v(u_i^*,v_j^*)\]
+là các vectơ tiếp tuyến tại $P_{ij}$ theo các Phương trình 5 và 4.
+Hình 17(a) cho thấy hai cạnh của mảnh mặt gặp nhau tại $P_{ij}$ có thể được xấp xỉ bằng các vectơ như thế nào. Đến lượt mình, những vectơ này có thể được xấp xỉ bởi $\Delta u\,\mathbf r_u^*$ và $\Delta v\,\mathbf r_v^*$, vì đạo hàm riêng có thể được xấp xỉ bằng thương sai phân. Vì vậy, ta xấp xỉ $S_{ij}$ bằng hình bình hành xác định bởi hai vectơ $\Delta u\,\mathbf r_u^*$ và $\Delta v\,\mathbf r_v^*$. Hình bình hành trong Hình 17(b) nằm trong mặt phẳng tiếp tuyến của $S$ tại $P_{ij}$. Diện tích của nó bằng
+\[|(\Delta u\,\mathbf r_u^*)\times(\Delta v\,\mathbf r_v^*)|=|\mathbf r_u^*\times\mathbf r_v^*|\,\Delta u\,\Delta v,\]
+nên một giá trị xấp xỉ của diện tích $S$ là
+\[\sum_{i=1}^m\sum_{j=1}^n|\mathbf r_u^*\times\mathbf r_v^*|\,\Delta u\,\Delta v.\]
+\fig[.40]{fig17}{Hình 17. Xấp xỉ một mảnh mặt bằng hình bình hành.}
+Trực giác cho thấy phép xấp xỉ này tốt hơn khi tăng số hình chữ nhật con. Ta nhận ra tổng kép là một tổng Riemann của tích phân kép $\iint_D|\mathbf r_u\times\mathbf r_v|\,du\,dv$. Điều đó dẫn đến định nghĩa sau.
+\paragraph*{6. Định nghĩa} Nếu mặt tham số trơn $S$ được cho bởi phương trình
+\[\mathbf r(u,v)=x(u,v)\mathbf i+y(u,v)\mathbf j+z(u,v)\mathbf k,\qquad(u,v)\in D,\]
+và $S$ được phủ đúng một lần khi $(u,v)$ biến thiên khắp miền tham số $D$, thì \textbf{diện tích mặt} $S$ là
+\[A(S)=\iint_D|\mathbf r_u\times\mathbf r_v|\,dA,\]
+trong đó
+\[\mathbf r_u=\frac{\partial x}{\partial u}\mathbf i+\frac{\partial y}{\partial u}\mathbf j+\frac{\partial z}{\partial u}\mathbf k,\qquad\mathbf r_v=\frac{\partial x}{\partial v}\mathbf i+\frac{\partial y}{\partial v}\mathbf j+\frac{\partial z}{\partial v}\mathbf k.\]
+\ex{10} Tìm diện tích mặt cầu bán kính $a$.
+\sol Trong Ví dụ 4, ta đã tìm được biểu diễn tham số
+\[x=a\sin\phi\cos\theta,\qquad y=a\sin\phi\sin\theta,\qquad z=a\cos\phi,\]
+với miền tham số
+\[D=\{(\phi,\theta)\mid0\le\phi\le\pi,\ 0\le\theta\le2\pi\}.\]
+Trước hết, ta tính tích có hướng của các vectơ tiếp tuyến:
+\[\mathbf r_\phi\times\mathbf r_\theta=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\\dfrac{\partial x}{\partial\phi}&\dfrac{\partial y}{\partial\phi}&\dfrac{\partial z}{\partial\phi}\\\dfrac{\partial x}{\partial\theta}&\dfrac{\partial y}{\partial\theta}&\dfrac{\partial z}{\partial\theta}\end{vmatrix}.\]
+\[\mathbf r_\phi\times\mathbf r_\theta=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\a\cos\phi\cos\theta&a\cos\phi\sin\theta&-a\sin\phi\\-a\sin\phi\sin\theta&a\sin\phi\cos\theta&0\end{vmatrix}.\]
+\[\mathbf r_\phi\times\mathbf r_\theta=a^2\sin^2\phi\cos\theta\mathbf i+a^2\sin^2\phi\sin\theta\mathbf j+a^2\sin\phi\cos\phi\mathbf k.\]
+Do đó
+\[\begin{aligned}|\mathbf r_\phi\times\mathbf r_\theta|&=\sqrt{a^4\sin^4\phi\cos^2\theta+a^4\sin^4\phi\sin^2\theta+a^4\sin^2\phi\cos^2\phi}\\&=\sqrt{a^4\sin^4\phi+a^4\sin^2\phi\cos^2\phi}\\&=a^2\sqrt{\sin^2\phi}=a^2\sin\phi,\end{aligned}\]
+vì $\sin\phi\ge0$ khi $0\le\phi\le\pi$. Theo Định nghĩa 6, diện tích mặt cầu là
+\[\begin{aligned}A&=\iint_D|\mathbf r_\phi\times\mathbf r_\theta|\,dA=\int_0^{2\pi}\int_0^\pi a^2\sin\phi\,d\phi\,d\theta\\&=a^2\int_0^{2\pi}d\theta\int_0^\pi\sin\phi\,d\phi=a^2(2\pi)2=4\pi a^2.\end{aligned}\]
+\subsection*{Diện tích mặt là đồ thị của một hàm}
+Trong trường hợp đặc biệt, mặt $S$ có phương trình $z=f(x,y)$, với $(x,y)\in D$ và $f$ có các đạo hàm riêng liên tục, ta lấy $x,y$ làm tham số. Các phương trình tham số là
+\[x=x,\qquad y=y,\qquad z=f(x,y),\]
+nên
+\[\mathbf r_x=\mathbf i+\left(\frac{\partial f}{\partial x}\right)\mathbf k,\qquad\mathbf r_y=\mathbf j+\left(\frac{\partial f}{\partial y}\right)\mathbf k,\]
+và
+\[\mathbf r_x\times\mathbf r_y=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\1&0&\dfrac{\partial f}{\partial x}\\0&1&\dfrac{\partial f}{\partial y}\end{vmatrix}=-\frac{\partial f}{\partial x}\mathbf i-\frac{\partial f}{\partial y}\mathbf j+\mathbf k.\tag{7}\]
+Vì thế,
+\[|\mathbf r_x\times\mathbf r_y|=\sqrt{\left(\frac{\partial f}{\partial x}\right)^2+\left(\frac{\partial f}{\partial y}\right)^2+1}=\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}.\tag{8}\]
+Công thức diện tích mặt trong Định nghĩa 6 trở thành
+\[A(S)=\iint_D\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}\,dA.\tag{9}\]
+Chú ý sự tương tự giữa công thức diện tích mặt trong Phương trình 9 và công thức độ dài cung
+\[L=\int_a^b\sqrt{1+\left(\frac{dy}{dx}\right)^2}\,dx\]
+trong §8.1.
+\ex{11} Tìm diện tích phần paraboloid $z=x^2+y^2$ nằm dưới mặt phẳng $z=9$.
+\sol Mặt phẳng cắt paraboloid theo đường tròn $x^2+y^2=9$, $z=9$. Vì vậy, phần mặt đã cho nằm phía trên hình tròn $D$ tâm tại gốc tọa độ, bán kính $3$ (xem Hình 18). Dùng Công thức 9, ta có
+\[\begin{aligned}A&=\iint_D\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}\,dA\\&=\iint_D\sqrt{1+(2x)^2+(2y)^2}\,dA=\iint_D\sqrt{1+4(x^2+y^2)}\,dA.\end{aligned}\]
+Chuyển sang tọa độ cực, ta được
+\[\begin{aligned}A&=\int_0^{2\pi}\int_0^3\sqrt{1+4r^2}\,r\,dr\,d\theta=\int_0^{2\pi}d\theta\int_0^3r\sqrt{1+4r^2}\,dr\\&=2\pi\left(\frac18\right)\frac23(1+4r^2)^{3/2}\bigg|_0^3=\frac\pi6(37\sqrt{37}-1).\end{aligned}\]
+\fig[.38]{fig18}{Hình 18. Phần paraboloid nằm dưới mặt phẳng $z=9$.}
+Còn một câu hỏi: định nghĩa diện tích mặt (6) có nhất quán với công thức diện tích mặt trong giải tích một biến (8.2.4) hay không?
+Xét mặt $S$ tạo thành khi quay đường cong $y=f(x)$, $a\le x\le b$, quanh trục $x$, với $f(x)\ge0$ và $f'$ liên tục. Theo các Phương trình 3, các phương trình tham số của $S$ là
+\[x=x,\qquad y=f(x)\cos\theta,\qquad z=f(x)\sin\theta,\]
+\[a\le x\le b,\qquad0\le\theta\le2\pi.\]
+Để tính diện tích $S$, ta cần các vectơ tiếp tuyến
+\[\mathbf r_x=\mathbf i+f'(x)\cos\theta\mathbf j+f'(x)\sin\theta\mathbf k,\]
+\[\mathbf r_\theta=-f(x)\sin\theta\mathbf j+f(x)\cos\theta\mathbf k.\]
+Do đó
+\[\mathbf r_x\times\mathbf r_\theta=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\1&f'(x)\cos\theta&f'(x)\sin\theta\\0&-f(x)\sin\theta&f(x)\cos\theta\end{vmatrix},\]
+\[\mathbf r_x\times\mathbf r_\theta=f(x)f'(x)\mathbf i-f(x)\cos\theta\mathbf j-f(x)\sin\theta\mathbf k,\]
+và vì thế
+\[\begin{aligned}|\mathbf r_x\times\mathbf r_\theta|&=\sqrt{[f(x)]^2[f'(x)]^2+[f(x)]^2\cos^2\theta+[f(x)]^2\sin^2\theta}\\&=\sqrt{[f(x)]^2\{1+[f'(x)]^2\}}\\&=f(x)\sqrt{1+[f'(x)]^2},\end{aligned}\]
+vì $f(x)\ge0$. Do đó, diện tích của $S$ là
+\[\begin{aligned}A&=\iint_D|\mathbf r_x\times\mathbf r_\theta|\,dA\\&=\int_0^{2\pi}\int_a^b f(x)\sqrt{1+[f'(x)]^2}\,dx\,d\theta\\&=2\pi\int_a^b f(x)\sqrt{1+[f'(x)]^2}\,dx.\end{aligned}\]
+Đây chính là công thức đã dùng để định nghĩa diện tích mặt tròn xoay trong giải tích một biến (8.2.4).
+\newpage
+\section*{Bài tập §16.6}
+\group{1–2} Xác định các điểm $P,Q$ có nằm trên mặt đã cho hay không.
+\bt{1} $\mathbf r(u,v)=\langle u+v,u-2v,3+u-v\rangle$; $P(4,-5,1)$, $Q(0,4,6)$.
+\bt{2} $\mathbf r(u,v)=\langle1+u-v,u+v^2,u^2-v^2\rangle$; $P(1,2,1)$, $Q(2,3,3)$.
+\group{3–6} Nhận dạng mặt có phương trình vectơ đã cho.
+\bt{3} $\mathbf r(u,v)=(u+v)\mathbf i+(3-v)\mathbf j+(1+4u+5v)\mathbf k$.
+\bt{4} $\mathbf r(u,v)=u^2\mathbf i+u\cos v\mathbf j+u\sin v\mathbf k$.
+\bt{5} $\mathbf r(s,t)=\langle s\cos t,s\sin t,s\rangle$.
+\bt{6} $\mathbf r(s,t)=\langle3\cos t,s,\sin t\rangle$, $-1\le s\le1$.
+\group{7–12} Dùng máy tính vẽ mặt tham số. Chỉ rõ trên đồ thị những đường lưới nào ứng với $u$ không đổi và những đường nào ứng với $v$ không đổi.
+\bt{7} $\mathbf r(u,v)=\langle u^2,v^2,u+v\rangle$, $-1\le u\le1$, $-1\le v\le1$.
+\bt{8} $\mathbf r(u,v)=\langle u,v^3,-v\rangle$, $-2\le u\le2$, $-2\le v\le2$.
+\bt{9} $\mathbf r(u,v)=\langle u^3,u\sin v,u\cos v\rangle$, $-1\le u\le1$, $0\le v\le2\pi$.
+\bt{10} $\mathbf r(u,v)=\langle u,\sin(u+v),\sin v\rangle$, $-\pi\le u\le\pi$, $-\pi\le v\le\pi$.
+\bt{11} $x=\sin v$, $y=\cos u\sin4v$, $z=\sin2u\sin4v$; $0\le u\le2\pi$, $-\pi/2\le v\le\pi/2$.
+\bt{12} $x=\cos u$, $y=\sin u\sin v$, $z=\cos v$; $0\le u\le2\pi$, $0\le v\le2\pi$.
+\group{13–18} Ghép các phương trình với đồ thị được ghi nhãn I–VI và giải thích lựa chọn của bạn. Xác định họ đường lưới nào ứng với $u$ không đổi và họ nào ứng với $v$ không đổi.
+\bt{13} $\mathbf r(u,v)=u\cos v\mathbf i+u\sin v\mathbf j+v\mathbf k$.
+\bt{14} $\mathbf r(u,v)=uv^2\mathbf i+u^2v\mathbf j+(u^2-v^2)\mathbf k$.
+\bt{15} $\mathbf r(u,v)=(u^3-u)\mathbf i+v^2\mathbf j+u^2\mathbf k$.
+\bt{16} $x=(1-u)(3+\cos v)\cos4\pi u$,
+
+$y=(1-u)(3+\cos v)\sin4\pi u$,
+
+$z=3u+(1-u)\sin v$.
+\bt{17} $x=\cos^3u\cos^3v$, $y=\sin^3u\cos^3v$, $z=\sin^3v$.
+\bt{18} $x=\sin u$, $y=\cos u\sin v$, $z=\sin v$.
+\fig[.43]{ex13_I}{Đồ thị I cho Bài 13–18.}
+\fig[.43]{ex13_II}{Đồ thị II cho Bài 13–18.}
+\fig[.43]{ex13_III}{Đồ thị III cho Bài 13–18.}
+\fig[.43]{ex13_IV}{Đồ thị IV cho Bài 13–18.}
+\fig[.43]{ex13_V}{Đồ thị V cho Bài 13–18.}
+\fig[.43]{ex13_VI}{Đồ thị VI cho Bài 13–18.}
+\group{19–26} Tìm biểu diễn tham số của mặt.
+\bt{19} Mặt phẳng qua gốc tọa độ và chứa các vectơ $\mathbf i-\mathbf j$, $\mathbf j-\mathbf k$.
+\bt{20} Mặt phẳng qua điểm $(0,-1,5)$ và chứa các vectơ $\langle2,1,4\rangle$, $\langle-3,2,5\rangle$.
+\bt{21} Phần hyperboloid $4x^2-4y^2-z^2=4$ nằm phía trước mặt phẳng $yz$.
+\bt{22} Phần ellipsoid $x^2+2y^2+3z^2=1$ nằm bên trái mặt phẳng $xz$.
+\bt{23} Phần mặt cầu $x^2+y^2+z^2=4$ nằm phía trên mặt nón $z=\sqrt{x^2+y^2}$.
+\bt{24} Phần mặt trụ $x^2+z^2=9$ nằm phía trên mặt phẳng $xy$ và giữa hai mặt phẳng $y=-4$, $y=4$.
+\bt{25} Phần mặt cầu $x^2+y^2+z^2=36$ nằm giữa hai mặt phẳng $z=0$, $z=3\sqrt3$.
+\bt{26} Phần mặt phẳng $z=x+3$ nằm bên trong mặt trụ $x^2+y^2=1$.
+\group{27–28} Dùng máy tính tạo đồ thị giống hình đã cho.
+\Needspace{16\baselineskip}
+\bt{27}\mbox{}
+\fig[.43]{ex27}{Đồ thị cho Bài 27.}
+\Needspace{16\baselineskip}
+\bt{28}\mbox{}
+\fig[.43]{ex28}{Đồ thị cho Bài 28.}
+\bt{29} Tìm các phương trình tham số của mặt tạo thành khi quay đường cong $y=1/(1+x^2)$, $-2\le x\le2$, quanh trục $x$, và dùng chúng để vẽ mặt.
+\bt{30} Tìm các phương trình tham số của mặt tạo thành khi quay đường cong $x=1/y$, $y\ge1$, quanh trục $y$, và dùng chúng để vẽ mặt.
+\bt{31} (a) Điều gì xảy ra với ống xoắn trong Ví dụ 2 (xem Hình 5) nếu thay $\cos u$ bằng $\sin u$ và $\sin u$ bằng $\cos u$?
+
+(b) Điều gì xảy ra nếu thay $\cos u$ bằng $\cos2u$ và $\sin u$ bằng $\sin2u$?
+\bt{32} Mặt có các phương trình tham số
+\[x=2\cos\theta+r\cos(\theta/2),\]
+\[y=2\sin\theta+r\cos(\theta/2),\]
+\[z=r\sin(\theta/2),\]
+trong đó $-\tfrac12\le r\le\tfrac12$, $0\le\theta\le2\pi$, được gọi là một \textbf{dải Möbius}. Vẽ mặt này từ vài góc nhìn. Mặt ấy có điều gì khác thường?
+\group{33–36} Tìm phương trình mặt phẳng tiếp tuyến của mặt tham số tại điểm được chỉ định.
+\bt{33} $x=u+v$, $y=3u^2$, $z=u-v$; điểm $(2,3,0)$.
+\bt{34} $x=u^2+1$, $y=v^3+1$, $z=u+v$; điểm $(5,2,3)$.
+\bt{35} $\mathbf r(u,v)=u\cos v\mathbf i+u\sin v\mathbf j+v\mathbf k$; $u=1$, $v=\pi/3$.
+\bt{36} $\mathbf r(u,v)=\sin u\mathbf i+\cos u\sin v\mathbf j+\sin v\mathbf k$; $u=\pi/6$, $v=\pi/6$.
+\group{37–38} Tìm phương trình mặt phẳng tiếp tuyến của mặt tham số tại điểm được chỉ định. Vẽ mặt và mặt phẳng tiếp tuyến.
+\bt{37} $\mathbf r(u,v)=u^2\mathbf i+2u\sin v\mathbf j+u\cos v\mathbf k$; $u=1$, $v=0$.
+\bt{38} $\mathbf r(u,v)=(1-u^2-v^2)\mathbf i-v\mathbf j-u\mathbf k$; điểm $(-1,-1,-1)$.
+\group{39–50} Tìm diện tích mặt.
+\bt{39} Phần mặt phẳng $3x+2y+z=6$ nằm trong góc phần tám thứ nhất.
+\bt{40} Phần mặt phẳng có phương trình vectơ $\mathbf r(u,v)=\langle u+v,2-3u,1+u-v\rangle$ ứng với $0\le u\le2$, $-1\le v\le1$.
+\bt{41} Phần mặt phẳng $x+2y+3z=1$ nằm bên trong mặt trụ $x^2+y^2=3$.
+\bt{42} Phần mặt nón $z=\sqrt{x^2+y^2}$ nằm giữa mặt phẳng $y=x$ và mặt trụ $y=x^2$.
+\bt{43} Mặt $z=\tfrac23(x^{3/2}+y^{3/2})$, $0\le x\le1$, $0\le y\le1$.
+\bt{44} Phần mặt $z=4-2x^2+y$ nằm phía trên tam giác có các đỉnh $(0,0)$, $(1,0)$, $(1,1)$.
+\bt{45} Phần mặt $z=xy$ nằm bên trong mặt trụ $x^2+y^2=1$.
+\bt{46} Phần mặt $x=z^2+y$ nằm giữa các mặt phẳng $y=0$, $y=2$, $z=0$, $z=2$.
+\bt{47} Phần paraboloid $y=x^2+z^2$ nằm bên trong mặt trụ $x^2+z^2=16$.
+\bt{48} Mặt helicoid (hay dốc xoắn) có phương trình vectơ $\mathbf r(u,v)=u\cos v\mathbf i+u\sin v\mathbf j+v\mathbf k$, $0\le u\le1$, $0\le v\le\pi$.
+\bt{49} Mặt có các phương trình tham số $x=u^2$, $y=uv$, $z=\tfrac12v^2$, $0\le u\le1$, $0\le v\le2$.
+\bt{50} Phần mặt cầu $x^2+y^2+z^2=b^2$ nằm bên trong mặt trụ $x^2+y^2=a^2$, với $0<a<b$.
+\bt{51} Nếu mặt $S$ có phương trình $z=f(x,y)$, với $x^2+y^2\le R^2$, và biết $|f_x|\le1$, $|f_y|\le1$, bạn có thể nói gì về $A(S)$?
+\group{52–53} Tìm diện tích mặt chính xác đến bốn chữ số thập phân bằng cách trước hết đơn giản hóa biểu thức diện tích thành một tích phân đơn, rồi tính gần đúng tích phân đó bằng phương pháp số.
+\bt{52} Phần mặt $z=\cos(x^2+y^2)$ nằm bên trong mặt trụ $x^2+y^2=1$.
+\bt{53} Phần mặt $z=\ln(x^2+y^2+2)$ nằm phía trên hình tròn $x^2+y^2\le1$.
+\bt{54} Dùng một hệ đại số máy tính tìm, chính xác đến bốn chữ số thập phân, diện tích phần mặt $z=(1+x^2)/(1+y^2)$ nằm phía trên hình vuông $|x|+|y|\le1$. Minh họa bằng đồ thị phần mặt này.
+\bt{55} (a) Dùng quy tắc trung điểm cho tích phân kép (xem §15.1), với sáu hình vuông, để ước lượng diện tích mặt $z=1/(1+x^2+y^2)$, $0\le x\le6$, $0\le y\le4$.
+
+(b) Dùng một hệ đại số máy tính tính gần đúng diện tích mặt trong (a) đến bốn chữ số thập phân. So sánh với kết quả của (a).
+\bt{56} Dùng một hệ đại số máy tính tìm diện tích mặt có phương trình vectơ
+\[\mathbf r(u,v)=\langle\cos^3u\cos^3v,\sin^3u\cos^3v,\sin^3v\rangle,\]
+$0\le u\le\pi$, $0\le v\le2\pi$. Cho kết quả chính xác đến bốn chữ số thập phân.
+\bt{57} Dùng một hệ đại số máy tính tìm diện tích chính xác của mặt $z=1+2x+3y+4y^2$, $1\le x\le4$, $0\le y\le1$.
+\bt{58} (a) Thiết lập, nhưng không tính, một tích phân kép cho diện tích mặt có các phương trình tham số $x=au\cos v$, $y=bu\sin v$, $z=u^2$, $0\le u\le2$, $0\le v\le2\pi$.
+
+(b) Khử các tham số để chứng tỏ mặt là một paraboloid elliptic, rồi thiết lập một tích phân kép khác cho diện tích mặt.
+
+(c) Dùng các phương trình tham số trong (a), với $a=2$, $b=3$, để vẽ mặt.
+
+(d) Với $a=2$, $b=3$, dùng một hệ đại số máy tính tìm diện tích mặt chính xác đến bốn chữ số thập phân.
+\bt{59} (a) Chứng tỏ các phương trình tham số
+\[x=a\sin u\cos v,\qquad y=b\sin u\sin v,\qquad z=c\cos u,\]
+$0\le u\le\pi$, $0\le v\le2\pi$, biểu diễn một ellipsoid.
+
+(b) Dùng các phương trình tham số trong (a) để vẽ ellipsoid khi $a=1$, $b=2$, $c=3$.
+
+(c) Thiết lập, nhưng không tính, một tích phân kép cho diện tích ellipsoid trong (b).
+\bt{60} (a) Chứng tỏ các phương trình tham số
+\[x=a\cosh u\cos v,\qquad y=b\cosh u\sin v,\qquad z=c\sinh u\]
+biểu diễn một hyperboloid một tầng.
+
+(b) Dùng các phương trình tham số trong (a) để vẽ hyperboloid khi $a=1$, $b=2$, $c=3$.
+
+(c) Thiết lập, nhưng không tính, một tích phân kép cho diện tích phần hyperboloid trong (b) nằm giữa các mặt phẳng $z=-3$, $z=3$.
+\bt{61} Tìm diện tích phần mặt cầu $x^2+y^2+z^2=4z$ nằm bên trong paraboloid $z=x^2+y^2$.
+\bt{62} Hình vẽ biểu diễn mặt tạo thành khi mặt trụ $y^2+z^2=1$ cắt mặt trụ $x^2+z^2=1$. Tìm diện tích mặt này.
+\fig[.72]{ex62}{Hai góc nhìn của mặt trong Bài 62.}
+\bt{63} Tìm diện tích phần mặt cầu $x^2+y^2+z^2=a^2$ nằm bên trong mặt trụ $x^2+y^2=ax$.
+\bt{64} (a) Tìm biểu diễn tham số của mặt xuyến thu được khi quay quanh trục $z$ đường tròn trong mặt phẳng $xz$, có tâm $(b,0,0)$ và bán kính $a<b$. [\textit{Gợi ý:} Chọn các góc $\theta,\alpha$ trong hình làm tham số.]
+
+(b) Dùng các phương trình tham số tìm được trong (a) để vẽ mặt xuyến với một vài giá trị $a,b$.
+
+(c) Dùng biểu diễn tham số trong (a) để tìm diện tích mặt xuyến.
+\fig[.72]{ex64}{Mặt xuyến và các góc tham số trong Bài 64.}
+
+\end{document}
