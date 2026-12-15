@@ -1,0 +1,257 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.4 — Định lý Green}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.4 — Định lý Green}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§16.4 — Định lý Green}
+Định lý Green cho biết mối liên hệ giữa tích phân đường quanh một đường cong đơn kín và tích phân kép trên miền phẳng được giới hạn bởi đường cong đó.
+
+\subsection*{Định lý Green}
+Cho $C$ là một đường cong đơn kín và $D$ là miền được giới hạn bởi $C$, như trong Hình 1. Ta giả sử $D$ gồm tất cả các điểm bên trong $C$ và tất cả các điểm trên $C$. Khi phát biểu định lý Green, ta quy ước \textbf{hướng dương} của đường cong đơn kín $C$ là hướng đi quanh $C$ đúng một lần theo chiều ngược kim đồng hồ. Vì vậy, nếu $C$ được cho bởi hàm vectơ $\mathbf r(t)$, $a\le t\le b$, thì miền $D$ luôn nằm bên trái khi điểm $\mathbf r(t)$ đi dọc theo $C$ (Hình 2).
+\fig[.48]{fig01}{Hình 1. Đường cong đơn kín $C$ và miền $D$ được giới hạn bởi $C$.}
+\fig[.9]{fig02}{Hình 2. (a) Hướng dương; (b) hướng âm.}
+
+\paragraph*{Định lý Green} Cho $C$ là một đường cong đơn kín, trơn từng khúc, được định hướng dương trong mặt phẳng, và $D$ là miền được giới hạn bởi $C$. Nếu $P,Q$ có các đạo hàm riêng liên tục trên một miền mở chứa $D$, thì
+\[\int_C P\,dx+Q\,dy=\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA.\]
+Nhớ rằng vế trái là một cách viết khác của $\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F=P\mathbf i+Q\mathbf j$.
+
+\textbf{Chú ý.} Ký hiệu $\oint_C P\,dx+Q\,dy$, hoặc ký hiệu tích phân kín kèm mũi tên chỉ hướng dương, đôi khi được dùng để chỉ tích phân đường được tính theo hướng dương của đường cong kín $C$. Một ký hiệu khác cho đường biên định hướng dương của $D$ là $\partial D$, nên đẳng thức trong định lý Green có thể viết thành
+\[\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA=\int_{\partial D}P\,dx+Q\,dy.\tag{1}\]
+Nên xem định lý Green là dạng tương ứng của Định lý cơ bản của giải tích đối với tích phân kép. So sánh Phương trình 1 với Phần 2 của Định lý cơ bản của giải tích:
+\[\int_a^bF'(x)\,dx=F(b)-F(a).\]
+Trong cả hai trường hợp, vế trái là tích phân chứa các đạo hàm $F'$, $\partial Q/\partial x$ và $\partial P/\partial y$. Vế phải chỉ chứa các giá trị của những hàm ban đầu $F,Q,P$ trên biên của miền. Trong trường hợp một chiều, miền là đoạn $[a,b]$ có biên chỉ gồm hai điểm $a,b$.
+
+Định lý Green không dễ chứng minh trong trường hợp tổng quát, nhưng ta có thể chứng minh cho trường hợp đặc biệt khi miền vừa là loại I vừa là loại II (xem §15.2). Ta gọi các miền như vậy là \textbf{miền đơn}.
+
+\paragraph*{Chứng minh định lý Green khi $D$ là miền đơn}
+Chú ý rằng định lý Green sẽ được chứng minh nếu ta chỉ ra
+\[\int_C P\,dx=-\iint_D\frac{\partial P}{\partial y}\,dA\tag{2}\]
+và
+\[\int_C Q\,dy=\iint_D\frac{\partial Q}{\partial x}\,dA.\tag{3}\]
+Ta chứng minh Phương trình 2 bằng cách biểu diễn $D$ dưới dạng miền loại I:
+\[D=\{(x,y)\mid a\le x\le b,\ g_1(x)\le y\le g_2(x)\},\]
+trong đó $g_1,g_2$ là các hàm liên tục. Nhờ đó, tích phân kép ở vế phải của Phương trình 2 được tính như sau:
+\[\begin{aligned}
+\iint_D\frac{\partial P}{\partial y}\,dA&=\int_a^b\int_{g_1(x)}^{g_2(x)}\frac{\partial P}{\partial y}(x,y)\,dy\,dx\\
+&=\int_a^b[P(x,g_2(x))-P(x,g_1(x))]\,dx.
+\end{aligned}\tag{4}\]
+Bước cuối theo Định lý cơ bản của giải tích.
+
+Bây giờ tính vế trái của Phương trình 2 bằng cách chia $C$ thành hợp của bốn đường cong $C_1,C_2,C_3,C_4$ trong Hình 3. Trên $C_1$, lấy $x$ làm tham số và viết $x=x$, $y=g_1(x)$, $a\le x\le b$. Khi đó
+\[\int_{C_1}P(x,y)\,dx=\int_a^bP(x,g_1(x))\,dx.\]
+\fig[.5]{fig03}{Hình 3. Biên của miền loại I được chia thành bốn phần.}
+Chú ý rằng $C_3$ đi từ phải sang trái, còn $-C_3$ đi từ trái sang phải, nên có thể viết phương trình tham số của $-C_3$ là $x=x$, $y=g_2(x)$, $a\le x\le b$. Do đó,
+\[\int_{C_3}P(x,y)\,dx=-\int_{-C_3}P(x,y)\,dx=-\int_a^bP(x,g_2(x))\,dx.\]
+Trên $C_2$ hoặc $C_4$, mỗi đường có thể suy biến thành một điểm, $x$ không đổi nên $dx=0$, và
+\[\int_{C_2}P(x,y)\,dx=0=\int_{C_4}P(x,y)\,dx.\]
+Vì vậy,
+\[\begin{aligned}
+\int_CP(x,y)\,dx&=\int_{C_1}P(x,y)\,dx+\int_{C_2}P(x,y)\,dx\\
+&\quad+\int_{C_3}P(x,y)\,dx+\int_{C_4}P(x,y)\,dx\\
+&=\int_a^bP(x,g_1(x))\,dx-\int_a^bP(x,g_2(x))\,dx.
+\end{aligned}\]
+So sánh biểu thức này với Phương trình 4, ta thấy
+\[\int_CP(x,y)\,dx=-\iint_D\frac{\partial P}{\partial y}\,dA.\]
+Phương trình 3 có thể được chứng minh theo cách tương tự bằng cách biểu diễn $D$ dưới dạng miền loại II (xem Bài 34). Cộng Phương trình 2 và 3, ta thu được định lý Green.
+
+\paragraph*{George Green}
+Định lý Green mang tên nhà khoa học tự học người Anh George Green (1793–1841). Từ năm chín tuổi, ông làm việc toàn thời gian trong tiệm bánh của cha và tự học toán từ sách thư viện. Năm 1828, ông tự xuất bản \textit{An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism}, nhưng chỉ in 100 bản, phần lớn dành cho bạn bè. Tiểu luận này chứa một định lý tương đương với định lý Green ngày nay, nhưng khi đó chưa được biết đến rộng rãi. Cuối cùng, ở tuổi 40, Green vào học đại học tại Cambridge; ông qua đời bốn năm sau khi tốt nghiệp. Năm 1846, William Thomson (Lord Kelvin) tìm được một bản tiểu luận, nhận ra ý nghĩa của nó và cho tái bản. Green là người đầu tiên cố gắng xây dựng một lý thuyết toán học về điện và từ. Công trình của ông là cơ sở cho các lý thuyết điện từ sau này của Thomson, Stokes, Rayleigh và Maxwell.
+
+\ex{1} Tính $\int_Cx^4\,dx+xy\,dy$, trong đó $C$ là đường tam giác gồm các đoạn thẳng từ $(0,0)$ đến $(1,0)$, từ $(1,0)$ đến $(0,1)$ và từ $(0,1)$ về $(0,0)$.
+\sol Có thể tính tích phân bằng các phương pháp ở §16.2, nhưng sẽ phải thiết lập ba tích phân riêng dọc theo ba cạnh tam giác. Ta dùng định lý Green. Chú ý rằng miền $D$ được bao bởi $C$ là miền đơn và $C$ có hướng dương (Hình 4). Đặt $P(x,y)=x^4$, $Q(x,y)=xy$, ta có
+\[\begin{aligned}
+\int_Cx^4\,dx+xy\,dy&=\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA\\
+&=\int_0^1\int_0^{1-x}(y-0)\,dy\,dx\\
+&=\int_0^1\left[\frac12y^2\right]_{y=0}^{y=1-x}\,dx\\
+&=\frac12\int_0^1(1-x)^2\,dx=\left[-\frac16(1-x)^3\right]_0^1=\frac16.
+\end{aligned}\]
+\fig[.46]{fig04}{Hình 4. Miền tam giác $D$ và hướng dương của $C$.}
+
+\ex{2} Tính $\displaystyle\oint_C(3y-e^{\sin x})\,dx+(7x+\sqrt{y^4+1})\,dy$, trong đó $C$ là đường tròn $x^2+y^2=9$.
+\sol Miền $D$ được giới hạn bởi $C$ là hình tròn $x^2+y^2\le9$, nên sau khi áp dụng định lý Green, ta đổi sang tọa độ cực:
+\[\begin{aligned}
+&\oint_C(3y-e^{\sin x})\,dx+(7x+\sqrt{y^4+1})\,dy\\
+&\quad=\iint_D\left[\frac{\partial}{\partial x}(7x+\sqrt{y^4+1})-\frac{\partial}{\partial y}(3y-e^{\sin x})\right]\,dA\\
+&\quad=\int_0^{2\pi}\int_0^3(7-3)r\,dr\,d\theta\\
+&\quad=4\int_0^{2\pi}d\theta\int_0^3r\,dr=36\pi.
+\end{aligned}\]
+Thay vì dùng tọa độ cực, có thể dùng ngay việc $D$ là hình tròn bán kính 3 và viết $\iint_D4\,dA=4\cdot\pi(3)^2=36\pi$.
+
+Trong Ví dụ 1 và 2, tích phân kép dễ tính hơn tích phân đường. Hãy thử thiết lập tích phân đường ở Ví dụ 2 để thấy điều đó. Nhưng đôi khi tích phân đường dễ tính hơn, và định lý Green được dùng theo chiều ngược lại. Chẳng hạn, nếu biết $P(x,y)=Q(x,y)=0$ trên đường cong $C$, thì định lý Green cho
+\[\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA=\int_CP\,dx+Q\,dy=0,\]
+bất kể các giá trị của $P,Q$ trong miền $D$.
+
+\subsection*{Tính diện tích bằng định lý Green}
+Một ứng dụng khác của chiều ngược lại của định lý Green là tính diện tích. Vì diện tích $D$ là $\iint_D1\,dA$, ta muốn chọn $P,Q$ sao cho
+\[\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}=1.\]
+Có nhiều cách chọn:
+\[P(x,y)=0,\quad Q(x,y)=x;\]
+\[P(x,y)=-y,\quad Q(x,y)=0;\]
+\[P(x,y)=-\frac12y,\quad Q(x,y)=\frac12x.\]
+Khi đó, định lý Green cho các công thức sau để tính diện tích $D$:
+\[A=\oint_Cx\,dy=-\oint_Cy\,dx=\frac12\oint_Cx\,dy-y\,dx.\tag{5}\]
+
+\ex{3} Tìm diện tích được bao bởi ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$.
+\sol Ellipse có phương trình tham số $x=a\cos t$, $y=b\sin t$, $0\le t\le2\pi$. Dùng công thức thứ ba trong Phương trình 5,
+\[\begin{aligned}
+A&=\frac12\int_Cx\,dy-y\,dx\\
+&=\frac12\int_0^{2\pi}\big[(a\cos t)(b\cos t)-(b\sin t)(-a\sin t)\big]\,dt\\
+&=\frac{ab}{2}\int_0^{2\pi}dt=\pi ab.
+\end{aligned}\]
+Công thức 5 có thể giải thích nguyên lý hoạt động của \textbf{máy đo diện tích}. Đây là một dụng cụ cơ học tinh xảo được phát minh vào thế kỷ XIX để đo diện tích một miền bằng cách lần theo đường biên của nó. Chẳng hạn, một nhà sinh học có thể dùng dụng cụ này để đo diện tích bề mặt lá cây hoặc cánh chim.
+
+Hình 5 cho thấy hoạt động của một máy đo diện tích kiểu cực: điểm cực được giữ cố định; khi đầu dò di chuyển dọc theo đường biên miền, bánh xe vừa trượt vừa lăn theo hướng vuông góc với tay dò. Máy đo quãng đường bánh xe lăn, và quãng đường này tỉ lệ với diện tích miền được bao. Có thể tìm thấy lời giải thích dựa trên Công thức 5 trong các bài báo sau:
+
+R. W. Gatterman, “The planimeter as an example of Green’s Theorem”, \textit{American Mathematical Monthly}, tập 88 (1981), tr. 701–704.
+
+Tanya Leise, “As the planimeter wheel turns”, \textit{College Mathematics Journal}, tập 38 (2007), tr. 24–31.
+\fig[.55]{fig05}{Hình 5. Máy đo diện tích kiểu cực Keuffel và Esser. Các nhãn: wheel — bánh xe; pole arm — tay cực; pivot — khớp quay; pole — điểm cực; tracer arm — tay dò; tracer — đầu dò.}
+
+\subsection*{Các dạng mở rộng của định lý Green}
+Mặc dù mới chứng minh định lý Green khi $D$ là miền đơn, bây giờ ta có thể mở rộng cho trường hợp $D$ là hợp hữu hạn các miền đơn. Chẳng hạn, với miền $D$ trong Hình 6, ta viết $D=D_1\cup D_2$, trong đó $D_1,D_2$ đều là miền đơn. Biên của $D_1$ là $C_1\cup C_3$, còn biên của $D_2$ là $C_2\cup(-C_3)$. Áp dụng định lý Green riêng cho từng miền,
+\[\int_{C_1\cup C_3}P\,dx+Q\,dy=\iint_{D_1}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA,\]
+\[\int_{C_2\cup(-C_3)}P\,dx+Q\,dy=\iint_{D_2}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA.\]
+\fig[.55]{fig06}{Hình 6. Phân chia $D$ thành hai miền đơn $D_1,D_2$.}
+Cộng hai phương trình, các tích phân đường trên $C_3$ và $-C_3$ triệt tiêu, nên
+\[\int_{C_1\cup C_2}P\,dx+Q\,dy=\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA.\]
+Đây là định lý Green cho $D=D_1\cup D_2$, vì biên của nó là $C=C_1\cup C_2$. Lập luận tương tự cho phép thiết lập định lý Green cho mọi hợp hữu hạn các miền đơn không chồng lấn phần trong (Hình 7).
+\fig[.48]{fig07}{Hình 7. Chia miền thành hữu hạn miền đơn.}
+
+\ex{4} Tính $\displaystyle\oint_Cy^2\,dx+3xy\,dy$, trong đó $C$ là biên của miền nửa vành khăn $D$ trong nửa mặt phẳng trên, nằm giữa các đường tròn $x^2+y^2=1$ và $x^2+y^2=4$.
+\sol Mặc dù $D$ không phải miền đơn, trục $y$ chia nó thành hai miền đơn (Hình 8). Trong tọa độ cực,
+\[D=\{(r,\theta)\mid1\le r\le2,\ 0\le\theta\le\pi\}.\]
+\fig[.52]{fig08}{Hình 8. Miền nửa vành khăn $D$ và hướng biên.}
+Vì vậy, định lý Green cho
+\[\begin{aligned}
+\oint_Cy^2\,dx+3xy\,dy&=\iint_D\left[\frac{\partial}{\partial x}(3xy)-\frac{\partial}{\partial y}(y^2)\right]\,dA\\
+&=\iint_Dy\,dA=\int_0^\pi\int_1^2(r\sin\theta)r\,dr\,d\theta\\
+&=\int_0^\pi\sin\theta\,d\theta\int_1^2r^2\,dr\\
+&=[-\cos\theta]_0^\pi\left[\frac13r^3\right]_1^2=\frac{14}{3}.
+\end{aligned}\]
+Định lý Green còn có thể mở rộng cho miền có lỗ, tức miền không đơn liên. Biên $C$ của miền $D$ trong Hình 9 gồm hai đường cong đơn kín $C_1,C_2$. Ta giả sử hướng các đường biên được chọn sao cho miền $D$ luôn nằm bên trái khi đi dọc theo $C$. Do đó, chiều dương là ngược chiều kim đồng hồ trên biên ngoài $C_1$, nhưng cùng chiều kim đồng hồ trên biên trong $C_2$.
+\fig[.45]{fig09}{Hình 9. Hướng dương của biên ngoài và biên trong của miền có lỗ.}
+Chia $D$ thành hai miền $D',D''$ bằng các đoạn thẳng như trong Hình 10, rồi áp dụng định lý Green trên từng miền, ta được
+\[\begin{aligned}
+\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA&=\iint_{D'}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA\\
+&\quad+\iint_{D''}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA\\
+&=\int_{\partial D'}P\,dx+Q\,dy+\int_{\partial D''}P\,dx+Q\,dy.
+\end{aligned}\]
+\fig[.45]{fig10}{Hình 10. Cắt miền có lỗ thành hai miền $D',D''$.}
+Các tích phân đường trên những đoạn biên chung có hướng ngược nhau nên triệt tiêu, và ta thu được
+\[\begin{aligned}
+\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA&=\int_{C_1}P\,dx+Q\,dy+\int_{C_2}P\,dx+Q\,dy\\
+&=\int_CP\,dx+Q\,dy,
+\end{aligned}\]
+chính là định lý Green cho miền $D$.
+
+\ex{5} Nếu $\mathbf F(x,y)=(-y\mathbf i+x\mathbf j)/(x^2+y^2)$, chứng minh rằng $\int_C\mathbf F\cdot d\mathbf r=2\pi$ với mọi đường đi đơn kín có hướng dương bao quanh gốc tọa độ.
+\sol Vì $C$ là đường đi kín bất kỳ bao quanh gốc tọa độ, khó tính trực tiếp tích phân đã cho. Xét đường tròn $C'$ định hướng ngược chiều kim đồng hồ, tâm tại gốc tọa độ, bán kính $a$ đủ nhỏ để $C'$ nằm bên trong $C$ (Hình 11). Gọi $D$ là miền giới hạn bởi $C,C'$. Biên định hướng dương của nó là $C\cup(-C')$, nên dạng tổng quát của định lý Green cho
+\[\begin{aligned}
+\int_CP\,dx+Q\,dy+\int_{-C'}P\,dx+Q\,dy&=\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA\\
+&=\iint_D\left[\frac{y^2-x^2}{(x^2+y^2)^2}-\frac{y^2-x^2}{(x^2+y^2)^2}\right]\,dA\\
+&=0.
+\end{aligned}\]
+\fig[.52]{fig11}{Hình 11. Miền giữa $C$ và đường tròn nhỏ $C'$.}
+Do đó $\int_CP\,dx+Q\,dy=\int_{C'}P\,dx+Q\,dy$, tức là
+\[\int_C\mathbf F\cdot d\mathbf r=\int_{C'}\mathbf F\cdot d\mathbf r.\]
+Ta dễ dàng tính tích phân cuối bằng cách tham số hóa $\mathbf r(t)=a\cos t\mathbf i+a\sin t\mathbf j$, $0\le t\le2\pi$. Khi đó
+\[\begin{aligned}
+\int_C\mathbf F\cdot d\mathbf r&=\int_{C'}\mathbf F\cdot d\mathbf r=\int_0^{2\pi}\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\\
+&=\int_0^{2\pi}\frac{(-a\sin t)(-a\sin t)+(a\cos t)(a\cos t)}{a^2\cos^2t+a^2\sin^2t}\,dt\\
+&=\int_0^{2\pi}dt=2\pi.
+\end{aligned}\]
+Ta kết thúc mục này bằng cách dùng định lý Green để xét một kết quả đã phát biểu ở mục trước.
+
+\paragraph*{Phác thảo chứng minh Định lý 16.3.6}
+Giả sử $\mathbf F=P\mathbf i+Q\mathbf j$ là trường vectơ trên miền mở đơn liên $D$, $P,Q$ có các đạo hàm riêng cấp một liên tục và $\partial P/\partial y=\partial Q/\partial x$ trên toàn bộ $D$. Nếu $C$ là một đường đi đơn kín bất kỳ trong $D$ và $R$ là miền được bao bởi $C$, thì định lý Green cho
+\[\begin{aligned}
+\oint_C\mathbf F\cdot d\mathbf r&=\oint_CP\,dx+Q\,dy\\
+&=\iint_R\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,dA=\iint_R0\,dA=0.
+\end{aligned}\]
+Một đường cong không đơn tự cắt tại một hay nhiều điểm và có thể được chia thành một số đường cong đơn. Ta đã chỉ ra các tích phân đường của $\mathbf F$ quanh những đường cong đơn này đều bằng 0; cộng chúng lại, ta thấy $\int_C\mathbf F\cdot d\mathbf r=0$ với mọi đường cong kín $C$. Do đó, theo Định lý 16.3.3, tích phân không phụ thuộc đường đi trong $D$. Suy ra $\mathbf F$ là trường vectơ bảo toàn.
+
+\clearpage
+\subsection*{Bài tập §16.4}
+\group{1–4} Tính tích phân đường bằng hai cách: (a) trực tiếp và (b) dùng định lý Green.
+\bt{1} $\displaystyle\oint_Cy^2\,dx+x^2y\,dy$; $C$ là hình chữ nhật có các đỉnh $(0,0)$, $(5,0)$, $(5,4)$ và $(0,4)$.
+\bt{2} $\displaystyle\oint_Cy\,dx-x\,dy$; $C$ là đường tròn tâm tại gốc tọa độ, bán kính 4.
+\bt{3} $\displaystyle\oint_Cxy\,dx+x^2y^3\,dy$; $C$ là tam giác có các đỉnh $(0,0)$, $(1,0)$ và $(1,2)$.
+\bt{4} $\displaystyle\oint_Cx^2y^2\,dx+xy\,dy$; $C$ gồm cung parabola $y=x^2$ từ $(0,0)$ đến $(1,1)$ và các đoạn thẳng từ $(1,1)$ đến $(0,1)$, từ $(0,1)$ về $(0,0)$.
+\group{5–12} Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.
+\bt{5} $\displaystyle\int_Cye^x\,dx+2e^x\,dy$; $C$ là hình chữ nhật có các đỉnh $(0,0)$, $(3,0)$, $(3,4)$ và $(0,4)$.
+\bt{6} $\displaystyle\int_C\ln(xy)\,dx+(y/x)\,dy$; $C$ là hình chữ nhật có các đỉnh $(1,1)$, $(1,4)$, $(2,4)$ và $(2,1)$.
+\bt{7} $\displaystyle\int_Cx^2y^2\,dx+y\tan^{-1}y\,dy$; $C$ là tam giác có các đỉnh $(0,0)$, $(1,0)$ và $(1,3)$.
+\bt{8} $\displaystyle\int_C(x^2+y^2)\,dx+(x^2-y^2)\,dy$; $C$ là tam giác có các đỉnh $(0,0)$, $(2,1)$ và $(0,1)$.
+\bt{9} $\displaystyle\int_C(y+e^{\sqrt x})\,dx+(2x+\cos(y^2))\,dy$; $C$ là biên của miền được bao bởi hai parabola $y=x^2$ và $x=y^2$.
+\bt{10} $\displaystyle\int_Cy^4\,dx+2xy^3\,dy$; $C$ là ellipse $x^2+2y^2=2$.
+\bt{11} $\displaystyle\int_Cy^3\,dx-x^3\,dy$; $C$ là đường tròn $x^2+y^2=4$.
+\bt{12} $\displaystyle\int_C(1-y^3)\,dx+(x^3+e^{y^2})\,dy$; $C$ là biên của miền giữa hai đường tròn $x^2+y^2=4$ và $x^2+y^2=9$.
+\group{13–18} Dùng định lý Green để tính $\int_C\mathbf F\cdot d\mathbf r$. Kiểm tra hướng đường cong trước khi áp dụng định lý.
+\bt{13} $\displaystyle\int_C(3+e^{x^2})\,dx+(\tan^{-1}y+3x^2)\,dy$.
+\fig[.55]{ex13}{Đường cong định hướng $C$ dùng cho Bài 13.}
+\bt{14} $\displaystyle\int_C(x^{2/3}+y^2)\,dx+(y^{4/3}-x^2)\,dy$.
+\fig[.55]{ex14}{Đường cong định hướng $C$ dùng cho Bài 14.}
+\bt{15} $\mathbf F(x,y)=\langle y\cos x-xy\sin x,\,xy+x\cos x\rangle$; $C$ là tam giác đi từ $(0,0)$ đến $(0,4)$, đến $(2,0)$ rồi về $(0,0)$.
+\bt{16} $\mathbf F(x,y)=\langle e^{-x}+y^2,\,e^{-y}+x^2\rangle$; $C$ gồm cung của đường cong $y=\cos x$ từ $(-\pi/2,0)$ đến $(\pi/2,0)$ và đoạn thẳng từ $(\pi/2,0)$ về $(-\pi/2,0)$.
+\bt{17} $\mathbf F(x,y)=\langle y-\cos y,\,x\sin y\rangle$; $C$ là đường tròn $(x-3)^2+(y+4)^2=4$, định hướng cùng chiều kim đồng hồ.
+\bt{18} $\mathbf F(x,y)=\langle\sqrt{x^2+1},\,\tan^{-1}x\rangle$; $C$ là tam giác đi từ $(0,0)$ đến $(1,1)$, đến $(0,1)$ rồi về $(0,0)$.
+\group{19–20} Dùng hệ đại số máy tính để kiểm chứng định lý Green bằng cách tính cả tích phân đường và tích phân kép.
+\bt{19} $P(x,y)=x^3y^4$, $Q(x,y)=x^5y^4$; $C$ gồm đoạn thẳng từ $(-\pi/2,0)$ đến $(\pi/2,0)$, tiếp theo là cung của đường cong $y=\cos x$ từ $(\pi/2,0)$ về $(-\pi/2,0)$.
+\bt{20} $P(x,y)=2x-x^3y^5$, $Q(x,y)=x^3y^8$; $C$ là ellipse $4x^2+y^2=4$.
+\bt{21} Dùng định lý Green để tìm công của lực $\mathbf F(x,y)=x(x+y)\mathbf i+xy^2\mathbf j$ khi di chuyển một hạt từ gốc tọa độ dọc theo trục $x$ đến $(1,0)$, sau đó theo đoạn thẳng đến $(0,1)$, rồi trở về gốc tọa độ dọc theo trục $y$.
+\bt{22} Một hạt xuất phát từ gốc tọa độ, chuyển động dọc theo trục $x$ đến $(5,0)$, sau đó đi theo cung một phần tư đường tròn $x^2+y^2=25$, $x\ge0$, $y\ge0$, đến $(0,5)$, rồi đi xuống dọc theo trục $y$ về gốc tọa độ. Dùng định lý Green để tìm công tác dụng lên hạt bởi trường lực
+\[\mathbf F(x,y)=\left\langle\sin x,\,\sin y+xy^2+\frac13x^3\right\rangle.\]
+\bt{23} Dùng một trong các công thức ở (5) để tìm diện tích bên dưới một cung cycloid $x=t-\sin t$, $y=1-\cos t$.
+\bt{24} [Dùng phần mềm đồ thị] Nếu đường tròn $C$ bán kính 1 lăn phía ngoài đường tròn $x^2+y^2=16$, một điểm cố định $P$ trên $C$ vạch nên đường cong gọi là epicycloid, có phương trình tham số $x=5\cos t-\cos5t$, $y=5\sin t-\sin5t$. Vẽ epicycloid và dùng (5) để tìm diện tích mà nó bao quanh.
+\bt{25} (a) Nếu $C$ là đoạn thẳng nối điểm $(x_1,y_1)$ với điểm $(x_2,y_2)$, hãy chứng minh
+\[\int_Cx\,dy-y\,dx=x_1y_2-x_2y_1.\]
+(b) Nếu các đỉnh của một đa giác, theo thứ tự ngược chiều kim đồng hồ, là $(x_1,y_1)$, $(x_2,y_2)$, $\ldots$, $(x_n,y_n)$, hãy chứng minh diện tích đa giác là
+\[\begin{aligned}
+A=\frac12\big[&(x_1y_2-x_2y_1)+(x_2y_3-x_3y_2)+\cdots\\
+&+(x_{n-1}y_n-x_ny_{n-1})+(x_ny_1-x_1y_n)\big].
+\end{aligned}\]
+(c) Tìm diện tích ngũ giác có các đỉnh $(0,0)$, $(2,1)$, $(1,3)$, $(0,2)$ và $(-1,1)$.
+\bt{26} Cho $D$ là miền trong mặt phẳng $xy$ được giới hạn bởi đường đi đơn kín $C$. Dùng định lý Green để chứng minh tọa độ trọng tâm hình học $(\bar x,\bar y)$ của $D$ là
+\[\bar x=\frac1{2A}\oint_Cx^2\,dy,\qquad\bar y=-\frac1{2A}\oint_Cy^2\,dx,\]
+trong đó $A$ là diện tích $D$.
+\bt{27} Dùng Bài 26 để tìm trọng tâm hình học của miền một phần tư hình tròn bán kính $a$.
+\bt{28} Dùng Bài 26 để tìm trọng tâm hình học của tam giác có các đỉnh $(0,0)$, $(a,0)$ và $(a,b)$, trong đó $a>0$, $b>0$.
+\bt{29} Một bản mỏng phẳng có khối lượng riêng không đổi $\rho(x,y)=\rho$ chiếm một miền trong mặt phẳng $xy$ được giới hạn bởi đường đi đơn kín $C$. Chứng minh các mômen quán tính của nó đối với các trục là
+\[I_x=-\frac\rho3\oint_Cy^3\,dx,\qquad I_y=\frac\rho3\oint_Cx^3\,dy.\]
+Xem §15.4.
+\bt{30} Dùng Bài 29 để tìm mômen quán tính của một đĩa tròn bán kính $a$, có khối lượng riêng không đổi $\rho$, đối với một đường kính. So sánh với Ví dụ 15.4.4.
+\bt{31} Dùng phương pháp của Ví dụ 5 để tính $\int_C\mathbf F\cdot d\mathbf r$, trong đó
+\[\mathbf F(x,y)=\frac{2xy\mathbf i+(y^2-x^2)\mathbf j}{(x^2+y^2)^2},\]
+và $C$ là một đường cong đơn kín bất kỳ định hướng dương, bao quanh gốc tọa độ.
+\bt{32} Tính $\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y)=\langle x^2+y,\,3x-y^2\rangle$ và $C$ là đường biên định hướng dương của một miền $D$ có diện tích 6.
+\bt{33} Nếu $\mathbf F$ là trường vectơ trong Ví dụ 5, hãy chứng minh $\int_C\mathbf F\cdot d\mathbf r=0$ với mọi đường đi đơn kín không đi qua và cũng không bao quanh gốc tọa độ.
+\bt{34} Hoàn thành chứng minh trường hợp đặc biệt của định lý Green bằng cách chứng minh Phương trình 3.
+\bt{35} Dùng định lý Green để chứng minh công thức đổi biến trong tích phân kép (Công thức 15.9.9) cho trường hợp $f(x,y)=1$:
+\[\iint_Rdx\,dy=\iint_S\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\,du\,dv.\]
+Ở đây $R$ là miền trong mặt phẳng $xy$ tương ứng với miền $S$ trong mặt phẳng $uv$ qua phép biến đổi $x=g(u,v)$, $y=h(u,v)$.
+
+[\textit{Gợi ý:} Chú ý rằng vế trái là $A(R)$ và áp dụng phần thứ nhất của Phương trình 5. Chuyển tích phân đường trên $\partial R$ thành tích phân đường trên $\partial S$, rồi áp dụng định lý Green trong mặt phẳng $uv$.]
+
+\end{document}
