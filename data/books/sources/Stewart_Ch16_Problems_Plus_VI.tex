@@ -1,0 +1,80 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; Bài toán nâng cao — Chương 16}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small Bài toán nâng cao — Chương 16}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\Large\bfseries Chương 16 — Giải tích vectơ}\end{center}
+\section*{Bài toán nâng cao — Problems Plus}
+\bt{1} Cho $S$ là một mặt tham số trơn và $P$ là một điểm sao cho mỗi tia xuất phát từ $P$ cắt $S$ nhiều nhất một lần. \textit{Góc khối} $\Omega(S)$ chắn bởi $S$ tại $P$ là tập hợp các tia xuất phát từ $P$ và đi qua $S$. Gọi $S(a)$ là giao của $\Omega(S)$ với mặt cầu tâm $P$, bán kính $a$. Khi đó, số đo góc khối (tính bằng steradian) được định nghĩa là
+\[|\Omega(S)|=\frac{\text{diện tích của }S(a)}{a^2}.\]
+Áp dụng định lý phân kỳ cho phần của $\Omega(S)$ nằm giữa $S(a)$ và $S$ để chứng minh rằng
+\[|\Omega(S)|=\iint_S\frac{\mathbf r\cdot\mathbf n}{r^3}\,dS,\]
+trong đó $\mathbf r$ là vectơ bán kính từ $P$ đến một điểm bất kỳ trên $S$, $r=|\mathbf r|$, và vectơ pháp tuyến đơn vị $\mathbf n$ hướng ra xa $P$.
+
+Kết quả này cho thấy định nghĩa số đo góc khối không phụ thuộc bán kính $a$ của mặt cầu. Vì thế, số đo góc khối bằng diện tích phần mặt cầu đơn vị bị chắn. Hãy chú ý sự tương tự với định nghĩa số đo radian. Do đó, tổng góc khối chắn bởi một mặt cầu tại tâm của nó bằng $4\pi$ steradian.
+\fig[.40]{ex01}{Hình Bài 1. Góc khối chắn bởi mặt $S$ tại $P$.}
+\bt{2} Tìm đường cong kín đơn $C$, định hướng dương, sao cho giá trị của tích phân đường
+\[\int_C(y^3-y)\,dx-2x^3\,dy\]
+lớn nhất.
+\bt{3} Cho $C$ là một đường cong không gian kín đơn, trơn từng khúc, nằm trong một mặt phẳng có vectơ pháp tuyến đơn vị $\mathbf n=\langle a,b,c\rangle$ và được định hướng dương đối với $\mathbf n$. Chứng minh rằng diện tích miền phẳng giới hạn bởi $C$ là
+\[\frac12\int_C(bz-cy)\,dx+(cx-az)\,dy+(ay-bx)\,dz.\]
+\bt{4} \textit{[Vẽ đồ thị]} Khảo sát hình dạng của mặt có các phương trình tham số
+\[x=\sin u,\qquad y=\sin v,\qquad z=\sin(u+v).\]
+Bắt đầu bằng cách vẽ mặt từ nhiều góc nhìn. Giải thích hình dạng các đồ thị bằng cách xác định các thiết diện trong các mặt phẳng ngang $z=0$, $z=\pm1$ và $z=\pm\tfrac12$.
+\bt{5} Chứng minh đồng nhất thức sau:
+\[\begin{aligned}\nabla(\mathbf F\cdot\mathbf G)&=(\mathbf F\cdot\nabla)\mathbf G+(\mathbf G\cdot\nabla)\mathbf F\\&\quad+\mathbf F\times\operatorname{curl}\mathbf G+\mathbf G\times\operatorname{curl}\mathbf F.\end{aligned}\]
+\bt{6} Hình vẽ mô tả trình tự các quá trình trong mỗi xi lanh của một động cơ đốt trong bốn xi lanh. Mỗi pít-tông chuyển động lên xuống và được nối bằng một thanh có khớp quay với trục khuỷu đang quay. Gọi $P(t)$ và $V(t)$ là áp suất và thể tích bên trong một xi lanh tại thời điểm $t$, trong đó $a\le t\le b$ là khoảng thời gian cần thiết để hoàn thành một chu trình. Đồ thị cho thấy $P$, $V$ biến thiên như thế nào trong một chu trình của động cơ bốn kỳ.
+\fig[.36]{ex06a}{Hình Bài 6(a). Các quá trình: nạp, nén, cháy nổ, xả. Các bộ phận được ghi nhãn: nước làm mát, bánh đà, trục khuỷu, thanh truyền.}
+Trong \textit{kỳ nạp} (từ trạng thái 1 đến trạng thái 2), hỗn hợp không khí và xăng ở áp suất khí quyển được hút vào xi lanh qua van nạp khi pít-tông đi xuống. Sau đó, pít-tông nhanh chóng nén hỗn hợp trong khi các van đóng, tạo thành \textit{kỳ nén} (từ trạng thái 2 đến trạng thái 3); trong quá trình này, áp suất tăng và thể tích giảm. Tại trạng thái 3, bugi đốt cháy nhiên liệu, làm nhiệt độ và áp suất tăng ở thể tích gần như không đổi đến trạng thái 4. Tiếp theo, khi các van vẫn đóng, sự giãn nở nhanh đẩy pít-tông đi xuống trong \textit{kỳ sinh công} (từ trạng thái 4 đến trạng thái 5). Van xả mở, nhiệt độ và áp suất giảm; cơ năng tích trữ trong bánh đà đang quay đẩy pít-tông đi lên, ép các sản phẩm cháy thoát qua van xả trong \textit{kỳ xả}. Van xả đóng và van nạp mở. Hệ trở lại trạng thái 1 và chu trình bắt đầu lại.
+\fig[.36]{ex06b}{Hình Bài 6(b). Chu trình trên mặt phẳng $PV$; các số khoanh tròn 1–5 biểu thị các trạng thái được mô tả trong đề bài.}
+(a) Chứng minh rằng công thực hiện lên pít-tông trong một chu trình của động cơ bốn kỳ là
+\[W=\int_C P\,dV,\]
+trong đó $C$ là đường cong trên mặt phẳng $PV$ trong hình.
+
+\textit{Gợi ý:} Gọi $x(t)$ là khoảng cách từ pít-tông đến đỉnh xi lanh và chú ý rằng lực tác dụng lên pít-tông là $\mathbf F=AP(t)\mathbf i$, với $A$ là diện tích mặt trên của pít-tông. Khi đó $W=\int_{C_1}\mathbf F\cdot d\mathbf r$, trong đó $C_1$ cho bởi $\mathbf r(t)=x(t)\mathbf i$, $a\le t\le b$. Một cách tiếp cận khác là làm việc trực tiếp với các tổng Riemann.
+
+(b) Dùng Công thức 16.4.5 để chứng minh công bằng hiệu hai diện tích giới hạn bởi hai vòng của $C$.
+\bt{7} Tập hợp tất cả các điểm nằm trong khoảng cách vuông góc $r$ đến một đường cong trơn đơn $C$ trong $\mathbb R^3$ tạo thành một ``ống'', ký hiệu là $\operatorname{Tube}(C,r)$; xem hình. Ta giả sử $r$ đủ nhỏ để ống không tự cắt. Thoạt nhìn, thể tích ống dường như phụ thuộc vào những chỗ uốn và xoắn của $C$; tuy nhiên, trong bài này, bạn sẽ tìm được một công thức tính thể tích $\operatorname{Tube}(C,r)$ mà, có lẽ đáng ngạc nhiên, chỉ phụ thuộc vào $r$ và độ dài của $C$. Giả sử $C$ được tham số hóa theo độ dài cung $s$ bởi $\mathbf r(s)$, $a\le s\le b$, nên độ dài cung của $C$ là $L=b-a$.
+\fig[.28]{ex07a}{Hình Bài 7. Ống bán kính $r$ bao quanh đường cong $C$.}
+(a) Chứng minh mặt của $\operatorname{Tube}(C,q)$ được tham số hóa bởi
+\[\mathbf X(u,v)=\mathbf r(u)+q\cos v\,\mathbf N(u)+q\sin v\,\mathbf B(u),\]
+\[a\le u\le b,\qquad0\le v\le2\pi,\]
+trong đó $\mathbf N$, $\mathbf B$ lần lượt là vectơ pháp tuyến đơn vị và vectơ trùng pháp đơn vị của $C$.
+
+(b) Dùng các công thức Frenet–Serret (Bài 13.3.71–72) và định lý Pythagore cho vectơ (Bài 12.3.66) để chứng minh rằng
+\[|\mathbf X_u(u,v)\times\mathbf X_v(u,v)|=q[1-\kappa(u)q\cos v],\]
+và do đó diện tích mặt của $\operatorname{Tube}(C,q)$ là
+\[S(q)=\int_a^b\int_0^{2\pi}|\mathbf X_u(u,v)\times\mathbf X_v(u,v)|\,dv\,du=2\pi qL.\]
+(c) Xét một lớp vỏ ống mỏng có bán kính $q$, bề dày $\Delta q$, dọc theo $C$, với mặt cắt như hình vẽ.
+\fig[.35]{ex07b}{Mặt cắt lớp vỏ ống trong Bài 7(c): bán kính $q$, bề dày $\Delta q$.}
+Nhận xét rằng thể tích lớp vỏ xấp xỉ bằng $\Delta q\,S(q)$ và suy ra thể tích của $\operatorname{Tube}(C,r)$ là
+\[\int_0^r S(q)\,dq=\pi r^2L.\]
+(d) Tìm thể tích của ống bán kính $r=0{,}2$ bao quanh đường xoắn ốc $\mathbf r(t)=\langle\cos t,\sin t,t\rangle$, $0\le t\le4\pi$.
+
+(e) Tìm thể tích của hình xuyến trong Ví dụ 8.3.7.
+
+\textit{Nguồn:} Phỏng theo A. Gray, \textit{Tubes}, ấn bản 2 (Basel; Boston: Birkhäuser, 2004).
+
+\end{document}
