@@ -1,0 +1,354 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Kiểm tra khái niệm — Câu 1",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 1.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Trường vectơ là gì? Nêu ba ví dụ có ý nghĩa vật lý.</p>\n"
+    },
+    {
+      "number": 2,
+      "title": "Kiểm tra khái niệm — Câu 2",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 2.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. (a) Trường vectơ bảo toàn là gì?</p>\n<p>(b) Hàm thế là gì?</p>\n"
+    },
+    {
+      "number": 3,
+      "title": "Kiểm tra khái niệm — Câu 3",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 3.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. (a) Viết định nghĩa tích phân đường của hàm vô hướng <span class=\"math inline\">\\(f\\)</span> dọc theo đường cong trơn <span class=\"math inline\">\\(C\\)</span> theo độ dài cung.</p>\n<p>(b) Tính tích phân đường như vậy bằng cách nào?</p>\n<p>(c) Viết các biểu thức cho khối lượng và khối tâm của một sợi dây mảnh có dạng đường cong <span class=\"math inline\">\\(C\\)</span>, nếu hàm mật độ dài của dây là <span class=\"math inline\">\\(\\rho(x,y)\\)</span>.</p>\n<p>(d) Viết định nghĩa các tích phân đường dọc theo <span class=\"math inline\">\\(C\\)</span> của hàm vô hướng <span class=\"math inline\">\\(f\\)</span> theo <span class=\"math inline\">\\(x\\)</span>, <span class=\"math inline\">\\(y\\)</span>, <span class=\"math inline\">\\(z\\)</span>.</p>\n<p>(e) Tính các tích phân đường này bằng cách nào?</p>\n"
+    },
+    {
+      "number": 4,
+      "title": "Kiểm tra khái niệm — Câu 4",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 4.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. (a) Định nghĩa tích phân đường của trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> dọc theo đường cong trơn <span class=\"math inline\">\\(C\\)</span> cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>.</p>\n<p>(b) Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường lực, tích phân đường này biểu thị đại lượng nào?</p>\n<p>(c) Nếu <span class=\"math inline\">\\(\\mathbf F=\\langle P,Q,R\\rangle\\)</span>, tích phân đường của <span class=\"math inline\">\\(\\mathbf F\\)</span> liên hệ thế nào với các tích phân đường của các hàm thành phần <span class=\"math inline\">\\(P,Q,R\\)</span>?</p>\n"
+    },
+    {
+      "number": 5,
+      "title": "Kiểm tra khái niệm — Câu 5",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 5.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Phát biểu định lý cơ bản của tích phân đường.</p>\n"
+    },
+    {
+      "number": 6,
+      "title": "Kiểm tra khái niệm — Câu 6",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 6.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. (a) Nói rằng <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> không phụ thuộc đường đi có nghĩa là gì?</p>\n<p>(b) Nếu biết <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> không phụ thuộc đường đi, có thể kết luận gì về <span class=\"math inline\">\\(\\mathbf F\\)</span>?</p>\n"
+    },
+    {
+      "number": 7,
+      "title": "Kiểm tra khái niệm — Câu 7",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 7.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Phát biểu định lý Green.</p>\n"
+    },
+    {
+      "number": 8,
+      "title": "Kiểm tra khái niệm — Câu 8",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 8.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Viết các biểu thức tính diện tích miền giới hạn bởi đường cong <span class=\"math inline\">\\(C\\)</span> dưới dạng tích phân đường quanh <span class=\"math inline\">\\(C\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "title": "Kiểm tra khái niệm — Câu 9",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 9.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Cho <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ trên <span class=\"math inline\">\\(\\mathbb R^3\\)</span>.</p>\n<p>(a) Định nghĩa <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F\\)</span>.</p>\n<p>(b) Định nghĩa <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span>.</p>\n<p>(c) Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vận tốc của dòng chất lưu, <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F\\)</span> và <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> có ý nghĩa vật lý gì?</p>\n"
+    },
+    {
+      "number": 10,
+      "title": "Kiểm tra khái niệm — Câu 10",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 10.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Nếu <span class=\"math inline\">\\(\\mathbf F=P\\mathbf i+Q\\mathbf j\\)</span>, làm thế nào để xác định <span class=\"math inline\">\\(\\mathbf F\\)</span> có bảo toàn hay không? Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ trên <span class=\"math inline\">\\(\\mathbb R^3\\)</span> thì sao?</p>\n"
+    },
+    {
+      "number": 11,
+      "title": "Kiểm tra khái niệm — Câu 11",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 11.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. (a) Mặt tham số là gì? Các đường lưới của mặt là gì?</p>\n<p>(b) Viết biểu thức tính diện tích của một mặt tham số.</p>\n<p>(c) Diện tích của mặt cho bởi phương trình <span class=\"math inline\">\\(z=g(x,y)\\)</span> được tính như thế nào?</p>\n"
+    },
+    {
+      "number": 12,
+      "title": "Kiểm tra khái niệm — Câu 12",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 12.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. (a) Viết định nghĩa tích phân mặt của hàm vô hướng <span class=\"math inline\">\\(f\\)</span> trên mặt <span class=\"math inline\">\\(S\\)</span>.</p>\n<p>(b) Tính tích phân ấy như thế nào nếu <span class=\"math inline\">\\(S\\)</span> là mặt tham số cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(u,v)\\)</span>?</p>\n<p>(c) Nếu <span class=\"math inline\">\\(S\\)</span> cho bởi phương trình <span class=\"math inline\">\\(z=g(x,y)\\)</span> thì sao?</p>\n<p>(d) Một tấm mỏng có dạng mặt <span class=\"math inline\">\\(S\\)</span> và mật độ tại <span class=\"math inline\">\\((x,y,z)\\)</span> là <span class=\"math inline\">\\(\\rho(x,y,z)\\)</span>. Viết các biểu thức tính khối lượng và khối tâm của tấm.</p>\n"
+    },
+    {
+      "number": 13,
+      "title": "Kiểm tra khái niệm — Câu 13",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 13.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. (a) Mặt định hướng là gì? Nêu một ví dụ về mặt không định hướng được.</p>\n<p>(b) Định nghĩa tích phân mặt (hay thông lượng) của trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> trên mặt định hướng <span class=\"math inline\">\\(S\\)</span> có vectơ pháp tuyến đơn vị <span class=\"math inline\">\\(\\mathbf n\\)</span>.</p>\n<p>(c) Tính tích phân ấy như thế nào nếu <span class=\"math inline\">\\(S\\)</span> là mặt tham số cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(u,v)\\)</span>?</p>\n<p>(d) Nếu <span class=\"math inline\">\\(S\\)</span> cho bởi phương trình <span class=\"math inline\">\\(z=g(x,y)\\)</span> thì sao?</p>\n"
+    },
+    {
+      "number": 14,
+      "title": "Kiểm tra khái niệm — Câu 14",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 14.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Phát biểu định lý Stokes.</p>\n"
+    },
+    {
+      "number": 15,
+      "title": "Kiểm tra khái niệm — Câu 15",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 15.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Phát biểu định lý phân kỳ.</p>\n"
+    },
+    {
+      "number": 16,
+      "title": "Kiểm tra khái niệm — Câu 16",
+      "content": "<p><strong>Kiểm tra khái niệm — Câu 16.</strong> Đáp án cho phần Kiểm tra khái niệm có tại <code>StewartCalculus.com</code>. Định lý cơ bản của tích phân đường, định lý Green, định lý Stokes và định lý phân kỳ giống nhau ở những điểm nào?</p>\n"
+    },
+    {
+      "number": 17,
+      "title": "Đúng–sai — Câu 1",
+      "content": "<p><strong>Đúng–sai — Câu 1.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ thì <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> là trường vectơ.</p>\n"
+    },
+    {
+      "number": 18,
+      "title": "Đúng–sai — Câu 2",
+      "content": "<p><strong>Đúng–sai — Câu 2.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ thì <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F\\)</span> là trường vectơ.</p>\n"
+    },
+    {
+      "number": 19,
+      "title": "Đúng–sai — Câu 3",
+      "content": "<p><strong>Đúng–sai — Câu 3.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng liên tục mọi cấp trên <span class=\"math inline\">\\(\\mathbb R^3\\)</span> thì <span class=\"math inline\">\\(\\operatorname{div}(\\operatorname{curl}\\nabla f)=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "title": "Đúng–sai — Câu 4",
+      "content": "<p><strong>Đúng–sai — Câu 4.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng liên tục trên <span class=\"math inline\">\\(\\mathbb R^3\\)</span> và <span class=\"math inline\">\\(C\\)</span> là một đường tròn bất kỳ thì <span class=\"math inline\">\\(\\int_C\\nabla f\\cdot d\\mathbf r=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "title": "Đúng–sai — Câu 5",
+      "content": "<p><strong>Đúng–sai — Câu 5.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(\\mathbf F=P\\mathbf i+Q\\mathbf j\\)</span> và <span class=\"math inline\">\\(P_y=Q_x\\)</span> trong một miền mở <span class=\"math inline\">\\(D\\)</span> thì <span class=\"math inline\">\\(\\mathbf F\\)</span> bảo toàn.</p>\n"
+    },
+    {
+      "number": 22,
+      "title": "Đúng–sai — Câu 6",
+      "content": "<p><strong>Đúng–sai — Câu 6.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. <span class=\"math inline\">\\(\\displaystyle\\int_{-C}f(x,y)\\,ds=-\\int_C f(x,y)\\,ds\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "title": "Đúng–sai — Câu 7",
+      "content": "<p><strong>Đúng–sai — Câu 7.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf G\\)</span> là các trường vectơ và <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F=\\operatorname{div}\\mathbf G\\)</span> thì <span class=\"math inline\">\\(\\mathbf F=\\mathbf G\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "title": "Đúng–sai — Câu 8",
+      "content": "<p><strong>Đúng–sai — Câu 8.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Công của một trường lực bảo toàn khi di chuyển một chất điểm quanh một đường kín bằng không.</p>\n"
+    },
+    {
+      "number": 25,
+      "title": "Đúng–sai — Câu 9",
+      "content": "<p><strong>Đúng–sai — Câu 9.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf G\\)</span> là các trường vectơ thì <span class=\"math display\">\\[\\operatorname{curl}(\\mathbf F+\\mathbf G)=\\operatorname{curl}\\mathbf F+\\operatorname{curl}\\mathbf G.\\]</span></p>\n"
+    },
+    {
+      "number": 26,
+      "title": "Đúng–sai — Câu 10",
+      "content": "<p><strong>Đúng–sai — Câu 10.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf G\\)</span> là các trường vectơ thì <span class=\"math display\">\\[\\operatorname{curl}(\\mathbf F\\cdot\\mathbf G)=\\operatorname{curl}\\mathbf F\\cdot\\operatorname{curl}\\mathbf G.\\]</span></p>\n"
+    },
+    {
+      "number": 27,
+      "title": "Đúng–sai — Câu 11",
+      "content": "<p><strong>Đúng–sai — Câu 11.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Nếu <span class=\"math inline\">\\(S\\)</span> là mặt cầu và <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ hằng thì <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "title": "Đúng–sai — Câu 12",
+      "content": "<p><strong>Đúng–sai — Câu 12.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Tồn tại một trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> sao cho <span class=\"math display\">\\[\\operatorname{curl}\\mathbf F=x\\mathbf i+y\\mathbf j+z\\mathbf k.\\]</span></p>\n"
+    },
+    {
+      "number": 29,
+      "title": "Đúng–sai — Câu 13",
+      "content": "<p><strong>Đúng–sai — Câu 13.</strong> Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ. Diện tích miền giới hạn bởi đường cong kín đơn, trơn từng khúc <span class=\"math inline\">\\(C\\)</span>, được định hướng dương, là <span class=\"math inline\">\\(A=\\oint_C y\\,dx\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "title": "Bài tập 1",
+      "content": "<p><strong>Bài tập 1.</strong> Hình vẽ cho một trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span>, một đường cong <span class=\"math inline\">\\(C\\)</span> và một điểm <span class=\"math inline\">\\(P\\)</span>.</p>\n<p>(a) <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dương, âm hay bằng không? Giải thích.</p>\n<p>(b) <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F(P)\\)</span> dương, âm hay bằng không? Giải thích.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-review-9454e883/ex01.png\" alt=\"image\" /><br />\nHình Bài 1.</p>\n</div>\n"
+    },
+    {
+      "number": 31,
+      "title": "Bài tập 2",
+      "content": "<p><strong>Bài tập 2.</strong> <em>Yêu cầu chung (2–9):</em> Tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C x\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span> là cung parabol <span class=\"math inline\">\\(y=x^2\\)</span> từ <span class=\"math inline\">\\((0,0)\\)</span> đến <span class=\"math inline\">\\((1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "title": "Bài tập 3",
+      "content": "<p><strong>Bài tập 3.</strong> <em>Yêu cầu chung (2–9):</em> Tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C yz\\cos x\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=3\\cos t\\)</span>, <span class=\"math inline\">\\(z=3\\sin t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "title": "Bài tập 4",
+      "content": "<p><strong>Bài tập 4.</strong> <em>Yêu cầu chung (2–9):</em> Tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C y\\,dx+(x+y^2)\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là ellipse <span class=\"math inline\">\\(4x^2+9y^2=36\\)</span>, định hướng ngược chiều kim đồng hồ.</p>\n"
+    },
+    {
+      "number": 34,
+      "title": "Bài tập 5",
+      "content": "<p><strong>Bài tập 5.</strong> <em>Yêu cầu chung (2–9):</em> Tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C y^3\\,dx+x^2\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là cung parabol <span class=\"math inline\">\\(x=1-y^2\\)</span> từ <span class=\"math inline\">\\((0,-1)\\)</span> đến <span class=\"math inline\">\\((0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "title": "Bài tập 6",
+      "content": "<p><strong>Bài tập 6.</strong> <em>Yêu cầu chung (2–9):</em> Tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C\\sqrt{xy}\\,dx+e^y\\,dy+xz\\,dz\\)</span>; <span class=\"math inline\">\\(C\\)</span> cho bởi <span class=\"math inline\">\\(\\mathbf r(t)=t^4\\mathbf i+t^2\\mathbf j+t^3\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "title": "Bài tập 7",
+      "content": "<p><strong>Bài tập 7.</strong> <em>Yêu cầu chung (2–9):</em> Tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C xy\\,dx+y^2\\,dy+yz\\,dz\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đoạn thẳng từ <span class=\"math inline\">\\((1,0,-1)\\)</span> đến <span class=\"math inline\">\\((3,4,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "title": "Bài tập 8",
+      "content": "<p><strong>Bài tập 8.</strong> <em>Yêu cầu chung (2–9):</em> Tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, với <span class=\"math inline\">\\(\\mathbf F(x,y)=xy\\mathbf i+x^2\\mathbf j\\)</span> và <span class=\"math inline\">\\(C\\)</span> cho bởi <span class=\"math inline\">\\(\\mathbf r(t)=\\sin t\\,\\mathbf i+(1+t)\\mathbf j\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "title": "Bài tập 9",
+      "content": "<p><strong>Bài tập 9.</strong> <em>Yêu cầu chung (2–9):</em> Tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, với <span class=\"math inline\">\\(\\mathbf F(x,y,z)=e^z\\mathbf i+xz\\mathbf j+(x+y)\\mathbf k\\)</span> và <span class=\"math inline\">\\(C\\)</span> cho bởi <span class=\"math inline\">\\(\\mathbf r(t)=t^2\\mathbf i+t^3\\mathbf j-t\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "title": "Bài tập 10",
+      "content": "<p><strong>Bài tập 10.</strong> Tìm công của trường lực <span class=\"math inline\">\\(\\mathbf F(x,y,z)=z\\mathbf i+x\\mathbf j+y\\mathbf k\\)</span> khi di chuyển một chất điểm từ <span class=\"math inline\">\\((3,0,0)\\)</span> đến <span class=\"math inline\">\\((0,\\pi/2,3)\\)</span> dọc theo mỗi đường sau.</p>\n<p>(a) Một đoạn thẳng.</p>\n<p>(b) Đường xoắn ốc <span class=\"math inline\">\\(x=3\\cos t\\)</span>, <span class=\"math inline\">\\(y=t\\)</span>, <span class=\"math inline\">\\(z=3\\sin t\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "title": "Bài tập 11",
+      "content": "<p><strong>Bài tập 11.</strong> <em>Yêu cầu chung (11–12):</em> Chứng minh <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ bảo toàn. Sau đó tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(1+xy)e^{xy}\\mathbf i+(e^y+x^2e^{xy})\\mathbf j\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "title": "Bài tập 12",
+      "content": "<p><strong>Bài tập 12.</strong> <em>Yêu cầu chung (11–12):</em> Chứng minh <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ bảo toàn. Sau đó tìm hàm <span class=\"math inline\">\\(f\\)</span> sao cho <span class=\"math inline\">\\(\\mathbf F=\\nabla f\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\sin y\\,\\mathbf i+x\\cos y\\,\\mathbf j-\\sin z\\,\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "title": "Bài tập 13",
+      "content": "<p><strong>Bài tập 13.</strong> <em>Yêu cầu chung (13–14):</em> Chứng minh <span class=\"math inline\">\\(\\mathbf F\\)</span> bảo toàn và dùng kết quả đó để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(4x^3y^2-2xy^3)\\mathbf i+(2x^4y-3x^2y^2+4y^3)\\mathbf j\\)</span>; <span class=\"math display\">\\[C:\\quad\\mathbf r(t)=(t+\\sin\\pi t)\\mathbf i+(2t+\\cos\\pi t)\\mathbf j,\\qquad0\\le t\\le1.\\]</span></p>\n"
+    },
+    {
+      "number": 43,
+      "title": "Bài tập 14",
+      "content": "<p><strong>Bài tập 14.</strong> <em>Yêu cầu chung (13–14):</em> Chứng minh <span class=\"math inline\">\\(\\mathbf F\\)</span> bảo toàn và dùng kết quả đó để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span> dọc theo đường cong đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=e^y\\mathbf i+(xe^y+e^z)\\mathbf j+ye^z\\mathbf k\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đoạn thẳng từ <span class=\"math inline\">\\((0,2,0)\\)</span> đến <span class=\"math inline\">\\((4,0,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "title": "Bài tập 15",
+      "content": "<p><strong>Bài tập 15.</strong> Kiểm chứng định lý Green đối với tích phân đường <span class=\"math inline\">\\(\\int_C xy^2\\,dx-x^2y\\,dy\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> gồm cung parabol <span class=\"math inline\">\\(y=x^2\\)</span> từ <span class=\"math inline\">\\((-1,1)\\)</span> đến <span class=\"math inline\">\\((1,1)\\)</span> và đoạn thẳng từ <span class=\"math inline\">\\((1,1)\\)</span> đến <span class=\"math inline\">\\((-1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "title": "Bài tập 16",
+      "content": "<p><strong>Bài tập 16.</strong> Dùng định lý Green để tính <span class=\"math display\">\\[\\int_C\\sqrt{1+x^3}\\,dx+2xy\\,dy,\\]</span> trong đó <span class=\"math inline\">\\(C\\)</span> là tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span>, <span class=\"math inline\">\\((1,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "title": "Bài tập 17",
+      "content": "<p><strong>Bài tập 17.</strong> Dùng định lý Green để tính <span class=\"math inline\">\\(\\int_C x^2y\\,dx-xy^2\\,dy\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> là đường tròn <span class=\"math inline\">\\(x^2+y^2=4\\)</span>, định hướng ngược chiều kim đồng hồ.</p>\n"
+    },
+    {
+      "number": 47,
+      "title": "Bài tập 18",
+      "content": "<p><strong>Bài tập 18.</strong> Tìm <span class=\"math inline\">\\(\\operatorname{curl}\\mathbf F\\)</span> và <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> nếu <span class=\"math display\">\\[\\mathbf F(x,y,z)=e^{-x}\\sin y\\,\\mathbf i+e^{-y}\\sin z\\,\\mathbf j+e^{-z}\\sin x\\,\\mathbf k.\\]</span></p>\n"
+    },
+    {
+      "number": 48,
+      "title": "Bài tập 19",
+      "content": "<p><strong>Bài tập 19.</strong> Chứng minh không tồn tại trường vectơ <span class=\"math inline\">\\(\\mathbf G\\)</span> sao cho <span class=\"math display\">\\[\\operatorname{curl}\\mathbf G=2x\\mathbf i+3yz\\mathbf j-xz^2\\mathbf k.\\]</span></p>\n"
+    },
+    {
+      "number": 49,
+      "title": "Bài tập 20",
+      "content": "<p><strong>Bài tập 20.</strong> Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span>, <span class=\"math inline\">\\(\\mathbf G\\)</span> là các trường vectơ mà các hàm thành phần có các đạo hàm riêng cấp một liên tục, chứng minh rằng <span class=\"math display\">\\[\\begin{aligned}\\operatorname{curl}(\\mathbf F\\times\\mathbf G)&amp;=\\mathbf F\\operatorname{div}\\mathbf G-\\mathbf G\\operatorname{div}\\mathbf F\\\\&amp;\\quad+(\\mathbf G\\cdot\\nabla)\\mathbf F-(\\mathbf F\\cdot\\nabla)\\mathbf G.\\end{aligned}\\]</span></p>\n"
+    },
+    {
+      "number": 50,
+      "title": "Bài tập 21",
+      "content": "<p><strong>Bài tập 21.</strong> Nếu <span class=\"math inline\">\\(C\\)</span> là một đường cong phẳng kín đơn, trơn từng khúc bất kỳ và <span class=\"math inline\">\\(f\\)</span>, <span class=\"math inline\">\\(g\\)</span> là các hàm khả vi, chứng minh rằng <span class=\"math display\">\\[\\int_C f(x)\\,dx+g(y)\\,dy=0.\\]</span></p>\n"
+    },
+    {
+      "number": 51,
+      "title": "Bài tập 22",
+      "content": "<p><strong>Bài tập 22.</strong> Nếu <span class=\"math inline\">\\(f\\)</span>, <span class=\"math inline\">\\(g\\)</span> là các hàm khả vi hai lần, chứng minh rằng <span class=\"math display\">\\[\\nabla^2(fg)=f\\nabla^2g+g\\nabla^2f+2\\nabla f\\cdot\\nabla g.\\]</span></p>\n"
+    },
+    {
+      "number": 52,
+      "title": "Bài tập 23",
+      "content": "<p><strong>Bài tập 23.</strong> Nếu <span class=\"math inline\">\\(f\\)</span> là một hàm điều hòa, tức là <span class=\"math inline\">\\(\\nabla^2f=0\\)</span>, chứng minh tích phân đường <span class=\"math inline\">\\(\\int f_y\\,dx-f_x\\,dy\\)</span> không phụ thuộc đường đi trong mọi miền đơn giản <span class=\"math inline\">\\(D\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "title": "Bài tập 24",
+      "content": "<p><strong>Bài tập 24.</strong> (a) Phác họa đường cong <span class=\"math inline\">\\(C\\)</span> có các phương trình tham số <span class=\"math display\">\\[x=\\cos t,\\qquad y=\\sin t,\\qquad z=\\sin t,\\qquad0\\le t\\le2\\pi.\\]</span> (b) Tính <span class=\"math display\">\\[\\int_C 2xe^{2y}\\,dx+(2x^2e^{2y}+2y\\cot z)\\,dy-y^2\\csc^2z\\,dz.\\]</span></p>\n"
+    },
+    {
+      "number": 54,
+      "title": "Bài tập 25",
+      "content": "<p><strong>Bài tập 25.</strong> Tìm diện tích phần mặt <span class=\"math inline\">\\(z=x^2+2y\\)</span> nằm phía trên tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span>, <span class=\"math inline\">\\((1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 55,
+      "title": "Bài tập 26",
+      "content": "<p><strong>Bài tập 26.</strong> (a) Tìm phương trình mặt phẳng tiếp tuyến tại điểm <span class=\"math inline\">\\((4,-2,1)\\)</span> của mặt tham số <span class=\"math inline\">\\(S\\)</span> cho bởi <span class=\"math display\">\\[\\mathbf r(u,v)=v^2\\mathbf i-uv\\mathbf j+u^2\\mathbf k,\\qquad0\\le u\\le3,\\quad-3\\le v\\le3.\\]</span> (b) <em>[Vẽ đồ thị]</em> Vẽ mặt <span class=\"math inline\">\\(S\\)</span> và mặt phẳng tiếp tuyến tìm được ở (a).</p>\n<p>(c) Thiết lập, nhưng không tính, một tích phân biểu thị diện tích của <span class=\"math inline\">\\(S\\)</span>.</p>\n<p>(d) <em>[Công nghệ]</em> Nếu <span class=\"math display\">\\[\\mathbf F(x,y,z)=\\frac{z^2}{1+x^2}\\mathbf i+\\frac{x^2}{1+y^2}\\mathbf j+\\frac{y^2}{1+z^2}\\mathbf k,\\]</span> hãy dùng một hệ đại số máy tính để tìm <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span> chính xác đến bốn chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 56,
+      "title": "Bài tập 27",
+      "content": "<p><strong>Bài tập 27.</strong> <em>Yêu cầu chung (27–30):</em> Tính tích phân mặt.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S z\\,dS\\)</span>, trong đó <span class=\"math inline\">\\(S\\)</span> là phần paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span> nằm phía dưới mặt phẳng <span class=\"math inline\">\\(z=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 57,
+      "title": "Bài tập 28",
+      "content": "<p><strong>Bài tập 28.</strong> <em>Yêu cầu chung (27–30):</em> Tính tích phân mặt.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S(x^2z+y^2z)\\,dS\\)</span>, trong đó <span class=\"math inline\">\\(S\\)</span> là phần mặt phẳng <span class=\"math inline\">\\(z=4+x+y\\)</span> nằm bên trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "title": "Bài tập 29",
+      "content": "<p><strong>Bài tập 29.</strong> <em>Yêu cầu chung (27–30):</em> Tính tích phân mặt.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y,z)=xz\\mathbf i-2y\\mathbf j+3x\\mathbf k\\)</span> và <span class=\"math inline\">\\(S\\)</span> là mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=4\\)</span>, định hướng ra ngoài.</p>\n"
+    },
+    {
+      "number": 59,
+      "title": "Bài tập 30",
+      "content": "<p><strong>Bài tập 30.</strong> <em>Yêu cầu chung (27–30):</em> Tính tích phân mặt.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y,z)=x^2\\mathbf i+xy\\mathbf j+z\\mathbf k\\)</span> và <span class=\"math inline\">\\(S\\)</span> là phần paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span> phía dưới mặt phẳng <span class=\"math inline\">\\(z=1\\)</span>, định hướng lên trên.</p>\n"
+    },
+    {
+      "number": 60,
+      "title": "Bài tập 31",
+      "content": "<p><strong>Bài tập 31.</strong> Kiểm chứng định lý Stokes đối với trường vectơ <span class=\"math inline\">\\(\\mathbf F(x,y,z)=x^2\\mathbf i+y^2\\mathbf j+z^2\\mathbf k\\)</span>, trong đó <span class=\"math inline\">\\(S\\)</span> là phần paraboloid <span class=\"math inline\">\\(z=1-x^2-y^2\\)</span> phía trên mặt phẳng <span class=\"math inline\">\\(xy\\)</span> và được định hướng lên trên.</p>\n"
+    },
+    {
+      "number": 61,
+      "title": "Bài tập 32",
+      "content": "<p><strong>Bài tập 32.</strong> Dùng định lý Stokes để tính <span class=\"math inline\">\\(\\iint_S\\operatorname{curl}\\mathbf F\\cdot d\\mathbf S\\)</span>, trong đó <span class=\"math display\">\\[\\mathbf F(x,y,z)=x^2yz\\mathbf i+yz^2\\mathbf j+z^3e^{xy}\\mathbf k,\\]</span> <span class=\"math inline\">\\(S\\)</span> là phần mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=5\\)</span> nằm phía trên mặt phẳng <span class=\"math inline\">\\(z=1\\)</span>, được định hướng lên trên.</p>\n"
+    },
+    {
+      "number": 62,
+      "title": "Bài tập 33",
+      "content": "<p><strong>Bài tập 33.</strong> Dùng định lý Stokes để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y,z)=xy\\mathbf i+yz\\mathbf j+zx\\mathbf k\\)</span> và <span class=\"math inline\">\\(C\\)</span> là tam giác có các đỉnh <span class=\"math inline\">\\((1,0,0)\\)</span>, <span class=\"math inline\">\\((0,1,0)\\)</span>, <span class=\"math inline\">\\((0,0,1)\\)</span>, định hướng ngược chiều kim đồng hồ khi nhìn từ trên xuống.</p>\n"
+    },
+    {
+      "number": 63,
+      "title": "Bài tập 34",
+      "content": "<p><strong>Bài tập 34.</strong> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y,z)=x^3\\mathbf i+y^3\\mathbf j+z^3\\mathbf k\\)</span> và <span class=\"math inline\">\\(S\\)</span> là mặt biên của khối giới hạn bởi mặt trụ <span class=\"math inline\">\\(x^2+y^2=1\\)</span> và các mặt phẳng <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(z=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 64,
+      "title": "Bài tập 35",
+      "content": "<p><strong>Bài tập 35.</strong> Kiểm chứng định lý phân kỳ đối với trường vectơ <span class=\"math inline\">\\(\\mathbf F(x,y,z)=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span>, trong đó <span class=\"math inline\">\\(E\\)</span> là khối cầu đơn vị <span class=\"math inline\">\\(x^2+y^2+z^2\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 65,
+      "title": "Bài tập 36",
+      "content": "<p><strong>Bài tập 36.</strong> Tính thông lượng hướng ra ngoài của <span class=\"math display\">\\[\\mathbf F(x,y,z)=\\frac{x\\mathbf i+y\\mathbf j+z\\mathbf k}{(x^2+y^2+z^2)^{3/2}}\\]</span> qua ellipsoid <span class=\"math inline\">\\(4x^2+9y^2+6z^2=36\\)</span>.</p>\n"
+    },
+    {
+      "number": 66,
+      "title": "Bài tập 37",
+      "content": "<p><strong>Bài tập 37.</strong> Cho <span class=\"math display\">\\[\\mathbf F(x,y,z)=(3x^2yz-3y)\\mathbf i+(x^3z-3x)\\mathbf j+(x^3y+2z)\\mathbf k.\\]</span> Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong có điểm đầu <span class=\"math inline\">\\((0,0,2)\\)</span> và điểm cuối <span class=\"math inline\">\\((0,3,0)\\)</span> như hình vẽ.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-review-9454e883/ex37.png\" alt=\"image\" /><br />\nHình Bài 37.</p>\n</div>\n"
+    },
+    {
+      "number": 67,
+      "title": "Bài tập 38",
+      "content": "<p><strong>Bài tập 38.</strong> Cho <span class=\"math display\">\\[\\mathbf F(x,y)=\\frac{(2x^3+2xy^2-2y)\\mathbf i+(2y^3+2x^2y+2x)\\mathbf j}{x^2+y^2}.\\]</span> Tính <span class=\"math inline\">\\(\\oint_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> được cho trong hình.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-review-9454e883/ex38.png\" alt=\"image\" /><br />\nHình Bài 38.</p>\n</div>\n"
+    },
+    {
+      "number": 68,
+      "title": "Bài tập 39",
+      "content": "<p><strong>Bài tập 39.</strong> Tìm <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot\\mathbf n\\,dS\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y,z)=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span> và <span class=\"math inline\">\\(S\\)</span> là mặt định hướng ra ngoài trong hình vẽ (mặt biên của một khối lập phương bị bỏ đi một khối lập phương đơn vị ở góc).</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-review-9454e883/ex39.png\" alt=\"image\" /><br />\nHình Bài 39.</p>\n</div>\n"
+    },
+    {
+      "number": 69,
+      "title": "Bài tập 40",
+      "content": "<p><strong>Bài tập 40.</strong> Nếu các thành phần của <span class=\"math inline\">\\(\\mathbf F\\)</span> có các đạo hàm riêng cấp hai liên tục và <span class=\"math inline\">\\(S\\)</span> là mặt biên của một miền khối đơn giản, chứng minh rằng <span class=\"math inline\">\\(\\iint_S\\operatorname{curl}\\mathbf F\\cdot d\\mathbf S=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 70,
+      "title": "Bài tập 41",
+      "content": "<p><strong>Bài tập 41.</strong> Nếu <span class=\"math inline\">\\(\\mathbf a\\)</span> là một vectơ hằng, <span class=\"math inline\">\\(\\mathbf r=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span> và <span class=\"math inline\">\\(S\\)</span> là một mặt trơn định hướng có đường biên <span class=\"math inline\">\\(C\\)</span> trơn, kín đơn, định hướng dương, chứng minh rằng <span class=\"math display\">\\[\\iint_S2\\mathbf a\\cdot d\\mathbf S=\\oint_C(\\mathbf a\\times\\mathbf r)\\cdot d\\mathbf r.\\]</span></p>\n"
+    }
+  ]
+}
