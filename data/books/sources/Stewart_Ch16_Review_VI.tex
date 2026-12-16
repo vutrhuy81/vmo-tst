@@ -1,0 +1,184 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.10 — Tổng kết; Ôn tập}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.10 — Tổng kết; Ôn tập}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\Large\bfseries Chương 16 — Giải tích vectơ}\end{center}
+\section*{§16.10 — Tổng kết}
+Các kết quả chính của chương này đều là những phiên bản nhiều chiều của định lý cơ bản của giải tích. Để giúp ghi nhớ, chúng ta tập hợp các định lý dưới đây (không kèm giả thiết), qua đó thấy rõ hơn sự tương đồng cốt yếu giữa chúng. Hãy chú ý rằng trong mỗi trường hợp, vế trái là tích phân của một ``đạo hàm'' trên một miền, còn vế phải chỉ liên quan đến các giá trị của hàm ban đầu trên biên của miền đó.
+
+{\small
+\begin{longtable}{@{}p{35mm}p{91mm}p{27mm}@{}}
+\toprule
+\multicolumn{3}{l}{\textbf{Đường cong và biên của chúng (các đầu mút)}}\\\midrule
+Định lý cơ bản của giải tích & $\displaystyle\int_a^b F'(x)\,dx=F(b)-F(a)$ & \includegraphics[width=26mm]{assets/sum01.png}\\[5pt]
+Định lý cơ bản của tích phân đường & $\displaystyle\int_C\nabla f\cdot d\mathbf r=f(\mathbf r(b))-f(\mathbf r(a))$ & \includegraphics[width=26mm]{assets/sum02.png}\\[5pt]
+\midrule\multicolumn{3}{l}{\textbf{Mặt và biên của chúng}}\\\midrule
+Định lý Green & $\displaystyle\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)dA=\oint_C P\,dx+Q\,dy$ & \includegraphics[width=26mm]{assets/sum03.png}\\[5pt]
+Định lý Stokes & $\displaystyle\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=\oint_C\mathbf F\cdot d\mathbf r$ & \includegraphics[width=26mm]{assets/sum04.png}\\[5pt]
+\midrule\multicolumn{3}{l}{\textbf{Khối và biên của chúng}}\\\midrule
+Định lý phân kỳ & $\displaystyle\iiint_E\operatorname{div}\mathbf F\,dV=\iint_S\mathbf F\cdot d\mathbf S$ & \includegraphics[width=26mm]{assets/sum05.png}\\
+\bottomrule
+\end{longtable}}
+
+\section*{Ôn tập Chương 16}
+\subsection*{Kiểm tra khái niệm}
+Đáp án cho phần Kiểm tra khái niệm có tại \texttt{StewartCalculus.com}.
+\kn{1} Trường vectơ là gì? Nêu ba ví dụ có ý nghĩa vật lý.
+\kn{2} (a) Trường vectơ bảo toàn là gì?\par (b) Hàm thế là gì?
+\kn{3} (a) Viết định nghĩa tích phân đường của hàm vô hướng $f$ dọc theo đường cong trơn $C$ theo độ dài cung.
+\par (b) Tính tích phân đường như vậy bằng cách nào?
+\par (c) Viết các biểu thức cho khối lượng và khối tâm của một sợi dây mảnh có dạng đường cong $C$, nếu hàm mật độ dài của dây là $\rho(x,y)$.
+\par (d) Viết định nghĩa các tích phân đường dọc theo $C$ của hàm vô hướng $f$ theo $x$, $y$, $z$.
+\par (e) Tính các tích phân đường này bằng cách nào?
+\kn{4} (a) Định nghĩa tích phân đường của trường vectơ $\mathbf F$ dọc theo đường cong trơn $C$ cho bởi hàm vectơ $\mathbf r(t)$.
+\par (b) Nếu $\mathbf F$ là trường lực, tích phân đường này biểu thị đại lượng nào?
+\par (c) Nếu $\mathbf F=\langle P,Q,R\rangle$, tích phân đường của $\mathbf F$ liên hệ thế nào với các tích phân đường của các hàm thành phần $P,Q,R$?
+\kn{5} Phát biểu định lý cơ bản của tích phân đường.
+\kn{6} (a) Nói rằng $\int_C\mathbf F\cdot d\mathbf r$ không phụ thuộc đường đi có nghĩa là gì?
+\par (b) Nếu biết $\int_C\mathbf F\cdot d\mathbf r$ không phụ thuộc đường đi, có thể kết luận gì về $\mathbf F$?
+\kn{7} Phát biểu định lý Green.
+\kn{8} Viết các biểu thức tính diện tích miền giới hạn bởi đường cong $C$ dưới dạng tích phân đường quanh $C$.
+\kn{9} Cho $\mathbf F$ là trường vectơ trên $\mathbb R^3$.
+\par (a) Định nghĩa $\operatorname{curl}\mathbf F$.\par (b) Định nghĩa $\operatorname{div}\mathbf F$.
+\par (c) Nếu $\mathbf F$ là trường vận tốc của dòng chất lưu, $\operatorname{curl}\mathbf F$ và $\operatorname{div}\mathbf F$ có ý nghĩa vật lý gì?
+\kn{10} Nếu $\mathbf F=P\mathbf i+Q\mathbf j$, làm thế nào để xác định $\mathbf F$ có bảo toàn hay không? Nếu $\mathbf F$ là trường vectơ trên $\mathbb R^3$ thì sao?
+\kn{11} (a) Mặt tham số là gì? Các đường lưới của mặt là gì?
+\par (b) Viết biểu thức tính diện tích của một mặt tham số.
+\par (c) Diện tích của mặt cho bởi phương trình $z=g(x,y)$ được tính như thế nào?
+\kn{12} (a) Viết định nghĩa tích phân mặt của hàm vô hướng $f$ trên mặt $S$.
+\par (b) Tính tích phân ấy như thế nào nếu $S$ là mặt tham số cho bởi hàm vectơ $\mathbf r(u,v)$?
+\par (c) Nếu $S$ cho bởi phương trình $z=g(x,y)$ thì sao?
+\par (d) Một tấm mỏng có dạng mặt $S$ và mật độ tại $(x,y,z)$ là $\rho(x,y,z)$. Viết các biểu thức tính khối lượng và khối tâm của tấm.
+\kn{13} (a) Mặt định hướng là gì? Nêu một ví dụ về mặt không định hướng được.
+\par (b) Định nghĩa tích phân mặt (hay thông lượng) của trường vectơ $\mathbf F$ trên mặt định hướng $S$ có vectơ pháp tuyến đơn vị $\mathbf n$.
+\par (c) Tính tích phân ấy như thế nào nếu $S$ là mặt tham số cho bởi hàm vectơ $\mathbf r(u,v)$?
+\par (d) Nếu $S$ cho bởi phương trình $z=g(x,y)$ thì sao?
+\kn{14} Phát biểu định lý Stokes.
+\kn{15} Phát biểu định lý phân kỳ.
+\kn{16} Định lý cơ bản của tích phân đường, định lý Green, định lý Stokes và định lý phân kỳ giống nhau ở những điểm nào?
+
+\subsection*{Câu hỏi đúng–sai}
+Xác định mỗi phát biểu là đúng hay sai. Nếu đúng, hãy giải thích vì sao. Nếu sai, hãy giải thích hoặc đưa ra một phản ví dụ.
+\ds{1} Nếu $\mathbf F$ là trường vectơ thì $\operatorname{div}\mathbf F$ là trường vectơ.
+\ds{2} Nếu $\mathbf F$ là trường vectơ thì $\operatorname{curl}\mathbf F$ là trường vectơ.
+\ds{3} Nếu $f$ có các đạo hàm riêng liên tục mọi cấp trên $\mathbb R^3$ thì $\operatorname{div}(\operatorname{curl}\nabla f)=0$.
+\ds{4} Nếu $f$ có các đạo hàm riêng liên tục trên $\mathbb R^3$ và $C$ là một đường tròn bất kỳ thì $\int_C\nabla f\cdot d\mathbf r=0$.
+\ds{5} Nếu $\mathbf F=P\mathbf i+Q\mathbf j$ và $P_y=Q_x$ trong một miền mở $D$ thì $\mathbf F$ bảo toàn.
+\ds{6} $\displaystyle\int_{-C}f(x,y)\,ds=-\int_C f(x,y)\,ds$.
+\ds{7} Nếu $\mathbf F$, $\mathbf G$ là các trường vectơ và $\operatorname{div}\mathbf F=\operatorname{div}\mathbf G$ thì $\mathbf F=\mathbf G$.
+\ds{8} Công của một trường lực bảo toàn khi di chuyển một chất điểm quanh một đường kín bằng không.
+\ds{9} Nếu $\mathbf F$, $\mathbf G$ là các trường vectơ thì
+\[\operatorname{curl}(\mathbf F+\mathbf G)=\operatorname{curl}\mathbf F+\operatorname{curl}\mathbf G.\]
+\ds{10} Nếu $\mathbf F$, $\mathbf G$ là các trường vectơ thì
+\[\operatorname{curl}(\mathbf F\cdot\mathbf G)=\operatorname{curl}\mathbf F\cdot\operatorname{curl}\mathbf G.\]
+\ds{11} Nếu $S$ là mặt cầu và $\mathbf F$ là trường vectơ hằng thì $\iint_S\mathbf F\cdot d\mathbf S=0$.
+\ds{12} Tồn tại một trường vectơ $\mathbf F$ sao cho
+\[\operatorname{curl}\mathbf F=x\mathbf i+y\mathbf j+z\mathbf k.\]
+\ds{13} Diện tích miền giới hạn bởi đường cong kín đơn, trơn từng khúc $C$, được định hướng dương, là $A=\oint_C y\,dx$.
+
+\clearpage
+\section*{Bài tập ôn tập Chương 16}
+\bt{1} Hình vẽ cho một trường vectơ $\mathbf F$, một đường cong $C$ và một điểm $P$.
+\par (a) $\int_C\mathbf F\cdot d\mathbf r$ dương, âm hay bằng không? Giải thích.
+\par (b) $\operatorname{div}\mathbf F(P)$ dương, âm hay bằng không? Giải thích.
+\fig[.40]{ex01}{Hình Bài 1.}
+\group{2–9} Tính tích phân đường.
+\bt{2} $\displaystyle\int_C x\,ds$; $C$ là cung parabol $y=x^2$ từ $(0,0)$ đến $(1,1)$.
+\bt{3} $\displaystyle\int_C yz\cos x\,ds$; $C$: $x=t$, $y=3\cos t$, $z=3\sin t$, $0\le t\le\pi$.
+\bt{4} $\displaystyle\int_C y\,dx+(x+y^2)\,dy$; $C$ là ellipse $4x^2+9y^2=36$, định hướng ngược chiều kim đồng hồ.
+\bt{5} $\displaystyle\int_C y^3\,dx+x^2\,dy$; $C$ là cung parabol $x=1-y^2$ từ $(0,-1)$ đến $(0,1)$.
+\bt{6} $\displaystyle\int_C\sqrt{xy}\,dx+e^y\,dy+xz\,dz$; $C$ cho bởi $\mathbf r(t)=t^4\mathbf i+t^2\mathbf j+t^3\mathbf k$, $0\le t\le1$.
+\bt{7} $\displaystyle\int_C xy\,dx+y^2\,dy+yz\,dz$; $C$ là đoạn thẳng từ $(1,0,-1)$ đến $(3,4,2)$.
+\bt{8} $\displaystyle\int_C\mathbf F\cdot d\mathbf r$, với $\mathbf F(x,y)=xy\mathbf i+x^2\mathbf j$ và $C$ cho bởi $\mathbf r(t)=\sin t\,\mathbf i+(1+t)\mathbf j$, $0\le t\le\pi$.
+\bt{9} $\displaystyle\int_C\mathbf F\cdot d\mathbf r$, với $\mathbf F(x,y,z)=e^z\mathbf i+xz\mathbf j+(x+y)\mathbf k$ và $C$ cho bởi $\mathbf r(t)=t^2\mathbf i+t^3\mathbf j-t\mathbf k$, $0\le t\le1$.
+\bt{10} Tìm công của trường lực $\mathbf F(x,y,z)=z\mathbf i+x\mathbf j+y\mathbf k$ khi di chuyển một chất điểm từ $(3,0,0)$ đến $(0,\pi/2,3)$ dọc theo mỗi đường sau.
+\par (a) Một đoạn thẳng.
+\par (b) Đường xoắn ốc $x=3\cos t$, $y=t$, $z=3\sin t$.
+\group{11–12} Chứng minh $\mathbf F$ là trường vectơ bảo toàn. Sau đó tìm hàm $f$ sao cho $\mathbf F=\nabla f$.
+\bt{11} $\mathbf F(x,y)=(1+xy)e^{xy}\mathbf i+(e^y+x^2e^{xy})\mathbf j$.
+\bt{12} $\mathbf F(x,y,z)=\sin y\,\mathbf i+x\cos y\,\mathbf j-\sin z\,\mathbf k$.
+\group{13–14} Chứng minh $\mathbf F$ bảo toàn và dùng kết quả đó để tính $\int_C\mathbf F\cdot d\mathbf r$ dọc theo đường cong đã cho.
+\bt{13} $\mathbf F(x,y)=(4x^3y^2-2xy^3)\mathbf i+(2x^4y-3x^2y^2+4y^3)\mathbf j$;
+\[C:\quad\mathbf r(t)=(t+\sin\pi t)\mathbf i+(2t+\cos\pi t)\mathbf j,\qquad0\le t\le1.\]
+\bt{14} $\mathbf F(x,y,z)=e^y\mathbf i+(xe^y+e^z)\mathbf j+ye^z\mathbf k$; $C$ là đoạn thẳng từ $(0,2,0)$ đến $(4,0,3)$.
+\bt{15} Kiểm chứng định lý Green đối với tích phân đường $\int_C xy^2\,dx-x^2y\,dy$, trong đó $C$ gồm cung parabol $y=x^2$ từ $(-1,1)$ đến $(1,1)$ và đoạn thẳng từ $(1,1)$ đến $(-1,1)$.
+\bt{16} Dùng định lý Green để tính
+\[\int_C\sqrt{1+x^3}\,dx+2xy\,dy,\]
+trong đó $C$ là tam giác có các đỉnh $(0,0)$, $(1,0)$, $(1,3)$.
+\bt{17} Dùng định lý Green để tính $\int_C x^2y\,dx-xy^2\,dy$, trong đó $C$ là đường tròn $x^2+y^2=4$, định hướng ngược chiều kim đồng hồ.
+\bt{18} Tìm $\operatorname{curl}\mathbf F$ và $\operatorname{div}\mathbf F$ nếu
+\[\mathbf F(x,y,z)=e^{-x}\sin y\,\mathbf i+e^{-y}\sin z\,\mathbf j+e^{-z}\sin x\,\mathbf k.\]
+\bt{19} Chứng minh không tồn tại trường vectơ $\mathbf G$ sao cho
+\[\operatorname{curl}\mathbf G=2x\mathbf i+3yz\mathbf j-xz^2\mathbf k.\]
+\bt{20} Nếu $\mathbf F$, $\mathbf G$ là các trường vectơ mà các hàm thành phần có các đạo hàm riêng cấp một liên tục, chứng minh rằng
+\[\begin{aligned}\operatorname{curl}(\mathbf F\times\mathbf G)&=\mathbf F\operatorname{div}\mathbf G-\mathbf G\operatorname{div}\mathbf F\\&\quad+(\mathbf G\cdot\nabla)\mathbf F-(\mathbf F\cdot\nabla)\mathbf G.\end{aligned}\]
+\bt{21} Nếu $C$ là một đường cong phẳng kín đơn, trơn từng khúc bất kỳ và $f$, $g$ là các hàm khả vi, chứng minh rằng
+\[\int_C f(x)\,dx+g(y)\,dy=0.\]
+\bt{22} Nếu $f$, $g$ là các hàm khả vi hai lần, chứng minh rằng
+\[\nabla^2(fg)=f\nabla^2g+g\nabla^2f+2\nabla f\cdot\nabla g.\]
+\bt{23} Nếu $f$ là một hàm điều hòa, tức là $\nabla^2f=0$, chứng minh tích phân đường $\int f_y\,dx-f_x\,dy$ không phụ thuộc đường đi trong mọi miền đơn giản $D$.
+\bt{24} (a) Phác họa đường cong $C$ có các phương trình tham số
+\[x=\cos t,\qquad y=\sin t,\qquad z=\sin t,\qquad0\le t\le2\pi.\]
+(b) Tính
+\[\int_C 2xe^{2y}\,dx+(2x^2e^{2y}+2y\cot z)\,dy-y^2\csc^2z\,dz.\]
+\bt{25} Tìm diện tích phần mặt $z=x^2+2y$ nằm phía trên tam giác có các đỉnh $(0,0)$, $(1,0)$, $(1,2)$.
+\bt{26} (a) Tìm phương trình mặt phẳng tiếp tuyến tại điểm $(4,-2,1)$ của mặt tham số $S$ cho bởi
+\[\mathbf r(u,v)=v^2\mathbf i-uv\mathbf j+u^2\mathbf k,\qquad0\le u\le3,\quad-3\le v\le3.\]
+(b) \textit{[Vẽ đồ thị]} Vẽ mặt $S$ và mặt phẳng tiếp tuyến tìm được ở (a).
+\par (c) Thiết lập, nhưng không tính, một tích phân biểu thị diện tích của $S$.
+\par (d) \textit{[Công nghệ]} Nếu
+\[\mathbf F(x,y,z)=\frac{z^2}{1+x^2}\mathbf i+\frac{x^2}{1+y^2}\mathbf j+\frac{y^2}{1+z^2}\mathbf k,\]
+hãy dùng một hệ đại số máy tính để tìm $\iint_S\mathbf F\cdot d\mathbf S$ chính xác đến bốn chữ số thập phân.
+\group{27–30} Tính tích phân mặt.
+\bt{27} $\displaystyle\iint_S z\,dS$, trong đó $S$ là phần paraboloid $z=x^2+y^2$ nằm phía dưới mặt phẳng $z=4$.
+\bt{28} $\displaystyle\iint_S(x^2z+y^2z)\,dS$, trong đó $S$ là phần mặt phẳng $z=4+x+y$ nằm bên trong mặt trụ $x^2+y^2=4$.
+\bt{29} $\displaystyle\iint_S\mathbf F\cdot d\mathbf S$, trong đó $\mathbf F(x,y,z)=xz\mathbf i-2y\mathbf j+3x\mathbf k$ và $S$ là mặt cầu $x^2+y^2+z^2=4$, định hướng ra ngoài.
+\bt{30} $\displaystyle\iint_S\mathbf F\cdot d\mathbf S$, trong đó $\mathbf F(x,y,z)=x^2\mathbf i+xy\mathbf j+z\mathbf k$ và $S$ là phần paraboloid $z=x^2+y^2$ phía dưới mặt phẳng $z=1$, định hướng lên trên.
+\bt{31} Kiểm chứng định lý Stokes đối với trường vectơ $\mathbf F(x,y,z)=x^2\mathbf i+y^2\mathbf j+z^2\mathbf k$, trong đó $S$ là phần paraboloid $z=1-x^2-y^2$ phía trên mặt phẳng $xy$ và được định hướng lên trên.
+\bt{32} Dùng định lý Stokes để tính $\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S$, trong đó
+\[\mathbf F(x,y,z)=x^2yz\mathbf i+yz^2\mathbf j+z^3e^{xy}\mathbf k,\]
+$S$ là phần mặt cầu $x^2+y^2+z^2=5$ nằm phía trên mặt phẳng $z=1$, được định hướng lên trên.
+\bt{33} Dùng định lý Stokes để tính $\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y,z)=xy\mathbf i+yz\mathbf j+zx\mathbf k$ và $C$ là tam giác có các đỉnh $(1,0,0)$, $(0,1,0)$, $(0,0,1)$, định hướng ngược chiều kim đồng hồ khi nhìn từ trên xuống.
+\bt{34} Dùng định lý phân kỳ để tính tích phân mặt $\iint_S\mathbf F\cdot d\mathbf S$, trong đó $\mathbf F(x,y,z)=x^3\mathbf i+y^3\mathbf j+z^3\mathbf k$ và $S$ là mặt biên của khối giới hạn bởi mặt trụ $x^2+y^2=1$ và các mặt phẳng $z=0$, $z=2$.
+\bt{35} Kiểm chứng định lý phân kỳ đối với trường vectơ $\mathbf F(x,y,z)=x\mathbf i+y\mathbf j+z\mathbf k$, trong đó $E$ là khối cầu đơn vị $x^2+y^2+z^2\le1$.
+\bt{36} Tính thông lượng hướng ra ngoài của
+\[\mathbf F(x,y,z)=\frac{x\mathbf i+y\mathbf j+z\mathbf k}{(x^2+y^2+z^2)^{3/2}}\]
+qua ellipsoid $4x^2+9y^2+6z^2=36$.
+\bt{37} Cho
+\[\mathbf F(x,y,z)=(3x^2yz-3y)\mathbf i+(x^3z-3x)\mathbf j+(x^3y+2z)\mathbf k.\]
+Tính $\int_C\mathbf F\cdot d\mathbf r$, trong đó $C$ là đường cong có điểm đầu $(0,0,2)$ và điểm cuối $(0,3,0)$ như hình vẽ.
+\fig[.48]{ex37}{Hình Bài 37.}
+\bt{38} Cho
+\[\mathbf F(x,y)=\frac{(2x^3+2xy^2-2y)\mathbf i+(2y^3+2x^2y+2x)\mathbf j}{x^2+y^2}.\]
+Tính $\oint_C\mathbf F\cdot d\mathbf r$, trong đó $C$ được cho trong hình.
+\fig[.43]{ex38}{Hình Bài 38.}
+\bt{39} Tìm $\iint_S\mathbf F\cdot\mathbf n\,dS$, trong đó $\mathbf F(x,y,z)=x\mathbf i+y\mathbf j+z\mathbf k$ và $S$ là mặt định hướng ra ngoài trong hình vẽ (mặt biên của một khối lập phương bị bỏ đi một khối lập phương đơn vị ở góc).
+\fig[.46]{ex39}{Hình Bài 39.}
+\bt{40} Nếu các thành phần của $\mathbf F$ có các đạo hàm riêng cấp hai liên tục và $S$ là mặt biên của một miền khối đơn giản, chứng minh rằng $\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S=0$.
+\bt{41} Nếu $\mathbf a$ là một vectơ hằng, $\mathbf r=x\mathbf i+y\mathbf j+z\mathbf k$ và $S$ là một mặt trơn định hướng có đường biên $C$ trơn, kín đơn, định hướng dương, chứng minh rằng
+\[\iint_S2\mathbf a\cdot d\mathbf S=\oint_C(\mathbf a\times\mathbf r)\cdot d\mathbf r.\]
+
+\end{document}

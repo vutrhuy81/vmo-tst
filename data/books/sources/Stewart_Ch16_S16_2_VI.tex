@@ -1,0 +1,390 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.2 — Tích phân đường}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.2 — Tích phân đường}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§16.2 — Tích phân đường}
+Trong mục này, ta định nghĩa một loại tích phân tương tự tích phân một biến, nhưng thay vì lấy tích phân trên một đoạn $[a,b]$, ta lấy tích phân dọc theo một đường cong $C$. Những tích phân như vậy được gọi là \textbf{tích phân đường}, mặc dù tên gọi “tích phân theo đường cong” có lẽ chính xác hơn. Chúng được đưa ra vào đầu thế kỷ XIX để giải các bài toán liên quan đến dòng chảy chất lưu, lực, điện và từ.
+
+\subsection*{Tích phân đường trong mặt phẳng}
+Xét một đường cong phẳng $C$ cho bởi các phương trình tham số
+\[x=x(t),\qquad y=y(t),\qquad a\le t\le b,\tag{1}\]
+hoặc tương đương, bởi phương trình vectơ $\mathbf r(t)=x(t)\mathbf i+y(t)\mathbf j$. Giả sử $C$ là một đường cong trơn, nghĩa là $\mathbf r'$ liên tục và $\mathbf r'(t)\ne\mathbf0$; xem §13.3. Chia đoạn tham số $[a,b]$ thành $n$ đoạn con $[t_{i-1},t_i]$ có độ dài bằng nhau, rồi đặt $x_i=x(t_i)$ và $y_i=y(t_i)$. Khi đó các điểm tương ứng $P_i(x_i,y_i)$ chia $C$ thành $n$ cung con có độ dài $\Delta s_1,\Delta s_2,\ldots,\Delta s_n$ (Hình 1). Trên cung con thứ $i$, chọn một điểm bất kỳ $P_i^*(x_i^*,y_i^*)$, tương ứng với một điểm $t_i^*$ trong $[t_{i-1},t_i]$.
+\fig[.5]{fig01}{Hình 1. Chia đường cong thành các cung con.}
+Nếu $f$ là một hàm hai biến có miền xác định chứa đường cong $C$, ta tính giá trị của $f$ tại $(x_i^*,y_i^*)$, nhân với độ dài $\Delta s_i$ của cung con, rồi lập tổng
+\[\sum_{i=1}^n f(x_i^*,y_i^*)\,\Delta s_i,\]
+tương tự một tổng Riemann. Tiếp đó, ta lấy giới hạn của các tổng này và đưa ra định nghĩa sau, tương tự như đối với tích phân một biến.
+
+\paragraph*{2. Định nghĩa} Nếu $f$ được xác định trên đường cong trơn $C$ cho bởi các Phương trình 1, thì \textbf{tích phân đường của $f$ dọc theo $C$} là
+\[\int_C f(x,y)\,ds=\lim_{n\to\infty}\sum_{i=1}^n f(x_i^*,y_i^*)\,\Delta s_i,\]
+nếu giới hạn này tồn tại.
+
+Trong §10.2, ta đã tìm được độ dài của $C$ là
+\[L=\int_a^b\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.\]
+Một lập luận tương tự có thể được dùng để chứng minh rằng nếu $f$ liên tục thì giới hạn trong Định nghĩa 2 luôn tồn tại, và có thể tính tích phân đường bằng công thức
+\[\int_C f(x,y)\,ds=\int_a^b f(x(t),y(t))\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.\tag{3}\]
+Giá trị tích phân đường không phụ thuộc cách tham số hóa đường cong, miễn là đường cong được đi qua đúng một lần khi $t$ tăng từ $a$ đến $b$.
+
+Nếu $s(t)$ là độ dài phần đường cong $C$ từ $\mathbf r(a)$ đến $\mathbf r(t)$ thì
+\[\frac{ds}{dt}=|\mathbf r'(t)|=\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}.\]
+Xem Phương trình 13.3.7; hàm độ dài cung $s$ đã được xét trong §13.3. Vì vậy, cách ghi nhớ Công thức 3 là biểu diễn mọi đại lượng theo tham số $t$: dùng phương trình tham số để biểu diễn $x,y$ theo $t$, và viết
+\[ds=\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.\]
+\textbf{Chú ý.} Trong trường hợp đặc biệt $C$ là đoạn thẳng nối $(a,0)$ với $(b,0)$, lấy $x$ làm tham số, ta có thể viết phương trình tham số của $C$ là $x=x$, $y=0$, $a\le x\le b$. Khi đó Công thức 3 trở thành
+\[\int_C f(x,y)\,ds=\int_a^b f(x,0)\,dx,\]
+nên trong trường hợp này, tích phân đường trở thành một tích phân một biến thông thường.
+
+Cũng như với tích phân một biến, ta có thể giải thích tích phân đường của một hàm dương bằng diện tích. Thật vậy, nếu $f(x,y)\ge0$ thì $\int_C f(x,y)\,ds$ biểu thị diện tích một phía của “hàng rào” hay “tấm rèm” trong Hình 2, có đáy là $C$ và chiều cao phía trên điểm $(x,y)$ bằng $f(x,y)$.
+\fig[.5]{fig02}{Hình 2. Diện tích một phía của tấm rèm có đáy là $C$.}
+
+\ex{1} Tính $\displaystyle\int_C(2+x^2y)\,ds$, trong đó $C$ là nửa trên của đường tròn đơn vị $x^2+y^2=1$.
+\sol Để dùng Công thức 3, trước hết ta cần phương trình tham số biểu diễn $C$. Nhớ lại rằng đường tròn đơn vị có thể được tham số hóa bởi $x=\cos t$, $y=\sin t$; nửa trên đường tròn được mô tả bởi khoảng tham số $0\le t\le\pi$ (Hình 3).
+\fig[.44]{fig03}{Hình 3. Nửa trên của đường tròn đơn vị.}
+Do đó, Công thức 3 cho
+\[\begin{aligned}
+\int_C(2+x^2y)\,ds&=\int_0^\pi(2+\cos^2t\sin t)\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt\\
+&=\int_0^\pi(2+\cos^2t\sin t)\sqrt{\sin^2t+\cos^2t}\,dt\\
+&=\int_0^\pi(2+\cos^2t\sin t)\,dt\\
+&=\left[2t-\frac{\cos^3t}{3}\right]_0^\pi=2\pi+\frac23.
+\end{aligned}\]
+Giả sử $C$ là một \textbf{đường cong trơn từng khúc}, tức là hợp của hữu hạn đường cong trơn $C_1,C_2,\ldots,C_n$, trong đó điểm đầu của $C_{i+1}$ là điểm cuối của $C_i$, như minh họa ở Hình 4. Khi đó ta định nghĩa tích phân của $f$ dọc theo $C$ là tổng các tích phân của $f$ trên từng khúc trơn:
+\[\int_C f(x,y)\,ds=\int_{C_1}f(x,y)\,ds+\int_{C_2}f(x,y)\,ds+\cdots+\int_{C_n}f(x,y)\,ds.\]
+\fig[.48]{fig04}{Hình 4. Một đường cong trơn từng khúc.}
+
+\ex{2} Tính $\displaystyle\int_C2x\,ds$, trong đó $C$ gồm cung $C_1$ của parabola $y=x^2$ từ $(0,0)$ đến $(1,1)$, tiếp theo là đoạn thẳng đứng $C_2$ từ $(1,1)$ đến $(1,2)$.
+\sol Đường cong $C$ được cho trong Hình 5. Vì $C_1$ là đồ thị của một hàm theo $x$, ta có thể lấy $x$ làm tham số; phương trình của $C_1$ trở thành
+\[x=x,\qquad y=x^2,\qquad 0\le x\le1.\]
+\fig[.38]{fig05}{Hình 5. $C=C_1\cup C_2$.}
+Do đó,
+\[\begin{aligned}
+\int_{C_1}2x\,ds&=\int_0^1 2x\sqrt{\left(\frac{dx}{dx}\right)^2+\left(\frac{dy}{dx}\right)^2}\,dx\\
+&=\int_0^1 2x\sqrt{1+4x^2}\,dx\\
+&=\frac14\left[\frac23(1+4x^2)^{3/2}\right]_0^1=\frac{5\sqrt5-1}{6}.
+\end{aligned}\]
+Trên $C_2$, ta lấy $y$ làm tham số; phương trình của $C_2$ là
+\[x=1,\qquad y=y,\qquad1\le y\le2,\]
+và
+\[\int_{C_2}2x\,ds=\int_1^2 2(1)\sqrt{\left(\frac{dx}{dy}\right)^2+\left(\frac{dy}{dy}\right)^2}\,dy=\int_1^2 2\,dy=2.\]
+Vậy
+\[\int_C2x\,ds=\int_{C_1}2x\,ds+\int_{C_2}2x\,ds=\frac{5\sqrt5-1}{6}+2.\]
+
+Mỗi cách giải thích vật lý của tích phân đường $\int_C f(x,y)\,ds$ đều phụ thuộc ý nghĩa vật lý của hàm $f$. Giả sử $\rho(x,y)$ biểu thị mật độ dài tại điểm $(x,y)$ của một sợi dây mảnh có dạng đường cong $C$ (xem Ví dụ 3.7.2). Khi đó khối lượng phần dây từ $P_{i-1}$ đến $P_i$ trong Hình 1 xấp xỉ bằng $\rho(x_i^*,y_i^*)\Delta s_i$, nên tổng khối lượng dây xấp xỉ bằng $\sum\rho(x_i^*,y_i^*)\Delta s_i$. Lấy ngày càng nhiều điểm trên đường cong, ta thu được khối lượng $m$ của dây dưới dạng giới hạn của các giá trị xấp xỉ:
+\[m=\lim_{n\to\infty}\sum_{i=1}^n\rho(x_i^*,y_i^*)\Delta s_i=\int_C\rho(x,y)\,ds.\]
+Chẳng hạn, nếu $f(x,y)=2+x^2y$ biểu thị mật độ của một dây hình nửa đường tròn thì tích phân ở Ví dụ 1 biểu thị khối lượng dây. Khối tâm của dây có hàm mật độ $\rho$ nằm tại điểm $(\bar x,\bar y)$, trong đó
+\[\bar x=\frac1m\int_C x\rho(x,y)\,ds,\qquad\bar y=\frac1m\int_C y\rho(x,y)\,ds.\tag{4}\]
+Các ý nghĩa vật lý khác của tích phân đường sẽ được xét ở phần sau của chương.
+
+\ex{3} Một sợi dây có dạng nửa đường tròn $x^2+y^2=1$, $y\ge0$, và dày hơn ở gần đáy so với gần đỉnh. Tìm khối tâm của dây nếu mật độ dài tại mỗi điểm tỉ lệ với khoảng cách từ điểm đó đến đường thẳng $y=1$.
+\sol Như ở Ví dụ 1, ta dùng cách tham số hóa $x=\cos t$, $y=\sin t$, $0\le t\le\pi$, và có $ds=dt$. Mật độ dài là $\rho(x,y)=k(1-y)$, trong đó $k$ là hằng số. Do đó, khối lượng dây là
+\[m=\int_C k(1-y)\,ds=\int_0^\pi k(1-\sin t)\,dt=k[t+\cos t]_0^\pi=k(\pi-2).\]
+Từ các Phương trình 4,
+\[\begin{aligned}
+\bar y&=\frac1m\int_Cy\rho(x,y)\,ds=\frac1{k(\pi-2)}\int_Cyk(1-y)\,ds\\
+&=\frac1{\pi-2}\int_0^\pi(\sin t-\sin^2t)\,dt\\
+&=\frac1{\pi-2}\left[-\cos t-\frac12t+\frac14\sin2t\right]_0^\pi\\
+&=\frac{4-\pi}{2(\pi-2)}.
+\end{aligned}\]
+Do tính đối xứng, $\bar x=0$, nên khối tâm là
+\[\left(0,\frac{4-\pi}{2(\pi-2)}\right)\approx(0,\,0{,}38).\]
+Xem Hình 6.
+\fig[.46]{fig06}{Hình 6. Khối tâm của dây nửa đường tròn.}
+
+\subsection*{Tích phân đường theo $x$ hoặc $y$}
+Thay $\Delta s_i$ trong Định nghĩa 2 bằng $\Delta x_i=x_i-x_{i-1}$ hoặc $\Delta y_i=y_i-y_{i-1}$, ta thu được hai loại tích phân đường khác. Chúng được gọi là \textbf{tích phân đường của $f$ dọc theo $C$ theo $x$ và theo $y$}:
+\[\int_C f(x,y)\,dx=\lim_{n\to\infty}\sum_{i=1}^n f(x_i^*,y_i^*)\Delta x_i,\tag{5}\]
+\[\int_C f(x,y)\,dy=\lim_{n\to\infty}\sum_{i=1}^n f(x_i^*,y_i^*)\Delta y_i.\tag{6}\]
+Khi muốn phân biệt tích phân đường ban đầu $\int_C f(x,y)\,ds$ với các tích phân trong Phương trình 5 và 6, ta gọi nó là \textbf{tích phân đường theo độ dài cung}.
+
+Các công thức sau cho thấy tích phân đường theo $x$ và $y$ cũng được tính bằng cách biểu diễn mọi đại lượng theo $t$: $x=x(t)$, $y=y(t)$, $dx=x'(t)\,dt$, $dy=y'(t)\,dt$.
+\[\begin{aligned}
+\int_C f(x,y)\,dx&=\int_a^b f(x(t),y(t))x'(t)\,dt,\\
+\int_C f(x,y)\,dy&=\int_a^b f(x(t),y(t))y'(t)\,dt.
+\end{aligned}\tag{7}\]
+Trong chương này, ta sẽ thấy các tích phân đường theo $x$ và theo $y$ thường xuất hiện cùng nhau, chẳng hạn ở Phương trình 14. Khi đó, người ta thường viết gọn
+\[\int_C P(x,y)\,dx+\int_C Q(x,y)\,dy=\int_C P(x,y)\,dx+Q(x,y)\,dy.\]
+Khi thiết lập một tích phân đường, đôi khi phần khó nhất là tìm biểu diễn tham số của đường cong đã biết mô tả hình học. Đặc biệt, ta thường cần tham số hóa một đoạn thẳng, nên cần nhớ rằng đoạn thẳng có điểm đầu $\mathbf r_0$ và điểm cuối $\mathbf r_1$ có biểu diễn vectơ
+\[\mathbf r(t)=(1-t)\mathbf r_0+t\mathbf r_1,\qquad0\le t\le1.\tag{8}\]
+Xem Phương trình 12.5.4.
+
+\ex{4} Tính $\displaystyle\int_Cy^2\,dx+x\,dy$ trên hai đường đi khác nhau $C$.
+
+(a) $C=C_1$ là đoạn thẳng từ $(-5,-3)$ đến $(0,2)$.
+
+(b) $C=C_2$ là cung parabola $x=4-y^2$ từ $(-5,-3)$ đến $(0,2)$.
+\fig[.5]{fig07}{Hình 7. Hai đường đi có cùng điểm đầu và điểm cuối.}
+\sol (a) Một biểu diễn tham số của đoạn thẳng là
+\[x=5t-5,\qquad y=5t-3,\qquad0\le t\le1.\]
+Dùng Phương trình 8 với $\mathbf r_0=\langle-5,-3\rangle$ và $\mathbf r_1=\langle0,2\rangle$. Khi đó $dx=5\,dt$, $dy=5\,dt$, nên Công thức 7 cho
+\[\begin{aligned}
+\int_{C_1}y^2\,dx+x\,dy&=\int_0^1\big[(5t-3)^2\cdot5+(5t-5)\cdot5\big]\,dt\\
+&=5\int_0^1(25t^2-25t+4)\,dt\\
+&=5\left[\frac{25t^3}{3}-\frac{25t^2}{2}+4t\right]_0^1=-\frac56.
+\end{aligned}\]
+(b) Vì parabola được cho dưới dạng hàm theo $y$, ta lấy $y$ làm tham số và viết $C_2$ là
+\[x=4-y^2,\qquad y=y,\qquad-3\le y\le2.\]
+Khi đó $dx=-2y\,dy$, và theo Công thức 7,
+\[\begin{aligned}
+\int_{C_2}y^2\,dx+x\,dy&=\int_{-3}^2\big[y^2(-2y)+(4-y^2)\big]\,dy\\
+&=\int_{-3}^2(-2y^3-y^2+4)\,dy\\
+&=\left[-\frac{y^4}{2}-\frac{y^3}{3}+4y\right]_{-3}^2=40\frac56.
+\end{aligned}\]
+Chú ý rằng hai phần (a) và (b) cho kết quả khác nhau, mặc dù hai đường cong có cùng các đầu mút. Vì vậy, nói chung, giá trị tích phân đường không chỉ phụ thuộc các đầu mút mà còn phụ thuộc đường đi. Xem §16.3 về những điều kiện để tích phân không phụ thuộc đường đi.
+
+Cũng chú ý rằng các kết quả ở Ví dụ 4 phụ thuộc chiều đi, hay \textbf{hướng}, của đường cong. Nếu $-C_1$ ký hiệu đoạn thẳng từ $(0,2)$ đến $(-5,-3)$, dùng cách tham số hóa
+\[x=-5t,\qquad y=2-5t,\qquad0\le t\le1,\]
+ta có thể kiểm tra rằng $\displaystyle\int_{-C_1}y^2\,dx+x\,dy=\frac56$.
+
+Nói chung, một cách tham số hóa $x=x(t)$, $y=y(t)$, $a\le t\le b$ xác định một hướng của đường cong $C$, với chiều dương tương ứng với chiều tăng của tham số $t$. Trong Hình 8, điểm đầu $A$ ứng với giá trị tham số $a$, còn điểm cuối $B$ ứng với $t=b$.
+\fig[.46]{fig08}{Hình 8. Hai hướng ngược nhau của cùng một đường cong.}
+Nếu $-C$ là đường cong gồm cùng các điểm với $C$ nhưng có hướng ngược lại, từ $B$ đến $A$, thì
+\[\int_{-C}f(x,y)\,dx=-\int_C f(x,y)\,dx,\qquad\int_{-C}f(x,y)\,dy=-\int_C f(x,y)\,dy.\]
+Nhưng với tích phân theo độ dài cung, giá trị tích phân đường không thay đổi khi đổi hướng đường cong:
+\[\int_{-C}f(x,y)\,ds=\int_Cf(x,y)\,ds.\]
+Đó là vì $\Delta s_i$ luôn dương, trong khi $\Delta x_i$ và $\Delta y_i$ đổi dấu khi đổi hướng $C$.
+
+\subsection*{Tích phân đường trong không gian}
+Giả sử $C$ là một đường cong trơn trong không gian cho bởi các phương trình tham số
+\[x=x(t),\qquad y=y(t),\qquad z=z(t),\qquad a\le t\le b,\]
+hoặc bởi phương trình vectơ $\mathbf r(t)=x(t)\mathbf i+y(t)\mathbf j+z(t)\mathbf k$. Nếu $f$ là một hàm ba biến liên tục trên một miền chứa $C$, ta định nghĩa \textbf{tích phân đường của $f$ dọc theo $C$ theo độ dài cung} tương tự như đối với đường cong phẳng:
+\[\int_Cf(x,y,z)\,ds=\lim_{n\to\infty}\sum_{i=1}^n f(x_i^*,y_i^*,z_i^*)\Delta s_i.\]
+Ta tính tích phân này bằng công thức tương tự Công thức 3:
+\[\int_Cf(x,y,z)\,ds=\int_a^b f(x(t),y(t),z(t))\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2+\left(\frac{dz}{dt}\right)^2}\,dt.\tag{9}\]
+Chú ý rằng các tích phân trong cả Công thức 3 và 9 có thể được viết bằng ký hiệu vectơ gọn hơn:
+\[\int_a^b f(\mathbf r(t))|\mathbf r'(t)|\,dt.\]
+Trong trường hợp đặc biệt $f(x,y,z)=1$, ta có
+\[\int_Cds=\int_a^b|\mathbf r'(t)|\,dt=L,\]
+trong đó $L$ là độ dài đường cong $C$ (xem Công thức 13.3.3).
+
+Cũng có thể định nghĩa các tích phân đường dọc theo $C$ theo $x,y,z$. Chẳng hạn,
+\[\begin{aligned}
+\int_Cf(x,y,z)\,dz&=\lim_{n\to\infty}\sum_{i=1}^nf(x_i^*,y_i^*,z_i^*)\Delta z_i\\
+&=\int_a^bf(x(t),y(t),z(t))z'(t)\,dt.
+\end{aligned}\]
+Vì vậy, cũng như với tích phân đường trong mặt phẳng, ta tính các tích phân dạng
+\[\int_C P(x,y,z)\,dx+Q(x,y,z)\,dy+R(x,y,z)\,dz\tag{10}\]
+bằng cách biểu diễn mọi đại lượng $x,y,z,dx,dy,dz$ theo tham số $t$.
+
+\ex{5} Tính $\displaystyle\int_C y\sin z\,ds$, trong đó $C$ là đường xoắn ốc tròn cho bởi $x=\cos t$, $y=\sin t$, $z=t$, $0\le t\le2\pi$ (Hình 9).
+\fig[.4]{fig09}{Hình 9. Đường xoắn ốc tròn $C$.}
+\sol Công thức 9 cho
+\[\begin{aligned}
+\int_Cy\sin z\,ds&=\int_0^{2\pi}(\sin t)\sin t\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2+\left(\frac{dz}{dt}\right)^2}\,dt\\
+&=\int_0^{2\pi}\sin^2t\sqrt{\sin^2t+\cos^2t+1}\,dt\\
+&=\sqrt2\int_0^{2\pi}\frac12(1-\cos2t)\,dt\\
+&=\frac{\sqrt2}{2}\left[t-\frac12\sin2t\right]_0^{2\pi}=\sqrt2\pi.
+\end{aligned}\]
+
+\ex{6} Tính $\displaystyle\int_Cy\,dx+z\,dy+x\,dz$, trong đó $C$ gồm đoạn thẳng $C_1$ từ $(2,0,0)$ đến $(3,4,5)$, tiếp theo là đoạn thẳng đứng $C_2$ từ $(3,4,5)$ đến $(3,4,0)$.
+\sol Đường cong $C$ được cho trong Hình 10. Dùng Phương trình 8, ta viết $C_1$ dưới dạng
+\[\mathbf r(t)=(1-t)\langle2,0,0\rangle+t\langle3,4,5\rangle=\langle2+t,4t,5t\rangle,\]
+hoặc dưới dạng tham số,
+\[x=2+t,\qquad y=4t,\qquad z=5t,\qquad0\le t\le1.\]
+\fig[.46]{fig10}{Hình 10. Đường cong gồm hai đoạn thẳng.}
+Do đó,
+\[\begin{aligned}
+\int_{C_1}y\,dx+z\,dy+x\,dz&=\int_0^1\big[4t+(5t)4+(2+t)5\big]\,dt\\
+&=\int_0^1(10+29t)\,dt=\left[10t+\frac{29t^2}{2}\right]_0^1=24{,}5.
+\end{aligned}\]
+Tương tự, $C_2$ có thể được viết là
+\[\mathbf r(t)=(1-t)\langle3,4,5\rangle+t\langle3,4,0\rangle=\langle3,4,5-5t\rangle,\]
+hay $x=3$, $y=4$, $z=5-5t$, $0\le t\le1$. Khi đó $dx=0=dy$, nên
+\[\int_{C_2}y\,dx+z\,dy+x\,dz=\int_0^1 3(-5)\,dt=-15.\]
+Cộng các giá trị này, ta được
+\[\int_Cy\,dx+z\,dy+x\,dz=24{,}5-15=9{,}5.\]
+
+\subsection*{Tích phân đường của trường vectơ; công}
+Nhớ lại từ §6.4 rằng công của một lực biến thiên $f(x)$ khi di chuyển một hạt từ $a$ đến $b$ dọc theo trục $x$ là $W=\int_a^bf(x)\,dx$. Sau đó, trong §12.3, ta đã biết công của lực không đổi $\mathbf F$ khi di chuyển một vật từ điểm $P$ đến điểm $Q$ trong không gian là $W=\mathbf F\cdot\mathbf D$, trong đó $\mathbf D=\overrightarrow{PQ}$ là vectơ độ dời.
+
+Giả sử $\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k$ là một trường lực liên tục trên $\mathbb R^3$, chẳng hạn trường hấp dẫn ở Ví dụ 16.1.4 hoặc trường lực điện ở Ví dụ 16.1.5. Trường lực trên $\mathbb R^2$ có thể được xem là trường hợp đặc biệt với $R=0$, còn $P,Q$ chỉ phụ thuộc $x,y$. Ta muốn tính công của lực này khi di chuyển một hạt dọc theo đường cong trơn $C$ (Hình 11).
+\fig[.5]{fig11}{Hình 11. Trường lực tác dụng lên hạt chuyển động dọc theo $C$.}
+Để tìm công của $\mathbf F$, ta chia $C$ thành các cung con $P_{i-1}P_i$ có độ dài $\Delta s_i$ bằng cách chia đoạn tham số $[a,b]$ thành các đoạn con có độ dài bằng nhau. Xem Hình 1 cho trường hợp hai chiều và Hình 12 cho trường hợp ba chiều. Chọn điểm $P_i^*(x_i^*,y_i^*,z_i^*)$ trên cung con thứ $i$, tương ứng với giá trị tham số $t_i^*$. Nếu $\Delta s_i$ nhỏ, thì khi hạt đi từ $P_{i-1}$ đến $P_i$ dọc theo đường cong, hướng chuyển động xấp xỉ hướng của $\mathbf T(t_i^*)$, vectơ tiếp tuyến đơn vị tại $P_i^*$. Vì vậy, công của lực $\mathbf F$ khi di chuyển hạt từ $P_{i-1}$ đến $P_i$ xấp xỉ bằng
+\[\mathbf F(x_i^*,y_i^*,z_i^*)\cdot[\Delta s_i\mathbf T(t_i^*)]=[\mathbf F(x_i^*,y_i^*,z_i^*)\cdot\mathbf T(t_i^*)]\Delta s_i.\]
+\fig[.52]{fig12}{Hình 12. Lực và vectơ tiếp tuyến đơn vị trên một cung con.}
+Tổng công khi di chuyển hạt dọc theo $C$ xấp xỉ bằng
+\[\sum_{i=1}^n[\mathbf F(x_i^*,y_i^*,z_i^*)\cdot\mathbf T(x_i^*,y_i^*,z_i^*)]\Delta s_i,\tag{11}\]
+trong đó $\mathbf T(x,y,z)$ là vectơ tiếp tuyến đơn vị tại điểm $(x,y,z)$ trên $C$. Bằng trực giác, các xấp xỉ này càng tốt khi $n$ càng lớn. Vì thế ta định nghĩa \textbf{công} $W$ của trường lực $\mathbf F$ là giới hạn của các tổng Riemann trong (11), tức là
+\[W=\int_C\mathbf F(x,y,z)\cdot\mathbf T(x,y,z)\,ds=\int_C\mathbf F\cdot\mathbf T\,ds.\tag{12}\]
+Phương trình 12 cho biết công là tích phân đường theo độ dài cung của thành phần tiếp tuyến của lực.
+
+Nếu $C$ có phương trình vectơ $\mathbf r(t)=x(t)\mathbf i+y(t)\mathbf j+z(t)\mathbf k$ thì $\mathbf T(t)=\mathbf r'(t)/|\mathbf r'(t)|$. Dùng Phương trình 9, ta viết lại Phương trình 12 dưới dạng
+\[\begin{aligned}
+W&=\int_a^b\left[\mathbf F(\mathbf r(t))\cdot\frac{\mathbf r'(t)}{|\mathbf r'(t)|}\right]|\mathbf r'(t)|\,dt\\
+&=\int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt.
+\end{aligned}\]
+Tích phân này thường được viết gọn là $\int_C\mathbf F\cdot d\mathbf r$ và cũng xuất hiện trong các lĩnh vực khác của vật lý. Vì vậy, ta đưa ra định nghĩa sau cho tích phân đường của một trường vectơ liên tục bất kỳ.
+
+\paragraph*{13. Định nghĩa} Cho $\mathbf F$ là một trường vectơ liên tục xác định trên đường cong trơn $C$, cho bởi hàm vectơ $\mathbf r(t)$, $a\le t\le b$. Khi đó, \textbf{tích phân đường của $\mathbf F$ dọc theo $C$} là
+\[\int_C\mathbf F\cdot d\mathbf r=\int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt=\int_C\mathbf F\cdot\mathbf T\,ds.\]
+Khi dùng Định nghĩa 13, cần nhớ $\mathbf F(\mathbf r(t))$ chỉ là cách viết gọn của trường vectơ $\mathbf F(x(t),y(t),z(t))$. Ta tính $\mathbf F(\mathbf r(t))$ bằng cách thay $x=x(t)$, $y=y(t)$, $z=z(t)$ vào biểu thức của $\mathbf F(x,y,z)$. Cũng chú ý rằng về mặt hình thức, có thể viết $d\mathbf r=\mathbf r'(t)\,dt$.
+
+\ex{7} Tìm công của trường lực $\mathbf F(x,y)=x^2\mathbf i-xy\mathbf j$ khi di chuyển một hạt dọc theo cung một phần tư đường tròn $\mathbf r(t)=\cos t\mathbf i+\sin t\mathbf j$, $0\le t\le\pi/2$.
+\sol Vì $x=\cos t$ và $y=\sin t$ nên
+\[\mathbf F(\mathbf r(t))=\cos^2t\mathbf i-\cos t\sin t\mathbf j,\qquad\mathbf r'(t)=-\sin t\mathbf i+\cos t\mathbf j.\]
+Do đó công là
+\[\begin{aligned}
+\int_C\mathbf F\cdot d\mathbf r&=\int_0^{\pi/2}\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\\
+&=\int_0^{\pi/2}(-\cos^2t\sin t-\cos^2t\sin t)\,dt\\
+&=\int_0^{\pi/2}(-2\cos^2t\sin t)\,dt\\
+&=\left[\frac{2\cos^3t}{3}\right]_0^{\pi/2}=-\frac23.
+\end{aligned}\]
+Hình 13 cho thấy trường lực và đường cong ở Ví dụ 7. Công là âm vì trường lực cản trở chuyển động dọc theo đường cong.
+\fig[.48]{fig13}{Hình 13. Trường lực và cung một phần tư đường tròn.}
+\textbf{Chú ý.} Mặc dù $\int_C\mathbf F\cdot d\mathbf r=\int_C\mathbf F\cdot\mathbf T\,ds$ và tích phân theo độ dài cung không đổi khi đảo hướng, ta vẫn có
+\[\int_{-C}\mathbf F\cdot d\mathbf r=-\int_C\mathbf F\cdot d\mathbf r,\]
+vì vectơ tiếp tuyến đơn vị $\mathbf T$ được thay bằng vectơ đối của nó khi thay $C$ bằng $-C$.
+
+\ex{8} Tính $\displaystyle\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y,z)=xy\mathbf i+yz\mathbf j+zx\mathbf k$ và $C$ là đường cong bậc ba xoắn cho bởi
+\[x=t,\qquad y=t^2,\qquad z=t^3,\qquad0\le t\le1.\]
+\sol Ta có
+\[\mathbf r(t)=t\mathbf i+t^2\mathbf j+t^3\mathbf k,\]
+\[\mathbf r'(t)=\mathbf i+2t\mathbf j+3t^2\mathbf k,\qquad\mathbf F(\mathbf r(t))=t^3\mathbf i+t^5\mathbf j+t^4\mathbf k.\]
+Vậy
+\[\begin{aligned}
+\int_C\mathbf F\cdot d\mathbf r&=\int_0^1\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\\
+&=\int_0^1(t^3+5t^6)\,dt=\left[\frac{t^4}{4}+\frac{5t^7}{7}\right]_0^1=\frac{27}{28}.
+\end{aligned}\]
+Hình 14 cho thấy đường cong bậc ba xoắn $C$ ở Ví dụ 8 và một số vectơ đại diện tác dụng tại ba điểm trên $C$.
+\fig[.5]{fig14}{Hình 14. Đường cong bậc ba xoắn và các vectơ trường tại ba điểm.}
+Cuối cùng, ta xét mối liên hệ giữa tích phân đường của trường vectơ và tích phân đường của trường vô hướng. Giả sử trường vectơ $\mathbf F$ trên $\mathbb R^3$ có dạng thành phần $\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k$. Dùng Định nghĩa 13,
+\[\begin{aligned}
+\int_C\mathbf F\cdot d\mathbf r&=\int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\\
+&=\int_a^b(P\mathbf i+Q\mathbf j+R\mathbf k)\cdot(x'(t)\mathbf i+y'(t)\mathbf j+z'(t)\mathbf k)\,dt\\
+&=\int_a^b\big[P(x(t),y(t),z(t))x'(t)\\
+&\qquad+Q(x(t),y(t),z(t))y'(t)+R(x(t),y(t),z(t))z'(t)\big]\,dt.
+\end{aligned}\]
+Tích phân cuối chính là tích phân đường trong (10). Do đó,
+\[\int_C\mathbf F\cdot d\mathbf r=\int_C P\,dx+Q\,dy+R\,dz,\qquad\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k.\]
+Chẳng hạn, tích phân $\int_Cy\,dx+z\,dy+x\,dz$ ở Ví dụ 6 có thể được viết thành $\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y,z)=y\mathbf i+z\mathbf j+x\mathbf k$.
+
+Một kết quả tương tự đúng với trường vectơ $\mathbf F$ trên $\mathbb R^2$:
+\[\int_C\mathbf F\cdot d\mathbf r=\int_C P\,dx+Q\,dy,\tag{14}\]
+trong đó $\mathbf F=P\mathbf i+Q\mathbf j$.
+
+\clearpage
+\subsection*{Bài tập §16.2}
+\group{1–8} Tính tích phân đường, trong đó $C$ là đường cong phẳng đã cho.
+\bt{1} $\displaystyle\int_Cy\,ds$; $C$: $x=t^2$, $y=2t$, $0\le t\le3$.
+\bt{2} $\displaystyle\int_C(x/y)\,ds$; $C$: $x=t^3$, $y=t^4$, $1\le t\le2$.
+\bt{3} $\displaystyle\int_Cxy^4\,ds$; $C$ là nửa phải của đường tròn $x^2+y^2=16$.
+\bt{4} $\displaystyle\int_Cxe^y\,ds$; $C$ là đoạn thẳng từ $(2,0)$ đến $(5,4)$.
+\bt{5} $\displaystyle\int_C(x^2y+\sin x)\,dy$; $C$ là cung parabola $y=x^2$ từ $(0,0)$ đến $(\pi,\pi^2)$.
+\bt{6} $\displaystyle\int_Ce^x\,dx$; $C$ là cung của đường cong $x=y^3$ từ $(-1,-1)$ đến $(1,1)$.
+\bt{7} $\displaystyle\int_C(x+2y)\,dx+x^2\,dy$.
+\fig[.45]{ex07}{Đường cong $C$ dùng cho Bài 7.}
+\bt{8} $\displaystyle\int_Cx^2\,dx+y^2\,dy$.
+\fig[.45]{ex08}{Đường cong $C$ dùng cho Bài 8.}
+
+\group{9–18} Tính tích phân đường, trong đó $C$ là đường cong trong không gian đã cho.
+\bt{9} $\displaystyle\int_Cx^2y\,ds$; $C$: $x=\cos t$, $y=\sin t$, $z=t$, $0\le t\le\pi/2$.
+\bt{10} $\displaystyle\int_Cy^2z\,ds$; $C$ là đoạn thẳng từ $(3,1,2)$ đến $(1,2,5)$.
+\bt{11} $\displaystyle\int_Cxe^{yz}\,ds$; $C$ là đoạn thẳng từ $(0,0,0)$ đến $(1,2,3)$.
+\bt{12} $\displaystyle\int_C(x^2+y^2+z^2)\,ds$; $C$: $x=t$, $y=\cos2t$, $z=\sin2t$, $0\le t\le2\pi$.
+\bt{13} $\displaystyle\int_Cxy e^{yz}\,dy$; $C$: $x=t$, $y=t^2$, $z=t^3$, $0\le t\le1$.
+\bt{14} $\displaystyle\int_Cye^z\,dz+x\ln x\,dy-y\,dx$; $C$: $x=e^t$, $y=2t$, $z=\ln t$, $1\le t\le2$.
+\bt{15} $\displaystyle\int_Cz\,dx+xy\,dy+y^2\,dz$; $C$: $x=\sin t$, $y=\cos t$, $z=\tan t$, $-\pi/4\le t\le\pi/4$.
+\bt{16} $\displaystyle\int_Cy\,dx+z\,dy+x\,dz$; $C$: $x=\sqrt t$, $y=t$, $z=t^2$, $1\le t\le4$.
+\bt{17} $\displaystyle\int_Cz^2\,dx+x^2\,dy+y^2\,dz$; $C$ là đoạn thẳng từ $(1,0,0)$ đến $(4,1,2)$.
+\bt{18} $\displaystyle\int_C(y+z)\,dx+(x+z)\,dy+(x+y)\,dz$; $C$ gồm các đoạn thẳng từ $(0,0,0)$ đến $(1,0,1)$ và từ $(1,0,1)$ đến $(0,1,2)$.
+
+\bt{19} Cho $\mathbf F$ là trường vectơ trong hình.
+
+(a) Nếu $C_1$ là đoạn thẳng đứng từ $(-3,-3)$ đến $(-3,3)$, hãy xác định $\int_{C_1}\mathbf F\cdot d\mathbf r$ là dương, âm hay bằng không.
+
+(b) Nếu $C_2$ là đường tròn bán kính 3, tâm tại gốc tọa độ, được định hướng ngược chiều kim đồng hồ, hãy xác định $\int_{C_2}\mathbf F\cdot d\mathbf r$ là dương, âm hay bằng không.
+\fig[.55]{ex19}{Trường vectơ dùng cho Bài 19.}
+\bt{20} Hình vẽ cho thấy một trường vectơ $\mathbf F$ và hai đường cong $C_1,C_2$. Các tích phân đường của $\mathbf F$ trên $C_1,C_2$ là dương, âm hay bằng không? Giải thích.
+\fig[.55]{ex20}{Trường vectơ và hai đường cong dùng cho Bài 20.}
+
+\group{21–24} Tính tích phân đường $\int_C\mathbf F\cdot d\mathbf r$, trong đó $C$ được cho bởi hàm vectơ $\mathbf r(t)$.
+\bt{21} $\mathbf F(x,y)=xy^2\mathbf i-x^2\mathbf j$; $\mathbf r(t)=t^3\mathbf i+t^2\mathbf j$, $0\le t\le1$.
+\bt{22} $\mathbf F(x,y,z)=(x+y^2)\mathbf i+xz\mathbf j+(y+z)\mathbf k$; $\mathbf r(t)=t^2\mathbf i+t^3\mathbf j-2t\mathbf k$, $0\le t\le2$.
+\bt{23} $\mathbf F(x,y,z)=\sin x\mathbf i+\cos y\mathbf j+xz\mathbf k$; $\mathbf r(t)=t^3\mathbf i-t^2\mathbf j+t\mathbf k$, $0\le t\le1$.
+\bt{24} $\mathbf F(x,y,z)=xz\mathbf i+z^3\mathbf j+y\mathbf k$; $\mathbf r(t)=e^t\mathbf i+e^{2t}\mathbf j+e^{-t}\mathbf k$, $-1\le t\le1$.
+
+\group{25–28} Dùng máy tính cầm tay hoặc máy tính để tính tích phân đường chính xác đến bốn chữ số thập phân.
+\bt{25} $\displaystyle\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y)=\sqrt{x+y}\mathbf i+(y/x)\mathbf j$ và $\mathbf r(t)=\sin^2t\mathbf i+\sin t\cos t\mathbf j$, $\pi/6\le t\le\pi/3$.
+\bt{26} $\displaystyle\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y,z)=yze^x\mathbf i+zxe^y\mathbf j+xye^z\mathbf k$ và $\mathbf r(t)=\sin t\mathbf i+\cos t\mathbf j+\tan t\mathbf k$, $0\le t\le\pi/4$.
+\bt{27} $\displaystyle\int_Cxy\arctan z\,ds$, trong đó $C$ có phương trình tham số $x=t^2$, $y=t^3$, $z=\sqrt t$, $1\le t\le2$.
+\bt{28} $\displaystyle\int_Cz\ln(x+y)\,ds$, trong đó $C$ có phương trình tham số $x=1+3t$, $y=2+t^2$, $z=t^4$, $-1\le t\le1$.
+
+\group{29–30} [Dùng phần mềm đồ thị] Dùng đồ thị của trường vectơ $\mathbf F$ và đường cong $C$ để dự đoán tích phân đường của $\mathbf F$ trên $C$ là dương, âm hay bằng không. Sau đó tính tích phân đường.
+\bt{29} $\mathbf F(x,y)=(x-y)\mathbf i+xy\mathbf j$; $C$ là cung của đường tròn $x^2+y^2=4$, đi ngược chiều kim đồng hồ từ $(2,0)$ đến $(0,-2)$.
+\bt{30} $\mathbf F(x,y)=\dfrac{x}{\sqrt{x^2+y^2}}\mathbf i+\dfrac{y}{\sqrt{x^2+y^2}}\mathbf j$; $C$ là parabola $y=1+x^2$ từ $(-1,2)$ đến $(1,2)$.
+\bt{31} (a) Tính tích phân đường $\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y)=e^{x-1}\mathbf i+xy\mathbf j$ và $C$ cho bởi $\mathbf r(t)=t^2\mathbf i+t^3\mathbf j$, $0\le t\le1$.
+
+(b) [Dùng phần mềm đồ thị] Minh họa phần (a) bằng cách vẽ $C$ và các vectơ của trường ứng với $t=0$, $1/\sqrt2$ và $1$, như ở Hình 14.
+\bt{32} (a) Tính tích phân đường $\int_C\mathbf F\cdot d\mathbf r$, trong đó $\mathbf F(x,y,z)=x\mathbf i-z\mathbf j+y\mathbf k$ và $C$ cho bởi $\mathbf r(t)=2t\mathbf i+3t\mathbf j-t^2\mathbf k$, $-1\le t\le1$.
+
+(b) [Dùng phần mềm đồ thị] Minh họa phần (a) bằng cách vẽ $C$ và các vectơ của trường ứng với $t=\pm1$ và $\pm\frac12$, như ở Hình 14.
+\bt{33} [Dùng hệ đại số máy tính] Tìm giá trị chính xác của $\int_Cx^3y^2z\,ds$, trong đó $C$ có phương trình tham số $x=e^{-t}\cos4t$, $y=e^{-t}\sin4t$, $z=e^{-t}$, $0\le t\le2\pi$.
+\bt{34} (a) Tìm công của trường lực $\mathbf F(x,y)=x^2\mathbf i+xy\mathbf j$ tác dụng lên một hạt đi một vòng quanh đường tròn $x^2+y^2=4$, theo hướng ngược chiều kim đồng hồ.
+
+(b) [Dùng phần mềm đồ thị] Vẽ trường lực và đường tròn trên cùng một màn hình. Dùng đồ thị để giải thích kết quả ở phần (a).
+\bt{35} Một sợi dây mảnh được uốn thành nửa đường tròn $x^2+y^2=4$, $x\ge0$. Nếu mật độ dài là hằng số $k$, hãy tìm khối lượng và khối tâm của dây.
+\bt{36} Một sợi dây mảnh có dạng phần nằm trong góc phần tư thứ nhất của đường tròn tâm tại gốc tọa độ, bán kính $a$. Nếu hàm mật độ là $\rho(x,y)=kxy$, hãy tìm khối lượng và khối tâm của dây.
+\bt{37} (a) Viết các công thức tương tự các Phương trình 4 cho khối tâm $(\bar x,\bar y,\bar z)$ của một sợi dây mảnh có dạng đường cong không gian $C$, nếu hàm mật độ của dây là $\rho(x,y,z)$.
+
+(b) Tìm khối tâm của một sợi dây có dạng đường xoắn ốc $x=2\sin t$, $y=2\cos t$, $z=3t$, $0\le t\le2\pi$, nếu mật độ là hằng số $k$.
+\bt{38} Tìm khối lượng và khối tâm của một sợi dây có dạng đường xoắn ốc $x=t$, $y=\cos t$, $z=\sin t$, $0\le t\le2\pi$, nếu mật độ tại mỗi điểm bằng bình phương khoảng cách từ điểm đó đến gốc tọa độ.
+\bt{39} Nếu một sợi dây có mật độ dài $\rho(x,y)$ nằm dọc theo đường cong phẳng $C$, các mômen quán tính của dây đối với trục $x$ và $y$ được định nghĩa là
+\[I_x=\int_Cy^2\rho(x,y)\,ds,\qquad I_y=\int_Cx^2\rho(x,y)\,ds.\]
+Tìm các mômen quán tính của sợi dây trong Ví dụ 3.
+\bt{40} Nếu một sợi dây có mật độ dài $\rho(x,y,z)$ nằm dọc theo đường cong không gian $C$, các mômen quán tính của dây đối với trục $x,y,z$ được định nghĩa là
+\[I_x=\int_C(y^2+z^2)\rho(x,y,z)\,ds,\]
+\[I_y=\int_C(x^2+z^2)\rho(x,y,z)\,ds,\qquad I_z=\int_C(x^2+y^2)\rho(x,y,z)\,ds.\]
+Tìm các mômen quán tính của sợi dây ở Bài 37(b).
+\bt{41} Tìm công của trường lực
+\[\mathbf F(x,y)=x\mathbf i+(y+2)\mathbf j\]
+khi di chuyển một vật dọc theo một cung cycloid
+\[\mathbf r(t)=(t-\sin t)\mathbf i+(1-\cos t)\mathbf j,\qquad0\le t\le2\pi.\]
+\bt{42} Tìm công của trường lực $\mathbf F(x,y)=x^2\mathbf i+ye^x\mathbf j$ tác dụng lên một hạt chuyển động dọc theo parabola $x=y^2+1$ từ $(1,0)$ đến $(2,1)$.
+\bt{43} Tìm công của trường lực
+\[\mathbf F(x,y,z)=\langle x^2-y^2,\,y^2-z^2,\,z^2-x^2\rangle\]
+tác dụng lên một hạt chuyển động dọc theo đoạn thẳng từ $(0,0,1)$ đến $(2,1,0)$.
+\bt{44} Lực do một điện tích ở gốc tọa độ tác dụng lên một hạt mang điện tại điểm $(x,y,z)$ có vectơ vị trí $\mathbf r=\langle x,y,z\rangle$ là $\mathbf F(\mathbf r)=K\mathbf r/|\mathbf r|^3$, trong đó $K$ là hằng số (xem Ví dụ 16.1.5). Tìm công khi hạt chuyển động theo đường thẳng từ $(2,0,0)$ đến $(2,1,5)$.
+\bt{45} Vị trí của một vật khối lượng $m$ tại thời điểm $t$ là $\mathbf r(t)=at^2\mathbf i+bt^3\mathbf j$, $0\le t\le1$.
+
+(a) Lực tác dụng lên vật tại thời điểm $t$ là gì?
+
+(b) Công của lực trong khoảng thời gian $0\le t\le1$ là bao nhiêu?
+\bt{46} Một vật khối lượng $m$ chuyển động với hàm vị trí $\mathbf r(t)=a\sin t\mathbf i+b\cos t\mathbf j+ct\mathbf k$, $0\le t\le\pi/2$. Tìm công tác dụng lên vật trong khoảng thời gian này.
+\bt{47} Một người có trọng lượng 160 lb mang một thùng sơn nặng 25 lb lên cầu thang xoắn ốc bao quanh một silo bán kính 20 ft. Nếu silo cao 90 ft và người đó đi đúng ba vòng trọn vẹn để lên tới đỉnh, người đó thực hiện công bao nhiêu để thắng trọng lực?
+\bt{48} Giả sử thùng sơn ở Bài 47 có một lỗ thủng, và 9 lb sơn rò rỉ đều khỏi thùng trong khi người đó đi lên. Công được thực hiện là bao nhiêu?
+\bt{49} (a) Chứng minh rằng một trường lực không đổi thực hiện công bằng không lên một hạt chuyển động đều một vòng quanh đường tròn $x^2+y^2=1$.
+
+(b) Điều này có còn đúng với trường lực $\mathbf F(\mathbf x)=k\mathbf x$, trong đó $k$ là hằng số và $\mathbf x=\langle x,y\rangle$, hay không?
+\bt{50} Đáy của một hàng rào tròn bán kính 10 m được cho bởi $x=10\cos t$, $y=10\sin t$. Chiều cao hàng rào tại vị trí $(x,y)$ cho bởi $h(x,y)=4+0{,}01(x^2-y^2)$, nên chiều cao thay đổi từ 3 m đến 5 m. Giả sử 1 L sơn phủ được $100\,\mathrm{m}^2$. Phác họa hàng rào và xác định lượng sơn cần dùng nếu sơn cả hai mặt hàng rào.
+\bt{51} Nếu $C$ là đường cong trơn cho bởi hàm vectơ $\mathbf r(t)$, $a\le t\le b$, và $\mathbf v$ là một vectơ không đổi, hãy chứng minh rằng
+\[\int_C\mathbf v\cdot d\mathbf r=\mathbf v\cdot[\mathbf r(b)-\mathbf r(a)].\]
+\bt{52} Nếu $C$ là đường cong trơn cho bởi hàm vectơ $\mathbf r(t)$, $a\le t\le b$, hãy chứng minh rằng
+\[\int_C\mathbf r\cdot d\mathbf r=\frac12[|\mathbf r(b)|^2-|\mathbf r(a)|^2].\]
+\bt{53} Một vật chuyển động dọc theo đường cong $C$ trong hình, từ $(1,2)$ đến $(9,8)$. Độ dài các vectơ trong trường lực $\mathbf F$ được đo bằng newton theo thang chia trên các trục. Ước lượng công của $\mathbf F$ tác dụng lên vật.
+\fig[.7]{ex53}{Đường cong và trường lực ở Bài 53; tọa độ trên các trục tính bằng mét.}
+\bt{54} Thực nghiệm cho thấy dòng điện không đổi $I$ trong một dây dẫn dài tạo ra một từ trường $\mathbf B$, tiếp xúc với mọi đường tròn nằm trong mặt phẳng vuông góc với dây và có tâm trên trục dây (như trong hình). Định luật Ampère liên hệ dòng điện với tác dụng từ của nó và phát biểu rằng
+\[\int_C\mathbf B\cdot d\mathbf r=\mu_0 I,\]
+trong đó $I$ là dòng điện tổng cộng đi qua một mặt bất kỳ có biên là đường cong kín $C$, còn $\mu_0$ là hằng số gọi là độ từ thẩm của chân không. Lấy $C$ là đường tròn bán kính $r$, hãy chứng minh rằng độ lớn $B=|\mathbf B|$ của từ trường tại khoảng cách $r$ tính từ tâm dây là
+\[B=\frac{\mu_0 I}{2\pi r}.\]
+\fig[.55]{ex54}{Từ trường quanh dây dẫn mang dòng điện ở Bài 54.}
+
+\end{document}

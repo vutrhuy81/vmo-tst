@@ -1,0 +1,334 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.3 — Định lý cơ bản}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.3 — Định lý cơ bản}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§16.3 — Định lý cơ bản của tích phân đường}
+Nhớ lại từ §5.3 rằng Phần 2 của Định lý cơ bản của giải tích có thể được viết là
+\[\int_a^b F'(x)\,dx=F(b)-F(a),\tag{1}\]
+trong đó $F'$ liên tục trên $[a,b]$. Phương trình 1 cho biết để tính tích phân xác định của $F'$ trên $[a,b]$, ta chỉ cần biết các giá trị của $F$ tại hai đầu mút $a,b$. Trong mục này, ta phát biểu một kết quả tương tự cho tích phân đường.
+
+\subsection*{Định lý cơ bản của tích phân đường}
+Nếu xem vectơ gradient $\nabla f$ của một hàm hai hoặc ba biến như một dạng đạo hàm của $f$, thì định lý sau có thể được xem là một phiên bản của Định lý cơ bản dành cho tích phân đường.
+
+\paragraph*{2. Định lý} Cho $C$ là đường cong trơn, cho bởi hàm vectơ $\mathbf r(t)$, $a\le t\le b$. Cho $f$ là hàm khả vi hai hoặc ba biến có vectơ gradient $\nabla f$ liên tục trên $C$. Khi đó
+\[\int_C\nabla f\cdot d\mathbf r=f(\mathbf r(b))-f(\mathbf r(a)).\]
+\textbf{Chú ý 1.} Định lý 2 cho biết ta có thể tính tích phân đường của một trường vectơ bảo toàn, tức trường gradient của hàm thế $f$, chỉ cần biết giá trị của $f$ tại các đầu mút của $C$. Thật vậy, định lý nói rằng tích phân đường của $\nabla f$ là độ biến thiên thuần của $f$. Nếu $f$ là hàm hai biến và $C$ là đường cong phẳng có điểm đầu $A(x_1,y_1)$ và điểm cuối $B(x_2,y_2)$, như ở Hình 1(a), thì
+\[\int_C\nabla f\cdot d\mathbf r=f(x_2,y_2)-f(x_1,y_1).\]
+Nếu $f$ là hàm ba biến và $C$ là đường cong không gian nối $A(x_1,y_1,z_1)$ với $B(x_2,y_2,z_2)$, như ở Hình 1(b), thì
+\[\int_C\nabla f\cdot d\mathbf r=f(x_2,y_2,z_2)-f(x_1,y_1,z_1).\]
+\fig[.46]{fig01}{Hình 1. Đường cong nối $A$ với $B$: (a) trong mặt phẳng; (b) trong không gian.}
+\textbf{Chú ý 2.} Với các giả thiết của Định lý 2, nếu $C_1,C_2$ là hai đường cong trơn có cùng điểm đầu và cùng điểm cuối, thì
+\[\int_{C_1}\nabla f\cdot d\mathbf r=\int_{C_2}\nabla f\cdot d\mathbf r.\]
+Ta chứng minh Định lý 2 trong trường hợp $f$ là hàm ba biến.
+
+\textit{Chứng minh Định lý 2.} Dùng Định nghĩa 16.2.13,
+\[\begin{aligned}
+\int_C\nabla f\cdot d\mathbf r&=\int_a^b\nabla f(\mathbf r(t))\cdot\mathbf r'(t)\,dt\\
+&=\int_a^b\left(\frac{\partial f}{\partial x}\frac{dx}{dt}+\frac{\partial f}{\partial y}\frac{dy}{dt}+\frac{\partial f}{\partial z}\frac{dz}{dt}\right)\,dt\\
+&=\int_a^b\frac{d}{dt}f(\mathbf r(t))\,dt\\
+&=f(\mathbf r(b))-f(\mathbf r(a)).
+\end{aligned}\]
+Đẳng thức thứ ba theo quy tắc dây chuyền; bước cuối theo Định lý cơ bản của giải tích (Phương trình 1).
+
+\textbf{Chú ý 3.} Mặc dù ta đã chứng minh Định lý 2 cho đường cong trơn, định lý cũng đúng với đường cong trơn từng khúc. Có thể thấy điều này bằng cách chia $C$ thành hữu hạn đường cong trơn rồi cộng các tích phân tương ứng.
+
+\ex{1} Tìm công của trường hấp dẫn
+\[\mathbf F(\mathbf x)=-\frac{mMG}{|\mathbf x|^3}\mathbf x\]
+khi di chuyển một hạt có khối lượng $m$ từ điểm $(3,4,12)$ đến điểm $(2,2,0)$ dọc theo một đường cong trơn từng khúc $C$ (xem Ví dụ 16.1.4).
+\sol Từ §16.1, ta biết $\mathbf F$ là trường vectơ bảo toàn; cụ thể, $\mathbf F=\nabla f$, trong đó
+\[f(x,y,z)=\frac{mMG}{\sqrt{x^2+y^2+z^2}}.\]
+Do đó, theo Định lý 2, công là
+\[\begin{aligned}
+W&=\int_C\mathbf F\cdot d\mathbf r=\int_C\nabla f\cdot d\mathbf r\\
+&=f(2,2,0)-f(3,4,12)\\
+&=\frac{mMG}{\sqrt{2^2+2^2}}-\frac{mMG}{\sqrt{3^2+4^2+12^2}}\\
+&=mMG\left(\frac1{2\sqrt2}-\frac1{13}\right).
+\end{aligned}\]
+
+\subsection*{Tính không phụ thuộc đường đi}
+Giả sử $C_1,C_2$ là hai đường cong trơn từng khúc, còn gọi là các đường đi, có cùng điểm đầu $A$ và điểm cuối $B$. Từ Ví dụ 16.2.4, ta biết nói chung $\int_{C_1}\mathbf F\cdot d\mathbf r\ne\int_{C_2}\mathbf F\cdot d\mathbf r$. Nhưng ở Chú ý 2, ta nhận thấy
+\[\int_{C_1}\nabla f\cdot d\mathbf r=\int_{C_2}\nabla f\cdot d\mathbf r\]
+mỗi khi $\nabla f$ liên tục (Hình 2). Nói cách khác, tích phân đường của trường vectơ bảo toàn chỉ phụ thuộc điểm đầu và điểm cuối của đường cong.
+\fig[.4]{fig02}{Hình 2. Tích phân của $\nabla f$ trên hai đường đi có cùng đầu mút bằng nhau.}
+Nói chung, nếu $\mathbf F$ là một trường vectơ liên tục có miền xác định $D$, ta nói tích phân đường $\int_C\mathbf F\cdot d\mathbf r$ \textbf{không phụ thuộc đường đi} nếu $\int_{C_1}\mathbf F\cdot d\mathbf r=\int_{C_2}\mathbf F\cdot d\mathbf r$ với mọi hai đường đi $C_1,C_2$ trong $D$ có cùng điểm đầu và cùng điểm cuối. Với thuật ngữ này, ta có thể nói các tích phân đường của trường vectơ bảo toàn không phụ thuộc đường đi.
+
+Một đường cong được gọi là \textbf{kín} nếu điểm cuối trùng với điểm đầu, tức là $\mathbf r(b)=\mathbf r(a)$ (Hình 3).
+\fig[.4]{fig03}{Hình 3. Một đường cong kín.}
+Nếu $\int_C\mathbf F\cdot d\mathbf r$ không phụ thuộc đường đi trong $D$ và $C$ là một đường đi kín bất kỳ trong $D$, ta chọn hai điểm $A,B$ trên $C$ và xem $C$ gồm đường đi $C_1$ từ $A$ đến $B$, tiếp theo là đường đi $C_2$ từ $B$ về $A$ (Hình 4).
+\fig[.42]{fig04}{Hình 4. Phân chia đường đi kín thành $C_1$ và $C_2$.}
+Khi đó
+\[\int_C\mathbf F\cdot d\mathbf r=\int_{C_1}\mathbf F\cdot d\mathbf r+\int_{C_2}\mathbf F\cdot d\mathbf r=\int_{C_1}\mathbf F\cdot d\mathbf r-\int_{-C_2}\mathbf F\cdot d\mathbf r=0,\]
+vì $C_1$ và $-C_2$ có cùng điểm đầu và điểm cuối.
+
+Ngược lại, nếu $\int_C\mathbf F\cdot d\mathbf r=0$ với mọi đường đi kín $C$ trong $D$, ta chứng minh tính không phụ thuộc đường đi như sau. Chọn hai đường đi bất kỳ $C_1,C_2$ từ $A$ đến $B$ trong $D$, rồi định nghĩa $C$ là đường cong gồm $C_1$ tiếp theo bởi $-C_2$. Khi đó
+\[0=\int_C\mathbf F\cdot d\mathbf r=\int_{C_1}\mathbf F\cdot d\mathbf r+\int_{-C_2}\mathbf F\cdot d\mathbf r=\int_{C_1}\mathbf F\cdot d\mathbf r-\int_{C_2}\mathbf F\cdot d\mathbf r,\]
+nên $\int_{C_1}\mathbf F\cdot d\mathbf r=\int_{C_2}\mathbf F\cdot d\mathbf r$. Như vậy, ta đã chứng minh định lý sau.
+
+\paragraph*{3. Định lý} $\int_C\mathbf F\cdot d\mathbf r$ không phụ thuộc đường đi trong $D$ khi và chỉ khi $\int_C\mathbf F\cdot d\mathbf r=0$ với mọi đường đi kín $C$ trong $D$.
+
+Vì tích phân đường của mọi trường vectơ bảo toàn $\mathbf F$ không phụ thuộc đường đi, nên $\int_C\mathbf F\cdot d\mathbf r=0$ trên mọi đường đi kín. Ý nghĩa vật lý là công của một trường lực bảo toàn, chẳng hạn trường hấp dẫn hoặc điện trường ở §16.1, khi di chuyển một vật quanh một đường đi kín bằng 0.
+
+Định lý tiếp theo nói rằng những trường vectơ có tích phân không phụ thuộc đường đi chính là các trường bảo toàn. Định lý được phát biểu và chứng minh cho đường cong phẳng, nhưng cũng có phiên bản tương tự cho đường cong không gian. Ta giả sử $D$ là \textbf{mở}, nghĩa là với mọi điểm $P$ trong $D$, tồn tại một hình tròn tâm $P$ nằm hoàn toàn trong $D$. Vì vậy, $D$ không chứa điểm biên nào của nó. Ngoài ra, ta giả sử $D$ \textbf{liên thông}: mọi hai điểm trong $D$ đều có thể được nối bằng một đường đi nằm trong $D$.
+
+\paragraph*{4. Định lý} Giả sử $\mathbf F$ là một trường vectơ liên tục trên một miền mở liên thông $D$. Nếu $\int_C\mathbf F\cdot d\mathbf r$ không phụ thuộc đường đi trong $D$, thì $\mathbf F$ là trường vectơ bảo toàn trên $D$; nghĩa là tồn tại một hàm $f$ sao cho $\nabla f=\mathbf F$.
+
+\textit{Chứng minh.} Cho $A(a,b)$ là một điểm cố định trong $D$. Ta xây dựng hàm thế $f$ cần tìm bằng định nghĩa
+\[f(x,y)=\int_{(a,b)}^{(x,y)}\mathbf F\cdot d\mathbf r\]
+cho mọi điểm $(x,y)$ trong $D$. Vì tích phân không phụ thuộc đường đi, nên việc chọn đường đi $C$ từ $(a,b)$ đến $(x,y)$ để tính $f(x,y)$ không quan trọng. Vì $D$ mở, tồn tại một hình tròn nằm trong $D$, tâm tại $(x,y)$. Chọn một điểm $(x_1,y)$ bất kỳ trong hình tròn với $x_1<x$, rồi cho $C$ gồm một đường đi $C_1$ từ $(a,b)$ đến $(x_1,y)$, tiếp theo là đoạn thẳng nằm ngang $C_2$ từ $(x_1,y)$ đến $(x,y)$ (Hình 5).
+\fig[.5]{fig05}{Hình 5. Chọn đoạn thẳng nằm ngang $C_2$ trong miền $D$.}
+Khi đó
+\[f(x,y)=\int_{C_1}\mathbf F\cdot d\mathbf r+\int_{C_2}\mathbf F\cdot d\mathbf r=\int_{(a,b)}^{(x_1,y)}\mathbf F\cdot d\mathbf r+\int_{C_2}\mathbf F\cdot d\mathbf r.\]
+Tích phân thứ nhất không phụ thuộc $x$, nên
+\[\frac{\partial}{\partial x}f(x,y)=0+\frac{\partial}{\partial x}\int_{C_2}\mathbf F\cdot d\mathbf r.\]
+Viết $\mathbf F=P\mathbf i+Q\mathbf j$, ta có $\int_{C_2}\mathbf F\cdot d\mathbf r=\int_{C_2}P\,dx+Q\,dy$. Trên $C_2$, $y$ không đổi nên $dy=0$. Lấy $t$ làm tham số, $x_1\le t\le x$, ta có
+\[\frac{\partial}{\partial x}f(x,y)=\frac{\partial}{\partial x}\int_{C_2}P\,dx+Q\,dy=\frac{\partial}{\partial x}\int_{x_1}^xP(t,y)\,dt=P(x,y),\]
+theo Phần 1 của Định lý cơ bản của giải tích (xem §5.3). Một lập luận tương tự với đoạn thẳng đứng (Hình 6) cho thấy
+\[\frac{\partial}{\partial y}f(x,y)=\frac{\partial}{\partial y}\int_{C_2}P\,dx+Q\,dy=\frac{\partial}{\partial y}\int_{y_1}^yQ(x,t)\,dt=Q(x,y).\]
+\fig[.5]{fig06}{Hình 6. Chọn đoạn thẳng đứng $C_2$ trong miền $D$.}
+Vậy
+\[\mathbf F=P\mathbf i+Q\mathbf j=\frac{\partial f}{\partial x}\mathbf i+\frac{\partial f}{\partial y}\mathbf j=\nabla f,\]
+nghĩa là $\mathbf F$ bảo toàn.
+
+\subsection*{Trường vectơ bảo toàn và hàm thế}
+Vẫn còn câu hỏi: làm thế nào để xác định một trường vectơ $\mathbf F$ có bảo toàn hay không? Nếu biết $\mathbf F$ bảo toàn, làm thế nào tìm một hàm thế $f$?
+
+Giả sử đã biết $\mathbf F=P\mathbf i+Q\mathbf j$ bảo toàn, trong đó $P,Q$ có các đạo hàm riêng cấp một liên tục. Khi đó tồn tại một hàm $f$ sao cho $\mathbf F=\nabla f$, tức là
+\[P=\frac{\partial f}{\partial x},\qquad Q=\frac{\partial f}{\partial y}.\]
+Do đó, theo định lý Clairaut,
+\[\frac{\partial P}{\partial y}=\frac{\partial^2f}{\partial y\,\partial x}=\frac{\partial^2f}{\partial x\,\partial y}=\frac{\partial Q}{\partial x}.\]
+\paragraph*{5. Định lý} Nếu $\mathbf F(x,y)=P(x,y)\mathbf i+Q(x,y)\mathbf j$ là một trường vectơ bảo toàn, trong đó $P,Q$ có các đạo hàm riêng cấp một liên tục trên miền $D$, thì trên toàn bộ $D$ ta có
+\[\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}.\]
+Mệnh đề đảo của Định lý 5 chỉ đúng với một loại miền đặc biệt. Để giải thích điều này, trước hết cần khái niệm \textbf{đường cong đơn}: đường cong không tự cắt ở bất kỳ đâu giữa hai đầu mút. Xem Hình 7; đối với đường cong đơn kín, $\mathbf r(a)=\mathbf r(b)$, nhưng $\mathbf r(t_1)\ne\mathbf r(t_2)$ khi $a<t_1<t_2<b$.
+\fig[.55]{fig07}{Hình 7. Các loại đường cong, theo thứ tự trên trái, trên phải, dưới trái, dưới phải: đơn không kín; không đơn không kín; đơn kín; không đơn kín.}
+Trong Định lý 4, ta cần miền mở liên thông. Định lý tiếp theo cần một điều kiện mạnh hơn. Một \textbf{miền đơn liên} trong mặt phẳng là miền liên thông $D$ sao cho mọi đường cong đơn kín trong $D$ chỉ bao quanh những điểm thuộc $D$. Từ Hình 8, có thể thấy một cách trực giác rằng miền đơn liên không có lỗ và không thể gồm hai phần rời nhau.
+\fig[.9]{fig08}{Hình 8. Bên trái: miền đơn liên; bên phải: các miền không đơn liên.}
+Với khái niệm miền đơn liên, ta có thể phát biểu một mệnh đề đảo bộ phận của Định lý 5, cung cấp phương pháp thuận tiện để kiểm tra tính bảo toàn của trường vectơ trên $\mathbb R^2$. Chứng minh sẽ được phác thảo ở §16.4 như một hệ quả của định lý Green.
+
+\paragraph*{6. Định lý} Cho $\mathbf F=P\mathbf i+Q\mathbf j$ là một trường vectơ trên miền mở đơn liên $D$. Giả sử $P,Q$ có các đạo hàm riêng cấp một liên tục và
+\[\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}\quad\text{trên toàn bộ }D.\]
+Khi đó $\mathbf F$ bảo toàn.
+
+\ex{2} Xác định trường vectơ đã cho có bảo toàn hay không.
+
+(a) $\mathbf F(x,y)=(x-y)\mathbf i+(x-2)\mathbf j$.
+
+(b) $\mathbf F(x,y)=(3+2xy)\mathbf i+(x^2-3y^2)\mathbf j$.
+\sol (a) Đặt $P(x,y)=x-y$ và $Q(x,y)=x-2$. Khi đó
+\[\frac{\partial P}{\partial y}=-1,\qquad\frac{\partial Q}{\partial x}=1.\]
+Vì $\partial P/\partial y\ne\partial Q/\partial x$, theo Định lý 5, $\mathbf F$ không bảo toàn.
+
+(b) Đặt $P(x,y)=3+2xy$ và $Q(x,y)=x^2-3y^2$. Khi đó
+\[\frac{\partial P}{\partial y}=2x=\frac{\partial Q}{\partial x}.\]
+Ngoài ra, miền xác định của $\mathbf F$ là toàn bộ mặt phẳng $D=\mathbb R^2$, vốn mở và đơn liên. Vì thế có thể áp dụng Định lý 6 và kết luận $\mathbf F$ bảo toàn.
+
+Hình 9 và Hình 10 lần lượt cho thấy các trường vectơ ở Ví dụ 2(a) và 2(b). Trong Hình 9, những vectơ có điểm đầu trên đường cong kín $C$ dường như đều hướng gần cùng chiều với $C$. Do đó, có vẻ $\int_C\mathbf F\cdot d\mathbf r>0$, nên $\mathbf F$ không bảo toàn. Phép tính ở Ví dụ 2(a) xác nhận nhận xét này. Trong Hình 10, một số vectơ gần các đường cong $C_1,C_2$ hướng gần cùng chiều với các đường cong, trong khi những vectơ khác hướng ngược lại. Vì vậy, có vẻ hợp lý khi các tích phân đường trên mọi đường đi kín đều bằng 0. Ví dụ 2(b) cho thấy $\mathbf F$ thực sự bảo toàn.
+\fig[.44]{fig09}{Hình 9. Trường vectơ không bảo toàn ở Ví dụ 2(a).}
+\fig[.44]{fig10}{Hình 10. Trường vectơ bảo toàn ở Ví dụ 2(b).}
+Trong Ví dụ 2(b), Định lý 6 cho biết $\mathbf F$ bảo toàn nhưng chưa cho cách tìm hàm thế $f$ sao cho $\mathbf F=\nabla f$. Chứng minh Định lý 4 gợi ý cách tìm $f$. Ta lấy nguyên hàm theo từng biến như ở ví dụ sau.
+
+\ex{3} Nếu $\mathbf F(x,y)=(3+2xy)\mathbf i+(x^2-3y^2)\mathbf j$, hãy tìm một hàm $f$ sao cho $\mathbf F=\nabla f$.
+\sol Từ Ví dụ 2(b), $\mathbf F$ bảo toàn nên tồn tại hàm $f$ với $\nabla f=\mathbf F$, tức là
+\[f_x(x,y)=3+2xy,\tag{7}\]
+\[f_y(x,y)=x^2-3y^2.\tag{8}\]
+Lấy nguyên hàm (7) theo $x$, ta được
+\[f(x,y)=3x+x^2y+g(y).\tag{9}\]
+Chú ý rằng hằng số tích phân là hằng số đối với $x$, tức là một hàm của $y$, được ký hiệu $g(y)$. Tiếp theo, lấy đạo hàm hai vế của (9) theo $y$:
+\[f_y(x,y)=x^2+g'(y).\tag{10}\]
+So sánh (8) và (10), ta thấy $g'(y)=-3y^2$. Lấy nguyên hàm theo $y$,
+\[g(y)=-y^3+K,\]
+trong đó $K$ là hằng số. Thay vào (9), ta được hàm thế cần tìm:
+\[f(x,y)=3x+x^2y-y^3+K.\]
+
+\ex{4} Tính tích phân đường $\int_C\mathbf F\cdot d\mathbf r$, trong đó
+\[\mathbf F(x,y)=(3+2xy)\mathbf i+(x^2-3y^2)\mathbf j\]
+và $C$ được cho bởi
+\[\mathbf r(t)=e^t\sin t\mathbf i+e^t\cos t\mathbf j,\qquad0\le t\le\pi.\]
+\textit{Lời giải 1.} Từ Ví dụ 2(b), $\mathbf F$ bảo toàn nên ta có thể dùng Định lý 2. Trong Ví dụ 3, ta tìm được một hàm thế là $f(x,y)=3x+x^2y-y^3$, chọn $K=0$. Theo Định lý 2, chỉ cần biết điểm đầu và điểm cuối của $C$, tức $\mathbf r(0)=(0,1)$ và $\mathbf r(\pi)=(0,-e^\pi)$. Khi đó
+\[\begin{aligned}
+\int_C\mathbf F\cdot d\mathbf r&=\int_C\nabla f\cdot d\mathbf r=f(0,-e^\pi)-f(0,1)\\
+&=e^{3\pi}-(-1)=e^{3\pi}+1.
+\end{aligned}\]
+Phương pháp này ngắn hơn nhiều so với cách tính trực tiếp tích phân đường đã học ở §16.2.
+
+\textit{Lời giải 2.} Vì $\mathbf F$ bảo toàn, tích phân $\int_C\mathbf F\cdot d\mathbf r$ không phụ thuộc đường đi. Thay $C$ bằng đường cong đơn giản hơn $C_1$ có cùng điểm đầu và điểm cuối. Chọn $C_1$ là đoạn thẳng từ $(0,1)$ đến $(0,-e^\pi)$ như ở Hình 11. Khi đó $C_1$ được biểu diễn bởi
+\[\mathbf r(t)=-t\mathbf j,\qquad-1\le t\le e^\pi,\]
+và
+\[\begin{aligned}
+\int_C\mathbf F\cdot d\mathbf r&=\int_{C_1}\mathbf F\cdot d\mathbf r=\int_{-1}^{e^\pi}\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\\
+&=\int_{-1}^{e^\pi}(3\mathbf i-3t^2\mathbf j)\cdot(-\mathbf j)\,dt\\
+&=\int_{-1}^{e^\pi}3t^2\,dt=\left[t^3\right]_{-1}^{e^\pi}=e^{3\pi}+1.
+\end{aligned}\]
+\fig[.46]{fig11}{Hình 11. Thay đường cong $C$ bằng đoạn thẳng $C_1$ có cùng đầu mút.}
+Một tiêu chuẩn xác định trường vectơ trên $\mathbb R^3$ có bảo toàn hay không được cho ở §16.5. Trong khi đó, ví dụ tiếp theo cho thấy kỹ thuật tìm hàm thế tương tự như đối với trường vectơ trên $\mathbb R^2$.
+
+\ex{5} Nếu $\mathbf F(x,y,z)=y^2\mathbf i+(2xy+e^{3z})\mathbf j+3ye^{3z}\mathbf k$, hãy tìm hàm $f$ sao cho $\nabla f=\mathbf F$.
+\sol Nếu tồn tại hàm $f$ như vậy thì
+\[f_x(x,y,z)=y^2,\tag{11}\]
+\[f_y(x,y,z)=2xy+e^{3z},\tag{12}\]
+\[f_z(x,y,z)=3ye^{3z}.\tag{13}\]
+Lấy nguyên hàm (11) theo $x$, ta được
+\[f(x,y,z)=xy^2+g(y,z),\tag{14}\]
+trong đó $g(y,z)$ là hằng số đối với $x$. Lấy đạo hàm (14) theo $y$,
+\[f_y(x,y,z)=2xy+g_y(y,z).\]
+So sánh với (12), ta được $g_y(y,z)=e^{3z}$. Vì vậy $g(y,z)=ye^{3z}+h(z)$, và có thể viết lại (14) thành
+\[f(x,y,z)=xy^2+ye^{3z}+h(z).\]
+Cuối cùng, lấy đạo hàm theo $z$ rồi so sánh với (13), ta thu được $h'(z)=0$, nên $h(z)=K$, một hằng số. Hàm cần tìm là
+\[f(x,y,z)=xy^2+ye^{3z}+K.\]
+Dễ kiểm tra rằng $\nabla f=\mathbf F$.
+
+\subsection*{Bảo toàn năng lượng}
+Áp dụng các ý tưởng trong chương này cho một trường lực liên tục $\mathbf F$ làm một vật chuyển động dọc theo đường đi $C$ cho bởi $\mathbf r(t)$, $a\le t\le b$, trong đó $\mathbf r(a)=A$ là điểm đầu và $\mathbf r(b)=B$ là điểm cuối. Theo định luật II Newton (xem §13.4), lực $\mathbf F(\mathbf r(t))$ tại một điểm trên $C$ liên hệ với gia tốc $\mathbf a(t)=\mathbf r''(t)$ bởi
+\[\mathbf F(\mathbf r(t))=m\mathbf r''(t).\]
+Do đó công của lực tác dụng lên vật là
+\[\begin{aligned}
+W&=\int_C\mathbf F\cdot d\mathbf r=\int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\\
+&=\int_a^b m\mathbf r''(t)\cdot\mathbf r'(t)\,dt\\
+&=\frac m2\int_a^b\frac d{dt}[\mathbf r'(t)\cdot\mathbf r'(t)]\,dt\\
+&=\frac m2\int_a^b\frac d{dt}|\mathbf r'(t)|^2\,dt=\frac m2[|\mathbf r'(t)|^2]_a^b\\
+&=\frac m2\big(|\mathbf r'(b)|^2-|\mathbf r'(a)|^2\big).
+\end{aligned}\]
+Bước thứ ba theo Công thức 4 của Định lý 13.2.3; bước tính tích phân theo Định lý cơ bản của giải tích. Vì vậy,
+\[W=\frac12m|\mathbf v(b)|^2-\frac12m|\mathbf v(a)|^2,\tag{15}\]
+trong đó $\mathbf v=\mathbf r'$ là vận tốc.
+
+Đại lượng $\frac12m|\mathbf v(t)|^2$, tức một nửa khối lượng nhân với bình phương tốc độ, được gọi là \textbf{động năng} của vật. Do đó, Phương trình 15 có thể viết lại thành
+\[W=K(B)-K(A),\tag{16}\]
+nghĩa là công của trường lực dọc theo $C$ bằng độ biến thiên động năng tại các đầu mút của $C$.
+
+Bây giờ giả sử thêm rằng $\mathbf F$ là trường lực bảo toàn, tức $\mathbf F=\nabla f$. Trong vật lý, \textbf{thế năng} của vật tại điểm $(x,y,z)$ được định nghĩa là $P(x,y,z)=-f(x,y,z)$, nên $\mathbf F=-\nabla P$. Theo Định lý 2,
+\[\begin{aligned}
+W&=\int_C\mathbf F\cdot d\mathbf r=-\int_C\nabla P\cdot d\mathbf r\\
+&=-[P(\mathbf r(b))-P(\mathbf r(a))]=P(A)-P(B).
+\end{aligned}\]
+So sánh với Phương trình 16, ta thấy
+\[P(A)+K(A)=P(B)+K(B).\]
+Điều này nói rằng nếu một vật chuyển động từ $A$ đến $B$ dưới tác dụng của trường lực bảo toàn thì tổng thế năng và động năng của nó không đổi. Đây là \textbf{định luật bảo toàn năng lượng}, và cũng là lý do trường vectơ được gọi là bảo toàn.
+
+\clearpage
+\subsection*{Bài tập §16.3}
+\bt{1} Hình vẽ cho thấy một đường cong $C$ và bản đồ đường mức của một hàm $f$ có gradient liên tục. Tìm $\displaystyle\int_C\nabla f\cdot d\mathbf r$.
+\fig[.65]{ex01}{Đường cong và bản đồ đường mức dùng cho Bài 1.}
+\bt{2} Bảng giá trị của một hàm $f$ có gradient liên tục được cho dưới đây. Tìm $\displaystyle\int_C\nabla f\cdot d\mathbf r$, trong đó $C$ có phương trình tham số
+\[x=t^2+1,\qquad y=t^3+t,\qquad0\le t\le1.\]
+\begin{center}\begin{tabular}{c|ccc}\toprule
+$x\backslash y$ & $0$ & $1$ & $2$\\\midrule
+$0$ & $1$ & $6$ & $4$\\
+$1$ & $3$ & $5$ & $7$\\
+$2$ & $8$ & $2$ & $9$\\\bottomrule
+\end{tabular}\end{center}
+
+\group{3–10} Xác định $\mathbf F$ có phải là một trường vectơ bảo toàn hay không. Nếu có, tìm một hàm $f$ sao cho $\mathbf F=\nabla f$.
+\bt{3} $\mathbf F(x,y)=(xy+y^2)\mathbf i+(x^2+2xy)\mathbf j$.
+\bt{4} $\mathbf F(x,y)=(y^2-2x)\mathbf i+2xy\mathbf j$.
+\bt{5} $\mathbf F(x,y)=y^2e^{xy}\mathbf i+(1+xy)e^{xy}\mathbf j$.
+\bt{6} $\mathbf F(x,y)=ye^x\mathbf i+(e^x+e^y)\mathbf j$.
+\bt{7} $\mathbf F(x,y)=(ye^x+\sin y)\mathbf i+(e^x+x\cos y)\mathbf j$.
+\bt{8} $\mathbf F(x,y)=(2xy+y^{-2})\mathbf i+(x^2-2xy^{-3})\mathbf j$, $y>0$.
+\bt{9} $\mathbf F(x,y)=(y^2\cos x+\cos y)\mathbf i+(2y\sin x-x\sin y)\mathbf j$.
+\bt{10} $\mathbf F(x,y)=(\ln y+y/x)\mathbf i+(\ln x+x/y)\mathbf j$.
+
+\bt{11} Hình vẽ cho thấy trường vectơ $\mathbf F(x,y)=\langle2xy,x^2\rangle$ và ba đường cong cùng bắt đầu tại $(1,2)$ và kết thúc tại $(3,2)$.
+
+(a) Giải thích tại sao $\int_C\mathbf F\cdot d\mathbf r$ có cùng giá trị trên cả ba đường cong.
+
+(b) Giá trị chung đó là bao nhiêu?
+\fig[.6]{ex11}{Trường vectơ và ba đường cong dùng cho Bài 11.}
+\bt{12} Tính $\int_C\mathbf F\cdot d\mathbf r$ đối với trường vectơ $\mathbf F(x,y)=2xy\mathbf i+(x^2+\sin y)\mathbf j$ và đường cong $C$ trong hình, ở mỗi trường hợp (a), (b).
+\fig[.85]{ex12}{Hai đường cong dùng cho Bài 12(a), (b).}
+\bt{13} Cho $\mathbf F(x,y)=(3x^2+y^2)\mathbf i+2xy\mathbf j$ và $C$ là đường cong trong hình.
+\fig[.55]{ex13}{Đường cong $C$ dùng cho Bài 13.}
+(a) Tính trực tiếp $\int_C\mathbf F\cdot d\mathbf r$.
+
+(b) Chứng minh $\mathbf F$ bảo toàn và tìm hàm $f$ sao cho $\mathbf F=\nabla f$.
+
+(c) Tính $\int_C\mathbf F\cdot d\mathbf r$ bằng Định lý 2.
+
+(d) Tính $\int_C\mathbf F\cdot d\mathbf r$ bằng cách trước hết thay $C$ bằng một đường cong đơn giản hơn, có cùng điểm đầu và điểm cuối.
+
+\group{14–15} Cho trường vectơ $\mathbf F$ và đường cong $C$.
+
+(a) Chứng minh $\mathbf F$ bảo toàn và tìm một hàm thế $f$.
+
+(b) Tính $\int_C\mathbf F\cdot d\mathbf r$ bằng Định lý 2.
+
+(c) Tính $\int_C\mathbf F\cdot d\mathbf r$ bằng cách trước hết thay $C$ bằng đoạn thẳng có cùng điểm đầu và điểm cuối.
+\bt{14} $\mathbf F(x,y)=\langle\sin y+e^x,x\cos y\rangle$; $C$: $x=t$, $y=t(3-t)$, $0\le t\le3$.
+\bt{15} $\mathbf F(x,y)=\langle ye^{xy},xe^{xy}\rangle$; $C$: $x=\sin(\pi t/2)$, $y=e^{t-1}(1-\cos\pi t)$, $0\le t\le1$.
+\bt{16} Tính $\int_C\nabla f\cdot d\mathbf r$, trong đó $f(x,y,z)=xy^2z+x^2$ và $C$ là đường cong $x=t^2$, $y=e^{t^2-1}$, $z=t^2+t$, $-1\le t\le1$.
+
+\group{17–24} (a) Tìm hàm $f$ sao cho $\mathbf F=\nabla f$ và (b) dùng phần (a) để tính $\int_C\mathbf F\cdot d\mathbf r$ dọc theo đường cong $C$ đã cho.
+\bt{17} $\mathbf F(x,y)=\langle2x,4y\rangle$; $C$ là cung parabola $x=y^2$ từ $(4,-2)$ đến $(1,1)$.
+\bt{18} $\mathbf F(x,y)=(3+2xy^2)\mathbf i+2x^2y\mathbf j$; $C$ là cung hyperbol $y=1/x$ từ $(1,1)$ đến $(4,\frac14)$.
+\bt{19} $\mathbf F(x,y)=x^2y^3\mathbf i+x^3y^2\mathbf j$; $C$: $\mathbf r(t)=\langle t^3-2t,t^3+2t\rangle$, $0\le t\le1$.
+\bt{20} $\mathbf F(x,y)=(1+xy)e^{xy}\mathbf i+x^2e^{xy}\mathbf j$; $C$: $\mathbf r(t)=\cos t\mathbf i+2\sin t\mathbf j$, $0\le t\le\pi/2$.
+\bt{21} $\mathbf F(x,y,z)=2xy\mathbf i+(x^2+2yz)\mathbf j+y^2\mathbf k$; $C$ là đoạn thẳng từ $(2,-3,1)$ đến $(-5,1,2)$.
+\bt{22} $\mathbf F(x,y,z)=(y^2z+2xz^2)\mathbf i+2xyz\mathbf j+(xy^2+2x^2z)\mathbf k$; $C$: $x=\sqrt t$, $y=t+1$, $z=t^2$, $0\le t\le1$.
+\bt{23} $\mathbf F(x,y,z)=yze^{xz}\mathbf i+e^{xz}\mathbf j+xye^{xz}\mathbf k$; $C$: $\mathbf r(t)=(t^2+1)\mathbf i+(t^2-1)\mathbf j+(t^2-2t)\mathbf k$, $0\le t\le2$.
+\bt{24} $\mathbf F(x,y,z)=\sin y\mathbf i+(x\cos y+\cos z)\mathbf j-y\sin z\mathbf k$; $C$: $\mathbf r(t)=\sin t\mathbf i+t\mathbf j+2t\mathbf k$, $0\le t\le\pi/2$.
+
+\group{25–26} Chứng minh tích phân đường không phụ thuộc đường đi và tính tích phân.
+\bt{25} $\displaystyle\int_C2xe^{-y}\,dx+(2y-x^2e^{-y})\,dy$; $C$ là đường đi bất kỳ từ $(1,0)$ đến $(2,1)$.
+\bt{26} $\displaystyle\int_C\sin y\,dx+(x\cos y-\sin y)\,dy$; $C$ là đường đi bất kỳ từ $(2,0)$ đến $(1,\pi)$.
+\bt{27} Giả sử bạn được yêu cầu xác định đường cong đòi hỏi ít công nhất để một trường lực $\mathbf F$ di chuyển một hạt từ điểm này đến điểm khác. Bạn quyết định trước hết kiểm tra $\mathbf F$ có bảo toàn hay không, và kết quả cho thấy trường thực sự bảo toàn. Bạn sẽ trả lời yêu cầu đó như thế nào?
+\bt{28} Giả sử một thí nghiệm xác định rằng công cần để trường lực $\mathbf F$ di chuyển một hạt từ $(1,2)$ đến $(5,-3)$ dọc theo đường cong $C_1$ là $1{,}2\,\mathrm J$, còn công của $\mathbf F$ khi di chuyển hạt dọc theo đường cong khác $C_2$ giữa cùng hai điểm là $1{,}4\,\mathrm J$. Bạn có thể kết luận gì về $\mathbf F$? Vì sao?
+\group{29–30} Tìm công của trường lực $\mathbf F$ khi di chuyển một vật từ $P$ đến $Q$.
+\bt{29} $\mathbf F(x,y)=x^3\mathbf i+y^3\mathbf j$; $P(1,0)$, $Q(2,2)$.
+\bt{30} $\mathbf F(x,y)=(2x+y)\mathbf i+x\mathbf j$; $P(1,1)$, $Q(4,3)$.
+\group{31–32} Trường vectơ trong hình có bảo toàn hay không? Giải thích.
+\bt{31}
+\fig[.45]{ex31}{Trường vectơ ở Bài 31.}
+\bt{32}
+\fig[.45]{ex32}{Trường vectơ ở Bài 32.}
+\bt{33} [Dùng phần mềm đồ thị] Nếu $\mathbf F(x,y)=\sin y\mathbf i+(1+x\cos y)\mathbf j$, hãy dùng đồ thị để dự đoán $\mathbf F$ có bảo toàn hay không. Sau đó xác định dự đoán của bạn có đúng hay không.
+\bt{34} Cho $\mathbf F=\nabla f$, trong đó $f(x,y)=\sin(x-2y)$. Tìm các đường cong $C_1,C_2$ không kín và thỏa mãn các đẳng thức sau.
+
+(a) $\displaystyle\int_{C_1}\mathbf F\cdot d\mathbf r=0$.
+
+(b) $\displaystyle\int_{C_2}\mathbf F\cdot d\mathbf r=1$.
+\bt{35} Chứng minh rằng nếu trường vectơ $\mathbf F=P\mathbf i+Q\mathbf j+R\mathbf k$ bảo toàn và $P,Q,R$ có các đạo hàm riêng cấp một liên tục, thì
+\[\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x},\qquad\frac{\partial P}{\partial z}=\frac{\partial R}{\partial x},\qquad\frac{\partial Q}{\partial z}=\frac{\partial R}{\partial y}.\]
+\bt{36} Dùng Bài 35 để chứng minh tích phân đường $\int_Cy\,dx+x\,dy+xyz\,dz$ phụ thuộc đường đi.
+\group{37–40} Xác định tập đã cho có (a) mở, (b) liên thông, và (c) đơn liên hay không.
+\bt{37} $\{(x,y)\mid0<y<3\}$.
+\bt{38} $\{(x,y)\mid1<|x|<2\}$.
+\bt{39} $\{(x,y)\mid1\le x^2+y^2\le4,\ y\ge0\}$.
+\bt{40} $\{(x,y)\mid(x,y)\ne(2,3)\}$.
+\bt{41} Cho $\mathbf F(x,y)=\dfrac{-y\mathbf i+x\mathbf j}{x^2+y^2}$.
+
+(a) Chứng minh $\partial P/\partial y=\partial Q/\partial x$.
+
+(b) Chứng minh $\int_C\mathbf F\cdot d\mathbf r$ phụ thuộc đường đi. [\textit{Gợi ý:} Tính $\int_{C_1}\mathbf F\cdot d\mathbf r$ và $\int_{C_2}\mathbf F\cdot d\mathbf r$, trong đó $C_1,C_2$ là nửa trên và nửa dưới của đường tròn $x^2+y^2=1$, đi từ $(1,0)$ đến $(-1,0)$.] Điều này có mâu thuẫn với Định lý 6 không?
+\bt{42} \textbf{Trường nghịch đảo bình phương.} Giả sử $\mathbf F$ là một trường lực nghịch đảo bình phương, tức là
+\[\mathbf F(\mathbf r)=\frac{c\mathbf r}{|\mathbf r|^3}\]
+với một hằng số $c$, trong đó $\mathbf r=x\mathbf i+y\mathbf j+z\mathbf k$.
+
+(a) Tìm công của $\mathbf F$ khi di chuyển một vật từ điểm $P_1$ dọc theo một đường đi đến điểm $P_2$, theo các khoảng cách $d_1,d_2$ từ hai điểm đó đến gốc tọa độ.
+
+(b) Một ví dụ về trường nghịch đảo bình phương là trường hấp dẫn $\mathbf F=-mMG\mathbf r/|\mathbf r|^3$ đã xét ở Ví dụ 16.1.4. Dùng phần (a) để tìm công của trường hấp dẫn khi Trái Đất đi từ viễn nhật, ở khoảng cách lớn nhất $1{,}52\times10^8\,\mathrm{km}$ đến Mặt Trời, tới cận nhật, ở khoảng cách nhỏ nhất $1{,}47\times10^8\,\mathrm{km}$. Dùng các giá trị $m=5{,}97\times10^{24}\,\mathrm{kg}$, $M=1{,}99\times10^{30}\,\mathrm{kg}$ và $G=6{,}67\times10^{-11}\,\mathrm{N\!\cdot m^2/kg^2}$.
+
+(c) Một ví dụ khác về trường nghịch đảo bình phương là trường lực điện $\mathbf F=\varepsilon qQ\mathbf r/|\mathbf r|^3$ đã xét ở Ví dụ 16.1.5. Giả sử một electron có điện tích $-1{,}6\times10^{-19}\,\mathrm C$ được đặt tại gốc tọa độ. Một điện tích dương đơn vị được đặt cách electron $10^{-12}\,\mathrm m$, rồi chuyển đến vị trí có khoảng cách bằng một nửa khoảng cách đó. Dùng phần (a) để tìm công của trường lực điện. Dùng giá trị $\varepsilon=8{,}985\times10^9$.
+
+\end{document}

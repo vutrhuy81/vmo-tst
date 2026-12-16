@@ -1,0 +1,144 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–4):</em> Tính tích phân đường bằng hai cách: (a) trực tiếp và (b) dùng định lý Green.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\oint_Cy^2\\,dx+x^2y\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là hình chữ nhật có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((5,0)\\)</span>, <span class=\"math inline\">\\((5,4)\\)</span> và <span class=\"math inline\">\\((0,4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–4):</em> Tính tích phân đường bằng hai cách: (a) trực tiếp và (b) dùng định lý Green.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\oint_Cy\\,dx-x\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đường tròn tâm tại gốc tọa độ, bán kính 4.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (1–4):</em> Tính tích phân đường bằng hai cách: (a) trực tiếp và (b) dùng định lý Green.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\oint_Cxy\\,dx+x^2y^3\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span> và <span class=\"math inline\">\\((1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (1–4):</em> Tính tích phân đường bằng hai cách: (a) trực tiếp và (b) dùng định lý Green.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\oint_Cx^2y^2\\,dx+xy\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> gồm cung parabola <span class=\"math inline\">\\(y=x^2\\)</span> từ <span class=\"math inline\">\\((0,0)\\)</span> đến <span class=\"math inline\">\\((1,1)\\)</span> và các đoạn thẳng từ <span class=\"math inline\">\\((1,1)\\)</span> đến <span class=\"math inline\">\\((0,1)\\)</span>, từ <span class=\"math inline\">\\((0,1)\\)</span> về <span class=\"math inline\">\\((0,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cye^x\\,dx+2e^x\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là hình chữ nhật có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((3,0)\\)</span>, <span class=\"math inline\">\\((3,4)\\)</span> và <span class=\"math inline\">\\((0,4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C\\ln(xy)\\,dx+(y/x)\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là hình chữ nhật có các đỉnh <span class=\"math inline\">\\((1,1)\\)</span>, <span class=\"math inline\">\\((1,4)\\)</span>, <span class=\"math inline\">\\((2,4)\\)</span> và <span class=\"math inline\">\\((2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cx^2y^2\\,dx+y\\tan^{-1}y\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span> và <span class=\"math inline\">\\((1,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(x^2+y^2)\\,dx+(x^2-y^2)\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((2,1)\\)</span> và <span class=\"math inline\">\\((0,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(y+e^{\\sqrt x})\\,dx+(2x+\\cos(y^2))\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là biên của miền được bao bởi hai parabola <span class=\"math inline\">\\(y=x^2\\)</span> và <span class=\"math inline\">\\(x=y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cy^4\\,dx+2xy^3\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là ellipse <span class=\"math inline\">\\(x^2+2y^2=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cy^3\\,dx-x^3\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đường tròn <span class=\"math inline\">\\(x^2+y^2=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (5–12):</em> Dùng định lý Green để tính tích phân đường trên đường cong định hướng dương đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(1-y^3)\\,dx+(x^3+e^{y^2})\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là biên của miền giữa hai đường tròn <span class=\"math inline\">\\(x^2+y^2=4\\)</span> và <span class=\"math inline\">\\(x^2+y^2=9\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Dùng định lý Green để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>. Kiểm tra hướng đường cong trước khi áp dụng định lý.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(3+e^{x^2})\\,dx+(\\tan^{-1}y+3x^2)\\,dy\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-4-908a9405/ex13.png\" alt=\"image\" /><br />\nĐường cong định hướng <span class=\"math inline\">\\(C\\)</span> dùng cho Bài 13.</p>\n</div>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Dùng định lý Green để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>. Kiểm tra hướng đường cong trước khi áp dụng định lý.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(x^{2/3}+y^2)\\,dx+(y^{4/3}-x^2)\\,dy\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-4-908a9405/ex14.png\" alt=\"image\" /><br />\nĐường cong định hướng <span class=\"math inline\">\\(C\\)</span> dùng cho Bài 14.</p>\n</div>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Dùng định lý Green để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>. Kiểm tra hướng đường cong trước khi áp dụng định lý.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle y\\cos x-xy\\sin x,\\,xy+x\\cos x\\rangle\\)</span>; <span class=\"math inline\">\\(C\\)</span> là tam giác đi từ <span class=\"math inline\">\\((0,0)\\)</span> đến <span class=\"math inline\">\\((0,4)\\)</span>, đến <span class=\"math inline\">\\((2,0)\\)</span> rồi về <span class=\"math inline\">\\((0,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Dùng định lý Green để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>. Kiểm tra hướng đường cong trước khi áp dụng định lý.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle e^{-x}+y^2,\\,e^{-y}+x^2\\rangle\\)</span>; <span class=\"math inline\">\\(C\\)</span> gồm cung của đường cong <span class=\"math inline\">\\(y=\\cos x\\)</span> từ <span class=\"math inline\">\\((-\\pi/2,0)\\)</span> đến <span class=\"math inline\">\\((\\pi/2,0)\\)</span> và đoạn thẳng từ <span class=\"math inline\">\\((\\pi/2,0)\\)</span> về <span class=\"math inline\">\\((-\\pi/2,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Dùng định lý Green để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>. Kiểm tra hướng đường cong trước khi áp dụng định lý.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle y-\\cos y,\\,x\\sin y\\rangle\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đường tròn <span class=\"math inline\">\\((x-3)^2+(y+4)^2=4\\)</span>, định hướng cùng chiều kim đồng hồ.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Dùng định lý Green để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>. Kiểm tra hướng đường cong trước khi áp dụng định lý.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle\\sqrt{x^2+1},\\,\\tan^{-1}x\\rangle\\)</span>; <span class=\"math inline\">\\(C\\)</span> là tam giác đi từ <span class=\"math inline\">\\((0,0)\\)</span> đến <span class=\"math inline\">\\((1,1)\\)</span>, đến <span class=\"math inline\">\\((0,1)\\)</span> rồi về <span class=\"math inline\">\\((0,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (19–20):</em> Dùng hệ đại số máy tính để kiểm chứng định lý Green bằng cách tính cả tích phân đường và tích phân kép.</p>\n<p><span class=\"math inline\">\\(P(x,y)=x^3y^4\\)</span>, <span class=\"math inline\">\\(Q(x,y)=x^5y^4\\)</span>; <span class=\"math inline\">\\(C\\)</span> gồm đoạn thẳng từ <span class=\"math inline\">\\((-\\pi/2,0)\\)</span> đến <span class=\"math inline\">\\((\\pi/2,0)\\)</span>, tiếp theo là cung của đường cong <span class=\"math inline\">\\(y=\\cos x\\)</span> từ <span class=\"math inline\">\\((\\pi/2,0)\\)</span> về <span class=\"math inline\">\\((-\\pi/2,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (19–20):</em> Dùng hệ đại số máy tính để kiểm chứng định lý Green bằng cách tính cả tích phân đường và tích phân kép.</p>\n<p><span class=\"math inline\">\\(P(x,y)=2x-x^3y^5\\)</span>, <span class=\"math inline\">\\(Q(x,y)=x^3y^8\\)</span>; <span class=\"math inline\">\\(C\\)</span> là ellipse <span class=\"math inline\">\\(4x^2+y^2=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p>Dùng định lý Green để tìm công của lực <span class=\"math inline\">\\(\\mathbf F(x,y)=x(x+y)\\mathbf i+xy^2\\mathbf j\\)</span> khi di chuyển một hạt từ gốc tọa độ dọc theo trục <span class=\"math inline\">\\(x\\)</span> đến <span class=\"math inline\">\\((1,0)\\)</span>, sau đó theo đoạn thẳng đến <span class=\"math inline\">\\((0,1)\\)</span>, rồi trở về gốc tọa độ dọc theo trục <span class=\"math inline\">\\(y\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p>Một hạt xuất phát từ gốc tọa độ, chuyển động dọc theo trục <span class=\"math inline\">\\(x\\)</span> đến <span class=\"math inline\">\\((5,0)\\)</span>, sau đó đi theo cung một phần tư đường tròn <span class=\"math inline\">\\(x^2+y^2=25\\)</span>, <span class=\"math inline\">\\(x\\ge0\\)</span>, <span class=\"math inline\">\\(y\\ge0\\)</span>, đến <span class=\"math inline\">\\((0,5)\\)</span>, rồi đi xuống dọc theo trục <span class=\"math inline\">\\(y\\)</span> về gốc tọa độ. Dùng định lý Green để tìm công tác dụng lên hạt bởi trường lực <span class=\"math display\">\\[\\mathbf F(x,y)=\\left\\langle\\sin x,\\,\\sin y+xy^2+\\frac13x^3\\right\\rangle.\\]</span></p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p>Dùng một trong các công thức ở (5) để tìm diện tích bên dưới một cung cycloid <span class=\"math inline\">\\(x=t-\\sin t\\)</span>, <span class=\"math inline\">\\(y=1-\\cos t\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p>[Dùng phần mềm đồ thị] Nếu đường tròn <span class=\"math inline\">\\(C\\)</span> bán kính 1 lăn phía ngoài đường tròn <span class=\"math inline\">\\(x^2+y^2=16\\)</span>, một điểm cố định <span class=\"math inline\">\\(P\\)</span> trên <span class=\"math inline\">\\(C\\)</span> vạch nên đường cong gọi là epicycloid, có phương trình tham số <span class=\"math inline\">\\(x=5\\cos t-\\cos5t\\)</span>, <span class=\"math inline\">\\(y=5\\sin t-\\sin5t\\)</span>. Vẽ epicycloid và dùng (5) để tìm diện tích mà nó bao quanh.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p>(a) Nếu <span class=\"math inline\">\\(C\\)</span> là đoạn thẳng nối điểm <span class=\"math inline\">\\((x_1,y_1)\\)</span> với điểm <span class=\"math inline\">\\((x_2,y_2)\\)</span>, hãy chứng minh <span class=\"math display\">\\[\\int_Cx\\,dy-y\\,dx=x_1y_2-x_2y_1.\\]</span> (b) Nếu các đỉnh của một đa giác, theo thứ tự ngược chiều kim đồng hồ, là <span class=\"math inline\">\\((x_1,y_1)\\)</span>, <span class=\"math inline\">\\((x_2,y_2)\\)</span>, <span class=\"math inline\">\\(\\ldots\\)</span>, <span class=\"math inline\">\\((x_n,y_n)\\)</span>, hãy chứng minh diện tích đa giác là <span class=\"math display\">\\[\\begin{aligned}\nA=\\frac12\\big[&amp;(x_1y_2-x_2y_1)+(x_2y_3-x_3y_2)+\\cdots\\\\\n&amp;+(x_{n-1}y_n-x_ny_{n-1})+(x_ny_1-x_1y_n)\\big].\n\\end{aligned}\\]</span> (c) Tìm diện tích ngũ giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((2,1)\\)</span>, <span class=\"math inline\">\\((1,3)\\)</span>, <span class=\"math inline\">\\((0,2)\\)</span> và <span class=\"math inline\">\\((-1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p>Cho <span class=\"math inline\">\\(D\\)</span> là miền trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> được giới hạn bởi đường đi đơn kín <span class=\"math inline\">\\(C\\)</span>. Dùng định lý Green để chứng minh tọa độ trọng tâm hình học <span class=\"math inline\">\\((\\bar x,\\bar y)\\)</span> của <span class=\"math inline\">\\(D\\)</span> là <span class=\"math display\">\\[\\bar x=\\frac1{2A}\\oint_Cx^2\\,dy,\\qquad\\bar y=-\\frac1{2A}\\oint_Cy^2\\,dx,\\]</span> trong đó <span class=\"math inline\">\\(A\\)</span> là diện tích <span class=\"math inline\">\\(D\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p>Dùng Bài 26 để tìm trọng tâm hình học của miền một phần tư hình tròn bán kính <span class=\"math inline\">\\(a\\)</span>.</p>\n<p>Công thức Bài 26: <span class=\"math inline\">\\(\\bar x=\\frac1{2A}\\oint_C x^2\\,dy\\)</span>, <span class=\"math inline\">\\(\\bar y=-\\frac1{2A}\\oint_C y^2\\,dx\\)</span>, với <span class=\"math inline\">\\(C\\)</span> định hướng dương và <span class=\"math inline\">\\(A\\)</span> là diện tích miền.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p>Dùng Bài 26 để tìm trọng tâm hình học của tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((a,0)\\)</span> và <span class=\"math inline\">\\((a,b)\\)</span>, trong đó <span class=\"math inline\">\\(a&gt;0\\)</span>, <span class=\"math inline\">\\(b&gt;0\\)</span>.</p>\n<p>Công thức Bài 26: <span class=\"math inline\">\\(\\bar x=\\frac1{2A}\\oint_C x^2\\,dy\\)</span>, <span class=\"math inline\">\\(\\bar y=-\\frac1{2A}\\oint_C y^2\\,dx\\)</span>, với <span class=\"math inline\">\\(C\\)</span> định hướng dương và <span class=\"math inline\">\\(A\\)</span> là diện tích miền.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p>Một bản mỏng phẳng có khối lượng riêng không đổi <span class=\"math inline\">\\(\\rho(x,y)=\\rho\\)</span> chiếm một miền trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> được giới hạn bởi đường đi đơn kín <span class=\"math inline\">\\(C\\)</span>. Chứng minh các mômen quán tính của nó đối với các trục là <span class=\"math display\">\\[I_x=-\\frac\\rho3\\oint_Cy^3\\,dx,\\qquad I_y=\\frac\\rho3\\oint_Cx^3\\,dy.\\]</span> Xem §15.4.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p>Dùng Bài 29 để tìm mômen quán tính của một đĩa tròn bán kính <span class=\"math inline\">\\(a\\)</span>, có khối lượng riêng không đổi <span class=\"math inline\">\\(\\rho\\)</span>, đối với một đường kính. So sánh với Ví dụ 15.4.4.</p>\n<p>Công thức Bài 29: <span class=\"math inline\">\\(I_x=-\\frac\\rho3\\oint_C y^3\\,dx\\)</span>, <span class=\"math inline\">\\(I_y=\\frac\\rho3\\oint_C x^3\\,dy\\)</span>, với <span class=\"math inline\">\\(C\\)</span> định hướng dương.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p>Dùng phương pháp của Ví dụ 5 để tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math display\">\\[\\mathbf F(x,y)=\\frac{2xy\\mathbf i+(y^2-x^2)\\mathbf j}{(x^2+y^2)^2},\\]</span> và <span class=\"math inline\">\\(C\\)</span> là một đường cong đơn kín bất kỳ định hướng dương, bao quanh gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p>Tính <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle x^2+y,\\,3x-y^2\\rangle\\)</span> và <span class=\"math inline\">\\(C\\)</span> là đường biên định hướng dương của một miền <span class=\"math inline\">\\(D\\)</span> có diện tích 6.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ trong Ví dụ 5, hãy chứng minh <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r=0\\)</span> với mọi đường đi đơn kín không đi qua và cũng không bao quanh gốc tọa độ.</p>\n<p>Trường vectơ trong Ví dụ 5 là <span class=\"math inline\">\\(\\mathbf F(x,y)=\\frac{-y\\mathbf i+x\\mathbf j}{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Hoàn thành chứng minh trường hợp đặc biệt của định lý Green bằng cách chứng minh Phương trình 3.</p>\n<p>Phương trình 3: <span class=\"math inline\">\\(\\int_C Q\\,dy=\\iint_D\\frac{\\partial Q}{\\partial x}\\,dA\\)</span>, với <span class=\"math inline\">\\(C\\)</span> là biên định hướng dương của miền đơn <span class=\"math inline\">\\(D\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Dùng định lý Green để chứng minh công thức đổi biến trong tích phân kép (Công thức 15.9.9) cho trường hợp <span class=\"math inline\">\\(f(x,y)=1\\)</span>: <span class=\"math display\">\\[\\iint_Rdx\\,dy=\\iint_S\\left|\\frac{\\partial(x,y)}{\\partial(u,v)}\\right|\\,du\\,dv.\\]</span> Ở đây <span class=\"math inline\">\\(R\\)</span> là miền trong mặt phẳng <span class=\"math inline\">\\(xy\\)</span> tương ứng với miền <span class=\"math inline\">\\(S\\)</span> trong mặt phẳng <span class=\"math inline\">\\(uv\\)</span> qua phép biến đổi <span class=\"math inline\">\\(x=g(u,v)\\)</span>, <span class=\"math inline\">\\(y=h(u,v)\\)</span>.</p>\n<p>[<em>Gợi ý:</em> Chú ý rằng vế trái là <span class=\"math inline\">\\(A(R)\\)</span> và áp dụng phần thứ nhất của Phương trình 5. Chuyển tích phân đường trên <span class=\"math inline\">\\(\\partial R\\)</span> thành tích phân đường trên <span class=\"math inline\">\\(\\partial S\\)</span>, rồi áp dụng định lý Green trong mặt phẳng <span class=\"math inline\">\\(uv\\)</span>.]</p>\n"
+    }
+  ]
+}

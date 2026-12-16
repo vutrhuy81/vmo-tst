@@ -1,0 +1,220 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cy\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=2t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le3\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(x/y)\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=t^3\\)</span>, <span class=\"math inline\">\\(y=t^4\\)</span>, <span class=\"math inline\">\\(1\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cxy^4\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span> là nửa phải của đường tròn <span class=\"math inline\">\\(x^2+y^2=16\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cxe^y\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đoạn thẳng từ <span class=\"math inline\">\\((2,0)\\)</span> đến <span class=\"math inline\">\\((5,4)\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(x^2y+\\sin x)\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span> là cung parabola <span class=\"math inline\">\\(y=x^2\\)</span> từ <span class=\"math inline\">\\((0,0)\\)</span> đến <span class=\"math inline\">\\((\\pi,\\pi^2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Ce^x\\,dx\\)</span>; <span class=\"math inline\">\\(C\\)</span> là cung của đường cong <span class=\"math inline\">\\(x=y^3\\)</span> từ <span class=\"math inline\">\\((-1,-1)\\)</span> đến <span class=\"math inline\">\\((1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(x+2y)\\,dx+x^2\\,dy\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-2-9de0eda7/ex07.png\" alt=\"image\" /><br />\nĐường cong <span class=\"math inline\">\\(C\\)</span> dùng cho Bài 7.</p>\n</div>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (1–8):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong phẳng đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cx^2\\,dx+y^2\\,dy\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-2-9de0eda7/ex08.png\" alt=\"image\" /><br />\nĐường cong <span class=\"math inline\">\\(C\\)</span> dùng cho Bài 8.</p>\n</div>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cx^2y\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=\\cos t\\)</span>, <span class=\"math inline\">\\(y=\\sin t\\)</span>, <span class=\"math inline\">\\(z=t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cy^2z\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đoạn thẳng từ <span class=\"math inline\">\\((3,1,2)\\)</span> đến <span class=\"math inline\">\\((1,2,5)\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cxe^{yz}\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đoạn thẳng từ <span class=\"math inline\">\\((0,0,0)\\)</span> đến <span class=\"math inline\">\\((1,2,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(x^2+y^2+z^2)\\,ds\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=\\cos2t\\)</span>, <span class=\"math inline\">\\(z=\\sin2t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cxy e^{yz}\\,dy\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=t^2\\)</span>, <span class=\"math inline\">\\(z=t^3\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cye^z\\,dz+x\\ln x\\,dy-y\\,dx\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=e^t\\)</span>, <span class=\"math inline\">\\(y=2t\\)</span>, <span class=\"math inline\">\\(z=\\ln t\\)</span>, <span class=\"math inline\">\\(1\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cz\\,dx+xy\\,dy+y^2\\,dz\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=\\sin t\\)</span>, <span class=\"math inline\">\\(y=\\cos t\\)</span>, <span class=\"math inline\">\\(z=\\tan t\\)</span>, <span class=\"math inline\">\\(-\\pi/4\\le t\\le\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cy\\,dx+z\\,dy+x\\,dz\\)</span>; <span class=\"math inline\">\\(C\\)</span>: <span class=\"math inline\">\\(x=\\sqrt t\\)</span>, <span class=\"math inline\">\\(y=t\\)</span>, <span class=\"math inline\">\\(z=t^2\\)</span>, <span class=\"math inline\">\\(1\\le t\\le4\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cz^2\\,dx+x^2\\,dy+y^2\\,dz\\)</span>; <span class=\"math inline\">\\(C\\)</span> là đoạn thẳng từ <span class=\"math inline\">\\((1,0,0)\\)</span> đến <span class=\"math inline\">\\((4,1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (9–18):</em> Tính tích phân đường, trong đó <span class=\"math inline\">\\(C\\)</span> là đường cong trong không gian đã cho.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C(y+z)\\,dx+(x+z)\\,dy+(x+y)\\,dz\\)</span>; <span class=\"math inline\">\\(C\\)</span> gồm các đoạn thẳng từ <span class=\"math inline\">\\((0,0,0)\\)</span> đến <span class=\"math inline\">\\((1,0,1)\\)</span> và từ <span class=\"math inline\">\\((1,0,1)\\)</span> đến <span class=\"math inline\">\\((0,1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p>Cho <span class=\"math inline\">\\(\\mathbf F\\)</span> là trường vectơ trong hình.</p>\n<p>(a) Nếu <span class=\"math inline\">\\(C_1\\)</span> là đoạn thẳng đứng từ <span class=\"math inline\">\\((-3,-3)\\)</span> đến <span class=\"math inline\">\\((-3,3)\\)</span>, hãy xác định <span class=\"math inline\">\\(\\int_{C_1}\\mathbf F\\cdot d\\mathbf r\\)</span> là dương, âm hay bằng không.</p>\n<p>(b) Nếu <span class=\"math inline\">\\(C_2\\)</span> là đường tròn bán kính 3, tâm tại gốc tọa độ, được định hướng ngược chiều kim đồng hồ, hãy xác định <span class=\"math inline\">\\(\\int_{C_2}\\mathbf F\\cdot d\\mathbf r\\)</span> là dương, âm hay bằng không.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-2-9de0eda7/ex19.png\" alt=\"image\" /><br />\nTrường vectơ dùng cho Bài 19.</p>\n</div>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p>Hình vẽ cho thấy một trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> và hai đường cong <span class=\"math inline\">\\(C_1,C_2\\)</span>. Các tích phân đường của <span class=\"math inline\">\\(\\mathbf F\\)</span> trên <span class=\"math inline\">\\(C_1,C_2\\)</span> là dương, âm hay bằng không? Giải thích.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-2-9de0eda7/ex20.png\" alt=\"image\" /><br />\nTrường vectơ và hai đường cong dùng cho Bài 20.</p>\n</div>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Tính tích phân đường <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> được cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=xy^2\\mathbf i-x^2\\mathbf j\\)</span>; <span class=\"math inline\">\\(\\mathbf r(t)=t^3\\mathbf i+t^2\\mathbf j\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Tính tích phân đường <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> được cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=(x+y^2)\\mathbf i+xz\\mathbf j+(y+z)\\mathbf k\\)</span>; <span class=\"math inline\">\\(\\mathbf r(t)=t^2\\mathbf i+t^3\\mathbf j-2t\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Tính tích phân đường <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> được cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\sin x\\mathbf i+\\cos y\\mathbf j+xz\\mathbf k\\)</span>; <span class=\"math inline\">\\(\\mathbf r(t)=t^3\\mathbf i-t^2\\mathbf j+t\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (21–24):</em> Tính tích phân đường <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> được cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=xz\\mathbf i+z^3\\mathbf j+y\\mathbf k\\)</span>; <span class=\"math inline\">\\(\\mathbf r(t)=e^t\\mathbf i+e^{2t}\\mathbf j+e^{-t}\\mathbf k\\)</span>, <span class=\"math inline\">\\(-1\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Dùng máy tính cầm tay hoặc máy tính để tính tích phân đường chính xác đến bốn chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y)=\\sqrt{x+y}\\mathbf i+(y/x)\\mathbf j\\)</span> và <span class=\"math inline\">\\(\\mathbf r(t)=\\sin^2t\\mathbf i+\\sin t\\cos t\\mathbf j\\)</span>, <span class=\"math inline\">\\(\\pi/6\\le t\\le\\pi/3\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Dùng máy tính cầm tay hoặc máy tính để tính tích phân đường chính xác đến bốn chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y,z)=yze^x\\mathbf i+zxe^y\\mathbf j+xye^z\\mathbf k\\)</span> và <span class=\"math inline\">\\(\\mathbf r(t)=\\sin t\\mathbf i+\\cos t\\mathbf j+\\tan t\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi/4\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Dùng máy tính cầm tay hoặc máy tính để tính tích phân đường chính xác đến bốn chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cxy\\arctan z\\,ds\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> có phương trình tham số <span class=\"math inline\">\\(x=t^2\\)</span>, <span class=\"math inline\">\\(y=t^3\\)</span>, <span class=\"math inline\">\\(z=\\sqrt t\\)</span>, <span class=\"math inline\">\\(1\\le t\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (25–28):</em> Dùng máy tính cầm tay hoặc máy tính để tính tích phân đường chính xác đến bốn chữ số thập phân.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\int_Cz\\ln(x+y)\\,ds\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> có phương trình tham số <span class=\"math inline\">\\(x=1+3t\\)</span>, <span class=\"math inline\">\\(y=2+t^2\\)</span>, <span class=\"math inline\">\\(z=t^4\\)</span>, <span class=\"math inline\">\\(-1\\le t\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> [Dùng phần mềm đồ thị] Dùng đồ thị của trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> và đường cong <span class=\"math inline\">\\(C\\)</span> để dự đoán tích phân đường của <span class=\"math inline\">\\(\\mathbf F\\)</span> trên <span class=\"math inline\">\\(C\\)</span> là dương, âm hay bằng không. Sau đó tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=(x-y)\\mathbf i+xy\\mathbf j\\)</span>; <span class=\"math inline\">\\(C\\)</span> là cung của đường tròn <span class=\"math inline\">\\(x^2+y^2=4\\)</span>, đi ngược chiều kim đồng hồ từ <span class=\"math inline\">\\((2,0)\\)</span> đến <span class=\"math inline\">\\((0,-2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (29–30):</em> [Dùng phần mềm đồ thị] Dùng đồ thị của trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> và đường cong <span class=\"math inline\">\\(C\\)</span> để dự đoán tích phân đường của <span class=\"math inline\">\\(\\mathbf F\\)</span> trên <span class=\"math inline\">\\(C\\)</span> là dương, âm hay bằng không. Sau đó tính tích phân đường.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\dfrac{x}{\\sqrt{x^2+y^2}}\\mathbf i+\\dfrac{y}{\\sqrt{x^2+y^2}}\\mathbf j\\)</span>; <span class=\"math inline\">\\(C\\)</span> là parabola <span class=\"math inline\">\\(y=1+x^2\\)</span> từ <span class=\"math inline\">\\((-1,2)\\)</span> đến <span class=\"math inline\">\\((1,2)\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p>(a) Tính tích phân đường <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y)=e^{x-1}\\mathbf i+xy\\mathbf j\\)</span> và <span class=\"math inline\">\\(C\\)</span> cho bởi <span class=\"math inline\">\\(\\mathbf r(t)=t^2\\mathbf i+t^3\\mathbf j\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n<p>(b) [Dùng phần mềm đồ thị] Minh họa phần (a) bằng cách vẽ <span class=\"math inline\">\\(C\\)</span> và các vectơ của trường ứng với <span class=\"math inline\">\\(t=0\\)</span>, <span class=\"math inline\">\\(1/\\sqrt2\\)</span> và <span class=\"math inline\">\\(1\\)</span>, như ở Hình 14.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p>(a) Tính tích phân đường <span class=\"math inline\">\\(\\int_C\\mathbf F\\cdot d\\mathbf r\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y,z)=x\\mathbf i-z\\mathbf j+y\\mathbf k\\)</span> và <span class=\"math inline\">\\(C\\)</span> cho bởi <span class=\"math inline\">\\(\\mathbf r(t)=2t\\mathbf i+3t\\mathbf j-t^2\\mathbf k\\)</span>, <span class=\"math inline\">\\(-1\\le t\\le1\\)</span>.</p>\n<p>(b) [Dùng phần mềm đồ thị] Minh họa phần (a) bằng cách vẽ <span class=\"math inline\">\\(C\\)</span> và các vectơ của trường ứng với <span class=\"math inline\">\\(t=\\pm1\\)</span> và <span class=\"math inline\">\\(\\pm\\frac12\\)</span>, như ở Hình 14.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p>[Dùng hệ đại số máy tính] Tìm giá trị chính xác của <span class=\"math inline\">\\(\\int_Cx^3y^2z\\,ds\\)</span>, trong đó <span class=\"math inline\">\\(C\\)</span> có phương trình tham số <span class=\"math inline\">\\(x=e^{-t}\\cos4t\\)</span>, <span class=\"math inline\">\\(y=e^{-t}\\sin4t\\)</span>, <span class=\"math inline\">\\(z=e^{-t}\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>(a) Tìm công của trường lực <span class=\"math inline\">\\(\\mathbf F(x,y)=x^2\\mathbf i+xy\\mathbf j\\)</span> tác dụng lên một hạt đi một vòng quanh đường tròn <span class=\"math inline\">\\(x^2+y^2=4\\)</span>, theo hướng ngược chiều kim đồng hồ.</p>\n<p>(b) [Dùng phần mềm đồ thị] Vẽ trường lực và đường tròn trên cùng một màn hình. Dùng đồ thị để giải thích kết quả ở phần (a).</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p>Một sợi dây mảnh được uốn thành nửa đường tròn <span class=\"math inline\">\\(x^2+y^2=4\\)</span>, <span class=\"math inline\">\\(x\\ge0\\)</span>. Nếu mật độ dài là hằng số <span class=\"math inline\">\\(k\\)</span>, hãy tìm khối lượng và khối tâm của dây.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p>Một sợi dây mảnh có dạng phần nằm trong góc phần tư thứ nhất của đường tròn tâm tại gốc tọa độ, bán kính <span class=\"math inline\">\\(a\\)</span>. Nếu hàm mật độ là <span class=\"math inline\">\\(\\rho(x,y)=kxy\\)</span>, hãy tìm khối lượng và khối tâm của dây.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p>(a) Viết các công thức tương tự các Phương trình 4 cho khối tâm <span class=\"math inline\">\\((\\bar x,\\bar y,\\bar z)\\)</span> của một sợi dây mảnh có dạng đường cong không gian <span class=\"math inline\">\\(C\\)</span>, nếu hàm mật độ của dây là <span class=\"math inline\">\\(\\rho(x,y,z)\\)</span>.</p>\n<p>(b) Tìm khối tâm của một sợi dây có dạng đường xoắn ốc <span class=\"math inline\">\\(x=2\\sin t\\)</span>, <span class=\"math inline\">\\(y=2\\cos t\\)</span>, <span class=\"math inline\">\\(z=3t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\pi\\)</span>, nếu mật độ là hằng số <span class=\"math inline\">\\(k\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p>Tìm khối lượng và khối tâm của một sợi dây có dạng đường xoắn ốc <span class=\"math inline\">\\(x=t\\)</span>, <span class=\"math inline\">\\(y=\\cos t\\)</span>, <span class=\"math inline\">\\(z=\\sin t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\pi\\)</span>, nếu mật độ tại mỗi điểm bằng bình phương khoảng cách từ điểm đó đến gốc tọa độ.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p>Nếu một sợi dây có mật độ dài <span class=\"math inline\">\\(\\rho(x,y)\\)</span> nằm dọc theo đường cong phẳng <span class=\"math inline\">\\(C\\)</span>, các mômen quán tính của dây đối với trục <span class=\"math inline\">\\(x\\)</span> và <span class=\"math inline\">\\(y\\)</span> được định nghĩa là <span class=\"math display\">\\[I_x=\\int_Cy^2\\rho(x,y)\\,ds,\\qquad I_y=\\int_Cx^2\\rho(x,y)\\,ds.\\]</span> Tìm các mômen quán tính của sợi dây trong Ví dụ 3.</p>\n<p>Dữ kiện Ví dụ 3: Dây nằm trên nửa đường tròn <span class=\"math inline\">\\(x^2+y^2=1\\)</span>, <span class=\"math inline\">\\(y\\ge0\\)</span>, với mật độ dài <span class=\"math inline\">\\(\\rho(x,y)=k(1-y)\\)</span>.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p>Nếu một sợi dây có mật độ dài <span class=\"math inline\">\\(\\rho(x,y,z)\\)</span> nằm dọc theo đường cong không gian <span class=\"math inline\">\\(C\\)</span>, các mômen quán tính của dây đối với trục <span class=\"math inline\">\\(x,y,z\\)</span> được định nghĩa là <span class=\"math display\">\\[I_x=\\int_C(y^2+z^2)\\rho(x,y,z)\\,ds,\\]</span> <span class=\"math display\">\\[I_y=\\int_C(x^2+z^2)\\rho(x,y,z)\\,ds,\\qquad I_z=\\int_C(x^2+y^2)\\rho(x,y,z)\\,ds.\\]</span> Tìm các mômen quán tính của sợi dây ở Bài 37(b).</p>\n<p>Dữ kiện Bài 37(b): Dây có mật độ dài không đổi <span class=\"math inline\">\\(k\\)</span> và dạng đường xoắn ốc <span class=\"math inline\">\\(x=2\\sin t\\)</span>, <span class=\"math inline\">\\(y=2\\cos t\\)</span>, <span class=\"math inline\">\\(z=3t\\)</span>, <span class=\"math inline\">\\(0\\le t\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p>Tìm công của trường lực <span class=\"math display\">\\[\\mathbf F(x,y)=x\\mathbf i+(y+2)\\mathbf j\\]</span> khi di chuyển một vật dọc theo một cung cycloid <span class=\"math display\">\\[\\mathbf r(t)=(t-\\sin t)\\mathbf i+(1-\\cos t)\\mathbf j,\\qquad0\\le t\\le2\\pi.\\]</span></p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p>Tìm công của trường lực <span class=\"math inline\">\\(\\mathbf F(x,y)=x^2\\mathbf i+ye^x\\mathbf j\\)</span> tác dụng lên một hạt chuyển động dọc theo parabola <span class=\"math inline\">\\(x=y^2+1\\)</span> từ <span class=\"math inline\">\\((1,0)\\)</span> đến <span class=\"math inline\">\\((2,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p>Tìm công của trường lực <span class=\"math display\">\\[\\mathbf F(x,y,z)=\\langle x^2-y^2,\\,y^2-z^2,\\,z^2-x^2\\rangle\\]</span> tác dụng lên một hạt chuyển động dọc theo đoạn thẳng từ <span class=\"math inline\">\\((0,0,1)\\)</span> đến <span class=\"math inline\">\\((2,1,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p>Lực do một điện tích ở gốc tọa độ tác dụng lên một hạt mang điện tại điểm <span class=\"math inline\">\\((x,y,z)\\)</span> có vectơ vị trí <span class=\"math inline\">\\(\\mathbf r=\\langle x,y,z\\rangle\\)</span> là <span class=\"math inline\">\\(\\mathbf F(\\mathbf r)=K\\mathbf r/|\\mathbf r|^3\\)</span>, trong đó <span class=\"math inline\">\\(K\\)</span> là hằng số (xem Ví dụ 16.1.5). Tìm công khi hạt chuyển động theo đường thẳng từ <span class=\"math inline\">\\((2,0,0)\\)</span> đến <span class=\"math inline\">\\((2,1,5)\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p>Vị trí của một vật khối lượng <span class=\"math inline\">\\(m\\)</span> tại thời điểm <span class=\"math inline\">\\(t\\)</span> là <span class=\"math inline\">\\(\\mathbf r(t)=at^2\\mathbf i+bt^3\\mathbf j\\)</span>, <span class=\"math inline\">\\(0\\le t\\le1\\)</span>.</p>\n<p>(a) Lực tác dụng lên vật tại thời điểm <span class=\"math inline\">\\(t\\)</span> là gì?</p>\n<p>(b) Công của lực trong khoảng thời gian <span class=\"math inline\">\\(0\\le t\\le1\\)</span> là bao nhiêu?</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p>Một vật khối lượng <span class=\"math inline\">\\(m\\)</span> chuyển động với hàm vị trí <span class=\"math inline\">\\(\\mathbf r(t)=a\\sin t\\mathbf i+b\\cos t\\mathbf j+ct\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le t\\le\\pi/2\\)</span>. Tìm công tác dụng lên vật trong khoảng thời gian này.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p>Một người có trọng lượng 160 lb mang một thùng sơn nặng 25 lb lên cầu thang xoắn ốc bao quanh một silo bán kính 20 ft. Nếu silo cao 90 ft và người đó đi đúng ba vòng trọn vẹn để lên tới đỉnh, người đó thực hiện công bao nhiêu để thắng trọng lực?</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p>Giả sử thùng sơn ở Bài 47 có một lỗ thủng, và 9 lb sơn rò rỉ đều khỏi thùng trong khi người đó đi lên. Công được thực hiện là bao nhiêu?</p>\n<p>Dữ kiện Bài 47: Người nặng 160 lb mang thùng sơn ban đầu nặng 25 lb, đi đúng ba vòng trên cầu thang xoắn quanh silo bán kính 20 ft và cao 90 ft.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p>(a) Chứng minh rằng một trường lực không đổi thực hiện công bằng không lên một hạt chuyển động đều một vòng quanh đường tròn <span class=\"math inline\">\\(x^2+y^2=1\\)</span>.</p>\n<p>(b) Điều này có còn đúng với trường lực <span class=\"math inline\">\\(\\mathbf F(\\mathbf x)=k\\mathbf x\\)</span>, trong đó <span class=\"math inline\">\\(k\\)</span> là hằng số và <span class=\"math inline\">\\(\\mathbf x=\\langle x,y\\rangle\\)</span>, hay không?</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p>Đáy của một hàng rào tròn bán kính 10 m được cho bởi <span class=\"math inline\">\\(x=10\\cos t\\)</span>, <span class=\"math inline\">\\(y=10\\sin t\\)</span>. Chiều cao hàng rào tại vị trí <span class=\"math inline\">\\((x,y)\\)</span> cho bởi <span class=\"math inline\">\\(h(x,y)=4+0{,}01(x^2-y^2)\\)</span>, nên chiều cao thay đổi từ 3 m đến 5 m. Giả sử 1 L sơn phủ được <span class=\"math inline\">\\(100\\,\\mathrm{m}^2\\)</span>. Phác họa hàng rào và xác định lượng sơn cần dùng nếu sơn cả hai mặt hàng rào.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(C\\)</span> là đường cong trơn cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>, <span class=\"math inline\">\\(a\\le t\\le b\\)</span>, và <span class=\"math inline\">\\(\\mathbf v\\)</span> là một vectơ không đổi, hãy chứng minh rằng <span class=\"math display\">\\[\\int_C\\mathbf v\\cdot d\\mathbf r=\\mathbf v\\cdot[\\mathbf r(b)-\\mathbf r(a)].\\]</span></p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p>Nếu <span class=\"math inline\">\\(C\\)</span> là đường cong trơn cho bởi hàm vectơ <span class=\"math inline\">\\(\\mathbf r(t)\\)</span>, <span class=\"math inline\">\\(a\\le t\\le b\\)</span>, hãy chứng minh rằng <span class=\"math display\">\\[\\int_C\\mathbf r\\cdot d\\mathbf r=\\frac12[|\\mathbf r(b)|^2-|\\mathbf r(a)|^2].\\]</span></p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p>Một vật chuyển động dọc theo đường cong <span class=\"math inline\">\\(C\\)</span> trong hình, từ <span class=\"math inline\">\\((1,2)\\)</span> đến <span class=\"math inline\">\\((9,8)\\)</span>. Độ dài các vectơ trong trường lực <span class=\"math inline\">\\(\\mathbf F\\)</span> được đo bằng newton theo thang chia trên các trục. Ước lượng công của <span class=\"math inline\">\\(\\mathbf F\\)</span> tác dụng lên vật.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-2-9de0eda7/ex53.png\" alt=\"image\" /><br />\nĐường cong và trường lực ở Bài 53; tọa độ trên các trục tính bằng mét.</p>\n</div>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p>Thực nghiệm cho thấy dòng điện không đổi <span class=\"math inline\">\\(I\\)</span> trong một dây dẫn dài tạo ra một từ trường <span class=\"math inline\">\\(\\mathbf B\\)</span>, tiếp xúc với mọi đường tròn nằm trong mặt phẳng vuông góc với dây và có tâm trên trục dây (như trong hình). Định luật Ampère liên hệ dòng điện với tác dụng từ của nó và phát biểu rằng <span class=\"math display\">\\[\\int_C\\mathbf B\\cdot d\\mathbf r=\\mu_0 I,\\]</span> trong đó <span class=\"math inline\">\\(I\\)</span> là dòng điện tổng cộng đi qua một mặt bất kỳ có biên là đường cong kín <span class=\"math inline\">\\(C\\)</span>, còn <span class=\"math inline\">\\(\\mu_0\\)</span> là hằng số gọi là độ từ thẩm của chân không. Lấy <span class=\"math inline\">\\(C\\)</span> là đường tròn bán kính <span class=\"math inline\">\\(r\\)</span>, hãy chứng minh rằng độ lớn <span class=\"math inline\">\\(B=|\\mathbf B|\\)</span> của từ trường tại khoảng cách <span class=\"math inline\">\\(r\\)</span> tính từ tâm dây là <span class=\"math display\">\\[B=\\frac{\\mu_0 I}{2\\pi r}.\\]</span></p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-2-9de0eda7/ex54.png\" alt=\"image\" /><br />\nTừ trường quanh dây dẫn mang dòng điện ở Bài 54.</p>\n</div>\n"
+    }
+  ]
+}

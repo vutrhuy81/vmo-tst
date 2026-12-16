@@ -1,0 +1,216 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.1 — Trường vectơ}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.1 — Trường vectơ}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{Chương 16 — Giải tích vectơ}
+\fig[.95]{chapter}{Ảnh mở đầu chương. Nguồn ảnh: 3dmotus / Shutterstock.com.}
+Trường vectơ có thể được dùng để mô hình hóa nhiều hiện tượng khác nhau như lực hấp dẫn, điện và từ, cũng như dòng chảy chất lưu. Chẳng hạn, một cơn bão có thể được mô hình hóa bằng một hàm mô tả các vectơ vận tốc tại mỗi điểm trong không gian. Khi đó, ta có thể dùng giải tích vectơ để tính các đại lượng như lưu số, độ xoáy (rot), thông lượng, hoặc sự giãn nở và nén lại (divergence — độ phân kỳ) của gió, cũng như các mối liên hệ giữa những đại lượng này.
+
+Trong chương này, ta nghiên cứu phép tính vi tích phân đối với các trường vectơ, tức là những hàm gán vectơ cho các điểm trong không gian. Cụ thể, ta định nghĩa tích phân đường, có thể dùng để tìm công do một trường lực thực hiện khi di chuyển một vật dọc theo một đường cong. Tiếp đó, ta định nghĩa tích phân mặt, có thể dùng để tìm lưu lượng chất lưu qua một mặt. Các mối liên hệ giữa những loại tích phân mới này với tích phân một lớp, tích phân kép và tích phân ba đã học được thể hiện qua các phiên bản nhiều chiều của Định lý cơ bản của giải tích: định lý Green, định lý Stokes và định lý phân kỳ.
+
+\clearpage
+\section*{§16.1 — Trường vectơ}
+\subsection*{Trường vectơ trong $\mathbb R^2$ và $\mathbb R^3$}
+Các vectơ trong Hình 1 là những vectơ vận tốc không khí, biểu thị tốc độ và hướng gió tại các điểm ở độ cao 10 m so với bề mặt địa hình trong vùng vịnh San Francisco. Nhìn các mũi tên lớn nhất ở phần (a), ta thấy ngay rằng vào thời điểm đó, tốc độ gió lớn nhất xuất hiện khi gió đi vào vịnh qua cầu Cổng Vàng. Phần (b) cho thấy hình thái gió rất khác vào 12 giờ trước đó. Ta có thể hình dung tại mỗi điểm trong không khí đều có một vectơ vận tốc gió tương ứng. Đây là một ví dụ về \textbf{trường vectơ vận tốc}.
+\fig[.95]{fig01}{Hình 1. Các trường vectơ vận tốc biểu thị gió ở vịnh San Francisco vào một ngày mùa xuân: (a) 18 giờ; (b) 6 giờ.}
+Các ví dụ khác về trường vectơ vận tốc được minh họa trong Hình 2: các dòng hải lưu và dòng khí đi qua một cánh khí động.
+\fig[.95]{fig02}{Hình 2. Các trường vectơ vận tốc: (a) hải lưu ngoài khơi Nova Scotia; (b) dòng khí qua một cánh khí động đặt nghiêng. Ảnh (b): ONERA, Werle, 1974.}
+Một loại trường vectơ khác, gọi là \textbf{trường lực}, gán cho mỗi điểm trong một miền một vectơ lực. Một ví dụ là trường lực hấp dẫn mà ta sẽ xét trong Ví dụ 4.
+
+Nói chung, trường vectơ là một hàm có miền xác định là một tập các điểm trong $\mathbb R^2$ (hoặc $\mathbb R^3$), còn tập giá trị là một tập các vectơ trong $V_2$ (hoặc $V_3$).
+
+\paragraph*{1. Định nghĩa} Cho $D$ là một tập trong $\mathbb R^2$ (một miền phẳng). \textbf{Trường vectơ trên $\mathbb R^2$} là một hàm $\mathbf F$ gán cho mỗi điểm $(x,y)$ trong $D$ một vectơ hai chiều $\mathbf F(x,y)$.
+
+Cách tốt nhất để hình dung một trường vectơ là vẽ mũi tên biểu diễn vectơ $\mathbf F(x,y)$, với điểm đầu đặt tại $(x,y)$. Dĩ nhiên, không thể thực hiện điều này cho mọi điểm $(x,y)$, nhưng ta có thể có hình dung khá rõ về $\mathbf F$ bằng cách vẽ các vectơ tại một số điểm đại diện trong $D$, như ở Hình 3.
+\fig[.42]{fig03}{Hình 3. Trường vectơ trên $\mathbb R^2$.}
+Vì $\mathbf F(x,y)$ là một vectơ hai chiều, ta có thể viết nó theo các \textbf{hàm thành phần} $P$ và $Q$ như sau:
+\[\mathbf F(x,y)=P(x,y)\mathbf i+Q(x,y)\mathbf j=\langle P(x,y),Q(x,y)\rangle,\]
+hoặc viết gọn là $\mathbf F=P\mathbf i+Q\mathbf j$. Chú ý rằng $P$ và $Q$ là các hàm vô hướng hai biến; đôi khi chúng được gọi là \textbf{trường vô hướng} để phân biệt với trường vectơ.
+
+\paragraph*{2. Định nghĩa} Cho $E$ là một tập con của $\mathbb R^3$. \textbf{Trường vectơ trên $\mathbb R^3$} là một hàm $\mathbf F$ gán cho mỗi điểm $(x,y,z)$ trong $E$ một vectơ ba chiều $\mathbf F(x,y,z)$.
+
+Một trường vectơ $\mathbf F$ trên $\mathbb R^3$ được minh họa trong Hình 4.
+\fig[.42]{fig04}{Hình 4. Trường vectơ trên $\mathbb R^3$.}
+Ta có thể biểu diễn nó theo các hàm thành phần $P,Q,R$:
+\[\mathbf F(x,y,z)=P(x,y,z)\mathbf i+Q(x,y,z)\mathbf j+R(x,y,z)\mathbf k.\]
+Tương tự như đối với các hàm vectơ ở §13.1, ta có thể định nghĩa tính liên tục của trường vectơ và chứng minh rằng $\mathbf F$ liên tục khi và chỉ khi các hàm thành phần $P,Q,R$ liên tục.
+
+Đôi khi, ta đồng nhất một điểm $(x,y,z)$ với vectơ vị trí của nó $\mathbf x=\langle x,y,z\rangle$ và viết $\mathbf F(\mathbf x)$ thay cho $\mathbf F(x,y,z)$. Khi đó, $\mathbf F$ trở thành một hàm gán cho vectơ $\mathbf x$ một vectơ $\mathbf F(\mathbf x)$.
+
+\ex{1} Một trường vectơ trên $\mathbb R^2$ được xác định bởi $\mathbf F(x,y)=-y\mathbf i+x\mathbf j$. Hãy mô tả $\mathbf F$ bằng cách phác họa một số vectơ $\mathbf F(x,y)$ như trong Hình 3.
+\sol Vì $\mathbf F(1,0)=\mathbf j$, ta vẽ vectơ $\mathbf j=\langle0,1\rangle$ với điểm đầu tại $(1,0)$ trong Hình 5. Vì $\mathbf F(0,1)=-\mathbf i$, ta vẽ vectơ $\langle-1,0\rangle$ với điểm đầu tại $(0,1)$. Tiếp tục như vậy, ta tính một số giá trị đại diện khác của $\mathbf F(x,y)$ trong bảng sau, rồi vẽ các vectơ tương ứng để biểu diễn trường vectơ ở Hình 5.
+\begin{center}
+\begin{tabular}{cccc}\toprule
+$(x,y)$ & $\mathbf F(x,y)$ & $(x,y)$ & $\mathbf F(x,y)$\\\midrule
+$(1,0)$ & $\langle0,1\rangle$ & $(-1,0)$ & $\langle0,-1\rangle$\\
+$(2,2)$ & $\langle-2,2\rangle$ & $(-2,-2)$ & $\langle2,-2\rangle$\\
+$(3,0)$ & $\langle0,3\rangle$ & $(-3,0)$ & $\langle0,-3\rangle$\\
+$(0,1)$ & $\langle-1,0\rangle$ & $(0,-1)$ & $\langle1,0\rangle$\\
+$(-2,2)$ & $\langle-2,-2\rangle$ & $(2,-2)$ & $\langle2,2\rangle$\\
+$(0,3)$ & $\langle-3,0\rangle$ & $(0,-3)$ & $\langle3,0\rangle$\\\bottomrule
+\end{tabular}
+\end{center}
+\fig[.48]{fig05}{Hình 5. $\mathbf F(x,y)=-y\mathbf i+x\mathbf j$.}
+Từ Hình 5, dường như mỗi mũi tên đều tiếp xúc với một đường tròn tâm tại gốc tọa độ. Để kiểm chứng điều này, ta lấy tích vô hướng của vectơ vị trí $\mathbf x=x\mathbf i+y\mathbf j$ với vectơ $\mathbf F(\mathbf x)=\mathbf F(x,y)$:
+\[\mathbf x\cdot\mathbf F(\mathbf x)=(x\mathbf i+y\mathbf j)\cdot(-y\mathbf i+x\mathbf j)=-xy+yx=0.\]
+Điều này cho thấy $\mathbf F(x,y)$ vuông góc với vectơ vị trí $\langle x,y\rangle$, nên tiếp xúc với đường tròn tâm tại gốc tọa độ và bán kính $|\mathbf x|=\sqrt{x^2+y^2}$. Cũng chú ý rằng
+\[|\mathbf F(x,y)|=\sqrt{(-y)^2+x^2}=\sqrt{x^2+y^2}=|\mathbf x|,\]
+nên độ lớn của vectơ $\mathbf F(x,y)$ bằng bán kính đường tròn.
+
+Một số phần mềm đồ thị có khả năng vẽ trường vectơ hai hoặc ba chiều. Kết quả cho hình dung rõ hơn so với việc vẽ bằng tay, vì máy tính có thể vẽ một số lượng lớn các vectơ đại diện. Hình 6 là đồ thị bằng máy tính của trường vectơ ở Ví dụ 1; Hình 7 và Hình 8 cho thấy hai trường vectơ khác. Chú ý rằng phần mềm thay đổi tỉ lệ độ dài các vectơ để chúng không quá dài, đồng thời vẫn tỉ lệ với độ dài thực.
+\fig[.4]{fig06}{Hình 6. $\mathbf F(x,y)=\langle-y,x\rangle$.}
+\fig[.4]{fig07}{Hình 7. $\mathbf F(x,y)=\langle y,\sin x\rangle$.}
+\fig[.4]{fig08}{Hình 8. $\mathbf F(x,y)=\langle\ln(1+y^2),\ln(1+x^2)\rangle$.}
+
+\ex{2} Phác họa trường vectơ trên $\mathbb R^3$ cho bởi $\mathbf F(x,y,z)=z\mathbf k$.
+\sol Hình phác họa được cho trong Hình 9. Chú ý rằng tất cả các vectơ đều thẳng đứng và hướng lên ở phía trên mặt phẳng $xy$, hoặc hướng xuống ở phía dưới mặt phẳng đó. Độ lớn tăng theo khoảng cách đến mặt phẳng $xy$.
+\fig[.48]{fig09}{Hình 9. $\mathbf F(x,y,z)=z\mathbf k$.}
+Ta có thể vẽ bằng tay trường vectơ ở Ví dụ 2 vì công thức của nó đặc biệt đơn giản. Tuy nhiên, phần lớn các trường vectơ ba chiều hầu như không thể phác họa bằng tay, nên phải dùng phần mềm máy tính. Các ví dụ được cho trong Hình 10, 11 và 12. Chú ý rằng các trường vectơ ở Hình 10 và Hình 11 có công thức tương tự, nhưng tất cả vectơ trong Hình 11 đều hướng nhìn chung theo chiều âm của trục $y$, vì mọi thành phần theo $y$ đều bằng $-2$. Nếu trường vectơ ở Hình 12 biểu diễn một trường vận tốc, một hạt sẽ bị cuốn lên trên và chuyển động xoắn quanh trục $z$ theo chiều kim đồng hồ khi nhìn từ trên xuống.
+\fig[.46]{fig10}{Hình 10. $\mathbf F(x,y,z)=y\mathbf i+z\mathbf j+x\mathbf k$.}
+\fig[.46]{fig11}{Hình 11. $\mathbf F(x,y,z)=y\mathbf i-2\mathbf j+x\mathbf k$.}
+\fig[.46]{fig12}{Hình 12. $\mathbf F(x,y,z)=\dfrac yz\mathbf i-\dfrac xz\mathbf j+\dfrac z4\mathbf k$.}
+
+\ex{3} Hình dung một chất lưu chảy ổn định dọc theo một ống, và gọi $\mathbf V(x,y,z)$ là vectơ vận tốc tại điểm $(x,y,z)$. Khi đó, $\mathbf V$ gán một vectơ cho mỗi điểm $(x,y,z)$ trong một miền $E$ nhất định (phần trong của ống), nên $\mathbf V$ là một trường vectơ trên $\mathbb R^3$, gọi là \textbf{trường vận tốc}. Một trường vận tốc có thể có được minh họa trong Hình 13. Tốc độ tại mỗi điểm được biểu thị bằng độ dài mũi tên.
+\fig[.52]{fig13}{Hình 13. Trường vận tốc trong dòng chảy chất lưu.}
+Trường vận tốc cũng xuất hiện trong những lĩnh vực khác của vật lý. Chẳng hạn, trường vectơ ở Ví dụ 1 có thể được dùng làm trường vận tốc mô tả chuyển động quay ngược chiều kim đồng hồ của một bánh xe. Ta đã gặp các ví dụ khác về trường vận tốc trong Hình 1 và Hình 2.
+
+\ex{4} Định luật vạn vật hấp dẫn của Newton phát biểu rằng độ lớn của lực hấp dẫn giữa hai vật có khối lượng $m$ và $M$ là
+\[|\mathbf F|=\frac{mMG}{r^2},\]
+trong đó $r$ là khoảng cách giữa hai vật, còn $G$ là hằng số hấp dẫn. Đây là một ví dụ về định luật nghịch đảo bình phương; xem §1.2. Giả sử vật có khối lượng $M$ được đặt tại gốc tọa độ trong $\mathbb R^3$. Chẳng hạn, $M$ có thể là khối lượng Trái Đất, còn gốc tọa độ đặt tại tâm Trái Đất. Gọi vectơ vị trí của vật có khối lượng $m$ là $\mathbf x=\langle x,y,z\rangle$. Khi đó $r=|\mathbf x|$, nên $r^2=|\mathbf x|^2$. Lực hấp dẫn tác dụng lên vật thứ hai này hướng về gốc tọa độ, và vectơ đơn vị theo hướng đó là
+\[-\frac{\mathbf x}{|\mathbf x|}.\]
+Do đó, lực hấp dẫn tác dụng lên vật tại $\mathbf x=\langle x,y,z\rangle$ là
+\[\mathbf F(\mathbf x)=-\frac{mMG}{|\mathbf x|^3}\mathbf x.\tag{3}\]
+[Các nhà vật lý thường dùng ký hiệu $\mathbf r$ thay cho $\mathbf x$ để chỉ vectơ vị trí, nên có thể gặp Công thức 3 dưới dạng $\mathbf F=-(mMG/r^3)\mathbf r$.] Hàm cho bởi Phương trình 3 là một ví dụ về trường vectơ, gọi là \textbf{trường hấp dẫn}, vì nó gán một vectơ, tức lực $\mathbf F(\mathbf x)$, cho mỗi điểm $\mathbf x$ trong không gian.
+
+Công thức 3 là cách viết gọn của trường hấp dẫn, nhưng cũng có thể viết theo các hàm thành phần, sử dụng $\mathbf x=x\mathbf i+y\mathbf j+z\mathbf k$ và $|\mathbf x|=\sqrt{x^2+y^2+z^2}$:
+\[\begin{aligned}
+\mathbf F(x,y,z)={}&\frac{-mMGx}{(x^2+y^2+z^2)^{3/2}}\mathbf i+\frac{-mMGy}{(x^2+y^2+z^2)^{3/2}}\mathbf j\\
+&+\frac{-mMGz}{(x^2+y^2+z^2)^{3/2}}\mathbf k.
+\end{aligned}\]
+Trường hấp dẫn $\mathbf F$ được minh họa trong Hình 14.
+\fig[.56]{fig14}{Hình 14. Trường lực hấp dẫn.}
+
+\ex{5} Giả sử một điện tích $Q$ được đặt tại gốc tọa độ. Theo định luật Coulomb, lực điện $\mathbf F(\mathbf x)$ do điện tích này tác dụng lên một điện tích $q$ đặt tại điểm $(x,y,z)$ có vectơ vị trí $\mathbf x=\langle x,y,z\rangle$ là
+\[\mathbf F(\mathbf x)=\frac{\varepsilon qQ}{|\mathbf x|^3}\mathbf x,\tag{4}\]
+trong đó $\varepsilon$ là một hằng số phụ thuộc vào hệ đơn vị được dùng. Với các điện tích cùng dấu, ta có $qQ>0$ và lực là lực đẩy; với các điện tích trái dấu, ta có $qQ<0$ và lực là lực hút. Chú ý sự tương tự giữa Công thức 3 và Công thức 4. Cả hai trường vectơ đều là ví dụ về \textbf{trường lực}.
+
+Thay vì xét lực điện $\mathbf F$, các nhà vật lý thường xét lực trên một đơn vị điện tích:
+\[\mathbf E(\mathbf x)=\frac1q\mathbf F(\mathbf x)=\frac{\varepsilon Q}{|\mathbf x|^3}\mathbf x.\]
+Khi đó, $\mathbf E$ là một trường vectơ trên $\mathbb R^3$, gọi là \textbf{điện trường} của $Q$.
+
+\subsection*{Trường gradient}
+Nếu $f$ là một hàm vô hướng hai biến, nhớ lại ở §14.6 rằng gradient $\nabla f$ (hay $\operatorname{grad}f$) được định nghĩa bởi
+\[\nabla f(x,y)=f_x(x,y)\mathbf i+f_y(x,y)\mathbf j.\]
+Do đó, $\nabla f$ thực sự là một trường vectơ trên $\mathbb R^2$ và được gọi là \textbf{trường vectơ gradient}. Tương tự, nếu $f$ là một hàm vô hướng ba biến, gradient của nó là một trường vectơ trên $\mathbb R^3$, cho bởi
+\[\nabla f(x,y,z)=f_x(x,y,z)\mathbf i+f_y(x,y,z)\mathbf j+f_z(x,y,z)\mathbf k.\]
+
+\ex{6} Tìm trường vectơ gradient của $f(x,y)=x^2y-y^3$. Vẽ trường vectơ gradient cùng với bản đồ đường mức của $f$. Chúng liên hệ với nhau như thế nào?
+\sol Trường vectơ gradient được cho bởi
+\[\nabla f(x,y)=\frac{\partial f}{\partial x}\mathbf i+\frac{\partial f}{\partial y}\mathbf j=2xy\mathbf i+(x^2-3y^2)\mathbf j.\]
+Hình 15 cho thấy bản đồ đường mức của $f$ cùng với trường vectơ gradient. Chú ý rằng các vectơ gradient vuông góc với các đường mức, đúng như dự đoán từ §14.6. Cũng chú ý rằng các vectơ gradient dài ở nơi các đường mức gần nhau và ngắn ở nơi các đường mức xa nhau. Đó là vì độ dài vectơ gradient là giá trị của đạo hàm theo hướng của $f$ theo hướng gradient, còn các đường mức nằm sát nhau cho biết đồ thị có độ dốc lớn.
+\fig[.48]{fig15}{Hình 15. Bản đồ đường mức và trường vectơ gradient của $f(x,y)=x^2y-y^3$.}
+Một trường vectơ $\mathbf F$ được gọi là \textbf{trường vectơ bảo toàn} nếu nó là gradient của một hàm vô hướng nào đó; nghĩa là tồn tại một hàm $f$ sao cho $\mathbf F=\nabla f$. Khi đó, $f$ được gọi là một \textbf{hàm thế} của $\mathbf F$.
+
+Không phải mọi trường vectơ đều bảo toàn, nhưng các trường như vậy thường xuất hiện trong vật lý. Chẳng hạn, trường hấp dẫn $\mathbf F$ ở Ví dụ 4 là bảo toàn, vì nếu đặt
+\[f(x,y,z)=\frac{mMG}{\sqrt{x^2+y^2+z^2}},\]
+thì
+\[\begin{aligned}
+\nabla f(x,y,z)&=\frac{\partial f}{\partial x}\mathbf i+\frac{\partial f}{\partial y}\mathbf j+\frac{\partial f}{\partial z}\mathbf k\\
+&=\frac{-mMGx}{(x^2+y^2+z^2)^{3/2}}\mathbf i+\frac{-mMGy}{(x^2+y^2+z^2)^{3/2}}\mathbf j\\
+&\quad+\frac{-mMGz}{(x^2+y^2+z^2)^{3/2}}\mathbf k\\
+&=\mathbf F(x,y,z).
+\end{aligned}\]
+Trong §16.3 và §16.5, ta sẽ học cách xác định một trường vectơ cho trước có bảo toàn hay không.
+
+\clearpage
+\subsection*{Bài tập §16.1}
+\group{1–12} Phác họa trường vectơ $\mathbf F$ bằng cách vẽ hình tương tự Hình 5 hoặc Hình 9.
+\bt{1} $\mathbf F(x,y)=\mathbf i+\frac12\mathbf j$.
+\bt{2} $\mathbf F(x,y)=2\mathbf i-\mathbf j$.
+\bt{3} $\mathbf F(x,y)=\mathbf i+\frac12y\mathbf j$.
+\bt{4} $\mathbf F(x,y)=x\mathbf i+\frac12y\mathbf j$.
+\bt{5} $\mathbf F(x,y)=-\frac12\mathbf i+(y-x)\mathbf j$.
+\bt{6} $\mathbf F(x,y)=y\mathbf i+(x+y)\mathbf j$.
+\bt{7} $\mathbf F(x,y)=\dfrac{y\mathbf i+x\mathbf j}{\sqrt{x^2+y^2}}$.
+\bt{8} $\mathbf F(x,y)=\dfrac{y\mathbf i-x\mathbf j}{\sqrt{x^2+y^2}}$.
+\bt{9} $\mathbf F(x,y,z)=\mathbf i$.
+\bt{10} $\mathbf F(x,y,z)=z\mathbf i$.
+\bt{11} $\mathbf F(x,y,z)=-y\mathbf i$.
+\bt{12} $\mathbf F(x,y,z)=\mathbf i+\mathbf k$.
+
+\group{13–18} Ghép các trường vectơ $\mathbf F$ với các hình vẽ ký hiệu I–VI. Giải thích lựa chọn của bạn.
+\bt{13} $\mathbf F(x,y)=\langle x,-y\rangle$.
+\bt{14} $\mathbf F(x,y)=\langle y,x-y\rangle$.
+\bt{15} $\mathbf F(x,y)=\langle y,y+2\rangle$.
+\bt{16} $\mathbf F(x,y)=\langle y,2x\rangle$.
+\bt{17} $\mathbf F(x,y)=\langle\sin y,\cos x\rangle$.
+\bt{18} $\mathbf F(x,y)=\langle\cos(x+y),x\rangle$.
+\fig[.78]{ex13}{Các hình I–VI dùng cho Bài 13–18.}
+
+\group{19–22} Ghép các trường vectơ $\mathbf F$ trên $\mathbb R^3$ với các hình vẽ ký hiệu I–IV. Giải thích lựa chọn của bạn.
+\bt{19} $\mathbf F(x,y,z)=\mathbf i+2\mathbf j+3\mathbf k$.
+\bt{20} $\mathbf F(x,y,z)=\mathbf i+2\mathbf j+z\mathbf k$.
+\bt{21} $\mathbf F(x,y,z)=x\mathbf i+y\mathbf j+3\mathbf k$.
+\bt{22} $\mathbf F(x,y,z)=x\mathbf i+y\mathbf j+z\mathbf k$.
+\fig[.85]{ex19}{Các hình I–IV dùng cho Bài 19–22.}
+
+\bt{23} [Dùng phần mềm đồ thị] Vẽ trường vectơ
+\[\mathbf F(x,y)=(y^2-2xy)\mathbf i+(3xy-6x^2)\mathbf j.\]
+Giải thích hình dạng của hình vẽ bằng cách tìm tập các điểm $(x,y)$ sao cho $\mathbf F(x,y)=\mathbf0$.
+\bt{24} [Dùng phần mềm đồ thị] Cho $\mathbf F(\mathbf x)=(r^2-2r)\mathbf x$, trong đó $\mathbf x=\langle x,y\rangle$ và $r=|\mathbf x|$. Dùng phần mềm đồ thị để vẽ trường vectơ này trên nhiều miền khác nhau cho đến khi có thể nhận ra hình dạng của nó. Mô tả hình vẽ và giải thích bằng cách tìm các điểm tại đó $\mathbf F(\mathbf x)=\mathbf0$.
+
+\group{25–28} Tìm trường vectơ gradient $\nabla f$ của $f$.
+\bt{25} $f(x,y)=y\sin(xy)$.
+\bt{26} $f(s,t)=\sqrt{2s+3t}$.
+\bt{27} $f(x,y,z)=\sqrt{x^2+y^2+z^2}$.
+\bt{28} $f(x,y,z)=x^2y e^{y/z}$.
+\group{29–30} Tìm trường vectơ gradient $\nabla f$ của $f$ và phác họa nó.
+\bt{29} $f(x,y)=\frac12(x-y)^2$.
+\bt{30} $f(x,y)=\frac12(x^2-y^2)$.
+\group{31–34} Ghép các hàm số $f$ với các hình vẽ trường vectơ gradient của chúng, ký hiệu I–IV. Giải thích lựa chọn của bạn.
+\bt{31} $f(x,y)=x^2+y^2$.
+\bt{32} $f(x,y)=x(x+y)$.
+\bt{33} $f(x,y)=(x+y)^2$.
+\bt{34} $f(x,y)=\sin\sqrt{x^2+y^2}$.
+\fig[.82]{ex31}{Các hình I–IV dùng cho Bài 31–34.}
+\group{35–36} [Dùng phần mềm đồ thị] Vẽ trường vectơ gradient của $f$ cùng với bản đồ đường mức của $f$. Giải thích mối liên hệ giữa chúng.
+\bt{35} $f(x,y)=\ln(1+x^2+2y^2)$.
+\bt{36} $f(x,y)=\cos x-2\sin y$.
+\bt{37} Một hạt chuyển động trong trường vận tốc $\mathbf V(x,y)=\langle x^2,x+y^2\rangle$. Nếu hạt ở vị trí $(2,1)$ tại thời điểm $t=3$, hãy ước lượng vị trí của nó tại thời điểm $t=3{,}01$.
+\bt{38} Tại thời điểm $t=1$, một hạt ở vị trí $(1,3)$. Nếu hạt chuyển động trong trường vận tốc
+\[\mathbf F(x,y)=\langle xy-2,y^2-10\rangle,\]
+hãy tìm vị trí gần đúng của nó tại thời điểm $t=1{,}05$.
+\group{39–40 — Đường dòng} Các đường dòng của một trường vectơ là những quỹ đạo mà một hạt đi theo khi trường vận tốc của nó chính là trường vectơ đã cho. Vì vậy, các vectơ trong trường tiếp xúc với các đường dòng.
+\bt{39} (a) Dùng hình phác họa trường vectơ $\mathbf F(x,y)=x\mathbf i-y\mathbf j$ để vẽ một số đường dòng. Từ hình phác họa, bạn có thể đoán phương trình của các đường dòng hay không?
+
+(b) Nếu phương trình tham số của một đường dòng là $x=x(t)$, $y=y(t)$, hãy giải thích tại sao các hàm này thỏa mãn các phương trình vi phân $dx/dt=x$ và $dy/dt=-y$. Sau đó giải các phương trình vi phân để tìm một phương trình của đường dòng đi qua điểm $(1,1)$.
+\bt{40} (a) Phác họa trường vectơ $\mathbf F(x,y)=\mathbf i+x\mathbf j$, rồi phác họa một số đường dòng. Các đường dòng này dường như có hình dạng gì?
+
+(b) Nếu phương trình tham số của các đường dòng là $x=x(t)$, $y=y(t)$, các hàm này thỏa mãn những phương trình vi phân nào? Suy ra rằng $dy/dx=x$.
+
+(c) Nếu một hạt xuất phát từ gốc tọa độ trong trường vận tốc cho bởi $\mathbf F$, hãy tìm một phương trình của quỹ đạo mà hạt đi theo.
+
+\end{document}

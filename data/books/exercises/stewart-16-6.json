@@ -1,0 +1,260 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Xác định các điểm <span class=\"math inline\">\\(P,Q\\)</span> có nằm trên mặt đã cho hay không.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=\\langle u+v,u-2v,3+u-v\\rangle\\)</span>; <span class=\"math inline\">\\(P(4,-5,1)\\)</span>, <span class=\"math inline\">\\(Q(0,4,6)\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–2):</em> Xác định các điểm <span class=\"math inline\">\\(P,Q\\)</span> có nằm trên mặt đã cho hay không.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=\\langle1+u-v,u+v^2,u^2-v^2\\rangle\\)</span>; <span class=\"math inline\">\\(P(1,2,1)\\)</span>, <span class=\"math inline\">\\(Q(2,3,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Nhận dạng mặt có phương trình vectơ đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=(u+v)\\mathbf i+(3-v)\\mathbf j+(1+4u+5v)\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Nhận dạng mặt có phương trình vectơ đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=u^2\\mathbf i+u\\cos v\\mathbf j+u\\sin v\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Nhận dạng mặt có phương trình vectơ đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(s,t)=\\langle s\\cos t,s\\sin t,s\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (3–6):</em> Nhận dạng mặt có phương trình vectơ đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(s,t)=\\langle3\\cos t,s,\\sin t\\rangle\\)</span>, <span class=\"math inline\">\\(-1\\le s\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> Dùng máy tính vẽ mặt tham số. Chỉ rõ trên đồ thị những đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và những đường nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=\\langle u^2,v^2,u+v\\rangle\\)</span>, <span class=\"math inline\">\\(-1\\le u\\le1\\)</span>, <span class=\"math inline\">\\(-1\\le v\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> Dùng máy tính vẽ mặt tham số. Chỉ rõ trên đồ thị những đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và những đường nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=\\langle u,v^3,-v\\rangle\\)</span>, <span class=\"math inline\">\\(-2\\le u\\le2\\)</span>, <span class=\"math inline\">\\(-2\\le v\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> Dùng máy tính vẽ mặt tham số. Chỉ rõ trên đồ thị những đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và những đường nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=\\langle u^3,u\\sin v,u\\cos v\\rangle\\)</span>, <span class=\"math inline\">\\(-1\\le u\\le1\\)</span>, <span class=\"math inline\">\\(0\\le v\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> Dùng máy tính vẽ mặt tham số. Chỉ rõ trên đồ thị những đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và những đường nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=\\langle u,\\sin(u+v),\\sin v\\rangle\\)</span>, <span class=\"math inline\">\\(-\\pi\\le u\\le\\pi\\)</span>, <span class=\"math inline\">\\(-\\pi\\le v\\le\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> Dùng máy tính vẽ mặt tham số. Chỉ rõ trên đồ thị những đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và những đường nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(x=\\sin v\\)</span>, <span class=\"math inline\">\\(y=\\cos u\\sin4v\\)</span>, <span class=\"math inline\">\\(z=\\sin2u\\sin4v\\)</span>; <span class=\"math inline\">\\(0\\le u\\le2\\pi\\)</span>, <span class=\"math inline\">\\(-\\pi/2\\le v\\le\\pi/2\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (7–12):</em> Dùng máy tính vẽ mặt tham số. Chỉ rõ trên đồ thị những đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và những đường nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(x=\\cos u\\)</span>, <span class=\"math inline\">\\(y=\\sin u\\sin v\\)</span>, <span class=\"math inline\">\\(z=\\cos v\\)</span>; <span class=\"math inline\">\\(0\\le u\\le2\\pi\\)</span>, <span class=\"math inline\">\\(0\\le v\\le2\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Ghép các phương trình với đồ thị được ghi nhãn I–VI và giải thích lựa chọn của bạn. Xác định họ đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và họ nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=u\\cos v\\mathbf i+u\\sin v\\mathbf j+v\\mathbf k\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_i.png\" alt=\"image\" /><br />\nĐồ thị I cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_ii.png\" alt=\"image\" /><br />\nĐồ thị II cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iii.png\" alt=\"image\" /><br />\nĐồ thị III cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iv.png\" alt=\"image\" /><br />\nĐồ thị IV cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_v.png\" alt=\"image\" /><br />\nĐồ thị V cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_vi.png\" alt=\"image\" /><br />\nĐồ thị VI cho Bài 13–18.</p>\n</div>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Ghép các phương trình với đồ thị được ghi nhãn I–VI và giải thích lựa chọn của bạn. Xác định họ đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và họ nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=uv^2\\mathbf i+u^2v\\mathbf j+(u^2-v^2)\\mathbf k\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_i.png\" alt=\"image\" /><br />\nĐồ thị I cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_ii.png\" alt=\"image\" /><br />\nĐồ thị II cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iii.png\" alt=\"image\" /><br />\nĐồ thị III cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iv.png\" alt=\"image\" /><br />\nĐồ thị IV cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_v.png\" alt=\"image\" /><br />\nĐồ thị V cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_vi.png\" alt=\"image\" /><br />\nĐồ thị VI cho Bài 13–18.</p>\n</div>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Ghép các phương trình với đồ thị được ghi nhãn I–VI và giải thích lựa chọn của bạn. Xác định họ đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và họ nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=(u^3-u)\\mathbf i+v^2\\mathbf j+u^2\\mathbf k\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_i.png\" alt=\"image\" /><br />\nĐồ thị I cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_ii.png\" alt=\"image\" /><br />\nĐồ thị II cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iii.png\" alt=\"image\" /><br />\nĐồ thị III cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iv.png\" alt=\"image\" /><br />\nĐồ thị IV cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_v.png\" alt=\"image\" /><br />\nĐồ thị V cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_vi.png\" alt=\"image\" /><br />\nĐồ thị VI cho Bài 13–18.</p>\n</div>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Ghép các phương trình với đồ thị được ghi nhãn I–VI và giải thích lựa chọn của bạn. Xác định họ đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và họ nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(x=(1-u)(3+\\cos v)\\cos4\\pi u\\)</span>,</p>\n<p><span class=\"math inline\">\\(y=(1-u)(3+\\cos v)\\sin4\\pi u\\)</span>,</p>\n<p><span class=\"math inline\">\\(z=3u+(1-u)\\sin v\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_i.png\" alt=\"image\" /><br />\nĐồ thị I cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_ii.png\" alt=\"image\" /><br />\nĐồ thị II cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iii.png\" alt=\"image\" /><br />\nĐồ thị III cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iv.png\" alt=\"image\" /><br />\nĐồ thị IV cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_v.png\" alt=\"image\" /><br />\nĐồ thị V cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_vi.png\" alt=\"image\" /><br />\nĐồ thị VI cho Bài 13–18.</p>\n</div>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Ghép các phương trình với đồ thị được ghi nhãn I–VI và giải thích lựa chọn của bạn. Xác định họ đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và họ nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(x=\\cos^3u\\cos^3v\\)</span>, <span class=\"math inline\">\\(y=\\sin^3u\\cos^3v\\)</span>, <span class=\"math inline\">\\(z=\\sin^3v\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_i.png\" alt=\"image\" /><br />\nĐồ thị I cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_ii.png\" alt=\"image\" /><br />\nĐồ thị II cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iii.png\" alt=\"image\" /><br />\nĐồ thị III cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iv.png\" alt=\"image\" /><br />\nĐồ thị IV cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_v.png\" alt=\"image\" /><br />\nĐồ thị V cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_vi.png\" alt=\"image\" /><br />\nĐồ thị VI cho Bài 13–18.</p>\n</div>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>Yêu cầu chung (13–18):</em> Ghép các phương trình với đồ thị được ghi nhãn I–VI và giải thích lựa chọn của bạn. Xác định họ đường lưới nào ứng với <span class=\"math inline\">\\(u\\)</span> không đổi và họ nào ứng với <span class=\"math inline\">\\(v\\)</span> không đổi.</p>\n<p><span class=\"math inline\">\\(x=\\sin u\\)</span>, <span class=\"math inline\">\\(y=\\cos u\\sin v\\)</span>, <span class=\"math inline\">\\(z=\\sin v\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_i.png\" alt=\"image\" /><br />\nĐồ thị I cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_ii.png\" alt=\"image\" /><br />\nĐồ thị II cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iii.png\" alt=\"image\" /><br />\nĐồ thị III cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_iv.png\" alt=\"image\" /><br />\nĐồ thị IV cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_v.png\" alt=\"image\" /><br />\nĐồ thị V cho Bài 13–18.</p>\n</div>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex13_vi.png\" alt=\"image\" /><br />\nĐồ thị VI cho Bài 13–18.</p>\n</div>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p><em>Yêu cầu chung (19–26):</em> Tìm biểu diễn tham số của mặt.</p>\n<p>Mặt phẳng qua gốc tọa độ và chứa các vectơ <span class=\"math inline\">\\(\\mathbf i-\\mathbf j\\)</span>, <span class=\"math inline\">\\(\\mathbf j-\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p><em>Yêu cầu chung (19–26):</em> Tìm biểu diễn tham số của mặt.</p>\n<p>Mặt phẳng qua điểm <span class=\"math inline\">\\((0,-1,5)\\)</span> và chứa các vectơ <span class=\"math inline\">\\(\\langle2,1,4\\rangle\\)</span>, <span class=\"math inline\">\\(\\langle-3,2,5\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p><em>Yêu cầu chung (19–26):</em> Tìm biểu diễn tham số của mặt.</p>\n<p>Phần hyperboloid <span class=\"math inline\">\\(4x^2-4y^2-z^2=4\\)</span> nằm phía trước mặt phẳng <span class=\"math inline\">\\(yz\\)</span>.</p>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p><em>Yêu cầu chung (19–26):</em> Tìm biểu diễn tham số của mặt.</p>\n<p>Phần ellipsoid <span class=\"math inline\">\\(x^2+2y^2+3z^2=1\\)</span> nằm bên trái mặt phẳng <span class=\"math inline\">\\(xz\\)</span>.</p>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (19–26):</em> Tìm biểu diễn tham số của mặt.</p>\n<p>Phần mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=4\\)</span> nằm phía trên mặt nón <span class=\"math inline\">\\(z=\\sqrt{x^2+y^2}\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (19–26):</em> Tìm biểu diễn tham số của mặt.</p>\n<p>Phần mặt trụ <span class=\"math inline\">\\(x^2+z^2=9\\)</span> nằm phía trên mặt phẳng <span class=\"math inline\">\\(xy\\)</span> và giữa hai mặt phẳng <span class=\"math inline\">\\(y=-4\\)</span>, <span class=\"math inline\">\\(y=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p><em>Yêu cầu chung (19–26):</em> Tìm biểu diễn tham số của mặt.</p>\n<p>Phần mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=36\\)</span> nằm giữa hai mặt phẳng <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(z=3\\sqrt3\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p><em>Yêu cầu chung (19–26):</em> Tìm biểu diễn tham số của mặt.</p>\n<p>Phần mặt phẳng <span class=\"math inline\">\\(z=x+3\\)</span> nằm bên trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (27–28):</em> Dùng máy tính tạo đồ thị giống hình đã cho.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex27.png\" alt=\"image\" /><br />\nĐồ thị cho Bài 27.</p>\n</div>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (27–28):</em> Dùng máy tính tạo đồ thị giống hình đã cho.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex28.png\" alt=\"image\" /><br />\nĐồ thị cho Bài 28.</p>\n</div>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p>Tìm các phương trình tham số của mặt tạo thành khi quay đường cong <span class=\"math inline\">\\(y=1/(1+x^2)\\)</span>, <span class=\"math inline\">\\(-2\\le x\\le2\\)</span>, quanh trục <span class=\"math inline\">\\(x\\)</span>, và dùng chúng để vẽ mặt.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p>Tìm các phương trình tham số của mặt tạo thành khi quay đường cong <span class=\"math inline\">\\(x=1/y\\)</span>, <span class=\"math inline\">\\(y\\ge1\\)</span>, quanh trục <span class=\"math inline\">\\(y\\)</span>, và dùng chúng để vẽ mặt.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p>(a) Điều gì xảy ra với ống xoắn trong Ví dụ 2 (xem Hình 5) nếu thay <span class=\"math inline\">\\(\\cos u\\)</span> bằng <span class=\"math inline\">\\(\\sin u\\)</span> và <span class=\"math inline\">\\(\\sin u\\)</span> bằng <span class=\"math inline\">\\(\\cos u\\)</span>?</p>\n<p>(b) Điều gì xảy ra nếu thay <span class=\"math inline\">\\(\\cos u\\)</span> bằng <span class=\"math inline\">\\(\\cos2u\\)</span> và <span class=\"math inline\">\\(\\sin u\\)</span> bằng <span class=\"math inline\">\\(\\sin2u\\)</span>?</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p>Mặt có các phương trình tham số <span class=\"math display\">\\[x=2\\cos\\theta+r\\cos(\\theta/2),\\]</span> <span class=\"math display\">\\[y=2\\sin\\theta+r\\cos(\\theta/2),\\]</span> <span class=\"math display\">\\[z=r\\sin(\\theta/2),\\]</span> trong đó <span class=\"math inline\">\\(-\\tfrac12\\le r\\le\\tfrac12\\)</span>, <span class=\"math inline\">\\(0\\le\\theta\\le2\\pi\\)</span>, được gọi là một <strong>dải Möbius</strong>. Vẽ mặt này từ vài góc nhìn. Mặt ấy có điều gì khác thường?</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p><em>Yêu cầu chung (33–36):</em> Tìm phương trình mặt phẳng tiếp tuyến của mặt tham số tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x=u+v\\)</span>, <span class=\"math inline\">\\(y=3u^2\\)</span>, <span class=\"math inline\">\\(z=u-v\\)</span>; điểm <span class=\"math inline\">\\((2,3,0)\\)</span>.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p><em>Yêu cầu chung (33–36):</em> Tìm phương trình mặt phẳng tiếp tuyến của mặt tham số tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(x=u^2+1\\)</span>, <span class=\"math inline\">\\(y=v^3+1\\)</span>, <span class=\"math inline\">\\(z=u+v\\)</span>; điểm <span class=\"math inline\">\\((5,2,3)\\)</span>.</p>\n"
+    },
+    {
+      "number": 35,
+      "content": "<p><strong>35.</strong></p>\n<p><em>Yêu cầu chung (33–36):</em> Tìm phương trình mặt phẳng tiếp tuyến của mặt tham số tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=u\\cos v\\mathbf i+u\\sin v\\mathbf j+v\\mathbf k\\)</span>; <span class=\"math inline\">\\(u=1\\)</span>, <span class=\"math inline\">\\(v=\\pi/3\\)</span>.</p>\n"
+    },
+    {
+      "number": 36,
+      "content": "<p><strong>36.</strong></p>\n<p><em>Yêu cầu chung (33–36):</em> Tìm phương trình mặt phẳng tiếp tuyến của mặt tham số tại điểm được chỉ định.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=\\sin u\\mathbf i+\\cos u\\sin v\\mathbf j+\\sin v\\mathbf k\\)</span>; <span class=\"math inline\">\\(u=\\pi/6\\)</span>, <span class=\"math inline\">\\(v=\\pi/6\\)</span>.</p>\n"
+    },
+    {
+      "number": 37,
+      "content": "<p><strong>37.</strong></p>\n<p><em>Yêu cầu chung (37–38):</em> Tìm phương trình mặt phẳng tiếp tuyến của mặt tham số tại điểm được chỉ định. Vẽ mặt và mặt phẳng tiếp tuyến.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=u^2\\mathbf i+2u\\sin v\\mathbf j+u\\cos v\\mathbf k\\)</span>; <span class=\"math inline\">\\(u=1\\)</span>, <span class=\"math inline\">\\(v=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 38,
+      "content": "<p><strong>38.</strong></p>\n<p><em>Yêu cầu chung (37–38):</em> Tìm phương trình mặt phẳng tiếp tuyến của mặt tham số tại điểm được chỉ định. Vẽ mặt và mặt phẳng tiếp tuyến.</p>\n<p><span class=\"math inline\">\\(\\mathbf r(u,v)=(1-u^2-v^2)\\mathbf i-v\\mathbf j-u\\mathbf k\\)</span>; điểm <span class=\"math inline\">\\((-1,-1,-1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 39,
+      "content": "<p><strong>39.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần mặt phẳng <span class=\"math inline\">\\(3x+2y+z=6\\)</span> nằm trong góc phần tám thứ nhất.</p>\n"
+    },
+    {
+      "number": 40,
+      "content": "<p><strong>40.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần mặt phẳng có phương trình vectơ <span class=\"math inline\">\\(\\mathbf r(u,v)=\\langle u+v,2-3u,1+u-v\\rangle\\)</span> ứng với <span class=\"math inline\">\\(0\\le u\\le2\\)</span>, <span class=\"math inline\">\\(-1\\le v\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 41,
+      "content": "<p><strong>41.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần mặt phẳng <span class=\"math inline\">\\(x+2y+3z=1\\)</span> nằm bên trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 42,
+      "content": "<p><strong>42.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần mặt nón <span class=\"math inline\">\\(z=\\sqrt{x^2+y^2}\\)</span> nằm giữa mặt phẳng <span class=\"math inline\">\\(y=x\\)</span> và mặt trụ <span class=\"math inline\">\\(y=x^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 43,
+      "content": "<p><strong>43.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Mặt <span class=\"math inline\">\\(z=\\tfrac23(x^{3/2}+y^{3/2})\\)</span>, <span class=\"math inline\">\\(0\\le x\\le1\\)</span>, <span class=\"math inline\">\\(0\\le y\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 44,
+      "content": "<p><strong>44.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần mặt <span class=\"math inline\">\\(z=4-2x^2+y\\)</span> nằm phía trên tam giác có các đỉnh <span class=\"math inline\">\\((0,0)\\)</span>, <span class=\"math inline\">\\((1,0)\\)</span>, <span class=\"math inline\">\\((1,1)\\)</span>.</p>\n"
+    },
+    {
+      "number": 45,
+      "content": "<p><strong>45.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần mặt <span class=\"math inline\">\\(z=xy\\)</span> nằm bên trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 46,
+      "content": "<p><strong>46.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần mặt <span class=\"math inline\">\\(x=z^2+y\\)</span> nằm giữa các mặt phẳng <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=2\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(z=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 47,
+      "content": "<p><strong>47.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần paraboloid <span class=\"math inline\">\\(y=x^2+z^2\\)</span> nằm bên trong mặt trụ <span class=\"math inline\">\\(x^2+z^2=16\\)</span>.</p>\n"
+    },
+    {
+      "number": 48,
+      "content": "<p><strong>48.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Mặt helicoid (hay dốc xoắn) có phương trình vectơ <span class=\"math inline\">\\(\\mathbf r(u,v)=u\\cos v\\mathbf i+u\\sin v\\mathbf j+v\\mathbf k\\)</span>, <span class=\"math inline\">\\(0\\le u\\le1\\)</span>, <span class=\"math inline\">\\(0\\le v\\le\\pi\\)</span>.</p>\n"
+    },
+    {
+      "number": 49,
+      "content": "<p><strong>49.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Mặt có các phương trình tham số <span class=\"math inline\">\\(x=u^2\\)</span>, <span class=\"math inline\">\\(y=uv\\)</span>, <span class=\"math inline\">\\(z=\\tfrac12v^2\\)</span>, <span class=\"math inline\">\\(0\\le u\\le1\\)</span>, <span class=\"math inline\">\\(0\\le v\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 50,
+      "content": "<p><strong>50.</strong></p>\n<p><em>Yêu cầu chung (39–50):</em> Tìm diện tích mặt.</p>\n<p>Phần mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=b^2\\)</span> nằm bên trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=a^2\\)</span>, với <span class=\"math inline\">\\(0&lt;a&lt;b\\)</span>.</p>\n"
+    },
+    {
+      "number": 51,
+      "content": "<p><strong>51.</strong></p>\n<p>Nếu mặt <span class=\"math inline\">\\(S\\)</span> có phương trình <span class=\"math inline\">\\(z=f(x,y)\\)</span>, với <span class=\"math inline\">\\(x^2+y^2\\le R^2\\)</span>, và biết <span class=\"math inline\">\\(|f_x|\\le1\\)</span>, <span class=\"math inline\">\\(|f_y|\\le1\\)</span>, bạn có thể nói gì về <span class=\"math inline\">\\(A(S)\\)</span>?</p>\n"
+    },
+    {
+      "number": 52,
+      "content": "<p><strong>52.</strong></p>\n<p><em>Yêu cầu chung (52–53):</em> Tìm diện tích mặt chính xác đến bốn chữ số thập phân bằng cách trước hết đơn giản hóa biểu thức diện tích thành một tích phân đơn, rồi tính gần đúng tích phân đó bằng phương pháp số.</p>\n<p>Phần mặt <span class=\"math inline\">\\(z=\\cos(x^2+y^2)\\)</span> nằm bên trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 53,
+      "content": "<p><strong>53.</strong></p>\n<p><em>Yêu cầu chung (52–53):</em> Tìm diện tích mặt chính xác đến bốn chữ số thập phân bằng cách trước hết đơn giản hóa biểu thức diện tích thành một tích phân đơn, rồi tính gần đúng tích phân đó bằng phương pháp số.</p>\n<p>Phần mặt <span class=\"math inline\">\\(z=\\ln(x^2+y^2+2)\\)</span> nằm phía trên hình tròn <span class=\"math inline\">\\(x^2+y^2\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 54,
+      "content": "<p><strong>54.</strong></p>\n<p>Dùng một hệ đại số máy tính tìm, chính xác đến bốn chữ số thập phân, diện tích phần mặt <span class=\"math inline\">\\(z=(1+x^2)/(1+y^2)\\)</span> nằm phía trên hình vuông <span class=\"math inline\">\\(|x|+|y|\\le1\\)</span>. Minh họa bằng đồ thị phần mặt này.</p>\n"
+    },
+    {
+      "number": 55,
+      "content": "<p><strong>55.</strong></p>\n<p>(a) Dùng quy tắc trung điểm cho tích phân kép (xem §15.1), với sáu hình vuông, để ước lượng diện tích mặt <span class=\"math inline\">\\(z=1/(1+x^2+y^2)\\)</span>, <span class=\"math inline\">\\(0\\le x\\le6\\)</span>, <span class=\"math inline\">\\(0\\le y\\le4\\)</span>.</p>\n<p>(b) Dùng một hệ đại số máy tính tính gần đúng diện tích mặt trong (a) đến bốn chữ số thập phân. So sánh với kết quả của (a).</p>\n"
+    },
+    {
+      "number": 56,
+      "content": "<p><strong>56.</strong></p>\n<p>Dùng một hệ đại số máy tính tìm diện tích mặt có phương trình vectơ <span class=\"math display\">\\[\\mathbf r(u,v)=\\langle\\cos^3u\\cos^3v,\\sin^3u\\cos^3v,\\sin^3v\\rangle,\\]</span> <span class=\"math inline\">\\(0\\le u\\le\\pi\\)</span>, <span class=\"math inline\">\\(0\\le v\\le2\\pi\\)</span>. Cho kết quả chính xác đến bốn chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 57,
+      "content": "<p><strong>57.</strong></p>\n<p>Dùng một hệ đại số máy tính tìm diện tích chính xác của mặt <span class=\"math inline\">\\(z=1+2x+3y+4y^2\\)</span>, <span class=\"math inline\">\\(1\\le x\\le4\\)</span>, <span class=\"math inline\">\\(0\\le y\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 58,
+      "content": "<p><strong>58.</strong></p>\n<p>(a) Thiết lập, nhưng không tính, một tích phân kép cho diện tích mặt có các phương trình tham số <span class=\"math inline\">\\(x=au\\cos v\\)</span>, <span class=\"math inline\">\\(y=bu\\sin v\\)</span>, <span class=\"math inline\">\\(z=u^2\\)</span>, <span class=\"math inline\">\\(0\\le u\\le2\\)</span>, <span class=\"math inline\">\\(0\\le v\\le2\\pi\\)</span>.</p>\n<p>(b) Khử các tham số để chứng tỏ mặt là một paraboloid elliptic, rồi thiết lập một tích phân kép khác cho diện tích mặt.</p>\n<p>(c) Dùng các phương trình tham số trong (a), với <span class=\"math inline\">\\(a=2\\)</span>, <span class=\"math inline\">\\(b=3\\)</span>, để vẽ mặt.</p>\n<p>(d) Với <span class=\"math inline\">\\(a=2\\)</span>, <span class=\"math inline\">\\(b=3\\)</span>, dùng một hệ đại số máy tính tìm diện tích mặt chính xác đến bốn chữ số thập phân.</p>\n"
+    },
+    {
+      "number": 59,
+      "content": "<p><strong>59.</strong></p>\n<p>(a) Chứng tỏ các phương trình tham số <span class=\"math display\">\\[x=a\\sin u\\cos v,\\qquad y=b\\sin u\\sin v,\\qquad z=c\\cos u,\\]</span> <span class=\"math inline\">\\(0\\le u\\le\\pi\\)</span>, <span class=\"math inline\">\\(0\\le v\\le2\\pi\\)</span>, biểu diễn một ellipsoid.</p>\n<p>(b) Dùng các phương trình tham số trong (a) để vẽ ellipsoid khi <span class=\"math inline\">\\(a=1\\)</span>, <span class=\"math inline\">\\(b=2\\)</span>, <span class=\"math inline\">\\(c=3\\)</span>.</p>\n<p>(c) Thiết lập, nhưng không tính, một tích phân kép cho diện tích ellipsoid trong (b).</p>\n"
+    },
+    {
+      "number": 60,
+      "content": "<p><strong>60.</strong></p>\n<p>(a) Chứng tỏ các phương trình tham số <span class=\"math display\">\\[x=a\\cosh u\\cos v,\\qquad y=b\\cosh u\\sin v,\\qquad z=c\\sinh u\\]</span> biểu diễn một hyperboloid một tầng.</p>\n<p>(b) Dùng các phương trình tham số trong (a) để vẽ hyperboloid khi <span class=\"math inline\">\\(a=1\\)</span>, <span class=\"math inline\">\\(b=2\\)</span>, <span class=\"math inline\">\\(c=3\\)</span>.</p>\n<p>(c) Thiết lập, nhưng không tính, một tích phân kép cho diện tích phần hyperboloid trong (b) nằm giữa các mặt phẳng <span class=\"math inline\">\\(z=-3\\)</span>, <span class=\"math inline\">\\(z=3\\)</span>.</p>\n"
+    },
+    {
+      "number": 61,
+      "content": "<p><strong>61.</strong></p>\n<p>Tìm diện tích phần mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=4z\\)</span> nằm bên trong paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span>.</p>\n"
+    },
+    {
+      "number": 62,
+      "content": "<p><strong>62.</strong></p>\n<p>Hình vẽ biểu diễn mặt tạo thành khi mặt trụ <span class=\"math inline\">\\(y^2+z^2=1\\)</span> cắt mặt trụ <span class=\"math inline\">\\(x^2+z^2=1\\)</span>. Tìm diện tích mặt này.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex62.png\" alt=\"image\" /><br />\nHai góc nhìn của mặt trong Bài 62.</p>\n</div>\n"
+    },
+    {
+      "number": 63,
+      "content": "<p><strong>63.</strong></p>\n<p>Tìm diện tích phần mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=a^2\\)</span> nằm bên trong mặt trụ <span class=\"math inline\">\\(x^2+y^2=ax\\)</span>.</p>\n"
+    },
+    {
+      "number": 64,
+      "content": "<p><strong>64.</strong></p>\n<p>(a) Tìm biểu diễn tham số của mặt xuyến thu được khi quay quanh trục <span class=\"math inline\">\\(z\\)</span> đường tròn trong mặt phẳng <span class=\"math inline\">\\(xz\\)</span>, có tâm <span class=\"math inline\">\\((b,0,0)\\)</span> và bán kính <span class=\"math inline\">\\(a&lt;b\\)</span>. [<em>Gợi ý:</em> Chọn các góc <span class=\"math inline\">\\(\\theta,\\alpha\\)</span> trong hình làm tham số.]</p>\n<p>(b) Dùng các phương trình tham số tìm được trong (a) để vẽ mặt xuyến với một vài giá trị <span class=\"math inline\">\\(a,b\\)</span>.</p>\n<p>(c) Dùng biểu diễn tham số trong (a) để tìm diện tích mặt xuyến.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-6-038ae963/ex64.png\" alt=\"image\" /><br />\nMặt xuyến và các góc tham số trong Bài 64.</p>\n</div>\n"
+    }
+  ]
+}

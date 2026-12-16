@@ -1,0 +1,274 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Chương 16 — Giải tích vectơ; §16.7 — Tích phân mặt}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Chương 16. Giải tích vectơ}\fancyhead[R]{\small §16.7 — Tích phân mặt}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{§16.7 — Tích phân mặt}
+Mối liên hệ giữa tích phân mặt và diện tích mặt cũng tương tự mối liên hệ giữa tích phân đường và độ dài cung. Giả sử $f$ là hàm ba biến có miền xác định chứa một mặt $S$. Ta sẽ định nghĩa tích phân mặt của $f$ trên $S$ sao cho khi $f(x,y,z)=1$, giá trị tích phân mặt bằng diện tích mặt $S$. Trước hết, ta xét các mặt tham số, rồi xét trường hợp đặc biệt khi $S$ là đồ thị của hàm hai biến.
+\subsection*{Mặt tham số}
+Giả sử mặt $S$ có phương trình vectơ
+\[\mathbf r(u,v)=x(u,v)\mathbf i+y(u,v)\mathbf j+z(u,v)\mathbf k,\qquad(u,v)\in D.\]
+Trước hết, giả sử miền tham số $D$ là hình chữ nhật và chia nó thành các hình chữ nhật con $R_{ij}$ có kích thước $\Delta u,\Delta v$. Khi đó, mặt $S$ được chia thành các mảnh tương ứng $S_{ij}$ như Hình 1.
+\fig[.95]{fig01}{Hình 1. Phân chia mặt $S$ thành các mảnh $S_{ij}$.}
+Tính $f$ tại một điểm $P_{ij}^*$ trong mỗi mảnh, nhân với diện tích $\Delta S_{ij}$ của mảnh ấy và lập tổng Riemann
+\[\sum_{i=1}^m\sum_{j=1}^n f(P_{ij}^*)\,\Delta S_{ij}.\]
+Sau đó lấy giới hạn khi số mảnh tăng lên, ta định nghĩa \textbf{tích phân mặt của $f$ trên mặt $S$} bởi
+\[\iint_S f(x,y,z)\,dS=\lim_{m,n\to\infty}\sum_{i=1}^m\sum_{j=1}^n f(P_{ij}^*)\,\Delta S_{ij}.\tag{1}\]
+Chú ý sự tương tự với định nghĩa tích phân đường (16.2.2) và định nghĩa tích phân kép (15.1.5).
+Để tính tích phân mặt trong Phương trình 1, ta xấp xỉ diện tích mảnh $\Delta S_{ij}$ bằng diện tích hình bình hành xấp xỉ trong mặt phẳng tiếp tuyến. Khi xét diện tích mặt trong §16.6, ta đã dùng phép xấp xỉ
+\[\Delta S_{ij}\approx|\mathbf r_u\times\mathbf r_v|\,\Delta u\,\Delta v,\]
+trong đó
+\[\mathbf r_u=\frac{\partial x}{\partial u}\mathbf i+\frac{\partial y}{\partial u}\mathbf j+\frac{\partial z}{\partial u}\mathbf k,\qquad\mathbf r_v=\frac{\partial x}{\partial v}\mathbf i+\frac{\partial y}{\partial v}\mathbf j+\frac{\partial z}{\partial v}\mathbf k\]
+là các vectơ tiếp tuyến tại một đỉnh của $S_{ij}$. Nếu các hàm thành phần liên tục và $\mathbf r_u,\mathbf r_v$ khác $\mathbf0$, không song song trong miền trong của $D$, thì từ Định nghĩa 1 có thể chứng minh, ngay cả khi $D$ không là hình chữ nhật, rằng
+\[\iint_S f(x,y,z)\,dS=\iint_D f(\mathbf r(u,v))|\mathbf r_u\times\mathbf r_v|\,dA.\tag{2}\]
+Ta giả sử mặt được phủ đúng một lần khi $(u,v)$ biến thiên khắp $D$. Giá trị tích phân mặt không phụ thuộc cách tham số hóa được sử dụng.
+Nên so sánh với công thức tích phân đường:
+\[\int_C f(x,y,z)\,ds=\int_a^b f(\mathbf r(t))|\mathbf r'(t)|\,dt.\]
+Cũng chú ý rằng
+\[\iint_S1\,dS=\iint_D|\mathbf r_u\times\mathbf r_v|\,dA=A(S).\]
+Công thức 2 cho phép tính tích phân mặt bằng cách chuyển thành tích phân kép trên miền tham số $D$. Khi dùng công thức này, nhớ rằng $f(\mathbf r(u,v))$ được tính bằng cách thay $x=x(u,v)$, $y=y(u,v)$, $z=z(u,v)$ vào biểu thức của $f(x,y,z)$.
+\ex{1} Tính tích phân mặt $\iint_Sx^2\,dS$, trong đó $S$ là mặt cầu đơn vị $x^2+y^2+z^2=1$.
+\sol Như trong Ví dụ 16.6.4, ta dùng biểu diễn tham số
+\[x=\sin\phi\cos\theta,\qquad y=\sin\phi\sin\theta,\qquad z=\cos\phi,\]
+\[0\le\phi\le\pi,\qquad0\le\theta\le2\pi,\]
+tức là
+\[\mathbf r(\phi,\theta)=\sin\phi\cos\theta\mathbf i+\sin\phi\sin\theta\mathbf j+\cos\phi\mathbf k.\]
+Như trong Ví dụ 16.6.10, ta tính được
+\[|\mathbf r_\phi\times\mathbf r_\theta|=\sin\phi.\]
+Do đó, theo Công thức 2,
+\[\begin{aligned}\iint_Sx^2\,dS&=\iint_D(\sin\phi\cos\theta)^2|\mathbf r_\phi\times\mathbf r_\theta|\,dA\\&=\int_0^{2\pi}\int_0^\pi\sin^2\phi\cos^2\theta\sin\phi\,d\phi\,d\theta\\&=\int_0^{2\pi}\cos^2\theta\,d\theta\int_0^\pi\sin^3\phi\,d\phi\\&=\int_0^{2\pi}\tfrac12(1+\cos2\theta)\,d\theta\int_0^\pi(\sin\phi-\sin\phi\cos^2\phi)\,d\phi\\&=\tfrac12\left[\theta+\tfrac12\sin2\theta\right]_0^{2\pi}\left[-\cos\phi+\tfrac13\cos^3\phi\right]_0^\pi\\&=\frac{4\pi}3.\end{aligned}\]
+Ở đây, ta dùng các đồng nhất thức $\cos^2\theta=\tfrac12(1+\cos2\theta)$ và $\sin^2\phi=1-\cos^2\phi$. Thay vào đó, có thể dùng các Công thức 64 và 67 trong Bảng tích phân.
+Tích phân mặt có những ứng dụng tương tự các tích phân đã xét. Chẳng hạn, nếu một tấm mỏng (ví dụ lá nhôm) có dạng mặt $S$, với mật độ khối lượng trên một đơn vị diện tích tại $(x,y,z)$ là $\rho(x,y,z)$, thì tổng khối lượng của tấm là
+\[m=\iint_S\rho(x,y,z)\,dS,\]
+và khối tâm là $(\bar x,\bar y,\bar z)$, trong đó
+\[\bar x=\frac1m\iint_Sx\rho(x,y,z)\,dS,\]
+\[\bar y=\frac1m\iint_Sy\rho(x,y,z)\,dS,\qquad\bar z=\frac1m\iint_Sz\rho(x,y,z)\,dS.\]
+Các mômen quán tính cũng có thể được định nghĩa như trước (xem Bài 41).
+\subsection*{Đồ thị của hàm}
+Mọi mặt $S$ có phương trình $z=g(x,y)$ đều có thể xem là mặt tham số với các phương trình
+\[x=x,\qquad y=y,\qquad z=g(x,y),\]
+nên ta có
+\[\mathbf r_x=\mathbf i+\left(\frac{\partial g}{\partial x}\right)\mathbf k,\qquad\mathbf r_y=\mathbf j+\left(\frac{\partial g}{\partial y}\right)\mathbf k.\]
+Do đó
+\[\mathbf r_x\times\mathbf r_y=-\frac{\partial g}{\partial x}\mathbf i-\frac{\partial g}{\partial y}\mathbf j+\mathbf k,\tag{3}\]
+và
+\[|\mathbf r_x\times\mathbf r_y|=\sqrt{\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2+1}.\]
+Vì vậy, trong trường hợp này, Công thức 2 trở thành
+\[\iint_Sf(x,y,z)\,dS=\iint_D f(x,y,g(x,y))\sqrt{\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2+1}\,dA.\tag{4}\]
+Những công thức tương tự được áp dụng khi chiếu $S$ lên mặt phẳng $yz$ hoặc $xz$ thuận tiện hơn. Chẳng hạn, nếu $S$ có phương trình $y=h(x,z)$ và $D$ là hình chiếu của nó trên mặt phẳng $xz$, thì
+\[\iint_Sf(x,y,z)\,dS=\iint_Df(x,h(x,z),z)\sqrt{\left(\frac{\partial y}{\partial x}\right)^2+\left(\frac{\partial y}{\partial z}\right)^2+1}\,dA.\]
+\ex{2} Tính $\iint_Sy\,dS$, trong đó $S$ là mặt $z=x+y^2$, $0\le x\le1$, $0\le y\le2$ (xem Hình 2).
+\fig[.48]{fig02}{Hình 2. Mặt $z=x+y^2$ của Ví dụ 2.}
+\sol Vì
+\[\frac{\partial z}{\partial x}=1,\qquad\frac{\partial z}{\partial y}=2y,\]
+Công thức 4 cho
+\[\begin{aligned}\iint_Sy\,dS&=\iint_Dy\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}\,dA\\&=\int_0^1\int_0^2y\sqrt{1+1+4y^2}\,dy\,dx\\&=\int_0^1dx\,\sqrt2\int_0^2y\sqrt{1+2y^2}\,dy\\&=\sqrt2\left(\frac14\right)\frac23(1+2y^2)^{3/2}\bigg|_0^2=\frac{13\sqrt2}3.\end{aligned}\]
+Nếu $S$ là một \textbf{mặt trơn từng mảnh}, tức hợp hữu hạn của các mặt trơn $S_1,S_2,\ldots,S_n$ chỉ giao nhau dọc theo biên của chúng, thì tích phân mặt của $f$ trên $S$ được định nghĩa bởi
+\[\iint_Sf(x,y,z)\,dS=\iint_{S_1}f(x,y,z)\,dS+\cdots+\iint_{S_n}f(x,y,z)\,dS.\]
+\ex{3} Tính $\iint_Sz\,dS$, trong đó $S$ có mặt bên $S_1$ cho bởi mặt trụ $x^2+y^2=1$, đáy $S_2$ là hình tròn $x^2+y^2\le1$ trong mặt phẳng $z=0$, và mặt trên $S_3$ là phần mặt phẳng $z=1+x$ nằm phía trên $S_2$.
+\sol Mặt $S$ được vẽ trong Hình 3. (Vị trí thông thường của các trục đã được thay đổi để nhìn $S$ rõ hơn.) Với $S_1$, dùng $\theta,z$ làm tham số (xem Ví dụ 16.6.5), ta viết các phương trình tham số
+\[x=\cos\theta,\qquad y=\sin\theta,\qquad z=z,\]
+trong đó
+\[0\le\theta\le2\pi,\qquad0\le z\le1+x=1+\cos\theta.\]
+\fig[.48]{fig03}{Hình 3. Mặt gồm mặt bên $S_1$, đáy $S_2$ và mặt trên $S_3$.}
+Do đó
+\[\mathbf r_\theta\times\mathbf r_z=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\-\sin\theta&\cos\theta&0\\0&0&1\end{vmatrix}=\cos\theta\mathbf i+\sin\theta\mathbf j,\]
+và
+\[|\mathbf r_\theta\times\mathbf r_z|=\sqrt{\cos^2\theta+\sin^2\theta}=1.\]
+Vậy tích phân mặt trên $S_1$ là
+\[\begin{aligned}\iint_{S_1}z\,dS&=\iint_Dz|\mathbf r_\theta\times\mathbf r_z|\,dA\\&=\int_0^{2\pi}\int_0^{1+\cos\theta}z\,dz\,d\theta=\int_0^{2\pi}\tfrac12(1+\cos\theta)^2\,d\theta\\&=\tfrac12\int_0^{2\pi}\left[1+2\cos\theta+\tfrac12(1+\cos2\theta)\right]d\theta\\&=\tfrac12\left[\tfrac32\theta+2\sin\theta+\tfrac14\sin2\theta\right]_0^{2\pi}=\frac{3\pi}2.\end{aligned}\]
+Vì $S_2$ nằm trong mặt phẳng $z=0$, ta có
+\[\iint_{S_2}z\,dS=\iint_{S_2}0\,dS=0.\]
+Mặt trên $S_3$ nằm phía trên hình tròn đơn vị $D$ và là một phần của mặt phẳng $z=1+x$. Lấy $g(x,y)=1+x$ trong Công thức 4 rồi chuyển sang tọa độ cực, ta được
+\[\begin{aligned}\iint_{S_3}z\,dS&=\iint_D(1+x)\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}\,dA\\&=\int_0^{2\pi}\int_0^1(1+r\cos\theta)\sqrt{1+1+0}\,r\,dr\,d\theta\\&=\sqrt2\int_0^{2\pi}\int_0^1(r+r^2\cos\theta)\,dr\,d\theta\\&=\sqrt2\int_0^{2\pi}\left(\tfrac12+\tfrac13\cos\theta\right)d\theta\\&=\sqrt2\left[\frac\theta2+\frac{\sin\theta}3\right]_0^{2\pi}=\sqrt2\pi.\end{aligned}\]
+Vì thế
+\[\begin{aligned}\iint_Sz\,dS&=\iint_{S_1}z\,dS+\iint_{S_2}z\,dS+\iint_{S_3}z\,dS\\&=\frac{3\pi}2+0+\sqrt2\pi=\left(\frac32+\sqrt2\right)\pi.\end{aligned}\]
+\subsection*{Mặt định hướng}
+Để định nghĩa tích phân mặt của trường vectơ, ta cần loại trừ những mặt không định hướng được như dải Möbius trong Hình 4. [Dải này mang tên nhà hình học Đức August Möbius (1790–1868).] Bạn có thể tự tạo một dải bằng cách lấy một băng giấy hình chữ nhật dài, xoắn nửa vòng rồi dán hai cạnh ngắn lại như Hình 5. Nếu một con kiến bò dọc dải Möbius từ điểm $P$, cuối cùng nó sẽ tới ``mặt kia'' của dải (tức mặt trên của nó hướng theo chiều ngược lại). Nếu tiếp tục bò theo cùng chiều, nó sẽ trở lại đúng điểm $P$ mà chưa từng vượt qua mép dải. (Nếu đã làm dải Möbius, hãy thử vẽ một đường bút chì dọc giữa dải.) Vì vậy, dải Möbius thực sự chỉ có một mặt. Bạn có thể vẽ dải Möbius bằng các phương trình tham số trong Bài tập 16.6.32.
+\fig[.48]{fig04}{Hình 4. Một dải Möbius.}
+\fig[.98]{fig05}{Hình 5. Cách tạo một dải Möbius.}
+Từ đây, ta chỉ xét các mặt định hướng được (có hai phía). Bắt đầu với mặt $S$ có mặt phẳng tiếp tuyến tại mỗi điểm $(x,y,z)$ trên $S$ (trừ các điểm biên). Tại $(x,y,z)$ có hai vectơ pháp tuyến đơn vị $\mathbf n_1$ và $\mathbf n_2=-\mathbf n_1$ (xem Hình 6).
+\fig[.45]{fig06}{Hình 6. Hai vectơ pháp tuyến đơn vị đối nhau.}
+Nếu có thể chọn một vectơ pháp tuyến đơn vị $\mathbf n$ tại mỗi điểm ấy sao cho $\mathbf n$ biến thiên liên tục trên $S$, thì $S$ được gọi là một \textbf{mặt định hướng}, và cách chọn $\mathbf n$ đó xác định một \textbf{hướng} cho $S$. Với mọi mặt định hướng được, có hai hướng có thể chọn (xem Hình 7).
+\fig[.75]{fig07}{Hình 7. Hai hướng của một mặt định hướng được.}
+Với mặt $z=g(x,y)$ là đồ thị của $g$, ta dùng Phương trình 3 để gắn cho mặt một hướng tự nhiên, xác định bởi vectơ pháp tuyến đơn vị
+\[\mathbf n=\frac{-\dfrac{\partial g}{\partial x}\mathbf i-\dfrac{\partial g}{\partial y}\mathbf j+\mathbf k}{\sqrt{1+\left(\dfrac{\partial g}{\partial x}\right)^2+\left(\dfrac{\partial g}{\partial y}\right)^2}}.\tag{5}\]
+Vì thành phần theo $\mathbf k$ dương, hướng này là \textit{hướng lên trên} của mặt.
+Nếu $S$ là mặt trơn định hướng được, có dạng tham số cho bởi hàm vectơ $\mathbf r(u,v)$, thì nó tự nhiên được gắn với hướng của vectơ pháp tuyến đơn vị
+\[\mathbf n=\frac{\mathbf r_u\times\mathbf r_v}{|\mathbf r_u\times\mathbf r_v|},\tag{6}\]
+và hướng ngược lại được cho bởi $-\mathbf n$. Chẳng hạn, trong Ví dụ 16.6.4, ta đã tìm được biểu diễn tham số
+\[\mathbf r(\phi,\theta)=a\sin\phi\cos\theta\mathbf i+a\sin\phi\sin\theta\mathbf j+a\cos\phi\mathbf k\]
+của mặt cầu $x^2+y^2+z^2=a^2$. Trong Ví dụ 16.6.10, ta tìm được
+\[\mathbf r_\phi\times\mathbf r_\theta=a^2\sin^2\phi\cos\theta\mathbf i+a^2\sin^2\phi\sin\theta\mathbf j+a^2\sin\phi\cos\phi\mathbf k,\]
+và $|\mathbf r_\phi\times\mathbf r_\theta|=a^2\sin\phi$. Vì thế, hướng do $\mathbf r(\phi,\theta)$ sinh ra được xác định bởi vectơ pháp tuyến đơn vị
+\[\begin{aligned}\mathbf n&=\frac{\mathbf r_\phi\times\mathbf r_\theta}{|\mathbf r_\phi\times\mathbf r_\theta|}\\&=\sin\phi\cos\theta\mathbf i+\sin\phi\sin\theta\mathbf j+\cos\phi\mathbf k=\frac1a\mathbf r(\phi,\theta).\end{aligned}\]
+Chú ý rằng $\mathbf n$ cùng hướng với vectơ vị trí, tức hướng ra ngoài mặt cầu (xem Hình 8). Hướng ngược lại (hướng vào trong) sẽ nhận được như Hình 9 nếu đảo thứ tự các tham số, vì $\mathbf r_\theta\times\mathbf r_\phi=-\mathbf r_\phi\times\mathbf r_\theta$.
+\fig[.42]{fig08}{Hình 8. Hướng dương.}
+\fig[.42]{fig09}{Hình 9. Hướng âm.}
+Với một \textbf{mặt kín}, tức mặt là biên của một miền khối $E$, quy ước \textbf{hướng dương} là hướng có các vectơ pháp tuyến ra ngoài $E$; các pháp tuyến vào trong cho \textbf{hướng âm} (xem Hình 8 và 9).
+\subsection*{Tích phân mặt của trường vectơ; thông lượng}
+Giả sử $S$ là một mặt định hướng với vectơ pháp tuyến đơn vị $\mathbf n$. Hình dung một chất lưu có khối lượng riêng $\rho(x,y,z)$ và trường vận tốc $\mathbf v(x,y,z)$ chảy qua $S$. (Xem $S$ là mặt tưởng tượng không cản dòng chảy, như một tấm lưới đánh cá giăng ngang dòng suối.) Khi đó, lưu lượng khối lượng (khối lượng trên một đơn vị thời gian) trên một đơn vị diện tích được cho bởi trường vectơ $\rho\mathbf v$ (xem Hình 10).
+\fig[.48]{fig10}{Hình 10. Dòng chất lưu qua mặt $S$.}
+\fig[.48]{fig11}{Hình 11. Dòng chất lưu qua một mảnh nhỏ $S_{ij}$.}
+Nếu chia $S$ thành các mảnh nhỏ $S_{ij}$ như Hình 11 (so sánh với Hình 1), thì $S_{ij}$ gần phẳng, nên ta có thể xấp xỉ khối lượng chất lưu trên một đơn vị thời gian đi qua $S_{ij}$ theo hướng pháp tuyến $\mathbf n$ bằng
+\[(\rho\mathbf v\cdot\mathbf n)A(S_{ij}),\]
+trong đó $\rho,\mathbf v,\mathbf n$ được tính tại một điểm trên $S_{ij}$. (Nhớ rằng thành phần của vectơ $\rho\mathbf v$ theo hướng vectơ đơn vị $\mathbf n$ là $\rho\mathbf v\cdot\mathbf n$.) Cộng các đại lượng này rồi lấy giới hạn, theo Định nghĩa 1, ta được tích phân mặt của hàm $\rho\mathbf v\cdot\mathbf n$ trên $S$:
+\[\iint_S\rho\mathbf v\cdot\mathbf n\,dS=\iint_S\rho(x,y,z)\mathbf v(x,y,z)\cdot\mathbf n(x,y,z)\,dS.\tag{7}\]
+Về mặt vật lý, tích phân này được hiểu là lưu lượng qua $S$.
+Đặt $\mathbf F=\rho\mathbf v$; khi đó $\mathbf F$ là một trường vectơ trên $\mathbb R^3$, và tích phân trong Phương trình 7 trở thành
+\[\iint_S\mathbf F\cdot\mathbf n\,dS.\]
+Tích phân mặt dạng này thường xuất hiện trong vật lý, ngay cả khi $\mathbf F$ không là $\rho\mathbf v$, và được gọi là \textbf{tích phân mặt} (hay \textbf{tích phân thông lượng}) của $\mathbf F$ trên $S$.
+\paragraph*{8. Định nghĩa} Nếu $\mathbf F$ là trường vectơ liên tục xác định trên mặt định hướng $S$ có vectơ pháp tuyến đơn vị $\mathbf n$, thì \textbf{tích phân mặt của $\mathbf F$ trên $S$} là
+\[\iint_S\mathbf F\cdot d\mathbf S=\iint_S\mathbf F\cdot\mathbf n\,dS.\]
+Tích phân này cũng được gọi là \textbf{thông lượng của $\mathbf F$ qua $S$}.
+Bằng lời, Định nghĩa 8 phát biểu rằng tích phân mặt của trường vectơ trên $S$ bằng tích phân mặt của thành phần pháp tuyến của nó trên $S$ (theo định nghĩa trước đó).
+Nếu $S$ được cho bởi hàm vectơ $\mathbf r(u,v)$, thì $\mathbf n$ được xác định bởi Phương trình 6. Từ Định nghĩa 8 và Phương trình 2, ta có
+\[\begin{aligned}\iint_S\mathbf F\cdot d\mathbf S&=\iint_S\mathbf F\cdot\mathbf n\,dS\\&=\iint_S\mathbf F\cdot\frac{\mathbf r_u\times\mathbf r_v}{|\mathbf r_u\times\mathbf r_v|}\,dS\\&=\iint_D\left[\mathbf F(\mathbf r(u,v))\cdot\frac{\mathbf r_u\times\mathbf r_v}{|\mathbf r_u\times\mathbf r_v|}\right]|\mathbf r_u\times\mathbf r_v|\,dA,\end{aligned}\]
+trong đó $D$ là miền tham số. Vì vậy,
+\[\iint_S\mathbf F\cdot d\mathbf S=\iint_D\mathbf F\cdot(\mathbf r_u\times\mathbf r_v)\,dA.\tag{9}\]
+Công thức 9 giả sử hướng của $S$ do $\mathbf r_u\times\mathbf r_v$ sinh ra, như trong Phương trình 6. Với hướng ngược lại, ta nhân với $-1$.
+So sánh Phương trình 9 với biểu thức tương tự để tính tích phân đường của trường vectơ trong Định nghĩa 16.2.13:
+\[\int_C\mathbf F\cdot d\mathbf r=\int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt.\]
+\ex{4} Tìm thông lượng của trường vectơ $\mathbf F(x,y,z)=z\mathbf i+y\mathbf j+x\mathbf k$ qua mặt cầu đơn vị $x^2+y^2+z^2=1$.
+\sol Như trong Ví dụ 1, ta dùng biểu diễn tham số
+\[\mathbf r(\phi,\theta)=\sin\phi\cos\theta\mathbf i+\sin\phi\sin\theta\mathbf j+\cos\phi\mathbf k,\]
+\[0\le\phi\le\pi,\qquad0\le\theta\le2\pi.\]
+Khi đó
+\[\mathbf F(\mathbf r(\phi,\theta))=\cos\phi\mathbf i+\sin\phi\sin\theta\mathbf j+\sin\phi\cos\theta\mathbf k,\]
+và theo Ví dụ 16.6.10,
+\[\mathbf r_\phi\times\mathbf r_\theta=\sin^2\phi\cos\theta\mathbf i+\sin^2\phi\sin\theta\mathbf j+\sin\phi\cos\phi\mathbf k.\]
+(Bạn có thể kiểm tra các vectơ này tương ứng với hướng ra ngoài của mặt cầu.) Do đó
+\[\begin{aligned}\mathbf F(\mathbf r(\phi,\theta))\cdot(\mathbf r_\phi\times\mathbf r_\theta)={}&\cos\phi\sin^2\phi\cos\theta+\sin^3\phi\sin^2\theta\\&+\sin^2\phi\cos\phi\cos\theta.\end{aligned}\]
+Theo Công thức 9, thông lượng là
+\[\begin{aligned}\iint_S\mathbf F\cdot d\mathbf S&=\iint_D\mathbf F\cdot(\mathbf r_\phi\times\mathbf r_\theta)\,dA\\&=\int_0^{2\pi}\int_0^\pi(2\sin^2\phi\cos\phi\cos\theta+\sin^3\phi\sin^2\theta)\,d\phi\,d\theta\\&=2\int_0^\pi\sin^2\phi\cos\phi\,d\phi\int_0^{2\pi}\cos\theta\,d\theta\\&\quad+\int_0^\pi\sin^3\phi\,d\phi\int_0^{2\pi}\sin^2\theta\,d\theta\\&=0+\int_0^\pi\sin^3\phi\,d\phi\int_0^{2\pi}\sin^2\theta\,d\theta=\frac{4\pi}3,\end{aligned}\]
+vì $\int_0^{2\pi}\cos\theta\,d\theta=0$, và phép tính còn lại giống Ví dụ 1.
+Hình 12 biểu diễn trường vectơ $\mathbf F$ trong Ví dụ 4 tại các điểm trên mặt cầu đơn vị.
+\fig[.48]{fig12}{Hình 12. Trường vectơ của Ví dụ 4 trên mặt cầu đơn vị.}
+Chẳng hạn, nếu trường vectơ trong Ví dụ 4 là trường vận tốc mô tả dòng chảy của chất lưu có khối lượng riêng bằng $1$, thì kết quả $4\pi/3$ biểu diễn lưu lượng qua mặt cầu đơn vị, tính bằng đơn vị khối lượng trên một đơn vị thời gian.
+Nếu mặt $S$ là đồ thị $z=g(x,y)$, ta có thể xem $x,y$ là tham số và dùng Phương trình 3 để viết
+\[\mathbf F\cdot(\mathbf r_x\times\mathbf r_y)=(P\mathbf i+Q\mathbf j+R\mathbf k)\cdot\left(-\frac{\partial g}{\partial x}\mathbf i-\frac{\partial g}{\partial y}\mathbf j+\mathbf k\right).\]
+Vì thế, Công thức 9 trở thành
+\[\iint_S\mathbf F\cdot d\mathbf S=\iint_D\left(-P\frac{\partial g}{\partial x}-Q\frac{\partial g}{\partial y}+R\right)dA.\tag{10}\]
+Công thức này giả sử $S$ hướng lên trên; với hướng xuống dưới, ta nhân với $-1$. Có thể lập những công thức tương tự khi $S$ được cho bởi $y=h(x,z)$ hoặc $x=k(y,z)$ (xem Bài 37 và 38).
+\ex{5} Tính $\iint_S\mathbf F\cdot d\mathbf S$, trong đó $\mathbf F(x,y,z)=y\mathbf i+x\mathbf j+z\mathbf k$ và $S$ là biên của miền khối $E$ được bao bởi paraboloid $z=1-x^2-y^2$ và mặt phẳng $z=0$.
+\sol $S$ gồm mặt trên dạng paraboloid $S_1$ và mặt đáy hình tròn $S_2$ (xem Hình 13). Vì $S$ kín, ta dùng quy ước hướng dương (ra ngoài). Điều đó có nghĩa $S_1$ hướng lên trên; ta có thể dùng Phương trình 10 với $D$ là hình chiếu của $S_1$ trên mặt phẳng $xy$, tức hình tròn $x^2+y^2\le1$.
+\fig[.42]{fig13}{Hình 13. Hướng ra ngoài trên hai phần của mặt kín $S$.}
+Vì trên $S_1$,
+\[P(x,y,z)=y,\qquad Q(x,y,z)=x,\qquad R(x,y,z)=z=1-x^2-y^2,\]
+và
+\[\frac{\partial g}{\partial x}=-2x,\qquad\frac{\partial g}{\partial y}=-2y,\]
+ta có
+\[\begin{aligned}\iint_{S_1}\mathbf F\cdot d\mathbf S&=\iint_D\left(-P\frac{\partial g}{\partial x}-Q\frac{\partial g}{\partial y}+R\right)dA\\&=\iint_D[-y(-2x)-x(-2y)+1-x^2-y^2]dA\\&=\iint_D(1+4xy-x^2-y^2)\,dA\\&=\int_0^{2\pi}\int_0^1(1+4r^2\cos\theta\sin\theta-r^2)r\,dr\,d\theta\\&=\int_0^{2\pi}\int_0^1(r-r^3+4r^3\cos\theta\sin\theta)\,dr\,d\theta\\&=\int_0^{2\pi}\left(\tfrac14+\cos\theta\sin\theta\right)d\theta=\tfrac14(2\pi)+0=\frac\pi2.\end{aligned}\]
+Hình tròn $S_2$ hướng xuống dưới, nên vectơ pháp tuyến đơn vị là $\mathbf n=-\mathbf k$, và
+\[\begin{aligned}\iint_{S_2}\mathbf F\cdot d\mathbf S&=\iint_{S_2}\mathbf F\cdot(-\mathbf k)\,dS\\&=\iint_D(-z)\,dA=\iint_D0\,dA=0,\end{aligned}\]
+vì $z=0$ trên $S_2$. Cuối cùng, theo định nghĩa, ta tính tích phân trên $S$ bằng tổng các tích phân trên $S_1,S_2$:
+\[\iint_S\mathbf F\cdot d\mathbf S=\iint_{S_1}\mathbf F\cdot d\mathbf S+\iint_{S_2}\mathbf F\cdot d\mathbf S=\frac\pi2+0=\frac\pi2.\]
+Mặc dù ta đưa ra tích phân mặt của trường vectơ từ ví dụ dòng chảy chất lưu, khái niệm này còn xuất hiện trong những tình huống vật lý khác. Chẳng hạn, nếu $\mathbf E$ là một điện trường (xem Ví dụ 16.1.5), thì tích phân mặt
+\[\iint_S\mathbf E\cdot d\mathbf S\]
+được gọi là \textbf{thông lượng điện} của $\mathbf E$ qua mặt $S$. Một định luật quan trọng của tĩnh điện học là \textbf{định luật Gauss}, phát biểu rằng điện tích thuần chứa bên trong mặt kín $S$ bằng
+\[Q=\varepsilon_0\iint_S\mathbf E\cdot d\mathbf S,\tag{11}\]
+trong đó $\varepsilon_0$ là hằng số (gọi là \textbf{hằng số điện môi của chân không}) phụ thuộc hệ đơn vị. (Trong hệ SI, $\varepsilon_0\approx8{,}8542\times10^{-12}\ \mathrm{C^2/(N\cdot m^2)}$.) Vì vậy, nếu trường vectơ $\mathbf F$ trong Ví dụ 4 biểu diễn một điện trường, ta kết luận điện tích chứa bên trong $S$ là $Q=\tfrac43\pi\varepsilon_0$.
+Một ứng dụng khác của tích phân mặt xuất hiện trong nghiên cứu sự truyền nhiệt. Giả sử nhiệt độ tại điểm $(x,y,z)$ trong một vật là $u(x,y,z)$. Khi đó, dòng nhiệt được định nghĩa là trường vectơ
+\[\mathbf F=-K\nabla u,\]
+trong đó $K$ là hằng số xác định bằng thực nghiệm, gọi là \textbf{hệ số dẫn nhiệt} của chất. Tốc độ truyền nhiệt qua mặt $S$ trong vật được cho bởi tích phân mặt
+\[\iint_S\mathbf F\cdot d\mathbf S=-K\iint_S\nabla u\cdot d\mathbf S.\]
+\ex{6} Nhiệt độ $u$ trong một quả cầu kim loại tỉ lệ với bình phương khoảng cách đến tâm quả cầu. Tìm tốc độ truyền nhiệt qua mặt cầu $S$ có bán kính $a$ và tâm trùng tâm quả cầu.
+\sol Lấy tâm quả cầu tại gốc tọa độ, ta có
+\[u(x,y,z)=C(x^2+y^2+z^2),\]
+trong đó $C$ là hằng số tỉ lệ. Khi đó, dòng nhiệt là
+\[\mathbf F(x,y,z)=-K\nabla u=-KC(2x\mathbf i+2y\mathbf j+2z\mathbf k),\]
+với $K$ là hệ số dẫn nhiệt của kim loại. Thay vì dùng cách tham số hóa mặt cầu thông thường như Ví dụ 4, ta nhận thấy pháp tuyến đơn vị hướng ra ngoài của mặt cầu $x^2+y^2+z^2=a^2$ tại $(x,y,z)$ là
+\[\mathbf n=\frac1a(x\mathbf i+y\mathbf j+z\mathbf k),\]
+nên
+\[\mathbf F\cdot\mathbf n=-\frac{2KC}a(x^2+y^2+z^2).\]
+Trên $S$, ta có $x^2+y^2+z^2=a^2$, nên $\mathbf F\cdot\mathbf n=-2aKC$. Vì vậy, tốc độ truyền nhiệt qua $S$ là
+\[\begin{aligned}\iint_S\mathbf F\cdot d\mathbf S&=\iint_S\mathbf F\cdot\mathbf n\,dS=-2aKC\iint_SdS\\&=-2aKC\,A(S)=-2aKC(4\pi a^2)=-8KC\pi a^3.\end{aligned}\]
+\newpage
+\section*{Bài tập §16.7}
+\bt{1} Cho $S$ là mặt hộp được bao bởi các mặt phẳng $x=\pm1$, $y=\pm1$, $z=\pm1$. Tính gần đúng $\iint_S\cos(x+2y+3z)\,dS$ bằng tổng Riemann như trong Định nghĩa 1, lấy các mảnh $S_{ij}$ là những hình vuông tạo nên các mặt của hộp $S$ và các điểm $P_{ij}^*$ là tâm của những hình vuông ấy.
+\bt{2} Mặt $S$ gồm mặt trụ $x^2+y^2=1$, $-1\le z\le1$, cùng các hình tròn đáy trên và dưới. Biết $f$ là hàm liên tục với
+\[f(\pm1,0,0)=2,\qquad f(0,\pm1,0)=3,\qquad f(0,0,\pm1)=4.\]
+Ước lượng $\iint_Sf(x,y,z)\,dS$ bằng tổng Riemann, lấy các mảnh $S_{ij}$ là bốn phần tư mặt trụ và hai hình tròn đáy trên, dưới.
+\bt{3} Cho $H$ là bán cầu $x^2+y^2+z^2=50$, $z\ge0$. Giả sử $f$ là hàm liên tục với $f(3,4,5)=7$, $f(3,-4,5)=8$, $f(-3,4,5)=9$, $f(-3,-4,5)=12$. Chia $H$ thành bốn mảnh để ước lượng $\iint_H f(x,y,z)\,dS$.
+\bt{4} Giả sử $f(x,y,z)=g(\sqrt{x^2+y^2+z^2})$, trong đó $g$ là hàm một biến với $g(2)=25$. Tính $\iint_Sf(x,y,z)\,dS$, với $S$ là mặt cầu $x^2+y^2+z^2=4$.
+\group{5–20} Tính tích phân mặt.
+\bt{5} $\iint_S(x+y+z)\,dS$; $S$ là hình bình hành có các phương trình tham số $x=u+v$, $y=u-v$, $z=1+2u+v$, $0\le u\le2$, $0\le v\le1$.
+\fig[.48]{ex05}{Mặt $S$ trong Bài 5.}
+\bt{6} $\iint_Sxyz\,dS$; $S$ là mặt nón có các phương trình tham số $x=u\cos v$, $y=u\sin v$, $z=u$, $0\le u\le1$, $0\le v\le\pi/2$.
+\bt{7} $\iint_Sy\,dS$; $S$ là mặt helicoid có phương trình vectơ $\mathbf r(u,v)=\langle u\cos v,u\sin v,v\rangle$, $0\le u\le1$, $0\le v\le\pi$.
+\bt{8} $\iint_S(x^2+y^2)\,dS$; $S$ là mặt có phương trình vectơ $\mathbf r(u,v)=\langle2uv,u^2-v^2,u^2+v^2\rangle$, $u^2+v^2\le1$.
+\bt{9} $\iint_Sx^2yz\,dS$; $S$ là phần mặt phẳng $z=1+2x+3y$ nằm phía trên hình chữ nhật $[0,3]\times[0,2]$.
+\bt{10} $\iint_Sxz\,dS$; $S$ là phần mặt phẳng $2x+2y+z=4$ nằm trong góc phần tám thứ nhất.
+\bt{11} $\iint_Sx\,dS$; $S$ là miền tam giác có các đỉnh $(1,0,0)$, $(0,-2,0)$, $(0,0,4)$.
+\bt{12} $\iint_Sy\,dS$; $S$ là mặt $z=\tfrac23(x^{3/2}+y^{3/2})$, $0\le x\le1$, $0\le y\le1$.
+\bt{13} $\iint_Sz^2\,dS$; $S$ là phần paraboloid $x=y^2+z^2$ ứng với $0\le x\le1$.
+\bt{14} $\iint_Sy^2z^2\,dS$; $S$ là phần mặt nón $y=\sqrt{x^2+z^2}$ ứng với $0\le y\le5$.
+\bt{15} $\iint_Sx\,dS$; $S$ là mặt $y=x^2+4z$, $0\le x\le1$, $0\le z\le1$.
+\fig[.48]{ex15}{Mặt $S$ trong Bài 15.}
+\bt{16} $\iint_Sy^2\,dS$; $S$ là phần mặt cầu $x^2+y^2+z^2=1$ nằm phía trên mặt nón $z=\sqrt{x^2+y^2}$.
+\bt{17} $\iint_S(x^2z+y^2z)\,dS$; $S$ là bán cầu $x^2+y^2+z^2=4$, $z\ge0$.
+\bt{18} $\iint_S(x+y+z)\,dS$; $S$ là phần nửa mặt trụ $x^2+z^2=1$, $z\ge0$, nằm giữa các mặt phẳng $y=0$, $y=2$.
+\bt{19} $\iint_Sxz\,dS$; $S$ là biên của miền được bao bởi mặt trụ $y^2+z^2=9$ và các mặt phẳng $x=0$, $x+y=5$.
+\fig[.53]{ex19}{Mặt $S$ trong Bài 19.}
+\bt{20} $\iint_S(x^2+y^2+z^2)\,dS$; $S$ là phần mặt trụ $x^2+y^2=9$ giữa hai mặt phẳng $z=0$, $z=2$, cùng hai hình tròn đáy trên và dưới.
+\group{21–32} Tính tích phân mặt $\iint_S\mathbf F\cdot d\mathbf S$ với trường vectơ $\mathbf F$ và mặt định hướng $S$ đã cho. Nói cách khác, tìm thông lượng của $\mathbf F$ qua $S$. Với mặt kín, dùng hướng dương (ra ngoài).
+\bt{21} $\mathbf F(x,y,z)=ze^{xy}\mathbf i-3ze^{xy}\mathbf j+xy\mathbf k$; $S$ là hình bình hành trong Bài 5 với hướng lên trên.
+\bt{22} $\mathbf F(x,y,z)=z\mathbf i+y\mathbf j+x\mathbf k$; $S$ là mặt helicoid trong Bài 7 với hướng lên trên.
+\bt{23} $\mathbf F(x,y,z)=xy\mathbf i+yz\mathbf j+zx\mathbf k$; $S$ là phần paraboloid $z=4-x^2-y^2$ nằm phía trên hình vuông $0\le x\le1$, $0\le y\le1$, với hướng lên trên.
+\bt{24} $\mathbf F(x,y,z)=-x\mathbf i-y\mathbf j+z^3\mathbf k$; $S$ là phần mặt nón $z=\sqrt{x^2+y^2}$ giữa các mặt phẳng $z=1$, $z=3$, với hướng xuống dưới.
+\fig[.48]{ex24}{Mặt $S$ trong Bài 24.}
+\bt{25} $\mathbf F(x,y,z)=x\mathbf i+y\mathbf j+z^2\mathbf k$; $S$ là mặt cầu bán kính $1$, tâm tại gốc tọa độ.
+\bt{26} $\mathbf F(x,y,z)=y\mathbf i-x\mathbf j+2z\mathbf k$; $S$ là bán cầu $x^2+y^2+z^2=4$, $z\ge0$, hướng xuống dưới.
+\bt{27} $\mathbf F(x,y,z)=y\mathbf j-z\mathbf k$; $S$ gồm paraboloid $y=x^2+z^2$, $0\le y\le1$, và hình tròn $x^2+z^2\le1$, $y=1$.
+\bt{28} $\mathbf F(x,y,z)=yz\mathbf i+zx\mathbf j+xy\mathbf k$; $S$ là mặt $z=x\sin y$, $0\le x\le2$, $0\le y\le\pi$, với hướng lên trên.
+\bt{29} $\mathbf F(x,y,z)=x\mathbf i+2y\mathbf j+3z\mathbf k$; $S$ là mặt lập phương có các đỉnh $(\pm1,\pm1,\pm1)$.
+\bt{30} $\mathbf F(x,y,z)=x\mathbf i+y\mathbf j+5\mathbf k$; $S$ là biên của miền được bao bởi mặt trụ $x^2+z^2=1$ và các mặt phẳng $y=0$, $x+y=2$.
+\bt{31} $\mathbf F(x,y,z)=x^2\mathbf i+y^2\mathbf j+z^2\mathbf k$; $S$ là biên của khối nửa trụ $0\le z\le\sqrt{1-y^2}$, $0\le x\le2$.
+\bt{32} $\mathbf F(x,y,z)=y\mathbf i+(z-y)\mathbf j+x\mathbf k$; $S$ là mặt của tứ diện có các đỉnh $(0,0,0)$, $(1,0,0)$, $(0,1,0)$, $(0,0,1)$.
+\bt{33} Dùng một hệ đại số máy tính tính $\iint_S(x^2+y^2+z^2)\,dS$ chính xác đến bốn chữ số thập phân, trong đó $S$ là mặt $z=xe^y$, $0\le x\le1$, $0\le y\le1$.
+\bt{34} Dùng một hệ đại số máy tính tìm giá trị chính xác của $\iint_Sxyz\,dS$, trong đó $S$ là mặt $z=x^2y^2$, $0\le x\le1$, $0\le y\le2$.
+\bt{35} Dùng một hệ đại số máy tính tìm giá trị $\iint_Sx^2y^2z^2\,dS$ chính xác đến bốn chữ số thập phân, trong đó $S$ là phần paraboloid $z=3-2x^2-y^2$ nằm phía trên mặt phẳng $xy$.
+\bt{36} Dùng một hệ đại số máy tính tìm thông lượng của
+\[\mathbf F(x,y,z)=\sin(xyz)\mathbf i+x^2y\mathbf j+z^2e^{xy^5}\mathbf k\]
+qua phần mặt trụ $4y^2+z^2=4$ nằm phía trên mặt phẳng $xy$ và giữa các mặt phẳng $x=-2$, $x=2$, với hướng lên trên. Minh họa bằng cách vẽ mặt trụ và trường vectơ trên cùng một màn hình.
+\bt{37} Tìm công thức tính $\iint_S\mathbf F\cdot d\mathbf S$ tương tự Công thức 10 khi $S$ được cho bởi $y=h(x,z)$ và $\mathbf n$ là pháp tuyến đơn vị hướng sang trái (khi các trục được vẽ theo cách thông thường).
+\bt{38} Tìm công thức tính $\iint_S\mathbf F\cdot d\mathbf S$ tương tự Công thức 10 khi $S$ được cho bởi $x=k(y,z)$ và $\mathbf n$ là pháp tuyến đơn vị hướng ra phía trước (tức về phía người quan sát khi các trục được vẽ theo cách thông thường).
+\bt{39} Tìm khối tâm của bán cầu $x^2+y^2+z^2=a^2$, $z\ge0$, nếu nó có mật độ khối lượng không đổi.
+\bt{40} Tìm khối lượng của một phễu mỏng có dạng mặt nón $z=\sqrt{x^2+y^2}$, $1\le z\le4$, nếu hàm mật độ của nó là $\rho(x,y,z)=10-z$.
+\bt{41} (a) Cho biểu thức tích phân của mômen quán tính $I_z$ đối với trục $z$ của một tấm mỏng có dạng mặt $S$, với hàm mật độ $\rho$.
+
+(b) Tìm mômen quán tính đối với trục $z$ của phễu trong Bài 40.
+\bt{42} Cho $S$ là phần mặt cầu $x^2+y^2+z^2=25$ nằm phía trên mặt phẳng $z=4$. Nếu $S$ có mật độ khối lượng không đổi $k$, tìm (a) khối tâm và (b) mômen quán tính đối với trục $z$.
+\bt{43} Một chất lưu có khối lượng riêng $870\ \mathrm{kg/m^3}$ và chảy với vận tốc $\mathbf v=z\mathbf i+y^2\mathbf j+x^2\mathbf k$, trong đó $x,y,z$ được đo bằng mét và các thành phần của $\mathbf v$ bằng mét trên giây. Tìm lưu lượng khối lượng ra ngoài qua mặt trụ $x^2+y^2=4$, $0\le z\le1$.
+\bt{44} Nước biển có khối lượng riêng $1025\ \mathrm{kg/m^3}$ và chảy trong trường vận tốc $\mathbf v=y\mathbf i+x\mathbf j$, trong đó $x,y,z$ được đo bằng mét và các thành phần của $\mathbf v$ bằng mét trên giây. Tìm lưu lượng khối lượng ra ngoài qua bán cầu $x^2+y^2+z^2=9$, $z\ge0$.
+\bt{45} Dùng định luật Gauss tìm điện tích chứa trong khối bán cầu $x^2+y^2+z^2\le a^2$, $z\ge0$, nếu điện trường là
+\[\mathbf E(x,y,z)=x\mathbf i+y\mathbf j+2z\mathbf k.\]
+\bt{46} Dùng định luật Gauss tìm điện tích chứa trong khối lập phương có các đỉnh $(\pm1,\pm1,\pm1)$ nếu điện trường là
+\[\mathbf E(x,y,z)=x\mathbf i+y\mathbf j+z\mathbf k.\]
+\bt{47} Nhiệt độ tại điểm $(x,y,z)$ trong một chất có hệ số dẫn nhiệt $K=6{,}5$ là $u(x,y,z)=-y^2+2z^2$. Tìm tốc độ truyền nhiệt vào trong qua mặt trụ $y^2+z^2=6$, $0\le x\le4$.
+\bt{48} Nhiệt độ tại một điểm trong quả cầu có hệ số dẫn nhiệt $K$ tỉ lệ nghịch với khoảng cách đến tâm quả cầu. Tìm tốc độ truyền nhiệt qua mặt cầu $S$ bán kính $a$, tâm trùng tâm quả cầu.
+\bt{49} Cho $\mathbf F$ là một trường nghịch đảo bình phương, tức $\mathbf F(\mathbf r)=c\mathbf r/|\mathbf r|^3$ với hằng số $c$ nào đó, trong đó $\mathbf r=x\mathbf i+y\mathbf j+z\mathbf k$. Chứng tỏ thông lượng của $\mathbf F$ qua mặt cầu $S$ tâm tại gốc tọa độ không phụ thuộc bán kính của $S$.
+
+\end{document}
