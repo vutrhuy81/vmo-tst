@@ -1,0 +1,140 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><em>Yêu cầu chung (1–4):</em> Kiểm chứng định lý phân kỳ đối với trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> trên miền <span class=\"math inline\">\\(E\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=3x\\mathbf i+xy\\mathbf j+2xz\\mathbf k\\)</span>; <span class=\"math inline\">\\(E\\)</span> là khối lập phương giới hạn bởi các mặt phẳng <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(x=1\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=1\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p><em>Yêu cầu chung (1–4):</em> Kiểm chứng định lý phân kỳ đối với trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> trên miền <span class=\"math inline\">\\(E\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=y^2z^3\\mathbf i+2yz\\mathbf j+4z^2\\mathbf k\\)</span>; <span class=\"math inline\">\\(E\\)</span> là khối giới hạn bởi paraboloid <span class=\"math inline\">\\(z=x^2+y^2\\)</span> và mặt phẳng <span class=\"math inline\">\\(z=9\\)</span>.</p>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p><em>Yêu cầu chung (1–4):</em> Kiểm chứng định lý phân kỳ đối với trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> trên miền <span class=\"math inline\">\\(E\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\langle z,y,x\\rangle\\)</span>; <span class=\"math inline\">\\(E\\)</span> là khối cầu <span class=\"math inline\">\\(x^2+y^2+z^2\\le16\\)</span>.</p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><em>Yêu cầu chung (1–4):</em> Kiểm chứng định lý phân kỳ đối với trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> trên miền <span class=\"math inline\">\\(E\\)</span> đã cho.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=\\langle x^2,-y,z\\rangle\\)</span>; <span class=\"math inline\">\\(E\\)</span> là khối trụ <span class=\"math inline\">\\(y^2+z^2\\le9\\)</span>, <span class=\"math inline\">\\(0\\le x\\le2\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=xye^z\\mathbf i+xy^2z^3\\mathbf j-ye^z\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của hình hộp giới hạn bởi các mặt phẳng tọa độ và các mặt phẳng <span class=\"math inline\">\\(x=3\\)</span>, <span class=\"math inline\">\\(y=2\\)</span>, <span class=\"math inline\">\\(z=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=x^2yz\\mathbf i+xy^2z\\mathbf j+xyz^2\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của hình hộp giới hạn bởi <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(x=a\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(y=b\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>, <span class=\"math inline\">\\(z=c\\)</span>, với <span class=\"math inline\">\\(a,b,c\\)</span> là các số dương.</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=3xy^2\\mathbf i+xe^z\\mathbf j+z^3\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của khối giới hạn bởi mặt trụ <span class=\"math inline\">\\(y^2+z^2=1\\)</span> và các mặt phẳng <span class=\"math inline\">\\(x=-1\\)</span>, <span class=\"math inline\">\\(x=2\\)</span>.</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=(x^3+y^3)\\mathbf i+(y^3+z^3)\\mathbf j+(z^3+x^3)\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt cầu tâm tại gốc tọa độ, bán kính <span class=\"math inline\">\\(2\\)</span>.</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=xe^y\\mathbf i+(z-e^y)\\mathbf j-xy\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là ellipsoid <span class=\"math inline\">\\(x^2+2y^2+3z^2=4\\)</span>.</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=e^y\\tan z\\mathbf i+x^2y\\mathbf j+e^x\\cos y\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của khối nằm phía trên mặt phẳng <span class=\"math inline\">\\(xy\\)</span> và phía dưới mặt <span class=\"math inline\">\\(z=2-x^2-y^3\\)</span>, <span class=\"math inline\">\\(-1\\le x\\le1\\)</span>, <span class=\"math inline\">\\(-1\\le y\\le1\\)</span>.</p>\n"
+    },
+    {
+      "number": 11,
+      "content": "<p><strong>11.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=(2x^3+y^3)\\mathbf i+(y^3+z^3)\\mathbf j+3y^2z\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của khối giới hạn bởi paraboloid <span class=\"math inline\">\\(z=1-x^2-y^2\\)</span> và mặt phẳng <span class=\"math inline\">\\(xy\\)</span>.</p>\n"
+    },
+    {
+      "number": 12,
+      "content": "<p><strong>12.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=(xy+2xz)\\mathbf i+(x^2+y^2)\\mathbf j+(xy-z^2)\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của khối giới hạn bởi mặt trụ <span class=\"math inline\">\\(x^2+y^2=4\\)</span> và các mặt phẳng <span class=\"math inline\">\\(z=y-2\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 13,
+      "content": "<p><strong>13.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=x^2z\\mathbf i+xz^3\\mathbf j+y\\ln(x+1)\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của khối giới hạn bởi các mặt phẳng <span class=\"math inline\">\\(x+2z=4\\)</span>, <span class=\"math inline\">\\(y=3\\)</span>, <span class=\"math inline\">\\(x=0\\)</span>, <span class=\"math inline\">\\(y=0\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-9-7c17e349/ex13.png\" alt=\"image\" /><br />\nHình Bài 13.</p>\n</div>\n"
+    },
+    {
+      "number": 14,
+      "content": "<p><strong>14.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=(xy-z^2)\\mathbf i+x^3\\sqrt z\\,\\mathbf j+(xy+z^2)\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của khối giới hạn bởi mặt trụ <span class=\"math inline\">\\(x=y^2\\)</span> và các mặt phẳng <span class=\"math inline\">\\(x+z=1\\)</span>, <span class=\"math inline\">\\(z=0\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-9-7c17e349/ex14.png\" alt=\"image\" /><br />\nHình Bài 14.</p>\n</div>\n"
+    },
+    {
+      "number": 15,
+      "content": "<p><strong>15.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y,z)=z\\mathbf i+y\\mathbf j+zx\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt biên của tứ diện giới hạn bởi các mặt phẳng tọa độ và mặt phẳng <span class=\"math display\">\\[\\frac xa+\\frac yb+\\frac zc=1,\\]</span> với <span class=\"math inline\">\\(a,b,c\\)</span> là các số dương.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-9-7c17e349/ex15.png\" alt=\"image\" /><br />\nHình Bài 15.</p>\n</div>\n"
+    },
+    {
+      "number": 16,
+      "content": "<p><strong>16.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F=|\\mathbf r|^2\\mathbf r\\)</span>, với <span class=\"math inline\">\\(\\mathbf r=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> là mặt cầu tâm tại gốc tọa độ, bán kính <span class=\"math inline\">\\(R\\)</span>.</p>\n"
+    },
+    {
+      "number": 17,
+      "content": "<p><strong>17.</strong></p>\n<p><em>Yêu cầu chung (5–17):</em> Dùng định lý phân kỳ để tính tích phân mặt <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, tức là tính thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua <span class=\"math inline\">\\(S\\)</span>.</p>\n<p><span class=\"math inline\">\\(\\mathbf F=|\\mathbf r|\\mathbf r\\)</span>, với <span class=\"math inline\">\\(\\mathbf r=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span>; <span class=\"math inline\">\\(S\\)</span> gồm bán cầu <span class=\"math inline\">\\(z=\\sqrt{1-x^2-y^2}\\)</span> và hình tròn <span class=\"math inline\">\\(x^2+y^2\\le1\\)</span> trên mặt phẳng <span class=\"math inline\">\\(xy\\)</span>.</p>\n"
+    },
+    {
+      "number": 18,
+      "content": "<p><strong>18.</strong></p>\n<p><em>[Công nghệ]</em> Vẽ trường vectơ <span class=\"math display\">\\[\\mathbf F(x,y,z)=\\sin x\\cos^2y\\,\\mathbf i+\\sin^3y\\cos^4z\\,\\mathbf j+\\sin^5z\\cos^6x\\,\\mathbf k\\]</span> trong khối lập phương thuộc góc phần tám thứ nhất, được cắt bởi các mặt phẳng <span class=\"math inline\">\\(x=\\pi/2\\)</span>, <span class=\"math inline\">\\(y=\\pi/2\\)</span>, <span class=\"math inline\">\\(z=\\pi/2\\)</span>. Sau đó, dùng một hệ đại số máy tính để tính thông lượng qua mặt biên của khối lập phương.</p>\n"
+    },
+    {
+      "number": 19,
+      "content": "<p><strong>19.</strong></p>\n<p>Dùng định lý phân kỳ để tính <span class=\"math inline\">\\(\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, trong đó <span class=\"math display\">\\[\\mathbf F(x,y,z)=z^2x\\mathbf i+\\left(\\frac13y^3+\\tan^{-1}z\\right)\\mathbf j+(x^2z+y^2)\\mathbf k,\\]</span> và <span class=\"math inline\">\\(S\\)</span> là nửa trên của mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=1\\)</span>. <em>Gợi ý:</em> <span class=\"math inline\">\\(S\\)</span> không phải mặt kín. Trước hết, tính các tích phân trên <span class=\"math inline\">\\(S_1\\)</span> và <span class=\"math inline\">\\(S_2\\)</span>, trong đó <span class=\"math inline\">\\(S_1\\)</span> là hình tròn <span class=\"math inline\">\\(x^2+y^2\\le1\\)</span>, định hướng xuống dưới, và <span class=\"math inline\">\\(S_2=S\\cup S_1\\)</span>.</p>\n"
+    },
+    {
+      "number": 20,
+      "content": "<p><strong>20.</strong></p>\n<p>Cho <span class=\"math inline\">\\(\\mathbf F(x,y,z)=z\\tan^{-1}(y^2)\\mathbf i+z^3\\ln(x^2+1)\\mathbf j+z\\mathbf k\\)</span>. Tìm thông lượng của <span class=\"math inline\">\\(\\mathbf F\\)</span> qua phần paraboloid <span class=\"math inline\">\\(x^2+y^2+z=2\\)</span> nằm phía trên mặt phẳng <span class=\"math inline\">\\(z=1\\)</span>, được định hướng lên trên.</p>\n"
+    },
+    {
+      "number": 21,
+      "content": "<p><strong>21.</strong></p>\n<p>Hình vẽ biểu diễn một trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span>. Dùng cách diễn giải độ phân kỳ trong mục này để xác định <span class=\"math inline\">\\(P_1\\)</span>, <span class=\"math inline\">\\(P_2\\)</span> là nguồn hay điểm hút.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-9-7c17e349/ex21.png\" alt=\"image\" /><br />\nHình Bài 21.</p>\n</div>\n"
+    },
+    {
+      "number": 22,
+      "content": "<p><strong>22.</strong></p>\n<p>(a) Với trường vectơ <span class=\"math inline\">\\(\\mathbf F\\)</span> trong hình, các điểm <span class=\"math inline\">\\(P_1\\)</span>, <span class=\"math inline\">\\(P_2\\)</span> là nguồn hay điểm hút? Giải thích chỉ dựa vào hình vẽ.</p>\n<p>(b) Biết <span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle x,y^2\\rangle\\)</span>, dùng định nghĩa độ phân kỳ để kiểm tra câu trả lời ở (a).</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-16-9-7c17e349/ex22.png\" alt=\"image\" /><br />\nHình Bài 22.</p>\n</div>\n"
+    },
+    {
+      "number": 23,
+      "content": "<p><strong>23.</strong></p>\n<p><em>Yêu cầu chung (23–24):</em> <em>[Vẽ đồ thị]</em> Vẽ trường vectơ và dự đoán nơi nào <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F&gt;0\\)</span>, nơi nào <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F&lt;0\\)</span>. Sau đó tính <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> để kiểm tra dự đoán.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle xy,x+y^2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 24,
+      "content": "<p><strong>24.</strong></p>\n<p><em>Yêu cầu chung (23–24):</em> <em>[Vẽ đồ thị]</em> Vẽ trường vectơ và dự đoán nơi nào <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F&gt;0\\)</span>, nơi nào <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F&lt;0\\)</span>. Sau đó tính <span class=\"math inline\">\\(\\operatorname{div}\\mathbf F\\)</span> để kiểm tra dự đoán.</p>\n<p><span class=\"math inline\">\\(\\mathbf F(x,y)=\\langle x^2,y^2\\rangle\\)</span>.</p>\n"
+    },
+    {
+      "number": 25,
+      "content": "<p><strong>25.</strong></p>\n<p>Kiểm tra rằng <span class=\"math inline\">\\(\\operatorname{div}\\mathbf E=0\\)</span> đối với điện trường <span class=\"math inline\">\\(\\mathbf E(\\mathbf x)=\\dfrac{\\varepsilon Q}{|\\mathbf x|^3}\\mathbf x\\)</span>.</p>\n"
+    },
+    {
+      "number": 26,
+      "content": "<p><strong>26.</strong></p>\n<p>Dùng định lý phân kỳ để tính <span class=\"math display\">\\[\\iint_S(2x+2y+z^2)\\,dS,\\]</span> trong đó <span class=\"math inline\">\\(S\\)</span> là mặt cầu <span class=\"math inline\">\\(x^2+y^2+z^2=1\\)</span>.</p>\n"
+    },
+    {
+      "number": 27,
+      "content": "<p><strong>27.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Chứng minh mỗi đồng nhất thức, giả sử <span class=\"math inline\">\\(S\\)</span> và <span class=\"math inline\">\\(E\\)</span> thỏa mãn các điều kiện của định lý phân kỳ, các hàm vô hướng và các thành phần của các trường vectơ có các đạo hàm riêng cấp hai liên tục.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S\\mathbf a\\cdot\\mathbf n\\,dS=0\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf a\\)</span> là một vectơ hằng.</p>\n"
+    },
+    {
+      "number": 28,
+      "content": "<p><strong>28.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Chứng minh mỗi đồng nhất thức, giả sử <span class=\"math inline\">\\(S\\)</span> và <span class=\"math inline\">\\(E\\)</span> thỏa mãn các điều kiện của định lý phân kỳ, các hàm vô hướng và các thành phần của các trường vectơ có các đạo hàm riêng cấp hai liên tục.</p>\n<p><span class=\"math inline\">\\(\\displaystyle V(E)=\\frac13\\iint_S\\mathbf F\\cdot d\\mathbf S\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf F(x,y,z)=x\\mathbf i+y\\mathbf j+z\\mathbf k\\)</span>.</p>\n"
+    },
+    {
+      "number": 29,
+      "content": "<p><strong>29.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Chứng minh mỗi đồng nhất thức, giả sử <span class=\"math inline\">\\(S\\)</span> và <span class=\"math inline\">\\(E\\)</span> thỏa mãn các điều kiện của định lý phân kỳ, các hàm vô hướng và các thành phần của các trường vectơ có các đạo hàm riêng cấp hai liên tục.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S\\operatorname{curl}\\mathbf F\\cdot d\\mathbf S=0\\)</span>.</p>\n"
+    },
+    {
+      "number": 30,
+      "content": "<p><strong>30.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Chứng minh mỗi đồng nhất thức, giả sử <span class=\"math inline\">\\(S\\)</span> và <span class=\"math inline\">\\(E\\)</span> thỏa mãn các điều kiện của định lý phân kỳ, các hàm vô hướng và các thành phần của các trường vectơ có các đạo hàm riêng cấp hai liên tục.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S D_{\\mathbf n}f\\,dS=\\iiint_E\\nabla^2f\\,dV\\)</span>.</p>\n"
+    },
+    {
+      "number": 31,
+      "content": "<p><strong>31.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Chứng minh mỗi đồng nhất thức, giả sử <span class=\"math inline\">\\(S\\)</span> và <span class=\"math inline\">\\(E\\)</span> thỏa mãn các điều kiện của định lý phân kỳ, các hàm vô hướng và các thành phần của các trường vectơ có các đạo hàm riêng cấp hai liên tục.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S(f\\nabla g)\\cdot\\mathbf n\\,dS=\\iiint_E(f\\nabla^2g+\\nabla f\\cdot\\nabla g)\\,dV\\)</span>.</p>\n"
+    },
+    {
+      "number": 32,
+      "content": "<p><strong>32.</strong></p>\n<p><em>Yêu cầu chung (27–32):</em> Chứng minh mỗi đồng nhất thức, giả sử <span class=\"math inline\">\\(S\\)</span> và <span class=\"math inline\">\\(E\\)</span> thỏa mãn các điều kiện của định lý phân kỳ, các hàm vô hướng và các thành phần của các trường vectơ có các đạo hàm riêng cấp hai liên tục.</p>\n<p><span class=\"math inline\">\\(\\displaystyle\\iint_S(f\\nabla g-g\\nabla f)\\cdot\\mathbf n\\,dS=\\iiint_E(f\\nabla^2g-g\\nabla^2f)\\,dV\\)</span>.</p>\n"
+    },
+    {
+      "number": 33,
+      "content": "<p><strong>33.</strong></p>\n<p>Giả sử <span class=\"math inline\">\\(S\\)</span> và <span class=\"math inline\">\\(E\\)</span> thỏa mãn các điều kiện của định lý phân kỳ, <span class=\"math inline\">\\(f\\)</span> là một hàm vô hướng có các đạo hàm riêng liên tục. Chứng minh rằng <span class=\"math display\">\\[\\iint_S f\\mathbf n\\,dS=\\iiint_E\\nabla f\\,dV.\\]</span> Các tích phân mặt và tích phân ba của các hàm vectơ này là những vectơ được xác định bằng cách lấy tích phân từng hàm thành phần. <em>Gợi ý:</em> Bắt đầu bằng cách áp dụng định lý phân kỳ cho <span class=\"math inline\">\\(\\mathbf F=f\\mathbf c\\)</span>, trong đó <span class=\"math inline\">\\(\\mathbf c\\)</span> là một vectơ hằng tùy ý.</p>\n"
+    },
+    {
+      "number": 34,
+      "content": "<p><strong>34.</strong></p>\n<p>Một vật rắn chiếm miền <span class=\"math inline\">\\(E\\)</span>, có mặt biên <span class=\"math inline\">\\(S\\)</span>, được nhúng trong chất lỏng có khối lượng riêng không đổi <span class=\"math inline\">\\(\\rho\\)</span>. Chọn hệ tọa độ sao cho mặt phẳng <span class=\"math inline\">\\(xy\\)</span> trùng với mặt thoáng chất lỏng và các giá trị dương của <span class=\"math inline\">\\(z\\)</span> được đo theo chiều đi xuống vào chất lỏng. Áp suất tại độ sâu <span class=\"math inline\">\\(z\\)</span> là <span class=\"math inline\">\\(p=\\rho gz\\)</span>, trong đó <span class=\"math inline\">\\(g\\)</span> là gia tốc trọng trường (xem Mục 8.3). Tổng lực đẩy nổi tác dụng lên vật do phân bố áp suất được cho bởi tích phân mặt <span class=\"math display\">\\[\\mathbf F=-\\iint_S p\\mathbf n\\,dS,\\]</span> trong đó <span class=\"math inline\">\\(\\mathbf n\\)</span> là pháp tuyến đơn vị hướng ra ngoài. Dùng kết quả Bài 33 để chứng minh <span class=\"math inline\">\\(\\mathbf F=-W\\mathbf k\\)</span>, với <span class=\"math inline\">\\(W\\)</span> là trọng lượng chất lỏng bị vật chiếm chỗ. Chú ý rằng <span class=\"math inline\">\\(\\mathbf F\\)</span> hướng lên trên, vì <span class=\"math inline\">\\(z\\)</span> được đo theo chiều xuống dưới. Kết quả này chính là <em>nguyên lý Archimedes</em>: lực đẩy nổi tác dụng lên một vật bằng trọng lượng chất lỏng bị vật chiếm chỗ.</p>\n<p><em>Kết quả Bài 33:</em> <span class=\"math inline\">\\(\\iint_S f\\mathbf n\\,dS=\\iiint_E\\nabla f\\,dV\\)</span>, với <span class=\"math inline\">\\(S=\\partial E\\)</span> định hướng ra ngoài và <span class=\"math inline\">\\(f\\)</span> có các đạo hàm riêng liên tục.</p>\n"
+    }
+  ]
+}
