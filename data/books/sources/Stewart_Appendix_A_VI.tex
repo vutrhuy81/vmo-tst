@@ -1,0 +1,319 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục A — Số, bất đẳng thức và giá trị tuyệt đối}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục A}\fancyhead[R]{\small Số, bất đẳng thức và giá trị tuyệt đối}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\Large\bfseries Phụ lục A}\end{center}
+\section*{Số, bất đẳng thức và giá trị tuyệt đối}
+Giải tích được xây dựng trên hệ thống số thực. Ta bắt đầu với các số nguyên:
+\[\ldots,-3,-2,-1,0,1,2,3,4,\ldots\]
+Sau đó xây dựng các số hữu tỉ, là những tỉ số của các số nguyên. Như vậy, mọi số hữu tỉ $r$ đều có thể biểu diễn dưới dạng
+\[r=\frac mn,\qquad\text{với }m,n\text{ là các số nguyên và }n\ne0.\]
+Ví dụ:
+\[\frac12,\qquad-\frac37,\qquad46=\frac{46}{1},\qquad0.17=\frac{17}{100}.\]
+Nhớ rằng phép chia cho $0$ luôn bị loại trừ, nên những biểu thức như $\frac30$ và $\frac00$ không xác định. Một số số thực, chẳng hạn $\sqrt2$, không thể biểu diễn thành tỉ số của các số nguyên và vì thế được gọi là \textit{số vô tỉ}. Với mức độ khó khác nhau, có thể chứng minh các số sau cũng là số vô tỉ:
+\[\sqrt3,\qquad\sqrt5,\qquad\sqrt[3]2,\qquad\pi,\qquad\sin1^\circ,\qquad\log_{10}2.\]
+Tập hợp tất cả các số thực thường được ký hiệu là $\mathbb R$. Khi dùng từ \textit{số} mà không nói rõ thêm, ta hiểu đó là số thực.
+
+Mọi số đều có một biểu diễn thập phân. Nếu số đó hữu tỉ thì biểu diễn thập phân tương ứng là tuần hoàn. Chẳng hạn,
+\[\frac12=0.5000\ldots=0.5\overline0,\qquad\frac23=0.66666\ldots=0.\overline6,\]
+\[\frac{157}{495}=0.317171717\ldots=0.3\overline{17},\qquad\frac97=1.285714285714\ldots=1.\overline{285714}.\]
+Gạch ngang biểu thị một dãy chữ số lặp lại mãi mãi. Ngược lại, nếu số đó vô tỉ thì biểu diễn thập phân không tuần hoàn:
+\[\sqrt2=1.414213562373095\ldots,\qquad\pi=3.141592653589793\ldots\]
+Nếu dừng khai triển thập phân của một số tại một vị trí nhất định, ta thu được một giá trị gần đúng của số đó. Ví dụ, có thể viết
+\[\pi\approx3.14159265,\]
+trong đó ký hiệu $\approx$ đọc là ``xấp xỉ bằng''. Càng giữ lại nhiều chữ số thập phân, giá trị gần đúng càng tốt.
+
+Các số thực có thể được biểu diễn bởi các điểm trên một đường thẳng như Hình 1. Chiều dương (sang phải) được chỉ bằng mũi tên. Chọn một điểm mốc tùy ý $O$, gọi là \textit{gốc tọa độ}, ứng với số thực $0$. Với một đơn vị đo thích hợp, mỗi số dương $x$ được biểu diễn bởi điểm cách gốc $x$ đơn vị về bên phải; mỗi số âm $-x$ được biểu diễn bởi điểm cách gốc $x$ đơn vị về bên trái. Như vậy, mỗi số thực ứng với một điểm trên đường thẳng, và mỗi điểm $P$ trên đường thẳng ứng với đúng một số thực. Số gắn với điểm $P$ được gọi là \textit{tọa độ} của $P$; đường thẳng đó được gọi là \textit{trục tọa độ}, \textit{trục số thực}, hay đơn giản là \textit{trục số}. Ta thường đồng nhất điểm với tọa độ của nó và xem một số như một điểm trên trục số.
+\fig[.93]{fig01}{Hình 1. Biểu diễn các số thực trên trục số.}
+Các số thực được sắp thứ tự. Ta nói $a$ \textit{nhỏ hơn} $b$ và viết $a<b$ nếu $b-a$ là một số dương. Về hình học, điều này có nghĩa là $a$ nằm bên trái $b$ trên trục số. Tương đương, ta nói $b$ \textit{lớn hơn} $a$ và viết $b>a$. Ký hiệu $a\le b$ (hay $b\ge a$) có nghĩa là $a<b$ hoặc $a=b$, được đọc là ``$a$ nhỏ hơn hoặc bằng $b$''. Chẳng hạn, các bất đẳng thức sau đều đúng:
+\[7<7.4<7.5,\qquad-3>-\pi,\qquad\sqrt2<2,\qquad\sqrt2\le2,\qquad2\le2.\]
+
+Trong phần tiếp theo, ta cần dùng ký hiệu tập hợp. Một \textit{tập hợp} là một tập các đối tượng; những đối tượng này được gọi là các \textit{phần tử} của tập hợp. Nếu $S$ là một tập hợp, ký hiệu $a\in S$ nghĩa là $a$ là phần tử của $S$, còn $a\notin S$ nghĩa là $a$ không phải phần tử của $S$. Ví dụ, nếu $\mathbb Z$ biểu thị tập số nguyên thì $-3\in\mathbb Z$ nhưng $\pi\notin\mathbb Z$. Nếu $S$, $T$ là các tập hợp thì \textit{hợp} $S\cup T$ là tập tất cả các phần tử thuộc $S$ hoặc $T$ (hoặc thuộc cả hai). \textit{Giao} $S\cap T$ là tập tất cả các phần tử thuộc cả $S$ lẫn $T$. Nói cách khác, $S\cap T$ là phần chung của $S$, $T$. \textit{Tập rỗng}, ký hiệu $\varnothing$, không chứa phần tử nào.
+
+Có thể mô tả một số tập hợp bằng cách liệt kê các phần tử trong dấu ngoặc nhọn. Ví dụ, tập $A$ gồm tất cả các số nguyên dương nhỏ hơn $7$ được viết là
+\[A=\{1,2,3,4,5,6\}.\]
+Cũng có thể dùng ký hiệu mô tả tập hợp:
+\[A=\{x\mid x\text{ là số nguyên và }0<x<7\},\]
+đọc là ``$A$ là tập các $x$ sao cho $x$ là số nguyên và $0<x<7$''.
+
+\subsection*{Các khoảng}
+Một số tập hợp số thực, gọi là \textit{các khoảng}, xuất hiện thường xuyên trong giải tích và về hình học tương ứng với các đoạn trên trục số. Ví dụ, nếu $a<b$, \textit{khoảng mở} từ $a$ đến $b$ gồm mọi số nằm giữa $a$, $b$, ký hiệu là $(a,b)$. Dùng ký hiệu mô tả tập hợp, ta viết
+\[(a,b)=\{x\mid a<x<b\}.\]
+Chú ý rằng hai đầu mút $a$, $b$ không thuộc khoảng. Điều này được biểu thị bằng dấu ngoặc tròn $(\ )$ và các chấm rỗng trong Hình 2.
+\fig[.36]{fig02}{Hình 2. Khoảng mở $(a,b)$.}
+\textit{Khoảng đóng} (đoạn) từ $a$ đến $b$ là tập
+\[[a,b]=\{x\mid a\le x\le b\}.\]
+Ở đây hai đầu mút thuộc khoảng, được biểu thị bằng dấu ngoặc vuông $[\ ]$ và các chấm đặc trong Hình 3. Ta cũng có thể chỉ lấy một đầu mút, như trong Bảng 1.
+\fig[.36]{fig03}{Hình 3. Khoảng đóng $[a,b]$.}
+Ta còn cần xét các khoảng vô hạn, chẳng hạn
+\[(a,\infty)=\{x\mid x>a\}.\]
+Điều này không có nghĩa $\infty$ (``vô cực'') là một số. Ký hiệu $(a,\infty)$ biểu thị tập tất cả các số lớn hơn $a$; ký hiệu $\infty$ chỉ cho biết khoảng kéo dài vô hạn theo chiều dương.
+
+\noindent\textbf{1. Bảng các loại khoảng.} Bảng 1 liệt kê chín loại khoảng có thể có. Khi xét các khoảng này, ta luôn giả sử $a<b$.
+\begin{longtable}{@{}p{30mm}p{66mm}p{51mm}@{}}
+\toprule\textbf{Ký hiệu}&\textbf{Mô tả tập hợp}&\textbf{Hình biểu diễn}\\\midrule\endhead
+$(a,b)$&$\{x\mid a<x<b\}$&\includegraphics[width=46mm]{assets/int01.png}\\
+$[a,b]$&$\{x\mid a\le x\le b\}$&\includegraphics[width=46mm]{assets/int02.png}\\
+$[a,b)$&$\{x\mid a\le x<b\}$&\includegraphics[width=46mm]{assets/int03.png}\\
+$(a,b]$&$\{x\mid a<x\le b\}$&\includegraphics[width=46mm]{assets/int04.png}\\
+$(a,\infty)$&$\{x\mid x>a\}$&\includegraphics[width=46mm]{assets/int05.png}\\
+$[a,\infty)$&$\{x\mid x\ge a\}$&\includegraphics[width=46mm]{assets/int06.png}\\
+$(-\infty,b)$&$\{x\mid x<b\}$&\includegraphics[width=46mm]{assets/int07.png}\\
+$(-\infty,b]$&$\{x\mid x\le b\}$&\includegraphics[width=46mm]{assets/int08.png}\\
+$(-\infty,\infty)$&$\mathbb R$ (tập tất cả các số thực)&\includegraphics[width=46mm]{assets/int09.png}\\\bottomrule
+\end{longtable}
+
+\subsection*{Bất đẳng thức}
+Khi làm việc với bất đẳng thức, cần chú ý các quy tắc sau.
+
+\noindent\textbf{2. Các quy tắc về bất đẳng thức}
+\begin{enumerate}[label=\arabic*.]
+\item Nếu $a<b$ thì $a+c<b+c$.
+\item Nếu $a<b$ và $c<d$ thì $a+c<b+d$.
+\item Nếu $a<b$ và $c>0$ thì $ac<bc$.
+\item Nếu $a<b$ và $c<0$ thì $ac>bc$.
+\item Nếu $0<a<b$ thì $1/a>1/b$.
+\end{enumerate}
+Quy tắc 1 cho phép cộng cùng một số vào hai vế của bất đẳng thức; Quy tắc 2 cho phép cộng hai bất đẳng thức. Tuy nhiên, cần thận trọng với phép nhân. Theo Quy tắc 3, ta có thể nhân hai vế với cùng một số dương. Nhưng theo Quy tắc 4, nếu nhân hai vế với một số âm thì phải đổi chiều bất đẳng thức. Ví dụ, nhân $3<5$ với $2$ được $6<10$, còn nhân với $-2$ được $-6>-10$. Cuối cùng, Quy tắc 5 cho biết khi lấy nghịch đảo thì phải đổi chiều bất đẳng thức, với điều kiện các số đều dương.
+
+\ex{1} Giải bất phương trình $1+x<7x+5$.
+\sol Bất phương trình đã cho đúng với một số giá trị của $x$, nhưng không đúng với những giá trị khác. Giải bất phương trình là xác định tập các số $x$ làm cho bất phương trình đúng. Tập này được gọi là \textit{tập nghiệm}.
+
+Trước hết, trừ $1$ ở cả hai vế (dùng Quy tắc 1 với $c=-1$):
+\[x<7x+4.\]
+Sau đó trừ $7x$ ở cả hai vế (Quy tắc 1 với $c=-7x$):
+\[-6x<4.\]
+Chia hai vế cho $-6$ (Quy tắc 4 với $c=-\tfrac16$):
+\[x>-\frac46=-\frac23.\]
+Các bước trên đều có thể đảo ngược, nên tập nghiệm gồm mọi số lớn hơn $-\frac23$. Nói cách khác, nghiệm của bất phương trình là khoảng $(-\frac23,\infty)$.
+
+\ex{2} Giải các bất phương trình $4\le3x-2<13$.
+\sol Tập nghiệm gồm các giá trị $x$ thỏa mãn đồng thời cả hai bất phương trình. Dùng các quy tắc trong (2), ta thấy các bất đẳng thức sau tương đương:
+\[\begin{aligned}4&\le3x-2<13,\\6&\le3x<15\qquad\text{(cộng }2\text{)},\\2&\le x<5\qquad\text{(chia cho }3\text{)}.\end{aligned}\]
+Vậy tập nghiệm là $[2,5)$.
+
+\ex{3} Giải bất phương trình $x^2-5x+6\le0$.
+\sol Trước hết phân tích vế trái thành nhân tử:
+\[(x-2)(x-3)\le0.\]
+Phương trình tương ứng $(x-2)(x-3)=0$ có các nghiệm $2$, $3$. Hai số này chia trục số thành ba khoảng:
+\[(-\infty,2),\qquad(2,3),\qquad(3,\infty).\]
+Trên mỗi khoảng, ta xác định dấu của các nhân tử. Chẳng hạn,
+\[x\in(-\infty,2)\ \Longrightarrow\ x<2\ \Longrightarrow\ x-2<0.\]
+Ghi các dấu vào bảng sau:
+\begin{longtable}{cccc}\toprule
+\textbf{Khoảng}&$x-2$&$x-3$&$(x-2)(x-3)$\\\midrule
+$x<2$&$-$&$-$&$+$\\
+$2<x<3$&$+$&$-$&$-$\\
+$x>3$&$+$&$+$&$+$\\\bottomrule
+\end{longtable}
+Một cách khác để lập bảng là dùng các \textit{giá trị thử}. Chẳng hạn, chọn $x=1$ cho khoảng $(-\infty,2)$, thay vào $x^2-5x+6$ ta được
+\[1^2-5(1)+6=2.\]
+Đa thức $x^2-5x+6$ không đổi dấu trong mỗi khoảng trên, nên nó dương trên $(-\infty,2)$.
+
+Từ bảng, ta thấy $(x-2)(x-3)$ âm khi $2<x<3$. Vì vậy nghiệm của $(x-2)(x-3)\le0$ là
+\[\{x\mid2\le x\le3\}=[2,3].\]
+Ta lấy cả các đầu mút $2$, $3$ vì cần những giá trị $x$ làm cho tích âm hoặc bằng không. Tập nghiệm được minh họa trong Hình 5.
+
+Một cách giải trực quan cho Ví dụ 3 là vẽ parabol $y=x^2-5x+6$ (Hình 4; xem Phụ lục C) và nhận xét rằng đường cong nằm ngay trên trục $x$ hoặc phía dưới trục ấy khi $2\le x\le3$.
+\fig[.37]{fig04}{Hình 4. Đồ thị $y=x^2-5x+6$.}
+\fig[.40]{fig05}{Hình 5. Xét dấu và tập nghiệm $[2,3]$.}
+
+\ex{4} Giải $x^3+3x^2>4x$.
+\sol Trước hết chuyển tất cả các hạng khác không về cùng một vế và phân tích biểu thức thành nhân tử:
+\[x^3+3x^2-4x>0\qquad\text{hay}\qquad x(x-1)(x+4)>0.\]
+Như trong Ví dụ 3, giải phương trình tương ứng $x(x-1)(x+4)=0$ rồi dùng các nghiệm $x=-4$, $x=0$, $x=1$ để chia trục số thành bốn khoảng $(-\infty,-4)$, $(-4,0)$, $(0,1)$, $(1,\infty)$. Trên mỗi khoảng, tích giữ nguyên dấu, như trong bảng:
+\begin{longtable}{ccccc}\toprule
+\textbf{Khoảng}&$x$&$x-1$&$x+4$&$x(x-1)(x+4)$\\\midrule
+$x<-4$&$-$&$-$&$-$&$-$\\
+$-4<x<0$&$-$&$-$&$+$&$+$\\
+$0<x<1$&$+$&$-$&$+$&$-$\\
+$x>1$&$+$&$+$&$+$&$+$\\\bottomrule
+\end{longtable}
+Từ bảng, tập nghiệm là
+\[\{x\mid-4<x<0\text{ hoặc }x>1\}=(-4,0)\cup(1,\infty).\]
+Tập nghiệm được minh họa trong Hình 6.
+\fig[.42]{fig06}{Hình 6. Tập nghiệm $(-4,0)\cup(1,\infty)$.}
+
+\subsection*{Giá trị tuyệt đối}
+\textit{Giá trị tuyệt đối} của một số $a$, ký hiệu $|a|$, là khoảng cách từ $a$ đến $0$ trên trục số. Khoảng cách luôn dương hoặc bằng không, nên
+\[|a|\ge0\qquad\text{với mọi số }a.\]
+Ví dụ,
+\[|3|=3,\qquad|-3|=3,\qquad|0|=0,\]
+\[|\sqrt2-1|=\sqrt2-1,\qquad|3-\pi|=\pi-3.\]
+Tổng quát,
+\[|a|=\begin{cases}a&\text{nếu }a\ge0,\\-a&\text{nếu }a<0.\end{cases}\tag{3}\]
+Nhớ rằng nếu $a$ âm thì $-a$ dương.
+
+\ex{5} Biểu diễn $|3x-2|$ mà không dùng ký hiệu giá trị tuyệt đối.
+\sol
+\[|3x-2|=\begin{cases}3x-2&\text{nếu }3x-2\ge0,\\-(3x-2)&\text{nếu }3x-2<0\end{cases}\]
+\[=\begin{cases}3x-2&\text{nếu }x\ge\frac23,\\2-3x&\text{nếu }x<\frac23.\end{cases}\]
+Nhớ rằng ký hiệu √ có nghĩa là ``căn bậc hai không âm''. Do đó $\sqrt r=s$ nghĩa là $s^2=r$ và $s\ge0$. Vì vậy đẳng thức $\sqrt{a^2}=a$ không phải lúc nào cũng đúng; nó chỉ đúng khi $a\ge0$. Nếu $a<0$ thì $-a>0$, nên $\sqrt{a^2}=-a$. Theo (3), ta có
+\[\sqrt{a^2}=|a|,\tag{4}\]
+đúng với mọi giá trị $a$.
+
+Các gợi ý chứng minh những tính chất sau được cho trong phần bài tập.
+
+\noindent\textbf{5. Các tính chất của giá trị tuyệt đối.} Giả sử $a$, $b$ là các số thực bất kỳ và $n$ là số nguyên. Khi đó:
+\begin{enumerate}[label=\arabic*.]
+\item $|ab|=|a||b|$.
+\item $\left|\dfrac ab\right|=\dfrac{|a|}{|b|}$, với $b\ne0$.
+\item $|a^n|=|a|^n$.
+\end{enumerate}
+Khi giải các phương trình hoặc bất phương trình chứa giá trị tuyệt đối, những phát biểu sau thường rất hữu ích.
+
+\par\Needspace{10\baselineskip}\noindent\textbf{6.} Giả sử $a>0$. Khi đó:
+\par\noindent4. $|x|=a$ khi và chỉ khi $x=\pm a$.
+\par\noindent5. $|x|<a$ khi và chỉ khi $-a<x<a$.
+\par\noindent6. $|x|>a$ khi và chỉ khi $x>a$ hoặc $x<-a$.
+
+Chẳng hạn, bất đẳng thức $|x|<a$ có nghĩa là khoảng cách từ $x$ đến gốc tọa độ nhỏ hơn $a$. Hình 7 cho thấy điều này đúng khi và chỉ khi $x$ nằm giữa $-a$ và $a$.
+\fig[.42]{fig07}{Hình 7. Ý nghĩa hình học của $|x|<a$.}
+Nếu $a$, $b$ là các số thực bất kỳ thì khoảng cách giữa $a$, $b$ là giá trị tuyệt đối của hiệu, tức $|a-b|$, cũng bằng $|b-a|$ (Hình 8).
+\fig[.42]{fig08}{Hình 8. Độ dài đoạn thẳng bằng $|a-b|$.}
+
+\ex{6} Giải $|2x-5|=3$.
+\sol Theo Tính chất 4 trong (6), phương trình tương đương với
+\[2x-5=3\qquad\text{hoặc}\qquad2x-5=-3.\]
+Do đó $2x=8$ hoặc $2x=2$. Vậy $x=4$ hoặc $x=1$.
+
+\ex{7} Giải $|x-5|<2$.
+\sol\textit{ Cách 1.} Theo Tính chất 5 trong (6), bất phương trình tương đương với
+\[-2<x-5<2.\]
+Cộng $5$ vào các vế, ta được $3<x<7$, nên tập nghiệm là khoảng mở $(3,7)$.
+
+\textit{Cách 2.} Về hình học, tập nghiệm gồm mọi số $x$ có khoảng cách đến $5$ nhỏ hơn $2$. Từ Hình 9, ta thấy đó là khoảng $(3,7)$.
+\fig[.42]{fig09}{Hình 9. Các số cách $5$ một khoảng nhỏ hơn $2$.}
+
+\ex{8} Giải $|3x+2|\ge4$.
+\sol Theo các Tính chất 4 và 6 trong (6), bất phương trình tương đương với
+\[3x+2\ge4\qquad\text{hoặc}\qquad3x+2\le-4.\]
+Trong trường hợp thứ nhất, $3x\ge2$, suy ra $x\ge\frac23$. Trong trường hợp thứ hai, $3x\le-6$, suy ra $x\le-2$. Vậy tập nghiệm là
+\[\{x\mid x\le-2\text{ hoặc }x\ge\tfrac23\}=(-\infty,-2]\cup[\tfrac23,\infty).\]
+Một tính chất quan trọng khác của giá trị tuyệt đối, gọi là \textit{bất đẳng thức tam giác}, được dùng thường xuyên trong giải tích và toán học nói chung.
+
+\noindent\textbf{7. Bất đẳng thức tam giác.} Nếu $a$, $b$ là các số thực bất kỳ thì
+\[|a+b|\le|a|+|b|.\]
+Nếu $a$, $b$ cùng dương hoặc cùng âm thì hai vế thực ra bằng nhau. Nhưng nếu chúng trái dấu, vế trái có sự triệt tiêu do phép trừ, còn vế phải thì không. Điều này khiến bất đẳng thức có vẻ hợp lý; ta chứng minh như sau.
+
+Chú ý rằng $-|a|\le a\le|a|$ luôn đúng vì $a$ bằng $|a|$ hoặc $-|a|$. Tương tự,
+\[-|b|\le b\le|b|.\]
+Cộng các bất đẳng thức, được
+\[-(|a|+|b|)\le a+b\le|a|+|b|.\]
+Áp dụng các Tính chất 4 và 5, thay $x$ bằng $a+b$ và $a$ bằng $|a|+|b|$, ta thu được
+\[|a+b|\le|a|+|b|,\]
+đúng như cần chứng minh.
+
+\ex{9} Nếu $|x-4|<0.1$ và $|y-7|<0.2$, dùng bất đẳng thức tam giác để ước lượng $|(x+y)-11|$.
+\sol Để sử dụng giả thiết, áp dụng bất đẳng thức tam giác với $a=x-4$, $b=y-7$:
+\[\begin{aligned}|(x+y)-11|&=|(x-4)+(y-7)|\\&\le|x-4|+|y-7|\\&<0.1+0.2=0.3.\end{aligned}\]
+Vậy $|(x+y)-11|<0.3$.
+
+\clearpage
+\section*{Bài tập Phụ lục A}
+\group{1–12} Viết lại biểu thức mà không dùng ký hiệu giá trị tuyệt đối.
+\bt{1} $|5-23|$.
+\bt{2} $|5|-|-23|$.
+\bt{3} $|-\pi|$.
+\bt{4} $|\pi-2|$.
+\bt{5} $|\sqrt5-5|$.
+\bt{6} $\bigl||-2|-|-3|\bigr|$.
+\bt{7} $|x-2|$, nếu $x<2$.
+\bt{8} $|x-2|$, nếu $x>2$.
+\bt{9} $|x+1|$.
+\bt{10} $|2x-1|$.
+\bt{11} $|x^2+1|$.
+\bt{12} $|1-2x^2|$.
+\group{13–38} Giải bất phương trình, viết tập nghiệm bằng ký hiệu khoảng và biểu diễn tập nghiệm trên trục số thực.
+\bt{13} $2x+7>3$.
+\bt{14} $3x-11<4$.
+\bt{15} $1-x\le2$.
+\bt{16} $4-3x\ge6$.
+\bt{17} $2x+1<5x-8$.
+\bt{18} $1+5x>5-3x$.
+\bt{19} $-1<2x-5<7$.
+\bt{20} $1<3x+4\le16$.
+\bt{21} $0\le1-x<1$.
+\bt{22} $-5\le3-2x\le9$.
+\bt{23} $4x<2x+1\le3x+2$.
+\bt{24} $2x-3<x+4<3x-2$.
+\bt{25} $(x-1)(x-2)>0$.
+\bt{26} $(2x+3)(x-1)\ge0$.
+\bt{27} $2x^2+x\le1$.
+\bt{28} $x^2<2x+8$.
+\bt{29} $x^2+x+1>0$.
+\bt{30} $x^2+x>1$.
+\bt{31} $x^2<3$.
+\bt{32} $x^2\ge5$.
+\bt{33} $x^3-x^2\le0$.
+\bt{34} $(x+1)(x-2)(x+3)\ge0$.
+\bt{35} $x^3>x$.
+\bt{36} $x^3+3x<4x^2$.
+\bt{37} $\dfrac1x<4$.
+\bt{38} $-3<\dfrac1x\le1$.
+\bt{39} Quan hệ giữa hai thang nhiệt độ Celsius và Fahrenheit được cho bởi $C=\frac59(F-32)$, trong đó $C$ là nhiệt độ theo độ Celsius, $F$ là nhiệt độ theo độ Fahrenheit. Khoảng nào trên thang Celsius tương ứng với khoảng nhiệt độ $50\le F\le95$?
+\bt{40} Dùng quan hệ giữa $C$, $F$ trong Bài 39 để tìm khoảng trên thang Fahrenheit tương ứng với khoảng nhiệt độ $20\le C\le30$.
+\bt{41} Khi không khí khô đi lên cao, nó giãn nở và do đó lạnh đi với tốc độ khoảng $1^\circ\mathrm C$ cho mỗi $100$ mét tăng độ cao, cho đến độ cao khoảng $12$ km.
+\par (a) Nếu nhiệt độ mặt đất là $20^\circ\mathrm C$, hãy viết công thức tính nhiệt độ tại độ cao $h$.
+\par (b) Có thể dự kiến khoảng nhiệt độ nào nếu một máy bay cất cánh và đạt độ cao lớn nhất $5$ km?
+\bt{42} Một quả bóng được ném lên từ nóc tòa nhà cao $128$ ft với vận tốc ban đầu $16$ ft/s. Độ cao $h$ so với mặt đất sau $t$ giây là
+\[h=128+16t-16t^2.\]
+Trong khoảng thời gian nào quả bóng ở độ cao ít nhất $32$ ft so với mặt đất?
+\group{43–46} Giải phương trình theo $x$.
+\bt{43} $|2x|=3$.
+\bt{44} $|3x+5|=1$.
+\bt{45} $|x+3|=|2x+1|$.
+\bt{46} $\left|\dfrac{2x-1}{x+1}\right|=3$.
+\group{47–56} Giải bất phương trình.
+\bt{47} $|x|<3$.
+\bt{48} $|x|\ge3$.
+\bt{49} $|x-4|<1$.
+\bt{50} $|x-6|<0.1$.
+\bt{51} $|x+5|\ge2$.
+\bt{52} $|x+1|\ge3$.
+\bt{53} $|2x-3|\le0.4$.
+\bt{54} $|5x-2|<6$.
+\bt{55} $1\le|x|\le4$.
+\bt{56} $0<|x-5|<\frac12$.
+\group{57–58} Giải theo $x$, giả sử $a$, $b$, $c$ là các hằng số dương.
+\bt{57} $a(bx-c)\ge bc$.
+\bt{58} $a\le bx+c<2a$.
+\group{59–60} Giải theo $x$, giả sử $a$, $b$, $c$ là các hằng số âm.
+\bt{59} $ax+b<c$.
+\bt{60} $\dfrac{ax+b}{c}\le b$.
+\bt{61} Giả sử $|x-2|<0.01$ và $|y-3|<0.04$. Dùng bất đẳng thức tam giác để chứng minh $|(x+y)-5|<0.05$.
+\bt{62} Chứng minh nếu $|x+3|<\frac12$ thì $|4x+13|<3$.
+\bt{63} Chứng minh nếu $a<b$ thì $a<\dfrac{a+b}{2}<b$.
+\bt{64} Dùng Quy tắc 3 để chứng minh Quy tắc 5 trong (2).
+\bt{65} Chứng minh $|ab|=|a||b|$. \textit{Gợi ý:} Dùng Đẳng thức (4).
+\bt{66} Chứng minh $\left|\dfrac ab\right|=\dfrac{|a|}{|b|}$.
+\bt{67} Chứng minh nếu $0<a<b$ thì $a^2<b^2$.
+\bt{68} Chứng minh $|x-y|\ge|x|-|y|$. \textit{Gợi ý:} Dùng bất đẳng thức tam giác với $a=x-y$, $b=y$.
+\bt{69} Chứng minh tổng, hiệu và tích của các số hữu tỉ là các số hữu tỉ.
+\bt{70} (a) Tổng của hai số vô tỉ có luôn là số vô tỉ không?
+\par (b) Tích của hai số vô tỉ có luôn là số vô tỉ không?
+
+\end{document}
