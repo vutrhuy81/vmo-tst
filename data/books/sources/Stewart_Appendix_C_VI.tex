@@ -1,0 +1,197 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục C — Đồ thị của phương trình bậc hai}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục C}\fancyhead[R]{\small Đồ thị của phương trình bậc hai}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\Large\bfseries Phụ lục C}\end{center}
+\section*{Đồ thị của phương trình bậc hai}
+Trong Phụ lục B, ta đã thấy phương trình bậc nhất, hay phương trình tuyến tính, $Ax+By+C=0$ biểu diễn một đường thẳng. Trong phụ lục này, ta xét các phương trình bậc hai như
+\[x^2+y^2=1,\qquad y=x^2+1,\qquad\frac{x^2}{9}+\frac{y^2}{4}=1,\qquad x^2-y^2=1,\]
+lần lượt biểu diễn đường tròn, parabol, ellipse và hyperbol.
+
+Đồ thị của một phương trình như vậy theo $x$, $y$ là tập tất cả các điểm $(x,y)$ thỏa mãn phương trình; nó cho một biểu diễn trực quan của phương trình. Ngược lại, cho một đường cong trong mặt phẳng $xy$, ta có thể cần tìm phương trình biểu diễn đường cong đó, nghĩa là phương trình được thỏa mãn bởi tọa độ các điểm trên đường cong và không bởi điểm nào khác. Đây là nửa còn lại của nguyên lý cơ bản của hình học giải tích do Descartes và Fermat phát biểu: nếu một đường cong hình học có thể biểu diễn bằng phương trình đại số thì có thể dùng các quy tắc đại số để phân tích bài toán hình học.
+
+\subsection*{Đường tròn}
+Để minh họa loại bài toán này, ta tìm phương trình đường tròn có bán kính $r$ và tâm $(h,k)$. Theo định nghĩa, đường tròn là tập tất cả các điểm $P(x,y)$ cách tâm $C(h,k)$ một khoảng $r$ (Hình 1). Vậy $P$ nằm trên đường tròn khi và chỉ khi $|PC|=r$. Từ công thức khoảng cách,
+\[\sqrt{(x-h)^2+(y-k)^2}=r.\]
+Bình phương hai vế, được phương trình tương đương
+\[(x-h)^2+(y-k)^2=r^2,\]
+chính là phương trình cần tìm.
+\fig[.38]{fig01}{Hình 1. Đường tròn tâm $C(h,k)$, bán kính $r$.}
+\noindent\textbf{1. Phương trình đường tròn.} Đường tròn tâm $(h,k)$, bán kính $r$, có phương trình
+\[(x-h)^2+(y-k)^2=r^2.\]
+Đặc biệt, nếu tâm là gốc tọa độ $(0,0)$ thì phương trình là $x^2+y^2=r^2$.
+
+\ex{1} Tìm phương trình đường tròn có bán kính $3$, tâm $(2,-5)$.
+\sol Từ Phương trình 1 với $r=3$, $h=2$, $k=-5$, ta được
+\[(x-2)^2+(y+5)^2=9.\]
+\ex{2} Phác họa đồ thị phương trình $x^2+y^2+2x-6y+7=0$ bằng cách trước hết chứng minh nó biểu diễn một đường tròn, sau đó tìm tâm và bán kính.
+\sol Trước hết nhóm các hạng theo $x$, $y$:
+\[(x^2+2x)+(y^2-6y)=-7.\]
+Sau đó hoàn thành bình phương trong mỗi nhóm bằng cách cộng các hằng số thích hợp (bình phương của nửa hệ số của $x$, $y$) vào hai vế:
+\[(x^2+2x+1)+(y^2-6y+9)=-7+1+9,\]
+hay
+\[(x+1)^2+(y-3)^2=3.\]
+So sánh với phương trình chuẩn của đường tròn (1), ta có $h=-1$, $k=3$, $r=\sqrt3$. Vậy phương trình đã cho biểu diễn đường tròn tâm $(-1,3)$, bán kính $\sqrt3$, như Hình 2.
+\fig[.40]{fig02}{Hình 2. $x^2+y^2+2x-6y+7=0$.}
+
+\subsection*{Parabol}
+Các tính chất hình học của parabol được ôn lại trong Mục 10.5. Ở đây, ta xem parabol là đồ thị của phương trình dạng $y=ax^2+bx+c$.
+\Needspace{25\baselineskip}\ex{3} Vẽ đồ thị parabol $y=x^2$.
+\sol Lập bảng giá trị, biểu diễn các điểm rồi nối bằng một đường cong trơn để được đồ thị trong Hình 3.
+\begin{longtable}{cc}\toprule
+$x$&$y=x^2$\\\midrule
+$0$&$0$\\
+$\pm\frac12$&$\frac14$\\
+$\pm1$&$1$\\
+$\pm2$&$4$\\
+$\pm3$&$9$\\\bottomrule
+\end{longtable}
+\fig[.38]{fig03}{Hình 3. Đồ thị $y=x^2$.}
+Hình 4 cho các parabol $y=ax^2$ với những giá trị khác nhau của $a$. Trong mỗi trường hợp, \textit{đỉnh} --- điểm tại đó parabol đổi hướng --- là gốc tọa độ. Parabol $y=ax^2$ mở lên trên nếu $a>0$, mở xuống dưới nếu $a<0$ (Hình 5).
+\fig[.40]{fig04}{Hình 4. Các parabol $y=ax^2$.}
+\fig[.86]{fig05}{Hình 5. (a) $a>0$: mở lên; (b) $a<0$: mở xuống.}
+Nếu $(x,y)$ thỏa mãn $y=ax^2$ thì $(-x,y)$ cũng thỏa mãn. Điều này tương ứng với việc phản xạ nửa bên phải của đồ thị qua trục $y$ sẽ thu được nửa bên trái. Ta nói đồ thị \textit{đối xứng qua trục $y$}.
+
+\noindent\textbf{Đồ thị của một phương trình đối xứng qua trục $y$ nếu phương trình không đổi khi thay $x$ bằng $-x$.}
+
+Đổi chỗ $x$, $y$ trong phương trình $y=ax^2$, ta được $x=ay^2$, cũng biểu diễn một parabol. Đổi chỗ $x$, $y$ tương ứng với phản xạ qua đường chéo $y=x$. Parabol $x=ay^2$ mở sang phải nếu $a>0$, mở sang trái nếu $a<0$ (Hình 6). Lúc này parabol đối xứng qua trục $x$, vì nếu $(x,y)$ thỏa mãn $x=ay^2$ thì $(x,-y)$ cũng thỏa mãn.
+\fig[.80]{fig06}{Hình 6. (a) $x=ay^2$, $a>0$; (b) $x=ay^2$, $a<0$.}
+\noindent\textbf{Đồ thị của một phương trình đối xứng qua trục $x$ nếu phương trình không đổi khi thay $y$ bằng $-y$.}
+
+\ex{4} Phác họa miền giới hạn bởi parabol $x=y^2$ và đường thẳng $y=x-2$.
+\sol Trước hết tìm giao điểm bằng cách giải đồng thời hai phương trình. Thay $x=y+2$ vào $x=y^2$, được $y+2=y^2$, suy ra
+\[0=y^2-y-2=(y-2)(y+1).\]
+Vậy $y=2$ hoặc $y=-1$. Các giao điểm là $(4,2)$, $(1,-1)$. Vẽ đường thẳng $y=x-2$ qua hai điểm này. Sau đó, dựa vào Hình 6(a), phác họa parabol $x=y^2$ đi qua $(4,2)$, $(1,-1)$. Miền giới hạn bởi hai đường là miền hữu hạn có biên là các đường ấy, như Hình 7.
+\fig[.40]{fig07}{Hình 7. Miền giới hạn bởi $x=y^2$ và $y=x-2$.}
+
+\subsection*{Ellipse}
+Đường cong có phương trình
+\[\frac{x^2}{a^2}+\frac{y^2}{b^2}=1,\tag{2}\]
+trong đó $a$, $b$ là các số dương, được gọi là \textit{ellipse ở vị trí chuẩn}. Các tính chất hình học của ellipse được xét trong Mục 10.5. Phương trình (2) không đổi khi thay $x$ bằng $-x$ hoặc $y$ bằng $-y$, nên ellipse đối xứng qua cả hai trục. Để hỗ trợ việc phác họa, ta tìm các giao điểm với trục tọa độ.
+
+\noindent\textbf{Các hoành độ giao điểm} của đồ thị với trục $x$ là hoành độ của những điểm mà đồ thị cắt trục $x$. Ta tìm chúng bằng cách đặt $y=0$ trong phương trình đồ thị.
+
+\noindent\textbf{Các tung độ giao điểm} của đồ thị với trục $y$ là tung độ của những điểm mà đồ thị cắt trục $y$. Ta tìm chúng bằng cách đặt $x=0$.
+
+Đặt $y=0$ trong (2), được $x^2=a^2$, nên các hoành độ giao điểm là $\pm a$. Đặt $x=0$, được $y^2=b^2$, nên các tung độ giao điểm là $\pm b$. Kết hợp với tính đối xứng, ta phác họa ellipse như Hình 8. Nếu $a=b$, ellipse là đường tròn bán kính $a$.
+\fig[.43]{fig08}{Hình 8. Ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$.}
+\ex{5} Phác họa đồ thị $9x^2+16y^2=144$.
+\sol Chia hai vế cho $144$:
+\[\frac{x^2}{16}+\frac{y^2}{9}=1.\]
+Phương trình có dạng chuẩn của ellipse (2), với $a^2=16$, $b^2=9$, $a=4$, $b=3$. Các hoành độ giao điểm là $\pm4$, các tung độ giao điểm là $\pm3$. Đồ thị được phác họa trong Hình 9.
+\fig[.44]{fig09}{Hình 9. $9x^2+16y^2=144$.}
+
+\subsection*{Hyperbol}
+Đường cong có phương trình
+\[\frac{x^2}{a^2}-\frac{y^2}{b^2}=1\tag{3}\]
+được gọi là \textit{hyperbol ở vị trí chuẩn}. Phương trình (3) không đổi khi thay $x$ bằng $-x$ hoặc $y$ bằng $-y$, nên hyperbol đối xứng qua cả hai trục. Để tìm các hoành độ giao điểm, đặt $y=0$, được $x^2=a^2$, hay $x=\pm a$. Tuy nhiên, nếu đặt $x=0$ trong (3), ta được $y^2=-b^2$, không thể xảy ra, nên đồ thị không cắt trục $y$. Thật vậy, từ (3),
+\[\frac{x^2}{a^2}=1+\frac{y^2}{b^2}\ge1,\]
+suy ra $x^2\ge a^2$, nên $|x|=\sqrt{x^2}\ge a$. Do đó $x\ge a$ hoặc $x\le-a$. Nghĩa là hyperbol gồm hai phần, gọi là hai \textit{nhánh}, như Hình 10.
+\fig[.40]{fig10}{Hình 10. Hyperbol $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$.}
+Khi vẽ hyperbol, nên vẽ trước các \textit{đường tiệm cận} $y=(b/a)x$, $y=-(b/a)x$ như trong Hình 10. Hai nhánh tiến gần các đường tiệm cận, tức có thể đến gần các đường ấy tùy ý. Điều này liên quan đến khái niệm giới hạn được xét trong Chương 2 (xem thêm Bài 4.5.77).
+
+Đổi vai trò $x$, $y$, ta được phương trình
+\[\frac{y^2}{a^2}-\frac{x^2}{b^2}=1,\]
+cũng biểu diễn một hyperbol, như Hình 11.
+\fig[.40]{fig11}{Hình 11. Hyperbol $\dfrac{y^2}{a^2}-\dfrac{x^2}{b^2}=1$.}
+\ex{6} Phác họa đường cong $9x^2-4y^2=36$.
+\sol Chia hai vế cho $36$, được
+\[\frac{x^2}{4}-\frac{y^2}{9}=1,\]
+là dạng chuẩn của phương trình hyperbol (3). Vì $a^2=4$, các hoành độ giao điểm là $\pm2$. Vì $b^2=9$, ta có $b=3$, nên các tiệm cận là $y=\pm\frac32x$. Hyperbol được phác họa trong Hình 12.
+\fig[.43]{fig12}{Hình 12. Hyperbol $9x^2-4y^2=36$.}
+Nếu $b=a$, hyperbol có phương trình $x^2-y^2=a^2$ (hoặc $y^2-x^2=a^2$), được gọi là \textit{hyperbol đẳng phương} [Hình 13(a)]. Các tiệm cận $y=\pm x$ vuông góc nhau. Nếu quay hyperbol đẳng phương một góc $45^\circ$, các tiệm cận trở thành trục $x$, trục $y$; có thể chứng minh phương trình mới là $xy=k$, với $k$ là hằng số [Hình 13(b)].
+\fig[.78]{fig13}{Hình 13. Hyperbol đẳng phương: (a) $x^2-y^2=a^2$; (b) $xy=k$, $k>0$.}
+
+\subsection*{Các đường conic tịnh tiến}
+Nhắc lại rằng đường tròn tâm tại gốc tọa độ, bán kính $r$, có phương trình $x^2+y^2=r^2$; nếu tâm là $(h,k)$, phương trình trở thành
+\[(x-h)^2+(y-k)^2=r^2.\]
+Tương tự, nếu tịnh tiến ellipse
+\[\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\tag{4}\]
+để tâm trở thành $(h,k)$, phương trình mới là
+\[\frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1.\tag{5}\]
+Xem Hình 14.
+\fig[.94]{fig14}{Hình 14. Tịnh tiến ellipse để tâm từ $(0,0)$ đến $(h,k)$.}
+Chú ý rằng ta đã thay $x$ bằng $x-h$, $y$ bằng $y-k$ trong (4) để được (5). Cũng dùng cách ấy để tịnh tiến parabol $y=ax^2$, đưa đỉnh từ gốc tọa độ đến $(h,k)$ như Hình 15. Thay $x$ bằng $x-h$, $y$ bằng $y-k$, ta được phương trình mới
+\[y-k=a(x-h)^2\qquad\text{hay}\qquad y=a(x-h)^2+k.\]
+\fig[.75]{fig15}{Hình 15. Tịnh tiến parabol $y=ax^2$.}
+\ex{7} Phác họa đồ thị phương trình $y=2x^2-4x+1$.
+\sol Trước hết hoàn thành bình phương:
+\[y=2(x^2-2x)+1=2(x-1)^2-1.\]
+Dạng này cho thấy phương trình biểu diễn parabol thu được bằng cách tịnh tiến $y=2x^2$ để đỉnh đến điểm $(1,-1)$. Đồ thị được phác họa trong Hình 16.
+\fig[.38]{fig16}{Hình 16. $y=2x^2-4x+1$.}
+\ex{8} Phác họa đường cong $x=1-y^2$.
+\sol Bắt đầu từ parabol $x=-y^2$ (như Hình 6 với $a=-1$), rồi tịnh tiến sang phải một đơn vị để được đồ thị $x=1-y^2$ (Hình 17).
+\fig[.81]{fig17}{Hình 17. (a) $x=-y^2$; (b) $x=1-y^2$.}
+
+\clearpage
+\section*{Bài tập Phụ lục C}
+\group{1–4} Tìm phương trình đường tròn thỏa mãn các điều kiện đã cho.
+\bt{1} Tâm $(3,-1)$, bán kính $5$.
+\bt{2} Tâm $(-2,-8)$, bán kính $10$.
+\bt{3} Tâm tại gốc tọa độ, đi qua $(4,7)$.
+\bt{4} Tâm $(-1,5)$, đi qua $(-4,-6)$.
+\group{5–9} Chứng minh phương trình biểu diễn một đường tròn, rồi tìm tâm và bán kính.
+\bt{5} $x^2+y^2-4x+10y+13=0$.
+\bt{6} $x^2+y^2+6y+2=0$.
+\bt{7} $x^2+y^2+x=0$.
+\bt{8} $16x^2+16y^2+8x+32y+1=0$.
+\bt{9} $2x^2+2y^2-x+y=1$.
+\bt{10} Với điều kiện nào của các hệ số $a$, $b$, $c$, phương trình $x^2+y^2+ax+by+c=0$ biểu diễn một đường tròn? Khi điều kiện ấy được thỏa mãn, hãy tìm tâm và bán kính.
+\group{11–32} Xác định loại đường cong và phác họa đồ thị. Không lập các điểm để vẽ. Chỉ dùng các đồ thị chuẩn trong Hình 5, 6, 8, 10, 11 và tịnh tiến nếu cần.
+\bt{11} $y=-x^2$.
+\bt{12} $y^2-x^2=1$.
+\bt{13} $x^2+4y^2=16$.
+\bt{14} $x=-2y^2$.
+\bt{15} $16x^2-25y^2=400$.
+\bt{16} $25x^2+4y^2=100$.
+\bt{17} $4x^2+y^2=1$.
+\bt{18} $y=x^2+2$.
+\bt{19} $x=y^2-1$.
+\bt{20} $9x^2-25y^2=225$.
+\bt{21} $9y^2-x^2=9$.
+\bt{22} $2x^2+5y^2=10$.
+\bt{23} $xy=4$.
+\bt{24} $y=x^2+2x$.
+\bt{25} $9(x-1)^2+4(y-2)^2=36$.
+\bt{26} $16x^2+9y^2-36y=108$.
+\bt{27} $y=x^2-6x+13$.
+\bt{28} $x^2-y^2-4x+3=0$.
+\bt{29} $x=4-y^2$.
+\bt{30} $y^2-2x+6y+5=0$.
+\bt{31} $x^2+4y^2-6x+5=0$.
+\bt{32} $4x^2+9y^2-16x+54y+61=0$.
+\group{33–34} Phác họa miền giới hạn bởi các đường cong.
+\bt{33} $y=3x$, $y=x^2$.
+\bt{34} $y=4-x^2$, $x-2y=2$.
+\bt{35} Tìm phương trình parabol có đỉnh $(1,-1)$, đi qua $(-1,3)$ và $(3,3)$.
+\bt{36} Tìm phương trình ellipse có tâm tại gốc tọa độ, đi qua $(1,-10\sqrt2/3)$ và $(-2,5\sqrt5/3)$.
+\group{37–40} Phác họa đồ thị của tập hợp.
+\bt{37} $\{(x,y)\mid x^2+y^2\le1\}$.
+\bt{38} $\{(x,y)\mid x^2+y^2>4\}$.
+\bt{39} $\{(x,y)\mid y\ge x^2-1\}$.
+\bt{40} $\{(x,y)\mid x^2+4y^2\le4\}$.
+
+\end{document}
