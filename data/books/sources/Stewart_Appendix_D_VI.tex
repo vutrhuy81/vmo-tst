@@ -1,0 +1,338 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục D — Lượng giác}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục D}\fancyhead[R]{\small Lượng giác}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\Large\bfseries Phụ lục D}\end{center}
+\section*{Lượng giác}
+\subsection*{Góc}
+Góc có thể đo bằng độ hoặc radian (viết tắt là rad). Một vòng quay trọn vẹn ứng với $360^\circ$, cũng bằng $2\pi$ rad. Do đó
+\[\pi\text{ rad}=180^\circ,\tag{1}\]
+và
+\[1\text{ rad}=\left(\frac{180}{\pi}\right)^\circ\approx57.3^\circ,\qquad1^\circ=\frac{\pi}{180}\text{ rad}\approx0.017\text{ rad}.\tag{2}\]
+\ex{1} (a) Tìm số đo radian của $60^\circ$. (b) Đổi $5\pi/4$ rad sang độ.
+\sol (a) Từ (1) hoặc (2), khi đổi từ độ sang radian, ta nhân với $\pi/180$. Vì vậy
+\[60^\circ=60\left(\frac\pi{180}\right)=\frac\pi3\text{ rad}.\]
+(b) Khi đổi từ radian sang độ, nhân với $180/\pi$. Do đó
+\[\frac{5\pi}{4}\text{ rad}=\frac{5\pi}{4}\left(\frac{180}{\pi}\right)=225^\circ.\]
+Trong giải tích, ta dùng radian để đo góc, trừ khi có chỉ dẫn khác. Bảng sau cho sự tương ứng giữa số đo độ và số đo radian của một số góc thường gặp.
+\Needspace{7\baselineskip}
+{\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{cccccccccccc}\toprule
+Độ&$0^\circ$&$30^\circ$&$45^\circ$&$60^\circ$&$90^\circ$&$120^\circ$&$135^\circ$&$150^\circ$&$180^\circ$&$270^\circ$&$360^\circ$\\\midrule
+Radian&$0$&$\frac\pi6$&$\frac\pi4$&$\frac\pi3$&$\frac\pi2$&$\frac{2\pi}3$&$\frac{3\pi}4$&$\frac{5\pi}6$&$\pi$&$\frac{3\pi}2$&$2\pi$\\\bottomrule
+\end{longtable}}
+Hình 1 biểu diễn một hình quạt tròn có góc ở tâm $\theta$, bán kính $r$, chắn cung dài $a$. Vì độ dài cung tỉ lệ với số đo góc, còn cả đường tròn có chu vi $2\pi r$ và góc ở tâm $2\pi$, nên
+\[\frac\theta{2\pi}=\frac a{2\pi r}.\]
+Giải theo $\theta$ và $a$, được
+\[\theta=\frac ar,\qquad a=r\theta.\tag{3}\]
+Nhớ rằng (3) chỉ đúng khi $\theta$ đo bằng radian.
+\fig[.28]{fig01}{Hình 1. Góc ở tâm $\theta$ chắn cung dài $a$.}
+Đặc biệt, đặt $a=r$ trong (3), ta thấy góc $1$ rad là góc ở tâm chắn một cung có độ dài bằng bán kính đường tròn (Hình 2).
+\fig[.26]{fig02}{Hình 2. Góc $1$ radian.}
+\ex{2} (a) Đường tròn bán kính $5$ cm: cung dài $6$ cm chắn góc ở tâm bằng bao nhiêu?
+\par (b) Đường tròn bán kính $3$ cm: cung chắn bởi góc ở tâm $3\pi/8$ rad dài bao nhiêu?
+\sol (a) Dùng (3) với $a=6$, $r=5$, được $\theta=6/5=1.2$ rad.
+\par (b) Với $r=3$ cm, $\theta=3\pi/8$ rad,
+\[a=r\theta=3\left(\frac{3\pi}{8}\right)=\frac{9\pi}{8}\text{ cm}.\]
+Một góc ở \textit{vị trí chuẩn} khi đỉnh đặt tại gốc tọa độ và cạnh đầu nằm trên nửa trục $x$ dương (Hình 3). Góc dương được tạo bởi phép quay cạnh đầu ngược chiều kim đồng hồ đến khi trùng với cạnh cuối. Tương tự, góc âm được tạo bởi phép quay cùng chiều kim đồng hồ (Hình 4).
+\fig[.42]{fig03}{Hình 3. $\theta>0$; cạnh đầu và cạnh cuối của góc.}
+\fig[.36]{fig04}{Hình 4. $\theta<0$.}
+Hình 5 cho một số góc ở vị trí chuẩn. Các góc khác nhau có thể có cùng cạnh cuối. Chẳng hạn, $3\pi/4$, $-5\pi/4$, $11\pi/4$ có cùng cạnh đầu và cạnh cuối vì
+\[\frac{3\pi}{4}-2\pi=-\frac{5\pi}{4},\qquad\frac{3\pi}{4}+2\pi=\frac{11\pi}{4},\]
+và $2\pi$ rad biểu thị một vòng quay trọn vẹn.
+\fig[.96]{fig05}{Hình 5. Các góc ở vị trí chuẩn.}
+
+\subsection*{Các hàm lượng giác}
+Với góc nhọn $\theta$, sáu hàm lượng giác được định nghĩa bằng các tỉ số độ dài các cạnh của tam giác vuông (Hình 6):
+\[\begin{aligned}\sin\theta&=\frac{\text{cạnh đối}}{\text{cạnh huyền}},\qquad\csc\theta=\frac{\text{cạnh huyền}}{\text{cạnh đối}},\\\cos\theta&=\frac{\text{cạnh kề}}{\text{cạnh huyền}},\qquad\sec\theta=\frac{\text{cạnh huyền}}{\text{cạnh kề}},\\\tan\theta&=\frac{\text{cạnh đối}}{\text{cạnh kề}},\qquad\cot\theta=\frac{\text{cạnh kề}}{\text{cạnh đối}}.\end{aligned}\tag{4}\]
+\fig[.38]{fig06}{Hình 6. Cạnh đối, cạnh kề và cạnh huyền đối với góc $\theta$.}
+Định nghĩa này không áp dụng cho góc tù hoặc góc âm. Vì thế, với góc $\theta$ bất kỳ ở vị trí chuẩn, lấy điểm $P(x,y)$ bất kỳ khác gốc tọa độ trên cạnh cuối và đặt $r=|OP|$ như Hình 7. Khi đó định nghĩa:
+\[\begin{aligned}\sin\theta&=\frac yr,\qquad\csc\theta=\frac ry,\\\cos\theta&=\frac xr,\qquad\sec\theta=\frac rx,\\\tan\theta&=\frac yx,\qquad\cot\theta=\frac xy.\end{aligned}\tag{5}\]
+\fig[.34]{fig07}{Hình 7. Định nghĩa các hàm lượng giác cho góc bất kỳ.}
+Vì không có phép chia cho $0$, $\tan\theta$, $\sec\theta$ không xác định khi $x=0$; $\csc\theta$, $\cot\theta$ không xác định khi $y=0$. Các định nghĩa (4), (5) phù hợp với nhau khi $\theta$ là góc nhọn.
+
+Nếu đặt $r=1$ trong Định nghĩa 5 và vẽ đường tròn đơn vị tâm tại gốc tọa độ, với góc $\theta$ như Hình 8, thì tọa độ của $P$ là $(\cos\theta,\sin\theta)$.
+\fig[.37]{fig08}{Hình 8. Điểm $P(\cos\theta,\sin\theta)$ trên đường tròn đơn vị.}
+Nếu $\theta$ là một số, quy ước $\sin\theta$ là sin của góc có số đo radian bằng $\theta$. Ví dụ, $\sin3$ ứng với góc $3$ rad. Khi tìm giá trị gần đúng bằng máy tính, phải đặt chế độ radian, thu được
+\[\sin3\approx0.14112.\]
+Muốn tính sin của góc $3^\circ$, ta viết $\sin3^\circ$ và đặt máy ở chế độ độ:
+\[\sin3^\circ\approx0.05234.\]
+Có thể đọc các tỉ số lượng giác chính xác của một số góc từ các tam giác trong Hình 9. Chẳng hạn,
+\[\sin\frac\pi4=\frac1{\sqrt2},\qquad\sin\frac\pi6=\frac12,\qquad\sin\frac\pi3=\frac{\sqrt3}{2},\]
+\[\cos\frac\pi4=\frac1{\sqrt2},\qquad\cos\frac\pi6=\frac{\sqrt3}{2},\qquad\cos\frac\pi3=\frac12,\]
+\[\tan\frac\pi4=1,\qquad\tan\frac\pi6=\frac1{\sqrt3},\qquad\tan\frac\pi3=\sqrt3.\]
+\fig[.43]{fig09}{Hình 9. Các tam giác cho góc đặc biệt $\pi/4$, $\pi/6$, $\pi/3$.}
+Có thể nhớ dấu của các hàm lượng giác trong bốn góc phần tư bằng câu ``All Students Take Calculus'' trong Hình 10: góc phần tư I, tất cả các tỉ số dương; II, sin dương; III, tan dương; IV, cos dương.
+\fig[.40]{fig10}{Hình 10. Dấu của các hàm lượng giác trong bốn góc phần tư.}
+\ex{3} Tìm các tỉ số lượng giác chính xác của $\theta=2\pi/3$.
+\sol Hình 11 cho thấy $P(-1,\sqrt3)$ nằm trên cạnh cuối của góc. Vì thế, lấy $x=-1$, $y=\sqrt3$, $r=2$ trong các định nghĩa, được
+\[\sin\frac{2\pi}3=\frac{\sqrt3}{2},\qquad\cos\frac{2\pi}3=-\frac12,\qquad\tan\frac{2\pi}3=-\sqrt3,\]
+\[\csc\frac{2\pi}3=\frac2{\sqrt3},\qquad\sec\frac{2\pi}3=-2,\qquad\cot\frac{2\pi}3=-\frac1{\sqrt3}.\]
+\fig[.36]{fig11}{Hình 11. Góc $2\pi/3$.}
+Bảng sau cho một số giá trị của $\sin\theta$, $\cos\theta$, tìm bằng phương pháp của Ví dụ 3.
+\Needspace{10\baselineskip}
+{\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{cccccccccccc}\toprule
+$\theta$&$0$&$\frac\pi6$&$\frac\pi4$&$\frac\pi3$&$\frac\pi2$&$\frac{2\pi}3$&$\frac{3\pi}4$&$\frac{5\pi}6$&$\pi$&$\frac{3\pi}2$&$2\pi$\\\midrule
+$\sin\theta$&$0$&$\frac12$&$\frac1{\sqrt2}$&$\frac{\sqrt3}2$&$1$&$\frac{\sqrt3}2$&$\frac1{\sqrt2}$&$\frac12$&$0$&$-1$&$0$\\
+$\cos\theta$&$1$&$\frac{\sqrt3}2$&$\frac1{\sqrt2}$&$\frac12$&$0$&$-\frac12$&$-\frac1{\sqrt2}$&$-\frac{\sqrt3}2$&$-1$&$0$&$1$\\\bottomrule
+\end{longtable}}
+\ex{4} Biết $\cos\theta=2/5$, $0<\theta<\pi/2$, tìm năm hàm lượng giác còn lại của $\theta$.
+\sol Vì $\cos\theta=2/5$, có thể ghi cạnh huyền dài $5$, cạnh kề dài $2$ trong Hình 12. Gọi cạnh đối dài $x$; định lý Pythagore cho $x^2+4=25$, nên $x^2=21$, $x=\sqrt{21}$. Từ hình,
+\[\sin\theta=\frac{\sqrt{21}}5,\qquad\tan\theta=\frac{\sqrt{21}}2,\]
+\[\csc\theta=\frac5{\sqrt{21}},\qquad\sec\theta=\frac52,\qquad\cot\theta=\frac2{\sqrt{21}}.\]
+\fig[.24]{fig12}{Hình 12. Tam giác của Ví dụ 4.}
+\ex{5} Dùng máy tính tìm giá trị gần đúng của $x$ trong Hình 13.
+\sol Từ hình, $\tan40^\circ=16/x$. Do đó
+\[x=\frac{16}{\tan40^\circ}\approx19.07.\]
+\fig[.24]{fig13}{Hình 13. Tam giác của Ví dụ 5.}
+Nếu $\theta$ là góc nhọn, chiều cao tam giác trong Hình 14 là $h=b\sin\theta$, nên diện tích
+\[\mathcal A=\frac12(\text{đáy})(\text{chiều cao})=\frac12ab\sin\theta.\]
+\fig[.36]{fig14}{Hình 14. Chiều cao khi $\theta$ nhọn.}
+Nếu $\theta$ tù như Hình 15, $h=b\sin(\pi-\theta)=b\sin\theta$ (xem Bài 44). Vậy trong cả hai trường hợp, diện tích tam giác có hai cạnh dài $a$, $b$ và góc xen giữa $\theta$ là
+\[\mathcal A=\frac12ab\sin\theta.\tag{6}\]
+\fig[.42]{fig15}{Hình 15. Chiều cao khi $\theta$ tù.}
+\ex{6} Tìm diện tích tam giác đều có cạnh dài $a$.
+\sol Mỗi góc bằng $\pi/3$, xen giữa hai cạnh dài $a$, nên
+\[\mathcal A=\frac12a^2\sin\frac\pi3=\frac{\sqrt3}{4}a^2.\]
+
+\subsection*{Các đồng nhất thức lượng giác}
+Đồng nhất thức lượng giác là một quan hệ giữa các hàm lượng giác. Những đồng nhất thức cơ bản nhất sau đây là hệ quả trực tiếp của định nghĩa:
+\[\csc\theta=\frac1{\sin\theta},\qquad\sec\theta=\frac1{\cos\theta},\qquad\cot\theta=\frac1{\tan\theta},\]
+\[\tan\theta=\frac{\sin\theta}{\cos\theta},\qquad\cot\theta=\frac{\cos\theta}{\sin\theta}.\tag{7}\]
+Để có đồng nhất thức tiếp theo, trở lại Hình 7. Công thức khoảng cách (hay định lý Pythagore) cho $x^2+y^2=r^2$. Vì thế
+\[\sin^2\theta+\cos^2\theta=\frac{y^2}{r^2}+\frac{x^2}{r^2}=\frac{x^2+y^2}{r^2}=\frac{r^2}{r^2}=1.\]
+Ta đã chứng minh một trong những đồng nhất thức hữu ích nhất:
+\[\sin^2\theta+\cos^2\theta=1.\tag{8}\]
+Chia hai vế của (8) cho $\cos^2\theta$ và dùng (7), được
+\[\tan^2\theta+1=\sec^2\theta.\tag{9}\]
+Tương tự, chia cho $\sin^2\theta$, được
+\[1+\cot^2\theta=\csc^2\theta.\tag{10}\]
+Các đồng nhất thức
+\[\sin(-\theta)=-\sin\theta,\tag{11a}\]
+\[\cos(-\theta)=\cos\theta\tag{11b}\]
+cho thấy sin là hàm lẻ, cos là hàm chẵn. Có thể chứng minh dễ dàng bằng hình vẽ các góc $\theta$, $-\theta$ ở vị trí chuẩn (Bài 39). Hàm lẻ và hàm chẵn được xét trong Mục 1.1.
+
+Vì $\theta$, $\theta+2\pi$ có cùng cạnh cuối,
+\[\sin(\theta+2\pi)=\sin\theta,\qquad\cos(\theta+2\pi)=\cos\theta.\tag{12}\]
+Vậy sin và cos tuần hoàn với chu kỳ $2\pi$.
+
+Các đồng nhất thức còn lại đều là hệ quả của hai công thức cơ bản, gọi là \textit{công thức cộng}:
+\[\sin(x+y)=\sin x\cos y+\cos x\sin y,\tag{13a}\]
+\[\cos(x+y)=\cos x\cos y-\sin x\sin y.\tag{13b}\]
+Các Bài 89, 90, 91 phác thảo chứng minh. Thay $y$ bằng $-y$ rồi dùng (11a), (11b), ta có \textit{công thức trừ}:
+\[\sin(x-y)=\sin x\cos y-\cos x\sin y,\tag{14a}\]
+\[\cos(x-y)=\cos x\cos y+\sin x\sin y.\tag{14b}\]
+Chia các công thức trong (13) hoặc (14), được các công thức tương ứng cho $\tan(x\pm y)$:
+\[\tan(x+y)=\frac{\tan x+\tan y}{1-\tan x\tan y},\tag{15a}\]
+\[\tan(x-y)=\frac{\tan x-\tan y}{1+\tan x\tan y}.\tag{15b}\]
+Đặt $y=x$ trong (13), được \textit{công thức góc đôi}:
+\[\sin2x=2\sin x\cos x,\tag{16a}\]
+\[\cos2x=\cos^2x-\sin^2x.\tag{16b}\]
+Dùng $\sin^2x+\cos^2x=1$, ta được các dạng khác của công thức góc đôi cho cos:
+\[\cos2x=2\cos^2x-1,\tag{17a}\]
+\[\cos2x=1-2\sin^2x.\tag{17b}\]
+Giải theo $\cos^2x$, $\sin^2x$, ta có các \textit{công thức nửa góc}, hữu ích trong phép tính tích phân:
+\[\cos^2x=\frac{1+\cos2x}{2},\tag{18a}\]
+\[\sin^2x=\frac{1-\cos2x}{2}.\tag{18b}\]
+Cuối cùng là các \textit{công thức biến đổi tích thành tổng}, suy ra từ (13), (14):
+\[\sin x\cos y=\frac12[\sin(x+y)+\sin(x-y)],\tag{19a}\]
+\[\cos x\cos y=\frac12[\cos(x+y)+\cos(x-y)],\tag{19b}\]
+\[\sin x\sin y=\frac12[\cos(x-y)-\cos(x+y)].\tag{19c}\]
+Còn nhiều đồng nhất thức khác, nhưng những công thức trên được dùng thường xuyên nhất trong giải tích. Nếu quên một trong các công thức (14)–(19), hãy nhớ rằng tất cả đều có thể suy ra từ (13a), (13b).
+
+\ex{7} Tìm tất cả $x\in[0,2\pi]$ sao cho $\sin x=\sin2x$.
+\sol Dùng công thức góc đôi (16a), viết lại thành
+\[\sin x=2\sin x\cos x\qquad\text{hay}\qquad\sin x(1-2\cos x)=0.\]
+Có hai khả năng:
+\[\sin x=0\quad\Longrightarrow\quad x=0,\pi,2\pi,\]
+hoặc
+\[1-2\cos x=0\quad\Longrightarrow\quad\cos x=\frac12\quad\Longrightarrow\quad x=\frac\pi3,\frac{5\pi}3.\]
+Phương trình có năm nghiệm: $0$, $\pi/3$, $\pi$, $5\pi/3$, $2\pi$.
+
+\subsection*{Định lý sin và định lý cos}
+\textit{Định lý sin} phát biểu rằng trong mọi tam giác, độ dài các cạnh tỉ lệ với sin của các góc đối diện tương ứng. Dùng $A$, $B$, $C$ để chỉ các đỉnh cũng như các góc tại đỉnh, tùy ngữ cảnh; các cạnh đối diện tương ứng có độ dài $a$, $b$, $c$ như Hình 16.
+\fig[.30]{fig16}{Hình 16. Tam giác $ABC$ và các cạnh đối diện.}
+\noindent\textbf{Định lý sin.} Trong mọi tam giác $ABC$,
+\[\frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}.\]
+\textit{Chứng minh.} Theo (6), diện tích tam giác trong Hình 16 bằng $\frac12ab\sin C$. Cũng theo công thức ấy, diện tích bằng $\frac12ac\sin B$ và $\frac12bc\sin A$. Do đó
+\[\frac12bc\sin A=\frac12ac\sin B=\frac12ab\sin C.\]
+Nhân với $2/(abc)$, được định lý sin.\hfill$\square$
+
+\textit{Định lý cos} biểu diễn độ dài một cạnh theo hai cạnh còn lại và góc xen giữa.
+
+\noindent\textbf{Định lý cos.} Trong mọi tam giác $ABC$,
+\[a^2=b^2+c^2-2bc\cos A,\]
+\[b^2=a^2+c^2-2ac\cos B,\]
+\[c^2=a^2+b^2-2ab\cos C.\]
+\textit{Chứng minh.} Chứng minh công thức thứ nhất; hai công thức còn lại tương tự. Đặt tam giác trong mặt phẳng tọa độ với $A$ ở gốc như Hình 17. Các đỉnh $B$, $C$ lần lượt có tọa độ $(c,0)$, $(b\cos A,b\sin A)$. Hãy kiểm tra rằng các tọa độ vẫn có dạng này khi góc $A$ nhọn. Theo công thức khoảng cách,
+\[\begin{aligned}a^2&=(b\cos A-c)^2+(b\sin A-0)^2\\&=b^2\cos^2A-2bc\cos A+c^2+b^2\sin^2A\\&=b^2(\cos^2A+\sin^2A)-2bc\cos A+c^2\\&=b^2+c^2-2bc\cos A\qquad\text{(theo (8)).}\end{aligned}\]
+\fig[.40]{fig17}{Hình 17. Tam giác dùng trong chứng minh định lý cos.}
+Định lý cos còn dùng để chứng minh công thức diện tích sau, chỉ cần biết độ dài ba cạnh.
+
+\noindent\textbf{Công thức Heron.} Diện tích $\mathcal A$ của tam giác $ABC$ là
+\[\mathcal A=\sqrt{s(s-a)(s-b)(s-c)},\]
+trong đó $s=\frac12(a+b+c)$ là \textit{nửa chu vi}.
+
+\textit{Chứng minh.} Theo định lý cos,
+\[\begin{aligned}1+\cos C&=1+\frac{a^2+b^2-c^2}{2ab}=\frac{2ab+a^2+b^2-c^2}{2ab}\\&=\frac{(a+b)^2-c^2}{2ab}=\frac{(a+b+c)(a+b-c)}{2ab}.\end{aligned}\]
+Tương tự,
+\[1-\cos C=\frac{(c+a-b)(c-a+b)}{2ab}.\]
+Theo (6),
+\[\begin{aligned}\mathcal A^2&=\frac14a^2b^2\sin^2C=\frac14a^2b^2(1-\cos^2C)\\&=\frac14a^2b^2(1+\cos C)(1-\cos C)\\&=\frac14a^2b^2\frac{(a+b+c)(a+b-c)}{2ab}\frac{(c+a-b)(c-a+b)}{2ab}\\&=\frac{a+b+c}{2}\frac{a+b-c}{2}\frac{c+a-b}{2}\frac{c-a+b}{2}\\&=s(s-c)(s-b)(s-a).\end{aligned}\]
+Lấy căn bậc hai hai vế, được công thức Heron.\hfill$\square$
+
+\subsection*{Đồ thị các hàm lượng giác}
+Đồ thị $f(x)=\sin x$ trong Hình 18(a) được vẽ bằng cách biểu diễn các điểm với $0\le x\le2\pi$, rồi dùng tính tuần hoàn theo (12) để hoàn chỉnh. Các nghiệm của hàm sin là những bội nguyên của $\pi$:
+\[\sin x=0\qquad\text{khi }x=n\pi,\quad n\text{ là số nguyên}.\]
+Vì
+\[\cos x=\sin\left(x+\frac\pi2\right),\]
+có thể kiểm tra bằng (13a), đồ thị cos thu được bằng cách tịnh tiến đồ thị sin sang trái $\pi/2$ [Hình 18(b)]. Cả hai hàm có miền xác định $(-\infty,\infty)$ và miền giá trị $[-1,1]$. Vì vậy, với mọi $x$,
+\[-1\le\sin x\le1,\qquad-1\le\cos x\le1.\]
+\fig[.78]{fig18}{Hình 18. (a) $f(x)=\sin x$; (b) $g(x)=\cos x$.}
+Đồ thị bốn hàm lượng giác còn lại được cho trong Hình 19; miền xác định được thể hiện trên các đồ thị. Tan và cot có miền giá trị $(-\infty,\infty)$; csc và sec có miền giá trị $(-\infty,-1]\cup[1,\infty)$. Cả bốn đều tuần hoàn: tan, cot có chu kỳ $\pi$; csc, sec có chu kỳ $2\pi$.
+\fig[.94]{fig19}{Hình 19. (a) $y=\tan x$; (b) $y=\cot x$; (c) $y=\csc x$; (d) $y=\sec x$.}
+
+\clearpage
+\section*{Bài tập Phụ lục D}
+\group{1–6} Đổi từ độ sang radian.
+\bt{1} $210^\circ$.
+\bt{2} $300^\circ$.
+\bt{3} $9^\circ$.
+\bt{4} $-315^\circ$.
+\bt{5} $900^\circ$.
+\bt{6} $36^\circ$.
+\group{7–12} Đổi từ radian sang độ.
+\bt{7} $4\pi$.
+\bt{8} $-\frac{7\pi}{2}$.
+\bt{9} $\frac{5\pi}{12}$.
+\bt{10} $\frac{8\pi}{3}$.
+\bt{11} $-\frac{3\pi}{8}$.
+\bt{12} $5$.
+\bt{13} Tìm độ dài cung tròn chắn bởi góc $\pi/12$ rad nếu bán kính đường tròn là $36$ cm.
+\bt{14} Đường tròn có bán kính $10$ cm. Tìm độ dài cung chắn bởi góc ở tâm $72^\circ$.
+\bt{15} Đường tròn có bán kính $1.5$ m. Cung dài $1$ m chắn góc ở tâm bằng bao nhiêu?
+\bt{16} Tìm bán kính của hình quạt tròn có góc $3\pi/4$ và độ dài cung $6$ cm.
+\group{17–22} Vẽ góc có số đo đã cho ở vị trí chuẩn.
+\bt{17} $315^\circ$.
+\bt{18} $-150^\circ$.
+\bt{19} $-\frac{3\pi}{4}$ rad.
+\bt{20} $\frac{7\pi}{3}$ rad.
+\bt{21} $2$ rad.
+\bt{22} $-3$ rad.
+\group{23–28} Tìm các tỉ số lượng giác chính xác của góc có số đo radian đã cho.
+\bt{23} $\frac{3\pi}{4}$.
+\bt{24} $\frac{4\pi}{3}$.
+\bt{25} $\frac{9\pi}{2}$.
+\bt{26} $-5\pi$.
+\bt{27} $\frac{5\pi}{6}$.
+\bt{28} $\frac{11\pi}{4}$.
+\group{29–34} Tìm các tỉ số lượng giác còn lại.
+\bt{29} $\sin\theta=\frac35$, $0<\theta<\frac\pi2$.
+\bt{30} $\tan\alpha=2$, $0<\alpha<\frac\pi2$.
+\bt{31} $\sec\phi=-1.5$, $\frac\pi2<\phi<\pi$.
+\bt{32} $\cos x=-\frac13$, $\pi<x<\frac{3\pi}{2}$.
+\bt{33} $\cot\beta=3$, $\pi<\beta<2\pi$.
+\bt{34} $\csc\theta=-\frac43$, $\frac{3\pi}{2}<\theta<2\pi$.
+\group{35–38} Tìm độ dài cạnh ghi $x$, chính xác đến năm chữ số thập phân.
+\bt{35} Xem hình.
+\fig[.27]{ex35}{Hình Bài 35.}
+\bt{36} Xem hình.
+\fig[.25]{ex36}{Hình Bài 36.}
+\bt{37} Xem hình.
+\fig[.17]{ex37}{Hình Bài 37.}
+\bt{38} Xem hình.
+\fig[.30]{ex38}{Hình Bài 38.}
+\group{39–41} Chứng minh mỗi đẳng thức.
+\bt{39} (a) Đẳng thức (11a). (b) Đẳng thức (11b).
+\bt{40} (a) Đẳng thức (15a). (b) Đẳng thức (15b).
+\bt{41} (a) Đẳng thức (19a). (b) Đẳng thức (19b). (c) Đẳng thức (19c).
+\group{42–58} Chứng minh đồng nhất thức.
+\bt{42} $\cos(\frac\pi2-x)=\sin x$.
+\bt{43} $\sin(\frac\pi2+x)=\cos x$.
+\bt{44} $\sin(\pi-x)=\sin x$.
+\bt{45} $\sin\theta\cot\theta=\cos\theta$.
+\bt{46} $(\sin x+\cos x)^2=1+\sin2x$.
+\bt{47} $\sec y-\cos y=\tan y\sin y$.
+\bt{48} $\tan^2\alpha-\sin^2\alpha=\tan^2\alpha\sin^2\alpha$.
+\bt{49} $\cot^2\theta+\sec^2\theta=\tan^2\theta+\csc^2\theta$.
+\bt{50} $2\csc2t=\sec t\csc t$.
+\bt{51} $\tan2\theta=\dfrac{2\tan\theta}{1-\tan^2\theta}$.
+\bt{52} $\dfrac1{1-\sin\theta}+\dfrac1{1+\sin\theta}=2\sec^2\theta$.
+\bt{53} $\sin x\sin2x+\cos x\cos2x=\cos x$.
+\bt{54} $\sin^2x-\sin^2y=\sin(x+y)\sin(x-y)$.
+\bt{55} $\dfrac{\sin\phi}{1-\cos\phi}=\csc\phi+\cot\phi$.
+\bt{56} $\tan x+\tan y=\dfrac{\sin(x+y)}{\cos x\cos y}$.
+\bt{57} $\sin3\theta+\sin\theta=2\sin2\theta\cos\theta$.
+\bt{58} $\cos3\theta=4\cos^3\theta-3\cos\theta$.
+\group{59–64} Biết $\sin x=\frac13$, $\sec y=\frac54$, với $x$, $y$ nằm giữa $0$ và $\pi/2$, hãy tính giá trị biểu thức.
+\bt{59} $\sin(x+y)$.
+\bt{60} $\cos(x+y)$.
+\bt{61} $\cos(x-y)$.
+\bt{62} $\sin(x-y)$.
+\bt{63} $\sin2y$.
+\bt{64} $\cos2y$.
+\group{65–72} Tìm tất cả $x\in[0,2\pi]$ thỏa mãn phương trình.
+\bt{65} $2\cos x-1=0$.
+\bt{66} $3\cot^2x=1$.
+\bt{67} $2\sin^2x=1$.
+\bt{68} $|\tan x|=1$.
+\bt{69} $\sin2x=\cos x$.
+\bt{70} $2\cos x+\sin2x=0$.
+\bt{71} $\sin x=\tan x$.
+\bt{72} $2+\cos2x=3\cos x$.
+\group{73–76} Tìm tất cả $x\in[0,2\pi]$ thỏa mãn bất phương trình.
+\bt{73} $\sin x\le\frac12$.
+\bt{74} $2\cos x+1>0$.
+\bt{75} $-1<\tan x<1$.
+\bt{76} $\sin x>\cos x$.
+\bt{77} Trong tam giác $ABC$, $\angle A=50^\circ$, $\angle B=68^\circ$, $c=230$. Dùng định lý sin để tìm các cạnh và góc còn lại, chính xác đến hai chữ số thập phân.
+\bt{78} Trong tam giác $ABC$, $a=3.0$, $b=4.0$, $\angle C=53^\circ$. Dùng định lý cos để tìm $c$, chính xác đến hai chữ số thập phân.
+\bt{79} Để tìm khoảng cách $|AB|$ qua một vịnh nhỏ, chọn điểm $C$ như hình và ghi nhận các số đo:
+\[\angle C=103^\circ,\qquad|AC|=820\text{ m},\qquad|BC|=910\text{ m}.\]
+Dùng định lý cos để tìm khoảng cách cần xác định.
+\fig[.30]{ex79}{Hình Bài 79.}
+\bt{80} Trong tam giác $ABC$, $a=100$, $c=200$, $\angle B=160^\circ$. Tìm $b$ và $\angle A$, chính xác đến hai chữ số thập phân.
+\bt{81} Tìm diện tích tam giác $ABC$, chính xác đến năm chữ số thập phân, nếu
+\[|AB|=10\text{ cm},\qquad|BC|=3\text{ cm},\qquad\angle B=107^\circ.\]
+\bt{82} Trong tam giác $ABC$, $a=4$, $b=5$, $c=7$. Tìm diện tích tam giác.
+\group{83–88} Vẽ đồ thị hàm số bằng cách bắt đầu từ các đồ thị trong Hình 18, 19 và áp dụng các phép biến đổi trong Mục 1.3 khi thích hợp.
+\bt{83} $y=\cos(x-\frac\pi3)$.
+\bt{84} $y=\tan2x$.
+\bt{85} $y=\frac13\tan(x-\frac\pi2)$.
+\bt{86} $y=1+\sec x$.
+\bt{87} $y=|\sin x|$.
+\bt{88} $y=2+\sin(x+\frac\pi4)$.
+\bt{89} Dùng hình để chứng minh công thức trừ
+\[\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta.\]
+\textit{Gợi ý:} Tính $c^2$ theo hai cách (dùng định lý cos và công thức khoảng cách), rồi so sánh hai biểu thức.
+\fig[.44]{ex89}{Hình Bài 89.}
+\bt{90} Dùng công thức trong Bài 89 để chứng minh công thức cộng của cos (13b).
+\bt{91} Dùng công thức cộng của cos và các đồng nhất thức
+\[\cos(\frac\pi2-\theta)=\sin\theta,\qquad\sin(\frac\pi2-\theta)=\cos\theta\]
+để chứng minh công thức trừ (14a) của hàm sin.
+
+\end{document}
