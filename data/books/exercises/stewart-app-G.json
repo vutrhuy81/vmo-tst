@@ -1,0 +1,44 @@
+{
+  "exercises": [
+    {
+      "number": 1,
+      "content": "<p><strong>1.</strong></p>\n<p><strong>(a)</strong> Bằng cách so sánh diện tích, chứng tỏ rằng <span class=\"math display\">\\[\\frac13&lt;\\ln1.5&lt;\\frac5{12}.\\]</span> <strong>(b)</strong> Dùng quy tắc trung điểm với <span class=\"math inline\">\\(n=10\\)</span> để ước lượng <span class=\"math inline\">\\(\\ln1.5\\)</span>.</p>\n"
+    },
+    {
+      "number": 2,
+      "content": "<p><strong>2.</strong></p>\n<p>Xem Ví dụ 1.</p>\n<p><strong>(a)</strong> Tìm phương trình tiếp tuyến của đường cong <span class=\"math inline\">\\(y=1/t\\)</span> song song với cát tuyến <span class=\"math inline\">\\(AD\\)</span>.</p>\n<p><strong>(b)</strong> Dùng phần (a) để chứng tỏ <span class=\"math inline\">\\(\\ln2&gt;0.66\\)</span>.</p>\n<div class=\"center\">\n<p><img src=\"/api/data?resource=book_asset&amp;asset=stewart-app-G-1aaf4fa2/fig03.png\" alt=\"image\" /><br />\nHình 3. So sánh diện tích dưới đường cong với hình chữ nhật và hình thang.</p>\n</div>\n"
+    },
+    {
+      "number": 3,
+      "content": "<p><strong>3.</strong></p>\n<p>Bằng cách so sánh diện tích, chứng tỏ rằng <span class=\"math display\">\\[\\frac12+\\frac13+\\cdots+\\frac1n&lt;\\ln n&lt;1+\\frac12+\\frac13+\\cdots+\\frac1{n-1}.\\]</span></p>\n"
+    },
+    {
+      "number": 4,
+      "content": "<p><strong>4.</strong></p>\n<p><strong>(a)</strong> Bằng cách so sánh diện tích, chứng tỏ rằng <span class=\"math inline\">\\(\\ln2&lt;1&lt;\\ln3\\)</span>.</p>\n<p><strong>(b)</strong> Suy ra <span class=\"math inline\">\\(2&lt;e&lt;3\\)</span>.</p>\n"
+    },
+    {
+      "number": 5,
+      "content": "<p><strong>5.</strong></p>\n<p>Chứng minh quy tắc logarit thứ ba. [Gợi ý: Trước hết chứng tỏ hai vế của đẳng thức có cùng đạo hàm.]</p>\n"
+    },
+    {
+      "number": 6,
+      "content": "<p><strong>6.</strong></p>\n<p>Chứng minh quy tắc lũy thừa thứ hai của <span class=\"math inline\">\\(e^x\\)</span> [xem (11)].</p>\n"
+    },
+    {
+      "number": 7,
+      "content": "<p><strong>7.</strong></p>\n<p>Chứng minh quy tắc lũy thừa thứ ba của <span class=\"math inline\">\\(e^x\\)</span> [xem (11)].</p>\n"
+    },
+    {
+      "number": 8,
+      "content": "<p><strong>8.</strong></p>\n<p>Chứng minh quy tắc lũy thừa thứ hai [xem (15)].</p>\n"
+    },
+    {
+      "number": 9,
+      "content": "<p><strong>9.</strong></p>\n<p>Chứng minh quy tắc lũy thừa thứ tư [xem (15)].</p>\n"
+    },
+    {
+      "number": 10,
+      "content": "<p><strong>10.</strong></p>\n<p>Suy ra các quy tắc logarit sau từ (15): <span class=\"math display\">\\[\\text{(a)}\\quad\\log_b(xy)=\\log_bx+\\log_by\\]</span> <span class=\"math display\">\\[\\text{(b)}\\quad\\log_b(x/y)=\\log_bx-\\log_by\\]</span> <span class=\"math display\">\\[\\text{(c)}\\quad\\log_b(x^y)=y\\log_bx.\\]</span></p>\n"
+    }
+  ]
+}
