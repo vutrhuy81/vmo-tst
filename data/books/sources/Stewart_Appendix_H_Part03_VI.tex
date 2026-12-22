@@ -1,0 +1,531 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 3 — Đáp án các bài tập số lẻ — Chương 3}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 3}\fancyhead[R]{\small Đáp án Chương 3}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{Phụ lục H — Đáp án các bài tập số lẻ}
+\section*{Phần 3 — Chương 3}
+\subsection*{Bài tập 3.1 — Trang 181}
+\bt{1} (a) $e$ là số thỏa mãn
+\[\lim_{h\to0}\frac{e^h-1}{h}=1.\]
+(b) $0.99,1.03$; $2.7<e<2.8$.
+\bt{3} $g'(x)=4$.
+\bt{5} $f'(x)=75x^{74}-1$.
+\bt{7} $f'(t)=-2e^t$.
+\bt{9} $W'(v)=-5.4v^{-4}$.
+\bt{11} $f'(x)=\frac32x^{1/2}-3x^{-4}$.
+\bt{13} $s'(t)=-1/t^2-2/t^3$.
+\bt{15} $y'=2+1/(2\sqrt x)$.
+\bt{17} $g'(x)=-\frac12x^{-3/2}+\frac14x^{-3/4}$.
+\bt{19} $f'(x)=4x^3+9x^2$.
+\bt{21} $y'=3e^x-\frac43x^{-4/3}$.
+\bt{23} $f'(x)=3+2x$.
+\bt{25} $G'(r)=\frac32r^{-1/2}+\frac32r^{1/2}$.
+\bt{27} $j'(x)=2.4x^{1.4}$.
+\bt{29} $F'(z)=-2A/z^3-B/z^2$.
+\bt{31} $D'(t)=-3/(64t^4)-1/(4t^2)$.
+\bt{33} $P'(w)=3\sqrt w+\frac12w^{-1/2}-2w^{-3/2}$.
+\bt{35} $dy/dx=2tx+t^3$; $dy/dt=x^2+3t^2x$.
+\bt{37} $y=4x-1$.
+\bt{39} $y=\frac12x+2$.
+\bt{41} Tiếp tuyến: $y=2x+2$; pháp tuyến: $y=-\frac12x+2$.
+\bt{43} $y=3x-1$.
+\bt{45} $f'(x)=4x^3-6x^2+2x$.
+\bt{47} (a) Xem đồ thị; (c) $4x^3-9x^2-12x+7$.
+\fig[.44]{s31_47a}{Đồ thị Bài 47(a).}
+\fig[.47]{s31_47c}{Đồ thị Bài 47(c).}
+\bt{49} $f'(x)=0.005x^4-0.06x^2$, $f''(x)=0.02x^3-0.12x$.
+\bt{51} $f'(x)=2-\frac{15}4x^{-1/4}$, $f''(x)=\frac{15}{16}x^{-5/4}$.
+\bt{53} (a) $v(t)=3t^2-3$, $a(t)=6t$; (b) $12\ \mathrm{m/s^2}$; (c) $a(1)=6\ \mathrm{m/s^2}$.
+\bt{55} $1.718$; ở thời điểm 12 năm, chiều dài cá đang tăng với tốc độ $1.718$ inch/năm.
+\bt{57} (a) $V=5.3/P$; (b) $-0.00212$; tốc độ biến thiên tức thời của thể tích theo áp suất tại $25^\circ\mathrm C$; $\mathrm{m^3/kPa}$.
+\bt{59} $(-3,37)$, $(1,5)$.
+\bt{63} $y=3x-3$, $y=3x-7$.
+\bt{65} $y=-2x+3$.
+\bt{67} $(\pm2,4)$.
+\bt{71} $P(x)=x^2-x+3$.
+\bt{73} $y=\frac3{16}x^3-\frac94x+3$.
+\bt{75} Không.
+\fig[.78]{s31_75}{Các đồ thị Bài 75.}
+\bt{77} (a) Không khả vi tại $3$ hoặc $-3$.
+\[f'(x)=\begin{cases}2x&\text{nếu }|x|>3,\\-2x&\text{nếu }|x|<3.\end{cases}\]
+\fig[.78]{s31_77}{Các đồ thị Bài 77(b).}
+\bt{79} $y=2x^2-x$.
+\bt{81} $a=-1/2$, $b=2$.
+\bt{83} $-1/3$.
+\bt{85} $m=4$, $b=-4$.
+\bt{87} $1000$.
+\bt{89} $(0,-1/4)$.
+\bt{91} $3$; $1$.
+\subsection*{Bài tập 3.2 — Trang 189}
+\bt{1} $1-2x+6x^2-8x^3$.
+\bt{3} $y'=-24x^2+40x+6$.
+\bt{5} $y'=e^x(x^3+3x^2)$.
+\bt{7} $f'(x)=e^x(3x^2+x-5)$.
+\bt{9} $y'=(1-x)/e^x$.
+\bt{11} $g'(t)=-17/(5t+1)^2$.
+\bt{13} $f'(t)=(-10t^3-5)/(t^3-t-1)^2$.
+\bt{15} $y'=(3-2\sqrt s)/(2s^{5/2})$.
+\bt{17} $J'(u)=-(1/u^2+2/u^3+3/u^4)$.
+\bt{19} $H'(u)=2u-1$.
+\bt{21} $V'(t)=(3t+2e^t+4te^t)/(2\sqrt t)$.
+\bt{23} $y'=e^p(1+\frac32\sqrt p+p+p\sqrt p)$.
+\bt{25} $f'(t)=(-2t-3)/[3t^{2/3}(t-3)^2]$.
+\bt{27} $f'(x)=xe^x(x^3+2e^x)/(x^2+e^x)^2$.
+\bt{29} $f'(x)=2cx/(x^2+c)^2$.
+\bt{31} $e^x(x^2+2x)$; $e^x(x^2+4x+2)$.
+\bt{33} $(-x^2-1)/(x^2-1)^2$; $(2x^3+6x)/(x^2-1)^3$.
+\bt{35} $y=\frac34x-\frac14$.
+\bt{37} $y=-\frac13x+\frac56$; $y=3x-\frac52$.
+\bt{39} (a) $y=\frac12x+1$; (b) xem đồ thị.
+\fig[.46]{s32_39}{Đồ thị Bài 39(b).}
+\bt{41} (a) $e^x(x^3+3x^2-x-1)$; (b) xem đồ thị.
+\fig[.50]{s32_41}{Đồ thị Bài 41(b).}
+\bt{43} $1/4$.
+\bt{45} (a) $-16$; (b) $-20/9$; (c) $20$.
+\bt{47} $7$.
+\bt{49} $y=-2x+18$.
+\bt{51} (a) $3$; (b) $-7/12$.
+\bt{53} (a) $y'=xg'(x)+g(x)$; (b) $y'=[g(x)-xg'(x)]/[g(x)]^2$; (c) $y'=[xg'(x)-g(x)]/x^2$.
+\bt{55} Hai; $(-2\pm\sqrt3,\frac12(1\mp\sqrt3))$.
+\bt{57} $1$.
+\bt{59} $359.6$ triệu đô la/năm.
+\bt{61} $0.0021/(0.015+[S])^2$; tốc độ biến thiên của tốc độ phản ứng enzym theo nồng độ cơ chất $S$.
+\bt{63} (c) $3e^{3x}$.
+\bt{65}
+\[\begin{aligned}f'(x)&=(x^2+2x)e^x,\quad f''(x)=(x^2+4x+2)e^x,\\f'''(x)&=(x^2+6x+6)e^x,\quad f^{(4)}(x)=(x^2+8x+12)e^x,\\f^{(5)}(x)&=(x^2+10x+20)e^x;\\f^{(n)}(x)&=[x^2+2nx+n(n-1)]e^x.\end{aligned}\]
+\subsection*{Bài tập 3.3 — Trang 197}
+\bt{1} $f'(x)=3\cos x+2\sin x$.
+\bt{3} $y'=2x-\csc^2x$.
+\bt{5} $h'(\theta)=\theta(\theta\cos\theta+2\sin\theta)$.
+\bt{7} $y'=\sec\theta(\sec^2\theta+\tan^2\theta)$.
+\bt{9} $f'(\theta)=\theta\cos\theta-\cos^2\theta+\sin\theta+\sin^2\theta$.
+\bt{11} $H'(t)=-2\sin t\cos t$.
+\bt{13} $f'(\theta)=1/(1+\cos\theta)$.
+\bt{15} $y'=(2-\tan x+x\sec^2x)/(2-\tan x)^2$.
+\bt{17} $f'(w)=-2\sec w\tan w/(1-\sec w)^2$.
+\bt{19} $y'=[(t^2+t)\cos t+\sin t]/(1+t)^2$.
+\bt{21} $f'(\theta)=\frac12\sin2\theta+\theta\cos2\theta$.
+\bt{27} $y=x+1$.
+\bt{29} $y=-x+1$.
+\bt{31} (a) $y=2x$; (b) xem đồ thị.
+\fig[.43]{s33_31}{Đồ thị Bài 31(b).}
+\bt{33} (a) $\sec x\tan x-1$.
+\bt{35}
+\[\frac{\theta\cos\theta-\sin\theta}{\theta^2};\qquad\frac{-\theta^2\sin\theta-2\theta\cos\theta+2\sin\theta}{\theta^3}.\]
+\bt{37} (a) $f'(x)=(1+\tan x)/\sec x$; (b) $f'(x)=\cos x+\sin x$.
+\bt{39} $(2n+1)\pi\pm\pi/3$, $n$ là số nguyên.
+\bt{41} (a) $v(t)=8\cos t$, $a(t)=-8\sin t$; (b) $4\sqrt3,-4,-4\sqrt3$; sang trái.
+\bt{43} $5\ \mathrm{ft/rad}$.
+\bt{45} $5/3$.
+\bt{47} $3$.
+\bt{49} $0$.
+\bt{51} $2$.
+\bt{53} $-3/4$.
+\bt{55} $1/2$.
+\bt{57} $-1/4$.
+\bt{59} $-\sqrt2$.
+\bt{61} $-\cos x$.
+\bt{63} $A=-3/10$, $B=-1/10$.
+\bt{65} (a) $\sec^2x=1/\cos^2x$; (b) $\sec x\tan x=\sin x/\cos^2x$; (c) $\cos x-\sin x=(\cot x-1)/\csc x$.
+\bt{67} $1$.
+\subsection*{Bài tập 3.4 — Trang 206}
+\bt{1} $dy/dx=-12x^3(5-x^4)^2$.
+\bt{3} $dy/dx=-\sin x\cos(\cos x)$.
+\bt{5} $dy/dx=e^{\sqrt x}/(2\sqrt x)$.
+\bt{7} $f'(x)=10x(2x^3-5x^2+4)^4(3x-5)$.
+\bt{9} $f'(x)=5/(2\sqrt{5x+1})$.
+\bt{11} $g'(t)=-4/(2t+1)^3$.
+\bt{13} $f'(\theta)=-2\theta\sin(\theta^2)$.
+\bt{15} $g'(x)=e^{x^2-x}(2x-1)$.
+\bt{17} $y'=xe^{-3x}(2-3x)$.
+\bt{19} $f'(t)=e^{at}(b\cos bt+a\sin bt)$.
+\bt{21} $F'(x)=4(4x+5)^2(x^2-2x+5)^3(11x^2-4x+5)$.
+\bt{23} $y'=1/[2\sqrt x(\sqrt x+1)^{3/2}]$.
+\bt{25} $y'=\sec^2\theta\,e^{\tan\theta}$.
+\bt{27} $g'(u)=48u^2(u^3-1)^7/(u^3+1)^9$.
+\bt{29} $r'(t)=(\ln10)10^{2\sqrt t}/\sqrt t$.
+\bt{31} $H'(r)=-2(r^2-1)^2(r^2+3r+5)/(2r+1)^6$.
+\bt{33} $F'(t)=e^{t\sin2t}(2t\cos2t+\sin2t)$.
+\bt{35} $G'(x)=-C(\ln4)4^{C/x}/x^2$.
+\bt{37} $f'(x)=2x\sin x\sin(1-x^2)+\cos x\cos(1-x^2)$.
+\bt{39} $F'(t)=t\sec^2\sqrt{1+t^2}/\sqrt{1+t^2}$.
+\bt{41} $y'=4x\sin(x^2+1)\cos(x^2+1)$.
+\bt{43} $g'(x)=\dfrac{e^x}{(1+e^x)^2}\cos\left(\dfrac{e^x}{1+e^x}\right)$.
+\bt{45} $f'(t)=-\sec^2(\sec(\cos t))\sec(\cos t)\tan(\cos t)\sin t$.
+\bt{47} $f'(x)=4x\sin(x^2)\cos(x^2)e^{\sin^2(x^2)}$.
+\bt{49} $y'=-8x(\ln3)\sin(x^2)3^{\cos(x^2)}(3^{\cos(x^2)}-1)^3$.
+\bt{51}
+\[y'=-\frac{\pi\cos(\tan\pi x)\sec^2(\pi x)\sin(\sin(\tan\pi x))}{2\sqrt{\sin(\tan\pi x)}}.\]
+\bt{53} $y'=-3\cos3\theta\sin(\sin3\theta)$;
+\[y''=-9\cos^2(3\theta)\cos(\sin3\theta)+9\sin3\theta\sin(\sin3\theta).\]
+\bt{55} $y'=-\sin x/(2\sqrt{\cos x})$; $y''=-(1+\cos^2x)/(4(\cos x)^{3/2})$.
+\bt{57} $y=(\ln2)x+1$.
+\bt{59} $y=-x+\pi$.
+\bt{61} (a) $y=\frac12x+1$; (b) xem đồ thị.
+\fig[.52]{s34_61}{Đồ thị Bài 61(b).}
+\bt{63} (a) $f'(x)=(2-2x^2)/\sqrt{2-x^2}$.
+\bt{65} $(\pi/2+2n\pi,3)$, $(3\pi/2+2n\pi,-1)$, $n$ là số nguyên.
+\bt{67} $-4$.
+\bt{69} (a) $30$; (b) $36$.
+\bt{71} (a) $1/4$; (b) $-2$; (c) $-1/2$.
+\bt{73} $-1/(6\sqrt2)$.
+\bt{75} (a) $F'(x)=e^xf'(e^x)$; (b) $G'(x)=e^{f(x)}f'(x)$.
+\bt{77} $120$.
+\bt{79} $96$.
+\bt{83} $-250\cos2x$.
+\bt{85} $v(t)=\frac{5\pi}2\cos(10\pi t)\ \mathrm{cm/s}$.
+\bt{87} (a) $dB/dt=\frac{7\pi}{54}\cos(2\pi t/5.4)$; (b) $0.16$.
+\bt{89} $v(t)=2e^{-1.5t}(2\pi\cos2\pi t-1.5\sin2\pi t)$.
+\fig[.88]{s34_89}{Các đồ thị vị trí và vận tốc ở Bài 89.}
+\bt{91} (a) $0.00075\ (\mathrm{g/dL})/\mathrm{min}$; (b) $0.00030\ (\mathrm{g/dL})/\mathrm{min}$.
+\bt{93} $dv/dt$ là tốc độ biến thiên của vận tốc theo thời gian; $dv/ds$ là tốc độ biến thiên của vận tốc theo độ dịch chuyển.
+\subsection*{Bài tập 3.5 — Trang 214}
+\bt{1} (a) $y'=10x/(3y^2)$; (b) $y=\sqrt[3]{5x^2-7}$, $y'=10x/[3(5x^2-7)^{2/3}]$.
+\bt{3} (a) $y'=-\sqrt y/\sqrt x$; (b) $y=(1-\sqrt x)^2$, $y'=1-1/\sqrt x$.
+\bt{5} $y'=(2y-x)/(y-2x)$.
+\bt{7} $y'=-2x(2x^2+y^2)/[y(2x^2+3y)]$.
+\bt{9} $y'=x(x+2y)/(2x^2y+4xy^2+2y^3+x^2)$.
+\bt{11} $y'=(2-\cos x)/(3-\sin y)$.
+\bt{13} $y'=(-\cos(x+y)+\sin x)/(\cos(x+y)+\sin y)$.
+\bt{15} $y'=(-2x+y\sin x)/(\cos x-2y)$.
+\bt{17} $y'=-(2e^y+ye^x)/(2xe^y+e^x)$.
+\bt{19} $y'=(1-8x^3\sqrt{x+y})/(8y^3\sqrt{x+y}-1)$.
+\bt{21} $y'=y(y-e^{x/y})/(y^2-xe^{x/y})$.
+\bt{23} $-16/13$.
+\bt{25} $x'=(-2x^4y+x^3-6xy^2)/(4x^3y^2-3x^2y+2y^3)$.
+\bt{27} $y=x$.
+\bt{29} $y=x/\sqrt3+4$.
+\bt{31} $y=\frac34x-\frac12$.
+\bt{33} $y=x+1/2$.
+\bt{35} $y=-\frac9{13}x+\frac{40}{13}$.
+\bt{37} (a) $y=\frac92x-\frac52$; (b) xem đồ thị.
+\fig[.45]{s35_37}{Đồ thị Bài 37(b).}
+\bt{39} $-1/(4y^3)$.
+\bt{41} $(\cos^2y\cos x+\sin^2x\sin y)/\cos^3y$.
+\bt{43} $1/e^2$.
+\bt{45} (a) Tám; $x\approx0.42,1.58$.
+\fig[.43]{s35_45}{Đồ thị Bài 45(a).}
+(b) $y=-x+1$; $y=\frac13x+2$; (c) $1\mp\frac13\sqrt3$.
+\bt{47} $(\pm5\sqrt3/4,\pm5/4)$.
+\bt{49} $x_0x/a^2-y_0y/b^2=1$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{53}
+\fig[.43]{s35_53}{Đồ thị Bài 53.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{55}
+\fig[.45]{s35_55}{Đồ thị Bài 55.}
+\end{minipage}\par
+\bt{59} (a) $V^3(nb-V)/(PV^3-n^2aV+2n^3ab)$; (b) $\approx-4.04\ \mathrm{L/atm}$.
+\bt{61} $(\pm\sqrt3,0)$.
+\bt{63} $(-1,-1)$, $(1,1)$.
+\bt{65} $y'=y/(x+2y^3)$; $y'=1/(3y^2+1)$.
+\bt{67} $2$ đơn vị.
+\subsection*{Bài tập 3.6 — Trang 224}
+\bt{1} Công thức đạo hàm là đơn giản nhất.
+\bt{3} $f'(x)=(2x+3)/(x^2+3x+5)$.
+\bt{5} $f'(x)=\cos(\ln x)/x$.
+\bt{7} $f'(x)=-1/x$.
+\bt{9} $g'(x)=1/x-2$.
+\bt{11} $F'(t)=\ln t(\ln t\cos t+2\sin t/t)$.
+\bt{13} $y'=(2x+3)/[(x^2+3x)\ln8]$.
+\bt{15} $F'(s)=1/(s\ln s)$.
+\bt{17} $T'(z)=2^z[1/(z\ln2)+\ln z]$.
+\bt{19} $y'=-10x^4/(3-2x^5)$.
+\bt{21} $y'=x/(1+x)$.
+\bt{23} $h'(x)=e^{x^2}(2x^2+1)$.
+\bt{25} $y'=a/x^2-\ln b$.
+\bt{29} $y'=(2+\ln x)/(2\sqrt x)$; $y''=-\ln x/(4x\sqrt x)$.
+\bt{31} $y'=\tan x$; $y''=\sec^2x$.
+\bt{33}
+\[f'(x)=\frac{x-1-(x-1)\ln(x-1)}{(x-1)[1-\ln(x-1)]^2};\qquad(1,1+e)\cup(1+e,\infty).\]
+\bt{35} $f'(x)=2(x-1)/[x(x-2)]$; $(-\infty,0)\cup(2,\infty)$.
+\bt{37} $2$.
+\bt{39} $y=3x-9$.
+\bt{41} $\cos x+1/x$.
+\bt{43} $7$.
+\bt{45} $y'=(x^2+2)^2(x^4+4)^4[4x/(x^2+2)+16x^3/(x^4+4)]$.
+\bt{47} $y'=\sqrt{(x-1)/(x^4+1)}[1/(2x-2)-2x^3/(x^4+1)]$.
+\bt{49} $y'=x^x(1+\ln x)$.
+\bt{51} $y'=x^{\sin x}(\sin x/x+\ln x\cos x)$.
+\bt{53} $y'=(\cos x)^x(-x\tan x+\ln\cos x)$.
+\bt{55} $y'=2x^{\ln x}\ln x/x$.
+\bt{57} $y'=2x/(x^2+y^2-2y)$.
+\bt{59} $f^{(n)}(x)=(-1)^{n-1}(n-1)!/(x-1)^n$.
+\bt{63} $f'(x)=5/\sqrt{1-25x^2}$.
+\bt{65} $y'=1/(2x\sqrt{x-1})$.
+\bt{67} $y'=2\tan^{-1}x/(1+x^2)$.
+\bt{69} $h'(x)=\arcsin x/x+\ln x/\sqrt{1-x^2}$.
+\bt{71} $f'(z)=2ze^{\arcsin(z^2)}/\sqrt{1-z^4}$.
+\bt{73} $h'(t)=0$.
+\bt{75} $y'=\sin^{-1}x$.
+\bt{77} $y'=a/(x^2+a^2)+a/(x^2-a^2)$.
+\bt{79} $1-x\arcsin x/\sqrt{1-x^2}$.
+\bt{85} $1/2$.
+\subsection*{Bài tập 3.7 — Trang 235}
+\bt{1} (a) $3t^2-18t+24$; (b) $9\ \mathrm{ft/s}$; (c) $t=2,4$; (d) $0\le t<2$, $t>4$; (e) $44\ \mathrm{ft}$.
+\fig[.86]{s37_01f}{Sơ đồ chuyển động Bài 1(f).}
+(g) $6t-18$; $-12\ \mathrm{ft/s^2}$.
+\fig[.54]{s37_01h}{Các đồ thị Bài 1(h).}
+(i) Nhanh dần khi $2<t<3$ và $t>4$; chậm dần khi $0\le t<2$ và $3<t<4$.
+\bt{3} (a) $(\pi/2)\cos(\pi t/2)$; (b) $0\ \mathrm{ft/s}$; (c) $t=2n+1$, $n$ là số nguyên không âm; (d) $0<t<1$, $3<t<5$, $7<t<9$, và tiếp tục như vậy; (e) $6\ \mathrm{ft}$.
+\fig[.86]{s37_03f}{Sơ đồ chuyển động Bài 3(f).}
+(g) $-(\pi^2/4)\sin(\pi t/2)$; $-\pi^2/4\ \mathrm{ft/s^2}$.
+\fig[.47]{s37_03h}{Các đồ thị Bài 3(h).}
+(i) Nhanh dần khi $1<t<2$, $3<t<4$, $5<t<6$; chậm dần khi $0<t<1$, $2<t<3$, $4<t<5$.
+\bt{5} (a) Nhanh dần khi $0<t<1$ và $2<t<3$; chậm dần khi $1<t<2$.
+
+(b) Nhanh dần khi $1<t<2$ và $3<t<4$; chậm dần khi $0<t<1$ và $2<t<3$.
+\bt{7} Chuyển động tiến khi $0<t<5$; chuyển động lùi khi $7<t<8$; không chuyển động.
+\bt{9} (a) $4.9\ \mathrm{m/s}$; $-14.7\ \mathrm{m/s}$; (b) sau $2.5$ giây; (c) $32\frac58\ \mathrm m$; (d) $\approx5.08$ giây; (e) $\approx-25.3\ \mathrm{m/s}$.
+\bt{11} (a) $7.56\ \mathrm{m/s}$; (b) $\approx6.24\ \mathrm{m/s}$; $\approx-6.24\ \mathrm{m/s}$.
+\bt{13} (a) $30\ \mathrm{mm^2/mm}$; tốc độ tăng của diện tích theo độ dài cạnh khi $x$ đạt $15\ \mathrm{mm}$; (b) $\Delta A\approx2x\Delta x$.
+\bt{15} (a) (i) $5\pi$; (ii) $4.5\pi$; (iii) $4.1\pi$; (b) $4\pi$; (c) $\Delta A\approx2\pi r\Delta r$.
+\bt{17} (a) $8\pi\ \mathrm{ft^2/ft}$; (b) $16\pi\ \mathrm{ft^2/ft}$; (c) $24\pi\ \mathrm{ft^2/ft}$. Tốc độ tăng khi bán kính tăng.
+\bt{19} (a) $6\ \mathrm{kg/m}$; (b) $12\ \mathrm{kg/m}$; (c) $18\ \mathrm{kg/m}$; tại đầu bên phải; tại đầu bên trái.
+\bt{21} (a) $4.75\ \mathrm A$; (b) $5\ \mathrm A$; $t=2/3$ giây.
+\bt{25} (a) $dV/dP=-C/P^2$; (b) lúc ban đầu.
+\bt{27} $400(3^t)$; $\approx6850$ vi khuẩn/giờ.
+\bt{29} (a) $16$ triệu/năm; $78.5$ triệu/năm.
+
+(b) $P(t)=at^3+bt^2+ct+d$, với $a\approx-0.0002849$, $b\approx0.5224331$, $c\approx6.395641$, $d\approx1720.586$.
+
+(c) $P'(t)=3at^2+2bt+c$.
+
+(d) $14.16$ triệu/năm (nhỏ hơn); $71.72$ triệu/năm (nhỏ hơn).
+
+(e) $f'(t)=(1.43653\times10^9)(1.01395)^t\ln1.01395$.
+
+(f) $26.25$ triệu/năm (lớn hơn); $60.28$ triệu/năm (nhỏ hơn).
+
+(g) $P'(85)\approx76.24$ triệu/năm, $f'(85)=64.61$ triệu/năm.
+\bt{31} (a) $0.926\ \mathrm{cm/s}$; $0.694\ \mathrm{cm/s}$; $0$.
+
+(b) $0$; $-92.6\ (\mathrm{cm/s})/\mathrm{cm}$; $-185.2\ (\mathrm{cm/s})/\mathrm{cm}$.
+
+(c) Tại tâm; tại mép.
+\bt{33} (a) $C'(x)=3+0.02x+0.0006x^2$.
+
+(b) $11$ đô la/đôi; tốc độ biến thiên của chi phí khi đôi quần jean thứ 100 đang được sản xuất; chi phí của đôi thứ 101.
+
+(c) $11.07$ đô la.
+\bt{35} (a) $[xp'(x)-p(x)]/x^2$; năng suất trung bình tăng khi tuyển thêm công nhân.
+\bt{37}
+\[\frac{dt}{dc}=\frac{3\sqrt{9c^2-8c}+9c-4}{\sqrt{9c^2-8c}(3c+\sqrt{9c^2-8c})};\]
+tốc độ biến thiên của thời gian lọc máu cần thiết theo nồng độ urê ban đầu.
+\bt{39} $\approx-0.2436\ \mathrm{K/min}$.
+\bt{41} (a) $0$ và $0$; (b) $C=0$; (c) $(0,0)$, $(500,50)$; hai loài có thể cùng tồn tại.
+\bt{43} (a) $1/(D\ln2)$; giảm.
+
+(b) $-1/(W\ln2)$; độ khó giảm khi chiều rộng tăng; tăng.
+\subsection*{Bài tập 3.8 — Trang 245}
+\bt{1} Khoảng $8.7$ triệu.
+\bt{3} (a) $50e^{1.9803t}$; (b) $\approx19{,}014$; (c) $\approx37{,}653$ tế bào/giờ; (d) $\approx4.30$ giờ.
+\bt{5} (a) $1508$ triệu, $1871$ triệu; (b) $2161$ triệu; (c) $3972$ triệu; chiến tranh trong nửa đầu thế kỷ, tuổi thọ tăng trong nửa sau.
+\bt{7} (a) $Ce^{-0.0005t}$; (b) $-2000\ln0.9\approx211$ giây.
+\bt{9} (a) $100\times2^{-t/30}\ \mathrm{mg}$; (b) $\approx9.92\ \mathrm{mg}$; (c) $\approx199.3$ năm.
+\bt{11} $\approx2500$ năm.
+\bt{13} Có; $12.5$ tỷ năm.
+\bt{15} (a) $\approx137^\circ\mathrm F$; (b) $\approx116$ phút.
+\bt{17} (a) $13.3^\circ\mathrm C$; (b) $\approx67.74$ phút.
+\bt{19} (a) $\approx64.5\ \mathrm{kPa}$; (b) $\approx39.9\ \mathrm{kPa}$.
+\bt{21} (a) (i) $4362.47$ đô la; (ii) $4364.11$; (iii) $4365.49$; (iv) $4365.70$; (v) $4365.76$; (vi) $4365.77$.
+
+(b) $dA/dt=0.0175A$, $A(0)=4000$.
+\subsection*{Bài tập 3.9 — Trang 251}
+\bt{1} (a) $dV/dt=3x^2\,dx/dt$; (b) $2700\ \mathrm{cm^3/s}$.
+\bt{3} $48\ \mathrm{cm^2/s}$.
+\bt{5} $128\pi\ \mathrm{cm^2/min}$.
+\bt{7} $3/(25\pi)\ \mathrm{m/min}$.
+\bt{9} (a) $-3/8$; (b) $8/3$.
+\bt{11} $\approx-0.764\ \mathrm{lb/s}$.
+\bt{13} (a) Độ cao máy bay là $1$ dặm, tốc độ là $500$ dặm/giờ.
+
+(b) Tốc độ tăng khoảng cách từ máy bay đến trạm khi máy bay cách trạm $2$ dặm.
+\fig[.35]{s39_13}{Sơ đồ Bài 13(c).}
+(d) $y^2=x^2+1$; (e) $250\sqrt3\approx433$ dặm/giờ.
+\bt{15} (a) Chiều cao cột $15\ \mathrm{ft}$, chiều cao người $6\ \mathrm{ft}$, tốc độ người $5\ \mathrm{ft/s}$.
+
+(b) Tốc độ chuyển động của đầu bóng người khi người cách cột $40\ \mathrm{ft}$.
+\fig[.40]{s39_15}{Sơ đồ Bài 15(c).}
+(d) $15/6=(x+y)/y$; (e) $25/3\ \mathrm{ft/s}$.
+\bt{17} $65$ dặm/giờ.
+\bt{19} $837/\sqrt{8674}\approx8.99\ \mathrm{ft/s}$.
+\bt{21} $-1.6\ \mathrm{cm/min}$.
+\bt{23} $9.8\ \mathrm{m/s}$.
+\bt{25} $(10{,}000+800{,}000\pi/9)\approx2.89\times10^5\ \mathrm{cm^3/min}$.
+\bt{27} $10/3\ \mathrm{cm/min}$.
+\bt{29} $6/(5\pi)\approx0.38\ \mathrm{ft/min}$.
+\bt{31} $150\sqrt3\ \mathrm{cm^2/min}$.
+\bt{33} $\approx-20.3\ \mathrm{m/s}$.
+\bt{35} $-1/2\ \mathrm{rad/s}$.
+\bt{37} $80\ \mathrm{cm^3/min}$.
+\bt{39} $107/810\approx0.132\ \mathrm{V/s}$.
+\bt{41} $\approx52.9$ dặm/giờ.
+\bt{43} $\sqrt7\pi/21\approx0.396\ \mathrm{m/min}$.
+\bt{45} (a) $360\ \mathrm{ft/s}$; (b) $0.096\ \mathrm{rad/s}$.
+\bt{47} $10\pi/9\ \mathrm{km/min}$.
+\bt{49} $1650/\sqrt{31}\approx296\ \mathrm{km/h}$.
+\bt{51} $7\sqrt{15}/4\approx6.78\ \mathrm{m/s}$.
+\subsection*{Bài tập 3.10 — Trang 258}
+\bt{1} $L(x)=16x+23$.
+\bt{3} $L(x)=x/12+4/3$.
+\bt{5} $\sqrt{1-x}\approx1-x/2$; $\sqrt{0.9}\approx0.95$, $\sqrt{0.99}\approx0.995$.
+\fig[.48]{s310_05}{Đồ thị Bài 5.}
+\bt{7} $-0.731<x<0.731$.
+\bt{9} $-0.368<x<0.677$.
+\bt{11} $dy=5e^{5x}\,dx$.
+\bt{13} $dy=-du/(1+3u)^2$.
+\bt{15} $dy=(3-2x)\,dx/(x^2-3x)^2$.
+\bt{17} $dy=\cot\theta\,d\theta$.
+\bt{19} (a) $dy=\frac1{10}e^{x/10}\,dx$; (b) $0.01$.
+\bt{21} (a) $dy=x\,dx/\sqrt{3+x^2}$; (b) $-0.05$.
+\bt{23} $\Delta y=1.25$, $dy=1$.
+\fig[.52]{s310_23}{Đồ thị Bài 23.}
+\bt{25} $\Delta y\approx0.34$, $dy=0.4$.
+\fig[.48]{s310_25}{Đồ thị Bài 25.}
+\bt{27} $\Delta y\approx0.1655$, $dy=0.15$; $\Delta y\approx0.0306$, $dy=0.03$; có.
+\bt{29} $\Delta y\approx-0.012539$, $dy=-0.0125$; $\Delta y\approx-0.002502$, $dy=-0.0025$; có.
+\bt{31} $15.968$.
+\bt{33} $10.003$.
+\bt{35} $1.1$.
+\bt{41} (a) $270\ \mathrm{cm^3}$, $0.01$, $1\%$; (b) $36\ \mathrm{cm^2}$, $0.006$, $0.6\%$.
+\bt{43} (a) $84/\pi\approx27\ \mathrm{cm^2}$; $1/84\approx0.012=1.2\%$.
+
+(b) $1764/\pi^2\approx179\ \mathrm{cm^3}$; $1/56\approx0.018=1.8\%$.
+\bt{45} (a) $2\pi rh\Delta r$; (b) $\pi(\Delta r)^2h$.
+\bt{51} (a) $4.8,5.2$; (b) quá lớn.
+\subsection*{Bài tập 3.11 — Trang 266}
+\bt{1} (a) $0$; (b) $1$.
+\bt{3} (a) $13/5$; (b) $\frac12(e^5+e^{-5})\approx74.20995$.
+\bt{5} (a) $1$; (b) $0$.
+\bt{7} $\frac{13}2e^x-\frac32e^{-x}$.
+\bt{9} $(x^2-1)/(2x)$.
+\bt{25} $\sech x=3/5$, $\sinh x=4/3$, $\csch x=3/4$, $\tanh x=4/5$, $\coth x=5/4$.
+\bt{27} (a) $1$; (b) $-1$; (c) $\infty$; (d) $-\infty$; (e) $0$; (f) $1$; (g) $\infty$; (h) $-\infty$; (i) $0$; (j) $1/2$.
+\bt{35} $f'(x)=3\sinh3x$.
+\bt{37} $h'(x)=2x\cosh(x^2)$.
+\bt{39} $G'(t)=(t^2+1)/(2t^2)$.
+\bt{41} $f'(x)=\sech^2\sqrt x/(2\sqrt x)$.
+\bt{43} $y'=\sech^3x-\sech x\tanh^2x$.
+\bt{45} $g'(t)=\coth\sqrt{t^2+1}-\dfrac{t^2}{\sqrt{t^2+1}}\csch^2\sqrt{t^2+1}$.
+\bt{47} $f'(x)=-2/\sqrt{1+4x^2}$.
+\bt{49} $y'=\sec\theta$.
+\bt{51} $G'(u)=1/\sqrt{1+u^2}$.
+\bt{53} $y'=\sinh^{-1}(x/3)$.
+\bt{59} (a) $0.3572$; (b) $70.34^\circ$.
+\bt{61} (a) $1176\ \mathrm N$; $164.50\ \mathrm m$; (b) $120\ \mathrm m$; $164.13\ \mathrm m$.
+\bt{63} (b) $y=2\sinh3x-4\cosh3x$.
+\bt{65} $(\ln(1+\sqrt2),\sqrt2)$.
+\subsection*{Ôn tập Chương 3 — Trang 269}
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+\bt{1} Đúng.
+\bt{3} Đúng.
+\bt{5} Sai.
+\bt{7} Sai.
+\bt{9} Đúng.
+\bt{11} Đúng.
+\bt{13} Đúng.
+\bt{15} Đúng.
+\subsubsection*{Bài tập}
+\bt{1} $4x^7(x+1)^3(3x+2)$.
+\bt{3} $\frac32\sqrt x-1/(2\sqrt x)-1/\sqrt{x^3}$.
+\bt{5} $x(\pi x\cos\pi x+2\sin\pi x)$.
+\bt{7} $8t^3/(t^4+1)^2$.
+\bt{9} $(1+\ln x)/(x\ln x)$.
+\bt{11} $(\cos\sqrt x-\sqrt x\sin\sqrt x)/(2\sqrt x)$.
+\bt{13} $-e^{1/x}(1+2x)/x^4$.
+\bt{15} $(2xy-\cos y)/(1-x\sin y-x^2)$.
+\bt{17} $1/[2\sqrt{\arctan x}(1+x^2)]$.
+\bt{19} $\dfrac{1-t^2}{(1+t^2)^2}\sec^2\left(\dfrac{t}{1+t^2}\right)$.
+\bt{21} $3^{x\ln x}(\ln3)(1+\ln x)$.
+\bt{23} $-(x-1)^{-2}$.
+\bt{25} $(2x-y\cos(xy))/(x\cos(xy)+1)$.
+\bt{27} $2/[(1+2x)\ln5]$.
+\bt{29} $\cot x-\sin x\cos x$.
+\bt{31} $4x/(1+16x^2)+\tan^{-1}(4x)$.
+\bt{33} $5\sec5x$.
+\bt{35} $-6x\csc^2(3x^2+5)$.
+\bt{37} $\cos(\tan\sqrt{1+x^3})\sec^2\sqrt{1+x^3}\cdot3x^2/(2\sqrt{1+x^3})$.
+\bt{39} $-5/(x^2+1)$.
+\bt{41} $\tan^{-1}x$.
+\bt{43} $2\cos\theta\tan(\sin\theta)\sec^2(\sin\theta)$.
+\bt{45} $(2-x)^4(3x^2-55x-52)/[2\sqrt{x+1}(x+3)^8]$.
+\bt{47} $2x^2\cosh(x^2)+\sinh(x^2)$.
+\bt{49} $3\tanh3x$.
+\bt{51} $\cosh x/\sqrt{\sinh^2x-1}$.
+\bt{53} $-3\sin(e^{\sqrt{\tan3x}})e^{\sqrt{\tan3x}}\sec^2(3x)/(2\sqrt{\tan3x})$.
+\bt{55} $-4/27$.
+\bt{57} $-5x^4/y^{11}$.
+\bt{61} $y=2\sqrt3x+1-\pi\sqrt3/3$.
+\bt{63} $y=2x+1$.
+\bt{65} $y=-x+2$; $y=x+2$.
+\bt{67} (a) $(10-3x)/(2\sqrt{5-x})$; (b) $y=\frac74x+\frac14$, $y=-2x+8$; (c) xem đồ thị.
+\fig[.52]{rev_67}{Đồ thị Bài 67(c), Ôn tập Chương 3.}
+\bt{69} $(\pi/4,\sqrt2)$, $(5\pi/4,-\sqrt2)$.
+\bt{73} (a) $4$; (b) $6$; (c) $7/9$; (d) $12$.
+\bt{75} $x^2g'(x)+2xg(x)$.
+\bt{77} $2g(x)g'(x)$.
+\bt{79} $g'(e^x)e^x$.
+\bt{81} $g'(x)/g(x)$.
+\bt{83} $[f'(x)[g(x)]^2+g'(x)[f(x)]^2]/[f(x)+g(x)]^2$.
+\bt{85} $f'(g(\sin4x))g'(\sin4x)(\cos4x)(4)$.
+\bt{87} $(-3,0)$.
+\bt{89} $y=-\frac23x^2+\frac{14}3x$.
+\bt{91}
+\[v(t)=-Ae^{-ct}[\omega\sin(\omega t+\delta)+c\cos(\omega t+\delta)],\]
+\[a(t)=Ae^{-ct}[(c^2-\omega^2)\cos(\omega t+\delta)+2c\omega\sin(\omega t+\delta)].\]
+\bt{93} (a) $v(t)=3t^2-12$; $a(t)=6t$; (b) $t>2$; $0\le t<2$; (c) $-3$; (d) $20$.
+\fig[.48]{rev_93}{Đồ thị Bài 93(d): position — vị trí.}
+(e) $t>2$; $0<t<2$.
+\bt{95} $4\ \mathrm{kg/m}$.
+\bt{97} (a) $200(3.24)^t$; (b) $\approx22{,}040$; (c) $\approx25{,}910$ tế bào/giờ; (d) $(\ln50)/(\ln3.24)\approx3.33$ giờ.
+\bt{99} (a) $C_0e^{-kt}$; (b) $\approx100$ giờ.
+\bt{101} $4/3\ \mathrm{cm^2/min}$.
+\bt{103} $13\ \mathrm{ft/s}$.
+\bt{105} $400\ \mathrm{ft/h}$.
+\bt{107} (a) $L(x)=1+x$; $\sqrt[3]{1+3x}\approx1+x$; $\sqrt[3]{1.03}\approx1.01$; (b) $-0.235<x<0.401$.
+\bt{109} $12+3\pi/2\approx16.7\ \mathrm{cm^2}$.
+\bt{111} $\left[\frac d{dx}\sqrt[4]x\right]_{x=16}=1/32$.
+\bt{113} $1/4$.
+\bt{115} $1/(8x^2)$.
+\subsection*{Bài toán nâng cao — Problems Plus — Trang 275}
+\bt{1} $(\pm\sqrt3/2,1/4)$.
+\bt{5} $3\sqrt2$.
+\bt{11} $(0,5/4)$.
+\bt{13} Ba đường thẳng; $(0,2)$; $(4\sqrt2/3,2/3)$ và $(2\sqrt2/3,10/3)$; $(-4\sqrt2/3,2/3)$ và $(-2\sqrt2/3,10/3)$.
+\bt{15} (a) $4\pi\sqrt3/\sqrt{11}\ \mathrm{rad/s}$; (b) $40(\cos\theta+\sqrt{8+\cos^2\theta})\ \mathrm{cm}$;
+\[\text{(c)}\quad-480\pi\sin\theta\left(1+\frac{\cos\theta}{\sqrt{8+\cos^2\theta}}\right)\ \mathrm{cm/s}.\]
+\bt{19} $x_T\in(3,\infty)$, $y_T\in(2,\infty)$, $x_N\in(0,5/3)$, $y_N\in(-5/2,0)$.
+\bt{21} (b) (i) $53^\circ$ (hoặc $127^\circ$); (ii) $63^\circ$ (hoặc $117^\circ$).
+\bt{23} $R$ tiến tới trung điểm của bán kính $AO$.
+\bt{25} $-\sin\alpha$.
+\bt{27} $2\sqrt e$.
+\bt{31} $(1,-2)$, $(-1,0)$.
+\bt{33} $\sqrt{29}/58$.
+\bt{35} $2+375\pi/128\approx11.204\ \mathrm{cm^3/min}$.
+
+\end{document}
