@@ -1,0 +1,188 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục E — Ký hiệu tổng sigma}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục E}\fancyhead[R]{\small Ký hiệu tổng sigma}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{Phụ lục E}
+\section*{Ký hiệu tổng sigma}
+Một cách thuận tiện để viết các tổng là dùng chữ cái Hy Lạp $\Sigma$ (sigma viết hoa, tương ứng với chữ $S$). Cách viết này được gọi là \textbf{ký hiệu tổng sigma}.
+
+\subsection*{1. Định nghĩa}
+Nếu $a_m,a_{m+1},\ldots,a_n$ là các số thực và $m,n$ là các số nguyên sao cho $m\le n$, thì
+\[\sum_{i=m}^{n}a_i=a_m+a_{m+1}+a_{m+2}+\cdots+a_{n-1}+a_n.\]
+\fig[.34]{sigma}{Cách đọc ký hiệu: lấy tổng; bắt đầu với $i=m$ và kết thúc với $i=n$.}
+Với ký hiệu hàm số, Định nghĩa 1 có thể viết thành
+\[\sum_{i=m}^{n}f(i)=f(m)+f(m+1)+f(m+2)+\cdots+f(n-1)+f(n).\]
+Như vậy, ký hiệu $\sum_{i=m}^{n}a_i$ chỉ một phép lấy tổng trong đó chữ $i$ (gọi là \textbf{chỉ số lấy tổng}) nhận các giá trị nguyên liên tiếp từ $m$ đến $n$, tức là $m,m+1,\ldots,n$. Cũng có thể dùng các chữ khác làm chỉ số lấy tổng.
+\ex{1}
+\[\text{(a)}\quad\sum_{i=1}^{4}i^2=1^2+2^2+3^2+4^2=30\]
+\[\text{(b)}\quad\sum_{i=3}^{n}i=3+4+5+\cdots+(n-1)+n\]
+\[\text{(c)}\quad\sum_{j=0}^{5}2^j=2^0+2^1+2^2+2^3+2^4+2^5=63\]
+\[\text{(d)}\quad\sum_{k=1}^{n}\frac1k=1+\frac12+\frac13+\cdots+\frac1n\]
+\[\begin{aligned}\text{(e)}\quad\sum_{i=1}^{3}\frac{i-1}{i^2+3}&=\frac{1-1}{1^2+3}+\frac{2-1}{2^2+3}+\frac{3-1}{3^2+3}\\&=0+\frac17+\frac16=\frac{13}{42}\end{aligned}\]
+\[\text{(f)}\quad\sum_{i=1}^{4}2=2+2+2+2=8\]
+\ex{2} Viết tổng $2^3+3^3+\cdots+n^3$ bằng ký hiệu tổng sigma.
+\sol Không có cách viết duy nhất cho một tổng bằng ký hiệu tổng sigma. Ta có thể viết
+\[2^3+3^3+\cdots+n^3=\sum_{i=2}^{n}i^3\]
+hoặc
+\[2^3+3^3+\cdots+n^3=\sum_{j=1}^{n-1}(j+1)^3\]
+hoặc
+\[2^3+3^3+\cdots+n^3=\sum_{k=0}^{n-2}(k+2)^3.\]
+Định lý sau đưa ra ba quy tắc đơn giản khi làm việc với ký hiệu tổng sigma.
+\subsection*{2. Định lý}
+Nếu $c$ là một hằng số bất kỳ (nghĩa là không phụ thuộc vào $i$), thì
+\[\text{(a)}\quad\sum_{i=m}^{n}ca_i=c\sum_{i=m}^{n}a_i\]
+\[\text{(b)}\quad\sum_{i=m}^{n}(a_i+b_i)=\sum_{i=m}^{n}a_i+\sum_{i=m}^{n}b_i\]
+\[\text{(c)}\quad\sum_{i=m}^{n}(a_i-b_i)=\sum_{i=m}^{n}a_i-\sum_{i=m}^{n}b_i.\]
+\textit{Chứng minh.} Để thấy các quy tắc này đúng, chỉ cần viết hai vế ở dạng khai triển. Quy tắc (a) chính là tính chất phân phối của các số thực:
+\[ca_m+ca_{m+1}+\cdots+ca_n=c(a_m+a_{m+1}+\cdots+a_n).\]
+Quy tắc (b) suy ra từ các tính chất kết hợp và giao hoán:
+\[\begin{aligned}&(a_m+b_m)+(a_{m+1}+b_{m+1})+\cdots+(a_n+b_n)\\&\qquad=(a_m+a_{m+1}+\cdots+a_n)+(b_m+b_{m+1}+\cdots+b_n).\end{aligned}\]
+Quy tắc (c) được chứng minh tương tự.
+\ex{3} Tính $\displaystyle\sum_{i=1}^{n}1$.
+\sol
+\[\sum_{i=1}^{n}1=\underbrace{1+1+\cdots+1}_{n\text{ số hạng}}=n.\]
+\ex{4} Chứng minh công thức tính tổng của $n$ số nguyên dương đầu tiên:
+\[\sum_{i=1}^{n}i=1+2+3+\cdots+n=\frac{n(n+1)}2.\]
+\sol Có thể chứng minh công thức này bằng quy nạp toán học hoặc bằng phương pháp sau, được nhà toán học Đức Karl Friedrich Gauss (1777–1855) sử dụng khi ông mới mười tuổi.
+
+\textit{Ghi chú.} Quy nạp toán học được trình bày trong phần Nguyên tắc giải bài toán, sau Chương 1.
+
+Viết tổng $S$ hai lần, một lần theo thứ tự thông thường và một lần theo thứ tự ngược lại:
+\[\begin{aligned}S&=1+2+3+\cdots+(n-1)+n\\S&=n+(n-1)+(n-2)+\cdots+2+1.\end{aligned}\]
+Cộng từng cột theo chiều dọc, ta được
+\[2S=(n+1)+(n+1)+(n+1)+\cdots+(n+1)+(n+1)+(n+1).\]
+Vế phải có $n$ số hạng, mỗi số hạng bằng $n+1$, nên
+\[2S=n(n+1)\qquad\text{hay}\qquad S=\frac{n(n+1)}2.\]
+\ex{5} Chứng minh công thức tính tổng bình phương của $n$ số nguyên dương đầu tiên:
+\[\sum_{i=1}^{n}i^2=1^2+2^2+3^2+\cdots+n^2=\frac{n(n+1)(2n+1)}6.\]
+\textit{Lời giải 1.} Gọi $S$ là tổng cần tính. Ta bắt đầu với \textbf{tổng rút gọn} (còn gọi là tổng triệt tiêu):
+\[\begin{aligned}\sum_{i=1}^{n}[(1+i)^3-i^3]&=(2^3-1^3)+(3^3-2^3)+(4^3-3^3)\\&\quad+\cdots+[(n+1)^3-n^3]\\&=(n+1)^3-1^3=n^3+3n^2+3n.\end{aligned}\]
+\textit{Ghi chú.} Phần lớn các số hạng triệt tiêu từng đôi một.
+
+Mặt khác, dùng Định lý 2 cùng các Ví dụ 3 và 4, ta có
+\[\begin{aligned}\sum_{i=1}^{n}[(1+i)^3-i^3]&=\sum_{i=1}^{n}[3i^2+3i+1]\\&=3\sum_{i=1}^{n}i^2+3\sum_{i=1}^{n}i+\sum_{i=1}^{n}1\\&=3S+3\frac{n(n+1)}2+n\\&=3S+\frac32n^2+\frac52n.\end{aligned}\]
+Do đó
+\[n^3+3n^2+3n=3S+\frac32n^2+\frac52n.\]
+Giải phương trình này theo $S$, ta được
+\[3S=n^3+\frac32n^2+\frac12n\]
+\[S=\frac{2n^3+3n^2+n}{6}=\frac{n(n+1)(2n+1)}6.\]
+\textit{Lời giải 2.} Gọi $S_n$ là mệnh đề đã cho.
+
+\textbf{1.} $S_1$ đúng vì $\displaystyle1^2=\frac{1(1+1)(2\cdot1+1)}6$.
+
+\textbf{2.} Giả sử $S_k$ đúng, nghĩa là
+\[1^2+2^2+3^2+\cdots+k^2=\frac{k(k+1)(2k+1)}6.\]
+Khi đó
+\[\begin{aligned}1^2+2^2+3^2+\cdots+(k+1)^2&=(1^2+2^2+3^2+\cdots+k^2)+(k+1)^2\\&=\frac{k(k+1)(2k+1)}6+(k+1)^2\\&=\frac{(k+1)[k(2k+1)+6(k+1)]}6\\&=\frac{(k+1)(2k^2+7k+6)}6\\&=\frac{(k+1)(k+2)(2k+3)}6\\&=\frac{(k+1)[(k+1)+1][2(k+1)+1]}6.\end{aligned}\]
+Vậy $S_{k+1}$ đúng. Theo nguyên lý quy nạp toán học, $S_n$ đúng với mọi $n$.
+\Needspace{12\baselineskip}
+\subsection*{Nguyên lý quy nạp toán học}
+Gọi $S_n$ là một mệnh đề phụ thuộc vào số nguyên dương $n$. Giả sử rằng
+
+\textbf{1.} $S_1$ đúng.
+
+\textbf{2.} Nếu $S_k$ đúng thì $S_{k+1}$ đúng.
+
+Khi đó $S_n$ đúng với mọi số nguyên dương $n$.
+
+Ta tập hợp kết quả của các Ví dụ 3, 4 và 5 cùng với một kết quả tương tự cho lập phương (xem các Bài tập 37–40) trong Định lý 3. Những công thức này cần dùng để tính diện tích và tích phân ở Chương 5.
+\subsection*{3. Định lý}
+Cho $c$ là một hằng số và $n$ là một số nguyên dương.
+\[\text{(a)}\quad\sum_{i=1}^{n}1=n\]
+\[\text{(b)}\quad\sum_{i=1}^{n}c=nc\]
+\[\text{(c)}\quad\sum_{i=1}^{n}i=\frac{n(n+1)}2\]
+\[\text{(d)}\quad\sum_{i=1}^{n}i^2=\frac{n(n+1)(2n+1)}6\]
+\[\text{(e)}\quad\sum_{i=1}^{n}i^3=\left[\frac{n(n+1)}2\right]^2.\]
+\ex{6} Tính $\displaystyle\sum_{i=1}^{n}i(4i^2-3)$.
+\sol Dùng các Định lý 2 và 3, ta có
+\[\begin{aligned}\sum_{i=1}^{n}i(4i^2-3)&=\sum_{i=1}^{n}(4i^3-3i)=4\sum_{i=1}^{n}i^3-3\sum_{i=1}^{n}i\\&=4\left[\frac{n(n+1)}2\right]^2-3\frac{n(n+1)}2\\&=\frac{n(n+1)[2n(n+1)-3]}2\\&=\frac{n(n+1)(2n^2+2n-3)}2.\end{aligned}\]
+\ex{7} Tìm \[\lim_{n\to\infty}\sum_{i=1}^{n}\frac3n\left[\left(\frac in\right)^2+1\right].\]
+\sol
+\[\begin{aligned}\lim_{n\to\infty}\sum_{i=1}^{n}\frac3n\left[\left(\frac in\right)^2+1\right]&=\lim_{n\to\infty}\sum_{i=1}^{n}\left[\frac3{n^3}i^2+\frac3n\right]\\&=\lim_{n\to\infty}\left[\frac3{n^3}\sum_{i=1}^{n}i^2+\frac3n\sum_{i=1}^{n}1\right]\\&=\lim_{n\to\infty}\left[\frac3{n^3}\frac{n(n+1)(2n+1)}6+\frac3n\cdot n\right]\\&=\lim_{n\to\infty}\left[\frac12\cdot\frac nn\cdot\frac{n+1}n\cdot\frac{2n+1}n+3\right]\\&=\lim_{n\to\infty}\left[\frac12\cdot1\cdot\left(1+\frac1n\right)\cdot\left(2+\frac1n\right)+3\right]\\&=\frac12\cdot1\cdot1\cdot2+3=4.\end{aligned}\]
+\textit{Ghi chú.} Kiểu tính toán trong Ví dụ 7 xuất hiện ở Chương 5 khi tính diện tích.
+\newpage
+\section*{Bài tập Phụ lục E}
+\group{1–10} Viết tổng ở dạng khai triển.
+\bt{1} $\displaystyle\sum_{i=1}^{5}\sqrt i$.
+\bt{2} $\displaystyle\sum_{i=1}^{6}\frac1{i+1}$.
+\bt{3} $\displaystyle\sum_{i=4}^{6}3^i$.
+\bt{4} $\displaystyle\sum_{i=4}^{6}i^3$.
+\bt{5} $\displaystyle\sum_{k=0}^{4}\frac{2k-1}{2k+1}$.
+\bt{6} $\displaystyle\sum_{k=5}^{8}x^k$.
+\bt{7} $\displaystyle\sum_{i=1}^{n}i^{10}$.
+\bt{8} $\displaystyle\sum_{j=n}^{n+3}j^2$.
+\bt{9} $\displaystyle\sum_{j=0}^{n-1}(-1)^j$.
+\bt{10} $\displaystyle\sum_{i=1}^{n}f(x_i)\,\Delta x_i$.
+\group{11–20} Viết tổng bằng ký hiệu tổng sigma.
+\bt{11} $1+2+3+4+\cdots+10$.
+\bt{12} $\sqrt3+\sqrt4+\sqrt5+\sqrt6+\sqrt7$.
+\bt{13} $\displaystyle\frac12+\frac23+\frac34+\frac45+\cdots+\frac{19}{20}$.
+\bt{14} $\displaystyle\frac37+\frac48+\frac59+\frac6{10}+\cdots+\frac{23}{27}$.
+\bt{15} $2+4+6+8+\cdots+2n$.
+\bt{16} $1+3+5+7+\cdots+(2n-1)$.
+\bt{17} $1+2+4+8+16+32$.
+\bt{18} $\displaystyle\frac11+\frac14+\frac19+\frac1{16}+\frac1{25}+\frac1{36}$.
+\bt{19} $x+x^2+x^3+\cdots+x^n$.
+\bt{20} $1-x+x^2-x^3+\cdots+(-1)^nx^n$.
+\group{21–35} Tính giá trị của tổng.
+\bt{21} $\displaystyle\sum_{i=4}^{8}(3i-2)$.
+\bt{22} $\displaystyle\sum_{i=3}^{6}i(i+2)$.
+\bt{23} $\displaystyle\sum_{j=1}^{6}3^{j+1}$.
+\bt{24} $\displaystyle\sum_{k=0}^{8}\cos k\pi$.
+\bt{25} $\displaystyle\sum_{n=1}^{20}(-1)^n$.
+\bt{26} $\displaystyle\sum_{i=1}^{100}4$.
+\bt{27} $\displaystyle\sum_{i=0}^{4}(2^i+i^2)$.
+\bt{28} $\displaystyle\sum_{i=-2}^{4}2^{3-i}$.
+\bt{29} $\displaystyle\sum_{i=1}^{n}2i$.
+\bt{30} $\displaystyle\sum_{i=1}^{n}(2-5i)$.
+\bt{31} $\displaystyle\sum_{i=1}^{n}(i^2+3i+4)$.
+\bt{32} $\displaystyle\sum_{i=1}^{n}(3+2i)^2$.
+\bt{33} $\displaystyle\sum_{i=1}^{n}(i+1)(i+2)$.
+\bt{34} $\displaystyle\sum_{i=1}^{n}i(i+1)(i+2)$.
+\bt{35} $\displaystyle\sum_{i=1}^{n}(i^3-i-2)$.
+\bt{36} Tìm số $n$ sao cho $\displaystyle\sum_{i=1}^{n}i=78$.
+\bt{37} Chứng minh công thức (b) của Định lý 3.
+\bt{38} Chứng minh công thức (e) của Định lý 3 bằng quy nạp toán học.
+\bt{39} Chứng minh công thức (e) của Định lý 3 bằng phương pháp tương tự Ví dụ 5, Lời giải 1. [Bắt đầu với $(1+i)^4-i^4$.]
+\bt{40} Chứng minh công thức (e) của Định lý 3 bằng phương pháp sau, được Abu Bekr Mohammed ibn Alhusain Alkarchi công bố vào khoảng năm 1010 sau Công nguyên. Hình vẽ biểu diễn một hình vuông $ABCD$ có các cạnh $AB$ và $AD$ được chia thành các đoạn dài $1,2,3,\ldots,n$. Do đó cạnh hình vuông dài $n(n+1)/2$, nên diện tích bằng $[n(n+1)/2]^2$. Nhưng diện tích này cũng bằng tổng diện tích của $n$ miền hình thước thợ $G_1,G_2,\ldots,G_n$ trong hình. Chứng tỏ rằng diện tích của $G_i$ bằng $i^3$ và suy ra công thức (e) đúng.
+\fig[.53]{ex40}{Hình minh họa Bài 40. Phân chia hình vuông thành các miền $G_1,G_2,\ldots,G_n$.}
+\bt{41} Tính từng tổng rút gọn sau.
+\[\text{(a)}\quad\sum_{i=1}^{n}[i^4-(i-1)^4]\qquad\text{(b)}\quad\sum_{i=1}^{100}(5^i-5^{i-1})\]
+\[\text{(c)}\quad\sum_{i=3}^{99}\left(\frac1i-\frac1{i+1}\right)\qquad\text{(d)}\quad\sum_{i=1}^{n}(a_i-a_{i-1})\]
+\bt{42} Chứng minh bất đẳng thức tam giác tổng quát:
+\[\left|\sum_{i=1}^{n}a_i\right|\le\sum_{i=1}^{n}|a_i|.\]
+\group{43–46} Tìm giới hạn.
+\bt{43} \[\lim_{n\to\infty}\sum_{i=1}^{n}\frac1n\left(\frac in\right)^2.\]
+\bt{44} \[\lim_{n\to\infty}\sum_{i=1}^{n}\frac1n\left[\left(\frac in\right)^3+1\right].\]
+\bt{45} \[\lim_{n\to\infty}\sum_{i=1}^{n}\frac2n\left[\left(\frac{2i}n\right)^3+5\left(\frac{2i}n\right)\right].\]
+\bt{46} \[\lim_{n\to\infty}\sum_{i=1}^{n}\frac3n\left[\left(1+\frac{3i}n\right)^3-2\left(1+\frac{3i}n\right)\right].\]
+\bt{47} Chứng minh công thức tính tổng của một cấp số nhân hữu hạn có số hạng đầu $a$ và công bội $r\ne1$:
+\[\sum_{i=1}^{n}ar^{i-1}=a+ar+ar^2+\cdots+ar^{n-1}=\frac{a(r^n-1)}{r-1}.\]
+\bt{48} Tính $\displaystyle\sum_{i=1}^{n}\frac3{2^{i-1}}$.
+\bt{49} Tính $\displaystyle\sum_{i=1}^{n}(2i+2^i)$.
+\bt{50} Tính $\displaystyle\sum_{i=1}^{m}\left[\sum_{j=1}^{n}(i+j)\right]$.
+
+\end{document}
