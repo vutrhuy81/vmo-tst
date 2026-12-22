@@ -1,0 +1,254 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 6 — Đáp án các bài tập số lẻ — Chương 6}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 6}\fancyhead[R]{\small Đáp án Chương 6}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 6 — Chương 6: Ứng dụng của tích phân}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn. Các chỗ khuyết số không được bổ sung. Đồ thị và hình minh họa được trích từ bản gốc.
+
+\section*{Chương 6 — Ứng dụng của tích phân}
+\subsection*{§6.1 — Diện tích giữa các đường cong}
+\noindent Bài tập trang 442.
+\bt{1} (a) $\displaystyle\int_0^2(2x-x^2)\,dx$. (b) $4/3$.
+\bt{3} (a) $\displaystyle\int_{-1}^{1}(e^y-y^2+2)\,dy$. (b) $e-1/e+10/3$.
+\bt{5} $8$.
+\bt{7} $\displaystyle\int_0^1(3^x-2^x)\,dx$.
+\bt{9} $\displaystyle\int_1^2(-x^2+3x-2)\,dx$.
+\bt{11} $23/6$.
+\bt{13} $\ln2-1/2$.
+\bt{15} $9/2$.
+\bt{17} $8/3$.
+\bt{19} $72$.
+\bt{21} $32/3$.
+\bt{23} $4$.
+\bt{25} $9$.
+\bt{27} $1/2$.
+\bt{29} $6\sqrt3$.
+\bt{31} $13/5$.
+\bt{33} $4/\pi-1/2$.
+\bt{35} $\ln2$.
+\bt{37} (a) $39$. (b) $15$.
+\bt{39} $\frac16\ln2$.
+\bt{41} $5/2$.
+\bt{43} $\frac32\sqrt3-1$.
+\bt{45} $0,0.896$; $0.037$.
+\bt{47} $-1.11,1.25,2.86$; $8.38$.
+\bt{49} $2.80123$.
+\bt{51} $0.25142$.
+\bt{53} $12\sqrt6-9$.
+\bt{55} $117\frac13\ \mathrm{ft}$.
+\bt{57} $4232\ \mathrm{cm}^2$.
+\bt{59} (a) Ngày thứ $12$ ($t\approx11.26$). (b) Ngày thứ $18$ ($t\approx17.18$).\par
+(c) $706\ (\text{tế bào}/\mathrm{mL})\cdot\text{ngày}$.
+\bt{61} (a) Xe $A$. (b) Khoảng cách mà xe $A$ dẫn trước xe $B$ sau $1$ phút. (c) Xe $A$. (d) $t\approx2.2$ phút.
+\bt{63} $\frac{24}5\sqrt3$.
+\bt{65} $4^{2/3}$.
+\bt{67} $\pm6$.
+\bt{69} $32/27$.
+
+\subsection*{§6.2 — Thể tích}
+\noindent Bài tập trang 456.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{1}
+\fig[.53]{62_1}{(a) Khối tròn xoay và lát cắt.}
+\end{minipage}\par
+(b) $\displaystyle\int_0^3\pi(x^4+10x^2+25)\,dx$. (c) $1068\pi/5$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{3}
+\fig[.65]{62_3}{(a) Khối tròn xoay và lát cắt.}
+\end{minipage}\par
+(b) $\displaystyle\int_1^9\pi(y-1)^{2/3}\,dy$. (c) $96\pi/5$.
+\bt{5} $\displaystyle\int_1^3\pi(\ln x)^2\,dx$.
+\bt{7} $\displaystyle\int_0^2\pi(8y-y^4)\,dy$.
+\bt{9} $\displaystyle\int_0^\pi\pi\bigl[(2+\sin x)^2-4\bigr]\,dx$.
+\bt{11} $26\pi/3$.
+\fig[.78]{62_11}{Miền phẳng và khối tròn xoay của bài 11.}
+\bt{13} $8\pi$.
+\fig[.90]{62_13}{Miền phẳng và khối tròn xoay của bài 13.}
+\bt{15} $162\pi$.
+\fig[.75]{62_15}{Miền phẳng và khối tròn xoay của bài 15.}
+\bt{17} $8\pi/3$.
+\fig[.80]{62_17}{Miền phẳng và khối tròn xoay của bài 17.}
+\bt{19} $5\pi/14$.
+\fig[.75]{62_19}{Miền phẳng và khối tròn xoay của bài 19.}
+\bt{21} $11\pi/30$.
+\fig[.80]{62_21}{Miền phẳng và khối tròn xoay của bài 21.}
+\bt{23} $2\pi(4\pi/3-\sqrt3)$.
+\fig[.86]{62_23}{Miền phẳng, trục quay và khối tròn xoay của bài 23.}
+\bt{25} $3\pi/5$.
+\fig[.75]{62_25}{Miền phẳng, trục quay và khối tròn xoay của bài 25.}
+\bt{27} $10\sqrt2\,\pi/3$.
+\fig[.70]{62_27}{Miền phẳng, trục quay và khối tròn xoay của bài 27.}
+\bt{29} $\pi/3$.
+\bt{31} $\pi/3$.
+\bt{33} $\pi/3$.
+\bt{35} $13\pi/45$.
+\bt{37} $\pi/3$.
+\bt{39} $17\pi/45$.
+\bt{41} (a) $\displaystyle2\pi\int_0^1e^{-2x^2}\,dx\approx3.75825$.
+(b) $\displaystyle2\pi\int_0^1(e^{-2x^2}+2e^{-x^2})\,dx\approx13.14312$.
+\bt{43} (a) $\displaystyle2\pi\int_0^2 8\sqrt{1-x^2/4}\,dx\approx78.95684$.
+(b) $\displaystyle2\pi\int_0^1 8\sqrt{4-4y^2}\,dy\approx78.95684$.
+\bt{45} $-4.091,-1.467,1.091$; $89.023$.
+\bt{47} $\frac{11}8\pi^2$.
+\bt{49} Khối thu được khi quay miền $0\le x\le\pi/2$, $0\le y\le\sin x$ quanh trục $Ox$.
+\bt{51} Khối thu được khi quay miền $0\le x\le1$, $x^3\le y\le x^2$ quanh trục $Ox$.
+\bt{53} Khối thu được khi quay miền $0\le y\le4$, $0\le x\le\sqrt y$ quanh trục $Oy$.
+\bt{55} $1110\ \mathrm{cm}^3$.
+\bt{57} (a) $196$. (b) $838$.
+\bt{59} $\frac13\pi r^2h$.
+\bt{61} $\pi h^2(r-h/3)$.
+\bt{63} $\frac23b^2h$.
+\bt{65} $10\ \mathrm{cm}^3$.
+\bt{67} $24$.
+\bt{69} $1/3$.
+\bt{71} $8/15$.
+\bt{73} $4\pi/15$.
+\bt{75} (a) $\displaystyle8\pi R\int_0^r\sqrt{r^2-y^2}\,dy$. (b) $2\pi^2r^2R$.
+\bt{77} $\displaystyle\int_0^4\frac2{\sqrt3}y\sqrt{16-y^2}\,dy=\frac{128}{3\sqrt3}$.
+\bt{81} $\frac5{12}\pi r^3$.
+\bt{83} $\displaystyle8\int_0^r\sqrt{R^2-y^2}\sqrt{r^2-y^2}\,dy$.
+\bt{87} (a) $93\pi/5$. (d) $\sqrt[3]{25{,}000/(93\pi)}\approx4.41$.
+
+\subsection*{§6.3 — Thể tích bằng phương pháp vỏ trụ}
+\noindent Bài tập trang 464.
+\bt{1} Chu vi $=2\pi x$, chiều cao $=x(x-1)^2$; $\pi/15$.
+\fig[.90]{63_1}{Miền phẳng và vỏ trụ điển hình.}
+\bt{3} (a) $\displaystyle\int_0^{\sqrt{\pi/2}}2\pi x\cos(x^2)\,dx$. (b) $\pi$.
+\bt{5} $\displaystyle\int_1^2 2\pi x\ln x\,dx$.
+\bt{7} $\displaystyle\int_0^{\pi/2}2\pi(3-y)\sin y\,dy$.
+\bt{9} $128\pi/5$.
+\bt{11} $6\pi$.
+\bt{13} $\frac23\pi(27-5\sqrt5)$.
+\bt{15} $4\pi$.
+\bt{17} $192\pi$.
+\bt{19} $16\pi/3$.
+\bt{21} $384\pi/5$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{23}
+\fig[.78]{63_23}{(a) Khối tròn xoay và vỏ trụ.}
+\end{minipage}\par
+(b) $\displaystyle\int_0^4 2\pi(x+2)(4x-x^2)\,dx$. (c) $256\pi/3$.
+\bt{25} $264\pi/5$.
+\bt{27} $8\pi/3$.
+\bt{29} $13\pi/3$.
+\bt{31} (a) $\displaystyle2\pi\int_0^2 x^2e^{-x}\,dx$. (b) $4.06300$.
+\bt{33} (a) $\displaystyle4\pi\int_{-\pi/2}^{\pi/2}(\pi-x)\cos^4x\,dx$. (b) $46.50942$.
+\bt{35} (a) $\displaystyle\int_0^\pi2\pi(4-y)\sqrt{\sin y}\,dy$. (b) $36.57476$.
+\bt{37} $3.68$.
+\bt{39} Khối thu được khi quay miền $0\le y\le x^4$, $0\le x\le3$ quanh trục $Oy$.
+\bt{41} Khối thu được (dùng vỏ trụ) khi quay miền $0\le x\le1/y^2$, $1\le y\le4$ quanh đường thẳng $y=-2$.
+\bt{43} $0,2.175$; $14.450$.
+\bt{45} $\pi^3/32$.
+\bt{47} (a) $\displaystyle\int_0^1 2\pi x\left(\frac1{1+x^2}-\frac x2\right)\,dx$. (b) $\pi(\ln2-1/3)$.
+\bt{49} (a) $\displaystyle\int_0^\pi\pi\sin x\,dx$. (b) $2\pi$.
+\bt{51} (a) $\displaystyle\int_0^{1/2}2\pi(x+2)(x^2-x^3)\,dx$. (b) $59\pi/480$.
+\bt{53} $8\pi$.
+\bt{55} $4\sqrt3\,\pi$.
+\bt{57} $4\pi/3$.
+\bt{59} $117\pi/5$.
+\bt{61} $\frac43\pi r^3$.
+\bt{63} $\frac13\pi r^2h$.
+
+\subsection*{§6.4 — Công}
+\noindent Bài tập trang 470.
+\bt{1} $980\ \mathrm J$.
+\bt{3} $4.5\ \mathrm{ft\!\cdot\!lb}$.
+\bt{5} $180\ \mathrm J$.
+\bt{7} $15/4\ \mathrm{ft\!\cdot\!lb}$.
+\bt{9} (a) $25/24\approx1.04\ \mathrm J$. (b) $10.8\ \mathrm{cm}$.
+\bt{11} $W_2=3W_1$.
+\bt{13} (a) $625\ \mathrm{ft\!\cdot\!lb}$. (b) $1875/4\ \mathrm{ft\!\cdot\!lb}$.
+\bt{15} $650{,}000\ \mathrm{ft\!\cdot\!lb}$.
+\bt{17} $62.5\ \mathrm{ft\!\cdot\!lb}$.
+\bt{19} $\approx3857\ \mathrm J$.
+\bt{21} $2450\ \mathrm J$.
+\bt{23} $\approx1.06\times10^6\ \mathrm J$.
+\bt{25} $\approx1.04\times10^5\ \mathrm{ft\!\cdot\!lb}$.
+\bt{27} $\approx2.0\ \mathrm m$.
+\bt{33} $\approx32.14\ \mathrm{m/s}$.
+\bt{35} (a) $\displaystyle Gm_1m_2\left(\frac1a-\frac1b\right)$. (b) $\approx8.50\times10^9\ \mathrm J$.
+
+\subsection*{§6.5 — Giá trị trung bình của hàm số}
+\noindent Bài tập trang 475.
+\bt{1} $7$.
+\bt{3} $6/\pi$.
+\bt{5} $\frac92\tan^{-1}2$.
+\bt{7} $2/(5\pi)$.
+\bt{9} (a) $1/3$. (b) $\sqrt3$.
+\fig[.55]{65_9}{(c) Đồ thị.}
+\bt{11} (a) $4/\pi$. (b) $\approx1.24,2.81$.
+\fig[.53]{65_11}{(c) Đồ thị.}
+\bt{15} $9/8$.
+\bt{17} $(50+28/\pi)^\circ\mathrm F\approx59^\circ\mathrm F$.
+\bt{19} $6\ \mathrm{kg/m}$.
+\bt{21} Khoảng $4056$ triệu (hay $4$ tỷ) người.
+\bt{23} $5/(4\pi)\approx0.40\ \mathrm L$.
+
+\subsection*{Ôn tập Chương 6}
+\noindent Trang 479.
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+\bt{1} Sai.
+\bt{3} Sai.
+\bt{5} Đúng.
+\bt{7} Sai.
+\bt{9} Đúng.
+\bt{11} Đúng.
+\subsubsection*{Bài tập}
+\bt{1} $64/3$.
+\bt{3} $7/12$.
+\bt{5} $4/3+4/\pi$.
+\bt{7} $64\pi/15$.
+\bt{9} $1656\pi/5$.
+\bt{11} $\frac43\pi(2ah+h^2)^{3/2}$.
+\bt{13} $\displaystyle\int_{-\pi/3}^{\pi/3}2\pi(\pi/2-x)(\cos^2x-1/4)\,dx$.
+\bt{15} $189\pi/5$.
+\bt{17} (a) $2\pi/15$. (b) $\pi/6$. (c) $8\pi/15$.
+\bt{19} (a) $0.38$. (b) $0.87$.
+\bt{21} Khối thu được khi quay miền $0\le y\le\cos x$, $0\le x\le\pi/2$ quanh trục $Oy$.
+\bt{23} Khối thu được khi quay miền $0\le y\le2-\sin x$, $0\le x\le\pi$ quanh trục $Ox$.
+\bt{25} $36$.
+\bt{27} $\frac{125}3\sqrt3\ \mathrm m^3$.
+\bt{29} $3.2\ \mathrm J$.
+\bt{31} (a) $8000\pi/3\approx8378\ \mathrm{ft\!\cdot\!lb}$. (b) $\approx2.1\ \mathrm{ft}$.
+\bt{33} $4/\pi$.
+\bt{35} (a) Không. (b) Có. (c) Không. (d) Có.
+
+\clearpage
+\subsection*{Bài toán nâng cao — Problems Plus, Chương 6}
+\noindent Trang 481.
+\bt{1} $f(x)=\sqrt{2x/\pi}$.
+\bt{3} $y=\frac{32}9x^2$.
+\bt{7} $2/\sqrt5$.
+\bt{9} (a) $\displaystyle V=\int_0^h\pi[f(y)]^2\,dy$.
+(c) $\displaystyle f(y)=\sqrt{kA/(\pi C)}\,y^{1/4}$. Ưu điểm: các vạch chia trên bình cách đều nhau.
+\bt{11} $b=2a$.
+\bt{13} $B=16A$.
+
+\end{document}
