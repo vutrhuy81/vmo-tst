@@ -1,0 +1,216 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 8 — Đáp án các bài tập số lẻ — Chương 8}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 8}\fancyhead[R]{\small Đáp án Chương 8}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 8 — Chương 8: Các ứng dụng khác của tích phân}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn. Các chỗ khuyết số không được bổ sung. Đồ thị được trích từ bản gốc.
+\section*{Chương 8 — Các ứng dụng khác của tích phân}
+\subsection*{§8.1 — Độ dài cung}
+\noindent Bài tập trang 565.
+\bt{1} $4\sqrt5$.
+\bt{3} $\displaystyle\int_0^2\sqrt{1+9x^4}\,dx$.
+\bt{5} $\displaystyle\int_1^4\sqrt{1+\left(1-\frac1x\right)^2}\,dx$.
+\bt{7} $\displaystyle\int_0^{\pi/2}\sqrt{1+\cos^2y}\,dy$.
+\bt{9} $2\sqrt3-2/3$.
+\bt{11} $5/3$.
+\bt{13} $59/24$.
+\bt{15} $\frac12[\ln(1\sqrt3)-\ln(\sqrt2-1)]$.
+\bt{17} $\ln(\sqrt2+1)$.
+\bt{19} $32/3$.
+\bt{21} $\frac34+\frac12\ln2$.
+\bt{23} $\ln3-\frac12$.
+\bt{25} $\sqrt2+\ln(1+\sqrt2)$.
+\bt{27} $10.0556$.
+\bt{29} $3.0609$.
+\bt{31} $1.0054$.
+\bt{33} $15.498085$; $15.374568$.
+\Needspace{16\baselineskip}
+\bt{35} (a), (b)
+\fig[.52]{81_35}{(a), (b) Các đường gấp khúc xấp xỉ đường cong trong bài 35.}
+$L_1=4$, $L_2\approx6.43$, $L_4\approx7.50$.
+
+(c) $\displaystyle\int_0^4\sqrt{1+\left[\frac{4(3-x)}{3(4-x)^{2/3}}\right]^2}\,dx$.
+(d) $7.7988$.
+\bt{37} $\sqrt{1+e^4}-\ln(1+\sqrt{1+e^4})+2-\sqrt2+\ln(1+\sqrt2)$.
+\bt{39} $6$.
+\bt{41} $s(x)=\frac2{27}[(1+9x)^{3/2}-10\sqrt{10}]$.
+\bt{43} $s(x)=2\sqrt2(\sqrt{1+x}-1)$.
+\bt{45} $209.1$ m.
+\bt{47} $29.36$ in.
+\bt{49} Khoảng $24.36$ ft so với mặt đất.
+\bt{53} $12.4$.
+\subsection*{§8.2 — Diện tích mặt tròn xoay}
+\noindent Bài tập trang 573.
+\bt{1} (a) $\displaystyle\int_1^8 2\pi\sqrt[3]x\sqrt{1+\frac19x^{-4/3}}\,dx$.
+(b) $\displaystyle\int_1^2 2\pi y\sqrt{1+9y^4}\,dy$.
+\bt{3} (a) $\displaystyle\int_0^{\ln3}\pi(e^x-1)\sqrt{1+\frac14e^{2x}}\,dx$.
+
+(b) $\displaystyle\int_0^1 2\pi y\sqrt{1+\frac4{(2y+1)^2}}\,dy$.
+\bt{5} (a) $\displaystyle\int_1^8 2\pi x\sqrt{1+\frac{16}{x^4}}\,dx$.
+(b) $\displaystyle\int_{1/2}^4\frac{8\pi}y\sqrt{1+\frac{16}{y^4}}\,dy$.
+\bt{7} (a) $\displaystyle\int_0^{\pi/2}2\pi x\sqrt{1+\cos^2x}\,dx$.
+
+(b) $\displaystyle\int_1^2 2\pi\sin^{-1}(y-1)\sqrt{1+\frac1{2y-y^2}}\,dy$.
+\bt{9} $\frac1{27}\pi(145\sqrt{145}-1)$.
+\bt{11} $\frac16\pi(17\sqrt{17}-5\sqrt5)$.
+\bt{13} $\pi\sqrt5+4\pi\ln\left(\frac{1+\sqrt5}2\right)$.
+\bt{15} $\frac{21}2\pi$.
+\bt{17} $\frac{3712}{15}\pi$.
+\bt{19} $\pi a^2$.
+\bt{21} $\displaystyle\int_{-1}^1 2\pi e^{-x^2}\sqrt{1+4x^2e^{-2x^2}}\,dx$; $11.0753$.
+\bt{23} $\displaystyle\int_0^1 2\pi(y+y^3)\sqrt{1+(1+3y^2)^2}\,dy$; $13.5134$.
+\bt{25} $\displaystyle\int_1^4 2\pi y\sqrt{1+[2y+(1/y)]^2}\,dy$; $286.9239$.
+\bt{27} $\frac14\pi[4\ln(\sqrt{17}+4)-4\ln(\sqrt2+1)-\sqrt{17}+4\sqrt2]$.
+\bt{29} $\frac16\pi[\ln(\sqrt{10}+3)+3\sqrt{10}]$.
+\bt{31} $1{,}230{,}507$.
+\bt{35} (a) $\frac13\pi a^2$.
+(b) $\frac{56}{45}\pi\sqrt3\,a^2$.
+\bt{37} (a)
+\[2\pi\left[b^2+\frac{a^2b\sin^{-1}(\sqrt{a^2-b^2}/a)}{\sqrt{a^2-b^2}}\right].\]
+(b)
+\[2\pi a^2+\frac{2\pi ab^2}{\sqrt{a^2-b^2}}\ln\frac{a+\sqrt{a^2-b^2}}b.\]
+\bt{39} (a) $\displaystyle\int_a^b 2\pi[c-f(x)]\sqrt{1+[f'(x)]^2}\,dx$.
+
+(b) $\displaystyle\int_0^4 2\pi(4-\sqrt x)\sqrt{1+1/(4x)}\,dx\approx80.6095$.
+\bt{41} $4\pi^2r^2$.
+\bt{45} Cả hai đều bằng $\displaystyle\pi\int_a^b(e^{x/2}+e^{-x/2})^2\,dx$.
+\Needspace{8\baselineskip}
+\subsection*{§8.3 — Ứng dụng trong vật lý và kỹ thuật}
+\noindent Bài tập trang 584.
+\bt{1} (a) $187.5$ $\mathrm{lb/ft^2}$.
+(b) $1875$ lb.
+(c) $562.5$ lb.
+\bt{3} $7000$ lb.
+\bt{5} $\approx2.36\times10^7$ N.
+\bt{7} $470{,}400$ N.
+\bt{9} $\approx889$ lb.
+\bt{11} $\frac23\delta ah^2$.
+\bt{13} $\approx9450$ N.
+\bt{15} (a) $\approx314$ N.
+(b) $\approx353$ N.
+\bt{17} (a) $5625$ lb; $50{,}625$ lb; $48{,}750$ lb; $48{,}750$ lb.
+(b) $\approx303{,}356$ lb.
+\bt{19} $4148$ lb.
+\bt{21} $330$; $22$.
+\bt{23} $23$; $-20$; $(-1,1.15)$.
+\bt{25} $(\frac23,\frac43)$.
+\bt{27} $(\frac32,\frac35)$.
+\bt{29} $(\frac9{20},\frac9{20})$.
+\bt{31} $(\pi-\frac32\sqrt3,\frac38\sqrt3)$.
+\bt{33} $(\frac85,-\frac12)$.
+\bt{35} $\left(\frac{28}{3(\pi+2)},\frac{10}{3(\pi+2)}\right)$.
+\bt{37} $(-\frac15,-\frac{12}{35})$.
+\bt{41} $(0,\frac1{12})$.
+\bt{45} $\frac13\pi r^2h$.
+\bt{47} $(\frac8\pi,\frac8\pi)$.
+\bt{49} $4\pi^2rR$.
+\subsection*{§8.4 — Ứng dụng trong kinh tế học và sinh học}
+\noindent Bài tập trang 590.
+\bt{1} $21{,}104$ đô la.
+\bt{3} $140{,}000$ đô la; $60{,}000$ đô la.
+\bt{5} $11{,}332.78$ đô la.
+\bt{7} $p=25-\frac1{30}x$; $1500$ đô la.
+\bt{9} $6.67$ đô la.
+\bt{11} $55{,}735$ đô la.
+\bt{13} (a) $3800$.
+(b) $324{,}900$ đô la.
+\bt{15} $\frac23(16\sqrt2-8)\approx9.75$ triệu đô la.
+\bt{17} $65{,}230.48$ đô la.
+\bt{19} $\displaystyle\frac{(1-k)(b^{2-k}-a^{2-k})}{(2-k)(b^{1-k}-a^{1-k})}$.
+\bt{21} $\approx1.19\times10^{-4}$ $\mathrm{cm^3/s}$.
+\bt{23} $\approx6.59$ L/min.
+\bt{25} $5.77$ L/min.
+\subsection*{§8.5 — Xác suất}
+\noindent Bài tập trang 598.
+\bt{1} (a) Xác suất để một lốp xe được chọn ngẫu nhiên có tuổi thọ từ $30{,}000$ đến $40{,}000$ dặm.
+(b) Xác suất để một lốp xe được chọn ngẫu nhiên có tuổi thọ ít nhất $25{,}000$ dặm.
+\bt{3} (a) $f(x)\ge0$ với mọi $x$ và $\displaystyle\int_{-\infty}^{\infty}f(x)\,dx=1$.
+(b) $17/81$.
+\bt{5} (a) $1/\pi$.
+(b) $1/2$.
+\bt{7} (a) $f(x)\ge0$ với mọi $x$ và $\displaystyle\int_{-\infty}^{\infty}f(x)\,dx=1$.
+(b) $5$.
+\bt{11} (a) $\approx0.465$.
+(b) $\approx0.153$.
+(c) Khoảng $4.8$ s.
+\bt{13} (a) $19/32$.
+(b) $40$ phút.
+\bt{15} $\approx44\%$.
+\bt{17} (a) $0.0668$.
+(b) $\approx5.21\%$.
+\bt{19} $\approx0.9545$.
+\bt{21} (b) $0$; $a_0$.
+
+(c)
+\fig[.48]{85_21}{(c) Đồ thị trong bài 21.}
+(d) $1-41e^{-8}\approx0.986$.
+(e) $\frac32a_0$.
+\subsection*{Ôn tập Chương 8}
+\noindent Trang 600.
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+\bt{1} Đúng.
+\bt{3} Sai.
+\bt{5} Đúng.
+\bt{7} Đúng.
+\subsubsection*{Bài tập}
+\bt{1} $\frac1{54}(109\sqrt{109}-1)$.
+\bt{3} $53/6$.
+\bt{5} (a) $3.5121$.
+(b) $22.1391$.
+(c) $29.8522$.
+\bt{7} $3.8202$.
+\bt{9} $124/5$.
+\bt{11} $\approx458$ lb.
+\bt{13} $(\frac43,\frac43)$.
+\bt{15} $(\frac85,1)$.
+\bt{17} $2\pi^2$.
+\bt{19} $7166.67$ đô la.
+\bt{21} (a) $f(x)\ge0$ với mọi $x$ và $\displaystyle\int_{-\infty}^{\infty}f(x)\,dx=1$.
+(b) $\approx0.3455$.
+(c) $5$; có.
+\bt{23} (a) $1-e^{-3/8}\approx0.313$.
+(b) $e^{-5/4}\approx0.287$.
+(c) $8\ln2\approx5.55$ phút.
+\subsection*{Bài toán nâng cao — Problems Plus, Chương 8}
+\noindent Trang 602.
+\bt{1} $\frac23\pi-\frac12\sqrt3$.
+\bt{3} (a) $2\pi r(r+d)$.
+(b) $\approx3.36\times10^6$ $\mathrm{mi^2}$.
+(d) $\approx7.84\times10^7$ $\mathrm{mi^2}$.
+\bt{5} (a) $\displaystyle P(z)=P_0+g\int_0^z\rho(x)\,dx$.
+
+(b)
+\[(P_0-\rho_0gH)(\pi r^2)+\rho_0gHe^{L/H}\int_{-r}^r e^{x/H}\cdot2\sqrt{r^2-x^2}\,dx.\]
+\bt{7} Chiều cao $\sqrt2\,b$, thể tích $(\frac{28}{27}\sqrt6-2)\pi b^3$.
+\bt{9} $0.14$ m.
+\bt{11} $2/\pi$; $1/\pi$.
+\bt{13} $(0,-1)$.
+
+\end{document}
