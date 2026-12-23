@@ -1,0 +1,514 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 7 — Đáp án các bài tập số lẻ — Chương 7}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 7}\fancyhead[R]{\small Đáp án Chương 7}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 7 — Chương 7: Các phương pháp tính tích phân}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn. Các chỗ khuyết số không được bổ sung. Đồ thị được trích từ bản gốc; các bảng số liệu được dựng lại để có thể chỉnh sửa.
+
+\section*{Chương 7 — Các phương pháp tính tích phân}
+\subsection*{§7.1 — Phương pháp tích phân từng phần}
+\noindent Bài tập trang 490.
+\bt{1} $\frac12xe^{2x}-\frac14e^{2x}+C$.
+\bt{3} $\frac14x\sin4x+\frac1{16}\cos4x+C$.
+\bt{5} $\frac12te^{2t}-\frac14e^{2t}+C$.
+\bt{7} $-\frac1{10}x\cos10x+\frac1{100}\sin10x+C$.
+\bt{9} $\frac12w^2\ln w-\frac14w^2+C$.
+\bt{11} $(x^2+2x)\sin x+(2x+2)\cos x-2\sin x+C$.
+\bt{13} $x\cos^{-1}x-\sqrt{1-x^2}+C$.
+\bt{15} $\frac15t^5\ln t-\frac1{25}t^5+C$.
+\bt{17} $-t\cot t+\ln|\sin t|+C$.
+\bt{19} $x(\ln x)^2-2x\ln x+2x+C$.
+\bt{21} $\frac1{10}e^{3x}\sin x+\frac3{10}e^{3x}\cos x+C$.
+\bt{23} $\frac1{13}e^{2\theta}(2\sin3\theta-3\cos3\theta)+C$.
+\bt{25} $z^3e^z-3z^2e^z+6ze^z-6e^z+C$.
+\bt{27} $\frac13x^2e^{3x}-\frac29xe^{3x}+\frac{11}{27}e^{3x}+C$.
+\bt{29} $\displaystyle\frac3{\ln3}-\frac2{(\ln3)^2}$.
+\bt{31} $2\cosh2-\sinh2$.
+\bt{33} $4/5-\frac15\ln5$.
+\bt{35} $-\pi/4$.
+\bt{37} $2e^{-1}-6e^{-5}$.
+\bt{39} $\frac12\ln2-1/2$.
+\bt{41} $-\frac12(1+\cosh\pi)=-\frac14(2+e^\pi+e^{-\pi})$.
+\bt{43} $2(\sqrt x-1)e^{\sqrt x}+C$.
+\bt{45} $-1/2-\pi/4$.
+\bt{47} $\frac12(x^2-1)\ln(1+x)-\frac14x^2+\frac12x+\frac34+C$.
+\bt{49} $-\frac12xe^{-2x}-\frac14e^{-2x}+C$.
+\fig[.48]{71_49}{Đồ thị các hàm $f$ và $F$ trong bài 49.}
+\bt{51} $\frac13x^2(1+x^2)^{3/2}-\frac2{15}(1+x^2)^{5/2}+C$.
+\fig[.48]{71_51}{Đồ thị các hàm $f$ và $F$ trong bài 51.}
+\bt{53} (b) $-\frac14\cos x\sin^3x+\frac38x-\frac3{16}\sin2x+C$.
+\bt{55} (b) $2/3,8/15$.
+\bt{61} $x[(\ln x)^3-3(\ln x)^2+6\ln x-6]+C$.
+\bt{63} $\frac{16}3\ln2-29/9$.
+\bt{65} $-1.75119,1.17210$; $3.99926$.
+\bt{67} $4-8/\pi$.
+\bt{69} $2\pi e$.
+\bt{71} (a) $2\pi(2\ln2-3/4)$. (b) $2\pi[(\ln2)^2-2\ln2+1]$.
+\bt{73} $xS(x)+\frac1\pi\cos(\frac12\pi x^2)+C$.
+\bt{75} $2-e^{-t}(t^2+2t+2)\ \mathrm m$.
+\bt{77} $2$.
+\bt{79} (b) $\displaystyle-\frac{\ln x}{x}-\frac1x+C$.
+
+\subsection*{§7.2 — Tích phân lượng giác}
+\noindent Bài tập trang 498.
+\bt{1} $\frac15\cos^5x-\frac13\cos^3x+C$.
+\bt{3} $1/210$.
+\bt{5} $-\frac1{14}\cos^7(2t)+\frac15\cos^5(2t)-\frac16\cos^3(2t)+C$.
+\bt{7} $\pi/4$.
+\bt{9} $3\pi/8$.
+\bt{11} $\pi/16$.
+\bt{13} $\frac27(\cos\theta)^{7/2}-\frac23(\cos\theta)^{3/2}+C$.
+\bt{15} $\frac14\sec^4x+C$.
+\bt{17} $\ln|\sin x|-\frac12\sin^2x+C$.
+\bt{19} $\frac12\sin^4x+C$.
+\bt{21} $\frac13\sec^3x+C$.
+\bt{23} $\tan x-x+C$.
+\bt{25} $\frac19\tan^9x+\frac27\tan^7x+\frac15\tan^5x+C$.
+\bt{27} $\frac13\sec^3x-\sec x+C$.
+\bt{29} $\frac18\tan^8x+\frac13\tan^6x+\frac14\tan^4x+C$.
+\bt{31} $\frac14\sec^4x-\tan^2x+\ln|\sec x|+C$.
+\bt{33} $\frac12\sin2x+C$.
+\bt{35} $-1/4-\ln(\sqrt2/2)$.
+\bt{37} $\sqrt3-\pi/3$.
+\bt{39} $\frac{22}{105}\sqrt2-8/105$.
+\bt{41} $\ln|\csc x-\cot x|+C$.
+\bt{43} $-\frac16\cos3x-\frac1{26}\cos13x+C$.
+\bt{45} $1/15$.
+\bt{47} $-1/(2t)+\frac14\sin(2/t)+C$.
+\bt{49} $\frac12\sqrt2$.
+\bt{51} $\frac14t^2-\frac14t\sin2t-\frac18\cos2t+C$.
+\bt{53} $x\tan x-\ln|\sec x|-\frac12x^2+C$.
+\bt{55} $\csc x+\cot x+C$.
+\bt{57} $\frac14x^2-\frac14\sin(x^2)\cos(x^2)+C$.
+\fig[.48]{72_57}{Đồ thị các hàm $f$ và $F$ trong bài 57.}
+\bt{59} $\frac16\sin3x-\frac1{18}\sin9x+C$.
+\fig[.48]{72_59}{Đồ thị các hàm $f$ và $F$ trong bài 59.}
+\bt{61} $\frac18(\sqrt2-7I)$.
+\bt{63} $0$.
+\bt{65} $\pi/2-4/3$.
+\bt{67} $0$.
+\bt{69} $\pi^2/4$.
+\bt{71} $\pi(2\sqrt2-5/2)$.
+\bt{73} $s=(1-\cos^3\omega t)/(3\omega)$.
+
+\subsection*{§7.3 — Phép thế lượng giác}
+\noindent Bài tập trang 505.
+\bt{1} (a) $x=\tan\theta$. (b) $\displaystyle\int\tan^3\theta\sec\theta\,d\theta$.
+\bt{3} (a) $x=\sqrt2\sec\theta$. (b) $\displaystyle\int2\sec^3\theta\,d\theta$.
+\bt{5} $-\sqrt{1-x^2}+\frac13(1-x^2)^{3/2}+C$.
+\bt{7} $\sqrt{4x^2-25}-5\sec^{-1}(\frac25x)+C$.
+\bt{9} $\frac1{15}(16+x^2)^{3/2}(3x^2-32)+C$.
+\bt{11} $\displaystyle\frac13\frac{(x^2-1)^{3/2}}{x^3}+C$.
+\bt{13} $\displaystyle\frac1{\sqrt2\,a^2}$.
+\bt{15} $\frac23\sqrt3-\frac34\sqrt2$.
+\bt{17} $1/12$.
+\bt{19} $\frac16\sec^{-1}(x/3)-\sqrt{x^2-9}/(2x^2)+C$.
+\bt{21} $\frac1{16}\pi a^4$.
+\bt{23} $\sqrt{x^2-7}+C$.
+\bt{25} $\ln|(\sqrt{1+x^2}-1)/x|+\sqrt{1+x^2}+C$.
+\bt{27} $9\pi/500$.
+\bt{29} $\ln|\sqrt{x^2+2x+5}+x+1|+C$.
+\bt{31}
+\[\begin{aligned}
+&4\sin^{-1}\left(\frac{x-1}2\right)+\frac14(x-1)^3\sqrt{3+2x-x^2}\\
+&\qquad-\frac23(3+2x-x^2)^{3/2}+C.
+\end{aligned}\]
+\bt{33} $\frac12(x+1)\sqrt{x^2+2x}-\frac12\ln|x+1+\sqrt{x^2+2x}|+C$.
+\bt{35} $\frac14\sin^{-1}(x^2)+\frac14x^2\sqrt{1-x^4}+C$.
+\bt{39} $\frac16(\sqrt{48}-\sec^{-1}7)$.
+\bt{43} $\frac38\pi^2+\frac34\pi$.
+\bt{47} $2\pi^2Rr^2$.
+\bt{49} $r\sqrt{R^2-r^2}+\pi r^2/2-R^2\arcsin(r/R)$.
+
+\subsection*{§7.4 — Tích phân hàm hữu tỉ bằng phân tích thành phân thức đơn giản}
+\noindent Bài tập trang 515.
+\bt{1} (a) $\displaystyle\frac A{x-3}+\frac B{x+5}$.
+\[\text{(b)}\quad\frac A{x-2}+\frac B{(x-2)^2}+\frac{Cx+D}{x^2+2}.\]
+\bt{3} (a) $\displaystyle\frac Ax+\frac B{x-1}+\frac C{x-2}$.
+\[\text{(b)}\quad\frac Ax+\frac B{2x-1}+\frac C{(2x-1)^2}+\frac{Dx+E}{x^2+3}+\frac{Fx+G}{(x^2+3)^2}.\]
+\bt{5} (a) $\displaystyle\frac Ax+\frac B{x-1}+\frac{Cx+D}{x^2+1}+\frac{Ex+F}{(x^2+1)^2}$.
+(b) $\displaystyle1+\frac A{x-2}+\frac B{x+3}$.
+\bt{7} $\ln|x-1|-\ln|x+4|+C$.
+\bt{9} $\frac12\ln|2x+1|+2\ln|x-1|+C$.
+\bt{11} $2\ln(3/2)$.
+\bt{13} $-\frac1a\ln|x|+\frac1a\ln|x-a|+C$.
+\bt{15} $\frac12x^2+x+\ln|x-1|+C$.
+\bt{17} $\frac{27}5\ln2-\frac95\ln3$ (hoặc $\frac95\ln(8/3)$).
+\bt{19} $1/2-5\ln2+3\ln3$ (hoặc $1/2+\ln(27/32)$).
+\bt{21}
+\[\frac14\left[\ln|t+1|-\frac1{t+1}-\ln|t-1|-\frac1{t-1}\right]+C.\]
+\bt{23} $\ln|x-1|-\frac12\ln(x^2+9)-\frac13\tan^{-1}(x/3)+C$.
+\bt{25} $5/2-\ln2-\ln3$ (hoặc $5/2-\ln6$).
+\bt{27} $-2\ln|x+1|+\ln(x^2+1)+2\tan^{-1}x+C$.
+\bt{29} $\frac12\ln(x^2+1)+\tan^{-1}x-\frac12\tan^{-1}(x/2)+C$.
+\bt{31} $\frac12\ln(x^2+2x+5)+\frac32\tan^{-1}((x+1)/2)+C$.
+\bt{33} $\frac13\ln|x-1|-\frac16\ln(x^2+x+1)-\frac1{\sqrt3}\tan^{-1}\frac{2x+1}{\sqrt3}+C$.
+\bt{35} $\frac14\ln(8/3)$.
+\bt{37} $2\ln|x|+\frac32\ln(x^2+1)+\frac12\tan^{-1}x+\frac{x}{2(x^2+1)}+C$.
+\bt{39} $\frac78\sqrt2\,\tan^{-1}((x-2)/\sqrt2)+\frac{3x-8}{4(x^2-4x+6)}+C$.
+\bt{41} $2\tan^{-1}\sqrt{x-1}+C$.
+\bt{43} $-2\ln\sqrt x-\frac2{\sqrt x}+2\ln(\sqrt x+1)+C$.
+\bt{45} $\frac3{10}(x^2+1)^{5/3}-\frac34(x^2+1)^{2/3}+C$.
+\bt{47} $2\sqrt x+3\sqrt[3]x+6\sqrt[6]x+6\ln|\sqrt[6]x-1|+C$.
+\bt{49} $4\ln|\sqrt x-2|-2\ln|\sqrt x-1|+C$.
+\bt{51} $\displaystyle\ln\frac{(e^x+2)^2}{e^x+1}+C$.
+\bt{53} $\ln|\tan t+1|-\ln|\tan t+2|+C$.
+\bt{55} $x-\ln(e^x+1)+C$.
+\bt{57} $(x-\frac12)\ln(x^2-x+2)-2x+\sqrt7\,\tan^{-1}((2x-1)/\sqrt7)+C$.
+\bt{59} $-\frac12\ln3\approx-0.55$.
+\bt{61} $\displaystyle\frac12\ln\left|\frac{x-2}x\right|+C$.
+\bt{65} $\displaystyle\frac15\ln\left|\frac{2\tan(x/2)-1}{\tan(x/2)+2}\right|+C$.
+\bt{67} $4\ln(2/3)+2$.
+\bt{69} $-1+\frac{11}3\ln2$.
+\bt{71} $\displaystyle t=\ln\frac{10{,}000}P+11\ln\frac{P-9000}{1000}$.
+\bt{73}
+\[\begin{aligned}
+\text{(a)}\quad&\frac{24{,}110}{4879}\frac1{5x+2}-\frac{668}{323}\frac1{2x+1}-\frac{9438}{80{,}155}\frac1{3x-7}\\
+&\qquad+\frac1{260{,}015}\frac{22{,}098x+48{,}935}{x^2+x+5}.
+\end{aligned}\]
+\[\begin{aligned}
+\text{(b)}\quad&\frac{4822}{4879}\ln|5x+2|-\frac{334}{323}\ln|2x+1|\\
+&-\frac{3146}{80{,}155}\ln|3x-7|+\frac{11{,}049}{260{,}015}\ln(x^2+x+5)\\
+&+\frac{75{,}772}{260{,}015\sqrt{19}}\tan^{-1}\frac{2x+1}{\sqrt{19}}+C.
+\end{aligned}\]
+Hệ thống đại số máy tính (CAS) bỏ các dấu giá trị tuyệt đối và hằng số tích phân.
+\bt{77}
+\[\frac1{a^n(x-a)}-\frac1{a^nx}-\frac1{a^{n-1}x^2}-\cdots-\frac1{ax^n}.\]
+\subsection*{§7.5 — Chiến lược tính tích phân}
+\noindent Bài tập trang 521.
+\bt{1} (a) $\frac12\ln(1+x^2)+C$. (b) $\tan^{-1}x+C$. (c) $\frac12\ln|1+x|-\frac12\ln|1-x|+C$.
+\bt{3} (a) $\frac12(\ln x)^2+C$. (b) $x\ln(2x)-x+C$. (c) $\frac12x^2\ln x-\frac14x^2+C$.
+\bt{5} (a) $\frac12\ln|x-3|-\frac12\ln|x-1|+C$. (b) $-\frac1{x-2}+C$. (c) $\tan^{-1}(x-2)+C$.
+\bt{7} (a) $\frac13e^{x^3}+C$. (b) $e^x(x^2-2x+2)+C$. (c) $\frac12e^{x^2}(x^2-1)+C$.
+\bt{9} $-\ln(1-\sin x)+C$.
+\bt{11} $\frac{32}3\ln2-28/9$.
+\bt{13} $\ln y[\ln(\ln y)-1]+C$.
+\bt{15} $\frac16\tan^{-1}(\frac13x^2)+C$.
+\bt{17} $\frac45\ln2+\frac15\ln3$ (hoặc $\frac15\ln48$).
+\bt{19} $\frac12\sec^{-1}x+\frac{\sqrt{x^2-1}}{2x^2}+C$.
+\bt{21} $-\frac14\cos^4x+C$.
+\bt{23} $x\sec x-\ln|\sec x+\tan x|+C$.
+\bt{25} $\pi^2/4$.
+\bt{27} $e^{e^x}+C$.
+\bt{29} $(x+1)\arctan\sqrt x-\sqrt x+C$.
+\bt{31} $4097/45$.
+\bt{33} $4-\ln4$.
+\bt{35} $x-\ln(1+e^x)+C$.
+\bt{37} $x\ln(x+\sqrt{x^2-1})-\sqrt{x^2-1}+C$.
+\bt{39} $\sin^{-1}x-\sqrt{1-x^2}+C$.
+\bt{41} $2\sin^{-1}((x+1)/2)+\frac{x+1}2\sqrt{3-2x-x^2}+C$.
+\bt{43} $0$.
+\bt{45} $1/4$.
+\bt{47} $\ln|\sec\theta-1|-\ln|\sec\theta|+C$.
+\bt{49} $\theta\tan\theta-\frac12\theta^2-\ln|\sec\theta|+C$.
+\bt{51} $\frac23\tan^{-1}(x^{3/2})+C$.
+\bt{53} $\frac23x^{3/2}-x+2\sqrt x-2\ln(1+\sqrt x)+C$.
+\bt{55} $\ln|x-1|-3(x-1)^{-1}-\frac32(x-1)^{-2}-\frac13(x-1)^{-3}+C$.
+\bt{57} $\displaystyle\ln\left|\frac{\sqrt{4x+1}-1}{\sqrt{4x+1}+1}\right|+C$.
+\bt{59} $\displaystyle-\ln\left|\frac{\sqrt{4x^2+1}+1}{2x}\right|+C$.
+\bt{61} $\frac1m x^2\cosh mx-\frac2{m^2}x\sinh mx+\frac2{m^3}\cosh mx+C$.
+\bt{63} $2\ln\sqrt x-2\ln(1+\sqrt x)+C$.
+\bt{65} $\frac37(x+c)^{7/3}-\frac34c(x+c)^{4/3}+C$.
+\bt{67} $\displaystyle\frac1{32}\ln\left|\frac{x-2}{x+2}\right|-\frac1{16}\tan^{-1}(x/2)+C$.
+\bt{69} $\csc\theta-\cot\theta+C$ hoặc $\tan(\theta/2)+C$.
+\bt{71} $2(x-2\sqrt x+2)e^{\sqrt x}+C$.
+\bt{73} $-\tan^{-1}(\cos^2x)+C$.
+\bt{75} $\frac23[(x+1)^{3/2}-x^{3/2}]+C$.
+\bt{77} $\sqrt2-2/\sqrt3+\ln(2+\sqrt3)-\ln(1+\sqrt2)$.
+\bt{79} $e^x-\ln(1+e^x)+C$.
+\bt{81} $-\sqrt{1-x^2}+\frac12(\arcsin x)^2+C$.
+\bt{83} $\ln|\ln x-1|+C$.
+\bt{85}
+\[2(x-2)\sqrt{1+e^x}+2\ln\frac{\sqrt{1+e^x}+1}{\sqrt{1+e^x}-1}+C.\]
+\bt{87} $\frac13x\sin^3x+\frac13\cos x-\frac19\cos^3x+C$.
+\bt{89} $2\sqrt{1+\sin x}+C$.
+\bt{91} $2\sqrt2$.
+\bt{93} $(3-\sqrt3)/2$ hoặc $1-\sqrt{1-(\sqrt3/2)}$.
+\bt{95} $xe^{x^2}+C$.
+
+\subsection*{§7.6 — Tính tích phân bằng bảng và công nghệ}
+\noindent Bài tập trang 527.
+\bt{1} $-5/21$.
+\bt{3} $\frac12x^2\sin^{-1}(x^2)+\frac12\sqrt{1-x^4}+C$.
+\bt{5} $\frac14y^2\sqrt{4+y^4}-\ln(y^2+\sqrt{4+y^4})+C$.
+\bt{7} $\frac\pi8\arctan(\pi/4)-\frac14\ln(1+\pi^2/16)$.
+\bt{9} $\displaystyle\frac16\ln\left|\frac{\sin x-3}{\sin x+3}\right|+C$.
+\bt{11} $\displaystyle-\frac{\sqrt{9x^2+4}}x+3\ln(3x+\sqrt{9x^2+4})+C$.
+\bt{13} $5\pi/16$.
+\bt{15} $2\sqrt x\arctan\sqrt x-\ln(1+x)+C$.
+\bt{17} $-\ln|\sinh(1/y)|+C$.
+\bt{19}
+\[\begin{aligned}
+&\frac{2y-1}8\sqrt{6+4y-4y^2}+\frac78\sin^{-1}\left(\frac{2y-1}{\sqrt7}\right)\\
+&\qquad-\frac1{12}(6+4y-4y^2)^{3/2}+C.
+\end{aligned}\]
+\bt{21} $\frac19\sin^3x[3\ln(\sin x)-1]+C$.
+\bt{23} $-\ln(\cos^2\theta+\sqrt{\cos^4\theta+4})+C$.
+\bt{25} $\frac18e^{2x}(4x^3-6x^2+6x-3)+C$.
+\bt{27} $\frac1{15}\sin y(3\cos^4y+4\cos^2y+8)+C$.
+\bt{29} $-\frac12x^{-2}\cos^{-1}(x^{-2})+\frac12\sqrt{1-x^{-4}}+C$.
+\bt{31} $\sqrt{e^{2x}-1}-\cos^{-1}(e^{-x})+C$.
+\bt{33} $\frac15\ln|x^5+\sqrt{x^{10}-2}|+C$.
+\bt{35} $\frac38\pi^2$.
+\bt{39} $\frac13\tan x\sec^2x+\frac23\tan x+C$.
+\bt{41} $\frac14x(x^2+2)\sqrt{x^2+4}-2\ln(\sqrt{x^2+4}+x)+C$.
+\bt{43} $\frac14\cos^3x\sin x+\frac38x+\frac38\sin x\cos x+C$.
+\bt{45} $-\ln|\cos x|-\frac12\tan^2x+\frac14\tan^4x+C$.
+\bt{47} (a) $\displaystyle-\ln\left|\frac{1+\sqrt{1-x^2}}x\right|+C$; cả hai có miền xác định $(-1,0)\cup(0,1)$.
+
+\subsection*{§7.7 — Tính gần đúng tích phân}
+\noindent Bài tập trang 539. Giữ các ký hiệu $I,L_n,R_n,T_n,M_n,S_n,E_L,E_R,E_T,E_M,E_S$ như trong nguồn.
+\bt{1} (a) $L_2=6$, $R_2=12$, $M_2\approx9.6$.
+(b) $L_2$ là ước lượng thiếu; $R_2$ và $M_2$ là ước lượng thừa.
+(c) $T_2=9<I$. (d) $L_n<T_n<I<M_n<R_n$.
+\bt{3} (a) $T_4\approx0.895759$ (ước lượng thiếu).
+(b) $M_4\approx0.908907$ (ước lượng thừa); $T_4<I<M_4$.
+\bt{5} (a) $M_6\approx3.177769$, $E_M\approx-0.036176$.
+(b) $S_6\approx3.142949$, $E_S\approx-0.001356$.
+\bt{7} (a) $1.116993$. (b) $1.108667$. (c) $1.111363$.
+\bt{9} (a) $1.777722$. (b) $0.784958$. (c) $0.780895$.
+\bt{11} (a) $10.185560$. (b) $10.208618$. (c) $10.201790$.
+\bt{13} (a) $-2.364034$. (b) $-2.310690$. (c) $-2.346520$.
+\bt{15} (a) $0.243747$. (b) $0.243748$. (c) $0.243751$.
+\bt{17} (a) $8.814278$. (b) $8.799212$. (c) $8.804229$.
+\bt{19} (a) $T_8\approx0.902333$, $M_8\approx0.905620$.
+(b) $|E_T|\le0.0078$, $|E_M|\le0.0039$.
+(c) $n=71$ cho $T_n$, $n=50$ cho $M_n$.
+\bt{21} (a) $T_{10}\approx1.983524$, $E_T\approx0.016476$;
+$M_{10}\approx2.008248$, $E_M\approx-0.008248$;
+$S_{10}\approx2.000110$, $E_S\approx-0.000110$.
+(b) $|E_T|\le0.025839$, $|E_M|\le0.012919$, $|E_S|\le0.000170$.
+(c) $n=509$ cho $T_n$, $n=360$ cho $M_n$, $n=22$ cho $S_n$.
+\bt{23} (a) $2.8$. (b) $7.954926518$. (c) $0.2894$.
+(d) $7.954926521$. (e) Sai số thực tế nhỏ hơn nhiều.
+(f) $10.9$. (g) $7.953789422$. (h) $0.0593$.
+(i) Sai số thực tế nhỏ hơn. (j) $n\ge50$.
+\bt{25}
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & $L_n$ & $R_n$ & $T_n$ & $M_n$\\
+\midrule
+$5$ & $0.742943$ & $1.286599$ & $1.014771$ & $0.992621$\\
+$10$ & $0.867782$ & $1.139610$ & $1.003696$ & $0.998152$\\
+$20$ & $0.932967$ & $1.068881$ & $1.000924$ & $0.999538$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & $E_L$ & $E_R$ & $E_T$ & $E_M$\\
+\midrule
+$5$ & $0.257057$ & $-0.286599$ & $-0.014771$ & $0.007379$\\
+$10$ & $0.132218$ & $-0.139610$ & $-0.003696$ & $0.001848$\\
+$20$ & $0.067033$ & $-0.068881$ & $-0.000924$ & $0.000462$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Các nhận xét giống như những nhận xét sau Ví dụ 1.
+\bt{27}
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$n$ & $T_n$ & $M_n$ & $S_n$\\
+\midrule
+$6$ & $6.695473$ & $6.252572$ & $6.403292$\\
+$12$ & $6.474023$ & $6.363008$ & $6.400206$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$n$ & $E_T$ & $E_M$ & $E_S$\\
+\midrule
+$6$ & $-0.295473$ & $0.147428$ & $-0.003292$\\
+$12$ & $-0.074023$ & $0.036992$ & $-0.000206$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Các nhận xét giống như những nhận xét sau Ví dụ 1.
+\bt{29} (a) $19$. (b) $18.6$. (c) $18.6$.
+\bt{31} (a) $14.4$. (b) $0.5$.
+\bt{33} $70.8^\circ\mathrm F$.
+\bt{35} $37.7\ \mathrm{ft/s}$.
+\bt{37} $10{,}177$ megawatt-giờ.
+\bt{39} (a) $190$. (b) $828$.
+\bt{41} $28$.
+\bt{43} $59.4$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{45}
+\fig[.47]{77_45}{Đồ thị bài 45.}
+\end{minipage}\par
+
+\subsection*{§7.8 — Tích phân suy rộng}
+\noindent Bài tập trang 549. Các ký hiệu C và D của nguồn được viết đầy đủ là ``hội tụ'' và ``phân kỳ''.
+\bt{1} (a), (c) Gián đoạn vô hạn. (b), (d) Khoảng lấy tích phân vô hạn.
+\bt{3} $1/2-1/(2t^2)$; $0.495,0.49995,0.4999995$; $0.5$.
+\bt{5} $1$.
+\bt{7} $1/2$.
+\bt{9} Phân kỳ.
+\bt{11} $2$.
+\bt{13} $-1/4$.
+\bt{15} $11/6$.
+\bt{17} $1/2$.
+\bt{19} $0$.
+\bt{21} Phân kỳ.
+\bt{23} Phân kỳ.
+\bt{25} $\ln2$.
+\bt{27} $-1/4$.
+\bt{29} Phân kỳ.
+\bt{31} $-\pi/8$.
+\bt{33} $2$.
+\bt{35} Phân kỳ.
+\bt{37} $32/3$.
+\bt{39} Phân kỳ.
+\bt{41} $9/2$.
+\bt{43} Phân kỳ.
+\bt{45} $-1/4$.
+\bt{47} $-2/e$.
+\bt{49} $1/e$.
+\fig[.48]{78_49}{Hình minh họa bài 49.}
+\bt{51} $\frac12\ln2$.
+\fig[.48]{78_51}{Hình minh họa bài 51.}
+\bt{53} Diện tích vô hạn.
+\fig[.48]{78_53}{Hình minh họa bài 53.}
+\bt{55} (a)
+\begin{center}
+\begin{tabular}{rr}
+\toprule
+$t$ & $\displaystyle\int_1^t\frac{\sin^2x}{x^2}\,dx$\\
+\midrule
+$2$ & $0.447453$\\
+$5$ & $0.577101$\\
+$10$ & $0.621306$\\
+$100$ & $0.668479$\\
+$1{,}000$ & $0.672957$\\
+$10{,}000$ & $0.673407$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Có vẻ tích phân hội tụ.
+\fig[.48]{78_55}{(c) Đồ thị hai hàm so sánh.}
+\bt{57} Hội tụ.
+\bt{59} Phân kỳ.
+\bt{61} Phân kỳ.
+\bt{63} Phân kỳ.
+\bt{65} Phân kỳ.
+\bt{67} $\pi$.
+\bt{69} $p<1$, $1/(1-p)$.
+\bt{71} $p>-1$, $-1/(p+1)^2$.
+\bt{75} $\pi$.
+\bt{77} $\sqrt{2GM/R}$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{79}
+\fig[.58]{78_79}{(a) Đồ thị; $t$ tính bằng giờ.}
+\end{minipage}\par
+(b) Tốc độ tăng của tỷ lệ $F(t)$ khi $t$ tăng.
+(c) $1$; cuối cùng mọi bóng đèn đều cháy hỏng.
+\bt{81} $\displaystyle\gamma=\frac{cN}{\lambda(k+\lambda)}$.
+\bt{83} $1000$.
+\bt{85} (a) $F(s)=1/s$, $s>0$. (b) $F(s)=1/(s-1)$, $s>1$. (c) $F(s)=1/s^2$, $s>0$.
+\bt{91} $C=1$; $\ln2$.
+\bt{93} Không.
+
+\subsection*{Ôn tập Chương 7}
+\noindent Trang 553.
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+\bt{1} Đúng.
+\bt{3} Sai.
+\bt{5} Sai.
+\bt{7} Sai.
+\bt{9} Sai.
+\bt{11} Đúng.
+\bt{13} (a) Đúng. (b) Sai.
+\bt{15} Sai.
+\bt{17} Sai.
+\subsubsection*{Bài tập}
+\bt{1} $7/2+\ln2$.
+\bt{3} $e^{\sin x}+C$.
+\bt{5} $\ln|2t+1|-\ln|t+1|+C$.
+\bt{7} $2/15$.
+\bt{9} $-\cos(\ln t)+C$.
+\bt{11} $\frac14x^2[2(\ln x)^2-2\ln x+1]+C$.
+\bt{13} $\sqrt3-\pi/3$.
+\bt{15} $3e^{\sqrt[3]x}(x^{2/3}-2x^{1/3}+2)+C$.
+\bt{17} $\frac16[2x^3\tan^{-1}x-x^2+\ln(1+x^2)]+C$.
+\bt{19} $-\frac12\ln|x|+\frac32\ln|x+2|+C$.
+\bt{21} $x\sinh x-\cosh x+C$.
+\bt{23} $\ln|x-2+\sqrt{x^2-4x}|+C$.
+\bt{25} $\frac1{18}\ln(9x^2+6x+5)+\frac19\tan^{-1}[\frac12(3x+1)]+C$.
+\bt{27} $\sqrt2+\ln(\sqrt2+1)$.
+\bt{29} $\displaystyle\ln\left|\frac{\sqrt{x^2+1}-1}x\right|+C$.
+\bt{31} $-\cos(\sqrt{1+x^2})+C$.
+\bt{33} $\frac32\ln(x^2+1)-3\tan^{-1}x+\sqrt2\,\tan^{-1}(x/\sqrt2)+C$.
+\bt{35} $2/5$.
+\bt{37} $0$.
+\bt{39} $6-\frac32\pi$.
+\bt{41} $\displaystyle\frac x{\sqrt{4-x^2}}-\sin^{-1}(x/2)+C$.
+\bt{43} $4\sqrt{1+\sqrt x}+C$.
+\bt{45} $\frac12\sin2x-\frac18\cos4x+C$.
+\bt{47} $\frac18e-1/4$.
+\bt{49} $\tan^{-1}(\frac12\sqrt{e^x-4})+C$.
+\bt{51} $1/36$.
+\bt{53} Phân kỳ.
+\bt{55} $4\ln4-8$.
+\bt{57} $-4/3$.
+\bt{59} $\pi/4$.
+\bt{61} $(x+1)\ln(x^2+2x+2)+2\arctan(x+1)-2x+C$.
+\fig[.48]{r_61}{Đồ thị các hàm $f$ và $F$ trong bài 61.}
+\bt{63} $0$.
+\bt{65}
+\[\begin{aligned}
+&\frac14(2x-1)\sqrt{4x^2-4x-3}\\
+&\qquad-\ln|2x-1+\sqrt{4x^2-4x-3}|+C.
+\end{aligned}\]
+\bt{67} $\frac12\sin x\sqrt{4+\sin^2x}+2\ln(\sin x+\sqrt{4+\sin^2x})+C$.
+\bt{71} Không.
+\bt{73} (a) $1.925444$. (b) $1.920915$. (c) $1.922470$.
+\bt{75} (a) $0.01348$, $n\ge368$. (b) $0.00674$, $n\ge260$.
+\bt{77} $8.6\ \mathrm{mi}$.
+\bt{79} (a) $3.8$. (b) $1.786721,0.000646$. (c) $n\ge30$.
+\bt{81} (a) Phân kỳ. (b) Hội tụ.
+\bt{83} $2$.
+\bt{85} $\frac3{16}\pi^2$.
+
+\clearpage
+\subsection*{Bài toán nâng cao — Problems Plus, Chương 7}
+\noindent Trang 557.
+\bt{1} Cách tâm khoảng $1.85$ inch.
+\bt{3} $0$.
+\bt{9} $f(\pi)=-\pi/2$.
+\bt{13} $(b^ba^{-a})^{1/(b-a)}e^{-1}$.
+\bt{15} $\frac18\pi^2-1/12$.
+\bt{17} $2-\sin^{-1}(2/\sqrt5)$.
+
+\end{document}

@@ -1,0 +1,231 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục G — Logarit được định nghĩa bằng tích phân}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục G}\fancyhead[R]{\small Logarit và tích phân}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{Phụ lục G}
+\section*{Logarit được định nghĩa bằng tích phân}
+Cho đến nay, cách trình bày các hàm mũ và logarit của chúng ta dựa vào trực giác, được hỗ trợ bởi các bằng chứng số và hình ảnh (xem các Mục 1.4, 1.5 và 3.1). Ở đây, ta dùng định lý cơ bản của giải tích để đưa ra một cách trình bày khác, tạo cơ sở chặt chẽ hơn cho những hàm này.
+
+Thay vì bắt đầu từ $b^x$ rồi định nghĩa $\log_bx$ là hàm ngược của nó, lần này ta bắt đầu bằng cách định nghĩa $\ln x$ dưới dạng một tích phân, sau đó định nghĩa hàm mũ là hàm ngược của hàm này. Cần lưu ý rằng ta không dùng bất kỳ định nghĩa hoặc kết quả nào trước đây về các hàm mũ và logarit.
+\section*{Logarit tự nhiên}
+Trước hết, ta định nghĩa $\ln x$ bằng một tích phân.
+\subsection*{1. Định nghĩa}
+\textbf{Hàm logarit tự nhiên} là hàm được định nghĩa bởi
+\[\ln x=\int_1^x\frac1t\,dt,\qquad x>0.\]
+Sự tồn tại của hàm này dựa trên việc tích phân của một hàm liên tục luôn tồn tại. Nếu $x>1$, thì về mặt hình học, $\ln x$ là diện tích bên dưới hyperbol $y=1/t$ từ $t=1$ đến $t=x$ (xem Hình 1).
+\fig[.48]{fig01}{Hình 1. Diện tích miền tô màu bằng $\ln x$ khi $x>1$.}
+Với $x=1$, ta có
+\[\ln1=\int_1^1\frac1t\,dt=0.\]
+Với $0<x<1$,
+\[\ln x=\int_1^x\frac1t\,dt=-\int_x^1\frac1t\,dt<0,\]
+nên $\ln x$ bằng số đối của diện tích trong Hình 2.
+\fig[.48]{fig02}{Hình 2. Diện tích miền tô màu bằng $-\ln x$ khi $0<x<1$.}
+\ex{1}
+\textbf{(a)} Bằng cách so sánh diện tích, chứng tỏ rằng $\frac12<\ln2<\frac34$.
+
+\textbf{(b)} Dùng quy tắc trung điểm với $n=10$ để ước lượng $\ln2$.
+\sol
+\textbf{(a)} Ta có thể xem $\ln2$ là diện tích bên dưới đường cong $y=1/t$ từ $1$ đến $2$. Từ Hình 3, diện tích này lớn hơn diện tích hình chữ nhật $BCDE$ và nhỏ hơn diện tích hình thang $ABCD$. Vì thế
+\[\frac12\cdot1<\ln2<1\cdot\frac12\left(1+\frac12\right),\]
+\[\frac12<\ln2<\frac34.\]
+\fig[.48]{fig03}{Hình 3. So sánh diện tích dưới đường cong với hình chữ nhật và hình thang.}
+\textbf{(b)} Dùng quy tắc trung điểm với $f(t)=1/t$, $n=10$ và $\Delta t=0.1$, ta được
+\[\begin{aligned}\ln2=\int_1^2\frac1t\,dt&\approx(0.1)[f(1.05)+f(1.15)+\cdots+f(1.95)]\\&=(0.1)\left(\frac1{1.05}+\frac1{1.15}+\cdots+\frac1{1.95}\right)\\&\approx0.693.\end{aligned}\]
+Nhận thấy tích phân dùng để định nghĩa $\ln x$ chính là loại tích phân được xét trong Phần 1 của định lý cơ bản của giải tích (xem Mục 5.3). Áp dụng định lý đó, ta có
+\[\frac d{dx}\int_1^x\frac1t\,dt=\frac1x,\]
+và do đó
+\[\frac d{dx}(\ln x)=\frac1x.\tag{2}\]
+Bây giờ ta dùng quy tắc đạo hàm này để chứng minh các tính chất sau của hàm logarit.
+\subsection*{3. Các quy tắc logarit}
+Nếu $x,y$ là các số dương và $r$ là một số hữu tỉ, thì
+\[\text{1.}\quad\ln(xy)=\ln x+\ln y\]
+\[\text{2.}\quad\ln\left(\frac xy\right)=\ln x-\ln y\]
+\[\text{3.}\quad\ln(x^r)=r\ln x.\]
+\par\Needspace{6\baselineskip}\noindent\textit{Chứng minh.}
+
+\textbf{1.} Đặt $f(x)=\ln(ax)$, trong đó $a$ là hằng số dương. Dùng Công thức (2) và quy tắc dây chuyền:
+\[f'(x)=\frac1{ax}\frac d{dx}(ax)=\frac1{ax}\cdot a=\frac1x.\]
+Vậy $f(x)$ và $\ln x$ có cùng đạo hàm, nên chúng sai khác nhau một hằng số:
+\[\ln(ax)=\ln x+C.\]
+Cho $x=1$, ta được $\ln a=\ln1+C=0+C=C$. Vì thế
+\[\ln(ax)=\ln x+\ln a.\]
+Thay hằng số $a$ bằng số $y$ bất kỳ, ta có
+\[\ln(xy)=\ln x+\ln y.\]
+\textbf{2.} Dùng Quy tắc 1 với $x=1/y$:
+\[\ln\frac1y+\ln y=\ln\left(\frac1y\cdot y\right)=\ln1=0,\]
+suy ra
+\[\ln\frac1y=-\ln y.\]
+Dùng Quy tắc 1 lần nữa:
+\[\ln\left(\frac xy\right)=\ln\left(x\cdot\frac1y\right)=\ln x+\ln\frac1y=\ln x-\ln y.\]
+Chứng minh Quy tắc 3 được dành làm bài tập.
+
+Để vẽ đồ thị $y=\ln x$, trước hết ta xác định các giới hạn:
+\[\text{(a)}\quad\lim_{x\to\infty}\ln x=\infty\qquad\text{(b)}\quad\lim_{x\to0^+}\ln x=-\infty.\tag{4}\]
+\par\Needspace{6\baselineskip}\noindent\textit{Chứng minh.}
+
+\textbf{(a)} Dùng Quy tắc 3 với $x=2$, $r=n$ ($n$ là số nguyên dương bất kỳ), ta có $\ln(2^n)=n\ln2$. Vì $\ln2>0$, suy ra $\ln(2^n)\to\infty$ khi $n\to\infty$. Mặt khác, $\ln x$ đồng biến vì đạo hàm $1/x>0$. Do đó $\ln x\to\infty$ khi $x\to\infty$.
+
+\textbf{(b)} Đặt $t=1/x$. Khi $x\to0^+$ thì $t\to\infty$. Dùng (a):
+\[\lim_{x\to0^+}\ln x=\lim_{t\to\infty}\ln\left(\frac1t\right)=\lim_{t\to\infty}(-\ln t)=-\infty.\]
+Nếu $y=\ln x$, $x>0$, thì
+\[\frac{dy}{dx}=\frac1x>0\qquad\text{và}\qquad\frac{d^2y}{dx^2}=-\frac1{x^2}<0.\]
+Vậy $\ln x$ đồng biến và lõm xuống trên $(0,\infty)$. Kết hợp với (4), ta vẽ được đồ thị trong Hình 4.
+\fig[.48]{fig04}{Hình 4. Đồ thị $y=\ln x$.}
+Vì $\ln1=0$ và $\ln x$ là hàm liên tục, đồng biến, nhận những giá trị lớn tùy ý, định lý giá trị trung gian cho thấy có một số tại đó $\ln x$ nhận giá trị $1$ (xem Hình 5). Số quan trọng này được ký hiệu là $e$.
+\fig[.48]{fig05}{Hình 5. Số $e$ thỏa mãn $\ln e=1$.}
+\subsection*{5. Định nghĩa}
+$e$ là số thỏa mãn $\ln e=1$.
+
+Ta sẽ chứng tỏ trong Định lý 19 rằng định nghĩa này phù hợp với định nghĩa trước đây của $e$.
+\section*{Hàm mũ tự nhiên}
+Vì $\ln$ đồng biến nên nó là hàm một-một, do đó có hàm ngược, ký hiệu là $\exp$. Theo định nghĩa hàm ngược,
+\[\exp(x)=y\quad\Longleftrightarrow\quad\ln y=x.\tag{6}\]
+Các đẳng thức khử hàm ngược là
+\[\exp(\ln x)=x\qquad\text{và}\qquad\ln(\exp x)=x.\tag{7}\]
+\textit{Nhắc lại.} Đối với một hàm và hàm ngược của nó,
+\[f^{-1}(x)=y\quad\Longleftrightarrow\quad f(y)=x,\]
+\[f^{-1}(f(x))=x,\qquad f(f^{-1}(x))=x.\]
+Đặc biệt,
+\[\exp(0)=1\quad\text{vì}\quad\ln1=0,\]
+\[\exp(1)=e\quad\text{vì}\quad\ln e=1.\]
+Ta thu được đồ thị $y=\exp x$ bằng cách lấy đối xứng đồ thị $y=\ln x$ qua đường thẳng $y=x$ (xem Hình 6). Miền xác định của $\exp$ là miền giá trị của $\ln$, tức $(-\infty,\infty)$; miền giá trị của $\exp$ là miền xác định của $\ln$, tức $(0,\infty)$.
+\fig[.48]{fig06}{Hình 6. Đồ thị $y=\exp x$ và $y=\ln x$ đối xứng qua $y=x$.}
+Nếu $r$ là số hữu tỉ bất kỳ, quy tắc logarit thứ ba cho
+\[\ln(e^r)=r\ln e=r.\]
+Theo (6), $\exp(r)=e^r$. Vậy $\exp(x)=e^x$ khi $x$ là số hữu tỉ. Điều này dẫn đến định nghĩa $e^x$, kể cả với $x$ vô tỉ, bằng đẳng thức
+\[e^x=\exp(x).\]
+Nói cách khác, vì các lý do trên, ta định nghĩa $e^x$ là hàm ngược của $\ln x$. Với ký hiệu này, (6) trở thành
+\[e^x=y\quad\Longleftrightarrow\quad\ln y=x,\tag{8}\]
+và các đẳng thức (7) trở thành
+\[e^{\ln x}=x,\qquad x>0,\tag{9}\]
+\[\ln(e^x)=x,\qquad\text{với mọi }x.\tag{10}\]
+Hàm mũ tự nhiên $f(x)=e^x$ là một trong những hàm xuất hiện thường xuyên nhất trong giải tích và các ứng dụng. Vì thế cần nắm vững đồ thị (Hình 7) và các tính chất của nó, vốn suy ra từ việc nó là hàm ngược của hàm logarit tự nhiên.
+\fig[.48]{fig07}{Hình 7. Hàm mũ tự nhiên.}
+\subsection*{Các tính chất của hàm mũ}
+Hàm mũ $f(x)=e^x$ là hàm liên tục, đồng biến, có miền xác định $\mathbb R$ và miền giá trị $(0,\infty)$. Do đó $e^x>0$ với mọi $x$. Ngoài ra,
+\[\lim_{x\to-\infty}e^x=0\qquad\text{và}\qquad\lim_{x\to\infty}e^x=\infty.\]
+Vậy trục $x$ là một tiệm cận ngang của $f(x)=e^x$.
+
+Bây giờ ta kiểm chứng rằng $f$ có các tính chất khác vốn được mong đợi ở một hàm mũ.
+\subsection*{11. Các quy tắc lũy thừa}
+Nếu $x,y$ là các số thực và $r$ là số hữu tỉ, thì
+\[\text{1.}\quad e^{x+y}=e^xe^y\]
+\[\text{2.}\quad e^{x-y}=\frac{e^x}{e^y}\]
+\[\text{3.}\quad(e^x)^r=e^{rx}.\]
+\textit{Chứng minh Quy tắc 1.} Dùng quy tắc logarit thứ nhất và Công thức (10):
+\[\ln(e^xe^y)=\ln(e^x)+\ln(e^y)=x+y=\ln(e^{x+y}).\]
+Vì $\ln$ là hàm một-một, suy ra $e^xe^y=e^{x+y}$.
+
+Các Quy tắc 2 và 3 được chứng minh tương tự (xem Bài tập 6 và 7). Như ta sẽ sớm thấy, Quy tắc 3 thực ra đúng với mọi số thực $r$.
+
+Bây giờ ta chứng minh công thức đạo hàm của $e^x$:
+\[\frac d{dx}(e^x)=e^x.\tag{12}\]
+\par\Needspace{6\baselineskip}\noindent\textit{Chứng minh.} Hàm $y=e^x$ khả vi vì nó là hàm ngược của $y=\ln x$, mà ta biết là khả vi với đạo hàm khác không. Để tính đạo hàm, ta dùng phương pháp hàm ngược. Đặt $y=e^x$. Khi đó $\ln y=x$; lấy đạo hàm ẩn theo $x$:
+\[\frac1y\frac{dy}{dx}=1,\]
+\[\frac{dy}{dx}=y=e^x.\]
+\section*{Hàm mũ tổng quát}
+Nếu $b>0$ và $r$ là số hữu tỉ bất kỳ, thì theo (9) và (11),
+\[b^r=(e^{\ln b})^r=e^{r\ln b}.\]
+Vì thế, kể cả với số vô tỉ $x$, ta định nghĩa
+\[b^x=e^{x\ln b}.\tag{13}\]
+Chẳng hạn,
+\[2^{\sqrt3}=e^{\sqrt3\ln2}\approx e^{1.20}\approx3.32.\]
+Hàm $f(x)=b^x$ được gọi là \textbf{hàm mũ cơ số $b$}. Chú ý rằng $b^x$ dương với mọi $x$ vì $e^x$ dương với mọi $x$.
+
+Định nghĩa (13) cho phép mở rộng một trong các quy tắc logarit. Ta đã biết $\ln(b^r)=r\ln b$ khi $r$ hữu tỉ. Nếu bây giờ $r$ là số thực bất kỳ, thì theo Định nghĩa (13),
+\[\ln(b^r)=\ln(e^{r\ln b})=r\ln b.\]
+Do đó
+\[\ln(b^r)=r\ln b\qquad\text{với mọi số thực }r.\tag{14}\]
+Các quy tắc lũy thừa tổng quát suy ra từ Định nghĩa (13) cùng với các quy tắc lũy thừa của $e^x$.
+\Needspace{19\baselineskip}
+\subsection*{15. Các quy tắc lũy thừa}
+Nếu $x,y$ là các số thực và $a,b>0$, thì
+\[\text{1.}\quad b^{x+y}=b^xb^y\]
+\[\text{2.}\quad b^{x-y}=\frac{b^x}{b^y}\]
+\[\text{3.}\quad(b^x)^y=b^{xy}\]
+\[\text{4.}\quad(ab)^x=a^xb^x.\]
+\par\Needspace{6\baselineskip}\noindent\textit{Chứng minh.}
+
+\textbf{1.} Dùng Định nghĩa (13) và các quy tắc lũy thừa của $e^x$:
+\[\begin{aligned}b^{x+y}&=e^{(x+y)\ln b}=e^{x\ln b+y\ln b}\\&=e^{x\ln b}e^{y\ln b}=b^xb^y.\end{aligned}\]
+\textbf{3.} Dùng Công thức (14):
+\[(b^x)^y=e^{y\ln(b^x)}=e^{yx\ln b}=e^{xy\ln b}=b^{xy}.\]
+Các chứng minh còn lại được dành làm bài tập.
+
+Công thức đạo hàm của hàm mũ cũng là hệ quả của Định nghĩa (13):
+\[\frac d{dx}(b^x)=b^x\ln b.\tag{16}\]
+\par\Needspace{6\baselineskip}\noindent\textit{Chứng minh.}
+\[\begin{aligned}\frac d{dx}(b^x)&=\frac d{dx}(e^{x\ln b})\\&=e^{x\ln b}\frac d{dx}(x\ln b)=b^x\ln b.\end{aligned}\]
+Nếu $b>1$ thì $\ln b>0$, nên $(d/dx)b^x=b^x\ln b>0$, chứng tỏ $y=b^x$ đồng biến (xem Hình 8). Nếu $0<b<1$ thì $\ln b<0$, nên $y=b^x$ nghịch biến (xem Hình 9).
+\fig[.50]{fig08}{Hình 8. $y=b^x$ khi $b>1$: giới hạn bằng $0$ khi $x\to-\infty$, bằng $\infty$ khi $x\to\infty$.}
+\fig[.50]{fig09}{Hình 9. $y=b^x$ khi $0<b<1$: giới hạn bằng $\infty$ khi $x\to-\infty$, bằng $0$ khi $x\to\infty$.}
+\section*{Hàm logarit tổng quát}
+Nếu $b>0$, $b\ne1$, thì $f(x)=b^x$ là hàm một-một. Hàm ngược của nó được gọi là \textbf{hàm logarit cơ số $b$}, ký hiệu là $\log_b$. Vì thế
+\[\log_bx=y\quad\Longleftrightarrow\quad b^y=x.\tag{17}\]
+Đặc biệt,
+\[\log_ex=\ln x.\]
+Các quy tắc logarit tương tự các quy tắc của logarit tự nhiên và có thể suy ra từ các quy tắc lũy thừa (xem Bài tập 10).
+
+Để lấy đạo hàm $y=\log_bx$, ta viết lại thành $b^y=x$. Theo Công thức (14), $y\ln b=\ln x$, nên
+\[\log_bx=y=\frac{\ln x}{\ln b}.\]
+Vì $\ln b$ là hằng số, ta có thể lấy đạo hàm:
+\[\begin{aligned}\frac d{dx}(\log_bx)&=\frac d{dx}\frac{\ln x}{\ln b}\\&=\frac1{\ln b}\frac d{dx}(\ln x)=\frac1{x\ln b}.\end{aligned}\]
+\[\frac d{dx}(\log_bx)=\frac1{x\ln b}.\tag{18}\]
+\section*{Biểu diễn số $e$ bằng giới hạn}
+Trong phụ lục này, ta định nghĩa $e$ là số thỏa mãn $\ln e=1$. Định lý sau cho thấy đây chính là số $e$ đã được định nghĩa trong Mục 3.1 (xem Công thức 3.6.5).
+\[e=\lim_{x\to0}(1+x)^{1/x}.\tag{19}\]
+\par\Needspace{6\baselineskip}\noindent\textit{Chứng minh.} Đặt $f(x)=\ln x$. Khi đó $f'(x)=1/x$, nên $f'(1)=1$. Mặt khác, theo định nghĩa đạo hàm,
+\[\begin{aligned}f'(1)&=\lim_{h\to0}\frac{f(1+h)-f(1)}{h}\\&=\lim_{x\to0}\frac{f(1+x)-f(1)}{x}\\&=\lim_{x\to0}\frac{\ln(1+x)-\ln1}{x}\\&=\lim_{x\to0}\left[\frac1x\ln(1+x)\right]\\&=\lim_{x\to0}\ln\bigl((1+x)^{1/x}\bigr).\end{aligned}\]
+Vì $f'(1)=1$, ta có
+\[\lim_{x\to0}\ln\bigl((1+x)^{1/x}\bigr)=1.\]
+Theo Định lý 2.5.8 và tính liên tục của hàm mũ,
+\[\begin{aligned}e=e^1&=e^{\displaystyle\lim_{x\to0}\ln((1+x)^{1/x})}\\&=\lim_{x\to0}e^{\ln((1+x)^{1/x})}\\&=\lim_{x\to0}(1+x)^{1/x}.\end{aligned}\]
+\newpage
+\section*{Bài tập Phụ lục G}
+\bt{1} \textbf{(a)} Bằng cách so sánh diện tích, chứng tỏ rằng
+\[\frac13<\ln1.5<\frac5{12}.\]
+\textbf{(b)} Dùng quy tắc trung điểm với $n=10$ để ước lượng $\ln1.5$.
+\bt{2} Xem Ví dụ 1.
+
+\textbf{(a)} Tìm phương trình tiếp tuyến của đường cong $y=1/t$ song song với cát tuyến $AD$.
+
+\textbf{(b)} Dùng phần (a) để chứng tỏ $\ln2>0.66$.
+\bt{3} Bằng cách so sánh diện tích, chứng tỏ rằng
+\[\frac12+\frac13+\cdots+\frac1n<\ln n<1+\frac12+\frac13+\cdots+\frac1{n-1}.\]
+\bt{4} \textbf{(a)} Bằng cách so sánh diện tích, chứng tỏ rằng $\ln2<1<\ln3$.
+
+\textbf{(b)} Suy ra $2<e<3$.
+\bt{5} Chứng minh quy tắc logarit thứ ba. [Gợi ý: Trước hết chứng tỏ hai vế của đẳng thức có cùng đạo hàm.]
+\bt{6} Chứng minh quy tắc lũy thừa thứ hai của $e^x$ [xem (11)].
+\bt{7} Chứng minh quy tắc lũy thừa thứ ba của $e^x$ [xem (11)].
+\bt{8} Chứng minh quy tắc lũy thừa thứ hai [xem (15)].
+\bt{9} Chứng minh quy tắc lũy thừa thứ tư [xem (15)].
+\bt{10} Suy ra các quy tắc logarit sau từ (15):
+\[\text{(a)}\quad\log_b(xy)=\log_bx+\log_by\]
+\[\text{(b)}\quad\log_b(x/y)=\log_bx-\log_by\]
+\[\text{(c)}\quad\log_b(x^y)=y\log_bx.\]
+
+\end{document}

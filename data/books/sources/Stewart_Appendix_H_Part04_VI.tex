@@ -1,0 +1,852 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 4 — Đáp án các bài tập số lẻ — Chương 4}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 4}\fancyhead[R]{\small Đáp án Chương 4}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 4 — Chương 4: Ứng dụng của đạo hàm}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn. Các chỗ khuyết số không được bổ sung. Đồ thị được trích từ bản gốc.
+
+\section*{Chương 4 — Ứng dụng của đạo hàm}
+\subsection*{§4.1 — Giá trị lớn nhất và giá trị nhỏ nhất}
+\noindent Bài tập trang 286. Trong phần đáp án: GTLN, GTNN là giá trị lớn nhất, giá trị nhỏ nhất trên toàn miền xác định; CĐ, CT là cực đại, cực tiểu địa phương.
+\bt{1} GTNN: giá trị hàm số nhỏ nhất trên toàn miền xác định; CT tại $c$: giá trị hàm số nhỏ nhất khi $x$ ở gần $c$.
+\bt{3} GTLN tại $s$, GTNN tại $r$, CĐ tại $c$, CT tại $b$ và $r$; tại $a$ và $d$ không có cực đại hay cực tiểu.
+\bt{5} GTLN $f(4)=5$; CĐ $f(4)=5$ và $f(6)=4$; CT $f(2)=2$ và $f(1)=f(5)=3$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{7}
+\fig[.40]{41_7}{Đồ thị bài 7.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{9}
+\fig[.42]{41_9}{Đồ thị bài 9.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{11}
+\fig[.85]{41_11}{Các đồ thị (a), (b), (c).}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{13}
+\fig[.85]{41_13}{Các đồ thị (a), (b).}
+\end{minipage}\par
+\bt{15} GTLN $f(-1)=5$.
+\bt{17} GTLN $f(1)=1$.
+\bt{19} GTNN $f(0)=0$.
+\bt{21} GTLN $f(\pi/2)=1$; GTNN $f(-\pi/2)=-1$.
+\bt{23} GTLN $f(2)=\ln2$.
+\bt{25} GTLN $f(0)=1$.
+\bt{27} GTNN $f(1)=-1$; CT $f(0)=0$.
+\bt{29} $-1/6$.
+\bt{31} $-4,0,2$.
+\bt{33} Không có.
+\bt{35} $0,2$.
+\bt{37} $-1,2$.
+\bt{39} $0,4/9$.
+\bt{41} $0,8/7,4$.
+\bt{43} $0,4/3,4$.
+\bt{45} $n\pi$ ($n$ là số nguyên).
+\bt{47} $1/\sqrt e$.
+\bt{49} $10$.
+\bt{51} $f(2)=16$, $f(5)=7$.
+\bt{53} $f(-1)=8$, $f(2)=-19$.
+\bt{55} $f(-2)=33$, $f(2)=-31$.
+\bt{57} $f(0.2)=5.2$, $f(1)=2$.
+\bt{59} $f(4)=4-\sqrt[3]4$, $f(\sqrt3/9)=-2\sqrt3/9$.
+\bt{61} $f(\pi/6)=3\sqrt3/2$, $f(\pi/2)=0$.
+\bt{63} $f(e^{1/2})=1/(2e)$, $f(1/2)=-4\ln2$.
+\bt{65} $f(1)=\ln3$, $f(-1/2)=\ln(3/4)$.
+\bt{67} $\displaystyle f\left(\frac{a}{a+b}\right)=\frac{a^ab^b}{(a+b)^{a+b}}$.
+\bt{69} (a) $2.19,1.81$. (b) $\dfrac6{25}\sqrt[5]{\dfrac35}+2$, $-\dfrac6{25}\sqrt[5]{\dfrac35}+2$.
+\bt{71} (a) $0.32,0.00$. (b) $3\sqrt3/16,0$.
+\bt{73} $0.0177\ \mathrm{g/dL}$; $21.4$ phút.
+\bt{75} $\approx3.9665^\circ\mathrm C$.
+\bt{77} Khoảng $4.1$ tháng sau ngày 1 tháng 1.
+\bt{79} (a) $r=\frac23r_0$. (b) $v=\frac4{27}kr_0^3$.
+\fig[.48]{41_79}{(c) Đồ thị.}
+
+\subsection*{§4.2 — Định lý giá trị trung bình}
+\noindent Bài tập trang 295.
+\bt{1} $1,5$.
+\bt{3} (a) $g$ liên tục trên $[0,8]$ và khả vi trên $(0,8)$. (b) $2.2,6.4$. (c) $3.7,5.5$.
+\bt{5} Không.
+\bt{7} Có; $\approx3.8$.
+\bt{9} $1$.
+\bt{11} $\pi$.
+\bt{13} $f$ không khả vi trên $(-1,1)$.
+\bt{15} $1$.
+\bt{17} $3/\ln4$.
+\bt{19} $1$; có.
+\fig[.45]{42_19}{Đồ thị bài 19.}
+\bt{21} $f$ không liên tục tại $3$.
+\bt{29} $16$.
+\bt{31} Không.
+\bt{37} Không.
+
+\subsection*{§4.3 — Đạo hàm cho biết gì về hình dạng đồ thị}
+\noindent Bài tập trang 305. Quy ước: ``cong lên'' ứng với $f''>0$, ``cong xuống'' ứng với $f''<0$; ĐU: điểm uốn; TCĐ, TCN, TCX: tiệm cận đứng, ngang, xiên. Các khoảng liệt kê sau ``tăng'', ``giảm'' đều là khoảng đơn điệu tương ứng.
+\bt{1} (a) $(1,3),\allowbreak(4,6)$. (b) $(0,1),\allowbreak(3,4)$. (c) $(0,2)$. (d) $(2,4),\allowbreak(4,6)$. (e) $(2,3)$.
+\bt{3} (a) Tiêu chuẩn tăng–giảm. (b) Tiêu chuẩn độ cong. (c) Tìm các điểm tại đó chiều cong thay đổi.
+\bt{5} (a) Tăng: $(0,1),\allowbreak(3,5)$; giảm: $(1,3),\allowbreak(5,6)$. (b) CĐ tại $x=1,5$; CT tại $x=3$.
+\bt{7} (a) $3,5$. (b) $2,4,6$. (c) $1,7$.
+\bt{9} Tăng: $(-\infty,1),\allowbreak(4,\infty)$; giảm: $(1,4)$; CĐ $f(1)=6$; CT $f(4)=-21$.
+\bt{11} Tăng: $(2,\infty)$; giảm: $(-\infty,2)$; CT $f(2)=-31$.
+\bt{13} Tăng: $(-\infty,4),\allowbreak(6,\infty)$; giảm: $(4,5),\allowbreak(5,6)$; CĐ $f(4)=8$; CT $f(6)=12$.
+\bt{15} Tăng: $(0,\pi/4),\allowbreak(5\pi/4,2\pi)$; giảm: $(\pi/4,5\pi/4)$; CĐ $f(\pi/4)=\sqrt2$; CT $f(5\pi/4)=-\sqrt2$.
+\bt{17} Cong lên: $(1,\infty)$; cong xuống: $(-\infty,1)$; ĐU $(1,-7)$.
+\bt{19} Cong lên: $(0,\pi/4),\allowbreak(3\pi/4,\pi)$; cong xuống: $(\pi/4,3\pi/4)$; ĐU $(\pi/4,1/2),\allowbreak(3\pi/4,1/2)$.
+\bt{21} Cong lên: $(-\sqrt5,\sqrt5)$; cong xuống: $(-\infty,-\sqrt5),\allowbreak(\sqrt5,\infty)$; ĐU $(\pm\sqrt5,\ln10)$.
+\bt{23} (a) Tăng: $(-1,0),\allowbreak(1,\infty)$; giảm: $(-\infty,-1),\allowbreak(0,1)$. (b) CĐ $f(0)=3$; CT $f(\pm1)=2$. (c) Cong lên: $(-\infty,-\sqrt3/3),\allowbreak(\sqrt3/3,\infty)$; cong xuống: $(-\sqrt3/3,\sqrt3/3)$; ĐU $(\pm\sqrt3/3,22/9)$.
+\bt{25} (a) Tăng: $(1,\infty)$; giảm: $(0,1)$. (b) CT $f(1)=0$. (c) Cong lên: $(0,\infty)$; không có ĐU.
+\bt{27} (a) Tăng: $(-1/2,\infty)$; giảm: $(-\infty,-1/2)$. (b) CT $f(-1/2)=-1/(2e)$. (c) Cong lên: $(-1,\infty)$; cong xuống: $(-\infty,-1)$; ĐU $(-1,-1/e^2)$.
+\bt{29} CĐ $f(1)=2$; CT $f(0)=1$.
+\bt{31} $(-3,\infty)$.
+\bt{33} (a) $f$ có cực đại địa phương tại $2$. (b) $f$ có tiếp tuyến nằm ngang tại $6$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{35}
+\fig[.85]{43_35}{Đồ thị (a), (b).}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{37}
+\fig[.40]{43_37}{Đồ thị bài 37.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{39}
+\fig[.45]{43_39}{Đồ thị bài 39.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{41}
+\fig[.50]{43_41}{Đồ thị bài 41.}
+\end{minipage}\par
+\bt{43} (a) Tăng: $(0,2),\allowbreak(4,6),\allowbreak(8,\infty)$; giảm: $(2,4),\allowbreak(6,8)$. (b) CĐ tại $x=2,6$; CT tại $x=4,8$. (c) Cong lên: $(3,6),\allowbreak(6,\infty)$; cong xuống: $(0,3)$. (d) $3$.
+\fig[.42]{43_43}{(e) Đồ thị.}
+\bt{45} (a) Tăng: $(-\infty,0),\allowbreak(2,\infty)$; giảm: $(0,2)$. (b) CĐ $f(0)=4$; CT $f(2)=0$. (c) Cong lên: $(1,\infty)$; cong xuống: $(-\infty,1)$; ĐU $(1,2)$.
+\fig[.42]{43_45}{(d) Đồ thị.}
+\bt{47} (a) Tăng: $(-2,0),\allowbreak(2,\infty)$; giảm: $(-\infty,-2),\allowbreak(0,2)$. (b) CĐ $f(0)=3$; CT $f(\pm2)=-5$. (c) Cong lên: $(-\infty,-2/\sqrt3),\allowbreak(2/\sqrt3,\infty)$; cong xuống: $(-2/\sqrt3,2/\sqrt3)$; ĐU $(\pm2/\sqrt3,-13/9)$.
+\fig[.56]{43_47}{(d) Đồ thị.}
+\bt{49} (a) Tăng: $(2,\infty)$; giảm: $(-\infty,2)$. (b) CT $g(2)=-4$. (c) Cong lên: $(-\infty,0),\allowbreak(4/3,\infty)$; cong xuống: $(0,4/3)$; ĐU $(0,12),\allowbreak(4/3,68/27)$.
+\fig[.43]{43_49}{(d) Đồ thị.}
+\bt{51} (a) Tăng: $(-\infty,0),\allowbreak(2,\infty)$; giảm: $(0,2)$. (b) CĐ $f(0)=0$; CT $f(2)=-320$. (c) Cong lên: $(\sqrt[5]{16/3},\infty)$; cong xuống: $(-\infty,\sqrt[5]{16/3})$; ĐU $(\sqrt[5]{16/3},-\frac{320}3\sqrt[5]{256/9})\approx(1.398,-208.4)$.
+\fig[.43]{43_51}{(d) Đồ thị.}
+\bt{53} (a) Tăng: $(-\infty,4)$; giảm: $(4,6)$. (b) CĐ $F(4)=4\sqrt2$. (c) Cong xuống: $(-\infty,6)$; không có ĐU.
+\fig[.43]{43_53}{(d) Đồ thị.}
+\bt{55} (a) Tăng: $(-1,\infty)$; giảm: $(-\infty,-1)$. (b) CT $C(-1)=-3$. (c) Cong lên: $(-\infty,0),\allowbreak(2,\infty)$; cong xuống: $(0,2)$; ĐU $(0,0),\allowbreak(2,6\sqrt[3]2)$.
+\fig[.43]{43_55}{(d) Đồ thị.}
+\bt{57} (a) Tăng: $(\pi,2\pi)$; giảm: $(0,\pi)$. (b) CT $f(\pi)=-1$. (c) Cong lên: $(\pi/3,5\pi/3)$; cong xuống: $(0,\pi/3),\allowbreak(5\pi/3,2\pi)$; ĐU $(\pi/3,5/4),\allowbreak(5\pi/3,5/4)$.
+\fig[.45]{43_57}{(d) Đồ thị.}
+\bt{59} (a) TCĐ $x=0$; TCN $y=1$. (b) Tăng: $(0,2)$; giảm: $(-\infty,0),\allowbreak(2,\infty)$. (c) CĐ $f(2)=5/4$. (d) Cong lên: $(3,\infty)$; cong xuống: $(-\infty,0),\allowbreak(0,3)$; ĐU $(3,11/9)$.
+\fig[.45]{43_59}{(e) Đồ thị.}
+\bt{61} (a) TCĐ $x=0$; TCN $y=1$. (b) Tăng: $(-\infty,0),\allowbreak(0,\infty)$. (c) Không có. (d) Cong lên: $(-\infty,0),\allowbreak(0,1)$; cong xuống: $(1,\infty)$; ĐU $(1,1/e^2)$.
+\fig[.48]{43_61}{(e) Đồ thị.}
+\bt{63} (a) TCN $y=0$. (b) Tăng: $(-\infty,0)$; giảm: $(0,\infty)$. (c) CĐ $f(0)=1$. (d) Cong lên: $(-\infty,-1/\sqrt2),\allowbreak(1/\sqrt2,\infty)$; cong xuống: $(-1/\sqrt2,1/\sqrt2)$; ĐU $(\pm1/\sqrt2,e^{-1/2})$.
+\fig[.48]{43_63}{(e) Đồ thị.}
+\bt{65} (a) TCĐ $x=0,x=e$. (b) Giảm: $(0,e)$. (c) Không có. (d) Cong lên: $(0,1)$; cong xuống: $(1,e)$; ĐU $(1,0)$.
+\fig[.48]{43_65}{(e) Đồ thị.}
+\bt{67} $f$ cong lên trên $(-\infty,\infty)$ với mọi $c>0$. Khi $c$ tăng, điểm cực tiểu càng xa gốc tọa độ.
+\bt{69} (a) CĐ và GTLN $f(1)=\sqrt2$, không có giá trị nhỏ nhất. (b) $(3-\sqrt{17})/4$.
+\bt{71} (b) Cong xuống: $(0,0.85),\allowbreak(1.57,2.29)$; cong lên: $(0.85,1.57),\allowbreak(2.29,\pi)$; ĐU $(0.85,0.74),\allowbreak(1.57,0),\allowbreak(2.29,-0.74)$.
+\bt{73} Cong lên: $(-\infty,-0.6),\allowbreak(0.0,\infty)$; cong xuống: $(-0.6,0.0)$.
+\bt{75} (a) Tốc độ tăng ban đầu rất nhỏ, tăng đến cực đại tại $t\approx8$ giờ, sau đó giảm dần về $0$. (b) Khi $t=8$. (c) Cong lên: $(0,8)$; cong xuống: $(8,18)$. (d) $(8,350)$.
+\bt{77} Nếu $D(t)$ là mức thâm hụt theo thời gian thì tại thời điểm phát biểu, $D'(t)>0$ nhưng $D''(t)<0$.
+\bt{79} $K(3)-K(2)$; cong xuống.
+\bt{81} $28.57$ phút, khi tốc độ tăng nồng độ thuốc trong máu lớn nhất; $85.71$ phút, khi tốc độ giảm lớn nhất.
+\fig[.52]{43_81}{Đồ thị bài 81.}
+\bt{83} $f(x)=\frac19(2x^3+3x^2-12x+7)$.
+
+\subsection*{§4.4 — Các dạng vô định và quy tắc l’Hospital}
+\noindent Bài tập trang 316.
+\bt{1} (a) Vô định. (b) $0$. (c) $0$. (d) $\infty$, $-\infty$ hoặc không tồn tại. (e) Vô định.
+\bt{3} (a) $-\infty$. (b) Vô định. (c) $\infty$.
+\bt{5} $9/4$.
+\bt{7} $1$.
+\bt{9} $6$.
+\bt{11} $7/3$.
+\bt{13} $\sqrt2/2$.
+\bt{15} $2$.
+\bt{17} $1/4$.
+\bt{19} $0$.
+\bt{21} $-\infty$.
+\bt{23} $-1/3$.
+\bt{25} $3$.
+\bt{27} $2$.
+\bt{29} $1$.
+\bt{31} $1$.
+\bt{33} $1/\ln3$.
+\bt{35} $0$.
+\bt{37} $0$.
+\bt{39} $a/b$.
+\bt{41} $1/24$.
+\bt{43} $\pi$.
+\bt{45} $5/3$.
+\bt{47} $0$.
+\bt{49} $-2/\pi$.
+\bt{51} $1/2$.
+\bt{53} $1/2$.
+\bt{55} $0$.
+\bt{57} $1$.
+\bt{59} $e^{-2}$.
+\bt{61} $1/e$.
+\bt{63} $1$.
+\bt{65} $e^4$.
+\bt{67} $e^3$.
+\bt{69} $0$.
+\bt{71} $e^2$.
+\bt{73} $1/4$.
+\bt{77} $1$.
+\bt{79} $f$ có GTNN với $c>0$. Khi $c$ tăng, các điểm cực tiểu càng xa gốc tọa độ.
+\bt{83} (a) $M$; dân số sẽ tiến đến mức tối đa khi thời gian tăng. (b) $P_0e^{kt}$; dạng hàm mũ.
+\bt{85} $16a/9$.
+\bt{87} $1/2$.
+\bt{89} (a) Một khả năng: $f(x)=7/x^2$, $g(x)=1/x^2$. (b) Một khả năng: $f(x)=7+1/x^2$, $g(x)=1/x^2$.
+\bt{91} (a).
+
+\subsection*{§4.5 — Tổng hợp phương pháp khảo sát và vẽ đồ thị}
+\noindent Bài tập trang 327. A: miền xác định; B: giao điểm với các trục; C: đối xứng và chu kỳ; D: tiệm cận; E: tính đơn điệu; F: cực trị địa phương; G: độ cong và điểm uốn; H: đồ thị.
+\bt{1}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao trục $Oy$: $0$; hoành độ giao trục $Ox$: $-3,0$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(-\infty,-2),\allowbreak(0,\infty)$; giảm: $(-2,0)$.\par
+\textbf{F.} CĐ $f(-2)=4$; CT $f(0)=0$.\par
+\textbf{G.} Cong lên: $(-1,\infty)$; cong xuống: $(-\infty,-1)$; ĐU $(-1,2)$.\par
+\fig[.48]{45_1}{H. Đồ thị.}
+\bt{3}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0,\sqrt[3]4$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(1,\infty)$; giảm: $(-\infty,1)$.\par
+\textbf{F.} CT $f(1)=-3$.\par
+\textbf{G.} Cong lên: $(-\infty,\infty)$.\par
+\fig[.48]{45_3}{H. Đồ thị.}
+\bt{5}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0,4$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(1,\infty)$; giảm: $(-\infty,1)$.\par
+\textbf{F.} CT $f(1)=-27$.\par
+\textbf{G.} Cong lên: $(-\infty,2),\allowbreak(4,\infty)$; cong xuống: $(2,4)$; ĐU $(2,-16),\allowbreak(4,0)$.\par
+\fig[.48]{45_5}{H. Đồ thị.}
+\bt{7}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0$.\par
+\textbf{C.} Đối xứng qua $(0,0)$.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(-\infty,\infty)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-2,0),\allowbreak(2,\infty)$; cong xuống: $(-\infty,-2),\allowbreak(0,2)$; ĐU $(-2,-256/15),\allowbreak(0,0),\allowbreak(2,256/15)$.\par
+\fig[.48]{45_7}{H. Đồ thị.}
+\bt{9}
+\textbf{A.} $(-\infty,-2)\cup(-2,\infty)$.\par
+\textbf{B.} Tung độ giao $Oy$: $3/2$; hoành độ giao $Ox$: $-3/2$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=-2$; TCN $y=2$.\par
+\textbf{E.} Tăng: $(-\infty,-2),\allowbreak(-2,\infty)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-\infty,-2)$; cong xuống: $(-2,\infty)$.\par
+\fig[.48]{45_9}{H. Đồ thị.}
+\bt{11}
+\textbf{A.} $(-\infty,1)\cup(1,2)\cup(2,\infty)$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=2$; TCN $y=-1$.\par
+\textbf{E.} Tăng: $(-\infty,1),\allowbreak(1,2),\allowbreak(2,\infty)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-\infty,1),\allowbreak(1,2)$; cong xuống: $(2,\infty)$.\par
+\fig[.48]{45_11}{H. Đồ thị.}
+\bt{13}
+\textbf{A.} $(-\infty,-2)\cup(-2,2)\cup(2,\infty)$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0$.\par
+\textbf{C.} Đối xứng qua $(0,0)$.\par
+\textbf{D.} TCĐ $x=\pm2$; TCN $y=0$.\par
+\textbf{E.} Giảm: $(-\infty,-2),\allowbreak(-2,2),\allowbreak(2,\infty)$.\par
+\textbf{F.} Không có cực trị địa phương.\par
+\textbf{G.} Cong lên: $(-2,0),\allowbreak(2,\infty)$; cong xuống: $(-\infty,-2),\allowbreak(0,2)$; ĐU $(0,0)$.\par
+\fig[.48]{45_13}{H. Đồ thị.}
+\bt{15}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0$.\par
+\textbf{C.} Đối xứng qua trục $Oy$.\par
+\textbf{D.} TCN $y=1$.\par
+\textbf{E.} Tăng: $(0,\infty)$; giảm: $(-\infty,0)$.\par
+\textbf{F.} CT $f(0)=0$.\par
+\textbf{G.} Cong lên: $(-1,1)$; cong xuống: $(-\infty,-1),\allowbreak(1,\infty)$; ĐU $(\pm1,1/4)$.\par
+\fig[.48]{45_15}{H. Đồ thị.}
+\bt{17}
+\textbf{A.} $(-\infty,0)\cup(0,\infty)$.\par
+\textbf{B.} Hoành độ giao $Ox$: $1$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=0$; TCN $y=0$.\par
+\textbf{E.} Tăng: $(0,2)$; giảm: $(-\infty,0),\allowbreak(2,\infty)$.\par
+\textbf{F.} CĐ $f(2)=1/4$.\par
+\textbf{G.} Cong lên: $(3,\infty)$; cong xuống: $(-\infty,0),\allowbreak(0,3)$; ĐU $(3,2/9)$.\par
+\fig[.48]{45_17}{H. Đồ thị.}
+\bt{19}
+\textbf{A.} $(-\infty,-1)\cup(-1,\infty)$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=-1$; TCN $y=1$.\par
+\textbf{E.} Tăng: $(-\infty,-1),\allowbreak(-1,\infty)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-\infty,-1),\allowbreak(0,\sqrt[3]{1/2})$; cong xuống: $(-1,0),\allowbreak(\sqrt[3]{1/2},\infty)$; ĐU $(0,0),\allowbreak(\sqrt[3]{1/2},1/3)$.\par
+\fig[.48]{45_19}{H. Đồ thị.}
+\bt{21}
+\textbf{A.} $[0,\infty)$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0,3$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(1,\infty)$; giảm: $(0,1)$.\par
+\textbf{F.} CT $f(1)=-2$.\par
+\textbf{G.} Cong lên: $(0,\infty)$.\par
+\fig[.48]{45_21}{H. Đồ thị.}
+\bt{23}
+\textbf{A.} $(-\infty,-2]\cup[1,\infty)$.\par
+\textbf{B.} Hoành độ giao $Ox$: $-2,1$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(1,\infty)$; giảm: $(-\infty,-2)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong xuống: $(-\infty,-2),\allowbreak(1,\infty)$.\par
+\fig[.48]{45_23}{H. Đồ thị.}
+\bt{25}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0$.\par
+\textbf{C.} Đối xứng qua $(0,0)$.\par
+\textbf{D.} TCN $y=\pm1$.\par
+\textbf{E.} Tăng: $(-\infty,\infty)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-\infty,0)$; cong xuống: $(0,\infty)$; ĐU $(0,0)$.\par
+\fig[.48]{45_25}{H. Đồ thị.}
+\bt{27}
+\textbf{A.} $[-1,0)\cup(0,1]$.\par
+\textbf{B.} Hoành độ giao $Ox$: $\pm1$.\par
+\textbf{C.} Đối xứng qua $(0,0)$.\par
+\textbf{D.} TCĐ $x=0$.\par
+\textbf{E.} Giảm: $(-1,0),\allowbreak(0,1)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-1,-\sqrt{2/3}),\allowbreak(0,\sqrt{2/3})$; cong xuống: $(-\sqrt{2/3},0),\allowbreak(\sqrt{2/3},1)$; ĐU $(\pm\sqrt{2/3},\pm1/\sqrt2)$.\par
+\fig[.48]{45_27}{H. Đồ thị.}
+\bt{29}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $\pm3\sqrt3,0$.\par
+\textbf{C.} Đối xứng qua $(0,0)$.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(-\infty,-1),\allowbreak(1,\infty)$; giảm: $(-1,1)$.\par
+\textbf{F.} CĐ $f(-1)=2$; CT $f(1)=-2$.\par
+\textbf{G.} Cong lên: $(0,\infty)$; cong xuống: $(-\infty,0)$; ĐU $(0,0)$.\par
+\fig[.48]{45_29}{H. Đồ thị.}
+\bt{31}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $-1$; hoành độ giao $Ox$: $\pm1$.\par
+\textbf{C.} Đối xứng qua trục $Oy$.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(0,\infty)$; giảm: $(-\infty,0)$.\par
+\textbf{F.} CT $f(0)=-1$.\par
+\textbf{G.} Cong lên: $(-1,1)$; cong xuống: $(-\infty,-1),\allowbreak(1,\infty)$; ĐU $(\pm1,0)$.\par
+\fig[.48]{45_31}{H. Đồ thị.}
+\bt{33}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $n\pi$ ($n$ nguyên).\par
+\textbf{C.} Đối xứng qua $(0,0)$; chu kỳ $2\pi$.\par
+\textbf{D.} Không có. Các đáp án E–G xét trên $0\le x\le\pi$.\par
+\textbf{E.} Tăng: $(0,\pi/2)$; giảm: $(\pi/2,\pi)$.\par
+\textbf{F.} CĐ $f(\pi/2)=1$.\par
+\textbf{G.} Đặt $\alpha=\sin^{-1}\sqrt{2/3}$; cong lên: $(0,\alpha),\allowbreak(\pi-\alpha,\pi)$; cong xuống: $(\alpha,\pi-\alpha)$; ĐU tại $x=0,\pi,\alpha,\pi-\alpha$.\par
+\fig[.48]{45_33}{H. Đồ thị.}
+\bt{35}
+\textbf{A.} $(-\pi/2,\pi/2)$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0$.\par
+\textbf{C.} Đối xứng qua trục $Oy$.\par
+\textbf{D.} TCĐ $x=\pm\pi/2$.\par
+\textbf{E.} Tăng: $(0,\pi/2)$; giảm: $(-\pi/2,0)$.\par
+\textbf{F.} CT $f(0)=0$.\par
+\textbf{G.} Cong lên: $(-\pi/2,\pi/2)$.\par
+\fig[.48]{45_35}{H. Đồ thị.}
+\bt{37}
+\textbf{A.} $[-2\pi,2\pi]$.\par
+\textbf{B.} Tung độ giao $Oy$: $\sqrt3$; hoành độ giao $Ox$: $-4\pi/3,-\pi/3,2\pi/3,5\pi/3$.\par
+\textbf{C.} Chu kỳ $2\pi$.\par
+\textbf{D.} Không có.\par
+{\raggedright \textbf{E.} Tăng: $(-2\pi,-11\pi/6),\allowbreak(-5\pi/6,\pi/6),\allowbreak(7\pi/6,2\pi)$; giảm: $(-11\pi/6,-5\pi/6),\allowbreak(\pi/6,7\pi/6)$.\par\par}
+\textbf{F.} CĐ $f(-11\pi/6)=f(\pi/6)=2$; CT $f(-5\pi/6)=f(7\pi/6)=-2$.\par
+\textbf{G.} Cong lên: $(-4\pi/3,-\pi/3),\allowbreak(2\pi/3,5\pi/3)$; cong xuống: $(-2\pi,-4\pi/3),\allowbreak(-\pi/3,2\pi/3),\allowbreak(5\pi/3,2\pi)$; ĐU $(-4\pi/3,0),\allowbreak(-\pi/3,0),\allowbreak(2\pi/3,0),\allowbreak(5\pi/3,0)$.\par
+\fig[.48]{45_37}{H. Đồ thị.}
+\bt{39}
+\textbf{A.} Mọi số thực trừ $(2n+1)\pi$ ($n$ nguyên).\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $2n\pi$.\par
+\textbf{C.} Đối xứng qua gốc tọa độ; chu kỳ $2\pi$.\par
+\textbf{D.} TCĐ $x=(2n+1)\pi$.\par
+\textbf{E.} Tăng: $((2n-1)\pi,(2n+1)\pi)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(2n\pi,(2n+1)\pi)$; cong xuống: $((2n-1)\pi,2n\pi)$; ĐU $(2n\pi,0)$.\par
+\fig[.48]{45_39}{H. Đồ thị.}
+\bt{41}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $\pi/4$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCN $y=0,y=\pi/2$.\par
+\textbf{E.} Tăng: $(-\infty,\infty)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-\infty,0)$; cong xuống: $(0,\infty)$; ĐU $(0,\pi/4)$.\par
+\fig[.48]{45_41}{H. Đồ thị.}
+\bt{43}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $1/2$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCN $y=0,y=1$.\par
+\textbf{E.} Tăng trên $\mathbb R$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-\infty,0)$; cong xuống: $(0,\infty)$; ĐU $(0,1/2)$.\par
+\fig[.48]{45_43}{H. Đồ thị.}
+\bt{45}
+\textbf{A.} $(0,\infty)$.\par
+\textbf{B.} Không có.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=0$.\par
+\textbf{E.} Tăng: $(1,\infty)$; giảm: $(0,1)$.\par
+\textbf{F.} CT $f(1)=1$.\par
+\textbf{G.} Cong lên: $(0,2)$; cong xuống: $(2,\infty)$; ĐU $(2,1/2+\ln2)$.\par
+\fig[.48]{45_45}{H. Đồ thị.}
+\bt{47}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $1/4$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCN $y=0,y=1$.\par
+\textbf{E.} Giảm trên $\mathbb R$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(\ln(1/2),\infty)$; cong xuống: $(-\infty,\ln(1/2))$; ĐU $(\ln(1/2),4/9)$.\par
+\fig[.48]{45_47}{H. Đồ thị.}
+\bt{49}
+\textbf{A.} Mọi $x\in(2n\pi,(2n+1)\pi)$ ($n$ nguyên).\par
+\textbf{B.} Hoành độ giao $Ox$: $\pi/2+2n\pi$.\par
+\textbf{C.} Chu kỳ $2\pi$.\par
+\textbf{D.} TCĐ $x=n\pi$.\par
+\textbf{E.} Tăng: $(2n\pi,\pi/2+2n\pi)$; giảm: $(\pi/2+2n\pi,(2n+1)\pi)$.\par
+\textbf{F.} CĐ $f(\pi/2+2n\pi)=0$.\par
+\textbf{G.} Cong xuống: $(2n\pi,(2n+1)\pi)$.\par
+\fig[.48]{45_49}{H. Đồ thị.}
+\bt{51}
+\textbf{A.} $(-\infty,0)\cup(0,\infty)$.\par
+\textbf{B.} Không có.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=0$.\par
+\textbf{E.} Tăng: $(-\infty,-1),\allowbreak(0,\infty)$; giảm: $(-1,0)$.\par
+\textbf{F.} CĐ $f(-1)=-e$.\par
+\textbf{G.} Cong lên: $(0,\infty)$; cong xuống: $(-\infty,0)$.\par
+\fig[.48]{45_51}{H. Đồ thị.}
+\bt{53}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $1$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCN $y=e^{\pm\pi/2}$.\par
+\textbf{E.} Tăng trên $\mathbb R$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-\infty,1/2)$; cong xuống: $(1/2,\infty)$; ĐU $(1/2,e^{\arctan(1/2)})$.\par
+\fig[.48]{45_53}{H. Đồ thị.}
+\bt{55} (a) $(-\infty,7]$; $(-\infty,3)\cup(3,7)$. (b) $3,5$. (c) $-1/\sqrt3\approx-0.58$. (d) TCN $y=\sqrt2$.
+\bt{57} (a) $\mathbb R$; $(-\infty,3)\cup(3,7)\cup(7,\infty)$. (b) $3,5,7,9$. (c) $-2$. (d) TCN $y=1,y=2$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{59}
+\fig[.52]{45_59}{Đồ thị bài 59.}
+\end{minipage}\par
+\bt{61} (a) Khi $t=(\ln a)/k$. (b) Khi $t=(\ln a)/k$.
+\fig[.56]{45_61}{(c) Đồ thị.}
+\par\noindent\begin{minipage}{\linewidth}
+\bt{63}
+\fig[.43]{45_63}{Đồ thị bài 63.}
+\end{minipage}\par
+\bt{65} $y=x-1$.
+\bt{67} $y=2x-3$.
+\bt{69}
+\textbf{A.} $(-\infty,1)\cup(1,\infty)$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $0$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=1$; TCX $y=x+1$.\par
+\textbf{E.} Tăng: $(-\infty,0),\allowbreak(2,\infty)$; giảm: $(0,1),\allowbreak(1,2)$.\par
+\textbf{F.} CĐ $f(0)=0$; CT $f(2)=4$.\par
+\textbf{G.} Cong lên: $(1,\infty)$; cong xuống: $(-\infty,1)$.\par
+\fig[.48]{45_69}{H. Đồ thị.}
+\bt{71}
+\textbf{A.} $(-\infty,0)\cup(0,\infty)$.\par
+\textbf{B.} Hoành độ giao $Ox$: $-\sqrt[3]4$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=0$; TCX $y=x$.\par
+\textbf{E.} Tăng: $(-\infty,0),\allowbreak(2,\infty)$; giảm: $(0,2)$.\par
+\textbf{F.} CT $f(2)=3$.\par
+\textbf{G.} Cong lên: $(-\infty,0),\allowbreak(0,\infty)$.\par
+\fig[.48]{45_71}{H. Đồ thị.}
+\bt{73}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $2$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCX $y=1+x/2$.\par
+\textbf{E.} Tăng: $(\ln2,\infty)$; giảm: $(-\infty,\ln2)$.\par
+\textbf{F.} CT $f(\ln2)=3/2+(\ln2)/2$.\par
+\textbf{G.} Cong lên: $(-\infty,\infty)$.\par
+\fig[.48]{45_73}{H. Đồ thị.}
+\par\noindent\begin{minipage}{\linewidth}
+\bt{75}
+\fig[.43]{45_75}{Đồ thị bài 75.}
+\end{minipage}\par
+\bt{79} TCĐ $x=0$; tiệm cận với $y=x^3$.
+\fig[.43]{45_79}{Đồ thị bài 79.}
+\subsection*{§4.6 — Vẽ đồ thị bằng phép tính vi phân và công nghệ}
+\noindent Bài tập trang 334.
+{\raggedright \bt{1} Tăng: $(-\infty,-1.50),\allowbreak(0.04,2.62),\allowbreak(2.84,\infty)$; giảm: $(-1.50,0.04),\allowbreak(2.62,2.84)$; CĐ $f(-1.50)\approx36.47$, $f(2.62)\approx56.83$; CT $f(0.04)\approx-0.04$, $f(2.84)\approx56.73$. Cong lên: $(-0.89,1.15),\allowbreak(2.74,\infty)$; cong xuống: $(-\infty,-0.89),\allowbreak(1.15,2.74)$; ĐU $(-0.89,20.90),\allowbreak(1.15,26.57),\allowbreak(2.74,56.78)$.\par}
+\fig[.85]{46_1}{Các cửa sổ đồ thị bài 1.}
+{\raggedright \bt{3} Tăng: $(-1.31,-0.84),\allowbreak(1.06,2.50),\allowbreak(2.75,\infty)$; giảm: $(-\infty,-1.31),\allowbreak(-0.84,1.06),\allowbreak(2.50,2.75)$; CĐ $f(-0.84)\approx23.71$, $f(2.50)\approx-11.02$; CT $f(-1.31)\approx-0.72$, $f(1.06)\approx-33.12$, $f(2.75)\approx-11.33$. Cong lên: $(-\infty,-1.10),\allowbreak(0.08,1.72),\allowbreak(2.64,\infty)$; cong xuống: $(-1.10,0.08),\allowbreak(1.72,2.64)$; ĐU $(-1.10,-2.09),\allowbreak(0.08,-3.88),\allowbreak(1.72,-22.53),\allowbreak(2.64,-11.18)$.\par}
+\fig[.48]{46_3}{Đồ thị bài 3.}
+{\raggedright \bt{5} Tăng: $(-\infty,-1.47),\allowbreak(-1.47,0.66)$; giảm: $(0.66,\infty)$; CĐ $f(0.66)\approx0.38$. Cong lên: $(-\infty,-1.47),\allowbreak(-0.49,0),\allowbreak(1.10,\infty)$; cong xuống: $(-1.47,-0.49),\allowbreak(0,1.10)$; ĐU $(-0.49,-0.44),\allowbreak(1.10,0.31),\allowbreak(0,0)$.\par}
+\fig[.48]{46_5}{Đồ thị bài 5.}
+{\raggedright \bt{7} Tăng: $(-1.40,-0.44),\allowbreak(0.44,1.40)$; giảm: $(-\pi,-1.40),\allowbreak(-0.44,0),\allowbreak(0,0.44),\allowbreak(1.40,\pi)$; CĐ $f(-0.44)\approx-4.68$, $f(1.40)\approx6.09$; CT $f(-1.40)\approx-6.09$, $f(0.44)\approx4.68$. Cong lên: $(-\pi,-0.77),\allowbreak(0,0.77)$; cong xuống: $(-0.77,0),\allowbreak(0.77,\pi)$; ĐU $(-0.77,-5.22),\allowbreak(0.77,5.22)$.\par}
+\fig[.48]{46_7}{Đồ thị bài 7.}
+{\raggedright \bt{9} Tăng: $(-8-\sqrt{61},-8+\sqrt{61})$; giảm: $(-\infty,-8-\sqrt{61}),\allowbreak(-8+\sqrt{61},0),\allowbreak(0,\infty)$. Cong lên: $(-12-\sqrt{138},-12+\sqrt{138}),\allowbreak(0,\infty)$; cong xuống: $(-\infty,-12-\sqrt{138}),\allowbreak(-12+\sqrt{138},0)$.\par}
+\fig[.85]{46_9}{Các cửa sổ đồ thị bài 9.}
+\par\noindent\begin{minipage}{\linewidth}
+\bt{11}
+\fig[.56]{46_11}{(a) Đồ thị.}
+\end{minipage}\par
+(b) $\lim_{x\to0^+}f(x)=0$. (c) CT $f(1/\sqrt e)=-1/(2e)$; cong xuống: $(0,e^{-3/2})$; cong lên: $(e^{-3/2},\infty)$.
+\bt{13} CĐ $f(-5.6)\approx0.018$, $f(0.82)\approx-281.5$, $f(5.2)\approx0.0145$; CT $f(3)=0$.
+\fig[.85]{46_13}{Các cửa sổ đồ thị bài 13.}
+\bt{15}
+\[
+f'(x)=-\frac{x(x+1)^2(x^3+18x^2-44x-16)}{(x-2)^3(x-4)^5},
+\]
+\[
+f''(x)=\frac{2(x+1)(x^6+36x^5+6x^4-628x^3+684x^2+672x+64)}{(x-2)^4(x-4)^6}.
+\]
+{\raggedright Cong lên: $(-35.3,-5.0),\allowbreak(-1,-0.5),\allowbreak(-0.1,2),\allowbreak(2,4),\allowbreak(4,\infty)$; cong xuống: $(-\infty,-35.3),\allowbreak(-5.0,-1),\allowbreak(-0.5,-0.1)$; ĐU $(-35.3,-0.015),\allowbreak(-5.0,-0.005),\allowbreak(-1,0),\allowbreak(-0.5,0.00001),\allowbreak(-0.1,0.0000066)$.\par}
+{\raggedright \bt{17} Tăng: $(-9.41,-1.29),\allowbreak(0,1.05)$; giảm: $(-\infty,-9.41),\allowbreak(-1.29,0),\allowbreak(1.05,\infty)$; CĐ $f(-1.29)\approx7.49$, $f(1.05)\approx2.35$; CT $f(-9.41)\approx-0.056$, $f(0)=0.5$. Cong lên: $(-13.81,-1.55),\allowbreak(-1.03,0.60),\allowbreak(1.48,\infty)$; cong xuống: $(-\infty,-13.81),\allowbreak(-1.55,-1.03),\allowbreak(0.60,1.48)$; ĐU $(-13.81,-0.05),\allowbreak(-1.55,5.64),\allowbreak(-1.03,5.39),\allowbreak(0.60,1.52),\allowbreak(1.48,1.93)$.\par}
+\fig[.85]{46_17}{Các cửa sổ đồ thị bài 17.}
+{\raggedright \bt{19} Tăng: $(-4.91,-4.51),\allowbreak(0,1.77),\allowbreak(4.91,8.06),\allowbreak(10.79,14.34),\allowbreak(17.08,20)$; giảm: $(-4.51,-4.10),\allowbreak(1.77,4.10),\allowbreak(8.06,10.79),\allowbreak(14.34,17.08)$; CĐ $f(-4.51)\approx0.62$, $f(1.77)\approx2.58$, $f(8.06)\approx3.60$, $f(14.34)\approx4.39$; CT $f(10.79)\approx2.43$, $f(17.08)\approx3.49$. Cong lên: $(9.60,12.25),\allowbreak(15.81,18.65)$; cong xuống: $(-4.91,-4.10),\allowbreak(0,4.10),\allowbreak(4.91,9.60),\allowbreak(12.25,15.81),\allowbreak(18.65,20)$; ĐU $(9.60,2.95),\allowbreak(12.25,3.27),\allowbreak(15.81,3.91),\allowbreak(18.65,4.20)$.\par}
+\fig[.48]{46_19}{Đồ thị bài 19.}
+\bt{21} Tăng: $(-\infty,0),\allowbreak(0,\infty)$. Cong lên: $(-\infty,-0.42),\allowbreak(0,0.42)$; cong xuống: $(-0.42,0),\allowbreak(0.42,\infty)$; ĐU $(\mp0.42,\pm0.83)$.
+\fig[.48]{46_21}{Đồ thị bài 21.}
+\par\noindent\begin{minipage}{\linewidth}
+\bt{23}
+\fig[.85]{46_23}{Các cửa sổ đồ thị bài 23.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{25}
+\fig[.62]{46_25}{(a) Đồ thị.}
+\end{minipage}\par
+(b) $\lim_{x\to0^+}x^{1/x}=0$, $\lim_{x\to\infty}x^{1/x}=1$. (c) CĐ $f(e)=e^{1/e}$. (d) ĐU tại $x\approx0.58,4.37$.
+{\raggedright \bt{27} Cực đại $f(0.59)\approx1$, $f(0.68)\approx1$, $f(1.96)\approx1$; cực tiểu $f(0.64)\approx0.99996$, $f(1.46)\approx0.49$, $f(2.73)\approx-0.51$; ĐU $(0.61,0.99998),\allowbreak(0.66,0.99998),\allowbreak(1.17,0.72),\allowbreak(1.75,0.77),\allowbreak(2.28,0.34)$.\par}
+\fig[.85]{46_27}{Các cửa sổ đồ thị bài 27.}
+{\raggedright \bt{29} Với $c<0$, có một điểm CT tiến về $(-3,-9)$ khi $c$ tăng. Với $0<c<8$, có một điểm CT tiến về $(-3,-9)$ và một điểm CĐ tiến về gốc tọa độ khi $c$ giảm. Với mọi $c>0$, có một điểm CT trong góc phần tư thứ nhất tiến về gốc tọa độ khi $c$ giảm. Giá trị chuyển tiếp $c=0$ cho đồ thị parabol. Với mọi $c\ne0$, trục $Oy$ là TCĐ và có một ĐU tiến về gốc tọa độ khi $|c|\to0$.\par}
+\fig[.78]{46_29a}{Họ đồ thị khi $c<0$.}
+\fig[.78]{46_29b}{Họ đồ thị khi $c>0$.}
+\bt{31} Với $c<0$, không có điểm cực trị và có một ĐU dịch chuyển theo chiều giảm trên trục $Ox$. Với $c>0$, không có ĐU và có một điểm cực tiểu.
+\fig[.52]{46_31}{Họ đồ thị bài 31.}
+\bt{33} Với $c>0$, giá trị cực đại và cực tiểu luôn là $\pm1/2$, nhưng các điểm cực trị và ĐU tiến gần trục $Oy$ khi $c$ tăng. $c=0$ là giá trị chuyển tiếp: thay $c$ bằng $-c$ thì đường cong được phản xạ qua trục $Ox$.
+\fig[.58]{46_33}{Họ đồ thị bài 33.}
+\bt{35} Với $|c|<1$, đồ thị có CĐ và CT; với $|c|\ge1$ thì không có. Hàm số tăng khi $c\ge1$ và giảm khi $c\le-1$. Khi $c$ thay đổi, các ĐU dịch chuyển theo phương đứng nhưng không theo phương ngang.
+\fig[.64]{46_35}{Họ đồ thị bài 35.}
+\par\noindent\begin{minipage}{\linewidth}
+\bt{37}
+\fig[.45]{46_37}{Họ đồ thị bài 37.}
+\end{minipage}\par
+Với $c>0$, $\lim_{x\to\infty}f(x)=0$ và $\lim_{x\to-\infty}f(x)=-\infty$. Với $c<0$, $\lim_{x\to\infty}f(x)=\infty$ và $\lim_{x\to-\infty}f(x)=0$. Khi $|c|$ tăng, các điểm cực đại, cực tiểu và ĐU tiến gần gốc tọa độ.
+\bt{39} $c=0$; $c=-1.5$.
+\fig[.58]{46_39}{Họ đồ thị bài 39.}
+
+\subsection*{§4.7 — Các bài toán tối ưu hóa}
+\noindent Bài tập trang 342.
+\bt{1} (a) $11,12$. (b) $11.5,11.5$.
+\bt{3} $10,10$.
+\bt{5} $9/4$.
+\bt{7} $25\ \mathrm m\times25\ \mathrm m$.
+\bt{9} $N=1$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{11}
+\fig[.80]{47_11a}{(a) Các phương án kích thước và diện tích.}
+\end{minipage}\par
+\fig[.28]{47_11b}{(b) Sơ đồ.}
+(c) $A=xy$. (d) $5x+2y=750$. (e) $A(x)=375x-\frac52x^2$. (f) $14{,}062.5\ \mathrm{ft}^2$.
+\bt{13} $1000\ \mathrm{ft}\times1500\ \mathrm{ft}$; hàng rào ở giữa song song với cạnh ngắn.
+\bt{15} $125\ \mathrm{ft}\times\frac{250}3\ \mathrm{ft}$.
+\bt{19} $4000\ \mathrm{cm}^3$.
+\bt{21} $\approx163.54$ đô la.
+\bt{23} $18\ \mathrm{in.}\times18\ \mathrm{in.}\times36\ \mathrm{in.}$.
+\bt{25} $(-6/5,3/5)$.
+\bt{27} $(-1/3,\pm4\sqrt2/3)$.
+\bt{29} Hình vuông có cạnh $\sqrt2\,r$.
+\bt{31} $L/2,\sqrt3\,L/4$.
+\bt{33} Đáy $\sqrt3\,r$, chiều cao $3r/2$.
+\bt{37} $4\pi r^3/(3\sqrt3)$.
+\bt{39} $\pi r^2(1+\sqrt5)$.
+\bt{41} $24\ \mathrm{cm}\times36\ \mathrm{cm}$.
+\bt{43} (a) Dùng toàn bộ dây cho hình vuông. (b) $40\sqrt3/(9+4\sqrt3)\ \mathrm m$ cho hình vuông.
+\bt{45} $16\ \mathrm{in.}$
+\bt{47} $V=2\pi R^3/(9\sqrt3)$.
+\bt{51} $E^2/(4r)$.
+\bt{53} (a) $\frac32s^2\csc\theta(\csc\theta-\sqrt3\cot\theta)$. (b) $\cos^{-1}(1/\sqrt3)\approx55^\circ$. (c) $6s[h+s/(2\sqrt2)]$.
+\bt{55} Chèo thẳng đến $B$.
+\bt{57} Cách nhà máy lọc dầu khoảng $4.85$ km về phía đông.
+\bt{59} Cách nguồn mạnh hơn $10\sqrt[3]3/(1+\sqrt[3]3)\approx5.91\ \mathrm{ft}$.
+\bt{61} $(a^{2/3}+b^{2/3})^{3/2}$.
+\bt{63} $2\sqrt6$.
+\bt{65} (b) (i) $342{,}491$ đô la; $342.49$ đô la/đơn vị; $389.74$ đô la/đơn vị. (ii) $400$. (iii) $320$ đô la/đơn vị.
+\bt{67} (a) $p(x)=19-x/3000$. (b) $9.50$ đô la.
+\bt{69} (a) $p(x)=500-x/8$. (b) $250$ đô la. (c) $310$ đô la.
+\bt{75} $9.35\ \mathrm m$.
+\bt{79} $x=6\ \mathrm{in.}$
+\bt{81} $\pi/6$.
+\bt{83} Cách $A$ một khoảng $5-2\sqrt5\approx0.53$.
+\bt{85} $\frac12(L+W)^2$.
+\bt{87} (a) Cách $B$ khoảng $5.1$ km. (b) $C$ gần $B$; $C$ gần $D$; $W/L=\sqrt{25+x^2}/x$, với $x=|BC|$. (c) $\approx1.07$; không có giá trị như vậy. (d) $\sqrt{41}/4\approx1.6$.
+
+\subsection*{§4.8 — Phương pháp Newton}
+\noindent Bài tập trang 354.
+\bt{1} (a) $x_2\approx7.3$, $x_3\approx6.8$. (b) Có.
+\bt{3} $9/2$.
+\bt{5} $a,b,c$.
+\bt{7} $1.5215$.
+\bt{9} $-1.25$.
+\bt{11} $2.94283096$.
+\bt{13} (b) $2.630020$.
+\bt{15} $-1.914021$.
+\bt{17} $1.934563$.
+\bt{19} $-1.257691,0.653483$.
+\bt{21} $-1.428293,2.027975$.
+\bt{23} $-1.69312029,-0.74466668,1.26587094$.
+\bt{25} $0.76682579$.
+\bt{27} $-0.87828292,0.79177077$.
+\bt{29} (b) $31.622777$.
+\bt{35} (a) $-1.293227,-0.441731,0.507854$. (b) $-2.0212$.
+\bt{37} $(1.519855,2.306964)$.
+\bt{39} $(0.410245,0.347810)$.
+\bt{41} $0.76286\%$.
+
+\subsection*{§4.9 — Nguyên hàm}
+\noindent Bài tập trang 361.
+\bt{1} (a) $F(x)=6x$. (b) $G(t)=t^3$.
+\bt{3} (a) $H(\theta)=\sin\theta$. (b) $F(x)=e^x$.
+\bt{5} $F(x)=2x^2+7x+C$.
+\bt{7} $F(x)=\frac12x^4-\frac29x^3+\frac52x^2+C$.
+\bt{9} $F(x)=4x^3+4x^2+C$.
+\bt{11} $G(x)=12x^{1/3}-\frac34x^{8/3}+C$.
+\bt{13} $F(x)=2x^{3/2}-\frac32x^{4/3}+C$.
+\bt{15} $F(t)=\frac43t^{3/2}-8\sqrt t+3t+C$.
+\bt{17} $F(x)=\frac25\ln|x|+\frac3x+C$.
+\bt{19} $G(t)=7e^t-e^{3t}+C$.
+\bt{21} $F(\theta)=-2\cos\theta-3\sec\theta+C$.
+\bt{23} $F(r)=4\tan^{-1}r-\frac59r^{9/5}+C$.
+\bt{25} $F(x)=2^x/\ln2+4\cosh x+C$.
+\bt{27} $F(x)=2e^x-3x^2-1$.
+\bt{29} $f(x)=4x^3+Cx+D$.
+\bt{31} $f(x)=\frac15x^5+4x^3-\frac12x^2+Cx+D$.
+\bt{33} $f(x)=\frac13x^3+3e^x+Cx+D$.
+\bt{35} $f(t)=2t^3+\cos t+Ct^2+Dt+E$.
+\bt{37} $f(x)=2x^4+\ln x-5$.
+\bt{39} $f(t)=4\arctan t-\pi$.
+\bt{41} $f(x)=3x^{5/3}-75$.
+\bt{43} $f(t)=\tan t+\sec t-2-\sqrt2$.
+\bt{45} $f(x)=-x^2+2x^3-x^4+12x+4$.
+\bt{47} $f(\theta)=-\sin\theta-\cos\theta+5\theta+4$.
+\bt{49} $f(x)=2x^2+x^3+2x^4+2x+3$.
+\bt{51} $f(x)=e^x+2\sin x-\frac2\pi(e^{\pi/2}+4)x+2$.
+\bt{53} $f(x)=-\ln x+(\ln2)x-\ln2$.
+\bt{55} $8$.
+\bt{57} $b$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{59}
+\fig[.48]{49_59}{Đồ thị bài 59.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{61}
+\fig[.52]{49_61}{Đồ thị bài 61.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{63}
+\fig[.43]{49_63}{Đồ thị bài 63.}
+\end{minipage}\par
+\bt{65} $s(t)=2\sin t-4\cos t+7$.
+\bt{67} $s(t)=\frac13t^3+\frac12t^2-2t+3$.
+\bt{69} $s(t)=-\sin t+\cos t+\frac8\pi t-1$.
+\bt{71} (a) $s(t)=450-4.9t^2$. (b) $\sqrt{450/4.9}\approx9.58$ s. (c) $-9.8\sqrt{450/4.9}\approx-93.9\ \mathrm{m/s}$. (d) Khoảng $9.09$ s.
+\bt{75} $225\ \mathrm{ft}$.
+\bt{77} $742.08$ đô la.
+\bt{79} $130/11\approx11.8$ s.
+\bt{81} $88/15\approx5.87\ \mathrm{ft/s^2}$.
+\bt{83} $62{,}500\ \mathrm{km/h^2}\approx4.82\ \mathrm{m/s^2}$.
+\bt{85} (a) $62.75\ \mathrm{mi}$. (b) $54.5\ \mathrm{mi}$. (c) $21$ phút $50$ s. (d) $107\ \mathrm{mi}$.
+\subsection*{Ôn tập Chương 4}
+\noindent Trang 364.
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+\bt{1} Sai.
+\bt{3} Sai.
+\bt{5} Đúng.
+\bt{7} Sai.
+\bt{9} Đúng.
+\bt{11} Đúng.
+\bt{13} Sai.
+\bt{15} Đúng.
+\bt{17} Đúng.
+\bt{19} Đúng.
+\bt{21} Sai.
+\subsubsection*{Bài tập}
+\bt{1} GTLN $f(2)=f(5)=18$, GTNN $f(0)=-2$; CĐ $f(2)=18$; CT $f(4)=14$.
+\bt{3} GTLN $f(2)=2/5$; GTNN và CT $f(-1/3)=-9/2$.
+\bt{5} GTLN và CĐ $f(\pi/6)=\pi/6+\sqrt3$; GTNN $f(-\pi)=-\pi-2$; CT $f(5\pi/6)=5\pi/6-\sqrt3$.
+\bt{7} $1$.
+\bt{9} $4$.
+\bt{11} $0$.
+\bt{13} $1/2$.
+\par\noindent\begin{minipage}{\linewidth}
+\bt{15}
+\fig[.54]{r_15}{Đồ thị bài 15.}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\bt{17}
+\fig[.50]{r_17}{Đồ thị bài 17.}
+\end{minipage}\par
+\bt{19}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $2$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Giảm: $(-\infty,\infty)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(-\infty,0)$; cong xuống: $(0,\infty)$; ĐU $(0,2)$.\par
+\fig[.48]{r_19}{H. Đồ thị.}
+\bt{21}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $2$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(1,\infty)$; giảm: $(-\infty,1)$.\par
+\textbf{F.} CT $f(1)=1$.\par
+\textbf{G.} Cong lên: $(-\infty,0),\allowbreak(2/3,\infty)$; cong xuống: $(0,2/3)$; ĐU $(0,2),\allowbreak(2/3,38/27)$.\par
+\fig[.48]{r_21}{H. Đồ thị.}
+\bt{23}
+\textbf{A.} $(-\infty,0)\cup(0,3)\cup(3,\infty)$.\par
+\textbf{B.} Không có.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCN $y=0$; TCĐ $x=0,x=3$.\par
+\textbf{E.} Tăng: $(1,3)$; giảm: $(-\infty,0),\allowbreak(0,1),\allowbreak(3,\infty)$.\par
+\textbf{F.} CT $f(1)=1/4$.\par
+\textbf{G.} Cong lên: $(0,3),\allowbreak(3,\infty)$; cong xuống: $(-\infty,0)$.\par
+\fig[.48]{r_23}{H. Đồ thị.}
+\bt{25}
+\textbf{A.} $(-\infty,0)\cup(0,\infty)$.\par
+\textbf{B.} Hoành độ giao $Ox$: $1$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCĐ $x=0$; TCX $y=x-3$.\par
+\textbf{E.} Tăng: $(-\infty,-2),\allowbreak(0,\infty)$; giảm: $(-2,0)$.\par
+\textbf{F.} CĐ $f(-2)=-27/4$.\par
+\textbf{G.} Cong lên: $(1,\infty)$; cong xuống: $(-\infty,0),\allowbreak(0,1)$; ĐU $(1,0)$.\par
+\fig[.48]{r_25}{H. Đồ thị.}
+\bt{27}
+\textbf{A.} $[-2,\infty)$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $-2,0$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(-4/3,\infty)$; giảm: $(-2,-4/3)$.\par
+\textbf{F.} CT $f(-4/3)=-4\sqrt6/9$.\par
+\textbf{G.} Cong lên: $(-2,\infty)$.\par
+\fig[.48]{r_27}{H. Đồ thị.}
+\bt{29}
+\textbf{A.} $[-\pi,\pi]$.\par
+\textbf{B.} Tung độ giao $Oy$: $0$; hoành độ giao $Ox$: $-\pi,0,\pi$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} Không có.\par
+\textbf{E.} Tăng: $(-\pi/4,3\pi/4)$; giảm: $(-\pi,-\pi/4),\allowbreak(3\pi/4,\pi)$.\par
+\textbf{F.} CĐ $f(3\pi/4)=\frac{\sqrt2}2e^{3\pi/4}$; CT $f(-\pi/4)=-\frac{\sqrt2}2e^{-\pi/4}$.\par
+\textbf{G.} Cong lên: $(-\pi/2,\pi/2)$; cong xuống: $(-\pi,-\pi/2),\allowbreak(\pi/2,\pi)$; ĐU $(-\pi/2,-e^{-\pi/2}),\allowbreak(\pi/2,e^{\pi/2})$.\par
+\fig[.48]{r_29}{H. Đồ thị.}
+\bt{31}
+\textbf{A.} $(-\infty,-1]\cup[1,\infty)$.\par
+\textbf{B.} Không có.\par
+\textbf{C.} Đối xứng qua $(0,0)$.\par
+\textbf{D.} TCN $y=0$.\par
+\textbf{E.} Giảm: $(-\infty,-1),\allowbreak(1,\infty)$.\par
+\textbf{F.} Không có.\par
+\textbf{G.} Cong lên: $(1,\infty)$; cong xuống: $(-\infty,-1)$.\par
+\fig[.48]{r_31}{H. Đồ thị.}
+\bt{33}
+\textbf{A.} $\mathbb R$.\par
+\textbf{B.} Tung độ giao $Oy$: $-2$; hoành độ giao $Ox$: $2$.\par
+\textbf{C.} Không có.\par
+\textbf{D.} TCN $y=0$.\par
+\textbf{E.} Tăng: $(-\infty,3)$; giảm: $(3,\infty)$.\par
+\textbf{F.} CĐ $f(3)=e^{-3}$.\par
+\textbf{G.} Cong lên: $(4,\infty)$; cong xuống: $(-\infty,4)$; ĐU $(4,2e^{-4})$.\par
+\fig[.48]{r_33}{H. Đồ thị.}
+{\raggedright \bt{35} Tăng: $(-\sqrt3,0),\allowbreak(0,\sqrt3)$; giảm: $(-\infty,-\sqrt3),\allowbreak(\sqrt3,\infty)$; CĐ $f(\sqrt3)=2\sqrt3/9$; CT $f(-\sqrt3)=-2\sqrt3/9$. Cong lên: $(-\sqrt6,0),\allowbreak(\sqrt6,\infty)$; cong xuống: $(-\infty,-\sqrt6),\allowbreak(0,\sqrt6)$; ĐU $(\sqrt6,5\sqrt6/36),\allowbreak(-\sqrt6,-5\sqrt6/36)$.\par}
+\fig[.45]{r_35}{Đồ thị bài 35.}
+{\raggedright \bt{37} Tăng: $(-0.23,0),\allowbreak(1.62,\infty)$; giảm: $(-\infty,-0.23),\allowbreak(0,1.62)$; CĐ $f(0)=2$; CT $f(-0.23)\approx1.96$, $f(1.62)\approx-19.2$. Cong lên: $(-\infty,-0.12),\allowbreak(1.24,\infty)$; cong xuống: $(-0.12,1.24)$; ĐU $(-0.12,1.98),\allowbreak(1.24,-12.1)$.\par}
+\fig[.85]{r_37}{Các cửa sổ đồ thị bài 37.}
+\bt{39} $(\pm0.82,0.22)$; $(\pm\sqrt{2/3},e^{-3/2})$.
+\fig[.48]{r_39}{Đồ thị bài 39.}
+\bt{41} CĐ tại $x\approx-2.96,-0.18,3.01$; CT tại $x\approx-1.57,1.57$; ĐU tại $x\approx-2.16,-0.75,0.46,2.21$.
+{\raggedright \bt{43} Với $c>-1$, $f$ tuần hoàn với chu kỳ $2\pi$ và có các cực đại địa phương tại $2n\pi+\pi/2$, $n$ nguyên. Với $c\le-1$, $f$ không có đồ thị. Với $-1<c\le1$, $f$ có các tiệm cận đứng. Với $c>1$, $f$ liên tục trên $\mathbb R$. Khi $c$ tăng, đồ thị $f$ dịch lên và các dao động bớt rõ rệt.\par}
+\bt{49} (a) $0$. (b) Cong lên trên $\mathbb R$.
+\bt{53} $3\sqrt3\,r^2$.
+\bt{55} Cách $D$ một khoảng $4/\sqrt3\ \mathrm{cm}$.
+\bt{57} $L=C$.
+\bt{59} $11.50$ đô la.
+\bt{61} $1.297383$.
+\bt{63} $1.16718557$.
+\bt{65} $F(x)=\frac83x^{3/2}-2x^3+3x+C$.
+\bt{67} $F(t)=-2\cos t-3e^t+C$.
+\bt{69} $f(t)=t^2+3\cos t+2$.
+\bt{71} $f(x)=\frac12x^2-x^3+4x^4+2x+1$.
+\bt{73} $s(t)=t^2-\tan^{-1}t+1$.
+\bt{75} (b) $0.1e^x-\cos x+0.9$.
+\fig[.48]{r_75}{(c) Đồ thị.}
+\bt{77} Không.
+\bt{79} (b) Khoảng $8.5\ \mathrm{in.}\times2\ \mathrm{in.}$ (c) $20/\sqrt3\ \mathrm{in.}\times20\sqrt{2/3}\ \mathrm{in.}$
+\bt{85} $\tan^{-1}(-2/\pi)+180^\circ\approx147.5^\circ$.
+\bt{87} (a) $20\sqrt2\approx28\ \mathrm{ft}$.
+\[
+\text{(b)}\quad\frac{dI}{dt}=\frac{-480k(h-4)}{[(h-4)^2+1600]^{5/2}},
+\]
+trong đó $k$ là hằng số tỷ lệ.
+
+\subsection*{Bài toán nâng cao — Problems Plus, Chương 4}
+\noindent Trang 369.
+\bt{3} GTLN $f(-5)=e^{45}$; không có GTNN.
+\bt{7} $24$.
+\bt{9} $(-2,4),\allowbreak(2,-4)$.
+\bt{13} $(1+\sqrt5)/2$.
+\bt{15} $(m/2,m^2/4)$.
+\bt{17} $a\le e^{1/e}$.
+\bt{21} (a)
+\[
+T_1=D/c_1,\qquad T_2=\frac{2h\sec\theta}{c_1}+\frac{D-2h\tan\theta}{c_2},
+\]
+\[
+T_3=\frac{\sqrt{4h^2+D^2}}{c_1}.
+\]
+(c) $c_1\approx3.85\ \mathrm{km/s}$, $c_2\approx7.66\ \mathrm{km/s}$, $h\approx0.42\ \mathrm{km}$.
+\bt{25} $3/(\sqrt[3]2-1)\approx11\frac12$ giờ.
+
+\end{document}

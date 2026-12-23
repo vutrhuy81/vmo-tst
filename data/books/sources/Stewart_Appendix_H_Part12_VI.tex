@@ -1,0 +1,597 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 12 — Đáp án các bài tập số lẻ — Chương 12}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 12}\fancyhead[R]{\small Đáp án Chương 12}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 12 — Chương 12: Vectơ và hình học không gian}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn; không bổ sung các số bài bị khuyết. Các hình được trích từ bản gốc.
+\section*{Chương 12 — Vectơ và hình học không gian}
+
+\Needspace{12\baselineskip}
+\subsection*{§12.1 — Hệ tọa độ ba chiều}
+\noindent Bài tập trang 835.
+
+\bt{1} $(4,0,-3)$.
+
+\bt{3} $C$; $A$.
+
+\Needspace{17\baselineskip}
+
+\bt{5} Một đường thẳng song song với trục $y$ và cách trục này $4$ đơn vị về bên phải; một mặt phẳng thẳng đứng song song với mặt phẳng $yz$ và cách mặt phẳng này $4$ đơn vị về phía trước.
+
+\fig[0.7]{121_5}{Hình trong bài 5.}
+
+\Needspace{17\baselineskip}
+
+\bt{7} Một mặt phẳng thẳng đứng cắt mặt phẳng $xy$ theo đường thẳng $y=2-x$, $z=0$.
+
+\fig[0.48]{121_7}{Hình trong bài 7.}
+
+\bt{9} $6$.
+
+\bt{11} $|PQ|=6$, $|QR|=2\sqrt{10}$, $|RP|=6$; tam giác cân.
+
+\bt{13} (a) Không. (b) Có.
+
+\bt{15} $(x+3)^2+(y-2)^2+(z-5)^2=16$; $(y-2)^2+(z-5)^2=7$, $x=0$ (một đường tròn).
+
+\bt{17} $(x-3)^2+(y-8)^2+(z-1)^2=30$.
+
+\bt{19} $(-4,0,1)$, $5$.
+
+\bt{21} $(\frac12,-1,0)$, $\sqrt3/2$.
+
+\bt{25} (a) $(x+1)^2+(y-4)^2+(z-5)^2=25$. (b) $(x+1)^2+(y-4)^2+(z-5)^2=1$. (c) $(x+1)^2+(y-4)^2+(z-5)^2=16$.
+
+\bt{27} Một mặt phẳng nằm ngang cách mặt phẳng $xy$ $2$ đơn vị về phía dưới.
+
+\bt{29} Nửa không gian gồm mọi điểm nằm trên hoặc bên phải mặt phẳng $y=1$.
+
+\bt{31} Mọi điểm nằm trên hoặc giữa hai mặt phẳng thẳng đứng $x=-1$ và $x=2$.
+
+\bt{33} Các điểm trên đường tròn bán kính $2$, có tâm nằm trên trục $z$ và nằm trong mặt phẳng $z=-1$.
+
+\bt{35} Mọi điểm nằm trên hoặc bên trong mặt trụ tròn bán kính $5$, có trục là trục $x$.
+
+\bt{37} Các điểm trên mặt cầu bán kính $2$, tâm $(0,0,0)$.
+
+\bt{39} Mọi điểm nằm trên hoặc giữa hai mặt cầu có bán kính $1$ và $\sqrt5$, cùng tâm $(0,0,0)$.
+
+\bt{41} Mọi điểm nằm trên hoặc bên trong hình lập phương có các cạnh nằm dọc theo các trục tọa độ và hai đỉnh đối diện là gốc tọa độ và $(3,3,3)$.
+
+\bt{43} $0<x<5$.
+
+\bt{45} $r^2<x^2+y^2+z^2<R^2$.
+
+\Needspace{19\baselineskip}
+
+\bt{47} (a) $(2,1,4)$. (b) Xem hình.
+
+\fig[0.37]{121_47}{Hình trong bài 47.}
+
+\bt{49} $14x-6y-10z=9$; một mặt phẳng vuông góc với $AB$.
+
+\bt{51} $2\sqrt3-3$.
+
+\Needspace{12\baselineskip}
+\subsection*{§12.2 — Vectơ}
+\noindent Bài tập trang 843.
+
+\bt{1} (a) Đại lượng vô hướng. (b) Vectơ. (c) Vectơ. (d) Đại lượng vô hướng.
+
+\bt{3} $\overrightarrow{AB}=\overrightarrow{DC}$, $\overrightarrow{DA}=\overrightarrow{CB}$, $\overrightarrow{DE}=\overrightarrow{EB}$, $\overrightarrow{EA}=\overrightarrow{CE}$.
+
+\Needspace{24\baselineskip}
+
+\bt{5} 
+
+\fig[0.85]{122_5}{Hình trong bài 5.}
+
+\bt{7} $\mathbf c=\frac12\mathbf a+\frac12\mathbf b$, $\mathbf d=\frac12\mathbf b-\frac12\mathbf a$.
+
+\Needspace{15\baselineskip}
+
+\bt{9} $\mathbf a=\langle3,1\rangle$.
+
+\fig[0.4]{122_9}{Hình trong bài 9.}
+
+\Needspace{16\baselineskip}
+
+\bt{11} $\mathbf a=\langle-1,4\rangle$.
+
+\fig[0.3]{122_11}{Hình trong bài 11.}
+
+\Needspace{15\baselineskip}
+
+\bt{13} $\mathbf a=\langle-3,5,-4\rangle$.
+
+\fig[0.42]{122_13}{Hình trong bài 13.}
+
+\Needspace{16\baselineskip}
+
+\bt{15} $\langle5,2\rangle$.
+
+\fig[0.37]{122_15}{Hình trong bài 15.}
+
+\Needspace{16\baselineskip}
+
+\bt{17} $\langle3,8,1\rangle$.
+
+\fig[0.42]{122_17}{Hình trong bài 17.}
+
+\bt{19} $\langle6,3\rangle$, $\langle6,14\rangle$, $5$, $13$.
+
+\bt{21} $6\mathbf i-3\mathbf j-2\mathbf k$, $20\mathbf i-12\mathbf j$, $\sqrt{29}$, $7$.
+
+\bt{23} $\left\langle\frac3{\sqrt{10}},-\frac1{\sqrt{10}}\right\rangle$.
+
+\bt{25} $\frac89\mathbf i-\frac19\mathbf j+\frac49\mathbf k$.
+
+\bt{27} $60^\circ$.
+
+\bt{29} $\langle-2\sqrt3,2\rangle$.
+
+\bt{31} $\approx45.96\ \mathrm{ft/s}$, $\approx38.57\ \mathrm{ft/s}$.
+
+\bt{33} $100\sqrt7\approx264.6\ \mathrm N$, $\approx139.1^\circ$.
+
+\bt{35} $\approx-177.39\mathbf i+211.41\mathbf j$, $\approx177.39\mathbf i+138.59\mathbf j$; $\approx275.97\ \mathrm N$, $\approx225.11\ \mathrm N$.
+
+\bt{37} $\approx26.1\ \mathrm N$.
+
+\bt{39} Hướng Bắc lệch Tây khoảng $48.5^\circ$; $\approx146.5\ \mathrm{mi/h}$.
+
+\bt{41} $\pm(\mathbf i+4\mathbf j)/\sqrt{17}$.
+
+\bt{43} $\mathbf0$.
+
+\Needspace{17\baselineskip}
+
+\bt{45} (a), (b) Xem hình. (d) $s=\frac97$, $t=\frac{11}7$.
+
+\fig[0.43]{122_45}{Hình trong bài 45.}
+
+\bt{47} Một mặt cầu bán kính $1$, tâm $(x_0,y_0,z_0)$.
+
+\Needspace{12\baselineskip}
+\subsection*{§12.3 — Tích vô hướng}
+\noindent Bài tập trang 852.
+
+\bt{1} (b), (c), (d) có nghĩa.
+
+\bt{3} $-3.6$.
+
+\bt{5} $19$.
+
+\bt{7} $1$.
+
+\bt{9} $14\sqrt3$.
+
+\bt{11} $\mathbf u\cdot\mathbf v=\frac12$, $\mathbf u\cdot\mathbf w=-\frac12$.
+
+\bt{15} $\cos^{-1}\!\left(\frac{17}{13\sqrt2}\right)\approx22^\circ$.
+
+\bt{17} $\cos^{-1}(-\frac56)\approx146^\circ$.
+
+\bt{19} $\cos^{-1}\!\left(-\frac2{3\sqrt{70}}\right)\approx95^\circ$.
+
+\bt{21} $48^\circ$, $75^\circ$, $57^\circ$.
+
+\bt{23} (a) Vuông góc. (b) Không vuông góc cũng không song song. (c) Song song. (d) Vuông góc.
+
+\bt{25} Có.
+
+\bt{27} $(\mathbf i-\mathbf j-\mathbf k)/\sqrt3$ [hoặc $(-\mathbf i+\mathbf j+\mathbf k)/\sqrt3$].
+
+\bt{29} $\approx36.9^\circ$.
+
+\bt{31} $0^\circ$ tại $(0,0)$, $\approx8.1^\circ$ tại $(1,1)$.
+
+\bt{33} $\frac49$, $\frac19$, $\frac89$; $63.6^\circ$, $83.6^\circ$, $27.3^\circ$.
+
+\bt{35} $3/\sqrt{14}$, $-1/\sqrt{14}$, $-2/\sqrt{14}$; $36.7^\circ$, $105.5^\circ$, $122.3^\circ$.
+
+\bt{37} $1/\sqrt3$, $1/\sqrt3$, $1/\sqrt3$; $54.7^\circ$, $54.7^\circ$, $54.7^\circ$.
+
+\bt{39} $4$, $\langle-\frac{20}{13},\frac{48}{13}\rangle$.
+
+\bt{41} $\frac19$, $\langle\frac4{81},\frac7{81},-\frac4{81}\rangle$.
+
+\bt{43} $-7/\sqrt{19}$, $-\frac{21}{19}\mathbf i+\frac{21}{19}\mathbf j-\frac7{19}\mathbf k$.
+
+\bt{47} $\langle0,0,-2\sqrt{10}\rangle$ hoặc bất kỳ vectơ nào có dạng $\langle s,t,3s-2\sqrt{10}\rangle$, $s,t\in\mathbb R$.
+
+\bt{49} $144\ \mathrm J$.
+
+\bt{51} $2400\cos40^\circ\approx1839\ \mathrm{ft\cdot lb}$.
+
+\bt{53} $\frac{13}5$.
+
+\bt{55} $\approx54.7^\circ$.
+
+\Needspace{12\baselineskip}
+\subsection*{§12.4 — Tích có hướng}
+\noindent Bài tập trang 861.
+
+\bt{1} $15\mathbf i-10\mathbf j-3\mathbf k$.
+
+\bt{3} $14\mathbf i+4\mathbf j+2\mathbf k$.
+
+\bt{5} $-\frac32\mathbf i+\frac74\mathbf j+\frac23\mathbf k$.
+
+\bt{7} $(3t^3-2t^2)\mathbf i+(t^2-3t^4)\mathbf j+(2t^4-t^3)\mathbf k$.
+
+\bt{9} $\mathbf0$.
+
+\bt{11} $\mathbf i+\mathbf j+\mathbf k$.
+
+\bt{13} (a) Đại lượng vô hướng. (b) Không có nghĩa. (c) Vectơ. (d) Không có nghĩa. (e) Không có nghĩa. (f) Đại lượng vô hướng.
+
+\bt{15} $6$; hướng vào trang giấy.
+
+\bt{17} $\langle-7,10,8\rangle$, $\langle7,-10,-8\rangle$.
+
+\bt{19} $\left\langle-\frac1{3\sqrt3},-\frac1{3\sqrt3},\frac5{3\sqrt3}\right\rangle$, $\left\langle\frac1{3\sqrt3},\frac1{3\sqrt3},-\frac5{3\sqrt3}\right\rangle$.
+
+\bt{27} $20$.
+
+\bt{29} (a) $\langle-10,11,3\rangle$. (b) $\frac12\sqrt{230}$.
+
+\bt{31} (a) $\langle12,-1,17\rangle$. (b) $\frac12\sqrt{434}$.
+
+\bt{33} $9$.
+
+\bt{35} $16$.
+
+\bt{39} $10.8\sin80^\circ\approx10.6\ \mathrm{N\cdot m}$.
+
+\bt{41} $\approx417\ \mathrm N$.
+
+\bt{43} $60^\circ$.
+
+\bt{45} (b) $\sqrt{97/3}$.
+
+\bt{53} (a) Không. (b) Không. (c) Có.
+
+\Needspace{12\baselineskip}
+\subsection*{§12.5 — Phương trình đường thẳng và mặt phẳng}
+\noindent Bài tập trang 872.
+
+\bt{1} (a) Đúng. (b) Sai. (c) Đúng. (d) Sai. (e) Sai. (f) Đúng. (g) Sai. (h) Đúng. (i) Đúng. (j) Sai. (k) Đúng.
+
+\bt{3} $\mathbf r=(-\mathbf i+8\mathbf j+7\mathbf k)+t(\frac12\mathbf i+\frac13\mathbf j+\frac14\mathbf k)$; $x=-1+\frac12t$, $y=8+\frac13t$, $z=7+\frac14t$.
+
+\bt{5} $\mathbf r=(5\mathbf i+7\mathbf j+\mathbf k)+t(3\mathbf i-2\mathbf j+2\mathbf k)$; $x=5+3t$, $y=7-2t$, $z=1+2t$.
+
+\bt{7} $x=8t$, $y=-\frac12t$, $z=3t$; $x/8=-2y=z/3$.
+
+\bt{9} $x=12-19t$, $y=9$, $z=-13+24t$; $(x-12)/(-19)=(z+13)/24$, $y=9$.
+
+\bt{11} $x=-6+2t$, $y=2+3t$, $z=3+t$; $(x+6)/2=(y-2)/3=z-3$.
+
+\bt{13} Có.
+
+\bt{15} (a) $(x-1)/(-1)=(y+5)/2=(z-6)/(-3)$. (b) $(-1,-1,0)$, $(-\frac32,0,-\frac32)$, $(0,-3,3)$.
+
+\bt{17} $\mathbf r(t)=(6\mathbf i-\mathbf j+9\mathbf k)+t(\mathbf i+7\mathbf j-9\mathbf k)$, $0\le t\le1$.
+
+\bt{19} Chéo nhau.
+
+\bt{21} $(4,-1,-5)$.
+
+\bt{23} $5x+4y+6z=-9$.
+
+\bt{25} $2x+2y+3z=3$.
+
+\bt{27} $4x-y+5z=-4$.
+
+\bt{29} $2x-y+3z=-0.2$ hoặc $10x-5y+15z=-1$.
+
+\bt{31} $x+y+z=2$.
+
+\bt{33} $5x-3y-8z=-9$.
+
+\bt{35} $8x+y-2z=31$.
+
+\bt{37} $x-2y-z=-3$.
+
+\bt{39} $3x-8y-z=-38$.
+
+\Needspace{21\baselineskip}
+
+\bt{41} 
+
+\fig[0.37]{125_41}{Hình trong bài 41.}
+
+\Needspace{19\baselineskip}
+
+\bt{43} 
+
+\fig[0.37]{125_43}{Hình trong bài 43.}
+
+\bt{45} $(-2,6,3)$.
+
+\bt{47} $(\frac25,4,0)$.
+
+\bt{49} $1$, $0$, $-1$.
+
+\bt{51} Vuông góc.
+
+\bt{53} Không vuông góc cũng không song song, $\cos^{-1}(-1/\sqrt6)\approx114.1^\circ$.
+
+\bt{55} Song song.
+
+\bt{57} (a) $x=1$, $y=-t$, $z=t$. (b) $\cos^{-1}\!\left(\frac5{3\sqrt3}\right)\approx15.8^\circ$.
+
+\bt{59} $x=1$, $y-2=-z$.
+
+\bt{61} $x+2y+z=5$.
+
+\bt{63} $x/a+y/b+z/c=1$.
+
+\bt{65} $x=3t$, $y=1-t$, $z=2-2t$.
+
+\bt{67} $P_2$ và $P_3$ song song; $P_1$ và $P_4$ trùng nhau.
+
+\bt{69} $\sqrt{61}/14$.
+
+\bt{71} $\frac{18}7$.
+
+\bt{73} $5/(2\sqrt{14})$.
+
+\bt{77} $1/\sqrt6$.
+
+\bt{79} $13/\sqrt{69}$.
+
+\bt{81} (a) $x=325+440t$, $y=810-135t$, $z=561+38t$, $0\le t\le1$. (b) Không.
+
+\Needspace{12\baselineskip}
+\subsection*{§12.6 — Mặt trụ và các mặt bậc hai}
+\noindent Bài tập trang 881.
+
+\bt{1} (a) Parabol. (b) Mặt trụ parabol có các đường sinh song song với trục $z$. (c) Mặt trụ parabol có các đường sinh song song với trục $x$.
+
+\Needspace{19\baselineskip}
+
+\bt{3} Mặt trụ tròn bán kính $2$.
+
+\fig[0.45]{126_3}{Hình trong bài 3.}
+
+\Needspace{19\baselineskip}
+
+\bt{5} Mặt trụ parabol.
+
+\fig[0.45]{126_5}{Hình trong bài 5.}
+
+\Needspace{21\baselineskip}
+
+\bt{7} Mặt trụ hyperbol.
+
+\fig[0.45]{126_7}{Hình trong bài 7.}
+
+\bt{9} $z=\cos x$.
+
+\bt{11} (a) $x=k$, $y^2-z^2=1-k^2$, hyperbol ($k\ne\pm1$); $y=k$, $x^2-z^2=1-k^2$, hyperbol ($k\ne\pm1$); $z=k$, $x^2+y^2=1+k^2$, đường tròn.
+
+(b) Mặt hyperboloid được quay sao cho trục của nó là trục $y$.
+
+(c) Mặt hyperboloid được tịnh tiến một đơn vị theo chiều âm của trục $y$.
+
+\Needspace{17\baselineskip}
+
+\bt{13} Mặt paraboloid elliptic có trục là trục $x$.
+
+\fig[0.45]{126_13}{Hình trong bài 13.}
+
+\Needspace{18\baselineskip}
+
+\bt{15} Mặt nón elliptic có trục là trục $x$.
+
+\fig[0.45]{126_15}{Hình trong bài 15.}
+
+\Needspace{18\baselineskip}
+
+\bt{17} Mặt hyperboloid một tầng có trục là trục $x$.
+
+\fig[0.45]{126_17}{Hình trong bài 17.}
+
+\Needspace{16\baselineskip}
+
+\bt{19} Mặt ellipsoid.
+
+\fig[0.45]{126_19}{Hình trong bài 19.}
+
+\Needspace{20\baselineskip}
+
+\bt{21} Mặt paraboloid hyperbol.
+
+\fig[0.45]{126_21}{Hình trong bài 21.}
+
+\bt{23} VII.
+
+\bt{25} II.
+
+\bt{27} VI.
+
+\bt{29} VIII.
+
+\Needspace{21\baselineskip}
+
+\bt{31} Mặt paraboloid tròn xoay.
+
+\fig[0.43]{126_31}{Hình trong bài 31.}
+
+\Needspace{25\baselineskip}
+
+\bt{33} $y^2=x^2+\frac{z^2}9$; mặt nón elliptic có trục là trục $y$.
+
+\fig[0.43]{126_33}{Hình trong bài 33.}
+
+\Needspace{24\baselineskip}
+
+\bt{35} $y=z^2-\frac{x^2}2$; mặt paraboloid hyperbol.
+
+\fig[0.43]{126_35}{Hình trong bài 35.}
+
+\Needspace{19\baselineskip}
+
+\bt{37} $z=(x-1)^2+(y-3)^2$; mặt paraboloid tròn xoay có đỉnh $(1,3,0)$ và trục là đường thẳng đứng $x=1$, $y=3$.
+
+\fig[0.43]{126_37}{Hình trong bài 37.}
+
+\Needspace{20\baselineskip}
+
+\bt{39} $\frac{(x-2)^2}5-\frac{y^2}5+\frac{(z-1)^2}5=1$; mặt hyperboloid một tầng có tâm $(2,0,1)$ và trục là đường thẳng nằm ngang $x=2$, $z=1$.
+
+\fig[0.43]{126_39}{Hình trong bài 39.}
+
+\Needspace{18\baselineskip}
+
+\bt{41} 
+
+\fig[0.45]{126_41}{Hình trong bài 41.}
+
+\Needspace{17\baselineskip}
+
+\bt{43} 
+
+\fig[0.45]{126_43}{Hình trong bài 43.}
+
+\Needspace{17\baselineskip}
+
+\bt{45} 
+
+\fig[0.45]{126_45}{Hình trong bài 45.}
+
+\bt{47} $x=y^2+z^2$.
+
+\bt{49} $-4x=y^2+z^2$; mặt paraboloid.
+
+\bt{51} (a) $\displaystyle\frac{x^2}{(6378.137)^2}+\frac{y^2}{(6378.137)^2}+\frac{z^2}{(6356.523)^2}=1$. (b) Đường tròn. (c) Ellipse.
+
+\Needspace{17\baselineskip}
+
+\bt{55} 
+
+\fig[0.48]{126_55}{Hình trong bài 55.}
+
+\Needspace{12\baselineskip}
+\subsection*{Ôn tập Chương 12}
+\noindent Bài tập trang 884.
+
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+
+\bt{1} Sai.
+
+\bt{3} Sai.
+
+\bt{5} Đúng.
+
+\bt{7} Đúng.
+
+\bt{9} Đúng.
+
+\bt{11} Đúng.
+
+\bt{13} Đúng.
+
+\bt{15} Sai.
+
+\bt{17} Sai.
+
+\bt{19} Sai.
+
+\bt{21} Đúng.
+
+\subsubsection*{Bài tập}
+
+\bt{1} (a) $(x+1)^2+(y-2)^2+(z-1)^2=69$. (b) $(y-2)^2+(z-1)^2=68$, $x=0$. (c) Tâm $(4,-1,-3)$, bán kính $5$.
+
+\bt{3} $\mathbf u\cdot\mathbf v=3\sqrt2$, $|\mathbf u\times\mathbf v|=3\sqrt2$; hướng ra khỏi trang giấy.
+
+\bt{5} $-2$, $-4$.
+
+\bt{7} (a) $2$. (b) $-2$. (c) $-2$. (d) $0$.
+
+\bt{9} $\cos^{-1}(\frac13)\approx71^\circ$.
+
+\bt{11} (a) $\langle4,-3,4\rangle$. (b) $\sqrt{41}/2$.
+
+\bt{13} $\approx166\ \mathrm N$, $\approx114\ \mathrm N$.
+
+\bt{15} $x=4-3t$, $y=-1+2t$, $z=2+3t$.
+
+\bt{17} $x=-2+2t$, $y=2-t$, $z=4+5t$.
+
+\bt{19} $-4x+3y+z=-14$.
+
+\bt{21} $(1,4,4)$.
+
+\bt{23} Chéo nhau.
+
+\bt{25} $x+y+z=4$.
+
+\bt{27} $22/\sqrt{26}$.
+
+\Needspace{15\baselineskip}
+
+\bt{29} Mặt phẳng.
+
+\fig[0.42]{rev_29}{Hình trong bài 29.}
+
+\Needspace{18\baselineskip}
+
+\bt{31} Mặt nón.
+
+\fig[0.42]{rev_31}{Hình trong bài 31.}
+
+\Needspace{15\baselineskip}
+
+\bt{33} Mặt hyperboloid hai tầng.
+
+\fig[0.42]{rev_33}{Hình trong bài 33.}
+
+\Needspace{19\baselineskip}
+
+\bt{35} Mặt ellipsoid.
+
+\fig[0.42]{rev_35}{Hình trong bài 35.}
+
+\bt{37} $4x^2+y^2+z^2=16$.
+
+\Needspace{12\baselineskip}
+\subsection*{Bài toán nâng cao — Problems Plus}
+\noindent Bài tập trang 887.
+
+\bt{1} $(\sqrt3-\frac32)\ \mathrm m$.
+
+\bt{3} (a) $(x+1)/(-2c)=(y-c)/(c^2-1)=(z-c)/(c^2+1)$. (b) $x^2+y^2=t^2+1$, $z=t$. (c) $4\pi/3$.
+
+\bt{5} $20$.
+\end{document}

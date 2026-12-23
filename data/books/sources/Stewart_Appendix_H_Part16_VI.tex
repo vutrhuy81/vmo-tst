@@ -1,0 +1,555 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 16 — Đáp án các bài tập số lẻ — Chương 16}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 16}\fancyhead[R]{\small Đáp án Chương 16}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 16 — Chương 16: Giải tích vectơ}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn; không bổ sung các số bài bị khuyết. Các hình được trích từ bản gốc.
+\section*{Chương 16 — Giải tích vectơ}
+
+\Needspace{12\baselineskip}
+\subsection*{§16.1 — Trường vectơ}
+\noindent Bài tập trang 1129.
+
+\Needspace{19\baselineskip}
+
+\bt{1} 
+
+\fig[0.45]{161_1}{Hình trong bài 1.}
+
+\Needspace{20\baselineskip}
+
+\bt{3} 
+
+\fig[0.45]{161_3}{Hình trong bài 3.}
+
+\Needspace{19\baselineskip}
+
+\bt{5} 
+
+\fig[0.38]{161_5}{Hình trong bài 5.}
+
+\Needspace{19\baselineskip}
+
+\bt{7} 
+
+\fig[0.38]{161_7}{Hình trong bài 7.}
+
+\Needspace{19\baselineskip}
+
+\bt{9} 
+
+\fig[0.38]{161_9}{Hình trong bài 9.}
+
+\Needspace{19\baselineskip}
+
+\bt{11} 
+
+\fig[0.45]{161_11}{Hình trong bài 11.}
+
+\bt{13} IV.
+
+\bt{15} I.
+
+\bt{17} III.
+
+\bt{19} IV.
+
+\bt{21} III.
+
+\Needspace{19\baselineskip}
+
+\bt{23} Đường thẳng $y=2x$.
+
+\fig[0.45]{161_23}{Hình trong bài 23.}
+
+\bt{25} $\nabla f(x,y)=y^2\cos(xy)\mathbf i+[xy\cos(xy)+\sin(xy)]\mathbf j$.
+
+\bt{27} $\displaystyle\nabla f(x,y,z)=\frac{x}{\sqrt{x^2+y^2+z^2}}\mathbf i+\frac{y}{\sqrt{x^2+y^2+z^2}}\mathbf j+\frac{z}{\sqrt{x^2+y^2+z^2}}\mathbf k$.
+
+\Needspace{20\baselineskip}
+
+\bt{29} $\nabla f(x,y)=(x-y)\mathbf i+(y-x)\mathbf j$.
+
+\fig[0.4]{161_29}{Hình trong bài 29.}
+
+\bt{31} III.
+
+\bt{33} II.
+
+\Needspace{21\baselineskip}
+
+\bt{35} 
+
+\fig[0.45]{161_35}{Hình trong bài 35.}
+
+\bt{37} $(2.04,1.03)$.
+
+\Needspace{21\baselineskip}
+
+\bt{39} (a) $y=C/x$. (b) $y=1/x$, $x>0$.
+
+\fig[0.45]{161_39}{Hình trong bài 39.}
+
+\Needspace{12\baselineskip}
+\subsection*{§16.2 — Tích phân đường}
+\noindent Bài tập trang 1141.
+
+\bt{1} $\frac43(10^{3/2}-1)$.
+
+\bt{3} $1638.4$.
+
+\bt{5} $\frac13\pi^6+2\pi$.
+
+\bt{7} $\frac52$.
+
+\bt{9} $\sqrt2/3$.
+
+\bt{11} $\frac1{12}\sqrt{14}(e^6-1)$.
+
+\bt{13} $\frac25(e-1)$.
+
+\bt{15} $\pi/2-\frac16\sqrt2$.
+
+\bt{17} $\frac{35}3$.
+
+\bt{19} (a) Dương. (b) Âm.
+
+\bt{21} $\frac1{20}$.
+
+\bt{23} $\frac65-\cos1-\sin1$.
+
+\bt{25} $0.5424$.
+
+\bt{27} $94.8231$.
+
+\Needspace{18\baselineskip}
+
+\bt{29} $3\pi+\frac23$.
+
+\fig[0.45]{162_29}{Hình trong bài 29.}
+
+\Needspace{20\baselineskip}
+
+\bt{31} (a) $\frac{11}8-1/e$. (b) Xem hình.
+
+\fig[0.45]{162_31}{Hình trong bài 31.}
+
+\bt{33} $\frac{172{,}704}{5{,}632{,}705}\sqrt2(1-e^{-14\pi})$.
+
+\bt{35} $2\pi k$, $(4/\pi,0)$.
+
+\bt{37} (a) $\displaystyle\overline x=\frac1m\int_Cx\rho(x,y,z)\,ds$,
+\[\overline y=\frac1m\int_Cy\rho(x,y,z)\,ds,\quad\overline z=\frac1m\int_Cz\rho(x,y,z)\,ds,\]
+trong đó $\displaystyle m=\int_C\rho(x,y,z)\,ds$.
+
+(b) $(0,0,3\pi)$.
+
+\bt{39} $I_x=k(\frac12\pi-\frac43)$, $I_y=k(\frac12\pi-\frac23)$.
+
+\bt{41} $2\pi^2$.
+
+\bt{43} $\frac73$.
+
+\bt{45} (a) $2ma\mathbf i+6mbt\mathbf j$, $0\le t\le1$. (b) $2ma^2+\frac92mb^2$.
+
+\bt{47} $\approx1.67\times10^4\ \mathrm{ft\cdot lb}$.
+
+\bt{49} (b) Có.
+
+\bt{53} $\approx22\ \mathrm J$.
+
+\Needspace{12\baselineskip}
+\subsection*{§16.3 — Định lý cơ bản của tích phân đường}
+\noindent Bài tập trang 1151.
+
+\bt{1} $40$.
+
+\bt{3} Không phải trường bảo toàn.
+
+\bt{5} $f(x,y)=ye^{xy}+K$.
+
+\bt{7} $f(x,y)=ye^x+x\sin y+K$.
+
+\bt{9} $f(x,y)=y^2\sin x+x\cos y+K$.
+
+\bt{11} (b) $16$.
+
+\bt{13} (a) $16$. (b) $f(x,y)=x^3+xy^2+K$.
+
+\bt{15} (a) $f(x,y)=e^{xy}+K$. (b) $e^2-1$.
+
+\bt{17} (a) $f(x,y)=x^2+2y^2$. (b) $-21$.
+
+\bt{19} (a) $f(x,y)=\frac13x^3y^3$. (b) $-9$.
+
+\bt{21} (a) $f(x,y,z)=x^2y+y^2z$. (b) $30$.
+
+\bt{23} (a) $f(x,y,z)=ye^{xz}$. (b) $4$.
+
+\bt{25} $4/e$.
+
+\bt{27} Không phụ thuộc vào đường cong được chọn.
+
+\bt{29} $\frac{31}4$.
+
+\bt{31} Không.
+
+\bt{33} Trường bảo toàn.
+
+\bt{37} (a) Có. (b) Có. (c) Có.
+
+\bt{39} (a) Không. (b) Có. (c) Có.
+
+\Needspace{12\baselineskip}
+\subsection*{§16.4 — Định lý Green}
+\noindent Bài tập trang 1159.
+
+\bt{1} $120$.
+
+\bt{3} $\frac23$.
+
+\bt{5} $4(e^3-1)$.
+
+\bt{7} $-\frac95$.
+
+\bt{9} $\frac13$.
+
+\bt{11} $-24\pi$.
+
+\bt{13} $14$.
+
+\bt{15} $-\frac{16}3$.
+
+\bt{17} $4\pi$.
+
+\bt{19} $\frac1{15}\pi^4-\frac{4144}{1125}\pi^2+\frac{7{,}578{,}368}{253{,}125}\approx0.0779$.
+
+\bt{21} $-\frac1{12}$.
+
+\bt{23} $3\pi$.
+
+\bt{25} (c) $\frac92$.
+
+\bt{27} $(4a/(3\pi),4a/(3\pi))$ nếu miền là phần của hình tròn $x^2+y^2=a^2$ trong góc phần tư thứ nhất.
+
+\bt{31} $0$.
+
+\Needspace{12\baselineskip}
+\subsection*{§16.5 — Độ xoáy và độ phân kỳ}
+\noindent Bài tập trang 1168.
+
+\bt{1} (a) $\mathbf0$. (b) $y^2z^2+x^2z^2+x^2y^2$.
+
+\bt{3} (a) $ze^x\mathbf i+(xye^z-yze^x)\mathbf j-xe^z\mathbf k$. (b) $y(e^z+e^x)$.
+
+\bt{5} (a) $\displaystyle\frac{\sqrt z}{(1+y)^2}\mathbf i-\frac{\sqrt x}{(1+z)^2}\mathbf j-\frac{\sqrt y}{(1+x)^2}\mathbf k$.
+
+(b) $\displaystyle\frac1{2\sqrt x(1+z)}+\frac1{2\sqrt y(1+x)}+\frac1{2\sqrt z(1+y)}$.
+
+\bt{7} (a) $\langle-e^y\cos z,-e^z\cos x,-e^x\cos y\rangle$. (b) $e^x\sin y+e^y\sin z+e^z\sin x$.
+
+\bt{9} (a) Âm. (b) $\operatorname{curl}\mathbf F=\mathbf0$.
+
+\bt{11} (a) Bằng không. (b) $\operatorname{curl}\mathbf F$ hướng theo chiều âm của trục $z$.
+
+\bt{15} $f(x,y,z)=x^2y^3z^2+K$.
+
+\bt{17} $f(x,y,z)=x\ln y+y\ln z+K$.
+
+\bt{19} Không phải trường bảo toàn.
+
+\bt{21} Không.
+
+\Needspace{12\baselineskip}
+\subsection*{§16.6 — Mặt tham số và diện tích của chúng}
+\noindent Bài tập trang 1180.
+
+\bt{1} $P$: có; $Q$: không.
+
+\bt{3} Mặt phẳng đi qua $(0,3,1)$, chứa các vectơ $\langle1,0,4\rangle$, $\langle1,-1,5\rangle$.
+
+\bt{5} Mặt nón tròn xoay có trục là trục $z$.
+
+\Needspace{23\baselineskip}
+
+\bt{7} Các đường lưới ứng với $u$ không đổi hoặc $v$ không đổi.
+
+\fig[0.75]{166_7}{Hình trong bài 7.}
+
+\Needspace{19\baselineskip}
+
+\bt{9} Các đường lưới ứng với $u$ không đổi hoặc $v$ không đổi.
+
+\fig[0.65]{166_9}{Hình trong bài 9.}
+
+\Needspace{20\baselineskip}
+
+\bt{11} Các đường lưới ứng với $u$ không đổi hoặc $v$ không đổi.
+
+\fig[0.65]{166_11}{Hình trong bài 11.}
+
+\bt{13} IV.
+
+\bt{15} I.
+
+\bt{17} III.
+
+\bt{19} $x=u$, $y=v-u$, $z=-v$.
+
+\bt{21} $y=y$, $z=z$, $x=\sqrt{1+y^2+\frac14z^2}$.
+
+\bt{23} $x=2\sin\phi\cos\theta$, $y=2\sin\phi\sin\theta$, $z=2\cos\phi$, $0\le\phi\le\pi/4$, $0\le\theta\le2\pi$
+
+[hoặc $x=x$, $y=y$, $z=\sqrt{4-x^2-y^2}$, $x^2+y^2\le2$].
+
+\bt{25} $x=6\sin\phi\cos\theta$, $y=6\sin\phi\sin\theta$, $z=6\cos\phi$, $\pi/6\le\phi\le\pi/2$, $0\le\theta\le2\pi$.
+
+\Needspace{20\baselineskip}
+
+\bt{29} $x=x$, $y=\frac1{1+x^2}\cos\theta$, $y=\frac1{1+x^2}\sin\theta$, $-2\le x\le2$, $0\le\theta\le2\pi$.\par \textit{Nguồn dùng ký hiệu $y$ cho cả hai biểu thức chứa $\cos\theta$ và $\sin\theta$.}
+
+\fig[0.55]{166_29}{Hình trong bài 29.}
+
+\bt{31} (a) Chiều đảo ngược. (b) Số vòng xoắn tăng gấp đôi.
+
+\bt{33} $3x-y+3z=3$.
+
+\bt{35} $\frac{\sqrt3}2x-\frac12y+z=\frac\pi3$.
+
+\bt{37} $-x+2z=1$.
+
+\bt{39} $3\sqrt{14}$.
+
+\bt{41} $\sqrt{14}\pi$.
+
+\bt{43} $\frac4{15}(3^{5/2}-2^{7/2}+1)$.
+
+\bt{45} $(2\pi/3)(2\sqrt2-1)$.
+
+\bt{47} $(\pi/6)(65^{3/2}-1)$.
+
+\bt{49} $4$.
+
+\bt{51} $\pi R^2\le A(S)\le\sqrt3\pi R^2$.
+
+\bt{53} $3.5618$.
+
+\bt{55} (a) $\approx24.2055$. (b) $24.2476$.
+
+\bt{57} $\frac{45}8\sqrt{14}+\frac{15}{16}\ln\!\left[\frac{11\sqrt5+3\sqrt{70}}{3\sqrt5+\sqrt{70}}\right]$.
+
+\Needspace{21\baselineskip}
+
+\bt{59} (b) Xem hình.
+
+\fig[0.38]{166_59}{Hình trong bài 59.}
+
+(c) $\displaystyle\int_0^{2\pi}\int_0^\pi\sqrt{36\sin^4u\cos^2v+9\sin^4u\sin^2v+4\cos^2u\sin^2u}\,du\,dv$.
+
+\bt{61} $4\pi$.
+
+\bt{63} $2a^2(\pi-2)$.
+
+\Needspace{12\baselineskip}
+\subsection*{§16.7 — Tích phân mặt}
+\noindent Bài tập trang 1192.
+
+\bt{1} $\approx-6.93$.
+
+\bt{3} $900\pi$.
+
+\bt{5} $11\sqrt{14}$.
+
+\bt{7} $\frac23(2\sqrt2-1)$.
+
+\bt{9} $171\sqrt{14}$.
+
+\bt{11} $\sqrt{21}/3$.
+
+\bt{13} $(\pi/120)(25\sqrt5+1)$.
+
+\bt{15} $\frac74\sqrt{21}-\frac{17}{12}\sqrt{17}$.
+
+\bt{17} $16\pi$.
+
+\bt{19} $0$.
+
+\bt{21} $4$.
+
+\bt{23} $\frac{713}{180}$.
+
+\bt{25} $\frac83\pi$.
+
+\bt{27} $0$.
+
+\bt{29} $48$.
+
+\bt{31} $2\pi+\frac83$.
+
+\bt{33} $4.5822$.
+
+\bt{35} $3.4895$.
+
+\bt{37} $\displaystyle\iint_S\mathbf F\cdot d\mathbf S=\iint_D\left[P\frac{\partial h}{\partial x}-Q+R\frac{\partial h}{\partial z}\right]\,dA$,
+
+trong đó $D$ là hình chiếu của $S$ lên mặt phẳng $xz$.
+
+\bt{39} $(0,0,a/2)$.
+
+\bt{41} (a) $\displaystyle I_z=\iint_S(x^2+y^2)\rho(x,y,z)\,dS$. (b) $4329\sqrt2\pi/5$.
+
+\bt{43} $0\ \mathrm{kg/s}$.
+
+\bt{45} $\frac83\pi a^3\varepsilon_0$.
+
+\bt{47} $1248\pi$.
+
+\Needspace{12\baselineskip}
+\subsection*{§16.8 — Định lý Stokes}
+\noindent Bài tập trang 1199.
+
+\bt{3} $16\pi$.
+
+\bt{5} $0$.
+
+\bt{7} $-1$.
+
+\bt{9} $-\frac{17}{20}$.
+
+\bt{11} $8\pi$.
+
+\bt{13} $\pi/2$.
+
+\Needspace{18\baselineskip}
+
+\bt{15} (a) $81\pi/2$. (b) Xem hình.
+
+\fig[0.55]{168_15b}{Hình trong bài 15.}
+
+(c) $x=3\cos t$, $y=3\sin t$, $z=1-3(\cos t+\sin t)$, $0\le t\le2\pi$.
+
+\fig[.5]{168_15c}{Bài 15, ý (c).}
+
+\bt{17} $-32\pi$.
+
+\bt{19} $-\pi$.
+
+\bt{21} $3$.
+
+\Needspace{12\baselineskip}
+\subsection*{§16.9 — Định lý phân kỳ}
+\noindent Bài tập trang 1206.
+
+\bt{1} $\frac92$.
+
+\bt{3} $256\pi/3$.
+
+\bt{5} $\frac92$.
+
+\bt{7} $9\pi/2$.
+
+\bt{9} $0$.
+
+\bt{11} $\pi$.
+
+\bt{13} $16$.
+
+\bt{15} $\frac1{24}abc(a+4)$.
+
+\bt{17} $2\pi$.
+
+\bt{19} $13\pi/20$.
+
+\bt{21} Âm tại $P_1$, dương tại $P_2$.
+
+\bt{23} $\operatorname{div}\mathbf F>0$ trong các góc phần tư I, II; $\operatorname{div}\mathbf F<0$ trong các góc phần tư III, IV.
+
+\Needspace{12\baselineskip}
+\subsection*{Ôn tập Chương 16}
+\noindent Bài tập trang 1209.
+
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+
+\bt{1} Sai.
+
+\bt{3} Đúng.
+
+\bt{5} Sai.
+
+\bt{7} Sai.
+
+\bt{9} Đúng.
+
+\bt{11} Đúng.
+
+\bt{13} Sai.
+
+\subsubsection*{Bài tập}
+
+\bt{1} (a) Âm. (b) Dương.
+
+\bt{3} $6\sqrt{10}$.
+
+\bt{5} $\frac4{15}$.
+
+\bt{7} $\frac{110}3$.
+
+\bt{9} $\frac{11}{12}-4/e$.
+
+\bt{11} $f(x,y)=e^y+xe^{xy}+K$.
+
+\bt{13} $0$.
+
+\bt{15} $0$.
+
+\bt{17} $-8\pi$.
+
+\bt{25} $\frac16(27-5\sqrt5)$.
+
+\bt{27} $(\pi/60)(391\sqrt{17}+1)$.
+
+\bt{29} $-64\pi/3$.
+
+\bt{31} $0$.
+
+\bt{33} $-\frac12$.
+
+\bt{35} $4\pi$.
+
+\bt{37} $-4$.
+
+\bt{39} $21$.
+
+\Needspace{12\baselineskip}
+\subsection*{Bài toán nâng cao — Problems Plus}
+\noindent Bài tập trang 1213.
+
+\bt{7} (d) $\frac{4\sqrt2\pi^2}{25}$. (e) $2\pi^2r^2R$.
+\end{document}

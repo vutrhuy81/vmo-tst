@@ -1,0 +1,216 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục B — Hình học tọa độ và đường thẳng}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục B}\fancyhead[R]{\small Hình học tọa độ và đường thẳng}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}{\Large\bfseries Phụ lục B}\end{center}
+\section*{Hình học tọa độ và đường thẳng}
+Cũng như các điểm trên một đường thẳng có thể được đồng nhất với các số thực bằng cách gán tọa độ cho chúng, như đã trình bày trong Phụ lục A, các điểm trong một mặt phẳng có thể được đồng nhất với các cặp số thực có thứ tự. Ta bắt đầu bằng cách vẽ hai trục tọa độ vuông góc, cắt nhau tại gốc $O$ của mỗi trục. Thông thường, một trục nằm ngang, có chiều dương sang phải, gọi là \textit{trục $x$}; trục còn lại thẳng đứng, có chiều dương hướng lên, gọi là \textit{trục $y$}.
+
+Mỗi điểm $P$ trong mặt phẳng được xác định bởi một cặp số có thứ tự duy nhất như sau. Qua $P$, kẻ các đường vuông góc với trục $x$ và trục $y$. Chúng cắt hai trục tại các điểm có tọa độ $a$, $b$ như trong Hình 1. Khi đó, ta gán cho $P$ cặp số có thứ tự $(a,b)$. Số thứ nhất $a$ được gọi là \textit{hoành độ} của $P$; số thứ hai $b$ được gọi là \textit{tung độ} của $P$. Ta nói $P$ có tọa độ $(a,b)$ và ký hiệu là $P(a,b)$. Hình 2 biểu diễn một số điểm cùng tọa độ của chúng.
+\fig[.43]{fig01}{Hình 1. Tọa độ của điểm $P$ và bốn góc phần tư.}
+\fig[.46]{fig02}{Hình 2. Một số điểm trong mặt phẳng tọa độ.}
+Đảo ngược quá trình trên, ta có thể bắt đầu từ cặp số có thứ tự $(a,b)$ để xác định điểm tương ứng $P$. Ta thường đồng nhất $P$ với cặp số $(a,b)$ và nói ``điểm $(a,b)$''. Mặc dù ký hiệu khoảng mở $(a,b)$ giống ký hiệu điểm $(a,b)$, ngữ cảnh sẽ giúp phân biệt ý nghĩa đang được dùng.
+
+Hệ tọa độ này được gọi là \textit{hệ tọa độ vuông góc} hay \textit{hệ tọa độ Descartes}, để vinh danh nhà toán học Pháp René Descartes (1596–1650), mặc dù một người Pháp khác, Pierre Fermat (1601–1665), cũng xây dựng các nguyên lý của hình học giải tích vào khoảng cùng thời với Descartes. Mặt phẳng được trang bị hệ tọa độ ấy gọi là \textit{mặt phẳng tọa độ} hay \textit{mặt phẳng Descartes}, ký hiệu $\mathbb R^2$.
+
+Trục $x$ và trục $y$ được gọi là \textit{các trục tọa độ}; chúng chia mặt phẳng Descartes thành bốn \textit{góc phần tư}, ký hiệu I, II, III, IV trong Hình 1. Chú ý rằng góc phần tư thứ nhất gồm các điểm có cả hoành độ lẫn tung độ dương.
+
+\ex{1} Mô tả và phác họa các miền cho bởi những tập hợp sau.
+\[(a)\ \{(x,y)\mid x\ge0\},\qquad(b)\ \{(x,y)\mid y=1\},\qquad(c)\ \{(x,y)\mid|y|<1\}.\]
+\sol (a) Các điểm có hoành độ bằng $0$ hoặc dương nằm trên trục $y$ hoặc về bên phải trục ấy, như miền tô màu trong Hình 3(a).
+\fig[.93]{fig03}{Hình 3. (a) $x\ge0$; (b) $y=1$; (c) $|y|<1$.}
+(b) Tập tất cả các điểm có tung độ $1$ là đường thẳng nằm ngang, cách trục $x$ một đơn vị về phía trên [Hình 3(b)].
+
+(c) Nhắc lại từ Phụ lục A rằng $|y|<1$ khi và chỉ khi $-1<y<1$. Miền đã cho gồm các điểm trong mặt phẳng có tung độ nằm giữa $-1$ và $1$. Vì vậy, đó là tất cả các điểm nằm giữa, nhưng không nằm trên, hai đường thẳng ngang $y=1$, $y=-1$. Hai đường này được vẽ bằng nét đứt trong Hình 3(c) để chỉ rằng các điểm trên chúng không thuộc tập hợp.
+
+Theo Phụ lục A, khoảng cách giữa các điểm $a$, $b$ trên trục số là $|a-b|=|b-a|$. Do đó, khoảng cách giữa hai điểm $P_1(x_1,y_1)$, $P_3(x_2,y_1)$ trên đường thẳng ngang là $|x_2-x_1|$, còn khoảng cách giữa hai điểm $P_2(x_2,y_2)$, $P_3(x_2,y_1)$ trên đường thẳng đứng là $|y_2-y_1|$ (Hình 4).
+\fig[.43]{fig04}{Hình 4. Tam giác vuông dùng để suy ra công thức khoảng cách.}
+Để tìm khoảng cách $|P_1P_2|$ giữa hai điểm bất kỳ $P_1(x_1,y_1)$, $P_2(x_2,y_2)$, chú ý rằng tam giác $P_1P_2P_3$ trong Hình 4 vuông. Theo định lý Pythagore,
+\[\begin{aligned}|P_1P_2|&=\sqrt{|P_1P_3|^2+|P_2P_3|^2}\\&=\sqrt{|x_2-x_1|^2+|y_2-y_1|^2}\\&=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}.\end{aligned}\]
+\noindent\textbf{1. Công thức khoảng cách.} Khoảng cách giữa hai điểm $P_1(x_1,y_1)$, $P_2(x_2,y_2)$ là
+\[\boxed{|P_1P_2|=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}.}\]
+\ex{2} Khoảng cách giữa $(1,-2)$ và $(5,3)$ là
+\[\sqrt{(5-1)^2+[3-(-2)]^2}=\sqrt{4^2+5^2}=\sqrt{41}.\]
+
+\subsection*{Đường thẳng}
+Ta muốn tìm phương trình của một đường thẳng $L$ cho trước; tọa độ của các điểm trên $L$ thỏa mãn phương trình đó, còn tọa độ của mọi điểm khác thì không. Để tìm phương trình của $L$, ta dùng \textit{hệ số góc}, là đại lượng đo độ dốc của đường thẳng.
+
+\noindent\textbf{2. Định nghĩa.} Hệ số góc của đường thẳng không thẳng đứng đi qua hai điểm $P_1(x_1,y_1)$, $P_2(x_2,y_2)$ là
+\[m=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1}.\]
+Hệ số góc của đường thẳng đứng không xác định.
+
+Như vậy, hệ số góc là tỉ số giữa độ biến thiên của $y$, tức $\Delta y$, và độ biến thiên của $x$, tức $\Delta x$ (Hình 5). Vì vậy, hệ số góc là tốc độ biến thiên của $y$ theo $x$. Đường là đường thẳng có nghĩa tốc độ biến thiên này không đổi.
+\fig[.43]{fig05}{Hình 5. $\Delta y$ là độ tăng theo phương đứng; $\Delta x$ là độ tăng theo phương ngang.}
+Hình 6 biểu diễn một số đường thẳng cùng hệ số góc. Các đường có hệ số góc dương nghiêng lên khi đi sang phải; các đường có hệ số góc âm nghiêng xuống khi đi sang phải. Những đường dốc nhất có giá trị tuyệt đối của hệ số góc lớn nhất; đường thẳng ngang có hệ số góc bằng $0$.
+\fig[.43]{fig06}{Hình 6. Các đường thẳng với những hệ số góc khác nhau.}
+Bây giờ, tìm phương trình đường thẳng đi qua điểm cho trước $P_1(x_1,y_1)$ và có hệ số góc $m$. Điểm $P(x,y)$ với $x\ne x_1$ nằm trên đường này khi và chỉ khi hệ số góc của đường qua $P_1$, $P$ bằng $m$, tức là
+\[\frac{y-y_1}{x-x_1}=m.\]
+Viết lại thành $y-y_1=m(x-x_1)$, ta thấy phương trình này cũng được thỏa mãn khi $x=x_1$, $y=y_1$. Vì thế, đây là phương trình của đường thẳng đã cho.
+
+\noindent\textbf{3. Dạng điểm–hệ số góc của phương trình đường thẳng.} Phương trình của đường thẳng qua $P_1(x_1,y_1)$, có hệ số góc $m$, là
+\[y-y_1=m(x-x_1).\]
+\ex{3} Tìm phương trình đường thẳng qua $(1,-7)$ với hệ số góc $-\frac12$.
+\sol Dùng (3) với $m=-\frac12$, $x_1=1$, $y_1=-7$, ta được
+\[y+7=-\frac12(x-1),\]
+có thể viết lại là
+\[2y+14=-x+1\qquad\text{hay}\qquad x+2y+13=0.\]
+\ex{4} Tìm phương trình đường thẳng qua hai điểm $(-1,2)$ và $(3,-4)$.
+\sol Theo Định nghĩa 2, hệ số góc của đường thẳng là
+\[m=\frac{-4-2}{3-(-1)}=-\frac32.\]
+Dùng dạng điểm–hệ số góc với $x_1=-1$, $y_1=2$, được
+\[y-2=-\frac32(x+1),\]
+rút gọn thành $3x+2y=1$.
+
+Giả sử một đường thẳng không thẳng đứng có hệ số góc $m$ và \textit{tung độ gốc} $b$ (Hình 7). Nghĩa là đường thẳng cắt trục $y$ tại $(0,b)$, nên dạng điểm–hệ số góc với $x_1=0$, $y_1=b$ trở thành
+\[y-b=m(x-0).\]
+Rút gọn, ta có kết quả sau.
+\fig[.36]{fig07}{Hình 7. Đường thẳng có tung độ gốc $b$.}
+\noindent\textbf{4. Dạng hệ số góc–tung độ gốc của phương trình đường thẳng.} Phương trình đường thẳng có hệ số góc $m$ và tung độ gốc $b$ là
+\[y=mx+b.\]
+Đặc biệt, nếu đường thẳng nằm ngang thì hệ số góc $m=0$, nên phương trình là $y=b$, trong đó $b$ là tung độ gốc (Hình 8). Đường thẳng đứng không có hệ số góc, nhưng ta có thể viết phương trình là $x=a$, với $a$ là \textit{hoành độ gốc}, vì hoành độ của mọi điểm trên đường thẳng đều bằng $a$.
+\fig[.36]{fig08}{Hình 8. Đường thẳng đứng $x=a$ và đường thẳng ngang $y=b$.}
+Chú ý rằng phương trình của mọi đường thẳng đều có thể viết dưới dạng
+\[Ax+By+C=0,\tag{5}\]
+vì đường thẳng đứng có phương trình $x=a$, hay $x-a=0$ ($A=1$, $B=0$, $C=-a$), còn đường thẳng không thẳng đứng có phương trình $y=mx+b$, hay $-mx+y-b=0$ ($A=-m$, $B=1$, $C=-b$).
+
+Ngược lại, bắt đầu từ một phương trình bậc nhất tổng quát, tức phương trình dạng (5), với $A$, $B$, $C$ là các hằng số và $A$, $B$ không đồng thời bằng $0$, ta có thể chứng minh đó là phương trình đường thẳng. Nếu $B=0$, phương trình trở thành $Ax+C=0$, hay $x=-C/A$, biểu diễn một đường thẳng đứng có hoành độ gốc $-C/A$. Nếu $B\ne0$, giải theo $y$ được
+\[y=-\frac ABx-\frac CB.\]
+Ta nhận ra đây là dạng hệ số góc–tung độ gốc với $m=-A/B$, $b=-C/B$. Vì vậy, phương trình dạng (5) được gọi là \textit{phương trình tuyến tính} hay \textit{phương trình tổng quát của đường thẳng}. Để ngắn gọn, ta thường nói ``đường thẳng $Ax+By+C=0$'' thay vì ``đường thẳng có phương trình $Ax+By+C=0$''.
+
+\ex{5} Phác họa đồ thị phương trình $3x-5y=15$.
+\sol Vì phương trình tuyến tính nên đồ thị là đường thẳng. Chỉ cần tìm hai điểm trên đường thẳng là vẽ được đồ thị. Thuận tiện nhất là tìm các giao điểm với trục tọa độ. Thay $y=0$ (phương trình trục $x$) vào phương trình, được $3x=15$, nên hoành độ gốc là $x=5$. Thay $x=0$, ta thấy tung độ gốc bằng $-3$. Từ đó, phác họa đồ thị như Hình 9.
+\fig[.40]{fig09}{Hình 9. Đồ thị $3x-5y=15$.}
+\ex{6} Vẽ miền biểu diễn bất phương trình $x+2y>5$.
+\sol Ta cần phác họa tập $\{(x,y)\mid x+2y>5\}$. Trước hết giải bất phương trình theo $y$:
+\[\begin{aligned}x+2y&>5,\\2y&>-x+5,\\y&>-\frac12x+\frac52.\end{aligned}\]
+So sánh với phương trình $y=-\frac12x+\frac52$, biểu diễn đường thẳng có hệ số góc $-\frac12$ và tung độ gốc $\frac52$. Miền cần vẽ gồm các điểm có tung độ lớn hơn tung độ của các điểm tương ứng trên đường thẳng ấy. Do đó, đó là miền nằm phía trên đường thẳng, như Hình 10.
+\fig[.40]{fig10}{Hình 10. Miền $x+2y>5$; đường biên nét đứt không thuộc miền.}
+
+\subsection*{Đường thẳng song song và vuông góc}
+Có thể dùng hệ số góc để chứng minh các đường thẳng song song hoặc vuông góc. Những kết quả sau được chứng minh, chẳng hạn, trong \textit{Precalculus: Mathematics for Calculus}, ấn bản 7, của Stewart, Redlin và Watson (Boston, 2016).
+
+\noindent\textbf{6. Đường thẳng song song và vuông góc}
+\par\noindent\textbf{1.} Hai đường thẳng không thẳng đứng song song khi và chỉ khi có cùng hệ số góc.
+\par\noindent\textbf{2.} Hai đường thẳng có hệ số góc $m_1$, $m_2$ vuông góc khi và chỉ khi $m_1m_2=-1$; tức các hệ số góc là các số nghịch đảo đối nhau:
+\[m_2=-\frac1{m_1}.\]
+\ex{7} Tìm phương trình đường thẳng qua $(5,2)$ và song song với đường thẳng $4x+6y+5=0$.
+\sol Đường thẳng đã cho có thể viết là
+\[y=-\frac23x-\frac56,\]
+là dạng hệ số góc–tung độ gốc với $m=-\frac23$. Các đường thẳng song song có cùng hệ số góc, nên đường cần tìm cũng có hệ số góc $-\frac23$, với phương trình dạng điểm–hệ số góc là
+\[y-2=-\frac23(x-5).\]
+Ta có thể viết phương trình này là $2x+3y=16$.
+\ex{8} Chứng minh hai đường thẳng $2x+3y=1$ và $6x-4y-1=0$ vuông góc.
+\sol Viết các phương trình thành
+\[y=-\frac23x+\frac13\qquad\text{và}\qquad y=\frac32x-\frac14,\]
+suy ra các hệ số góc là $m_1=-\frac23$, $m_2=\frac32$. Vì $m_1m_2=-1$, hai đường thẳng vuông góc.
+
+\clearpage
+\section*{Bài tập Phụ lục B}
+\group{1–6} Tìm khoảng cách giữa hai điểm.
+\bt{1} $(1,1)$, $(4,5)$.
+\bt{2} $(1,-3)$, $(5,7)$.
+\bt{3} $(6,-2)$, $(-1,3)$.
+\bt{4} $(1,-6)$, $(-1,-3)$.
+\bt{5} $(2,5)$, $(4,-7)$.
+\bt{6} $(a,b)$, $(b,a)$.
+\group{7–10} Tìm hệ số góc của đường thẳng qua $P$, $Q$.
+\bt{7} $P(1,5)$, $Q(4,11)$.
+\bt{8} $P(-1,6)$, $Q(4,-3)$.
+\bt{9} $P(-3,3)$, $Q(-1,-6)$.
+\bt{10} $P(-1,-4)$, $Q(6,0)$.
+\bt{11} Chứng minh tam giác có các đỉnh $A(0,2)$, $B(-3,-1)$, $C(-4,3)$ là tam giác cân.
+\bt{12} (a) Dùng định lý đảo của định lý Pythagore để chứng minh tam giác có các đỉnh $A(6,-7)$, $B(11,-3)$, $C(2,-2)$ là tam giác vuông.
+\par (b) Dùng hệ số góc để chứng minh $ABC$ là tam giác vuông.
+\par (c) Tìm diện tích tam giác.
+\bt{13} Chứng minh các điểm $(-2,9)$, $(4,6)$, $(1,0)$, $(-5,3)$ là các đỉnh của một hình vuông.
+\bt{14} (a) Chứng minh $A(-1,3)$, $B(3,11)$, $C(5,15)$ thẳng hàng (cùng nằm trên một đường thẳng) bằng cách chứng minh $|AB|+|BC|=|AC|$.
+\par (b) Dùng hệ số góc để chứng minh $A$, $B$, $C$ thẳng hàng.
+\bt{15} Chứng minh $A(1,1)$, $B(7,4)$, $C(5,10)$, $D(-1,7)$ là các đỉnh của một hình bình hành.
+\bt{16} Chứng minh $A(1,1)$, $B(11,3)$, $C(10,8)$, $D(0,6)$ là các đỉnh của một hình chữ nhật.
+\group{17–20} Phác họa đồ thị phương trình.
+\bt{17} $x=3$.
+\bt{18} $y=-2$.
+\bt{19} $xy=0$.
+\bt{20} $|y|=1$.
+\group{21–36} Tìm phương trình đường thẳng thỏa mãn các điều kiện đã cho.
+\bt{21} Qua $(2,-3)$, hệ số góc $6$.
+\bt{22} Qua $(-1,4)$, hệ số góc $-3$.
+\bt{23} Qua $(1,7)$, hệ số góc $\frac23$.
+\bt{24} Qua $(-3,-5)$, hệ số góc $-\frac72$.
+\bt{25} Qua $(2,1)$ và $(1,6)$.
+\bt{26} Qua $(-1,-2)$ và $(4,3)$.
+\bt{27} Hệ số góc $3$, tung độ gốc $-2$.
+\bt{28} Hệ số góc $\frac25$, tung độ gốc $4$.
+\bt{29} Hoành độ gốc $1$, tung độ gốc $-3$.
+\bt{30} Hoành độ gốc $-8$, tung độ gốc $6$.
+\bt{31} Qua $(4,5)$, song song với trục $x$.
+\bt{32} Qua $(4,5)$, song song với trục $y$.
+\bt{33} Qua $(1,-6)$, song song với đường thẳng $x+2y=6$.
+\bt{34} Tung độ gốc $6$, song song với đường thẳng $2x+3y+4=0$.
+\bt{35} Qua $(-1,-2)$, vuông góc với đường thẳng $2x+5y+8=0$.
+\bt{36} Qua $(\frac12,-\frac23)$, vuông góc với đường thẳng $4x-8y=1$.
+\group{37–42} Tìm hệ số góc và tung độ gốc của đường thẳng rồi vẽ đồ thị.
+\bt{37} $x+3y=0$.
+\bt{38} $2x-5y=0$.
+\bt{39} $y=-2$.
+\bt{40} $2x-3y+6=0$.
+\bt{41} $3x-4y=12$.
+\bt{42} $4x+5y=10$.
+\group{43–52} Phác họa miền trong mặt phẳng $xy$.
+\bt{43} $\{(x,y)\mid x<0\}$.
+\bt{44} $\{(x,y)\mid y>0\}$.
+\bt{45} $\{(x,y)\mid xy<0\}$.
+\bt{46} $\{(x,y)\mid x\ge1\text{ và }y<3\}$.
+\bt{47} $\{(x,y)\mid|x|\le2\}$.
+\bt{48} $\{(x,y)\mid|x|<3\text{ và }|y|<2\}$.
+\bt{49} $\{(x,y)\mid0\le y\le4\text{ và }x\le2\}$.
+\bt{50} $\{(x,y)\mid y>2x-1\}$.
+\bt{51} $\{(x,y)\mid1+x\le y\le1-2x\}$.
+\bt{52} $\{(x,y)\mid-x\le y<\frac12(x+3)\}$.
+\bt{53} Tìm một điểm trên trục $y$ cách đều hai điểm $(5,-5)$ và $(1,1)$.
+\bt{54} Chứng minh trung điểm của đoạn thẳng từ $P_1(x_1,y_1)$ đến $P_2(x_2,y_2)$ là
+\[\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right).\]
+\bt{55} Tìm trung điểm của đoạn thẳng nối hai điểm đã cho.
+\par (a) $(1,3)$ và $(7,15)$.
+\par (b) $(-1,6)$ và $(8,-12)$.
+\bt{56} Tìm độ dài các đường trung tuyến của tam giác có các đỉnh $A(1,0)$, $B(3,6)$, $C(8,2)$. Đường trung tuyến là đoạn thẳng nối một đỉnh với trung điểm cạnh đối diện.
+\bt{57} Chứng minh hai đường thẳng $2x-y=4$, $6x-2y=10$ không song song và tìm giao điểm của chúng.
+\bt{58} Chứng minh hai đường thẳng
+\[3x-5y+19=0\qquad\text{và}\qquad10x+6y-50=0\]
+vuông góc và tìm giao điểm của chúng.
+\bt{59} Tìm phương trình đường trung trực của đoạn thẳng nối hai điểm $A(1,4)$, $B(7,-2)$.
+\bt{60} (a) Tìm phương trình các cạnh của tam giác có các đỉnh $P(1,0)$, $Q(3,4)$, $R(-1,6)$.
+\par (b) Tìm phương trình các đường trung tuyến của tam giác. Chúng cắt nhau ở đâu?
+\bt{61} (a) Chứng minh nếu một đường thẳng có hoành độ gốc và tung độ gốc lần lượt là các số khác không $a$, $b$, thì phương trình có thể viết dưới dạng
+\[\frac xa+\frac yb=1.\]
+Phương trình này gọi là \textit{dạng đoạn chắn} của phương trình đường thẳng.
+\par (b) Dùng (a) để tìm phương trình đường thẳng có hoành độ gốc $6$, tung độ gốc $-8$.
+\bt{62} Một ô tô rời Detroit lúc 2 giờ chiều, đi về phía tây dọc theo đường I-96 với tốc độ không đổi. Xe đi qua Ann Arbor, cách Detroit $40$ mi, lúc 2 giờ 50 phút chiều.
+\par (a) Biểu diễn quãng đường đã đi theo thời gian đã trôi qua.
+\par (b) Vẽ đồ thị phương trình ở (a).
+\par (c) Hệ số góc của đường thẳng này là bao nhiêu? Nó biểu thị đại lượng gì?
+
+\end{document}

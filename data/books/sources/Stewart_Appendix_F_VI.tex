@@ -1,0 +1,326 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục F — Chứng minh các định lý}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục F}\fancyhead[R]{\small Chứng minh các định lý}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\section*{Phụ lục F}
+\section*{Chứng minh các định lý}
+Trong phụ lục này, chúng tôi trình bày chứng minh của một số định lý đã được phát biểu trong phần chính của sách. Mục chứa mỗi định lý được ghi kèm theo.
+\section*{Mục 2.3 — Các quy tắc tính giới hạn}
+Giả sử $c$ là một hằng số và các giới hạn
+\[\lim_{x\to a}f(x)=L\qquad\text{và}\qquad\lim_{x\to a}g(x)=M\]
+tồn tại. Khi đó
+\[\text{1.}\quad\lim_{x\to a}[f(x)+g(x)]=L+M\]
+\[\text{2.}\quad\lim_{x\to a}[f(x)-g(x)]=L-M\]
+\[\text{3.}\quad\lim_{x\to a}[cf(x)]=cL\]
+\[\text{4.}\quad\lim_{x\to a}[f(x)g(x)]=LM\]
+\[\text{5.}\quad\lim_{x\to a}\frac{f(x)}{g(x)}=\frac LM\quad\text{nếu }M\ne0.\]
+\subsection*{Chứng minh Quy tắc 4}
+Cho $\varepsilon>0$. Ta cần tìm $\delta>0$ sao cho
+\[0<|x-a|<\delta\quad\Longrightarrow\quad|f(x)g(x)-LM|<\varepsilon.\]
+Để có các số hạng chứa $|f(x)-L|$ và $|g(x)-M|$, ta cộng rồi trừ $Lg(x)$:
+\[\begin{aligned}|f(x)g(x)-LM|&=|f(x)g(x)-Lg(x)+Lg(x)-LM|\\&=|[f(x)-L]g(x)+L[g(x)-M]|\\&\le|[f(x)-L]g(x)|+|L[g(x)-M]|\\&=|f(x)-L|\,|g(x)|+|L|\,|g(x)-M|.\end{aligned}\]
+Ở đây đã dùng bất đẳng thức tam giác. Ta muốn mỗi số hạng cuối nhỏ hơn $\varepsilon/2$.
+
+Vì giới hạn của $g(x)$ khi $x\to a$ bằng $M$, có $\delta_1>0$ sao cho
+\[0<|x-a|<\delta_1\quad\Longrightarrow\quad|g(x)-M|<\frac{\varepsilon}{2(1+|L|)}.\]
+Cũng có $\delta_2>0$ sao cho $0<|x-a|<\delta_2$ kéo theo $|g(x)-M|<1$, và do đó
+\[|g(x)|=|g(x)-M+M|\le|g(x)-M|+|M|<1+|M|.\]
+Vì giới hạn của $f(x)$ bằng $L$, có $\delta_3>0$ sao cho
+\[0<|x-a|<\delta_3\quad\Longrightarrow\quad|f(x)-L|<\frac{\varepsilon}{2(1+|M|)}.\]
+Đặt $\delta=\min\{\delta_1,\delta_2,\delta_3\}$. Nếu $0<|x-a|<\delta$ thì đồng thời $0<|x-a|<\delta_j$ với $j=1,2,3$. Kết hợp các bất đẳng thức, ta được
+\[\begin{aligned}|f(x)g(x)-LM|&\le|f(x)-L|\,|g(x)|+|L|\,|g(x)-M|\\&<\frac{\varepsilon}{2(1+|M|)}(1+|M|)+|L|\frac{\varepsilon}{2(1+|L|)}\\&<\frac\varepsilon2+\frac\varepsilon2=\varepsilon.\end{aligned}\]
+Điều này chứng tỏ giới hạn của $f(x)g(x)$ bằng $LM$.
+\subsection*{Chứng minh Quy tắc 3}
+Lấy $g(x)=c$ trong Quy tắc 4, ta được
+\[\begin{aligned}\lim_{x\to a}[cf(x)]&=\lim_{x\to a}[g(x)f(x)]\\&=\lim_{x\to a}g(x)\cdot\lim_{x\to a}f(x)\\&=\lim_{x\to a}c\cdot\lim_{x\to a}f(x)\\&=c\lim_{x\to a}f(x)\qquad\text{(theo Quy tắc 8).}\end{aligned}\]
+\subsection*{Chứng minh Quy tắc 2}
+Dùng Quy tắc 1 và Quy tắc 3 với $c=-1$, ta có
+\[\begin{aligned}\lim_{x\to a}[f(x)-g(x)]&=\lim_{x\to a}[f(x)+(-1)g(x)]\\&=\lim_{x\to a}f(x)+\lim_{x\to a}(-1)g(x)\\&=\lim_{x\to a}f(x)+(-1)\lim_{x\to a}g(x)\\&=\lim_{x\to a}f(x)-\lim_{x\to a}g(x).\end{aligned}\]
+\subsection*{Chứng minh Quy tắc 5}
+Trước hết ta chứng minh
+\[\lim_{x\to a}\frac1{g(x)}=\frac1M.\]
+Cần chứng tỏ rằng với mỗi $\varepsilon>0$, có $\delta>0$ sao cho
+\[0<|x-a|<\delta\quad\Longrightarrow\quad\left|\frac1{g(x)}-\frac1M\right|<\varepsilon.\]
+Nhận thấy
+\[\left|\frac1{g(x)}-\frac1M\right|=\frac{|M-g(x)|}{|Mg(x)|}.\]
+Ta biết có thể làm tử số nhỏ tùy ý, nhưng cũng cần bảo đảm mẫu số không quá nhỏ khi $x$ gần $a$. Vì giới hạn của $g(x)$ bằng $M$, có $\delta_1>0$ sao cho $0<|x-a|<\delta_1$ kéo theo
+\[|g(x)-M|<\frac{|M|}2.\]
+Do đó
+\[|M|=|M-g(x)+g(x)|\le|M-g(x)|+|g(x)|<\frac{|M|}2+|g(x)|.\]
+Như vậy
+\[0<|x-a|<\delta_1\quad\Longrightarrow\quad|g(x)|>\frac{|M|}2.\]
+Với những giá trị $x$ này,
+\[\frac1{|Mg(x)|}=\frac1{|M|\,|g(x)|}<\frac1{|M|}\cdot\frac2{|M|}=\frac2{M^2}.\]
+Ngoài ra, có $\delta_2>0$ sao cho
+\[0<|x-a|<\delta_2\quad\Longrightarrow\quad|g(x)-M|<\frac{M^2}2\varepsilon.\]
+Đặt $\delta=\min\{\delta_1,\delta_2\}$. Khi $0<|x-a|<\delta$, ta có
+\[\left|\frac1{g(x)}-\frac1M\right|=\frac{|M-g(x)|}{|Mg(x)|}<\frac2{M^2}\frac{M^2}2\varepsilon=\varepsilon.\]
+Suy ra giới hạn của $1/g(x)$ bằng $1/M$. Cuối cùng, dùng Quy tắc 4:
+\[\begin{aligned}\lim_{x\to a}\frac{f(x)}{g(x)}&=\lim_{x\to a}\left(f(x)\cdot\frac1{g(x)}\right)\\&=\lim_{x\to a}f(x)\cdot\lim_{x\to a}\frac1{g(x)}=L\cdot\frac1M=\frac LM.\end{aligned}\]
+\subsection*{2. Định lý}
+Nếu $f(x)\le g(x)$ với mọi $x$ thuộc một khoảng mở chứa $a$ (có thể trừ tại $a$) và
+\[\lim_{x\to a}f(x)=L\qquad\text{và}\qquad\lim_{x\to a}g(x)=M,\]
+thì $L\le M$.
+
+\textit{Chứng minh.} Ta dùng phương pháp phản chứng. Giả sử $L>M$. Quy tắc 2 cho
+\[\lim_{x\to a}[g(x)-f(x)]=M-L.\]
+Vì vậy, với mỗi $\varepsilon>0$, có $\delta>0$ sao cho
+\[0<|x-a|<\delta\ \Longrightarrow\ |[g(x)-f(x)]-(M-L)|<\varepsilon.\]
+Đặc biệt, lấy $\varepsilon=L-M>0$, ta có một số $\delta>0$ sao cho
+\[0<|x-a|<\delta\ \Longrightarrow\ |[g(x)-f(x)]-(M-L)|<L-M.\]
+Vì $b\le|b|$ với mọi số $b$, suy ra
+\[0<|x-a|<\delta\ \Longrightarrow\ [g(x)-f(x)]-(M-L)<L-M,\]
+hay
+\[0<|x-a|<\delta\quad\Longrightarrow\quad g(x)<f(x).\]
+Điều này mâu thuẫn với $f(x)\le g(x)$. Vậy $L>M$ là sai, do đó $L\le M$.
+\subsection*{3. Định lý kẹp}
+Nếu $f(x)\le g(x)\le h(x)$ với mọi $x$ thuộc một khoảng mở chứa $a$ (có thể trừ tại $a$) và
+\[\lim_{x\to a}f(x)=\lim_{x\to a}h(x)=L,\]
+thì
+\[\lim_{x\to a}g(x)=L.\]
+\textit{Chứng minh.} Cho $\varepsilon>0$. Vì giới hạn của $f(x)$ bằng $L$, có $\delta_1>0$ sao cho
+\[0<|x-a|<\delta_1\quad\Longrightarrow\quad|f(x)-L|<\varepsilon,\]
+tức là
+\[0<|x-a|<\delta_1\quad\Longrightarrow\quad L-\varepsilon<f(x)<L+\varepsilon.\]
+Tương tự, có $\delta_2>0$ sao cho
+\[0<|x-a|<\delta_2\quad\Longrightarrow\quad|h(x)-L|<\varepsilon,\]
+tức là
+\[0<|x-a|<\delta_2\quad\Longrightarrow\quad L-\varepsilon<h(x)<L+\varepsilon.\]
+Đặt $\delta=\min\{\delta_1,\delta_2\}$. Khi $0<|x-a|<\delta$, ta có
+\[L-\varepsilon<f(x)\le g(x)\le h(x)<L+\varepsilon.\]
+Đặc biệt, $L-\varepsilon<g(x)<L+\varepsilon$, nên $|g(x)-L|<\varepsilon$. Do đó giới hạn của $g(x)$ bằng $L$.
+\section*{Mục 2.5 — Tính liên tục}
+\subsection*{Định lý về tính liên tục của hàm ngược}
+Nếu $f$ là một hàm một-một, liên tục trên khoảng $(a,b)$, thì hàm ngược $f^{-1}$ cũng liên tục.
+
+\textit{Chứng minh.} Trước hết, ta chứng tỏ rằng nếu $f$ vừa một-một vừa liên tục trên $(a,b)$ thì $f$ phải đồng biến hoặc nghịch biến trên khoảng đó. Nếu không, sẽ tồn tại $x_1<x_2<x_3$ trong $(a,b)$ sao cho $f(x_2)$ không nằm giữa $f(x_1)$ và $f(x_3)$. Có hai khả năng: (1) $f(x_3)$ nằm giữa $f(x_1)$ và $f(x_2)$; hoặc (2) $f(x_1)$ nằm giữa $f(x_2)$ và $f(x_3)$. (Hãy vẽ hình.) Trong trường hợp (1), áp dụng định lý giá trị trung gian cho hàm liên tục $f$, ta tìm được $c$ giữa $x_1$ và $x_2$ sao cho $f(c)=f(x_3)$. Trong trường hợp (2), định lý đó cho một số $c$ giữa $x_2$ và $x_3$ sao cho $f(c)=f(x_1)$. Cả hai trường hợp đều mâu thuẫn với tính một-một của $f$.
+
+Để xác định, giả sử $f$ đồng biến trên $(a,b)$. Lấy một số $y_0$ bất kỳ trong miền xác định của $f^{-1}$ và đặt $f^{-1}(y_0)=x_0$; tức là $x_0\in(a,b)$ và $f(x_0)=y_0$. Để chứng tỏ $f^{-1}$ liên tục tại $y_0$, lấy $\varepsilon>0$ sao cho $(x_0-\varepsilon,x_0+\varepsilon)\subset(a,b)$. Vì $f$ đồng biến và liên tục, nó ánh xạ khoảng này lên khoảng $(f(x_0-\varepsilon),f(x_0+\varepsilon))$, còn $f^{-1}$ đảo ngược sự tương ứng đó. Đặt
+\[\delta_1=y_0-f(x_0-\varepsilon),\qquad\delta_2=f(x_0+\varepsilon)-y_0\]
+và $\delta=\min\{\delta_1,\delta_2\}$. Khi đó $(y_0-\delta,y_0+\delta)$ nằm trong $(f(x_0-\varepsilon),f(x_0+\varepsilon))$, nên được $f^{-1}$ ánh xạ vào $(x_0-\varepsilon,x_0+\varepsilon)$ (xem Hình 1). Như vậy ta đã tìm được $\delta>0$ sao cho
+\[|y-y_0|<\delta\quad\Longrightarrow\quad|f^{-1}(y)-f^{-1}(y_0)|<\varepsilon.\]
+Do đó
+\[\lim_{y\to y_0}f^{-1}(y)=f^{-1}(y_0),\]
+và $f^{-1}$ liên tục tại mọi $y_0$ trong miền xác định của nó.
+\fig[.90]{fig01}{Hình 1. Sự tương ứng giữa các khoảng qua $f$ và $f^{-1}$.}
+\subsection*{8. Định lý}
+Nếu $f$ liên tục tại $b$ và giới hạn của $g(x)$ khi $x\to a$ bằng $b$, thì
+\[\lim_{x\to a}f(g(x))=f(b).\]
+\textit{Chứng minh.} Cho $\varepsilon>0$. Ta cần tìm $\delta>0$ sao cho
+\[0<|x-a|<\delta\quad\Longrightarrow\quad|f(g(x))-f(b)|<\varepsilon.\]
+Vì $f$ liên tục tại $b$, ta có
+\[\lim_{y\to b}f(y)=f(b),\]
+nên có $\delta_1>0$ sao cho
+\[0<|y-b|<\delta_1\quad\Longrightarrow\quad|f(y)-f(b)|<\varepsilon.\]
+Nếu $y=b$, bất đẳng thức cuối cũng đúng. Vì giới hạn của $g(x)$ bằng $b$, có $\delta>0$ sao cho
+\[0<|x-a|<\delta\quad\Longrightarrow\quad|g(x)-b|<\delta_1.\]
+Kết hợp hai khẳng định trên, khi $0<|x-a|<\delta$, ta có $|g(x)-b|<\delta_1$, kéo theo $|f(g(x))-f(b)|<\varepsilon$. Vậy giới hạn của $f(g(x))$ bằng $f(b)$.
+\section*{Mục 3.3 — Một bất đẳng thức lượng giác}
+Chứng minh kết quả sau đã được hẹn trình bày khi chứng minh
+\[\lim_{\theta\to0}\frac{\sin\theta}{\theta}=1.\]
+\subsection*{Định lý}
+Nếu $0<\theta<\pi/2$ thì $\theta\le\tan\theta$.
+
+\textit{Chứng minh.} Hình 2 biểu diễn một hình quạt tròn tâm $O$, góc ở tâm $\theta$, bán kính bằng $1$. Khi đó
+\[|AD|=|OA|\tan\theta=\tan\theta.\]
+\fig[.40]{fig02}{Hình 2. Xấp xỉ cung $AB$ bằng đường gấp khúc nội tiếp.}
+Ta xấp xỉ cung $AB$ bằng một đường gấp khúc nội tiếp gồm $n$ đoạn thẳng bằng nhau và xét một đoạn điển hình $PQ$. Kéo dài các đường thẳng $OP$ và $OQ$ để chúng cắt $AD$ tại $R$ và $S$. Vẽ $RT\parallel PQ$ như Hình 2. Nhận thấy
+\[\angle RTO=\angle PQO<90^\circ,\]
+nên $\angle RTS>90^\circ$. Vì thế
+\[|PQ|<|RT|<|RS|.\]
+Cộng $n$ bất đẳng thức như vậy, ta được
+\[L_n<|AD|=\tan\theta,\]
+trong đó $L_n$ là độ dài đường gấp khúc nội tiếp. Theo Định lý 2.3.2,
+\[\lim_{n\to\infty}L_n\le\tan\theta.\]
+Nhưng độ dài cung được định nghĩa trong Công thức 8.1.1 là giới hạn độ dài các đường gấp khúc nội tiếp, nên
+\[\theta=\lim_{n\to\infty}L_n\le\tan\theta.\]
+\section*{Mục 3.6 — Đạo hàm của hàm ngược}
+\subsection*{Định lý}
+Nếu $f$ là một hàm một-một, khả vi, có hàm ngược $f^{-1}$ và $f'(f^{-1}(a))\ne0$, thì hàm ngược khả vi tại $a$ và
+\[(f^{-1})'(a)=\frac1{f'(f^{-1}(a))}.\]
+\textit{Chứng minh.} Viết định nghĩa đạo hàm như trong Công thức 2.7.5:
+\[(f^{-1})'(a)=\lim_{x\to a}\frac{f^{-1}(x)-f^{-1}(a)}{x-a}.\]
+Nếu $f(b)=a$ thì $f^{-1}(a)=b$. Đặt $y=f^{-1}(x)$, ta có $f(y)=x$. Vì $f$ khả vi nên liên tục, do đó $f^{-1}$ liên tục (xem Mục 2.5). Khi $x\to a$, ta có $f^{-1}(x)\to f^{-1}(a)$, tức $y\to b$. Vì vậy
+\[\begin{aligned}(f^{-1})'(a)&=\lim_{x\to a}\frac{f^{-1}(x)-f^{-1}(a)}{x-a}\\&=\lim_{y\to b}\frac{y-b}{f(y)-f(b)}\\&=\lim_{y\to b}\frac1{\dfrac{f(y)-f(b)}{y-b}}\\&=\frac1{\displaystyle\lim_{y\to b}\dfrac{f(y)-f(b)}{y-b}}\\&=\frac1{f'(b)}=\frac1{f'(f^{-1}(a))}.\end{aligned}\]
+\section*{Mục 4.3 — Tiêu chuẩn xét tính lõm}
+\textbf{(a)} Nếu $f''(x)>0$ trên khoảng $I$ thì đồ thị của $f$ lõm lên trên $I$.
+
+\textbf{(b)} Nếu $f''(x)<0$ trên khoảng $I$ thì đồ thị của $f$ lõm xuống trên $I$.
+
+\textit{Chứng minh (a).} Lấy $a$ bất kỳ trong $I$. Ta phải chứng tỏ đường cong $y=f(x)$ nằm phía trên tiếp tuyến tại $(a,f(a))$. Phương trình tiếp tuyến là
+\[y=f(a)+f'(a)(x-a).\]
+Do đó cần chứng tỏ
+\[f(x)>f(a)+f'(a)(x-a)\]
+với mọi $x\in I$, $x\ne a$ (xem Hình 3).
+\fig[.55]{fig03}{Hình 3. Đồ thị nằm phía trên tiếp tuyến.}
+Trước hết xét $x>a$. Áp dụng định lý giá trị trung bình cho $f$ trên $[a,x]$, có $c$ với $a<c<x$ sao cho
+\[f(x)-f(a)=f'(c)(x-a).\tag{1}\]
+Vì $f''>0$ trên $I$, theo tiêu chuẩn đồng biến/nghịch biến, $f'$ đồng biến trên $I$. Do $a<c$, ta có
+\[f'(a)<f'(c).\]
+Nhân bất đẳng thức này với số dương $x-a$:
+\[f'(a)(x-a)<f'(c)(x-a).\tag{2}\]
+Cộng $f(a)$ vào hai vế:
+\[f(a)+f'(a)(x-a)<f(a)+f'(c)(x-a).\]
+Theo (1), $f(x)=f(a)+f'(c)(x-a)$. Bất đẳng thức trên trở thành
+\[f(x)>f(a)+f'(a)(x-a),\tag{3}\]
+đúng như cần chứng minh. Khi $x<a$, ta có $f'(c)<f'(a)$, nhưng nhân với số âm $x-a$ làm đổi chiều bất đẳng thức; vì vậy vẫn thu được (2) và (3) như trên.
+\section*{Mục 4.4 — Quy tắc l’Hospital}
+Để chứng minh quy tắc l’Hospital như đã hẹn, trước hết cần một dạng tổng quát của định lý giá trị trung bình. Định lý sau mang tên nhà toán học Pháp Augustin-Louis Cauchy (1789–1857).
+
+\textit{Ghi chú.} Xem tiểu sử tóm tắt của Cauchy trong Mục 2.4.
+\subsection*{1. Định lý giá trị trung bình Cauchy}
+Giả sử $f,g$ liên tục trên $[a,b]$, khả vi trên $(a,b)$ và $g'(x)\ne0$ với mọi $x\in(a,b)$. Khi đó có $c\in(a,b)$ sao cho
+\[\frac{f'(c)}{g'(c)}=\frac{f(b)-f(a)}{g(b)-g(a)}.\]
+Chú ý rằng trong trường hợp đặc biệt $g(x)=x$, ta có $g'(c)=1$ và Định lý 1 chính là định lý giá trị trung bình thông thường. Hơn nữa, có thể chứng minh Định lý 1 theo cách tương tự. Bạn có thể kiểm tra rằng chỉ cần thay hàm $h$ trong Công thức 4.2.4 bằng
+\[h(x)=f(x)-f(a)-\frac{f(b)-f(a)}{g(b)-g(a)}[g(x)-g(a)]\]
+rồi áp dụng định lý Rolle như trước.
+\subsection*{Quy tắc l’Hospital}
+Giả sử $f,g$ khả vi và $g'(x)\ne0$ trên một khoảng mở $I$ chứa $a$ (có thể trừ tại $a$). Giả sử
+\[\lim_{x\to a}f(x)=0\qquad\text{và}\qquad\lim_{x\to a}g(x)=0\]
+hoặc
+\[\lim_{x\to a}f(x)=\pm\infty\qquad\text{và}\qquad\lim_{x\to a}g(x)=\pm\infty.\]
+(Nói cách khác, ta có dạng vô định $0/0$ hoặc $\infty/\infty$.) Khi đó
+\[\lim_{x\to a}\frac{f(x)}{g(x)}=\lim_{x\to a}\frac{f'(x)}{g'(x)},\]
+nếu giới hạn ở vế phải tồn tại (hoặc bằng $\infty$ hay $-\infty$).
+
+\textit{Chứng minh quy tắc l’Hospital.} Ta giả sử các giới hạn của $f(x)$ và $g(x)$ khi $x\to a$ đều bằng $0$. Đặt
+\[L=\lim_{x\to a}\frac{f'(x)}{g'(x)}.\]
+Cần chứng tỏ giới hạn của $f(x)/g(x)$ bằng $L$. Định nghĩa
+\[F(x)=\begin{cases}f(x)&\text{nếu }x\ne a,\\0&\text{nếu }x=a,\end{cases}\qquad G(x)=\begin{cases}g(x)&\text{nếu }x\ne a,\\0&\text{nếu }x=a.\end{cases}\]
+Khi đó $F$ liên tục trên $I$ vì $f$ liên tục trên $\{x\in I\mid x\ne a\}$ và
+\[\lim_{x\to a}F(x)=\lim_{x\to a}f(x)=0=F(a).\]
+Tương tự, $G$ liên tục trên $I$. Lấy $x\in I$, $x>a$. Các hàm $F,G$ liên tục trên $[a,x]$, khả vi trên $(a,x)$ và $G'\ne0$ trên đó (vì $F'=f'$, $G'=g'$). Theo định lý giá trị trung bình Cauchy, có $y$ với $a<y<x$ sao cho
+\[\frac{F'(y)}{G'(y)}=\frac{F(x)-F(a)}{G(x)-G(a)}=\frac{F(x)}{G(x)}.\]
+Ở đây đã dùng $F(a)=G(a)=0$ theo định nghĩa. Khi $x\to a^+$ thì $y\to a^+$ (vì $a<y<x$), nên
+\[\begin{aligned}\lim_{x\to a^+}\frac{f(x)}{g(x)}&=\lim_{x\to a^+}\frac{F(x)}{G(x)}\\&=\lim_{y\to a^+}\frac{F'(y)}{G'(y)}=\lim_{y\to a^+}\frac{f'(y)}{g'(y)}=L.\end{aligned}\]
+Lập luận tương tự cho thấy giới hạn bên trái cũng bằng $L$. Vì vậy
+\[\lim_{x\to a}\frac{f(x)}{g(x)}=L.\]
+Điều này chứng minh quy tắc l’Hospital cho trường hợp $a$ hữu hạn.
+
+Nếu $a$ vô hạn, đặt $t=1/x$. Khi $x\to\infty$ thì $t\to0^+$, nên
+\[\begin{aligned}\lim_{x\to\infty}\frac{f(x)}{g(x)}&=\lim_{t\to0^+}\frac{f(1/t)}{g(1/t)}\\&=\lim_{t\to0^+}\frac{f'(1/t)(-1/t^2)}{g'(1/t)(-1/t^2)}\\&=\lim_{t\to0^+}\frac{f'(1/t)}{g'(1/t)}=\lim_{x\to\infty}\frac{f'(x)}{g'(x)}.\end{aligned}\]
+Bước thứ hai dùng quy tắc l’Hospital cho $a$ hữu hạn.
+\section*{Mục 11.1 — Giới hạn của dãy số}
+\subsection*{7. Định lý}
+Nếu giới hạn của $a_n$ khi $n\to\infty$ bằng $L$ và hàm $f$ liên tục tại $L$, thì
+\[\lim_{n\to\infty}f(a_n)=f(L).\]
+\textit{Chứng minh.} Cho $\varepsilon>0$. Vì $f$ liên tục tại $L$, giới hạn của $f(x)$ khi $x\to L$ bằng $f(L)$. Vậy có $\delta>0$ sao cho
+\[0<|x-L|<\delta\quad\Longrightarrow\quad|f(x)-f(L)|<\varepsilon.\tag{1}\]
+Nếu $x=L$, kết luận cũng đúng. Vì $a_n\to L$ và $\delta>0$, có một số nguyên $N$ sao cho
+\[n>N\quad\Longrightarrow\quad|a_n-L|<\delta.\tag{2}\]
+Kết hợp (1) và (2), ta có
+\[n>N\quad\Longrightarrow\quad|f(a_n)-f(L)|<\varepsilon.\]
+Theo Định nghĩa 11.1.2, giới hạn của $f(a_n)$ bằng $f(L)$.
+\section*{Mục 11.8 — Chuỗi lũy thừa}
+Để chứng minh Định lý 11.8.4, trước hết cần các kết quả sau.
+\subsection*{Định lý}
+\textbf{1.} Nếu chuỗi lũy thừa $\sum c_nx^n$ hội tụ khi $x=b$, với $b\ne0$, thì nó hội tụ với mọi $|x|<|b|$.
+
+\textbf{2.} Nếu chuỗi lũy thừa $\sum c_nx^n$ phân kỳ khi $x=d$, với $d\ne0$, thì nó phân kỳ với mọi $|x|>|d|$.
+
+\textit{Chứng minh 1.} Giả sử $\sum c_nb^n$ hội tụ. Theo Định lý 11.2.6, giới hạn của $c_nb^n$ bằng $0$. Theo Định nghĩa 11.1.2 với $\varepsilon=1$, có số nguyên dương $N$ sao cho $|c_nb^n|<1$ khi $n\ge N$. Do đó, với $n\ge N$,
+\[|c_nx^n|=\left|\frac{c_nb^nx^n}{b^n}\right|=|c_nb^n|\left|\frac xb\right|^n<\left|\frac xb\right|^n.\]
+Nếu $|x|<|b|$ thì $|x/b|<1$, nên $\sum|x/b|^n$ là một chuỗi hình học hội tụ. Theo tiêu chuẩn so sánh trực tiếp, chuỗi $\sum_{n=N}^{\infty}|c_nx^n|$ hội tụ. Vì thế $\sum c_nx^n$ hội tụ tuyệt đối, và do đó hội tụ.
+
+\textit{Chứng minh 2.} Giả sử $\sum c_nd^n$ phân kỳ. Nếu $|x|>|d|$ thì $\sum c_nx^n$ không thể hội tụ, bởi theo phần 1, sự hội tụ của $\sum c_nx^n$ sẽ kéo theo sự hội tụ của $\sum c_nd^n$. Vậy $\sum c_nx^n$ phân kỳ với mọi $|x|>|d|$.
+\subsection*{Định lý}
+Đối với chuỗi lũy thừa $\sum c_nx^n$, chỉ có ba khả năng:
+
+\textbf{(i)} Chuỗi chỉ hội tụ khi $x=0$.
+
+\textbf{(ii)} Chuỗi hội tụ với mọi $x$.
+
+\textbf{(iii)} Có số $R>0$ sao cho chuỗi hội tụ nếu $|x|<R$ và phân kỳ nếu $|x|>R$.
+
+\textit{Chứng minh.} Giả sử cả (i) lẫn (ii) đều không đúng. Khi đó có các số khác không $b,d$ sao cho $\sum c_nx^n$ hội tụ khi $x=b$ và phân kỳ khi $x=d$. Do đó tập
+\[S=\{x\mid\text{chuỗi }\sum c_nx^n\text{ hội tụ}\}\]
+không rỗng. Theo định lý trước, chuỗi phân kỳ nếu $|x|>|d|$, nên $|x|\le|d|$ với mọi $x\in S$. Vậy $|d|$ là một cận trên của $S$. Theo tiên đề tính đầy đủ (xem Mục 11.1), $S$ có cận trên nhỏ nhất $R$. Hơn nữa, $R>0$ vì chuỗi hội tụ với mọi $|x|<|b|$.
+
+Nếu $|x|>R$ thì $x\notin S$: với $x>R$ điều này suy ra từ định nghĩa cận trên; với $x<-R$, nếu chuỗi hội tụ tại $x$ thì định lý trước sẽ cho sự hội tụ tại một số dương lớn hơn $R$, mâu thuẫn. Vậy $\sum c_nx^n$ phân kỳ. Nếu $|x|<R$ thì $|x|$ không là cận trên của $S$, nên có $b\in S$ sao cho $b>|x|$. Vì $b\in S$, chuỗi $\sum c_nb^n$ hội tụ; theo định lý trước, $\sum c_nx^n$ hội tụ.
+
+Bây giờ ta có thể chứng minh Định lý 11.8.4.
+\subsection*{4. Định lý}
+Đối với chuỗi lũy thừa $\sum c_n(x-a)^n$, chỉ có ba khả năng:
+
+\textbf{(i)} Chuỗi chỉ hội tụ khi $x=a$.
+
+\textbf{(ii)} Chuỗi hội tụ với mọi $x$.
+
+\textbf{(iii)} Có số $R>0$ sao cho chuỗi hội tụ nếu $|x-a|<R$ và phân kỳ nếu $|x-a|>R$.
+
+\textit{Chứng minh.} Đổi biến $u=x-a$, chuỗi lũy thừa trở thành $\sum c_nu^n$ và ta áp dụng định lý trước cho chuỗi này. Trong trường hợp (iii), chuỗi hội tụ với $|u|<R$ và phân kỳ với $|u|>R$. Do đó chuỗi hội tụ với $|x-a|<R$ và phân kỳ với $|x-a|>R$.
+\section*{Mục 14.3 — Định lý Clairaut}
+Giả sử $f$ xác định trên một hình tròn $D$ chứa điểm $(a,b)$. Nếu các hàm $f_{xy}$ và $f_{yx}$ đều liên tục trên $D$ thì
+\[f_{xy}(a,b)=f_{yx}(a,b).\]
+\textit{Chứng minh.} Với $h$ nhỏ, $h\ne0$, xét hiệu
+\[\begin{aligned}\Delta(h)&=[f(a+h,b+h)-f(a+h,b)]\\&\quad-[f(a,b+h)-f(a,b)].\end{aligned}\]
+Nếu đặt $g(x)=f(x,b+h)-f(x,b)$ thì
+\[\Delta(h)=g(a+h)-g(a).\]
+Theo định lý giá trị trung bình, có $c$ giữa $a$ và $a+h$ sao cho
+\[g(a+h)-g(a)=g'(c)h=h[f_x(c,b+h)-f_x(c,b)].\]
+Áp dụng định lý giá trị trung bình lần nữa, lần này cho $f_x$, có $d$ giữa $b$ và $b+h$ sao cho
+\[f_x(c,b+h)-f_x(c,b)=f_{xy}(c,d)h.\]
+Kết hợp các đẳng thức, ta được
+\[\Delta(h)=h^2f_{xy}(c,d).\]
+Khi $h\to0$ thì $(c,d)\to(a,b)$, nên tính liên tục của $f_{xy}$ tại $(a,b)$ cho
+\[\lim_{h\to0}\frac{\Delta(h)}{h^2}=\lim_{(c,d)\to(a,b)}f_{xy}(c,d)=f_{xy}(a,b).\]
+Tương tự, viết
+\[\begin{aligned}\Delta(h)&=[f(a+h,b+h)-f(a,b+h)]\\&\quad-[f(a+h,b)-f(a,b)]\end{aligned}\]
+rồi dùng định lý giá trị trung bình hai lần cùng tính liên tục của $f_{yx}$ tại $(a,b)$, ta thu được
+\[\lim_{h\to0}\frac{\Delta(h)}{h^2}=f_{yx}(a,b).\]
+Suy ra $f_{xy}(a,b)=f_{yx}(a,b)$.
+\section*{Mục 14.4 — Tính khả vi}
+\subsection*{8. Định lý}
+Nếu các đạo hàm riêng $f_x,f_y$ tồn tại gần $(a,b)$ và liên tục tại $(a,b)$ thì $f$ khả vi tại $(a,b)$.
+
+\textit{Chứng minh.} Đặt
+\[\Delta z=f(a+\Delta x,b+\Delta y)-f(a,b).\]
+Theo Định nghĩa 14.4.7, để chứng minh $f$ khả vi tại $(a,b)$, cần chứng tỏ có thể viết $\Delta z$ dưới dạng
+\[\Delta z=f_x(a,b)\Delta x+f_y(a,b)\Delta y+\varepsilon_1\Delta x+\varepsilon_2\Delta y,\]
+trong đó $\varepsilon_1,\varepsilon_2\to0$ khi $(\Delta x,\Delta y)\to(0,0)$.
+
+Dựa vào Hình 4, ta viết
+\[\begin{aligned}\Delta z&=[f(a+\Delta x,b+\Delta y)-f(a,b+\Delta y)]\\&\quad+[f(a,b+\Delta y)-f(a,b)].\end{aligned}\tag{1}\]
+\fig[.65]{fig04}{Hình 4. Các điểm dùng khi áp dụng định lý giá trị trung bình.}
+Nhận thấy hàm một biến
+\[g(x)=f(x,b+\Delta y)\]
+xác định trên đoạn có hai đầu mút $a,a+\Delta x$ và $g'(x)=f_x(x,b+\Delta y)$. Áp dụng định lý giá trị trung bình cho $g$, ta được
+\[g(a+\Delta x)-g(a)=g'(u)\Delta x,\]
+với $u$ nằm giữa $a$ và $a+\Delta x$. Viết theo $f$:
+\[f(a+\Delta x,b+\Delta y)-f(a,b+\Delta y)=f_x(u,b+\Delta y)\Delta x.\]
+Đây là biểu thức cho phần thứ nhất ở vế phải của (1). Với phần thứ hai, đặt $h(y)=f(a,y)$. Khi đó $h$ là hàm một biến xác định trên đoạn có hai đầu mút $b,b+\Delta y$, và $h'(y)=f_y(a,y)$. Áp dụng định lý giá trị trung bình lần thứ hai:
+\[h(b+\Delta y)-h(b)=h'(v)\Delta y,\]
+với $v$ nằm giữa $b$ và $b+\Delta y$. Theo $f$, ta có
+\[f(a,b+\Delta y)-f(a,b)=f_y(a,v)\Delta y.\]
+Thay các biểu thức này vào (1):
+\[\begin{aligned}\Delta z&=f_x(u,b+\Delta y)\Delta x+f_y(a,v)\Delta y\\&=f_x(a,b)\Delta x+[f_x(u,b+\Delta y)-f_x(a,b)]\Delta x\\&\quad+f_y(a,b)\Delta y+[f_y(a,v)-f_y(a,b)]\Delta y\\&=f_x(a,b)\Delta x+f_y(a,b)\Delta y+\varepsilon_1\Delta x+\varepsilon_2\Delta y,\end{aligned}\]
+trong đó
+\[\begin{aligned}\varepsilon_1&=f_x(u,b+\Delta y)-f_x(a,b),\\\varepsilon_2&=f_y(a,v)-f_y(a,b).\end{aligned}\]
+Vì $(u,b+\Delta y)\to(a,b)$ và $(a,v)\to(a,b)$ khi $(\Delta x,\Delta y)\to(0,0)$, đồng thời $f_x,f_y$ liên tục tại $(a,b)$, ta thấy $\varepsilon_1\to0$ và $\varepsilon_2\to0$ khi $(\Delta x,\Delta y)\to(0,0)$.
+
+Do đó $f$ khả vi tại $(a,b)$.
+
+\end{document}

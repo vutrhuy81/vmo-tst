@@ -1,0 +1,847 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 14 — Đáp án các bài tập số lẻ — Chương 14}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 14}\fancyhead[R]{\small Đáp án Chương 14}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 14 — Chương 14: Đạo hàm riêng}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn; không bổ sung các số bài bị khuyết. Các hình được trích từ bản gốc.
+\section*{Chương 14 — Đạo hàm riêng}
+
+\Needspace{12\baselineskip}
+\subsection*{§14.1 — Hàm nhiều biến}
+\noindent Bài tập trang 946.
+
+\bt{1} (a) $-\frac37$. (b) $\frac45$. (c) $\frac{(x+h)^2y}{2(x+h)-y^2}$. (d) $\frac{x^2}{2-x}$.
+
+\Needspace{16\baselineskip}
+
+\bt{3} (a) $9\ln4$. (b) $\{(x,y)\mid y>-x\}$. (c) $\mathbb R$.
+
+\fig[0.3]{141_3}{Hình trong bài 3.}
+
+\bt{5} (a) $1$. (b) $\{(x,y,z)\mid z\le x/2,\ y\le0\}$, các điểm nằm trên hoặc phía dưới mặt phẳng $z=x/2$ và ở bên phải mặt phẳng $xz$.
+
+\Needspace{16\baselineskip}
+
+\bt{7} $\{(x,y)\mid x\ge2,\ y\ge1\}$.
+
+\fig[0.32]{141_7}{Hình trong bài 7.}
+
+\Needspace{21\baselineskip}
+
+\bt{9} $\{(x,y)\mid x^2+\frac14y^2\le1,\ x\ge0\}$.
+
+\fig[0.3]{141_9}{Hình trong bài 9.}
+
+\Needspace{16\baselineskip}
+
+\bt{11} $\{(x,y)\mid y\ne-x\}$.
+
+\fig[0.3]{141_11}{Hình trong bài 11.}
+
+\Needspace{16\baselineskip}
+
+\bt{13} $\{(x,y)\mid xy\ge0,\ x\ne-1\}$.
+
+\fig[0.3]{141_13}{Hình trong bài 13.}
+
+\Needspace{21\baselineskip}
+
+\bt{15} $\{(x,y,z)\mid -2\le x\le2,\ -3\le y\le3,\ -1\le z\le1\}$.
+
+\fig[0.5]{141_15}{Hình trong bài 15.}
+
+\bt{17} (a) $\approx20.5$; diện tích bề mặt cơ thể của một người cao $70$ inch, nặng $160$ pound xấp xỉ $20.5\ \mathrm{ft^2}$.
+
+\bt{19} (a) $-27$; nhiệt độ $-15^\circ\mathrm C$ khi gió thổi với tốc độ $40\ \mathrm{km/h}$ tạo cảm giác tương đương khoảng $-27^\circ\mathrm C$ khi không có gió.
+
+(b) Khi nhiệt độ là $-20^\circ\mathrm C$, tốc độ gió nào cho nhiệt độ cảm nhận do gió là $-30^\circ\mathrm C$? $20\ \mathrm{km/h}$.
+
+(c) Với tốc độ gió $20\ \mathrm{km/h}$, nhiệt độ nào cho nhiệt độ cảm nhận do gió là $-49^\circ\mathrm C$? $-35^\circ\mathrm C$.
+
+(d) Một hàm của tốc độ gió cho các giá trị nhiệt độ cảm nhận do gió khi nhiệt độ là $-5^\circ\mathrm C$.
+
+(e) Một hàm của nhiệt độ cho các giá trị nhiệt độ cảm nhận do gió khi tốc độ gió là $50\ \mathrm{km/h}$.
+
+\bt{21} (a) $25$; gió $40$ hải lý/giờ thổi trên biển khơi trong $15$ giờ tạo ra sóng cao khoảng $25\ \mathrm{ft}$.
+
+(b) $f(30,t)$ là hàm của $t$, cho độ cao sóng do gió $30$ hải lý/giờ thổi trong $t$ giờ tạo ra.
+
+(c) $f(v,30)$ là hàm của $v$, cho độ cao sóng do gió có tốc độ $v$ thổi trong $30$ giờ tạo ra.
+
+\Needspace{16\baselineskip}
+
+\bt{23} $z=y$; mặt phẳng đi qua trục $x$.
+
+\fig[0.4]{141_23}{Hình trong bài 23.}
+
+\Needspace{22\baselineskip}
+
+\bt{25} $4x+5y+z=10$; mặt phẳng.
+
+\fig[0.35]{141_25}{Hình trong bài 25.}
+
+\Needspace{15\baselineskip}
+
+\bt{27} $z=\sin x$; mặt trụ.
+
+\fig[0.6]{141_27}{Hình trong bài 27.}
+
+\Needspace{17\baselineskip}
+
+\bt{29} $z=x^2+4y^2+1$; mặt paraboloid elliptic.
+
+\fig[0.3]{141_29}{Hình trong bài 29.}
+
+\Needspace{18\baselineskip}
+
+\bt{31} $z=\sqrt{4-4x^2-y^2}$; nửa trên của mặt ellipsoid.
+
+\fig[0.4]{141_31}{Hình trong bài 31.}
+
+\bt{33} $\approx56$, $\approx35$.
+
+\bt{35} $11^\circ\mathrm C$, $19.5^\circ\mathrm C$.
+
+\bt{37} Dốc; gần như phẳng.
+
+\Needspace{19\baselineskip}
+
+\bt{39} Không.
+
+\fig[0.6]{141_39}{Hình trong bài 39.}
+
+\Needspace{21\baselineskip}
+
+\bt{41} 
+
+\fig[0.45]{141_41}{Hình trong bài 41.}
+
+\Needspace{17\baselineskip}
+
+\bt{43} 
+
+\fig[0.45]{141_43}{Hình trong bài 43.}
+
+\Needspace{20\baselineskip}
+
+\bt{45} $x^2-y^2=k$.
+
+\fig[0.4]{141_45}{Hình trong bài 45.}
+
+\Needspace{19\baselineskip}
+
+\bt{47} $y=-\sqrt x+k$.
+
+\fig[0.4]{141_47}{Hình trong bài 47.}
+
+\Needspace{21\baselineskip}
+
+\bt{49} $y=ke^{-x}$.
+
+\fig[0.4]{141_49}{Hình trong bài 49.}
+
+\Needspace{19\baselineskip}
+
+\bt{51} $x^2+y^2=k^3$, $k\ge0$.
+
+\fig[0.4]{141_51}{Hình trong bài 51.}
+
+\Needspace{24\baselineskip}
+
+\bt{53} $x^2+9y^2=k$.
+
+\fig[0.85]{141_53}{Hình trong bài 53.}
+
+\Needspace{15\baselineskip}
+
+\bt{55} 
+
+\fig[0.46]{141_55}{Hình trong bài 55.}
+
+\Needspace{16\baselineskip}
+
+\bt{57} 
+
+\fig[0.46]{141_57}{Hình trong bài 57.}
+
+\Needspace{19\baselineskip}
+
+\bt{59} 
+
+\fig[0.46]{141_59}{Hình trong bài 59.}
+
+\bt{61} (a) C. (b) II.
+
+\bt{63} (a) F. (b) I.
+
+\bt{65} (a) B. (b) VI.
+
+\bt{67} Họ các mặt phẳng song song.
+
+\bt{69} $k=0$: mặt nón có trục là trục $z$;
+
+$k>0$: họ các mặt hyperboloid một tầng có trục là trục $z$;
+
+$k<0$: họ các mặt hyperboloid hai tầng có trục là trục $z$.
+
+\bt{71} (a) Tịnh tiến đồ thị của $f$ lên trên $2$ đơn vị.
+
+(b) Kéo giãn đồ thị của $f$ theo phương thẳng đứng với hệ số $2$.
+
+(c) Lấy đối xứng đồ thị của $f$ qua mặt phẳng $xy$.
+
+(d) Lấy đối xứng đồ thị của $f$ qua mặt phẳng $xy$, rồi tịnh tiến lên trên $2$ đơn vị.
+
+\Needspace{17\baselineskip}
+
+\bt{73} $f$ dường như có giá trị lớn nhất khoảng $15$. Có hai điểm cực đại địa phương nhưng không có điểm cực tiểu địa phương.
+
+\fig[0.5]{141_73}{Hình trong bài 73.}
+
+\Needspace{19\baselineskip}
+
+\bt{75} Giá trị hàm tiến tới $0$ khi $x$, $y$ trở nên lớn; khi $(x,y)$ tiến tới gốc tọa độ, $f$ tiến tới $\pm\infty$ hoặc $0$, tùy theo hướng tiến tới.
+
+\fig[0.5]{141_75}{Hình trong bài 75.}
+
+\bt{77} Nếu $c=0$, đồ thị là một mặt trụ. Với $c>0$, các đường mức là các ellipse. Đồ thị cong lên khi đi ra xa gốc tọa độ, và độ dốc tăng khi $c$ tăng. Với $c<0$, các đường mức là các hyperbol. Đồ thị cong lên theo phương $y$ và cong xuống, tiến gần mặt phẳng $xy$, theo phương $x$, tạo hình dạng yên ngựa gần $(0,0,1)$.
+
+\bt{79} $c=-2,0,2$.
+
+\bt{81} (b) $y=0.75x+0.01$.
+
+\Needspace{12\baselineskip}
+\subsection*{§14.2 — Giới hạn và tính liên tục}
+\noindent Bài tập trang 960.
+
+\bt{1} Không kết luận được gì; nếu $f$ liên tục thì $f(3,1)=6$.
+
+\bt{3} $-\frac52$.
+
+\bt{5} $56$.
+
+\bt{7} $-6$.
+
+\bt{9} $\pi/2$.
+
+\bt{11} $-\frac12$.
+
+\bt{19} $125$.
+
+\bt{21} $0$.
+
+\bt{23} Không tồn tại.
+
+\bt{25} $2$.
+
+\bt{27} $-2$.
+
+\bt{29} Không tồn tại.
+
+\bt{31} $0$.
+
+\bt{33} $0$.
+
+\bt{35} Đồ thị cho thấy hàm tiến tới các số khác nhau dọc theo các đường thẳng khác nhau.
+
+\bt{37} $h(x,y)=(2x+3y-6)^2+\sqrt{2x+3y-6}$; $\{(x,y)\mid2x+3y\ge6\}$.
+
+\bt{39} Dọc theo đường thẳng $y=x$.
+
+\bt{41} $\mathbb R^2$.
+
+\bt{43} $\{(x,y)\mid x^2+y^2\ne1\}$.
+
+\bt{45} $\{(x,y)\mid x^2+y^2\le1,\ x\ge0\}$.
+
+\bt{47} $\{(x,y,z)\mid x^2+y^2+z^2\le1\}$.
+
+\bt{49} $\{(x,y)\mid(x,y)\ne(0,0)\}$.
+
+\bt{51} $0$.
+
+\bt{53} $-1$.
+
+\Needspace{18\baselineskip}
+
+\bt{55} 
+
+\fig[0.55]{142_55}{Hình trong bài 55.}
+
+\Needspace{12\baselineskip}
+\subsection*{§14.3 — Đạo hàm riêng}
+\noindent Bài tập trang 969.
+
+\bt{1} $f_T(92,60)\approx2.75^\circ\mathrm F$; ở nhiệt độ $92^\circ\mathrm F$ và độ ẩm tương đối $60\%$, nhiệt độ cảm nhận tăng $2.75^\circ\mathrm F$ khi nhiệt độ thực tế tăng một độ. $f_H(92,60)\approx0.5^\circ\mathrm F$; ở nhiệt độ $92^\circ\mathrm F$ và độ ẩm tương đối $60\%$, nhiệt độ cảm nhận tăng $0.5^\circ\mathrm F$ khi độ ẩm tương đối tăng một phần trăm.
+
+\bt{3} (a) Tốc độ biến thiên của nhiệt độ khi kinh độ thay đổi, còn vĩ độ và thời gian giữ cố định; tốc độ biến thiên khi chỉ vĩ độ thay đổi; tốc độ biến thiên khi chỉ thời gian thay đổi.
+
+(b) Dương, âm, dương.
+
+\bt{5} (a) Âm. (b) Âm.
+
+\Needspace{19\baselineskip}
+
+\bt{7} $f_x(1,2)=-8=$ hệ số góc của $C_1$, $f_y(1,2)=-4=$ hệ số góc của $C_2$.
+
+\fig[0.8]{143_7}{Hình trong bài 7.}
+
+\bt{9} $f_x(x,y)=4x^3+5y^3$, $f_y(x,y)=15xy^2$.
+
+\bt{11} $g_x(x,y)=3x^2\sin y$, $g_y(x,y)=x^3\cos y$.
+
+\bt{13} $\frac{\partial z}{\partial x}=\frac1{x+t^2}$, $\frac{\partial z}{\partial t}=\frac{2t}{x+t^2}$.
+
+\bt{15} $f_x(x,y)=y^2e^{xy}$, $f_y(x,y)=e^{xy}+xye^{xy}$.
+
+\bt{17} $g_x(x,y)=5y(1+2xy)(x+x^2y)^4$, $g_y(x,y)=5x^2y(x+x^2y)^4+(x+x^2y)^5$.
+
+\bt{19} $f_x(x,y)=\frac{(ad-bc)y}{(cx+dy)^2}$, $f_y(x,y)=\frac{(bc-ad)x}{(cx+dy)^2}$.
+
+\bt{21} $g_u(u,v)=10uv(u^2v-v^3)^4$, $g_v(u,v)=5(u^2-3v^2)(u^2v-v^3)^4$.
+
+\bt{23} $R_p(p,q)=\frac{q^2}{1+p^2q^4}$, $R_q(p,q)=\frac{2pq}{1+p^2q^4}$.
+
+\bt{25} $F_x(x,y)=\cos(e^x)$, $F_y(x,y)=-\cos(e^y)$.
+
+\bt{27} $f_x=3x^2yz^2$, $f_y=x^3z^2+2z$, $f_z=2x^3yz+2y$.
+
+\bt{29} $\partial w/\partial x=1/(x+2y+3z)$, $\partial w/\partial y=2/(x+2y+3z)$, $\partial w/\partial z=3/(x+2y+3z)$.
+
+\bt{31} $\partial p/\partial t=2t^3/\sqrt{t^4+u^2\cos v}$;\par $\partial p/\partial u=u\cos v/\sqrt{t^4+u^2\cos v}$;\par $\partial p/\partial v=-u^2\sin v/(2\sqrt{t^4+u^2\cos v})$.
+
+\bt{33} $h_x=2xy\cos(z/t)$, $h_y=x^2\cos(z/t)$, $h_z=(-x^2y/t)\sin(z/t)$, $h_t=(x^2yz/t^2)\sin(z/t)$.
+
+\bt{35} $\partial u/\partial x_i=x_i/\sqrt{x_1^2+x_2^2+\cdots+x_n^2}$.
+
+\bt{37} $1$.
+
+\bt{39} $\frac16$.
+
+\bt{41} $\frac{\partial z}{\partial x}=-\frac{x}{3z}$, $\frac{\partial z}{\partial y}=-\frac{2y}{3z}$.
+
+\bt{43} $\frac{\partial z}{\partial x}=\frac{yz}{e^z-xy}$, $\frac{\partial z}{\partial y}=\frac{xz}{e^z-xy}$.
+
+\bt{45} (a) $f'(x)$, $g'(y)$. (b) $f'(x+y)$, $f'(x+y)$.
+
+\bt{47} $f_{xx}=12x^2y-12xy^2$, $f_{xy}=4x^3-12x^2y=f_{yx}$, $f_{yy}=-4x^3$.
+
+\bt{49} $z_{xx}=\frac{8y}{(2x+3y)^3}$, $z_{xy}=\frac{6y-4x}{(2x+3y)^3}=z_{yx}$, $z_{yy}=-\frac{12x}{(2x+3y)^3}$.
+
+\bt{51} $v_{ss}=2\cos(s^2-t^2)-4s^2\sin(s^2-t^2)$, $v_{st}=4st\sin(s^2-t^2)=v_{ts}$, $v_{tt}=-2\cos(s^2-t^2)-4t^2\sin(s^2-t^2)$.
+
+\bt{57} $24xy^2-6y$, $24x^2y-6x$.
+
+\bt{59} $(2x^2y^2z^5+6xyz^3+2z)e^{xyz^2}$.
+
+\bt{61} $\frac34v(u+v^2)^{-5/2}$.
+
+\bt{63} $4/(y+2z)^3$, $0$.
+
+\bt{65} $f_x(x,y)=y^2-3x^2y$, $f_y(x,y)=2xy-x^3$.
+
+\bt{67} $6yz^2$.
+
+\bt{69} $c=f$, $b=f_x$, $a=f_y$.
+
+\Needspace{18\baselineskip}
+
+\bt{71} $f(x,y)=x^2y^3$.
+
+\fig[0.48]{143_71a}{Hình trong bài 71.}
+
+\fig[.48]{143_71b}{$f_x(x,y)=2xy^3$.}
+
+\fig[.48]{143_71c}{$f_y(x,y)=3x^2y^2$.}
+
+\bt{73} $\approx12.2$, $\approx16.8$, $\approx23.25$.
+
+\bt{83} $R^2/R_1^2$.
+
+\bt{85} $\frac{\partial T}{\partial P}=\frac{V-nb}{nR}$, $\frac{\partial P}{\partial V}=\frac{2n^2a}{V^3}-\frac{nRT}{(V-nb)^2}$.
+
+\bt{87} (a) $\approx0.0545$; với người cao $70$ inch, nặng $160\ \mathrm{lb}$, khi cân nặng tăng thì diện tích bề mặt cơ thể tăng với tốc độ khoảng $0.0545\ \mathrm{ft^2/lb}$.
+
+(b) $\approx0.213$; với người cao $70$ inch, nặng $160\ \mathrm{lb}$, khi chiều cao tăng (cân nặng không đổi) thì diện tích bề mặt cơ thể tăng với tốc độ khoảng $0.213\ \mathrm{ft^2/in}$.
+
+\bt{89} $\displaystyle\frac{\partial P}{\partial v}=3Av^2-\frac{B(mg/x)^2}{v^2}$ là tốc độ biến thiên của công suất cần thiết trong chế độ vỗ cánh theo vận tốc của chim khi khối lượng và tỷ phần thời gian vỗ cánh giữ cố định;
+
+$\displaystyle\frac{\partial P}{\partial x}=-\frac{2Bm^2g^2}{x^3v}$ là tốc độ biến thiên của công suất khi chỉ tỷ phần thời gian vỗ cánh thay đổi;
+
+$\displaystyle\frac{\partial P}{\partial m}=\frac{2Bmg^2}{x^2v}$ là tốc độ biến thiên của công suất khi chỉ khối lượng thay đổi.
+
+\bt{93} $x=1+t$, $y=2$, $z=2-2t$.
+
+\bt{95} Không.
+
+\bt{99} $-2$.
+
+\Needspace{16\baselineskip}
+
+\bt{101} (a) Xem hình.
+
+(b) $f_x(x,y)=\frac{x^4y+4x^2y^3-y^5}{(x^2+y^2)^2}$, $f_y(x,y)=\frac{x^5-4x^3y^2-xy^4}{(x^2+y^2)^2}$.
+
+(c) $0$, $0$. (e) Không, vì $f_{xy}$ và $f_{yx}$ không liên tục.
+
+\fig[0.5]{143_101}{Hình trong bài 101.}
+
+\Needspace{12\baselineskip}
+\subsection*{§14.4 — Mặt phẳng tiếp tuyến và xấp xỉ tuyến tính}
+\noindent Bài tập trang 981.
+
+\bt{1} $z=-4x-4y+24$.
+
+\bt{3} $z=4x-y-6$.
+
+\bt{5} $z=x-y+1$.
+
+\bt{7} $z=-2x-y-3$.
+
+\bt{9} $x+y+z=0$.
+
+\Needspace{18\baselineskip}
+
+\bt{11} 
+
+\fig[0.5]{144_11}{Hình trong bài 11.}
+
+\Needspace{20\baselineskip}
+
+\bt{13} 
+
+\fig[0.5]{144_13}{Hình trong bài 13.}
+
+\bt{15} $12x-16y+32$.
+
+\bt{17} $6x+4y-23$.
+
+\bt{19} $2x+y-1$.
+
+\bt{21} $2x+2y+\pi-4$.
+
+\bt{25} $6.3$.
+
+\bt{27} $\frac37x+\frac27y+\frac67z$; $6.9914$.
+
+\bt{29} $4T+H-329$; $129^\circ\mathrm F$.
+
+\bt{31} $dm=5p^4q^3\,dp+3p^5q^2\,dq$.
+
+\bt{33} $dz=-2e^{-2x}\cos2\pi t\,dx-2\pi e^{-2x}\sin2\pi t\,dt$.
+
+\bt{35} $dH=2xy^4\,dx+(4x^2y^3+3y^2z^5)\,dy+5y^3z^4\,dz$.
+
+\bt{37} $dR=\beta^2\cos\gamma\,d\alpha+2\alpha\beta\cos\gamma\,d\beta-\alpha\beta^2\sin\gamma\,d\gamma$.
+
+\bt{39} $\Delta z=0.9225$, $dz=0.9$.
+
+\bt{41} $5.4\ \mathrm{cm^2}$.
+
+\bt{43} $16\ \mathrm{cm^3}$.
+
+\bt{45} (a) $66.25\pi\varepsilon\ \mathrm{ft^3}$. (b) $\approx0.0048\ \mathrm{ft}\approx0.058$ inch.
+
+\bt{47} $\approx-0.00165mg$; giảm.
+
+\bt{49} $\frac1{17}\approx0.059\ \Omega$.
+
+\bt{51} (a) $0.8264m-34.56h+38.02$. (b) $18.801$.
+
+\Needspace{12\baselineskip}
+\subsection*{§14.5 — Quy tắc dây chuyền}
+\noindent Bài tập trang 991.
+
+\bt{1} $36t^3+15t^4$.
+
+\bt{3} $2t(y^3-2xy+3xy^2-x^2)$.
+
+\bt{5} $\frac1{2\sqrt t}\cos x\cos y+\frac1{t^2}\sin x\sin y$.
+
+\bt{7} $e^{y/z}[2t-(x/z)-(2xy/z^2)]$.
+
+\bt{9} $\partial z/\partial s=10s+14t$, $\partial z/\partial t=14s+20t$.
+
+\bt{11} $\partial z/\partial s=5(x-y)^4(2st-t^2)$, $\partial z/\partial t=5(x-y)^4(s^2-2st)$.
+
+\bt{13} $\frac{\partial z}{\partial s}=\frac{3\sin t-2t\sin s}{3x+2y}$, $\frac{\partial z}{\partial t}=\frac{3s\cos t+2\cos s}{3x+2y}$.
+
+\bt{15} $\frac{\partial z}{\partial s}=\frac{t\sin\theta}{r^2}+\frac{2s\cos\theta}{r}$, $\frac{\partial z}{\partial t}=-\frac{s\sin\theta}{r^2}+\frac{2t\cos\theta}{r}$.
+
+\bt{17} $42$.
+
+\bt{19} $7$, $2$.
+
+\bt{21} \[\frac{\partial u}{\partial r}=\frac{\partial u}{\partial x}\frac{\partial x}{\partial r}+\frac{\partial u}{\partial y}\frac{\partial y}{\partial r},\quad
+\frac{\partial u}{\partial s}=\frac{\partial u}{\partial x}\frac{\partial x}{\partial s}+\frac{\partial u}{\partial y}\frac{\partial y}{\partial s},\]
+\[\frac{\partial u}{\partial t}=\frac{\partial u}{\partial x}\frac{\partial x}{\partial t}+\frac{\partial u}{\partial y}\frac{\partial y}{\partial t}.\]
+
+\bt{23} \[\frac{\partial T}{\partial x}=\frac{\partial T}{\partial p}\frac{\partial p}{\partial x}+\frac{\partial T}{\partial q}\frac{\partial q}{\partial x}+\frac{\partial T}{\partial r}\frac{\partial r}{\partial x},\]
+\[\frac{\partial T}{\partial y}=\frac{\partial T}{\partial p}\frac{\partial p}{\partial y}+\frac{\partial T}{\partial q}\frac{\partial q}{\partial y}+\frac{\partial T}{\partial r}\frac{\partial r}{\partial y},\]
+\[\frac{\partial T}{\partial z}=\frac{\partial T}{\partial p}\frac{\partial p}{\partial z}+\frac{\partial T}{\partial q}\frac{\partial q}{\partial z}+\frac{\partial T}{\partial r}\frac{\partial r}{\partial z}.\]
+
+\bt{25} $1582$, $3164$, $-700$.
+
+\bt{27} $2\pi$, $-2\pi$.
+
+\bt{29} $\frac5{144}$, $-\frac5{96}$, $\frac5{144}$.
+
+\bt{31} $\frac{2x+y\sin x}{\cos x-2y}$.
+
+\bt{33} $\frac{1+x^4y^2+y^2+x^4y^4-2xy}{x^2-2xy-2x^5y^3}$.
+
+\bt{35} $-\frac x{3z}$, $-\frac{2y}{3z}$.
+
+\bt{37} $\frac{yz}{e^z-xy}$, $\frac{xz}{e^z-xy}$.
+
+\bt{39} $2^\circ\mathrm{C/s}$.
+
+\bt{41} $\approx-0.33\ \mathrm{m/s}$ mỗi phút.
+
+\bt{43} (a) $6\ \mathrm{m^3/s}$. (b) $10\ \mathrm{m^2/s}$. (c) $0\ \mathrm{m/s}$.
+
+\bt{45} $\approx-0.27\ \mathrm{L/s}$.
+
+\bt{47} $-1/(12\sqrt3)\ \mathrm{rad/s}$.
+
+\bt{49} (a) $\partial z/\partial r=(\partial z/\partial x)\cos\theta+(\partial z/\partial y)\sin\theta$,
+
+$\partial z/\partial\theta=-(\partial z/\partial x)r\sin\theta+(\partial z/\partial y)r\cos\theta$.
+
+\bt{53} $\displaystyle4rs\frac{\partial^2z}{\partial x^2}+(4r^2+4s^2)\frac{\partial^2z}{\partial x\partial y}+4rs\frac{\partial^2z}{\partial y^2}+2\frac{\partial z}{\partial y}$.
+
+\Needspace{12\baselineskip}
+\subsection*{§14.6 — Đạo hàm theo hướng và vectơ gradient}
+\noindent Bài tập trang 1005.
+
+\bt{1} $\approx-0.08\ \mathrm{mb/km}$.
+
+\bt{3} $\approx0.778$.
+
+\bt{5} $\sqrt2/2$.
+
+\bt{7} $5\sqrt2/74$.
+
+\bt{9} (a) $\nabla f(x,y)=(1/y)\mathbf i-(x/y^2)\mathbf j$. (b) $\mathbf i-2\mathbf j$. (c) $-1$.
+
+\bt{11} (a) $\langle2xyz-yz^3,x^2z-xz^3,x^2y-3xyz^2\rangle$. (b) $\langle-3,2,2\rangle$. (c) $\frac25$.
+
+\bt{13} $\frac{4-3\sqrt3}{10}$.
+
+\bt{15} $7/(2\sqrt5)$.
+
+\bt{17} $1$.
+
+\bt{19} $\frac{23}{42}$.
+
+\bt{21} $-\frac{56}5$.
+
+\bt{23} $\frac25$.
+
+\bt{25} $-\frac{18}7$.
+
+\bt{27} $20\sqrt{10}$, $\langle20,-60\rangle$.
+
+\bt{29} $1$, $\langle0,1\rangle$.
+
+\bt{31} $\frac34$, $\langle1,-2,-2\rangle$.
+
+\bt{33} (b) $\langle-12,92\rangle$, $-4\sqrt{538}$.
+
+\bt{35} Mọi điểm trên đường thẳng $y=x+1$.
+
+\bt{37} (a) $-40/(3\sqrt3)$.
+
+\bt{39} (a) $32/\sqrt3$. (b) $\langle38,6,12\rangle$. (c) $2\sqrt{406}$.
+
+\bt{41} $\frac{327}{13}$.
+
+\bt{45} $\frac{774}{25}$.
+
+\bt{47} (a) $x+y+z=11$. (b) $x-3=y-3=z-5$.
+
+\bt{49} (a) $x+2y+6z=12$. (b) $x-2=\frac{y-2}2=\frac{z-1}6$.
+
+\bt{51} (a) $x+y+z=1$. (b) $x=y=z-1$.
+
+\Needspace{25\baselineskip}
+
+\bt{53} 
+
+\fig[0.38]{146_53}{Hình trong bài 53.}
+
+\Needspace{17\baselineskip}
+
+\bt{55} $\langle2,3\rangle$, $2x+3y=12$.
+
+\fig[0.45]{146_55}{Hình trong bài 55.}
+
+\bt{61} Không.
+
+\bt{65} $(-\frac54,-\frac54,\frac{25}8)$.
+
+\bt{69} $x=-1-10t$, $y=1-16t$, $z=2-12t$.
+
+\bt{71} $(-1,0,1)$; $\approx7.8^\circ$.
+
+\bt{75} Nếu $\mathbf u=\langle a,b\rangle$ và $\mathbf v=\langle c,d\rangle$ thì biết $af_x+bf_y$ và $cf_x+df_y$, nên ta giải hệ phương trình tuyến tính để tìm $f_x$ và $f_y$.
+
+\Needspace{12\baselineskip}
+\subsection*{§14.7 — Giá trị lớn nhất và giá trị nhỏ nhất}
+\noindent Bài tập trang 1016.
+
+\bt{1} (a) $f$ có cực tiểu địa phương tại $(1,1)$. (b) $f$ có điểm yên ngựa tại $(1,1)$.
+
+\bt{3} Cực tiểu địa phương tại $(1,1)$, điểm yên ngựa tại $(0,0)$.
+
+\bt{5} Cực tiểu $f(\frac13,-\frac23)=-\frac13$.
+
+\bt{7} Các cực tiểu $f(-2,-1)=-3$, $f(8,4)=-128$; điểm yên ngựa tại $(0,0)$.
+
+\bt{9} Các điểm yên ngựa tại $(1,1)$, $(-1,-1)$.
+
+\bt{11} Cực đại $f(1,4)=14$.
+
+\bt{13} Cực đại $f(-1,0)=2$, cực tiểu $f(1,0)=-2$; các điểm yên ngựa tại $(0,\pm1)$.
+
+\bt{15} Cực đại $f(0,-1)=2$, các cực tiểu $f(\pm1,1)=-3$; các điểm yên ngựa tại $(0,1)$, $(\pm1,-1)$.
+
+\bt{17} Cực đại $f(\frac13,\frac13)=\frac1{27}$; các điểm yên ngựa tại $(0,0)$, $(1,0)$, $(0,1)$.
+
+\bt{19} Không có.
+
+\bt{21} Các cực tiểu $f(0,1)=f(\pi,-1)=f(2\pi,1)=-1$; các điểm yên ngựa tại $(\pi/2,0)$, $(3\pi/2,0)$.
+
+\bt{25} Các cực tiểu $f(1,\pm1)=f(-1,\pm1)=3$.
+
+\bt{27} Cực đại $f(\pi/3,\pi/3)=3\sqrt3/2$, cực tiểu $f(5\pi/3,5\pi/3)=-3\sqrt3/2$; điểm yên ngựa tại $(\pi,\pi)$.
+
+\bt{29} Các cực tiểu $f(0,-0.794)\approx-1.191$, $f(\pm1.592,1.267)\approx-1.310$.\par Các điểm yên ngựa $(\pm0.720,0.259)$.\par Các điểm thấp nhất $(\pm1.592,1.267,-1.310)$.
+
+\bt{31} Cực đại $f(0.170,-1.215)\approx3.197$.\par Các cực tiểu $f(-1.301,0.549)\approx-3.145$, $f(1.131,0.549)\approx-0.701$.\par Các điểm yên ngựa $(-1.301,-1.215)$, $(0.170,0.549)$, $(1.131,-1.215)$.\par Không có điểm cao nhất hoặc thấp nhất.
+
+\bt{33} Giá trị lớn nhất $f(0,\pm2)=4$, giá trị nhỏ nhất $f(1,0)=-1$.
+
+\bt{35} Giá trị lớn nhất $f(\pm1,1)=7$, giá trị nhỏ nhất $f(0,0)=4$.
+
+\bt{37} Giá trị lớn nhất $f(0,3)=f(2,3)=7$, giá trị nhỏ nhất $f(1,1)=-2$.
+
+\bt{39} Giá trị lớn nhất $f(1,0)=2$, giá trị nhỏ nhất $f(-1,0)=-2$.
+
+\Needspace{17\baselineskip}
+
+\bt{41} 
+
+\fig[0.5]{147_41}{Hình trong bài 41.}
+
+\bt{43} $2/\sqrt3$.
+
+\bt{45} $(2,1,\sqrt5)$, $(2,1,-\sqrt5)$.
+
+\bt{47} $\frac{100}3$, $\frac{100}3$, $\frac{100}3$.
+
+\bt{49} $8r^3/(3\sqrt3)$.
+
+\bt{51} $\frac43$.
+
+\bt{53} Hình lập phương, độ dài cạnh $c/12$.
+
+\bt{55} Đáy hình vuông có cạnh $40\ \mathrm{cm}$, chiều cao $20\ \mathrm{cm}$.
+
+\bt{57} $L^3/(3\sqrt3)$.
+
+\bt{59} (a) $H=-p_1\ln p_1-p_2\ln p_2-(1-p_1-p_2)\ln(1-p_1-p_2)$.
+
+(b) $\{(p_1,p_2)\mid0<p_1<1,\ p_2<1-p_1\}$.
+
+(c) $\ln3$; $p_1=p_2=p_3=\frac13$.
+
+\Needspace{12\baselineskip}
+\subsection*{§14.8 — Nhân tử Lagrange}
+\noindent Bài tập trang 1026.
+
+\bt{1} $\approx59$, $30$.
+
+\bt{3} Giá trị lớn nhất $f(\pm1,0)=1$, giá trị nhỏ nhất $f(0,\pm1)=-1$.
+
+\bt{5} Giá trị lớn nhất $f(1,2)=f(-1,-2)=2$, giá trị nhỏ nhất $f(1,-2)=f(-1,2)=-2$.
+
+\bt{7} Giá trị lớn nhất $f(1/\sqrt2,\pm1/\sqrt2)=f(-1/\sqrt2,\pm1/\sqrt2)=4$, giá trị nhỏ nhất $f(\pm1,0)=2$.
+
+\bt{9} Giá trị lớn nhất $f(2,2,1)=9$, giá trị nhỏ nhất $f(-2,-2,-1)=-9$.
+
+\bt{11} Giá trị lớn nhất $f(1,\pm\sqrt2,1)=f(-1,\pm\sqrt2,-1)=2$, giá trị nhỏ nhất $f(1,\pm\sqrt2,-1)=f(-1,\pm\sqrt2,1)=-2$.
+
+\bt{13} Giá trị lớn nhất $\sqrt3$, giá trị nhỏ nhất $1$.
+
+\bt{15} Giá trị lớn nhất $f(\frac12,\frac12,\frac12,\frac12)=2$, giá trị nhỏ nhất $f(-\frac12,-\frac12,-\frac12,-\frac12)=-2$.
+
+\bt{17} $10$, $10$.
+
+\bt{19} $25\ \mathrm m\times25\ \mathrm m$.
+
+\bt{21} $(-\frac65,\frac35)$.
+
+\bt{23} Giá trị nhỏ nhất $f(1,1)=f(-1,-1)=2$.
+
+\bt{25} Giá trị lớn nhất $f(2,2)=e^4$.
+
+\bt{27} Giá trị lớn nhất $f(3/\sqrt2,-3/\sqrt2)=9+12\sqrt2$, giá trị nhỏ nhất $f(-2,2)=-8$.
+
+\bt{29} Giá trị lớn nhất $f(\pm1/\sqrt2,\mp1/(2\sqrt2))=e^{1/4}$.\par Giá trị nhỏ nhất $f(\pm1/\sqrt2,\pm1/(2\sqrt2))=e^{-1/4}$.
+
+\bt{31} Giá trị lớn nhất $f(0,1,\sqrt2)=1+\sqrt2$, giá trị nhỏ nhất $f(0,1,-\sqrt2)=1-\sqrt2$.
+
+\bt{33} Giá trị lớn nhất $\frac32$, giá trị nhỏ nhất $\frac12$.
+
+\bt{41–53} Xem các bài tập 43–57 trong §14.7.
+
+\bt{57} Gần nhất $(\frac12,\frac12,\frac12)$, xa nhất $(-1,-1,2)$.
+
+\bt{59} Giá trị lớn nhất $\approx9.7938$, giá trị nhỏ nhất $\approx-5.3506$.
+
+\bt{61} Giá trị lớn nhất $f(\pm\sqrt3,3)=18$, giá trị nhỏ nhất $f(0,0)=0$.
+
+\bt{63} (a) $c/n$. (b) Khi $x_1=x_2=\cdots=x_n$.
+
+\Needspace{12\baselineskip}
+\subsection*{Ôn tập Chương 14}
+\noindent Bài tập trang 1031.
+
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+
+\bt{1} Đúng.
+
+\bt{3} Sai.
+
+\bt{5} Sai.
+
+\bt{7} Đúng.
+
+\bt{9} Sai.
+
+\bt{11} Đúng.
+
+\Needspace{20\baselineskip}\subsubsection*{Bài tập}
+
+\Needspace{19\baselineskip}
+
+\bt{1} $\{(x,y)\mid y>-x-1\}$.
+
+\fig[0.3]{rev_1}{Hình trong bài 1.}
+
+\Needspace{20\baselineskip}
+
+\bt{3} 
+
+\fig[0.45]{rev_3}{Hình trong bài 3.}
+
+\Needspace{22\baselineskip}
+
+\bt{5} 
+
+\fig[0.32]{rev_5}{Hình trong bài 5.}
+
+\Needspace{20\baselineskip}
+
+\bt{7} 
+
+\fig[0.4]{rev_7}{Hình trong bài 7.}
+
+\bt{9} $\frac23$.
+
+\bt{11} (a) $\approx3.5^\circ\mathrm{C/m}$, $-3.0^\circ\mathrm{C/m}$.
+
+(b) $\approx0.35^\circ\mathrm{C/m}$ theo Phương trình 14.6.9 (Định nghĩa 14.6.2 cho $\approx1.1^\circ\mathrm{C/m}$).
+
+(c) $-0.25$.
+
+\bt{13} $f_x=32xy(5y^3+2x^2y)^7$, $f_y=(16x^2+120y^2)(5y^3+2x^2y)^7$.
+
+\bt{15} $F_\alpha=\frac{2\alpha^3}{\alpha^2+\beta^2}+2\alpha\ln(\alpha^2+\beta^2)$, $F_\beta=\frac{2\alpha^2\beta}{\alpha^2+\beta^2}$.
+
+\bt{17} $S_u=\arctan(v\sqrt w)$, $S_v=\frac{u\sqrt w}{1+v^2w}$, $S_w=\frac{uv}{2\sqrt w(1+v^2w)}$.
+
+\bt{19} $f_{xx}=24x$, $f_{xy}=-2y=f_{yx}$, $f_{yy}=-2x$.
+
+\bt{21} $f_{xx}=k(k-1)x^{k-2}y^lz^m$, $f_{xy}=klx^{k-1}y^{l-1}z^m=f_{yx}$,
+
+$f_{xz}=kmx^{k-1}y^lz^{m-1}=f_{zx}$, $f_{yy}=l(l-1)x^ky^{l-2}z^m$,
+
+$f_{yz}=lmx^ky^{l-1}z^{m-1}=f_{zy}$, $f_{zz}=m(m-1)x^ky^lz^{m-2}$.
+
+\bt{25} (a) $z=8x+4y+1$. (b) $x=1+8t$, $y=-2+4t$, $z=1-t$.
+
+\bt{27} (a) $2x-2y-3z=3$. (b) $x=2+4t$, $y=-1-4t$, $z=1-6t$.
+
+\bt{29} (a) $x+2y+5z=0$. (b) $x=2+t$, $y=-1+2t$, $z=5t$.
+
+\bt{31} $(2,\frac12,-1)$, $(-2,-\frac12,1)$.
+
+\bt{33} $60x+\frac{24}5y+\frac{32}5z-120$; $38.656$.
+
+\bt{35} $2xy^3(1+6p)+3x^2y^2(pe^p+e^p)+4z^3(p\cos p+\sin p)$.
+
+\bt{37} $-47$, $108$.
+
+\bt{43} $\langle2xe^{yz^2},x^2z^2e^{yz^2},2x^2yze^{yz^2}\rangle$.
+
+\bt{45} $-\frac45$.
+
+\bt{47} $\sqrt{145}/2$, $\langle4,\frac92\rangle$.
+
+\bt{49} $\approx\frac58$ hải lý/giờ trên mỗi dặm.
+
+\bt{51} Giá trị nhỏ nhất $f(-4,1)=-11$.
+
+\bt{53} Cực đại $f(1,1)=1$; các điểm yên ngựa tại $(0,0)$, $(0,3)$, $(3,0)$.
+
+\bt{55} Giá trị lớn nhất $f(1,2)=4$, giá trị nhỏ nhất $f(2,4)=-64$.
+
+\bt{57} Cực đại $f(-1,0)=2$, các cực tiểu $f(1,\pm1)=-3$; các điểm yên ngựa tại $(-1,\pm1)$, $(1,0)$.
+
+\bt{59} Giá trị lớn nhất $f(\pm\sqrt2/3,1/\sqrt3)=2/(3\sqrt3)$, giá trị nhỏ nhất $f(\pm\sqrt2/3,-1/\sqrt3)=-2/(3\sqrt3)$.
+
+\bt{61} Giá trị lớn nhất $1$, giá trị nhỏ nhất $-1$.
+
+\bt{63} $(\pm3^{-1/4},3^{-1/4}/\sqrt2,\pm3^{1/4})$, $(\pm3^{-1/4},-3^{-1/4}/\sqrt2,\pm3^{1/4})$.
+
+\bt{65} $P(2-\sqrt3)$, $P(3-\sqrt3)/6$, $P(2\sqrt3-3)/3$.
+
+\Needspace{12\baselineskip}
+\subsection*{Bài toán nâng cao — Problems Plus}
+\noindent Bài tập trang 1035.
+
+\bt{1} $L^2W^2$, $\frac14L^2W^2$.
+
+\bt{3} (a) $x=w/3$, đáy $=w/3$. (b) Có.
+
+\bt{7} $\sqrt{3/2}$, $3/\sqrt2$.
+\end{document}

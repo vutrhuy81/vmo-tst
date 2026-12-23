@@ -1,0 +1,461 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 13 — Đáp án các bài tập số lẻ — Chương 13}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 13}\fancyhead[R]{\small Đáp án Chương 13}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 13 — Chương 13: Hàm vectơ}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn; không bổ sung các số bài bị khuyết. Các hình được trích từ bản gốc.
+\section*{Chương 13 — Hàm vectơ}
+
+\Needspace{12\baselineskip}
+\subsection*{§13.1 — Hàm vectơ và đường cong trong không gian}
+\noindent Bài tập trang 895.
+
+\bt{1} $(-1,3)$.
+
+\bt{3} $\mathbf i+\mathbf j+\mathbf k$.
+
+\bt{5} $\langle-1,\pi/2,0\rangle$.
+
+\Needspace{16\baselineskip}
+
+\bt{7} 
+
+\fig[0.24]{131_7}{Hình trong bài 7.}
+
+\Needspace{19\baselineskip}
+
+\bt{9} 
+
+\fig[0.45]{131_9}{Hình trong bài 9.}
+
+\Needspace{19\baselineskip}
+
+\bt{11} 
+
+\fig[0.45]{131_11}{Hình trong bài 11.}
+
+\Needspace{18\baselineskip}
+
+\bt{13} 
+
+\fig[0.45]{131_13}{Hình trong bài 13.}
+
+\Needspace{19\baselineskip}
+
+\bt{15} 
+
+\fig[0.32]{131_15}{Hình trong bài 15.}
+
+\Needspace{18\baselineskip}
+
+\bt{17} 
+
+\fig[0.35]{131_17}{Hình trong bài 17.}
+
+\Needspace{34\baselineskip}
+
+\bt{19} 
+
+\fig[0.9]{131_19}{Hình trong bài 19.}
+
+\bt{21} $\langle-2+7t,1+t,-3t\rangle$, $0\le t\le1$; $x=-2+7t$, $y=1+t$, $z=-3t$, $0\le t\le1$.
+
+\bt{23} $\langle3.5-1.7t,-1.4+1.7t,2.1\rangle$, $0\le t\le1$; $x=3.5-1.7t$, $y=-1.4+1.7t$, $z=2.1$, $0\le t\le1$.
+
+\bt{25} II.
+
+\bt{27} V.
+
+\bt{29} IV.
+
+\bt{31} $y=4$.
+
+\bt{33} $z=-y$.
+
+\Needspace{17\baselineskip}
+
+\bt{35} 
+
+\fig[0.36]{131_35}{Hình trong bài 35.}
+
+\bt{37} $y=e^{x/2}$, $z=e^x$, $z=y^2$.
+
+\bt{39} $(0,0,0)$, $(1,0,1)$.
+
+\Needspace{22\baselineskip}
+
+\bt{41} 
+
+\fig[0.48]{131_41}{Hình trong bài 41.}
+
+\Needspace{19\baselineskip}
+
+\bt{43} 
+
+\fig[0.48]{131_43}{Hình trong bài 43.}
+
+\Needspace{20\baselineskip}
+
+\bt{45} 
+
+\fig[0.48]{131_45}{Hình trong bài 45.}
+
+\Needspace{18\baselineskip}
+
+\bt{47} 
+
+\fig[0.48]{131_47}{Hình trong bài 47.}
+
+\bt{51} $\mathbf r(t)=t\mathbf i+\frac12(t^2-1)\mathbf j+\frac12(t^2+1)\mathbf k$.
+
+\bt{53} $\mathbf r(t)=\cos t\,\mathbf i+\sin t\,\mathbf j+\cos2t\,\mathbf k$, $0\le t\le2\pi$.
+
+\Needspace{21\baselineskip}
+
+\bt{55} $x=2\cos t$, $y=2\sin t$, $z=4\cos^2t$, $0\le t\le2\pi$.
+
+\fig[0.4]{131_55}{Hình trong bài 55.}
+
+\bt{57} Có.
+
+\Needspace{22\baselineskip}
+
+\bt{59} (a)
+
+\fig[0.45]{131_59}{Hình trong bài 59.}
+
+\Needspace{12\baselineskip}
+\subsection*{§13.2 — Đạo hàm và tích phân của hàm vectơ}
+\noindent Bài tập trang 902.
+
+\Needspace{20\baselineskip}
+
+\bt{1} (a)
+
+\fig[0.5]{132_1a}{Hình trong bài 1.}
+
+\fig[.45]{132_1bd}{Bài 1, các ý (b), (d).}
+
+(c) $\displaystyle\mathbf r'(4)=\lim_{h\to0}\frac{\mathbf r(4+h)-\mathbf r(4)}{h}$; $\displaystyle\mathbf T(4)=\frac{\mathbf r'(4)}{|\mathbf r'(4)|}$.
+
+\Needspace{18\baselineskip}
+
+\bt{3} (a), (c) Xem hình. (b) $\mathbf r'(t)=\langle1,2t\rangle$.
+
+\fig[0.4]{132_3}{Hình trong bài 3.}
+
+\Needspace{16\baselineskip}
+
+\bt{5} (a), (c) Xem hình. (b) $\mathbf r'(t)=2e^{2t}\mathbf i+e^t\mathbf j$.
+
+\fig[0.4]{132_5}{Hình trong bài 5.}
+
+\Needspace{16\baselineskip}
+
+\bt{7} (a), (c) Xem hình. (b) $\mathbf r'(t)=4\cos t\,\mathbf i+2\sin t\,\mathbf j$.
+
+\fig[0.5]{132_7}{Hình trong bài 7.}
+
+\bt{9} $\mathbf r'(t)=\left\langle\frac1{2\sqrt{t-2}},0,-\frac2{t^3}\right\rangle$.
+
+\bt{11} $\mathbf r'(t)=2t\mathbf i-2t\sin(t^2)\mathbf j-2\sin t\cos t\,\mathbf k$.
+
+\bt{13} $\mathbf r'(t)=(t\cos t+\sin t)\mathbf i+e^t(\cos t-\sin t)\mathbf j+(\cos^2t-\sin^2t)\mathbf k$.
+
+\bt{15} $\mathbf r'(t)=\mathbf b+2t\mathbf c$.
+
+\bt{17} $\langle\frac27,\frac37,\frac67\rangle$.
+
+\bt{19} $\frac35\mathbf j+\frac45\mathbf k$.
+
+\bt{21} $\langle3/\sqrt{34},3/\sqrt{34},-4/\sqrt{34}\rangle$.
+
+\bt{23} $\langle4t^3,1,2t\rangle$, $\langle4/\sqrt{21},1/\sqrt{21},2/\sqrt{21}\rangle$, $\langle12t^2,0,2\rangle$, $\langle2,16t^3,-12t^2\rangle$.
+
+\bt{25} $x=2+2t$, $y=4+2t$, $z=1+t$.
+
+\bt{27} $x=1-t$, $y=t$, $z=1-t$.
+
+\bt{29} $\mathbf r(t)=(3-4t)\mathbf i+(4+3t)\mathbf j+(2-6t)\mathbf k$.
+
+\bt{31} $x=t$, $y=1-t$, $z=2t$.
+
+\bt{33} $x=-\pi-t$, $y=\pi+t$, $z=-\pi t$.
+
+\bt{35} $66^\circ$.
+
+\bt{37} $2\mathbf i-4\mathbf j+32\mathbf k$.
+
+\bt{39} $(\ln2)\mathbf i+(\pi/4)\mathbf j+\frac12\ln2\,\mathbf k$.
+
+\bt{41} $\tan^{-1}t\,\mathbf i+\frac12e^{t^2}\mathbf j+\frac23t^{3/2}\mathbf k+\mathbf C$.
+
+\bt{43} $t^2\mathbf i+t^3\mathbf j+(\frac23t^{3/2}-\frac23)\mathbf k$.
+
+\bt{49} $2t\cos t+2\sin t-2\cos t\sin t$.
+
+\bt{51} $35$.
+
+\Needspace{12\baselineskip}
+\subsection*{§13.3 — Độ dài cung và độ cong}
+\noindent Bài tập trang 913.
+
+\bt{1} (a) $2\sqrt{21}$.
+
+\bt{3} $10\sqrt{10}$.
+
+\bt{5} $e-e^{-1}$.
+
+\bt{7} $\frac1{27}(13^{3/2}-8)$.
+
+\bt{9} $18.6833$.
+
+\bt{11} $10.3311$.
+
+\bt{13} $42$.
+
+\bt{15} (a) $s(t)=\sqrt{26}(t-1)$;
+\[\mathbf r(t(s))=\left(4-\frac s{\sqrt{26}}\right)\mathbf i+\left(\frac{4s}{\sqrt{26}}+1\right)\mathbf j+\left(\frac{3s}{\sqrt{26}}+3\right)\mathbf k.\]
+(b) $\left(4-\frac4{\sqrt{26}},\frac{16}{\sqrt{26}}+1,\frac{12}{\sqrt{26}}+3\right)$.
+
+\bt{17} $(3\sin1,4,3\cos1)$.
+
+\bt{19} (a) $\frac1{\sqrt5}\langle2,\sin t,\cos t\rangle$, $\langle0,\cos t,-\sin t\rangle$. (b) $1/(5t)$.
+
+\bt{21} (a) $\frac1{\sqrt{1+4t^2}}\langle1,2t,0\rangle$, $\frac1{\sqrt{1+4t^2}}\langle-2t,1,0\rangle$. (b) $2/(1+4t^2)^{3/2}$.
+
+\bt{23} (a) $\frac1{\sqrt{1+5t^2}}\langle1,t,2t\rangle$, $\frac1{\sqrt{5+25t^2}}\langle-5t,1,2\rangle$. (b) $\sqrt5/(1+5t^2)^{3/2}$.
+
+\bt{25} $6t^2/(9t^4+4t^2)^{3/2}$.
+
+\bt{27} $\frac{\sqrt6}{2(3t^2+1)^2}$.
+
+\bt{29} $\frac17\sqrt{19/14}$.
+
+\bt{31} $12x^2/(1+16x^6)^{3/2}$.
+
+\bt{33} $e^x|x+2|/[1+(xe^x+e^x)^2]^{3/2}$.
+
+\bt{35} $(-\frac12\ln2,1/\sqrt2)$; tiến tới $0$.
+
+\bt{37} (a) $P$. (b) $1.3$, $0.7$.
+
+\Needspace{18\baselineskip}
+
+\bt{39} 
+
+\fig[0.45]{133_39}{Hình trong bài 39.}
+
+\Needspace{18\baselineskip}
+
+\bt{41} 
+
+\fig[0.9]{133_41}{Hình trong bài 41.}
+
+\bt{43} $a$ là $y=f(x)$, $b$ là $y=\kappa(x)$.
+
+\Needspace{19\baselineskip}
+
+\bt{45} $\displaystyle\kappa(t)=\frac{6\sqrt{4\cos^2t-12\cos t+13}}{(17-12\cos t)^{3/2}}$; lớn nhất tại các bội nguyên của $2\pi$.
+
+\fig[0.5]{133_45}{Hình trong bài 45.}
+
+\bt{47} $6t^2/(4t^2+9t^4)^{3/2}$.
+
+\bt{49} $1/(\sqrt2e^t)$.
+
+\bt{51} $\langle\frac23,\frac23,\frac13\rangle$, $\langle-\frac13,\frac23,-\frac23\rangle$, $\langle-\frac23,\frac13,\frac23\rangle$.
+
+\bt{53} $x-2z=-4\pi$, $2x+z=2\pi$.
+
+\Needspace{18\baselineskip}
+
+\bt{55} $(x+\frac52)^2+y^2=\frac{81}4$, $x^2+(y-\frac53)^2=\frac{16}9$.
+
+\fig[0.42]{133_55}{Hình trong bài 55.}
+
+\bt{57} $(-1,-3,1)$.
+
+\bt{59} $2x+y+4z=7$, $6x-8y-z=-3$.
+
+\bt{67} $0$.
+
+\bt{69} $-2/(e^{2t}+e^{-2t}+4)$, $-\frac13$.
+
+\bt{75} (b) $\mathbf r_e(t)=-\cos t\,\mathbf i-\sin t\,\mathbf j+t\mathbf k$. (c) $\mathbf r_e(t)=-4t^3\mathbf i+(3t^2+\frac12)\mathbf j$ hoặc $y_e=\frac12+3(x/4)^{2/3}$.
+
+\bt{77} $2.07\times10^{10}\ \text{Å}\approx2\ \mathrm m$.
+
+\Needspace{12\baselineskip}
+\subsection*{§13.4 — Chuyển động trong không gian: Vận tốc và gia tốc}
+\noindent Bài tập trang 923.
+
+\bt{1} (a) $1.8\mathbf i-3.8\mathbf j-0.7\mathbf k$, $2.0\mathbf i-2.4\mathbf j-0.6\mathbf k$, $2.8\mathbf i+1.8\mathbf j-0.3\mathbf k$, $2.8\mathbf i+0.8\mathbf j-0.4\mathbf k$.
+
+(b) $2.4\mathbf i-0.8\mathbf j-0.5\mathbf k$, $2.58$.
+
+\Needspace{19\baselineskip}
+
+\bt{3} $\mathbf v(t)=\langle-t,1\rangle$, $\mathbf a(t)=\langle-1,0\rangle$, $|\mathbf v(t)|=\sqrt{t^2+1}$.
+
+\fig[0.42]{134_3}{Hình trong bài 3.}
+
+\Needspace{17\baselineskip}
+
+\bt{5} $\mathbf v(t)=-3\sin t\,\mathbf i+2\cos t\,\mathbf j$, $\mathbf a(t)=-3\cos t\,\mathbf i-2\sin t\,\mathbf j$, $|\mathbf v(t)|=\sqrt{5\sin^2t+4}$.
+
+\fig[0.42]{134_5}{Hình trong bài 5.}
+
+\Needspace{15\baselineskip}
+
+\bt{7} $\mathbf v(t)=\mathbf i+2t\mathbf j$, $\mathbf a(t)=2\mathbf j$, $|\mathbf v(t)|=\sqrt{1+4t^2}$.
+
+\fig[0.42]{134_7}{Hình trong bài 7.}
+
+\bt{9} $\langle2t+1,2t-1,3t^2\rangle$, $\langle2,2,6t\rangle$, $\sqrt{9t^4+8t^2+2}$.
+
+\bt{11} $\sqrt2\mathbf i+e^t\mathbf j-e^{-t}\mathbf k$, $e^t\mathbf j+e^{-t}\mathbf k$, $e^t+e^{-t}$.
+
+\bt{13} $e^t[(\cos t-\sin t)\mathbf i+(\sin t+\cos t)\mathbf j+(t+1)\mathbf k]$, $e^t[-2\sin t\,\mathbf i+2\cos t\,\mathbf j+(t+2)\mathbf k]$, $e^t\sqrt{t^2+2t+3}$.
+
+\bt{15} $\mathbf v(t)=(2t+3)\mathbf i-\mathbf j+t^2\mathbf k$, $\mathbf r(t)=(t^2+3t)\mathbf i+(1-t)\mathbf j+(\frac13t^3+1)\mathbf k$.
+
+\Needspace{17\baselineskip}
+
+\bt{17} (a) $\mathbf r(t)=(\frac13t^3+t)\mathbf i+(t-\sin t+1)\mathbf j+(\frac14-\frac14\cos2t)\mathbf k$. (b) Xem hình.
+
+\fig[0.5]{134_17}{Hình trong bài 17.}
+
+\bt{19} $t=4$.
+
+\bt{21} $\mathbf r(t)=t\mathbf i-t\mathbf j+\frac52t^2\mathbf k$, $|\mathbf v(t)|=\sqrt{25t^2+2}$.
+
+\bt{23} (a) $\approx3535\ \mathrm m$. (b) $\approx1531\ \mathrm m$. (c) $200\ \mathrm{m/s}$.
+
+\bt{25} $\approx30\ \mathrm{m/s}$.
+
+\bt{27} $\approx544\ \mathrm{ft/s}$.
+
+\bt{29} $13.0^\circ<\theta<36.0^\circ$, $55.4^\circ<\theta<85.5^\circ$.
+
+\bt{31} $(250,-50,0)$; $10\sqrt{93}\approx96.4\ \mathrm{ft/s}$.
+
+\Needspace{16\baselineskip}
+
+\bt{33} (a) $16\ \mathrm m$. (b) $\approx23.6^\circ$ về phía thượng lưu.
+
+\fig[0.9]{134_33}{Hình trong bài 33.}
+
+\bt{35} Quỹ đạo nằm trên một đường tròn thuộc một mặt phẳng vuông góc với $\mathbf c$, có tâm nằm trên đường thẳng đi qua gốc tọa độ theo hướng của $\mathbf c$.
+
+\bt{37} $\frac{4+18t^2}{\sqrt{4+9t^2}}$, $\frac{6t}{\sqrt{4+9t^2}}$.
+
+\bt{39} $0$, $1$.
+
+\bt{41} $\frac7{\sqrt{30}}$, $\sqrt{131/30}$.
+
+\bt{43} $4.5\ \mathrm{cm/s^2}$, $9.0\ \mathrm{cm/s^2}$.
+
+\bt{45} $t=1$.
+
+\Needspace{12\baselineskip}
+\subsection*{Ôn tập Chương 13}
+\noindent Bài tập trang 927.
+
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+
+\bt{1} Đúng.
+
+\bt{3} Sai.
+
+\bt{5} Sai.
+
+\bt{7} Sai.
+
+\bt{9} Đúng.
+
+\bt{11} Sai.
+
+\bt{13} Đúng.
+
+\bt{15} Đúng.
+
+\Needspace{22\baselineskip}\subsubsection*{Bài tập}
+
+\Needspace{18\baselineskip}
+
+\bt{1} (a) Xem hình. (b) $\mathbf r'(t)=\mathbf i-\pi\sin\pi t\,\mathbf j+\pi\cos\pi t\,\mathbf k$, $\mathbf r''(t)=-\pi^2\cos\pi t\,\mathbf j-\pi^2\sin\pi t\,\mathbf k$.
+
+\fig[0.5]{rev_1}{Hình trong bài 1.}
+
+\bt{3} $\mathbf r(t)=4\cos t\,\mathbf i+4\sin t\,\mathbf j+(5-4\cos t)\mathbf k$, $0\le t\le2\pi$.
+
+\bt{5} $\frac13\mathbf i-(2/\pi^2)\mathbf j+(2/\pi)\mathbf k$.
+
+\bt{7} $86.631$.
+
+\bt{9} $90^\circ$.
+
+\bt{11} (a) $\frac1{\sqrt{13}}\langle3\sin t,-3\cos t,2\rangle$. (b) $\langle\cos t,\sin t,0\rangle$.
+
+(c) $\frac1{\sqrt{13}}\langle-2\sin t,2\cos t,3\rangle$.
+
+(d) $\frac3{13\sin t\cos t}$ hoặc $\frac3{13}\sec t\csc t$.
+
+(e) $\frac2{13\sin t\cos t}$ hoặc $\frac2{13}\sec t\csc t$.
+
+\bt{13} $12/17^{3/2}$.
+
+\bt{15} $x-2y+2\pi=0$.
+
+\bt{17} $\mathbf v(t)=(1+\ln t)\mathbf i+\mathbf j-e^{-t}\mathbf k$, $|\mathbf v(t)|=\sqrt{2+2\ln t+(\ln t)^2+e^{-2t}}$, $\mathbf a(t)=(1/t)\mathbf i+e^{-t}\mathbf k$.
+
+\bt{19} $\mathbf r(t)=(t^3+t)\mathbf i+(t^4-t)\mathbf j+(3t-t^3)\mathbf k$.
+
+\bt{21} $\approx37.3^\circ$, $\approx157.4\ \mathrm m$.
+
+\bt{23} (c) $-2e^{-t}\mathbf v_d+e^{-t}\mathbf R$.
+
+\Needspace{23\baselineskip}
+
+\Needspace{12\baselineskip}
+\subsection*{Bài toán nâng cao — Problems Plus}
+\noindent Bài tập trang 930.
+
+\bt{1} (a) $\mathbf v=\omega R(-\sin\omega t\,\mathbf i+\cos\omega t\,\mathbf j)$. (c) $\mathbf a=-\omega^2\mathbf r$.
+
+\bt{3} (a) $90^\circ$, $v_0^2/(2g)$.
+
+\bt{5} (a) Cách mép bàn khoảng $0.94\ \mathrm{ft}$ về bên phải, $\approx15\ \mathrm{ft/s}$. (b) $\approx7.6^\circ$. (c) Cách mép bàn khoảng $2.13\ \mathrm{ft}$ về bên phải.
+
+\bt{7} $56^\circ$.
+
+\bt{9} \[\begin{aligned}(a_2b_3-a_3b_2)(x-c_1)&+(a_3b_1-a_1b_3)(y-c_2)\\&+(a_1b_2-a_2b_1)(z-c_3)=0.\end{aligned}\]
+\end{document}

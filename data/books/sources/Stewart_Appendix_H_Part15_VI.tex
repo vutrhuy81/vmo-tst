@@ -1,0 +1,708 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 15 — Đáp án các bài tập số lẻ — Chương 15}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 15}\fancyhead[R]{\small Đáp án Chương 15}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 15 — Chương 15: Tích phân bội}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn; không bổ sung các số bài bị khuyết. Các hình được trích từ bản gốc.
+\section*{Chương 15 — Tích phân bội}
+
+\Needspace{12\baselineskip}
+\subsection*{§15.1 — Tích phân kép trên hình chữ nhật}
+\noindent Bài tập trang 1049.
+
+\bt{1} (a) $288$. (b) $144$.
+
+\bt{3} (a) $0.990$. (b) $1.151$.
+
+\bt{5} $U<V<L$.
+
+\bt{7} (a) $\approx248$. (b) $\approx15.5$.
+
+\bt{9} $24\sqrt2$.
+
+\bt{11} $3$.
+
+\bt{13} $2+8y^2$, $3x+27x^2$.
+
+\bt{15} $222$.
+
+\bt{17} $\frac52-e^{-1}$.
+
+\bt{19} $18$.
+
+\bt{21} $\frac{15}2\ln2+\frac32\ln4$ hoặc $\frac{21}2\ln2$.
+
+\bt{23} $6$.
+
+\bt{25} $\frac{31}{30}$.
+
+\bt{27} $2$.
+
+\bt{29} $9\ln2$.
+
+\bt{31} $\frac12(\sqrt3-1)-\frac1{12}\pi$.
+
+\bt{33} $\frac12e^{-6}+\frac52$.
+
+\Needspace{23\baselineskip}
+
+\bt{35} 
+
+\fig[0.35]{151_35}{Hình trong bài 35.}
+
+\Needspace{21\baselineskip}
+
+\bt{37} 
+
+\fig[0.45]{151_37}{Hình trong bài 37.}
+
+\bt{39} (a) $\displaystyle\int_0^2\int_0^2xy\,dx\,dy$. (b) $4$.
+
+\bt{41} (a) $\displaystyle\int_1^2\int_0^1(1+ye^{xy})\,dx\,dy$. (b) $e^2-e$.
+
+\bt{43} $51$.
+
+\bt{45} $\frac{166}{27}$.
+
+\bt{47} $\frac83$.
+
+\bt{49} $\frac{64}3$.
+
+\Needspace{18\baselineskip}
+
+\bt{51} $21e-57$.
+
+\fig[0.5]{151_51}{Hình trong bài 51.}
+
+\bt{53} $\frac56$.
+
+\bt{55} $0$.
+
+\bt{57} Định lý Fubini không áp dụng được. Hàm dưới dấu tích phân có gián đoạn vô hạn tại gốc tọa độ.
+
+\Needspace{12\baselineskip}
+\subsection*{§15.2 — Tích phân kép trên miền tổng quát}
+\noindent Bài tập trang 1059.
+
+\bt{1} $\frac{868}3$.
+
+\bt{3} $\frac16(e-1)$.
+
+\bt{5} $\frac13\sin1$.
+
+\bt{7} (a) $\displaystyle\int_0^2\int_x^{3x-x^2}2y\,dy\,dx$. (b) $\frac{56}{15}$.
+
+\bt{9} (a) $\displaystyle\int_0^2\int_{y^2}^{y+2}xy\,dx\,dy$. (b) $6$.
+
+\bt{11} $\frac14\ln17$.
+
+\bt{13} $\frac12(1-e^{-9})$.
+
+\Needspace{19\baselineskip}
+
+\bt{15} (a), (b)
+
+\fig[0.85]{152_15}{Hình trong bài 15.}
+
+\bt{17} Loại I: $D=\{(x,y)\mid0\le x\le1,\ 0\le y\le x\}$.\par Loại II: $D=\{(x,y)\mid0\le y\le1,\ y\le x\le1\}$; $\frac13$.
+
+\Needspace{11\baselineskip}
+
+\bt{19} \[\int_0^1\int_{-\sqrt x}^{\sqrt x}y\,dy\,dx+\int_1^4\int_{x-2}^{\sqrt x}y\,dy\,dx\]
+\[=\int_{-1}^2\int_{y^2}^{y+2}y\,dx\,dy=\frac94.\]
+
+\Needspace{11\baselineskip}
+
+\bt{21} \[\int_0^1\int_0^{\cos^{-1}y}\sin^2x\,dx\,dy\]
+\[=\int_0^{\pi/2}\int_0^{\cos x}\sin^2x\,dy\,dx=\frac13.\]
+
+\bt{23} $\frac12(1-\cos1)$.
+
+\bt{25} $\frac{11}3$.
+
+\bt{27} $0$.
+
+\bt{29} (a) $\displaystyle\int_0^1\int_0^y(1+xy)\,dx\,dy$. (b) $\frac58$.
+
+\bt{31} $\frac34$.
+
+\bt{33} $\frac{31}8$.
+
+\bt{35} $\frac{16}3$.
+
+\bt{37} $\frac{128}{15}$.
+
+\bt{39} $\frac13$.
+
+\bt{41} $0$, $1.213$; $0.713$.
+
+\bt{43} $\frac{64}3$.
+
+\bt{45} $\frac{10}{3\sqrt2}$ hoặc $\frac{5\sqrt2}3$.
+
+\Needspace{18\baselineskip}
+
+\bt{47} 
+
+\fig[0.5]{152_47}{Hình trong bài 47.}
+
+\Needspace{17\baselineskip}
+
+\bt{49} 
+
+\fig[0.5]{152_49}{Hình trong bài 49.}
+
+\bt{51} $13{,}984{,}735{,}616/14{,}549{,}535$.
+
+\bt{53} $\pi/2$.
+
+\Needspace{18\baselineskip}
+
+\bt{55} $\displaystyle\int_0^1\int_x^1f(x,y)\,dy\,dx$.
+
+\fig[0.35]{152_55}{Hình trong bài 55.}
+
+\Needspace{17\baselineskip}
+
+\bt{57} $\displaystyle\int_0^1\int_0^{\sin^{-1}y}f(x,y)\,dx\,dy$.
+
+\fig[0.45]{152_57}{Hình trong bài 57.}
+
+\Needspace{16\baselineskip}
+
+\bt{59} $\displaystyle\int_0^{\ln2}\int_{e^y}^2f(x,y)\,dx\,dy$.
+
+\fig[0.4]{152_59}{Hình trong bài 59.}
+
+\bt{61} $\frac16(e^9-1)$.
+
+\bt{63} $\frac29(2\sqrt2-1)$.
+
+\bt{65} $\frac13(2\sqrt2-1)$.
+
+\bt{67} $1$.
+
+\bt{69} $\displaystyle\frac{\sqrt3}2\pi\le\iint_S\sqrt{4-x^2y^2}\,dA\le\pi$.
+
+\bt{71} $\frac34$.
+
+\bt{75} $9\pi$.
+
+\bt{77} $a^2b+\frac32ab^2$.
+
+\bt{79} $\pi a^2b$.
+
+\Needspace{12\baselineskip}
+\subsection*{§15.3 — Tích phân kép trong tọa độ cực}
+\noindent Bài tập trang 1067.
+
+\bt{1} $\displaystyle\int_0^{3\pi/2}\int_0^4f(r\cos\theta,r\sin\theta)\,r\,dr\,d\theta$.
+
+\bt{3} $\displaystyle\int_0^\pi\int_1^3f(r\cos\theta,r\sin\theta)\,r\,dr\,d\theta$.
+
+\bt{5} $\displaystyle\int_0^1\int_{2y-2}^{2-2y}f(x,y)\,dx\,dy$.
+
+\Needspace{17\baselineskip}
+
+\bt{7} $3\pi/4$.
+
+\fig[0.45]{153_7}{Hình trong bài 7.}
+
+\bt{9} $\frac{1250}3$.
+
+\bt{11} $(\pi/4)(\cos1-\cos9)$.
+
+\bt{13} $(\pi/2)(1-e^{-4})$.
+
+\bt{15} $\frac3{64}\pi^2$.
+
+\bt{17} $\frac{3\pi}2-4$.
+
+\bt{19} $\frac{3\pi}8+\frac14$.
+
+\bt{21} $\pi/12$.
+
+\bt{23} (a) $\displaystyle\int_0^{\pi/2}\int_0^2(r+r^3\cos\theta\sin\theta)\,dr\,d\theta$. (b) $\pi+2$.
+
+\bt{25} (a) $\displaystyle\int_0^{3\pi/2}\int_0^3r^2\sin\theta\,dr\,d\theta$. (b) $9$.
+
+\bt{27} (a) $\displaystyle\int_0^{\pi/2}\int_0^{\sin\theta}r^2\cos\theta\,dr\,d\theta$. (b) $\frac1{12}$.
+
+\bt{29} $\frac{625}2\pi$.
+
+\bt{31} $4\pi$.
+
+\bt{33} $\frac43\pi a^3$.
+
+\bt{35} $(\pi/3)(2-\sqrt2)$.
+
+\bt{37} $(8\pi/3)(64-24\sqrt3)$.
+
+\bt{39} $(\pi/4)(1-e^{-4})$.
+
+\bt{41} $\frac1{120}$.
+
+\bt{43} $4.5951$.
+
+\bt{45} $1800\pi\ \mathrm{ft^3}$.
+
+\bt{47} $2/(a+b)$.
+
+\bt{49} $\frac{15}{16}$.
+
+\bt{51} (a) $\sqrt\pi/4$. (b) $\sqrt\pi/2$.
+
+\Needspace{12\baselineskip}
+\subsection*{§15.4 — Ứng dụng của tích phân kép}
+\noindent Bài tập trang 1078.
+
+\bt{1} $285\ \mathrm C$.
+
+\bt{3} $(\frac34,\frac12)$.
+
+\bt{5} $42k$, $(2,\frac{85}{28})$.
+
+\bt{7} $6$, $(\frac34,\frac32)$.
+
+\bt{9} $\frac8{15}k$, $(0,\frac47)$.
+
+\bt{11} $\frac18(1-3e^{-2})$, $\left(\frac{e^2-5}{e^2-3},\frac{8(e^3-4)}{27(e^3-3e)}\right)$.
+
+\bt{13} $(\frac38,3\pi/16)$.
+
+\bt{15} $(0,45/(14\pi))$.
+
+\bt{17} $(2a/5,2a/5)$ nếu đỉnh là $(0,0)$ và các cạnh nằm dọc theo chiều dương của các trục tọa độ.
+
+\bt{19} $409.2k$, $182k$, $591.2k$.
+
+\bt{21} $7ka^6/180$, $7ka^6/180$, $7ka^6/90$ nếu đỉnh là $(0,0)$ và các cạnh nằm dọc theo chiều dương của các trục tọa độ.
+
+\bt{23} $\rho bh^3/3$, $\rho b^3h/3$; $b/\sqrt3$, $h/\sqrt3$.
+
+\bt{25} $\rho a^4\pi/16$, $\rho a^4\pi/16$; $a/2$, $a/2$.
+
+\bt{27} $m=3\pi/64$, $(\overline x,\overline y)=\left(\frac{16384\sqrt2}{10395\pi},0\right)$,
+
+$I_x=\frac{5\pi}{384}-\frac4{105}$, $I_y=\frac{5\pi}{384}+\frac4{105}$, $I_0=\frac{5\pi}{192}$.
+
+\bt{29} (a) $\frac12$. (b) $0.375$. (c) $\frac5{48}\approx0.1042$.
+
+\bt{31} (b) (i) $e^{-0.2}\approx0.8187$. (ii) $1+e^{-1.8}-e^{-0.8}-e^{-1}\approx0.3481$.
+
+(c) $2$, $5$.
+
+\bt{33} (a) $\approx0.500$. (b) $\approx0.632$.
+
+\bt{35} (a) $\displaystyle\iint_Dk\left[1-\frac1{20}\sqrt{(x-x_0)^2+(y-y_0)^2}\right]\,dA$, trong đó $D$ là hình tròn bán kính $10\ \mathrm{mi}$, có tâm tại trung tâm thành phố.
+
+(b) $200\pi k/3\approx209k$, $200(\pi/2-\frac89)k\approx136k$; trên rìa thành phố.
+
+\Needspace{12\baselineskip}
+\subsection*{§15.5 — Diện tích mặt}
+\noindent Bài tập trang 1081.
+
+\bt{1} $\frac{13}3\sqrt2$.
+
+\bt{3} $12\sqrt{35}$.
+
+\bt{5} $3\sqrt{14}$.
+
+\bt{7} $(\pi/6)(13\sqrt{13}-1)$.
+
+\bt{9} $(\pi/6)(17\sqrt{17}-5\sqrt5)$.
+
+\bt{11} $(2\pi/3)(2\sqrt2-1)$.
+
+\bt{13} $a^2(\pi-2)$.
+
+\bt{15} $3.6258$.
+
+\bt{17} (a) $\approx1.83$. (b) $\approx1.8616$.
+
+\bt{19} $\frac{45}8\sqrt{14}+\frac{15}{16}\ln\!\left[\frac{11\sqrt5+3\sqrt{70}}{3\sqrt5+\sqrt{70}}\right]$.
+
+\bt{21} $3.3213$.
+
+\bt{25} $(\pi/6)(101\sqrt{101}-1)$.
+
+\Needspace{12\baselineskip}
+\subsection*{§15.6 — Tích phân ba}
+\noindent Bài tập trang 1092.
+
+\bt{1} $\frac{27}4$.
+
+\bt{3} $\frac{16}{15}$.
+
+\bt{5} $\frac53$.
+
+\bt{7} $3\ln3+3$.
+
+\bt{9} (a) $\displaystyle\int_{-1}^1\int_0^{1-x^2}\int_0^{2-z}x\,dy\,dz\,dx$. (b) $0$.
+
+\bt{11} (a) $\displaystyle\int_0^2\int_0^{2-x}\int_0^{x^2}(x+y)\,dy\,dz\,dx$. (b) $\frac83$.
+
+\bt{13} $\frac{27}2$.
+
+\bt{15} $\pi/8-\frac13$.
+
+\bt{17} $\frac{65}{28}$.
+
+\bt{19} $\frac8{15}$.
+
+\bt{21} $16\pi/3$.
+
+\bt{23} $\frac{16}3$.
+
+\bt{25} $\frac8{15}$.
+
+\bt{27} (a) $\displaystyle\int_0^1\int_0^x\int_0^{\sqrt{1-y^2}}dz\,dy\,dx$. (b) $\frac14\pi-\frac13$.
+
+\bt{29} $\approx0.985$.
+
+\Needspace{16\baselineskip}
+
+\bt{31} 
+
+\fig[0.42]{156_31}{Hình trong bài 31.}
+
+\Needspace{27\baselineskip}
+
+\bt{33} \[\int_{-2}^2\int_0^{4-x^2}\int_{-\sqrt{4-x^2-y}/2}^{\sqrt{4-x^2-y}/2}f(x,y,z)\,dz\,dy\,dx\]
+\[=\int_0^4\int_{-\sqrt{4-y}}^{\sqrt{4-y}}\int_{-\sqrt{4-x^2-y}/2}^{\sqrt{4-x^2-y}/2}f(x,y,z)\,dz\,dx\,dy\]
+\[=\int_{-1}^1\int_0^{4-4z^2}\int_{-\sqrt{4-y-4z^2}}^{\sqrt{4-y-4z^2}}f(x,y,z)\,dx\,dy\,dz\]
+\[=\int_0^4\int_{-\sqrt{4-y}/2}^{\sqrt{4-y}/2}\int_{-\sqrt{4-y-4z^2}}^{\sqrt{4-y-4z^2}}f(x,y,z)\,dx\,dz\,dy\]
+\[=\int_{-2}^2\int_{-\sqrt{4-x^2}/2}^{\sqrt{4-x^2}/2}\int_0^{4-x^2-4z^2}f(x,y,z)\,dy\,dz\,dx\]
+\[=\int_{-1}^1\int_{-\sqrt{4-4z^2}}^{\sqrt{4-4z^2}}\int_0^{4-x^2-4z^2}f(x,y,z)\,dy\,dx\,dz.\]
+
+\Needspace{27\baselineskip}
+
+\bt{35} \[\int_{-2}^2\int_{x^2}^4\int_0^{2-y/2}f(x,y,z)\,dz\,dy\,dx\]
+\[=\int_0^4\int_{-\sqrt y}^{\sqrt y}\int_0^{2-y/2}f(x,y,z)\,dz\,dx\,dy\]
+\[=\int_0^2\int_0^{4-2z}\int_{-\sqrt y}^{\sqrt y}f(x,y,z)\,dx\,dy\,dz\]
+\[=\int_0^4\int_0^{2-y/2}\int_{-\sqrt y}^{\sqrt y}f(x,y,z)\,dx\,dz\,dy\]
+\[=\int_{-2}^2\int_0^{2-x^2/2}\int_{x^2}^{4-2z}f(x,y,z)\,dy\,dz\,dx\]
+\[=\int_0^2\int_{-\sqrt{4-2z}}^{\sqrt{4-2z}}\int_{x^2}^{4-2z}f(x,y,z)\,dy\,dx\,dz.\]
+
+\Needspace{27\baselineskip}
+
+\bt{37} \[\int_0^1\int_{\sqrt x}^1\int_0^{1-y}f(x,y,z)\,dz\,dy\,dx\]
+\[=\int_0^1\int_0^{y^2}\int_0^{1-y}f(x,y,z)\,dz\,dx\,dy\]
+\[=\int_0^1\int_0^{1-z}\int_0^{y^2}f(x,y,z)\,dx\,dy\,dz\]
+\[=\int_0^1\int_0^{1-y}\int_0^{y^2}f(x,y,z)\,dx\,dz\,dy\]
+\[=\int_0^1\int_0^{1-\sqrt x}\int_{\sqrt x}^{1-z}f(x,y,z)\,dy\,dz\,dx\]
+\[=\int_0^1\int_0^{(1-z)^2}\int_{\sqrt x}^{1-z}f(x,y,z)\,dy\,dx\,dz.\]
+
+\Needspace{27\baselineskip}
+
+\bt{39} \[\int_0^1\int_y^1\int_0^yf(x,y,z)\,dz\,dx\,dy\]
+\[=\int_0^1\int_0^x\int_0^yf(x,y,z)\,dz\,dy\,dx\]
+\[=\int_0^1\int_z^1\int_y^1f(x,y,z)\,dx\,dy\,dz\]
+\[=\int_0^1\int_0^y\int_y^1f(x,y,z)\,dx\,dz\,dy\]
+\[=\int_0^1\int_0^x\int_z^xf(x,y,z)\,dy\,dz\,dx\]
+\[=\int_0^1\int_z^1\int_z^xf(x,y,z)\,dy\,dx\,dz.\]
+
+\bt{41} $64\pi$.
+
+\bt{43} $\frac32\pi$, $(0,0,\frac13)$.
+
+\bt{45} $a^5$, $(7a/12,7a/12,7a/12)$.
+
+\bt{47} $I_x=I_y=I_z=\frac23kL^5$.
+
+\bt{49} $\frac12\pi kha^4$.
+
+\bt{51} (a) $\displaystyle m=\int_{-1}^1\int_{x^2}^1\int_0^{1-y}\sqrt{x^2+y^2}\,dz\,dy\,dx$.
+
+(b) $(\overline x,\overline y,\overline z)$, trong đó
+\[\overline x=\frac1m\int_{-1}^1\int_{x^2}^1\int_0^{1-y}x\sqrt{x^2+y^2}\,dz\,dy\,dx,\]
+\[\overline y=\frac1m\int_{-1}^1\int_{x^2}^1\int_0^{1-y}y\sqrt{x^2+y^2}\,dz\,dy\,dx,\]
+và
+\[\overline z=\frac1m\int_{-1}^1\int_{x^2}^1\int_0^{1-y}z\sqrt{x^2+y^2}\,dz\,dy\,dx.\]
+(c) $\displaystyle\int_{-1}^1\int_{x^2}^1\int_0^{1-y}(x^2+y^2)^{3/2}\,dz\,dy\,dx$.
+
+\bt{53} (a) $\frac3{32}\pi+\frac{11}{24}$.
+
+(b) $\left(\frac{28}{9\pi+44},\frac{30\pi+128}{45\pi+220},\frac{45\pi+208}{135\pi+660}\right)$.
+
+(c) $\frac1{240}(68+15\pi)$.
+
+\bt{55} (a) $\frac18$. (b) $\frac1{64}$. (c) $\frac1{5760}$.
+
+\bt{57} $L^3/8$.
+
+\bt{59} (a) Miền giới hạn bởi mặt ellipsoid $x^2+2y^2+3z^2=1$. (b) $4\sqrt6\pi/45$.
+
+\Needspace{12\baselineskip}
+\subsection*{§15.7 — Tích phân ba trong tọa độ trụ}
+\noindent Bài tập trang 1100.
+
+\Needspace{17\baselineskip}
+
+\bt{1} (a) $(0,5,2)$. (b) $(3\sqrt2,-3\sqrt2,-3)$.
+
+\fig[0.85]{157_1}{Hình trong bài 1.}
+
+\bt{3} (a) $(4\sqrt2,\pi/4,-3)$. (b) $(10,-\pi/6,\sqrt3)$.
+
+\bt{5} Mặt trụ tròn bán kính $2$, có trục là trục $z$.
+
+\bt{7} Mặt cầu bán kính $2$, tâm tại gốc tọa độ.
+
+\bt{9} (a) $z^2=1+r\cos\theta-r^2$. (b) $z=r^2\cos2\theta$.
+
+\Needspace{20\baselineskip}
+
+\bt{11} 
+
+\fig[0.45]{157_11}{Hình trong bài 11.}
+
+\bt{13} Tọa độ trụ: $6\le r\le7$, $0\le\theta\le2\pi$, $0\le z\le20$.
+
+\bt{15} (a) $\displaystyle\int_0^\pi\int_0^1\int_0^{2-r^2}r^3\,dz\,dr\,d\theta$. (b) $\pi/3$.
+
+\Needspace{19\baselineskip}
+
+\bt{17} $\frac{81}4\pi$.
+
+\fig[0.4]{157_17}{Hình trong bài 17.}
+
+\bt{19} $384\pi$.
+
+\bt{21} $\frac83\pi+\frac{128}{15}$.
+
+\bt{23} $2\pi/5$.
+
+\bt{25} $\frac43\pi(\sqrt2-1)$.
+
+\bt{27} (a) $\frac{512}3\pi$. (b) $(0,0,\frac{23}2)$.
+
+\bt{29} $\pi Ka^2/8$, $(0,0,2a/3)$.
+
+\bt{31} $0$.
+
+\bt{33} (a) $\displaystyle\iiint_C h(P)g(P)\,dV$, trong đó $C$ là khối nón. (b) $\approx3.1\times10^{19}\ \mathrm{ft\cdot lb}$.
+
+\Needspace{12\baselineskip}
+\subsection*{§15.8 — Tích phân ba trong tọa độ cầu}
+\noindent Bài tập trang 1106.
+
+\Needspace{16\baselineskip}
+
+\bt{1} (a) $(-\sqrt2,\sqrt2,0)$. (b) $(\sqrt2,-\sqrt6,2\sqrt2)$.
+
+\fig[0.85]{158_1}{Hình trong bài 1.}
+
+\bt{3} (a) $(3\sqrt2,\pi/4,\pi/2)$. (b) $(4,-\pi/3,\pi/6)$.
+
+\bt{5} Nửa dưới của một mặt nón.
+
+\bt{7} Mặt phẳng nằm ngang.
+
+\bt{9} (a) $\rho=3$. (b) $\rho^2(\sin^2\phi\cos2\theta-\cos^2\phi)=1$.
+
+\Needspace{22\baselineskip}
+
+\bt{11} 
+
+\fig[0.35]{158_11}{Hình trong bài 11.}
+
+\Needspace{21\baselineskip}
+
+\bt{13} 
+
+\fig[0.5]{158_13}{Hình trong bài 13.}
+
+\bt{15} $\pi/4\le\phi\le\pi/2$, $0\le\rho\le4\cos\phi$.
+
+\Needspace{21\baselineskip}
+
+\bt{17} $(9\pi/4)(2-\sqrt3)$.
+
+\fig[0.35]{158_17}{Hình trong bài 17.}
+
+\bt{19} $\displaystyle\int_0^{\pi/2}\int_0^3\int_0^2f(r\cos\theta,r\sin\theta,z)\,r\,dz\,dr\,d\theta$.
+
+\bt{21} (a) $\displaystyle\int_{\pi/2}^\pi\int_{\pi/2}^{3\pi/2}\int_2^3\rho^3\sin\phi\,d\rho\,d\theta\,d\phi$. (b) $\frac{65}4\pi$.
+
+\bt{23} $312{,}500\pi/7$.
+
+\bt{25} $1688\pi/15$.
+
+\bt{27} $\pi/8$.
+
+\bt{29} $(\sqrt3-1)\pi a^3/3$.
+
+\bt{31} (a) $10\pi$. (b) $(0,0,2.1)$.
+
+\bt{33} (a) $(0,0,\frac7{12})$. (b) $11K\pi/960$.
+
+\bt{35} (a) $(0,0,\frac38a)$. (b) $4K\pi a^5/15$ ($K$ là khối lượng riêng).
+
+\bt{37} $\frac13\pi(2-\sqrt2)$, $(0,0,3/[8(2-\sqrt2)])$.
+
+\bt{39} (a) $\pi Ka^4h/2$ ($K$ là khối lượng riêng). (b) $\pi Ka^2h(3a^2+4h^2)/12$.
+
+\bt{41} $5\pi/6$.
+
+\bt{43} $(4\sqrt2-5)/15$.
+
+\bt{45} $4096\pi/21$.
+
+\Needspace{18\baselineskip}
+
+\bt{47} 
+
+\fig[0.18]{158_47}{Hình trong bài 47.}
+
+\bt{49} $136\pi/99$.
+
+\Needspace{12\baselineskip}
+\subsection*{§15.9 — Đổi biến trong tích phân bội}
+\noindent Bài tập trang 1116.
+
+\bt{1} (a) VI. (b) I. (c) IV. (d) V. (e) III. (f) II.
+
+\bt{3} Hình bình hành có các đỉnh $(0,0)$, $(6,3)$, $(12,1)$, $(6,-2)$.
+
+\bt{5} Miền giới hạn bởi đường thẳng $y=1$, trục $y$ và $y=\sqrt x$.
+
+\bt{7} $x=\frac13(v-u)$, $y=\frac13(u+2v)$ là một phép biến đổi có thể dùng, trong đó $S=\{(u,v)\mid-1\le u\le1,\ 1\le v\le3\}$.
+
+\bt{9} $x=u\cos v$, $y=u\sin v$ là một phép biến đổi có thể dùng, trong đó $S=\{(u,v)\mid1\le u\le\sqrt2,\ 0\le v\le\pi/2\}$.
+
+\bt{11} $-6$.
+
+\bt{13} $s$.
+
+\bt{15} $2uvw$.
+
+\bt{17} $-3$.
+
+\bt{19} $6\pi$.
+
+\bt{21} $2\ln3$.
+
+\bt{23} (a) $\frac43\pi abc$. (b) $1.083\times10^{12}\ \mathrm{km^3}$. (c) $\frac4{15}\pi(a^2+b^2)abck$.
+
+\bt{25} $\frac85\ln8$.
+
+\bt{27} $\frac32\sin1$.
+
+\bt{29} $e-e^{-1}$.
+
+\Needspace{12\baselineskip}
+\subsection*{Ôn tập Chương 15}
+\noindent Bài tập trang 1118.
+
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+
+\bt{1} Đúng.
+
+\bt{3} Đúng.
+
+\bt{5} Đúng.
+
+\bt{7} Đúng.
+
+\bt{9} Sai.
+
+\subsubsection*{Bài tập}
+
+\bt{1} $\approx64.0$.
+
+\bt{3} $4e^2-4e+3$.
+
+\bt{5} $\frac12\sin1$.
+
+\bt{7} $\frac23$.
+
+\bt{9} $\displaystyle\int_0^\pi\int_2^4f(r\cos\theta,r\sin\theta)\,r\,dr\,d\theta$.
+
+\bt{11} $(\sqrt3,3,2)$, $(4,\pi/3,\pi/3)$.
+
+\bt{13} $(2\sqrt2,2\sqrt2,4\sqrt3)$, $(4,\pi/4,4\sqrt3)$.
+
+\bt{15} (a) $r^2+z^2=4$, $\rho=2$. (b) $r=2$, $\rho\sin\phi=2$.
+
+\bt{17} Miền nằm trong vòng của hoa thị bốn cánh $r=\sin2\theta$ ở góc phần tư thứ nhất.
+
+\bt{19} $\frac12\sin1$.
+
+\bt{21} $\frac12e^6-\frac72$.
+
+\bt{23} $\frac14\ln2$.
+
+\bt{25} $8$.
+
+\bt{27} $81\pi/5$.
+
+\bt{29} $\frac{81}2$.
+
+\bt{31} $\pi/96$.
+
+\bt{33} $\frac{64}{15}$.
+
+\bt{35} $176$.
+
+\bt{37} $\frac23$.
+
+\bt{39} $2ma^3/9$.
+
+\bt{41} (a) $\frac14$. (b) $(\frac13,\frac8{15})$. (c) $I_x=\frac1{12}$, $I_y=\frac1{24}$; $\overline y=1/\sqrt3$, $\overline x=1/\sqrt6$.
+
+\bt{43} (a) $(0,0,h/4)$. (b) $\pi a^5h/15$.
+
+\bt{45} $\ln(\sqrt2+\sqrt3)+\sqrt2/3$.
+
+\bt{47} $\frac{486}5$.
+
+\bt{49} $0.0512$.
+
+\bt{51} (a) $\frac1{15}$. (b) $\frac13$. (c) $\frac1{45}$.
+
+\bt{53} $\displaystyle\int_0^1\int_0^{1-z}\int_{-\sqrt y}^{\sqrt y}f(x,y,z)\,dx\,dy\,dz$.
+
+\bt{55} $-\ln2$.
+
+\bt{57} $0$.
+
+\Needspace{12\baselineskip}
+\subsection*{Bài toán nâng cao — Problems Plus}
+\noindent Bài tập trang 1121.
+
+\bt{1} $30$.
+
+\bt{3} $\frac12\sin1$.
+
+\bt{7} (b) $0.90$.
+
+\bt{13} $\displaystyle abc\pi\left(\frac23-\frac8{9\sqrt3}\right)$.
+\end{document}

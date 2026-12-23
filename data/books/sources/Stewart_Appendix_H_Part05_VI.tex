@@ -1,0 +1,366 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 5 — Đáp án các bài tập số lẻ — Chương 5}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 5}\fancyhead[R]{\small Đáp án Chương 5}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 5 — Chương 5: Tích phân}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn. Các chỗ khuyết số không được bổ sung. Đồ thị và hình minh họa được trích từ bản gốc.
+
+\section*{Chương 5 — Tích phân}
+\subsection*{§5.1 — Diện tích và quãng đường}
+\noindent Bài tập trang 381.
+\bt{1} (a) Ước lượng dưới $\approx12$, ước lượng trên $\approx22$.
+\fig[.53]{51_1a}{Hai hình minh họa cho (a).}
+(b) Ước lượng dưới $\approx14.4$, ước lượng trên $\approx19.4$.
+\fig[.53]{51_1b}{Hai hình minh họa cho (b).}
+\bt{3} (a) $0.6345$, ước lượng thiếu. (b) $0.7595$, ước lượng thừa.
+\fig[.85]{51_3}{Các hình minh họa (a), (b).}
+\bt{5} (a) $8,6.875$.
+\fig[.50]{51_5a}{Các hình minh họa (a).}
+(b) $5,5.375$.
+\fig[.48]{51_5b}{Các hình minh họa (b).}
+(c) $5.75,5.9375$.
+\fig[.51]{51_5c}{Các hình minh họa (c).}
+(d) $M_6$.
+\bt{7} $n=2$: ước lượng trên $=24$, ước lượng dưới $=8$.
+\fig[.53]{51_7n2}{Hình minh họa với $n=2$.}
+$n=4$: ước lượng trên $=22$, ước lượng dưới $=14$.
+\fig[.53]{51_7n4}{Hình minh họa với $n=4$.}
+$n=8$: ước lượng trên $=20.5$, ước lượng dưới $=16.5$.
+\fig[.53]{51_7n8}{Hình minh họa với $n=8$.}
+\bt{9} $34.7\ \mathrm{ft},44.8\ \mathrm{ft}$.
+\bt{11} $63.2\ \mathrm L,70\ \mathrm L$.
+\bt{13} $155\ \mathrm{ft}$.
+\bt{15} $7840$.
+\bt{17}
+\[
+\lim_{n\to\infty}\sum_{i=1}^{n}\bigl[2+\sin^2(\pi i/n)\bigr]\cdot\frac\pi n.
+\]
+\bt{19}
+\[
+\lim_{n\to\infty}\sum_{i=1}^{n}(1+4i/n)\sqrt{(1+4i/n)^3+8}\cdot\frac4n.
+\]
+\bt{21} Miền bên dưới đồ thị $y=1/(1+x)$ từ $0$ đến $2$.
+\bt{23} Miền bên dưới đồ thị $y=\tan x$ từ $0$ đến $\pi/4$.
+\bt{25} (a) $L_n<A<R_n$.
+\bt{27} $0.2533,0.2170,0.2101,0.2050$; $0.2$.
+\bt{29} (a) Đầu mút trái: $0.8100,0.7937,0.7904$; đầu mút phải: $0.7600,0.7770,0.7804$.
+\fig[.85]{51_29}{(b) Các cửa sổ đồ thị.}
+\bt{31} (a) $\displaystyle\lim_{n\to\infty}\frac{64}{n^6}\sum_{i=1}^{n}i^5$.
+\[
+\text{(b)}\quad\frac{n^2(n+1)^2(2n^2+2n-1)}{12}.
+\]
+(c) $32/3$.
+\bt{33} $\sin b,1$.
+
+\subsection*{§5.2 — Tích phân xác định}
+\noindent Bài tập trang 394.
+\bt{1} $-10$. Tổng Riemann biểu diễn tổng diện tích của hai hình chữ nhật phía trên trục $Ox$ trừ tổng diện tích của ba hình chữ nhật phía dưới trục $Ox$; tức là diện tích thuần của các hình chữ nhật đối với trục $Ox$.
+\fig[.43]{52_1}{Hình minh họa bài 1.}
+\bt{3} $-49/16$. Tổng Riemann biểu diễn tổng diện tích của hai hình chữ nhật phía trên trục $Ox$ trừ tổng diện tích của bốn hình chữ nhật phía dưới trục $Ox$.
+\fig[.43]{52_3}{Hình minh họa bài 3.}
+\bt{5} (a) $4$. (b) $2$. (c) $6$.
+\bt{7} Ước lượng dưới $=-64$; ước lượng trên $=16$.
+\bt{9} $168$.
+\bt{11} $10.2857$.
+\bt{13} $0.3186$.
+\bt{15} $0.3181,0.3180$.
+\bt{17} Các giá trị $R_n$ có vẻ tiến đến $2$.
+\begin{center}
+\begin{tabular}{rr}
+\toprule
+$n$ & $R_n$\\
+\midrule
+$5$ & $1.933766$\\
+$10$ & $1.983524$\\
+$50$ & $1.999342$\\
+$100$ & $1.999836$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\bt{19} $\displaystyle\int_0^1\frac{e^x}{1+x}\,dx$.
+\bt{21} $\displaystyle\int_2^7(5x^3-4x)\,dx$.
+\bt{23} $-40/3$.
+\bt{25}
+\[
+\lim_{n\to\infty}\sum_{i=1}^{n}\sqrt{4+(1+2i/n)}\cdot\frac2n.
+\]
+\bt{27} $6$.
+\bt{29} $57/2$.
+\bt{31} $208$.
+\bt{33} $-3/4$.
+\bt{35} (a) $4$. (b) $10$. (c) $-3$. (d) $0$. (e) $6$. (f) $-4$.
+\bt{37} (a) $18$.
+\bt{39} (a) $-48$.
+\fig[.43]{52_39}{(b) Hình minh họa.}
+(c) $-40$.
+\bt{41} $35/2$.
+\bt{43} $25/4$.
+\bt{45} $3+9\pi/4$.
+\bt{49}
+\[
+\lim_{n\to\infty}\sum_{i=1}^{n}\left(\sin\frac{5\pi i}{n}\right)\frac\pi n=\frac25.
+\]
+\bt{51} $0$.
+\bt{53} $3$.
+\bt{55} $e^5-e^3$.
+\bt{57} $\displaystyle\int_{-1}^{5}f(x)\,dx$.
+\bt{59} $122$.
+\bt{61} $B<E<A<D<C$.
+\bt{63} $15$.
+\bt{69} $\displaystyle0\le\int_0^1x^3\,dx\le1$.
+\bt{71} $\displaystyle\frac\pi{12}\le\int_{\pi/4}^{\pi/3}\tan x\,dx\le\frac\pi{12}\sqrt3$.
+\bt{73} $\displaystyle0\le\int_0^2xe^{-x}\,dx\le2/e$.
+\bt{77} $\displaystyle\int_1^2\arctan x\,dx$.
+\bt{83} $\displaystyle\int_0^1x^4\,dx$.
+\bt{85} $1/2$.
+
+\subsection*{§5.3 — Định lý cơ bản của giải tích}
+\noindent Bài tập trang 406.
+\bt{1} Quá trình này đảo ngược tác dụng của quá trình kia. Xem Định lý cơ bản của giải tích.
+\bt{3} (a) $0,2,5,7,3$. (b) $(0,3)$. (c) $x=3$.
+\fig[.39]{53_3}{(d) Đồ thị.}
+\bt{5} (a) $g(x)=3x$.
+\bt{7} (a), (b) $x^2$.
+\fig[.45]{53_7}{Hình minh họa bài 7.}
+\bt{9} $g'(x)=\sqrt{x+x^3}$.
+\bt{11} $g'(w)=\sin(1+w^3)$.
+\bt{13} $F'(x)=-\sqrt{1+\sec x}$.
+\bt{15} $h'(x)=xe^x$.
+\bt{17} $\displaystyle y'=\frac{3(3x+2)}{1+(3x+2)^3}$.
+\bt{19} $y'=-\frac12\tan\sqrt x$.
+\bt{21} $3.75$.
+\fig[.43]{53_21}{Hình minh họa bài 21.}
+\bt{23} $-2$.
+\fig[.55]{53_23}{Hình minh họa bài 23.}
+\bt{25} $26/3$.
+\bt{27} $2$.
+\bt{29} $52/3$.
+\bt{31} $512/15$.
+\bt{33} $-1$.
+\bt{35} $-37/6$.
+\bt{37} $82/5$.
+\bt{39} $8+\ln3$.
+\bt{41} $1$.
+\bt{43} $15/4$.
+\bt{45} $\ln2+7$.
+\bt{47} $\displaystyle\frac1{e+1}+e-1$.
+\bt{49} $4\pi/3$.
+\bt{51} $15/\ln2$.
+\bt{53} $0$.
+\bt{55} $16/3$.
+\bt{57} $32/3$.
+\bt{59} $243/4$.
+\bt{61} $2$.
+\bt{63} Hàm số $f(x)=x^{-4}$ không liên tục trên đoạn $[-2,1]$, nên không áp dụng được phần 2 của Định lý cơ bản của giải tích.
+\bt{65} Hàm số $f(\theta)=\sec\theta\tan\theta$ không liên tục trên đoạn $[\pi/3,\pi]$, nên không áp dụng được phần 2 của Định lý cơ bản của giải tích.
+\bt{67}
+\[
+g'(x)=\frac{-2(4x^2-1)}{4x^2+1}+\frac{3(9x^2-1)}{9x^2+1}.
+\]
+\bt{69} $F'(x)=2xe^{x^4}-e^{x^2}$.
+\bt{71} $y'=\sin x\ln(1+2\cos x)+\cos x\ln(1+2\sin x)$.
+\bt{73} $(-4,0)$.
+\bt{75} $y=e^4x-2e^4$.
+\bt{77} $1$.
+\bt{79} $29$.
+\bt{81} (a) $-2\sqrt n,\sqrt{4n-2}$, $n$ là số nguyên dương.
+(b) $(0,1)$, $(-\sqrt{4n-1},-\sqrt{4n-3})$ và $(\sqrt{4n-1},\sqrt{4n+1})$, $n$ là số nguyên dương. (c) $0.74$.
+\bt{83} (a) Cực đại địa phương tại $1$ và $5$; cực tiểu địa phương tại $3$ và $7$. (b) $x=9$. (c) $(1/2,2),(4,6),(8,9)$.
+\fig[.43]{53_83}{(d) Đồ thị.}
+\bt{85} $7/10$.
+\bt{93} $f(x)=x^{3/2}$, $a=9$.
+\bt{95} (b) Mức chi tiêu trung bình trên $[0,t]$; để tối thiểu hóa mức chi tiêu trung bình.
+
+\subsection*{§5.4 — Tích phân bất định và định lý về độ biến thiên thuần}
+\noindent Bài tập trang 415.
+\bt{5} $x^3+2x^2+x+C$.
+\bt{7} $\frac12x^2+\sin x+C$.
+\bt{9} $\frac1{2.3}x^{2.3}+2x^{3.5}+C$.
+\bt{11} $5x+\frac29x^3+\frac3{16}x^4+C$.
+\bt{13} $\frac23u^3+\frac92u^2+4u+C$.
+\bt{15} $\ln|x|+2\sqrt x+x+C$.
+\bt{17} $e^x+\ln|x|+C$.
+\bt{19} $-\cos x+\cosh x+C$.
+\bt{21} $\theta+\tan\theta+C$.
+\bt{23} $-3\cot t+C$.
+\bt{25} $\sin x+\frac14x^2+C$.
+\fig[.55]{54_25}{Họ đồ thị bài 25.}
+\bt{27} $-10/3$.
+\bt{29} $505.5$.
+\bt{31} $-2$.
+\bt{33} $20+\ln3$.
+\bt{35} $36$.
+\bt{37} $8/\sqrt3$.
+\bt{39} $55/63$.
+\bt{41} $3/4-2\ln2$.
+\bt{43} $2\sinh2$.
+\bt{45} $1+\pi/4$.
+\bt{47} $4\sqrt3-6$.
+\bt{49} $\pi/3$.
+\bt{51} $\pi/6$.
+\bt{53} $-3.5$.
+\bt{55} $\approx1.36$.
+\bt{57} $4/3$.
+\bt{59} Độ tăng cân nặng của đứa trẻ (tính bằng pound) từ $5$ đến $10$ tuổi.
+\bt{61} Số gallon dầu rò rỉ trong $2$ giờ đầu tiên.
+\bt{63} Độ tăng doanh thu khi sản lượng tăng từ $1000$ lên $5000$ đơn vị.
+\bt{65} Tổng số nhịp tim trong $30$ phút tập thể dục đầu tiên.
+\bt{67} Newton-mét (hoặc joule).
+\bt{69} (a) $-3/2\ \mathrm m$. (b) $41/6\ \mathrm m$.
+\bt{71} (a) $v(t)=-\frac12t^2+4t+5\ \mathrm{m/s}$. (b) $416\frac23\ \mathrm m$.
+\bt{73} $46\frac23\ \mathrm{kg}$.
+\bt{75} $\approx1.37\ \mathrm{mi}$.
+\bt{77} $58{,}000$ đô la.
+\bt{79} $39.8\ \mathrm{ft/s}$.
+\bt{81} $5443$ vi khuẩn.
+\bt{83} $332.6$ gigawatt-giờ.
+
+\subsection*{§5.5 — Quy tắc đổi biến}
+\noindent Bài tập trang 425.
+\bt{1} $\frac12\sin2x+C$.
+\bt{3} $\frac29(x^3+1)^{3/2}+C$.
+\bt{5} $\frac14\ln|x^4-5|+C$.
+\bt{7} $2\sin\sqrt t+C$.
+\bt{9} $-\frac13(1-x^2)^{3/2}+C$.
+\bt{11} $-\frac14e^{-t^4}+C$.
+\bt{13} $-(3/\pi)\cos(\pi t/3)+C$.
+\bt{15} $\frac14\ln|4x+7|+C$.
+\bt{17} $\ln|1+\sin\theta|+C$.
+\bt{19} $-\frac14\cos^4\theta+C$.
+\bt{21} $\displaystyle\frac1{1-e^u}+C$.
+\bt{23} $\frac23\sqrt[3]{3ax+bx^3}+C$.
+\bt{25} $\frac13(\ln x)^3+C$.
+\bt{27} $\frac14\tan^4\theta+C$.
+\bt{29} $\displaystyle\frac1{12}\left(x^2+\frac2x\right)^6+C$.
+\bt{31} $\frac2{15}(2+3e^r)^{5/2}+C$.
+\bt{33} $\ln|\tan\theta|+C$.
+\bt{35} $\frac13(\arctan x)^3+C$.
+\bt{37} $-\frac1{\ln5}\cos(5^t)+C$.
+\bt{39} $\frac15\sin(1+5t)+C$.
+\bt{41} $-\frac23(\cot x)^{3/2}+C$.
+\bt{43} $\frac13\sinh^3x+C$.
+\bt{45} $-\ln(1+\cos^2x)+C$.
+\bt{47} $\ln|\sin x|+C$.
+\bt{49} $\ln|\sin^{-1}x|+C$.
+\bt{51} $\tan^{-1}x+\frac12\ln(1+x^2)+C$.
+\bt{53} $\frac1{40}(2x+5)^{10}-\frac5{36}(2x+5)^9+C$.
+\bt{55} $\frac18(x^2-1)^4+C$.
+\fig[.44]{55_55}{Đồ thị các hàm $f$ và $F$ trong bài 55.}
+\bt{57} $-e^{\cos x}+C$.
+\fig[.48]{55_57}{Đồ thị các hàm $f$ và $F$ trong bài 57.}
+\bt{59} $2/\pi$.
+\bt{61} $45/28$.
+\bt{63} $2/\sqrt3-1$.
+\bt{65} $e-\sqrt e$.
+\bt{67} $0$.
+\bt{69} $3$.
+\bt{71} $\frac13(2\sqrt2-1)a^3$.
+\bt{73} $16/15$.
+\bt{75} $2$.
+\bt{77} $\ln(e+1)$.
+\bt{79} $1/6$.
+\bt{81} $\sqrt3-1/3$.
+\bt{83} $6\pi$.
+\bt{85} Cả ba diện tích đều bằng nhau.
+\bt{87} $\approx4512\ \mathrm L$.
+\bt{89} $\displaystyle\frac5{4\pi}\left(1-\cos\frac{2\pi t}5\right)\ \mathrm L$.
+\bt{91} $C_0(1-e^{-30r/V})$; tổng lượng urê được loại khỏi máu trong $30$ phút đầu tiên của quá trình điều trị bằng lọc máu.
+\bt{93} $5$.
+\bt{99} $\pi^2/4$.
+
+\subsection*{Ôn tập Chương 5}
+\noindent Trang 428.
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+\bt{1} Đúng.
+\bt{3} Đúng.
+\bt{5} Sai.
+\bt{7} Đúng.
+\bt{9} Sai.
+\bt{11} Đúng.
+\bt{13} Sai.
+\bt{15} Đúng.
+\bt{17} Sai.
+\bt{19} Sai.
+\subsubsection*{Bài tập}
+\bt{1} (a) $8$.
+\fig[.37]{r_1a}{Hình minh họa (a).}
+(b) $5.7$.
+\fig[.40]{r_1b}{Hình minh họa (b).}
+\bt{3} $1/2+\pi/4$.
+\bt{5} $3$.
+\bt{7} $f$ là $c$, $f'$ là $b$, $\displaystyle\int_0^xf(t)\,dt$ là $a$.
+\bt{9} $3,0$.
+\bt{11} $-13/6$.
+\bt{13} $9/10$.
+\bt{15} $-76$.
+\bt{17} $21/4$.
+\bt{19} Không tồn tại.
+\bt{21} $\frac13\sin1$.
+\bt{23} $0$.
+\bt{25} $\frac12\ln(x^2+1)+C$.
+\bt{27} $\sqrt{x^2+4x}+C$.
+\bt{29} $[1/(2\pi)]\sin^2\pi t+C$.
+\bt{31} $2e^{\sqrt x}+C$.
+\bt{33} $-\frac12[\ln(\cos x)]^2+C$.
+\bt{35} $\frac14\ln(1+x^4)+C$.
+\bt{37} $\ln|1+\sec\theta|+C$.
+\bt{39} $-\frac35(1-x)^{5/3}+\frac38(1-x)^{8/3}+C$.
+\bt{41} $23/3$.
+\bt{43} $2\sqrt{1+\sin x}+C$.
+\bt{45} $64/5$.
+\bt{47} $124/3$.
+\bt{49} (a) $2$. (b) $6$.
+\bt{51} $F'(x)=x^2/(1+x^3)$.
+\bt{53} $g'(x)=4x^3\cos(x^8)$.
+\bt{55} $y'=(2e^x-e^{\sqrt x})/(2x)$.
+\bt{57} $\displaystyle4\le\int_1^3\sqrt{x^2+3}\,dx\le4\sqrt3$.
+\bt{63} $0.2810$.
+\bt{65} Số thùng dầu được tiêu thụ từ ngày 1 tháng 1 năm 2015 đến ngày 1 tháng 1 năm 2020.
+\bt{67} $72{,}400$.
+\bt{69} $3$.
+\bt{71} $c\approx1.62$.
+\bt{73} $f(x)=e^{2x}(2x-1)/(1-e^{-x})$.
+
+\clearpage
+\subsection*{Bài toán nâng cao — Problems Plus, Chương 5}
+\noindent Trang 433.
+\bt{1} $\pi/2$.
+\bt{3} $2k$.
+\bt{5} $-1$.
+\bt{7} $e^{-2}$.
+\bt{9} $[-1,2]$.
+\bt{11} (a) $\frac12(n-1)n$.
+\[
+\text{(b)}\quad\frac12\lfloor b\rfloor(2b-\lfloor b\rfloor-1)-\frac12\lfloor a\rfloor(2a-\lfloor a\rfloor-1).
+\]
+\bt{17} $\displaystyle y=-\frac{2b}{a^2}x^2+\frac{3b}{a}x$.
+\bt{19} $2(\sqrt2-1)$.
+
+\end{document}
