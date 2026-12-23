@@ -1,0 +1,490 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 11 — Đáp án các bài tập số lẻ — Chương 11}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 11}\fancyhead[R]{\small Đáp án Chương 11}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 11 — Chương 11: Dãy số, chuỗi số và chuỗi lũy thừa}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn. Các chỗ khuyết số không được bổ sung. Các ký hiệu C, D, AC, CC được viết đầy đủ là ``hội tụ'', ``phân kỳ'', ``hội tụ tuyệt đối'', ``hội tụ có điều kiện''. Đồ thị được trích từ bản gốc; bảng số liệu được dựng lại để có thể chỉnh sửa.
+\section*{Chương 11 — Dãy số, chuỗi số và chuỗi lũy thừa}
+\Needspace{9\baselineskip}
+\subsection*{§11.1 — Dãy số}
+\noindent Bài tập trang 735.
+\bt{1} (a) Dãy số là một danh sách có thứ tự các số. Cũng có thể định nghĩa dãy số là một hàm có miền xác định là tập các số nguyên dương.
+
+(b) Các số hạng $a_n$ tiến tới $8$ khi $n$ trở nên lớn.
+
+(c) Các số hạng $a_n$ trở nên lớn khi $n$ trở nên lớn.
+\bt{3} $0$, $7$, $26$, $63$, $124$.
+\bt{5} $6$, $11$, $20$, $37$, $70$.
+\bt{7} $1$, $-\frac14$, $\frac19$, $-\frac1{16}$, $\frac1{25}$.
+\bt{9} $-1$, $1$, $-1$, $1$, $-1$.
+\bt{11} $-1$, $\frac23$, $-\frac13$, $\frac2{15}$, $-\frac2{45}$.
+\bt{13} $1$, $3$, $7$, $15$, $31$.
+\bt{15} $2$, $\frac23$, $\frac25$, $\frac27$, $\frac29$.
+\bt{17} $a_n=1/(2n)$.
+\bt{19} $a_n=-3(-\frac23)^{n-1}$.
+\bt{21} $a_n=(-1)^{n+1}\frac{n^2}{n+1}$.
+\bt{23} $0.4286$, $0.4615$, $0.4737$, $0.4800$, $0.4839$, $0.4865$, $0.4884$, $0.4898$, $0.4909$, $0.4918$; có; $\frac12$.
+\bt{25} $0.5000$, $1.2500$, $0.8750$, $1.0625$, $0.9688$, $1.0156$, $0.9922$, $1.0039$, $0.9980$, $1.0010$; có; $1$.
+\bt{27} $0$.
+\bt{29} $2$.
+\bt{31} Phân kỳ.
+\bt{33} $0$.
+\bt{35} $1$.
+\bt{37} $2$.
+\bt{39} Phân kỳ.
+\bt{41} $0$.
+\bt{43} $0$.
+\bt{45} Phân kỳ.
+\bt{47} $0$.
+\bt{49} $0$.
+\bt{51} $1$.
+\bt{53} $e^2$.
+\bt{55} $\ln2$.
+\bt{57} $\pi/2$.
+\bt{59} Phân kỳ.
+\bt{61} Phân kỳ.
+\bt{63} Phân kỳ.
+\bt{65} $\pi/4$.
+\bt{67} Phân kỳ.
+\bt{69} $0$.
+\bt{71} (a) $1060$, $1123.60$, $1191.02$, $1262.48$, $1338.23$. (b) Phân kỳ.
+\bt{73} (b) $5734$.
+\bt{75} $-1<r<1$.
+\bt{77} Hội tụ theo Định lý dãy đơn điệu; $5\le L<8$.
+\bt{79} Giảm; có.
+\bt{81} Không đơn điệu; không.
+\bt{83} Tăng; có.
+\bt{85} $2$.
+\bt{87} $\frac12(3+\sqrt5)$.
+\bt{89} (b) $\frac12(1+\sqrt5)$.
+\bt{91} (a) $0$. (b) $9$, $11$.
+\Needspace{9\baselineskip}
+\subsection*{§11.2 — Chuỗi số}
+\noindent Bài tập trang 747.
+\bt{1} (a) Dãy số là một danh sách có thứ tự các số, còn chuỗi số là tổng của một danh sách các số.
+
+(b) Một chuỗi hội tụ nếu dãy các tổng riêng là một dãy hội tụ. Một chuỗi phân kỳ nếu nó không hội tụ.
+\bt{3} $2$.
+\bt{5} $1$, $1.125$, $1.1620$, $1.1777$, $1.1857$, $1.1903$, $1.1932$, $1.1952$; hội tụ.
+\bt{7} $0.8415$, $1.7508$, $1.8919$, $1.1351$, $0.1762$, $-0.1033$, $0.5537$, $1.5431$; phân kỳ.
+\bt{9} $0.5$, $0.55$, $0.5611$, $0.5648$, $0.5663$, $0.5671$, $0.5675$, $0.5677$; hội tụ.
+\Needspace{19\baselineskip}
+\bt{11} $-2$, $-1.33333$, $-1.55556$, $-1.48148$, $-1.50617$, $-1.49794$, $-1.50069$, $-1.49977$, $-1.50008$, $-1.49997$; hội tụ, tổng bằng $-1.5$.
+\fig[0.55]{112_11}{Đồ thị trong bài 11.}
+\Needspace{19\baselineskip}
+\bt{13} $0.44721$, $1.15432$, $1.98637$, $2.88080$, $3.80927$, $4.75796$, $5.71948$, $6.68962$, $7.66581$, $8.64639$; phân kỳ.
+\fig[0.55]{112_13}{Đồ thị trong bài 13.}
+\bt{15} (a) Có. (b) Không.
+\bt{17} $-\frac32$.
+\bt{19} $\frac{11}6$.
+\bt{21} $e-1$.
+\bt{23} Phân kỳ.
+\bt{25} $\frac{25}3$.
+\bt{27} $\frac{400}9$.
+\bt{29} $\frac17$.
+\bt{31} Phân kỳ.
+\bt{33} Phân kỳ.
+\bt{35} $\frac23$.
+\bt{37} Phân kỳ.
+\bt{39} $9$.
+\bt{41} Phân kỳ.
+\bt{43} $\frac{\sin100}{1-\sin100}\approx-0.336$.
+\bt{45} Phân kỳ.
+\bt{47} Phân kỳ.
+\bt{49} $e/(e-1)$.
+\bt{51} (b) $1$. (c) $2$. (d) Tất cả các số hữu tỉ có biểu diễn thập phân hữu hạn, trừ $0$.
+\bt{53} $\frac89$.
+\bt{55} $\frac{838}{333}$.
+\bt{57} $45{,}679/37{,}000$.
+\bt{59} $-\frac15<x<\frac15$; $\frac{-5x}{1+5x}$.
+\bt{61} $-1<x<5$; $\frac3{5-x}$.
+\bt{63} $x>2$ hoặc $x<-2$; $\frac{x}{x-2}$.
+\bt{65} $x<0$; $\frac1{1-e^x}$.
+\bt{67} $1$.
+\bt{69} $a_1=0$, $a_n=\frac2{n(n+1)}$ với $n>1$, tổng bằng $1$.
+\bt{71} (a) $125$ mg; $131.25$ mg. (b) $Q_{n+1}=100+0.25Q_n$. (c) $133.\overline3$ mg.
+\bt{73} (a) $157.875$ mg; $\frac{3000}{19}(1-0.05^n)$. (b) $\frac{3000}{19}\approx157.895$ mg.
+\bt{75} (a) $S_n=\frac{D(1-c^n)}{1-c}$. (b) $5$.
+\bt{77} $\frac12(\sqrt3-1)$.
+\bt{83} $\frac1{n(n+1)}$.
+\bt{85} Chuỗi phân kỳ.
+\bt{91} $\{s_n\}$ bị chặn và tăng.
+\bt{93} (a) $0$, $\frac19$, $\frac29$, $\frac13$, $\frac23$, $\frac79$, $\frac89$, $1$.
+\bt{95} (a) $\frac12$, $\frac56$, $\frac{23}{24}$, $\frac{119}{120}$; $\frac{(n+1)!-1}{(n+1)!}$. (c) $1$.
+\Needspace{30\baselineskip}
+\subsection*{§11.3 — Tiêu chuẩn tích phân và ước lượng tổng}
+\noindent Bài tập trang 758.
+\Needspace{21\baselineskip}
+\bt{1} Hội tụ.
+\fig[0.55]{113_1}{Đồ thị trong bài 1.}
+\bt{3} Hội tụ.
+\bt{5} Phân kỳ.
+\bt{7} Phân kỳ.
+\bt{9} Hội tụ.
+\bt{11} Hội tụ.
+\bt{13} Hội tụ.
+\bt{15} Phân kỳ.
+\bt{17} Hội tụ.
+\bt{19} Hội tụ.
+\bt{21} Phân kỳ.
+\bt{23} Phân kỳ.
+\bt{25} Hội tụ.
+\bt{27} Hội tụ.
+\bt{29} $f$ không dương, cũng không giảm.
+\bt{31} $p>1$.
+\bt{33} $p<-1$.
+\bt{35} $(1,\infty)$.
+\bt{37} (a) $\frac9{10}\pi^4$. (b) $\frac1{90}\pi^4-\frac{17}{16}$.
+\bt{39} (a) $1.54977$, sai số $\le0.1$. (b) $1.64522$, sai số $\le0.005$. (c) $1.64522$ so với $1.64493$. (d) $n>1000$.
+\bt{41} $0.00145$.
+\bt{47} $b<1/e$.
+\Needspace{9\baselineskip}
+\subsection*{§11.4 — Các tiêu chuẩn so sánh}
+\noindent Bài tập trang 764.
+\bt{1} (a) Không kết luận được. (b) Hội tụ.
+\bt{5} (c).
+\bt{7} Hội tụ.
+\bt{9} Phân kỳ.
+\bt{11} Hội tụ.
+\bt{13} Phân kỳ.
+\bt{15} Hội tụ.
+\bt{17} Hội tụ.
+\bt{19} Phân kỳ.
+\bt{21} Phân kỳ.
+\bt{23} Hội tụ.
+\bt{25} Phân kỳ.
+\bt{27} Hội tụ.
+\bt{29} Phân kỳ.
+\bt{31} Hội tụ.
+\bt{33} Hội tụ.
+\bt{35} Hội tụ.
+\bt{37} Phân kỳ.
+\bt{39} Hội tụ.
+\bt{41} $0.1993$, sai số $<2.5\times10^{-5}$.
+\bt{43} $0.0739$, sai số $<6.4\times10^{-8}$.
+\bt{53} Có.
+\bt{55} (a) Sai. (b) Sai. (c) Đúng.
+\Needspace{9\baselineskip}
+\subsection*{§11.5 — Chuỗi đan dấu và hội tụ tuyệt đối}
+\noindent Bài tập trang 772.
+\bt{1} (a) Một chuỗi có các số hạng luân phiên dương và âm.
+
+(b) $0<b_{n+1}\le b_n$ và $\lim_{n\to\infty}b_n=0$, trong đó $b_n=|a_n|$.
+
+(c) $|R_n|\le b_{n+1}$.
+\bt{3} Phân kỳ.
+\bt{5} Hội tụ.
+\bt{7} Phân kỳ.
+\bt{9} Hội tụ.
+\bt{11} Hội tụ.
+\bt{13} Phân kỳ.
+\bt{15} Hội tụ.
+\bt{17} Hội tụ.
+\bt{19} Hội tụ.
+\bt{21} (a) Chuỗi $\sum a_n$ hội tụ tuyệt đối nếu $\sum|a_n|$ hội tụ.
+
+(b) Chuỗi $\sum a_n$ hội tụ có điều kiện nếu $\sum a_n$ hội tụ nhưng $\sum|a_n|$ phân kỳ.
+
+(c) Chuỗi hội tụ tuyệt đối.
+\bt{23} Hội tụ có điều kiện.
+\bt{25} Hội tụ có điều kiện.
+\bt{27} Hội tụ tuyệt đối.
+\bt{29} Hội tụ tuyệt đối.
+\bt{31} Hội tụ có điều kiện.
+\bt{33} Hội tụ có điều kiện.
+\bt{35} $-0.5507$.
+\bt{37} $5$.
+\bt{39} $5$.
+\bt{41} $-0.4597$.
+\bt{43} $-0.1050$.
+\bt{45} Một ước lượng thiếu.
+\bt{47} $p$ không phải là số nguyên âm.
+\bt{49} $\{b_n\}$ không giảm.
+\bt{53} (b) $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n}{n\ln n}$; $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}n$.
+\Needspace{9\baselineskip}
+\subsection*{§11.6 — Các tiêu chuẩn tỷ số và căn}
+\noindent Bài tập trang 778.
+\bt{1} (a) Phân kỳ. (b) Hội tụ. (c) Có thể hội tụ hoặc phân kỳ.
+\bt{3} Hội tụ tuyệt đối.
+\bt{5} Phân kỳ.
+\bt{7} Hội tụ tuyệt đối.
+\bt{9} Hội tụ tuyệt đối.
+\bt{11} Phân kỳ.
+\bt{13} Hội tụ tuyệt đối.
+\bt{15} Hội tụ tuyệt đối.
+\bt{17} Hội tụ tuyệt đối.
+\bt{19} Phân kỳ.
+\bt{21} Hội tụ tuyệt đối.
+\bt{23} Hội tụ tuyệt đối.
+\bt{25} Phân kỳ.
+\bt{27} Hội tụ có điều kiện.
+\bt{29} Hội tụ tuyệt đối.
+\bt{31} Phân kỳ.
+\bt{33} Hội tụ tuyệt đối.
+\bt{35} Phân kỳ.
+\bt{37} Hội tụ tuyệt đối.
+\bt{39} (a) và (d).
+\bt{43} (a) $\frac{661}{960}\approx0.68854$, sai số $<0.00521$. (b) $n\ge11$, $0.693109$.
+\Needspace{9\baselineskip}
+\subsection*{§11.7 — Chiến lược xét sự hội tụ của chuỗi}
+\noindent Bài tập trang 781.
+\bt{1} (a) Hội tụ. (b) Hội tụ.
+\bt{3} (a) Hội tụ. (b) Phân kỳ.
+\bt{5} (a) Phân kỳ. (b) Hội tụ.
+\bt{7} (a) Hội tụ. (b) Phân kỳ.
+\bt{9} Phân kỳ.
+\bt{11} Hội tụ có điều kiện.
+\bt{13} Phân kỳ.
+\bt{15} Phân kỳ.
+\bt{17} Hội tụ.
+\bt{19} Hội tụ.
+\bt{21} Hội tụ.
+\bt{23} Hội tụ.
+\bt{25} Hội tụ.
+\bt{27} Hội tụ.
+\bt{29} Phân kỳ.
+\bt{31} Phân kỳ.
+\bt{33} Phân kỳ.
+\bt{35} Hội tụ.
+\bt{37} Hội tụ.
+\bt{39} Hội tụ.
+\bt{41} Phân kỳ.
+\bt{43} Hội tụ.
+\bt{45} Phân kỳ.
+\bt{47} Hội tụ.
+\Needspace{9\baselineskip}
+\subsection*{§11.8 — Chuỗi lũy thừa}
+\noindent Bài tập trang 786.
+\bt{1} Một chuỗi có dạng $\sum_{n=0}^{\infty}c_n(x-a)^n$, trong đó $x$ là biến, còn $a$ và các $c_n$ là các hằng số.
+\bt{3} $1$, $[-1,1)$.
+\bt{5} $1$, $(-1,1)$.
+\bt{7} $5$, $(-5,5)$.
+\bt{9} $3$, $[-3,3)$.
+\bt{11} $1$, $[-1,1)$.
+\bt{13} $\infty$, $(-\infty,\infty)$.
+\bt{15} $4$, $[-4,4]$.
+\bt{17} $\frac14$, $(-\frac14,\frac14]$.
+\bt{19} $2$, $[-2,2)$.
+\bt{21} $1$, $[1,3]$.
+\bt{23} $2$, $[-4,0)$.
+\bt{25} $\infty$, $(-\infty,\infty)$.
+\bt{27} $1$, $[-1,1)$.
+\bt{29} $b$, $(a-b,a+b)$.
+\bt{31} $0$, $\{\frac12\}$.
+\bt{33} $\frac15$, $[\frac35,1]$.
+\bt{35} $\infty$, $(-\infty,\infty)$.
+\bt{37} (a) Có. (b) Không.
+\bt{39} $k^k$.
+\bt{41} Không.
+\bt{45} $2$.
+\Needspace{9\baselineskip}
+\subsection*{§11.9 — Biểu diễn hàm số bằng chuỗi lũy thừa}
+\noindent Bài tập trang 793.
+\bt{1} $10$.
+\bt{3} $\displaystyle\sum_{n=0}^{\infty}(-1)^nx^n$, $(-1,1)$.
+\bt{5} $\displaystyle\sum_{n=0}^{\infty}x^{2n}$, $(-1,1)$.
+\bt{7} $\displaystyle2\sum_{n=0}^{\infty}\frac{x^n}{3^{n+1}}$, $(-3,3)$.
+\bt{9} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^nx^{4n+2}}{2^{4n+4}}$, $(-2,2)$.
+\bt{11} $\displaystyle-\frac12-\sum_{n=1}^{\infty}\frac{(-1)^n3x^n}{2^{n+1}}$, $(-2,2)$.
+\bt{13} $\displaystyle\sum_{n=0}^{\infty}\left(-1-\frac1{3^{n+1}}\right)x^n$, $(-1,1)$.
+\bt{15} (a) $\displaystyle\sum_{n=0}^{\infty}(-1)^n(n+1)x^n$, $R=1$.
+
+(b) $\displaystyle\frac12\sum_{n=0}^{\infty}(-1)^n(n+2)(n+1)x^n$, $R=1$.
+
+(c) $\displaystyle\frac12\sum_{n=2}^{\infty}(-1)^nn(n-1)x^n$, $R=1$.
+\bt{17} $\displaystyle\sum_{n=0}^{\infty}(-1)^n4^n(n+1)x^{n+1}$, $R=\frac14$.
+\bt{19} $\displaystyle\sum_{n=0}^{\infty}(2n+1)x^n$, $R=1$.
+\bt{21} $\displaystyle\ln5-\sum_{n=1}^{\infty}\frac{x^n}{n5^n}$, $R=5$.
+\Needspace{20\baselineskip}
+\bt{23} $\displaystyle\sum_{n=0}^{\infty}(-1)^nx^{2n+2}$, $R=1$.
+\fig[0.58]{119_23}{Đồ thị trong bài 23.}
+\Needspace{21\baselineskip}
+\bt{25} $\displaystyle\sum_{n=0}^{\infty}\frac{2x^{2n+1}}{2n+1}$, $R=1$.
+\fig[0.58]{119_25}{Đồ thị trong bài 25.}
+\bt{27} $\displaystyle C+\sum_{n=0}^{\infty}\frac{t^{8n+2}}{8n+2}$, $R=1$.
+\bt{29} $\displaystyle C+\sum_{n=1}^{\infty}\frac{(-1)^{n-1}x^{n+3}}{n(n+3)}$, $R=1$.
+\bt{31} $0.044522$.
+\bt{33} $0.000395$.
+\bt{35} $0.19740$.
+\bt{39} (b) $0.920$.
+\Needspace{20\baselineskip}
+\bt{41} (a) $(-\infty,\infty)$. (b), (c)
+\fig[0.58]{119_41}{Đồ thị trong bài 41.}
+\bt{43} $(-1,1)$, $f(x)=(1+2x)/(1-x^2)$.
+\bt{45} $[-1,1]$, $[-1,1)$, $(-1,1)$.
+\bt{47} $\displaystyle\sum_{n=1}^{\infty}n^2x^n$, $R=1$.
+\Needspace{9\baselineskip}
+\subsection*{§11.10 — Chuỗi Taylor và Maclaurin}
+\noindent Bài tập trang 808.
+\bt{1} $b_8=f^{(8)}(5)/8!$.
+\bt{3} $\displaystyle\sum_{n=0}^{\infty}(n+1)x^n$, $R=1$.
+\bt{5} $x+x^2+\frac12x^3+\frac16x^4$.
+\bt{7} $2+\frac1{12}(x-8)-\frac1{288}(x-8)^2+\frac5{20{,}736}(x-8)^3$.
+\bt{9} $\frac12+\frac{\sqrt3}2(x-\frac\pi6)-\frac14(x-\frac\pi6)^2-\frac{\sqrt3}{12}(x-\frac\pi6)^3$.
+\bt{11} $\displaystyle\sum_{n=0}^{\infty}(n+1)x^n$, $R=1$.
+\bt{13} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n}}{(2n)!}$, $R=\infty$.
+\bt{15} $3-3x^2+2x^4$, $R=\infty$.
+\bt{17} $\displaystyle\sum_{n=0}^{\infty}\frac{(\ln2)^n}{n!}x^n$, $R=\infty$.
+\bt{19} $\displaystyle\sum_{n=0}^{\infty}\frac{x^{2n+1}}{(2n+1)!}$, $R=\infty$.
+\bt{21} \[\begin{aligned}50+105(x-2)+92(x-2)^2+42(x-2)^3\\{}+10(x-2)^4+(x-2)^5,\qquad R=\infty.\end{aligned}\]
+\bt{23} $\displaystyle\ln2+\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n2^n}(x-2)^n$, $R=2$.
+\bt{25} $\displaystyle\sum_{n=0}^{\infty}\frac{2^ne^6}{n!}(x-3)^n$, $R=\infty$.
+\bt{27} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^{n+1}}{(2n+1)!}(x-\pi)^{2n+1}$, $R=\infty$.
+\bt{29} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n2^{2n+1}}{(2n+1)!}(x-\pi)^{2n+1}$, $R=\infty$.
+\bt{35} $\displaystyle1-\frac14x-\sum_{n=2}^{\infty}\frac{3\cdot7\cdots(4n-5)}{4^n\cdot n!}x^n$, $R=1$.
+\bt{37} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n(n+1)(n+2)}{2^{n+4}}x^n$, $R=2$.
+\bt{39} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}x^{4n+2}$, $R=1$.
+\bt{41} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n2^{2n}}{(2n)!}x^{2n+1}$, $R=\infty$.
+\bt{43} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{2^{2n}(2n)!}x^{4n+1}$, $R=\infty$.
+\bt{45} $\displaystyle\frac12x+\sum_{n=1}^{\infty}\frac{(-1)^n\,1\cdot3\cdot5\cdots(2n-1)}{n!2^{3n+1}}x^{2n+1}$, $R=2$.
+\bt{47} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}2^{2n-1}}{(2n)!}x^{2n}$, $R=\infty$.
+\Needspace{21\baselineskip}
+\bt{51} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}x^{4n}$, $R=\infty$.
+\fig[0.68]{1110_51}{Đồ thị trong bài 51.}
+\Needspace{24\baselineskip}
+\bt{53} $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{(n-1)!}x^n$, $R=\infty$.
+\fig[0.66]{1110_53}{Đồ thị trong bài 53.}
+\bt{55} $0.99619$.
+\bt{57} (a) $\displaystyle1+\sum_{n=1}^{\infty}\frac{1\cdot3\cdot5\cdots(2n-1)}{2^nn!}x^{2n}$.
+
+(b) $\displaystyle x+\sum_{n=1}^{\infty}\frac{1\cdot3\cdot5\cdots(2n-1)}{(2n+1)2^nn!}x^{2n+1}$.
+\bt{59} $\displaystyle C+\sum_{n=0}^{\infty}\binom{1/2}{n}\frac{x^{3n+1}}{3n+1}$, $R=1$.
+\bt{61} $\displaystyle C+\sum_{n=1}^{\infty}\frac{(-1)^n}{2n(2n)!}x^{2n}$, $R=\infty$.
+\bt{63} $0.0059$.
+\bt{65} $0.40102$.
+\bt{67} $1/2$.
+\bt{69} $1/120$.
+\bt{71} $3/5$.
+\bt{73} $1-\frac32x^2+\frac{25}{24}x^4$.
+\bt{75} $1+\frac16x^2+\frac7{360}x^4$.
+\bt{77} $x^2-\frac23x^4+\frac{23}{45}x^6$.
+\bt{79} $e^{-x^4}$.
+\bt{81} $\tan^{-1}(x/2)$.
+\bt{83} $1/e$.
+\bt{85} $\ln\frac85$.
+\bt{87} $1/\sqrt2$.
+\bt{89} $e^3-1$.
+\bt{93} $\frac{203!}{101!}$.
+\Needspace{30\baselineskip}
+\subsection*{§11.11 — Ứng dụng của đa thức Taylor}
+\noindent Bài tập trang 818.
+\Needspace{20\baselineskip}
+\bt{1} (a) $T_0(x)=0$, $T_1(x)=T_2(x)=x$,
+$T_3(x)=T_4(x)=x-\frac16x^3$, $T_5(x)=x-\frac16x^3+\frac1{120}x^5$.
+\fig[0.67]{1111_1}{Đồ thị trong bài 1.}
+(b)
+\begin{center}\begin{tabular}{cccccc}\toprule
+$x$ & $f$ & $T_0$ & $T_1=T_2$ & $T_3=T_4$ & $T_5$\\\midrule
+$\pi/4$ & $0.7071$ & $0$ & $0.7854$ & $0.7047$ & $0.7071$\\
+$\pi/2$ & $1$ & $0$ & $1.5708$ & $0.9248$ & $1.0045$\\
+$\pi$ & $0$ & $0$ & $3.1416$ & $-2.0261$ & $0.5240$\\\bottomrule
+\end{tabular}\end{center}
+(c) Khi $n$ tăng, $T_n(x)$ là một xấp xỉ tốt của $f(x)$ trên một khoảng ngày càng lớn.
+\Needspace{18\baselineskip}
+\bt{3} $e+e(x-1)+\frac12e(x-1)^2+\frac16e(x-1)^3$.
+\fig[0.55]{1111_3}{Đồ thị trong bài 3.}
+\Needspace{19\baselineskip}
+\bt{5} $-(x-\frac\pi2)+\frac16(x-\frac\pi2)^3$.
+\fig[0.55]{1111_5}{Đồ thị trong bài 5.}
+\Needspace{18\baselineskip}
+\bt{7} $(x-1)-\frac12(x-1)^2+\frac13(x-1)^3$.
+\fig[0.55]{1111_7}{Đồ thị trong bài 7.}
+\Needspace{19\baselineskip}
+\bt{9} $x-2x^2+2x^3$.
+\fig[0.55]{1111_9}{Đồ thị trong bài 9.}
+\Needspace{22\baselineskip}
+\bt{11} \[\begin{aligned}T_5(x)&=1-2(x-\tfrac\pi4)+2(x-\tfrac\pi4)^2-\tfrac83(x-\tfrac\pi4)^3\\&\quad+\tfrac{10}3(x-\tfrac\pi4)^4-\tfrac{64}{15}(x-\tfrac\pi4)^5.\end{aligned}\]
+\fig[0.6]{1111_11}{Đồ thị trong bài 11.}
+\bt{13} (a) $1-(x-1)+(x-1)^2$. (b) $0.112\,453$.
+\bt{15} (a) $1+\frac23(x-1)-\frac19(x-1)^2+\frac4{81}(x-1)^3$. (b) $0.000\,097$.
+\bt{17} (a) $1+\frac12x^2$. (b) $0.001\,447$.
+\bt{19} (a) $1+x^2$. (b) $0.000\,053$.
+\bt{21} (a) $x^2-\frac16x^4$. (b) $0.041\,667$.
+\bt{23} $0.17365$.
+\bt{25} Bốn.
+\bt{27} $-1.037<x<1.037$.
+\bt{29} $-0.86<x<0.86$.
+\bt{31} $21$ m, không.
+\bt{37} (c) Các lượng hiệu chỉnh chênh lệch nhau khoảng $8\times10^{-9}$ km.
+\clearpage\subsection*{Ôn tập Chương 11}\noindent Trang 822.\subsubsection*{Trắc nghiệm Đúng–Sai}
+\bt{1} Sai.
+\bt{3} Đúng.
+\bt{5} Sai.
+\bt{7} Sai.
+\bt{9} Sai.
+\bt{11} Đúng.
+\bt{13} Đúng.
+\bt{15} Sai.
+\bt{17} Đúng.
+\bt{19} Đúng.
+\bt{21} Đúng.
+\subsubsection*{Bài tập}
+\bt{1} $1/2$.
+\bt{3} Phân kỳ.
+\bt{5} $0$.
+\bt{7} $e^{12}$.
+\bt{9} $2$.
+\bt{11} Hội tụ.
+\bt{13} Hội tụ.
+\bt{15} Phân kỳ.
+\bt{17} Hội tụ.
+\bt{19} Hội tụ.
+\bt{21} Hội tụ.
+\bt{23} Hội tụ có điều kiện.
+\bt{25} Hội tụ tuyệt đối.
+\bt{27} $1/11$.
+\bt{29} $\pi/4$.
+\bt{31} $e^{-e}$.
+\bt{35} $0.9721$.
+\bt{37} $0.189\,762\,24$, sai số $<6.4\times10^{-7}$.
+\bt{41} $4$, $[-6,2)$.
+\bt{43} $0.5$, $[2.5,3.5)$.
+\bt{45} \[\frac12\sum_{n=0}^{\infty}(-1)^n\left[\frac1{(2n)!}(x-\tfrac\pi6)^{2n}+\frac{\sqrt3}{(2n+1)!}(x-\tfrac\pi6)^{2n+1}\right].\]
+\bt{47} $\displaystyle\sum_{n=0}^{\infty}(-1)^nx^{n+2}$, $R=1$.
+\bt{49} $\displaystyle\ln4-\sum_{n=1}^{\infty}\frac{x^n}{n4^n}$, $R=4$.
+\bt{51} $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^nx^{8n+4}}{(2n+1)!}$, $R=\infty$.
+\bt{53} $\displaystyle\frac12+\sum_{n=1}^{\infty}\frac{1\cdot5\cdot9\cdots(4n-3)}{n!2^{6n+1}}x^n$, $R=16$.
+\bt{55} $\displaystyle C+\ln|x|+\sum_{n=1}^{\infty}\frac{x^n}{n\cdot n!}$.
+\Needspace{18\baselineskip}
+\bt{57} (a) $1+\frac12(x-1)-\frac18(x-1)^2+\frac1{16}(x-1)^3$. (b)
+\fig[0.55]{r_57}{Đồ thị trong bài 57.}
+(c) $0.000\,006$.
+\bt{59} $-\frac16$.
+\Needspace{15\baselineskip}\subsection*{Bài toán nâng cao — Problems Plus, Chương 11}\noindent Trang 825.
+\bt{1} (b) $0$ nếu $x=0$; $(1/x)-\cot x$ nếu $x\ne k\pi$, với $k$ là số nguyên.
+\bt{3} (a) $s_n=3\cdot4^n$, $l_n=1/3^n$, $p_n=4^n/3^{n-1}$. (c) $\frac25\sqrt3$.
+\bt{7} $3\pi/4$.
+\bt{9} $(-1,1)$, $\frac{x^3+4x^2+x}{(1-x)^4}$.
+\bt{11} $\ln\frac12$.
+\bt{15} (a) $\frac{250}{101}\pi(e^{-(n-1)\pi/5}-e^{-n\pi/5})$. (b) $\frac{250}{101}\pi$.
+\bt{17} $\frac\pi{2\sqrt3}-1$.
+\bt{19} $-(\frac\pi2-\pi k)^2$, trong đó $k$ là số nguyên dương.
+
+\end{document}
