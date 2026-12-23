@@ -1,0 +1,361 @@
+\documentclass[12pt,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[table]{xcolor}\usepackage{fontspec}\setmainfont{Latin Modern Roman}\setsansfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,graphicx,geometry,enumitem,needspace,longtable,booktabs,fancyhdr,hyperref}
+\geometry{left=28mm,right=23mm,top=24mm,bottom=24mm}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={Phụ lục H — Phần 9 — Đáp án các bài tập số lẻ — Chương 9}}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{4pt}\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phụ lục H — Phần 9}\fancyhead[R]{\small Đáp án Chương 9}\fancyfoot[C]{\thepage}
+\newcommand{\fig}[3][.68]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{assets/#2.png}\\{\small #3}\end{minipage}\end{center}}
+\newcommand{\ex}[1]{\par\Needspace{7\baselineskip}\medskip\noindent\textbf{Ví dụ #1.}\ }
+\newcommand{\sol}{\par\nopagebreak[4]\noindent\textit{Lời giải.}\ }
+\newcommand{\bt}[1]{\par\smallskip\Needspace{4\baselineskip}\noindent\textbf{#1.}\ }
+\newcommand{\group}[1]{\par\Needspace{11\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak[4]}
+\newcommand{\gint}[1]{\left[\!\left[#1\right]\!\right]}
+\allowdisplaybreaks[2]
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\arccot}{arccot}
+
+\newcommand{\prj}[1]{\bt{#1}}
+
+\newcommand{\kn}[1]{\bt{#1}}
+\newcommand{\ds}[1]{\bt{#1}}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Phụ lục H}\par
+{\Large Đáp án các bài tập số lẻ}\par
+{\large Phần 9 — Chương 9: Phương trình vi phân}
+\end{center}
+\noindent Giữ nguyên số bài và các ý có đáp án trong nguồn. Các chỗ khuyết số không được bổ sung. Trường hướng và đồ thị được trích từ bản gốc.
+\section*{Chương 9 — Phương trình vi phân}
+\subsection*{§9.1 — Mô hình hóa bằng phương trình vi phân}
+\noindent Bài tập trang 610.
+\bt{1} $dr/dt=k/r$.
+\bt{3} $dv/dt=k(M-v)$.
+\bt{5} $dy/dt=k(N-y)$.
+\bt{7} Có.
+\bt{9} Không.
+\bt{11} Có.
+\bt{15} (a) $\frac12$; $-1$.
+\bt{17} (d).
+\bt{19} (a) Hàm phải đồng nhất bằng $0$ hoặc là hàm giảm.
+(c) $y=0$.
+(d) $y=1/(x+2)$.
+\bt{21} (a) $0<P<4200$.
+(b) $P>4200$.
+(c) $P=0$, $P=4200$.
+\bt{25} (a) III.
+(b) I.
+(c) IV.
+(d) II.
+\Needspace{18\baselineskip}
+\bt{27} (a) Lúc ban đầu; vẫn dương nhưng giảm.
+(c)
+\fig[.48]{91_27}{(c) Đồ thị $P(t)$ trong bài 27.}
+\bt{29} Đại lượng này tiến tới $0$ khi $c$ tiến tới $c_s$.
+\Needspace{20\baselineskip}
+\subsection*{§9.2 — Trường hướng và phương pháp Euler}
+\noindent Bài tập trang 619.
+\bt{1} (a)
+\fig[.48]{92_1}{(a) Trường hướng và bốn đường nghiệm trong bài 1.}
+(b) $y=0.5$, $y=1.5$.
+\bt{3} III.
+\bt{5} IV.
+\Needspace{20\baselineskip}
+\bt{7}
+\fig[.62]{92_7}{Trường hướng và các đường nghiệm trong bài 7.}
+\Needspace{20\baselineskip}
+\bt{9}
+\fig[.48]{92_9}{Trường hướng và các đường nghiệm trong bài 9.}
+\Needspace{20\baselineskip}
+\bt{11}
+\fig[.48]{92_11}{Trường hướng và đường nghiệm trong bài 11.}
+\Needspace{20\baselineskip}
+\bt{13}
+\fig[.48]{92_13}{Trường hướng và đường nghiệm trong bài 13.}
+\Needspace{20\baselineskip}
+\bt{15}
+\fig[.48]{92_15}{Trường hướng và đường nghiệm trong bài 15.}
+\Needspace{22\baselineskip}
+\bt{17}
+\fig[.55]{92_17}{Trường hướng và các đường nghiệm trong bài 17.}
+$-2\le c\le2$; $-2$, $0$, $2$.
+\Needspace{24\baselineskip}
+\bt{19} (a) (i) $1.4$.
+(ii) $1.44$.
+(iii) $1.4641$.
+(b)
+\fig[.58]{92_19}{(b) Nghiệm đúng và các xấp xỉ Euler trong bài 19.}
+Các xấp xỉ đều là ước lượng thiếu.
+
+(c) (i) $0.0918$.
+(ii) $0.0518$.
+(iii) $0.0277$.
+Có vẻ như sai số cũng giảm còn một nửa (xấp xỉ).
+\bt{21} $-1$, $-3$, $-6.5$, $-12.25$.
+\bt{23} $1.7616$.
+\bt{25} (a) (i) $3$.
+(ii) $2.3928$.
+(iii) $2.3701$.
+(iv) $2.3681$.
+
+(c) (i) $-0.6321$.
+(ii) $-0.0249$.
+(iii) $-0.0022$.
+(iv) $-0.0002$.
+Có vẻ như sai số cũng giảm đi $10$ lần (xấp xỉ).
+\Needspace{22\baselineskip}
+\bt{27} (a), (d)
+\fig[.48]{92_27}{(a), (d) Trường hướng và đường nghiệm trong bài 27.}
+(b) $3$.
+(c) Có, $Q=3$.
+(e) $2.77$ C.
+\Needspace{8\baselineskip}
+\subsection*{§9.3 — Phương trình tách biến}
+\noindent Bài tập trang 626.
+\bt{1} $y=-1/(x^3+C)$, $y=0$.
+\bt{3} $y=(\frac14x^2+C)^2$, $y=0$.
+\bt{5} $y=\pm\sqrt{x^2+2\ln|x|+C}$.
+\bt{7} $e^y-y=2x+\sin x+C$.
+\bt{9} $p=Ke^{(t^3/3)-t}-1$.
+\bt{11} $\theta\sin\theta+\cos\theta=-\frac12e^{-t^2}+C$.
+\bt{13} $y=-\ln(1-\frac12x^2)$.
+\bt{15} $A=b^3e^{b\sin br}$.
+\bt{17} $u=-\sqrt{t^2+\tan t+25}$.
+\bt{19} $\frac12y^2+\frac13(3+y^2)^{3/2}=\frac12x^2\ln x-\frac14x^2+\frac{41}{12}$.
+\bt{21} $y=\sqrt{x^2+4}$.
+\bt{23} $y=Ke^x-x-1$.
+\Needspace{19\baselineskip}
+\bt{25} (a) $\sin^{-1}y=x^2+C$.
+(b) $y=\sin(x^2)$, $-\sqrt{\pi/2}\le x\le\sqrt{\pi/2}$.
+(c) Không.
+\fig[.58]{93_25}{(b) Đồ thị $y=\sin(x^2)$ trên khoảng đã cho.}
+\Needspace{21\baselineskip}
+\bt{27} $\cos y=\cos x-1$.
+\fig[.48]{93_27}{Đường cong trong bài 27.}
+\Needspace{22\baselineskip}
+\bt{29} (a), (c)
+\fig[.48]{93_29}{(a), (c) Trường hướng và các đường nghiệm trong bài 29.}
+(b) $y=\frac1{K-x}$.
+\Needspace{21\baselineskip}
+\bt{31} $y=Cx^2$.
+\fig[.48]{93_31}{Các họ đường cong trong bài 31.}
+\Needspace{21\baselineskip}
+\bt{33} $x^2-y^2=C$.
+\fig[.55]{93_33}{Các họ đường cong $x^2-y^2=C$ và $xy=k$.}
+\bt{35} $y=1+e^{2-(x/2)}$.
+\bt{37} $y=(\frac12x^2+2)^2$.
+\bt{39} $Q(t)=3-3e^{-4t}$; $3$.
+\bt{41} $P(t)=M-Me^{-kt}$; $M$.
+\bt{43} (a) $\displaystyle x=a-\frac4{(kt+2/\sqrt a)^2}$.
+
+(b)
+\[t=\frac2{k\sqrt{a-b}}\left(\tan^{-1}\sqrt{\frac b{a-b}}-\tan^{-1}\sqrt{\frac{b-x}{a-b}}\right).\]
+\bt{45} (a) $C(t)=(C_0-r/k)e^{-kt}+r/k$.
+(b) $r/k$; nồng độ tiến tới $r/k$ bất kể giá trị của $C_0$.
+\bt{47} (a) $15e^{-t/100}$ kg.
+(b) $15e^{-0.2}\approx12.3$ kg.
+\bt{49} Khoảng $4.9\%$.
+\bt{51} $g/k$.
+\bt{53} (a) $L_1=KL_2^k$.
+(b) $B=KV^{0.0794}$.
+\bt{55} (a) $dA/dt=k\sqrt A(M-A)$.
+
+(b)
+\[A(t)=M\left(\frac{Ce^{\sqrt M\,kt}-1}{Ce^{\sqrt M\,kt}+1}\right)^2,\]
+trong đó $\displaystyle C=\frac{\sqrt M+\sqrt{A_0}}{\sqrt M-\sqrt{A_0}}$ và $A_0=A(0)$.
+\bt{57} (b) $v_e=\sqrt{2gR}$.
+(c) $v_e\approx36{,}581$ ft/s $\approx6.93$ mi/s.
+\Needspace{8\baselineskip}
+\subsection*{§9.4 — Các mô hình tăng trưởng dân số}
+\noindent Bài tập trang 638.
+\bt{1} (a) $1200$; $0.04$.
+(b) $\displaystyle P(t)=\frac{1200}{1+19e^{-0.04t}}$.
+(c) $\approx87$.
+\Needspace{24\baselineskip}
+\bt{3} (a) $100$; $0.05$.
+
+(b) Tại những nơi $P$ gần $0$ hoặc $100$; trên đường thẳng $P=50$; $0<P_0<100$; $P_0>100$.
+
+(c)
+\fig[.65]{94_3}{(c) Trường hướng và các đường nghiệm với các giá trị $P_0$ khác nhau.}
+Các nghiệm tiến tới $100$; một số nghiệm tăng và một số giảm, một số có điểm uốn còn những nghiệm khác thì không; các nghiệm với $P_0=20$ và $P_0=40$ có điểm uốn tại $P=50$.
+
+(d) $P=0$, $P=100$; các nghiệm khác đi ra xa $P=0$ và tiến về $P=100$.
+\bt{5} (a) $\approx3.23\times10^7$ kg.
+(b) $\approx1.55$ năm.
+\bt{7} $9000$.
+\bt{9} (a) $\displaystyle\frac{dP}{dt}=\frac1{305}P\left(1-\frac P{20}\right)$.
+(b) $6.24$ tỷ.
+(c) $7.57$ tỷ; $13.87$ tỷ.
+\bt{11} (a) $dy/dt=ky(1-y)$.
+(b) $\displaystyle y=\frac{y_0}{y_0+(1-y_0)e^{-kt}}$.
+(c) $3$ giờ $36$ phút chiều.
+\Needspace{22\baselineskip}
+\bt{15} (a)
+\fig[.65]{94_15a}{(a) Số liệu dân số; $P$ tính bằng nghìn, $t$ là số năm kể từ 1970.}
+(b) $\displaystyle f(t)=\frac{345.5899}{1+7.9977e^{-0.2482t}}$.
+
+(c) $\displaystyle P(t)=900+\frac{345.5899}{1+7.9977e^{-0.2482t}}$.
+\fig[.65]{94_15c}{(c) Đường cong mô hình và số liệu dân số.}
+(d) Dân số tiến tới $1.246$ triệu.
+\bt{17} (a) $\displaystyle P(t)=\frac mk+\left(P_0-\frac mk\right)e^{kt}$.
+(b) $m<kP_0$.
+(c) $m=kP_0$, $m>kP_0$.
+(d) Giảm.
+\Needspace{24\baselineskip}
+\bt{19} (a) Cá được đánh bắt với tốc độ $15$ con mỗi tuần.
+(b) Xem ý (d).
+(c) $P=250$, $P=750$.
+(d)
+\fig[.60]{94_19d}{(d) Trường hướng và các đường nghiệm trong bài 19.}
+$0<P_0<250$: $P\to0$;
+$P_0=250$: $P\to250$;
+$P_0>250$: $P\to750$.
+
+(e) $\displaystyle P(t)=\frac{250-750ke^{t/25}}{1-ke^{t/25}}$, trong đó $k=\frac1{11},-\frac19$.
+\fig[.54]{94_19e}{(e) Hai đường nghiệm trong bài 19.}
+\Needspace{24\baselineskip}
+\bt{21} (b)
+\fig[.58]{94_21}{(b) Trường hướng và các đường nghiệm trong bài 21.}
+$0<P_0<200$: $P\to0$;
+$P_0=200$: $P\to200$;
+$P_0>200$: $P\to1000$;
+$P=200$, $P=1000$.
+
+(c)
+\[P(t)=\frac{m(M-P_0)+M(P_0-m)e^{(M-m)(k/M)t}}{M-P_0+(P_0-m)e^{(M-m)(k/M)t}}.\]
+\bt{23} (a) $P(t)=P_0e^{(k/r)[\sin(rt-\phi)+\sin\phi]}$.
+(b) Không tồn tại.
+\Needspace{8\baselineskip}
+\subsection*{§9.5 — Phương trình tuyến tính}
+\noindent Bài tập trang 646.
+\bt{1} Không.
+\bt{3} Có; $\displaystyle\frac{du}{dt}+\frac{e^t}{\sqrt t}\,u=-\sqrt t$.
+\bt{5} $y=1+Ce^{-x}$.
+\bt{7} $y=x-1+Ce^{-x}$.
+\bt{9} $y=\frac23\sqrt x+C/x$.
+\bt{11} $y=x^2(\ln x+C)$.
+\bt{13} $y=\frac13t^{-3}(1+t^2)^{3/2}+Ct^{-3}$.
+\bt{15} $\displaystyle y=e^{-\sin x}\int xe^{\sin x}\,dx+Ce^{-\sin x}$.
+\bt{17} $y=x^2+3/x$.
+\bt{19} $y=\frac1x\ln x-\frac1x+\frac3{x^2}$.
+\bt{21} $u=-t^2+t^3$.
+\bt{23} $y=-x\cos x-x$.
+\Needspace{23\baselineskip}
+\bt{25} $\displaystyle y=\frac{(x-1)e^x+C}{x^2}$.
+\fig[.52]{95_25}{Họ đường nghiệm trong bài 25.}
+\bt{29} $\displaystyle y=\pm\left(Cx^4+\frac2{5x}\right)^{-1/2}$.
+\bt{31} (a) $I(t)=4-4e^{-5t}$.
+(b) $4-4e^{-1/2}\approx1.57$ A.
+\bt{33} $Q(t)=3(1-e^{-4t})$, $I(t)=12e^{-4t}$.
+\Needspace{18\baselineskip}
+\bt{35} $P(t)=M+Ce^{-kt}$.
+\fig[.48]{95_35}{Đồ thị $P(t)$ trong bài 35.}
+\bt{37} $y=\frac25(100+2t)-40{,}000(100+2t)^{-3/2}$; $0.2275$ kg/L.
+\bt{39} (b) $mg/c$.
+(c) $(mg/c)[t+(m/c)e^{-ct/m}]-m^2g/c^2$.
+\bt{41} (b) $\displaystyle P(t)=\frac M{1+MCe^{-kt}}$.
+\Needspace{10\baselineskip}
+\subsection*{§9.6 — Hệ vật săn mồi–con mồi}
+\noindent Bài tập trang 653.
+\bt{1} (a) $x$ là quần thể vật săn mồi, $y$ là quần thể con mồi; sự tăng trưởng chỉ bị hạn chế bởi vật săn mồi, và vật săn mồi chỉ ăn con mồi.
+
+(b) $x$ là quần thể con mồi, $y$ là quần thể vật săn mồi; sự tăng trưởng bị hạn chế bởi sức chứa của môi trường và bởi vật săn mồi, vốn chỉ ăn con mồi.
+\bt{3} (a) Cạnh tranh.
+
+(b) (i) $x=0$, $y=0$: cả hai quần thể đều bằng $0$.
+
+(ii) $x=0$, $y=400$: khi không có quần thể $x$, quần thể $y$ ổn định ở mức $400$.
+
+(iii) $x=125$, $y=0$: khi không có quần thể $y$, quần thể $x$ ổn định ở mức $125$.
+
+(iv) $x=50$, $y=300$: cả hai quần thể đều ổn định.
+\Needspace{24\baselineskip}
+\bt{5} (a) Quần thể thỏ ban đầu khoảng $300$, tăng lên $2400$, rồi giảm trở lại $300$. Quần thể cáo ban đầu là $100$, giảm xuống khoảng $20$, tăng lên khoảng $315$, giảm xuống $100$, và chu kỳ lại bắt đầu.
+
+(b)
+\fig[.65]{96_5}{(b) Quần thể thỏ $R$ và cáo $F$ theo thời gian.}
+\Needspace{23\baselineskip}
+\bt{7}
+\fig[.66]{96_7}{Quỹ đạo của hai quần thể trong bài 7; các trục lần lượt là loài 1 và loài 2.}
+\Needspace{20\baselineskip}
+\bt{9} (b)
+\fig[.58]{96_9}{(b) Quỹ đạo trong mặt phẳng $(R,W)$ của bài 9.}
+\Needspace{12\baselineskip}
+\bt{11} (a) Quần thể ổn định ở mức $5000$.
+
+(b) (i) $W=0$, $R=0$: cả hai quần thể đều bằng $0$.
+
+(ii) $W=0$, $R=5000$: khi không có sói, quần thể thỏ luôn bằng $5000$.
+
+(iii) $W=64$, $R=1000$: cả hai quần thể đều ổn định.
+
+(c) Các quần thể ổn định ở mức $1000$ con thỏ và $64$ con sói.
+
+(d)
+\fig[.65]{96_11}{(d) Quần thể thỏ $R$ và sói $W$ tiến tới trạng thái cân bằng.}
+\clearpage
+\subsection*{Ôn tập Chương 9}
+\noindent Trang 656.
+\subsubsection*{Trắc nghiệm Đúng–Sai}
+\bt{1} Đúng.
+\bt{3} Sai.
+\bt{5} Đúng.
+\bt{7} Sai.
+\bt{9} Đúng.
+\Needspace{22\baselineskip}
+\subsubsection*{Bài tập}
+\bt{1} (a)
+\fig[.60]{r_1}{(a) Trường hướng và các đường nghiệm trong bài 1.}
+(b) $0\le c\le4$; $y=0$, $y=2$, $y=4$.
+\Needspace{23\baselineskip}
+\bt{3} (a)
+\fig[.60]{r_3}{(a) Trường hướng và đường nghiệm trong bài 3.}
+$y(0.3)\approx0.8$.
+
+(b) $0.75676$.
+(c) $y=x$ và $y=-x$; có một cực đại địa phương hoặc một cực tiểu địa phương.
+\bt{5} $y=(\frac12x^2+C)e^{-\sin x}$.
+\bt{7} $y=\pm\sqrt{\ln(x^2+2x^{3/2}+C)}$.
+\bt{9} $r(t)=5e^{t-t^2}$.
+\bt{11} $y=\frac12x(\ln x)^2+2x$.
+\bt{13} $x=C-\frac12y^2$.
+\bt{15} (a) $\displaystyle P(t)=\frac{2000}{1+19e^{-0.1t}}$; $\approx560$.
+(b) $t=10\ln\frac{57}2\approx33.5$.
+\bt{17} (a) $L(t)=L_\infty-[L_\infty-L(0)]e^{-kt}$.
+(b) $L(t)=53-43e^{-0.2t}$.
+\bt{19} $15$ ngày.
+\bt{21} $k\ln h+h=(-R/V)t+C$.
+\Needspace{14\baselineskip}
+\bt{23} (a) Ổn định ở mức $200{,}000$.
+
+(b) (i) $x=0$, $y=0$: cả hai quần thể đều bằng $0$.
+
+(ii) $x=200{,}000$, $y=0$: khi không có chim, quần thể côn trùng luôn bằng $200{,}000$.
+
+(iii) $x=25{,}000$, $y=175$: cả hai quần thể đều ổn định.
+
+(c) Các quần thể ổn định ở mức $25{,}000$ côn trùng và $175$ con chim.
+
+(d)
+\fig[.66]{r_23}{(d) Quần thể côn trùng và chim theo thời gian.}
+\Needspace{15\baselineskip}
+\subsection*{Bài toán nâng cao — Problems Plus, Chương 9}
+\noindent Trang 659.
+\bt{1} $f(x)=\pm10e^x$.
+\bt{5} $y=x^{1/n}$.
+\bt{7} $20^\circ$C.
+\bt{9} (b) $\displaystyle f(x)=\frac{x^2-L^2}{4L}-\frac L2\ln\left(\frac xL\right)$.
+(c) Không.
+\bt{11} (a) $9.8$ h.
+(b) $31{,}900\pi$ $\mathrm{ft^2}$; $2000\pi$ $\mathrm{ft^2/h}$.
+(c) $5.1$ h.
+\bt{13} $x^2+(y-6)^2=25$.
+\bt{15} $y=K/x$, $K\ne0$.
+
+\end{document}
