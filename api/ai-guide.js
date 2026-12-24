@@ -78,7 +78,7 @@ export default async function handler(req, res) {
     problemContent = text(reference.statement, 100000);
     const referenceBlock = reference.block;
     const bookImages=reference.bookAssetKeys?.length?await readBookProblemImages(reference,session):[];
-    const academicContext = reference.educationLevel === 'university' ? `university mathematics${reference.courseName ? ': ' + reference.courseName : ''}; use rigorous definitions, domains and proofs appropriate to this course` : 'high-school Mathematical Olympiad';
+    const academicContext = reference.educationLevel === 'university' ? `university mathematics${reference.courseName ? ': ' + reference.courseName : ''}; use rigorous definitions, domains and proofs appropriate to this course` : reference.educationLevel==='ap' ? `Advanced Placement calculus (${reference.courseName || 'AP Calculus BC'})` : 'high-school Mathematical Olympiad';
     const common = `Exam: ${text(body.examTitle, 300)}\nProblem: ${text(body.problemId, 120)} - ${text(body.problemTitle, 500)}\nAcademic context: ${academicContext}\nTopic: ${text(reference.topic || body.topic, 200)}\nSTATEMENT:\n${problemContent}\n\n${referenceBlock}`;
     const mathFormat = 'In every guide field (including corrected fields), enclose each mathematical expression in $...$ or $$...$$. Preserve TeX delimiters and escape backslashes correctly in JSON. Keep multiline equations inside one display block. Use Markdown for prose only, without HTML.';
     // Existing saved guides can receive a diagram without replacing their proof.
