@@ -1,17 +1,17 @@
 /* Shared policy: account roles govern actions; education levels govern content. */
 (function(root) {
-  const levels = ['primary', 'lower_secondary', 'upper_secondary', 'university'];
+  const levels = ['primary', 'lower_secondary', 'upper_secondary', 'university', 'ap'];
   const labels = {
     primary: ['Tiểu học', 'Primary school'], lower_secondary: ['Trung học cơ sở', 'Lower secondary'],
-    upper_secondary: ['Trung học phổ thông', 'Upper secondary'], university: ['Đại học', 'University']
+    upper_secondary: ['Trung học phổ thông', 'Upper secondary'], university: ['Đại học', 'University'], ap: ['AP', 'AP']
   };
   const legacyLevels = ['lower_secondary', 'upper_secondary'];
   const modules = {
     danang: 'upper_secondary', mock: 'upper_secondary', tst: 'upper_secondary', vmo: 'upper_secondary',
     history: 'upper_secondary', olympic: 'upper_secondary', olympic30: 'upper_secondary', duyenhai: 'upper_secondary',
-    admission: 'lower_secondary', books: 'university', 'university-materials': 'university', primary: 'primary', university: 'university', support: 'shared', trends: 'upper_secondary'
+    admission: 'lower_secondary', books: 'university', ap: 'ap', 'university-materials': 'university', primary: 'primary', university: 'university', support: 'shared', trends: 'upper_secondary'
   };
-  function valid(value) { return Array.isArray(value) && value.length <= 4 && value.every(v => levels.includes(v)) && new Set(value).size === value.length; }
+  function valid(value) { return Array.isArray(value) && value.length <= levels.length && value.every(v => levels.includes(v)) && new Set(value).size === value.length; }
   function assigned(user) {
     if (user?.role === 'admin') return [...levels];
     return user && Object.hasOwn(user, 'educationLevels')
