@@ -991,5 +991,851 @@
         ]
       }
     ]
+  },
+  "bc2": {
+    "title": "AP Calculus BC — Đề mẫu 2",
+    "course": "AP Calculus BC",
+    "sourceFile": "AP-Calculus-BC-2.pdf",
+    "parts": [
+      {
+        "title": "Part A",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<p>$\\lim_{x\\to3}\\frac{x^2-x-6}{x^2-5x+6}$</p>\n<p>(A) $0$</p>\n<p>(B) $1$</p>\n<p>(C) $3$</p>\n<p>(D) $5$</p>\n<p>(E) Does not exist</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>$\\lim_{x\\to0}\\frac{\\sec x}{\\csc x}$</p>\n<p>(A) $0$</p>\n<p>(B) $1$</p>\n<p>(C) $2\\pi$</p>\n<p>(D) $\\infty$</p>\n<p>(E) Does not exist</p>"
+          },
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>$\\frac{d}{dx}\\left(\\frac{2x+3}{(x-4)^2}\\right)$</p>\n<p>(A) $\\frac{x-7}{(x-4)^3}$</p>\n<p>(B) $\\frac{-2x-14}{(x-4)^3}$</p>\n<p>(C) $\\frac{2x+14}{(x-4)^3}$</p>\n<p>(D) $\\frac{-2x-14}{(x-4)^4}$</p>\n<p>(E) $\\frac{x+14}{(x-4)^4}$</p>"
+          },
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>$\\lim_{x\\to0}\\frac{2\\sin3x}{3\\sin2x}$</p>\n<p>(A) $-1$</p>\n<p>(B) $0$</p>\n<p>(C) $1$</p>\n<p>(D) $\\infty$</p>\n<p>(E) Does not exist</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>What types of discontinuity does $f(x)=\\frac{x^2-7x-18}{x^2-12x+27}$ have?</p>\n<p>(A) Jump</p>\n<p>(B) Point</p>\n<p>(C) Essential</p>\n<p>(D) Jump and removable</p>\n<p>(E) Essential and removable</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<p>Find the fourth derivative of $f(x)=\\frac{x^4-4x^3+3x^2-4x}{x^3}$.</p>\n<p>(A) $\\frac{x^3-3x+8}{x^3}$</p>\n<p>(B) $\\frac{6x-24}{x^4}$</p>\n<p>(C) $\\frac{-18x+96}{x^5}$</p>\n<p>(D) $\\frac{x^3-12x^2+3x-4}{x^2}$</p>\n<p>(E) $\\frac{7x-480}{x^6}$</p>"
+          },
+          {
+            "number": 7,
+            "title": "Câu 7",
+            "content": "<p>$\\frac d{dx}(\\frac{\\sec5x}{5})$</p>\n<p>(A) $\\tan5x$</p>\n<p>(B) $\\sec5x$</p>\n<p>(C) $\\csc5x$</p>\n<p>(D) $\\sec5x\\tan5x$</p>\n<p>(E) $5\\sec5x\\tan5x$</p>"
+          },
+          {
+            "number": 8,
+            "title": "Câu 8",
+            "content": "<p>What is the volume formed by rotating the region between $y=6x^2-x$ and $y=x^2-6x$ about the $y$-axis?</p>\n<p>(A) $\\frac{70\\pi}{12}$</p>\n<p>(B) $5\\pi$</p>\n<p>(C) $\\frac{3\\pi}{2}$</p>\n<p>(D) $\\pi$</p>\n<p>(E) $\\frac{5\\pi}{6}$</p>"
+          },
+          {
+            "number": 9,
+            "title": "Câu 9",
+            "content": "<p>$\\int x^3\\ln(2x)\\,dx$</p>\n<p>(A) $\\frac{x^4}{16}(4\\ln(2x)-1)+C$</p>\n<p>(B) $\\frac{x^4}{4}(\\ln(2x)+1)+C$</p>\n<p>(C) $x^4(\\ln(2x)-1)+C$</p>\n<p>(D) $\\frac{x^4}{4}(\\ln(2x)-1)+C$</p>\n<p>(E) $\\frac{x^4}{16}(4\\ln(2x)+1)+C$</p>"
+          },
+          {
+            "number": 10,
+            "title": "Câu 10",
+            "content": "<p>$\\int\\frac{x+10}{2x^2-5x-3}\\,dx$</p>\n<p>(A) $3\\ln\\lvert x+3\\rvert-\\frac12\\ln\\lvert2x-1\\rvert+C$</p>\n<p>(B) $\\ln\\lvert x+3\\rvert-3\\ln\\lvert2x-1\\rvert+C$</p>\n<p>(C) $\\ln\\lvert x+3\\rvert-\\frac32\\ln\\lvert2x-1\\rvert+C$</p>\n<p>(D) $3\\ln\\lvert x+3\\rvert+\\frac32\\ln\\lvert2x-1\\rvert+C$</p>\n<p>(E) $-\\ln\\lvert x+3\\rvert+\\frac32\\ln\\lvert2x-1\\rvert+C$</p>"
+          },
+          {
+            "number": 11,
+            "title": "Câu 11",
+            "content": "<table><thead><tr><th>$x$</th><th>−2</th><th>−1</th><th>0</th><th>1</th><th>2</th></tr></thead><tbody><tr><th>$f''(x)$</th><td>4</td><td>1</td><td>0</td><td>−2</td><td>3</td></tr></tbody></table>\n<p>The table gives selected values of the second derivative of a polynomial $f$. Which statement could be false?</p>\n<p>(A) The graph changes concavity on $(-2,1)$.</p>\n<p>(B) There is an inflection point at $x=0$.</p>\n<p>(C) There is an inflection point at $x=1.5$.</p>\n<p>(D) The graph is concave down at $x=1$.</p>\n<p>(E) The graph changes concavity on $(1,2)$.</p>"
+          },
+          {
+            "number": 12,
+            "title": "Câu 12",
+            "content": "<p>If $y=\\sqrt[3]{\\frac{(x+2)^2(x-4)^3}{x^3-1}}$, find $\\frac{dy}{dx}$.</p>\n<p>(A) $y(\\frac2{3(x+2)}+\\frac1{x-4}-\\frac{x^2}{x^3-1})$</p>\n<p>(B) $y(\\frac2{x+2}+\\frac3{x-4}-\\frac{3x^2}{x^3-1})$</p>\n<p>(C) $y(\\frac2{3(x+2)}-\\frac1{x-4}-\\frac{x^2}{x^3-1})$</p>\n<p>(D) $y(\\frac2{3(x+2)}-\\frac1{x-4}+\\frac{x^2}{x^3-1})$</p>\n<p>(E) $y(\\frac2{x+2}-\\frac3{x-4}+\\frac{3x^2}{x^3-1})$</p>"
+          },
+          {
+            "number": 13,
+            "title": "Câu 13",
+            "content": "<p>If $y=x^3+3x^2+5$, find $\\frac{dy}{dx}$.</p>\n<p>(A) $3x^3+6x^2+5$</p>\n<p>(B) $3x^2+6x$</p>\n<p>(C) $\\frac{x^4}4+x^3+5x$</p>\n<p>(D) $15x^5$</p>\n<p>(E) $3x^2+6x+5$</p>"
+          },
+          {
+            "number": 14,
+            "title": "Câu 14",
+            "content": "<p>If $f(x)=\\frac{x^3+2x-1}{x^2+x}$, find $f'(x)$.</p>\n<p>(A) $\\frac{(x^2+x)(3x^2+2)-(x^3+2x-1)(2x+1)}{x^2+x}$</p>\n<p>(B) $\\frac{(x^2+x)(3x+2)-(x^3+2x-1)(2x+1)}{(x^2+x)^2}$</p>\n<p>(C) $\\frac{(x^2+x)(3x^2+2)-(x^3+2x-1)(2x+1)}{(x^2+x)^2}$</p>\n<p>(D) $\\frac{(x^2+x)(3x^2+2)-2x(x^3+2x-1)}{(x^2+x)^2}$</p>\n<p>(E) $\\frac{(x^2+x)(3x^2+2)+(x^3+2x-1)(2x+1)}{(x^2+x)^2}$</p>"
+          },
+          {
+            "number": 15,
+            "title": "Câu 15",
+            "content": "<p>If $f(x)=2\\sin(\\cos x)$, find $f'(x)$.</p>\n<p>(A) $-2\\sin x\\cos(\\cos x)$</p>\n<p>(B) $-2\\cos x\\sin(\\sin x)$</p>\n<p>(C) $2\\sin x\\cos x$</p>\n<p>(D) $-2\\sin x\\cos x$</p>\n<p>(E) $2\\sin x\\cos(\\cos x)$</p>"
+          },
+          {
+            "number": 16,
+            "title": "Câu 16",
+            "content": "<p>Find $\\frac{dy}{dx}$ if $x^3+3x^2y+3xy^2+y^3=27$.</p>\n<p>(A) $27$</p>\n<p>(B) $\\frac{3x^2+3y^2}{6x}$</p>\n<p>(C) $1$</p>\n<p>(D) $\\frac{-3x^2-3y^2}{6x}$</p>\n<p>(E) $-1$</p>"
+          },
+          {
+            "number": 17,
+            "title": "Câu 17",
+            "content": "<p>Water fills a conical cup at $\\frac23\\pi$ cubic inches per second. The cup is $18$ inches tall with radius $6$ inches. How fast does the water level rise at depth $6$ inches?</p>\n<p>(A) $\\frac16$ in/s</p>\n<p>(B) $6$ in/s</p>\n<p>(C) $\\frac14$ in/s</p>\n<p>(D) $\\frac83$ in/s</p>\n<p>(E) $\\frac1{12}$ in/s</p>"
+          },
+          {
+            "number": 18,
+            "title": "Câu 18",
+            "content": "<p>Find the derivative of $\\log_8((x^2+2)^3)$.</p>\n<p>(A) $\\frac{6x}{(x^2+2)^3\\ln8}$</p>\n<p>(B) $\\frac{6x}{(x^2+2)\\ln8}$</p>\n<p>(C) $\\frac{6x(x^2+2)^3}{\\ln8}$</p>\n<p>(D) $\\frac6{(x^2+2)\\ln8}$</p>\n<p>(E) $\\frac{6x\\ln8}{x^2+2}$</p>"
+          },
+          {
+            "number": 19,
+            "title": "Câu 19",
+            "content": "<p>What curve is represented by $x=\\cos^2t$ and $y=\\sin^2t$?</p>\n<p>(A) $y=x+1$</p>\n<p>(B) $y=-x+1$</p>\n<p>(C) $y=-x-1$</p>\n<p>(D) $y=x-1$</p>\n<p>(E) $y=x$</p>"
+          },
+          {
+            "number": 20,
+            "title": "Câu 20",
+            "content": "<p>For $x(t)=t^3-18t^2-84t+11$, $t\\ge0$, when is speed increasing?</p>\n<p>(A) $0\\le t&lt;14$</p>\n<p>(B) $0\\le t&lt;6$ and $t&gt;14$</p>\n<p>(C) $0\\le t&lt;6$</p>\n<p>(D) $t&gt;6$</p>\n<p>(E) $6&lt;t&lt;14$</p>"
+          },
+          {
+            "number": 21,
+            "title": "Câu 21",
+            "content": "<p>Find the derivative of $f(x)=e^{\\sin^2x}$.</p>\n<p>(A) $2e^{\\sin^2x}\\sin x\\cos x$</p>\n<p>(B) $e^{\\sin^2x}$</p>\n<p>(C) $e^{\\sin^2x}\\sin^2x$</p>\n<p>(D) $2e^{\\sin^2x}\\sin x$</p>\n<p>(E) $e^{\\sin^2x}\\sin x\\cos x$</p>"
+          },
+          {
+            "number": 22,
+            "title": "Câu 22",
+            "content": "<table><thead><tr><th>$x$</th><th>0</th><th>2</th><th>6</th><th>7</th><th>9</th><th>12</th><th>16</th></tr></thead><tbody><tr><th>$f(x)$</th><td>1</td><td>3</td><td>7</td><td>5</td><td>3</td><td>6</td><td>9</td></tr></tbody></table>\n<p>Use a left Riemann sum on the six subintervals indicated in the table to approximate $\\int_0^{16}f(x)\\,dx$.</p>\n<p>(A) $63$</p>\n<p>(B) $99$</p>\n<p>(C) $40$</p>\n<p>(D) $64$</p>\n<p>(E) $100$</p>"
+          },
+          {
+            "number": 23,
+            "title": "Câu 23",
+            "content": "<p>$\\int\\frac{18x^2+9}{3x^3+x}\\,dx$</p>\n<p>(A) $2\\ln\\lvert x^2+1\\rvert+C$</p>\n<p>(B) $\\frac12\\ln\\lvert3x^3+x\\rvert+C$</p>\n<p>(C) $\\ln\\lvert3x^3+x\\rvert+C$</p>\n<p>(D) $\\ln\\lvert x^2+1\\rvert+C$</p>\n<p>(E) $2\\ln\\lvert3x^3+x\\rvert+C$</p>"
+          },
+          {
+            "number": 24,
+            "title": "Câu 24",
+            "content": "<p>$\\int e^x\\sin x\\,dx$</p>\n<p>(A) $\\frac{e^x\\sin x-e^x\\cos x}2+C$</p>\n<p>(B) $\\frac{e^x\\sin x+e^x\\cos x}2+C$</p>\n<p>(C) $e^x\\sin x-e^x\\cos x+C$</p>\n<p>(D) $e^x\\cos x-e^x\\sin x+C$</p>\n<p>(E) $\\frac{e^x\\cos x-e^x\\sin x}2+C$</p>"
+          },
+          {
+            "number": 25,
+            "title": "Câu 25",
+            "content": "<p>Which integrals converge? I. $\\int_0^\\infty\\frac{dx}{1+x^2}$. II. $\\int_0^\\infty\\frac{dx}{\\sqrt{1-x^2}}$. III. $\\int_1^\\infty\\frac{dx}{x}$.</p>\n<p>(A) I</p>\n<p>(B) II</p>\n<p>(C) III</p>\n<p>(D) I and II</p>\n<p>(E) I, II, and III</p>"
+          },
+          {
+            "number": 26,
+            "title": "Câu 26",
+            "content": "<p>Find the area enclosed by $r=5+2\\cos\\theta$.</p>\n<p>(A) $23\\pi$</p>\n<p>(B) $24\\pi$</p>\n<p>(C) $25\\pi$</p>\n<p>(D) $26\\pi$</p>\n<p>(E) $27\\pi$</p>"
+          },
+          {
+            "number": 27,
+            "title": "Câu 27",
+            "content": "<p>If $\\frac{dy}{dx}=\\frac{\\cos x}{y^2}$ and $y(0)=-1$, what is the equation of the curve?</p>\n<p>(A) $y^3=3\\sin x-1$</p>\n<p>(B) $y^3=3\\cos x-1$</p>\n<p>(C) $y=\\sin x-1$</p>\n<p>(D) $y=3\\sin x+1$</p>\n<p>(E) $y=\\sin x$</p>"
+          },
+          {
+            "number": 28,
+            "title": "Câu 28",
+            "content": "<p>Which series converge? I. $\\sum_{n=1}^\\infty 2(\\frac13)^{n-1}$. II. $\\sum_{n=1}^\\infty\\frac n{3^n}$. III. $\\sum_{n=1}^\\infty\\frac{6n^2}{n^3+1}$.</p>\n<p>(A) I</p>\n<p>(B) II</p>\n<p>(C) III</p>\n<p>(D) I and II</p>\n<p>(E) I and III</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part B",
+        "exercises": [
+          {
+            "number": 29,
+            "title": "Câu 29",
+            "content": "<p>A spherical balloon loses air at $-24\\pi$ cubic inches per second. How fast is its surface area shrinking when its volume is $2$ inches (as stated in the source)?</p>\n<p>(A) $-20\\pi$ in²/s</p>\n<p>(B) $-24\\pi$ in²/s</p>\n<p>(C) $-48\\pi$ in²/s</p>\n<p>(D) $-12\\pi$ in²/s</p>\n<p>(E) $-60\\pi$ in²/s</p>"
+          },
+          {
+            "number": 30,
+            "title": "Câu 30",
+            "content": "<p>Find $\\lim_{x\\to0}\\frac{(3+2x)^{3/2}-7x}{2x^2}$.</p>\n<p>(A) $\\frac{\\sqrt3}4$</p>\n<p>(B) $\\frac{4\\sqrt3}3$</p>\n<p>(C) $\\frac34$</p>\n<p>(D) $\\frac14$</p>\n<p>(E) $\\frac13$</p>"
+          },
+          {
+            "number": 31,
+            "title": "Câu 31",
+            "content": "<p>When are the velocity components equal for $x=\\frac52t^2+6$ and $y=2t^3-t^2+t$?</p>\n<p>(A) $t=-1$</p>\n<p>(B) $t=2$</p>\n<p>(C) $t=\\frac16$</p>\n<p>(D) $t=6$</p>\n<p>(E) $t=-2$</p>"
+          },
+          {
+            "number": 32,
+            "title": "Câu 32",
+            "content": "<p>Find the derivative of $x^2+3x^2y+3xy^2+y^3=2$ at $(3,2)$.</p>\n<p>(A) $7$</p>\n<p>(B) $\\frac{19}{25}$</p>\n<p>(C) $\\frac{75}{54}$</p>\n<p>(D) $-\\frac{18}{25}$</p>\n<p>(E) $-\\frac{25}{18}$</p>"
+          },
+          {
+            "number": 33,
+            "title": "Câu 33",
+            "content": "<p>A cyclist is in the woods $50$ m from the nearest point on the road. His house is $1500$ m along the road from that point. He rides at $3$ m/s in the woods and $5$ m/s on the road. How far from his house should he reach the road to minimize travel time?</p>\n<p>(A) $37.5$ m</p>\n<p>(B) $1500$ m</p>\n<p>(C) $300.5$ m</p>\n<p>(D) $1200$ m</p>\n<p>(E) $1462.5$ m</p>"
+          },
+          {
+            "number": 34,
+            "title": "Câu 34",
+            "content": "<p>A shoe company's profit (millions of dollars) is $P=2x^3-105x^2+1500x-1200$, where $x$ is thousands of pairs sold and $0\\le x\\le50$. Optimize the profit.</p>\n<p>(A) 5.3 billion dollars</p>\n<p>(B) 61.3 billion dollars</p>\n<p>(C) 1.925 billion dollars</p>\n<p>(D) 1.2 billion dollars</p>\n<p>(E) 65 billion dollars</p>"
+          },
+          {
+            "number": 35,
+            "title": "Câu 35",
+            "content": "<p>If $f(x)=x^4$ has average value $5$ on $[0,k]$, find $k$.</p>\n<p>(A) $5$</p>\n<p>(B) $\\sqrt5$</p>\n<p>(C) $1$</p>\n<p>(D) $\\sqrt3$</p>\n<p>(E) $\\sqrt2$</p>"
+          },
+          {
+            "number": 36,
+            "title": "Câu 36",
+            "content": "<p>$\\int3x(7^{3x^2+2})\\,dx$</p>\n<p>(A) $\\frac{49\\cdot343^{x^2}}{\\ln49}+C$</p>\n<p>(B) $\\frac{343^{x^2}}{2\\ln7}+C$</p>\n<p>(C) $\\frac{49^{x^2}}{\\ln49}+C$</p>\n<p>(D) $\\frac{49\\cdot343^{x^2}}{\\ln7}+C$</p>\n<p>(E) $\\frac{7^{3x^2+2}}{\\ln7}+C$</p>"
+          },
+          {
+            "number": 37,
+            "title": "Câu 37",
+            "content": "<p>A rectangle has one side on the $x$-axis and its upper vertices on $y=\\cos x+1$. Find the minimum area between the rectangle and the curve on $[-\\pi,\\pi]$.</p>\n<p>(A) $6.283$</p>\n<p>(B) $2.988$</p>\n<p>(C) $1.307$</p>\n<p>(D) $3.296$</p>\n<p>(E) $5.022$</p>"
+          },
+          {
+            "number": 38,
+            "title": "Câu 38",
+            "content": "<p>$\\int\\frac{dx}{x^2+6x+10}$</p>\n<p>(A) $\\cot^{-1}(x+3)+C$</p>\n<p>(B) $\\sin^{-1}(x+3)+C$</p>\n<p>(C) $\\sec^{-1}(x+3)+C$</p>\n<p>(D) $\\tan^{-1}(x+3)+C$</p>\n<p>(E) $\\cos^{-1}(x+3)+C$</p>"
+          },
+          {
+            "number": 39,
+            "title": "Câu 39",
+            "content": "<p>If $x(t)=2t^2-3t+1$, how far does the particle travel from $t=0$ to $t=4$?</p>\n<p>(A) $20$</p>\n<p>(B) $21$</p>\n<p>(C) $\\frac{169}8$</p>\n<p>(D) $22$</p>\n<p>(E) $\\frac{89}4$</p>"
+          },
+          {
+            "number": 40,
+            "title": "Câu 40",
+            "content": "<table><thead><tr><th>$x$</th><th>0</th><th>1</th><th>3</th><th>7</th><th>8</th><th>10</th><th>13</th><th>15</th></tr></thead><tbody><tr><th>$f(x)$</th><td>2</td><td>6</td><td>3</td><td>4</td><td>8</td><td>9</td><td>12</td><td>13</td></tr></tbody></table>\n<p>Use the values in the table and a left Riemann sum to approximate the area under $f$.</p>\n<p>(A) $46$</p>\n<p>(B) $57$</p>\n<p>(C) $116$</p>\n<p>(D) $207$</p>\n<p>(E) $253$</p>"
+          },
+          {
+            "number": 41,
+            "title": "Câu 41",
+            "content": "<p>Find the length of $y=\\frac13(x^2-2)^{3/2}$ from $x=0$ to $x=4$.</p>\n<p>(A) $12$</p>\n<p>(B) $16$</p>\n<p>(C) $\\frac{64}3-4$</p>\n<p>(D) $\\frac{64}3$</p>\n<p>(E) $\\frac{64}3+4$</p>"
+          },
+          {
+            "number": 42,
+            "title": "Câu 42",
+            "content": "<p>Find $\\frac{d}{dx}\\int_1^x(t-t^4)\\,dt$.</p>\n<p>(A) $x-x^4+1$</p>\n<p>(B) $x^4-x+1$</p>\n<p>(C) $x^4-x$</p>\n<p>(D) $x-x^4-1$</p>\n<p>(E) $x-x^4$</p>"
+          },
+          {
+            "number": 43,
+            "title": "Câu 43",
+            "content": "<p>A cylindrical pool of radius $4$ feet is filling at $96\\pi$ cubic feet per hour. How fast is the height changing?</p>\n<p>(A) $3$ ft/h</p>\n<p>(B) $4$ ft/h</p>\n<p>(C) $5$ ft/h</p>\n<p>(D) $6$ ft/h</p>\n<p>(E) $7$ ft/h</p>"
+          },
+          {
+            "number": 44,
+            "title": "Câu 44",
+            "content": "<p>A child on a trampoline rises at $10$ ft/min. The mother watches from a patio $40$ ft away. How fast, in radians per second, is the angle of elevation increasing when the child is $30$ ft in the air?</p>\n<p>(A) $\\frac1{70}$ rad/s</p>\n<p>(B) $\\frac1{375}$ rad/s</p>\n<p>(C) $\\frac1{13}$ rad/s</p>\n<p>(D) $\\frac1{180}$ rad/s</p>\n<p>(E) $\\frac13$ rad/s</p>"
+          },
+          {
+            "number": 45,
+            "title": "Câu 45",
+            "content": "<p>Find the derivative of $y=\\frac{\\ln(2x^3)}{e^{2x}}$.</p>\n<p>(A) $\\frac{3+2\\ln(2x^3)}{e^{2x}}$</p>\n<p>(B) $\\frac{3-2\\ln(2x^3)}{e^{2x}}$</p>\n<p>(C) $\\frac3{xe^{2x}}-\\frac{2\\ln(2x^3)}{e^{2x}}$</p>\n<p>(D) $\\frac3{xe^{2x}}+\\frac{2\\ln(2x^3)}{e^{2x}}$</p>\n<p>(E) $\\frac{3+\\ln(4x^9)}{e^{2x}}$</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part A",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<p>Let $f'(x)=-x(1+f(x))$ and $f(0)=5$.</p>\n<p>(a) Use Euler's method with step size $0.25$ to approximate $f(1)$.</p>\n<p>(b) Find the exact value of $f(x)$ when $x=1$.</p>\n<p>(c) Evaluate $\\int_0^x -t(1+f(t))\\,dt$.</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>Let $R$ be bounded by $y=x^2-x-6$, $y=x^3-2x^2-5x+6$, $x=-2$, and $x=2$.</p>\n<p>(a) Find the area of $R$.</p>\n<p>(b) Find the area of the part of $R$ above $y=0$.</p>\n<p>(c) Find the volume of the solid with base $R$ and equilateral-triangular cross sections perpendicular to the $x$-axis.</p>\n<p>(d) Find the volume generated by revolving $R$ about $x=-3$.</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part B",
+        "exercises": [
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>Let $f'(x)=(2x+6)e^{-x}$ and $f(2)=15$.</p>\n<p>(a) Classify the critical point at $x=-3$ as a relative maximum, a relative minimum, or neither. Justify.</p>\n<p>(b) On what interval, if any, is $f$ both increasing and concave down? Explain.</p>\n<p>(c) Find $f(5)$.</p>"
+          },
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>Consider $x^3-2x^2y+3xy^2-4y^3=10$.</p>\n<p>(a) Write an expression for the slope at any point.</p>\n<p>(b) Find the normal line at the point where $x=1$.</p>\n<p>(c) Find $\\frac{d^2y}{dx^2}$ at $x=1$.</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>Let $f(x)=\\sin x$.</p>\n<p>(a) Find the sixth-degree Maclaurin polynomial.</p>\n<p>(b) Use it to estimate $\\sin(0.2)$.</p>\n<p>(c) Estimate the remainder.</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<p>For $t\\ge0$, particle A has $x=2t-3$, $y=(2t+1)^2$ and particle B has $x=t-1$, $y=t+23$.</p>\n<p>(a) Find both velocity vectors at $t=3$.</p>\n<p>(b) Set up an integral for the distance traveled by A from $t=3$ to $t=5$ without evaluating it.</p>\n<p>(c) At what time do the particles collide? Justify.</p>"
+          }
+        ]
+      }
+    ]
+  },
+  "pr2": {
+    "title": "The Princeton Review — AP Calculus BC Practice Test 1",
+    "course": "AP Calculus BC",
+    "sourceFile": "BC Princeton Review exam 02.pdf",
+    "parts": [
+      {
+        "title": "Part A",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<p>If $7=xy-e^{xy}$, find $\\frac{dy}{dx}$.</p>\n<p>(A) $x-e^y$</p>\n<p>(B) $y-e^x$</p>\n<p>(C) $\\frac{ye^{xy}+y}{x-xe^{xy}}$</p>\n<p>(D) $-\\frac yx$</p>\n<p>(E) $\\frac{ye^{xy}+y}{x+xe^{xy}}$</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>Find the volume generated by revolving the region between $y=e^x$ and $y=0$ from $x=1$ to $x=2$ around the $x$-axis.</p>\n<p>(A) $2\\pi(e^4-e^2)$</p>\n<p>(B) $\\frac\\pi2(e^4-e^2)$</p>\n<p>(C) $\\frac\\pi2(e^2-e)$</p>\n<p>(D) $2\\pi(e^2-e)$</p>\n<p>(E) $2\\pi e^2$</p>"
+          },
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>$\\int\\frac{x-18}{(x+3)(x-4)}\\,dx$</p>\n<p>(A) $\\int\\frac5{(x+3)(x-4)}\\,dx$</p>\n<p>(B) $\\int\\frac1{(x+3)(x-4)}\\,dx$</p>\n<p>(C) $\\int\\frac3{x+3}\\,dx+\\int\\frac2{x-4}\\,dx$</p>\n<p>(D) $\\int\\frac{15}{x+3}\\,dx-\\int\\frac{14}{x-4}\\,dx$</p>\n<p>(E) $\\int\\frac3{x+3}\\,dx-\\int\\frac2{x-4}\\,dx$</p>"
+          },
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>If $y=5x^2+4x$ and $x=\\ln t$, find $\\frac{dy}{dt}$.</p>\n<p>(A) $\\frac{10}t+4$</p>\n<p>(B) $10t\\ln t+4t$</p>\n<p>(C) $\\frac{10\\ln t+4}{t}$</p>\n<p>(D) $\\frac5{t^2}+\\frac4t$</p>\n<p>(E) $10\\ln t+\\frac4t$</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>$\\int_0^{\\pi/2}\\sin^5x\\cos x\\,dx$</p>\n<p>(A) $\\frac16$</p>\n<p>(B) $-\\frac16$</p>\n<p>(C) $0$</p>\n<p>(D) $-6$</p>\n<p>(E) $6$</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<p>Find the $x$-intercept of the tangent to $y=x^3-4x+8$ at $(2,8)$.</p>\n<p>(A) $(-1,0)$</p>\n<p>(B) $(1,0)$</p>\n<p>(C) $(0,-8)$</p>\n<p>(D) $(0,8)$</p>\n<p>(E) $(8,0)$</p>"
+          },
+          {
+            "number": 7,
+            "title": "Câu 7",
+            "content": "<p>What type of curve is $x=3\\sin t$, $y=2\\cos t$?</p>\n<p>(A) Circle</p>\n<p>(B) Ellipse</p>\n<p>(C) Hyperbola</p>\n<p>(D) Parabola</p>\n<p>(E) Line</p>"
+          },
+          {
+            "number": 8,
+            "title": "Câu 8",
+            "content": "<p>$\\int\\frac{dx}{\\sqrt{4-9x^2}}$</p>\n<p>(A) $\\frac16\\sin^{-1}(\\frac{3x}2)+C$</p>\n<p>(B) $\\frac12\\sin^{-1}(\\frac{3x}2)+C$</p>\n<p>(C) $6\\sin^{-1}(\\frac{3x}2)+C$</p>\n<p>(D) $3\\sin^{-1}(\\frac{3x}2)+C$</p>\n<p>(E) $\\frac13\\sin^{-1}(\\frac{3x}2)+C$</p>"
+          },
+          {
+            "number": 9,
+            "title": "Câu 9",
+            "content": "<p>$\\lim_{x\\to\\infty}4x\\sin(\\frac1x)$</p>\n<p>(A) $0$</p>\n<p>(B) $2$</p>\n<p>(C) $4$</p>\n<p>(D) $4\\pi$</p>\n<p>(E) Nonexistent</p>"
+          },
+          {
+            "number": 10,
+            "title": "Câu 10",
+            "content": "<p>A particle has $x(t)=e^{\\cos(2t)}$ for $0\\le t\\le\\pi$. For which values is $x'(t)=0$? I. $t=0$. II. $t=\\frac\\pi2$. III. $t=\\pi$.</p>\n<p>(A) I only</p>\n<p>(B) II only</p>\n<p>(C) I and III only</p>\n<p>(D) I and II only</p>\n<p>(E) I, II, and III</p>"
+          },
+          {
+            "number": 11,
+            "title": "Câu 11",
+            "content": "<p>$\\lim_{h\\to0}\\frac{\\sec(\\pi+h)-\\sec\\pi}{h}$</p>\n<p>(A) $-1$</p>\n<p>(B) $0$</p>\n<p>(C) $\\frac1{\\sqrt2}$</p>\n<p>(D) $1$</p>\n<p>(E) $\\sqrt2$</p>"
+          },
+          {
+            "number": 12,
+            "title": "Câu 12",
+            "content": "<p>Use differentials to approximate the change in volume, in cubic centimeters, when the side of a cube decreases from $8$ to $7.99$ cm.</p>\n<p>(A) $-19.2$</p>\n<p>(B) $-15.36$</p>\n<p>(C) $-1.92$</p>\n<p>(D) $-0.01$</p>\n<p>(E) $-0.0001$</p>"
+          },
+          {
+            "number": 13,
+            "title": "Câu 13",
+            "content": "<p>The source asks for the radius of convergence of $\\sum_{n=1}^{\\infty}\\frac{a^n}{(x+2)^n}$, $a&gt;0$, with the following interval choices.</p>\n<p>(A) $(a-2)\\le x\\le(a+2)$</p>\n<p>(B) $(a-2)&lt;x&lt;(a+2)$</p>\n<p>(C) $(-a-2)&gt;x&gt;(a-2)$</p>\n<p>(D) $(a-2)&gt;x&gt;(-a-2)$</p>\n<p>(E) $(a-2)\\le x\\le(-a-2)$</p>"
+          },
+          {
+            "number": 14,
+            "title": "Câu 14",
+            "content": "<p>$\\int_0^1\\sin^{-1}(x)\\,dx$</p>\n<p>(A) $0$</p>\n<p>(B) $\\frac{\\pi+2}2$</p>\n<p>(C) $\\frac{\\pi-2}2$</p>\n<p>(D) $\\frac\\pi2$</p>\n<p>(E) $-\\frac\\pi2$</p>"
+          },
+          {
+            "number": 15,
+            "title": "Câu 15",
+            "content": "<p>Find the equation of the normal to $y=\\sqrt{\\frac{5-x^2}{5+x^2}}$ at $x=2$.</p>\n<p>(A) $81x-60y=142$</p>\n<p>(B) $81x+60y=182$</p>\n<p>(C) $20x+27y=49$</p>\n<p>(D) $20x+27y=31$</p>\n<p>(E) $81x-60y=182$</p>"
+          },
+          {
+            "number": 16,
+            "title": "Câu 16",
+            "content": "<p>If $c$ satisfies the Mean Value Theorem for $f(x)=2\\sin x$ on $[0,\\pi]$, what could $c$ be?</p>\n<p>(A) $0$</p>\n<p>(B) $\\frac\\pi4$</p>\n<p>(C) $\\frac\\pi2$</p>\n<p>(D) $\\pi$</p>\n<p>(E) There is no such $c$ on $[0,\\pi]$.</p>"
+          },
+          {
+            "number": 17,
+            "title": "Câu 17",
+            "content": "<p>Find the average value of $f(x)=x\\ln x$ on $[1,e]$.</p>\n<p>(A) $\\frac{e^2+1}4$</p>\n<p>(B) $\\frac{e^2+1}{4(e+1)}$</p>\n<p>(C) $\\frac{e+1}4$</p>\n<p>(D) $\\frac{e^2+1}{4(e-1)}$</p>\n<p>(E) $\\frac{3e^2+1}{4(e-1)}$</p>"
+          },
+          {
+            "number": 18,
+            "title": "Câu 18",
+            "content": "<p>A $17$-foot ladder slides down a wall at $-5$ ft/s. When its top is $8$ feet above the ground, how fast is its foot moving away from the wall?</p>\n<p>(A) $\\frac{75}8$</p>\n<p>(B) $\\frac83$</p>\n<p>(C) $\\frac38$</p>\n<p>(D) $-16$</p>\n<p>(E) $-\\frac{75}3$</p>"
+          },
+          {
+            "number": 19,
+            "title": "Câu 19",
+            "content": "<p>If $\\frac{dy}{dx}=3y\\cos x$ and $y(0)=8$, find $y$.</p>\n<p>(A) $8e^{3\\sin x}$</p>\n<p>(B) $8e^{3\\cos x}$</p>\n<p>(C) $8e^{3\\sin x}+3$</p>\n<p>(D) $3\\frac{y^2}2\\cos x+8$</p>\n<p>(E) $3\\frac{y^2}2\\sin x+8$</p>"
+          },
+          {
+            "number": 20,
+            "title": "Câu 20",
+            "content": "<p>Find the length of $x=3t$, $y=2t^2$ from $t=0$ to $t=9$.</p>\n<p>(A) $\\int_0^9\\sqrt{9t^2+4t^4}\\,dt$</p>\n<p>(B) $\\int_0^{162}\\sqrt{9-16t^2}\\,dt$</p>\n<p>(C) $\\int_0^{162}\\sqrt{9+16t^2}\\,dt$</p>\n<p>(D) $\\int_0^3\\sqrt{9-16t^2}\\,dt$</p>\n<p>(E) $\\int_0^9\\sqrt{9+16t^2}\\,dt$</p>"
+          },
+          {
+            "number": 21,
+            "title": "Câu 21",
+            "content": "<p>A particle has position vector $(e^{t^2},e^{-t^3})$ for $t&gt;0$. Find its velocity vector at $t=3$.</p>\n<p>(A) $(\\ln6,\\ln(-27))$</p>\n<p>(B) $(\\ln9,\\ln(-27))$</p>\n<p>(C) $(e^9,e^{-27})$</p>\n<p>(D) $(6e^9,-27e^{-27})$</p>\n<p>(E) $(9e^9,-27e^{-27})$</p>"
+          },
+          {
+            "number": 22,
+            "title": "Câu 22",
+            "content": "<p>Where does $f(x)=\\sqrt{11+x^2}$ have a point of inflection?</p>\n<p>(A) $(0,\\sqrt{11})$</p>\n<p>(B) $(-\\sqrt{11},0)$</p>\n<p>(C) $(0,-\\sqrt{11})$</p>\n<p>(D) $(\\sqrt{\\frac{11}2},\\sqrt{\\frac{33}2})$</p>\n<p>(E) There is no point of inflection.</p>"
+          },
+          {
+            "number": 23,
+            "title": "Câu 23",
+            "content": "<p>Find the volume generated by revolving the region between $y=\\sin x$ and the $x$-axis for $0\\le x\\le\\pi$ about the $y$-axis.</p>\n<p>(A) $\\pi^2$</p>\n<p>(B) $2\\pi^2$</p>\n<p>(C) $4\\pi^2$</p>\n<p>(D) $2$</p>\n<p>(E) $4$</p>"
+          },
+          {
+            "number": 24,
+            "title": "Câu 24",
+            "content": "<p>$\\int_{2/\\pi}^{\\infty}\\frac{\\sin(1/t)}{t^2}\\,dt$</p>\n<p>(A) $1$</p>\n<p>(B) $0$</p>\n<p>(C) $-1$</p>\n<p>(D) $2$</p>\n<p>(E) Undefined</p>"
+          },
+          {
+            "number": 25,
+            "title": "Câu 25",
+            "content": "<p>A rectangle with base on the $x$-axis is inscribed below $y=4-x^2$. Which value of $x$ maximizes the area?</p>\n<p>(A) $0$</p>\n<p>(B) $\\frac2{\\sqrt3}$</p>\n<p>(C) $\\frac23$</p>\n<p>(D) $\\frac43$</p>\n<p>(E) $\\frac{\\sqrt3}2$</p>"
+          },
+          {
+            "number": 26,
+            "title": "Câu 26",
+            "content": "<p>$\\int\\frac{dx}{\\sqrt{9-x^2}}$</p>\n<p>(A) $\\sin^{-1}(3x)+C$</p>\n<p>(B) $\\ln\\lvert x+\\sqrt{9-x^2}\\rvert+C$</p>\n<p>(C) $\\frac13\\sin^{-1}x+C$</p>\n<p>(D) $\\sin^{-1}(\\frac x3)+C$</p>\n<p>(E) $\\frac13\\ln\\lvert x+\\sqrt{9-x^2}\\rvert+C$</p>"
+          },
+          {
+            "number": 27,
+            "title": "Câu 27",
+            "content": "<p>$\\lim_{x\\to\\infty}x^{1/x}$</p>\n<p>(A) $0$</p>\n<p>(B) $1$</p>\n<p>(C) $\\infty$</p>\n<p>(D) $-1$</p>\n<p>(E) $-\\infty$</p>"
+          },
+          {
+            "number": 28,
+            "title": "Câu 28",
+            "content": "<p>Find the sum of $\\pi-\\frac{\\pi^3}{3!}+\\frac{\\pi^5}{5!}-\\frac{\\pi^7}{7!}+\\cdots+(-1)^n\\frac{\\pi^{2n+1}}{(2n+1)!}+\\cdots$.</p>\n<p>(A) $1$</p>\n<p>(B) $0$</p>\n<p>(C) $-1$</p>\n<p>(D) $e$</p>\n<p>(E) There is no sum.</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part B",
+        "exercises": [
+          {
+            "number": 29,
+            "title": "Câu 29",
+            "content": "<p>Find the first three nonzero terms of the Taylor series about $x=0$ for $\\cos x$.</p>\n<p>(A) $x+\\frac{x^3}{3!}+\\frac{x^5}{5!}$</p>\n<p>(B) $x-\\frac{x^3}{3!}+\\frac{x^5}{5!}$</p>\n<p>(C) $1-\\frac{x^2}{2!}+\\frac{x^4}{4!}$</p>\n<p>(D) $1-\\frac{x^2}{2!}-\\frac{x^4}{4!}$</p>\n<p>(E) $1+\\frac{x^2}{2!}+\\frac{x^4}{4!}$</p>"
+          },
+          {
+            "number": 30,
+            "title": "Câu 30",
+            "content": "<p>$\\int\\cos^3x\\,dx$</p>\n<p>(A) $\\frac{\\cos^4x}4+C$</p>\n<p>(B) $\\frac{\\sin^4x}4+C$</p>\n<p>(C) $\\sin x-\\frac{\\sin^3x}3+C$</p>\n<p>(D) $\\sin x+\\frac{\\sin^3x}3+C$</p>\n<p>(E) $\\sin^3x+C$</p>"
+          },
+          {
+            "number": 31,
+            "title": "Câu 31",
+            "content": "<p>If $f(x)=(3x)^{3x}$, find $f'(x)$.</p>\n<p>(A) $(3x)^{3x}(3\\ln(3x)+3)$</p>\n<p>(B) $(3x)^{3x}(3\\ln(3x)+3x)$</p>\n<p>(C) $(9x)^{3x}(\\ln(3x)+1)$</p>\n<p>(D) $(3x)^{3x-1}(3x)$</p>\n<p>(E) $(3x)^{3x-1}(9x)$</p>"
+          },
+          {
+            "number": 32,
+            "title": "Câu 32",
+            "content": "<p>Find the limit of $S_n=\\frac{3+n}{3^n}$ as $n\\to\\infty$.</p>\n<p>(A) $1$</p>\n<p>(B) $\\frac13$</p>\n<p>(C) $0$</p>\n<p>(D) $\\infty$</p>\n<p>(E) $3$</p>"
+          },
+          {
+            "number": 33,
+            "title": "Câu 33",
+            "content": "<p>$\\int\\frac{18x-17}{(2x-3)(x+1)}\\,dx$</p>\n<p>(A) $8\\ln\\lvert2x-3\\rvert+7\\ln\\lvert x+1\\rvert+C$</p>\n<p>(B) $2\\ln\\lvert2x-3\\rvert+7\\ln\\lvert x+1\\rvert+C$</p>\n<p>(C) $4\\ln\\lvert2x-3\\rvert+7\\ln\\lvert x+1\\rvert+C$</p>\n<p>(D) $7\\ln\\lvert2x-3\\rvert+2\\ln\\lvert x+1\\rvert+C$</p>\n<p>(E) $\\frac72\\ln\\lvert2x-3\\rvert+4\\ln\\lvert x+1\\rvert+C$</p>"
+          },
+          {
+            "number": 34,
+            "title": "Câu 34",
+            "content": "<p>A particle has $x=\\cos^3t$ and $y=\\sin^3t$. What distance does it travel from $t=0$ to $t=\\frac\\pi2$?</p>\n<p>(A) $0.75$</p>\n<p>(B) $1.50$</p>\n<p>(C) $0$</p>\n<p>(D) $-3.50$</p>\n<p>(E) $-0.75$</p>"
+          },
+          {
+            "number": 35,
+            "title": "Câu 35",
+            "content": "<p>The sale price per item is $800-35x$ dollars and total cost is $2x^3-140x^2+2600x+10000$ dollars, where $x$ is the number of items. How many items optimize total profit?</p>\n<p>(A) $35$</p>\n<p>(B) $25$</p>\n<p>(C) $10$</p>\n<p>(D) $15$</p>\n<p>(E) $20$</p>"
+          },
+          {
+            "number": 36,
+            "title": "Câu 36",
+            "content": "<p>Find the area enclosed by $r=4+\\cos\\theta$ for $0\\le\\theta\\le2\\pi$.</p>\n<p>(A) $0$</p>\n<p>(B) $\\frac{9\\pi}2$</p>\n<p>(C) $18\\pi$</p>\n<p>(D) $\\frac{33\\pi}2$</p>\n<p>(E) $\\frac{33\\pi}4$</p>"
+          },
+          {
+            "number": 37,
+            "title": "Câu 37",
+            "content": "<p>Use the trapezoidal rule with $n=4$ to approximate the area between $y=x^3-x^2$ and the $x$-axis from $x=3$ to $x=4$.</p>\n<p>(A) $35.266$</p>\n<p>(B) $27.766$</p>\n<p>(C) $63.031$</p>\n<p>(D) $31.516$</p>\n<p>(E) $25.125$</p>"
+          },
+          {
+            "number": 38,
+            "title": "Câu 38",
+            "content": "<p>If $f(x)=\\sum_{k=0}^{\\infty}(\\cos^2x)^k$, find $f(\\frac\\pi4)$.</p>\n<p>(A) $-2$</p>\n<p>(B) $-1$</p>\n<p>(C) $0$</p>\n<p>(D) $1$</p>\n<p>(E) $2$</p>"
+          },
+          {
+            "number": 39,
+            "title": "Câu 39",
+            "content": "<p>Find the volume formed by rotating the region between $y=x^2+2$ and $y=10-x^2$ from $x=0$ to $x=2$ about the $x$-axis.</p>\n<p>(A) $2\\pi\\int_0^2 y\\sqrt{y-2}\\,dy+2\\pi\\int_0^2y\\sqrt{10-y}\\,dy$</p>\n<p>(B) $2\\pi\\int_2^6 y\\sqrt{y-2}\\,dy+2\\pi\\int_6^{10}y\\sqrt{10-y}\\,dy$</p>\n<p>(C) $2\\pi\\int_2^6 y\\sqrt{y-2}\\,dy-2\\pi\\int_6^{10}y\\sqrt{10-y}\\,dy$</p>\n<p>(D) $2\\pi\\int_0^2 y\\sqrt{y-2}\\,dy-2\\pi\\int_0^2y\\sqrt{10-y}\\,dy$</p>\n<p>(E) $2\\pi\\int_0^2 y\\sqrt{10-y}\\,dy-2\\pi\\int_0^2y\\sqrt{y-2}\\,dy$</p>"
+          },
+          {
+            "number": 40,
+            "title": "Câu 40",
+            "content": "<p>$\\int_0^4\\frac{dx}{\\sqrt{9+x^2}}$</p>\n<p>(A) $\\ln3$</p>\n<p>(B) $\\ln4$</p>\n<p>(C) $-\\ln2$</p>\n<p>(D) $-\\ln4$</p>\n<p>(E) Undefined</p>"
+          },
+          {
+            "number": 41,
+            "title": "Câu 41",
+            "content": "<p>The cooling rate of an object is proportional to the difference between its temperature and the surrounding temperature. The surrounding temperature stays at $10$ K, and the object cools from $35$ K to $25$ K in $5$ minutes. How long does it take from the start to cool to $20$ K?</p>\n<p>(A) $6.66$ min</p>\n<p>(B) $7.50$ min</p>\n<p>(C) $7.52$ min</p>\n<p>(D) $8.97$ min</p>\n<p>(E) $10.00$ min</p>"
+          },
+          {
+            "number": 42,
+            "title": "Câu 42",
+            "content": "<p>$\\int e^x\\cos x\\,dx$</p>\n<p>(A) $\\frac{e^x}2(\\sin x+\\cos x)+C$</p>\n<p>(B) $\\frac{e^x}2(\\sin x-\\cos x)+C$</p>\n<p>(C) $\\frac{e^x}2(\\cos x-\\sin x)+C$</p>\n<p>(D) $2e^x(\\sin x+\\cos x)+C$</p>\n<p>(E) $e^x(\\sin x+\\cos x)+C$</p>"
+          },
+          {
+            "number": 43,
+            "title": "Câu 43",
+            "content": "<p>Two particles move along the $y$-axis with positions $y_1=\\cos2t$ and $y_2=4\\sin t$, for $0&lt;t&lt;6$. For how many values of $t$ do their accelerations agree?</p>\n<p>(A) $0$</p>\n<p>(B) $1$</p>\n<p>(C) $2$</p>\n<p>(D) $3$</p>\n<p>(E) $4$</p>"
+          },
+          {
+            "number": 44,
+            "title": "Câu 44",
+            "content": "<p>Approximate the minimum of $y=x^3-7x+11$ for $x\\ge0$.</p>\n<p>(A) $18.128$</p>\n<p>(B) $9.283$</p>\n<p>(C) $6.698$</p>\n<p>(D) $5.513$</p>\n<p>(E) $3.872$</p>"
+          },
+          {
+            "number": 45,
+            "title": "Câu 45",
+            "content": "<p>Use Euler's method with $h=0.2$ to estimate $y(1)$ if $y'=y$ and $y(0)=1$.</p>\n<p>(A) $1.200$</p>\n<p>(B) $2.075$</p>\n<p>(C) $2.488$</p>\n<p>(D) $4.838$</p>\n<p>(E) $9.677$</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part A",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<p>For $t\\ge0$, particle A has $x=t+1$, $y=(t+1)^2-2t-2$, and particle B has $x=4t-2$, $y=-2t+2$.</p>\n<p>(a) Find both velocity vectors at $t=2$.</p>\n<p>(b) Set up an integral for the distance traveled by A from $t=1$ to $t=3$ without evaluating it.</p>\n<p>(c) When do the particles collide? Justify.</p>\n<p>(d) Sketch both paths for $0\\le t\\le4$ and indicate their directions.</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>Let $f(x)=2x^4-4x^2+1$.</p>\n<p>(a) Find the tangent line at $(-2,17)$ and verify your answer.</p>\n<p>(b) Find the coordinates of the relative maxima and minima.</p>\n<p>(c) Find the $x$-coordinates of the inflection points and verify your answer.</p>"
+          },
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>Water drains at $48\\pi$ cubic feet per second from the bottom vertex of a conical tank of diameter $40$ feet and height $60$ feet.</p>\n<p>(a) Express the volume of water in terms of its surface radius.</p>\n<p>(b) How fast is the radius shrinking when it is $16$ feet?</p>\n<p>(c) How fast is the height dropping at the same instant?</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part B",
+        "exercises": [
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>Let $f(x)=e^{-4x^2}$.</p>\n<p>(a) Find the first four nonzero terms and the general term of the power series about $x=0$.</p>\n<p>(b) Find the interval of convergence. Show your analysis.</p>\n<p>(c) Differentiate term by term to show $f'(x)=-8xe^{-4x^2}$.</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>Let $R$ be bounded by $y=2\\ln x$, $y=\\frac{x}{2}$, $x=2$, and $x=8$.</p>\n<p>(a) Find the area of $R$.</p>\n<p>(b) Set up, without evaluating, an integral in one variable for the volume when $R$ is revolved about the $x$-axis.</p>\n<p>(c) Set up, without evaluating, an integral in one variable for the volume when $R$ is revolved about $x=-1$.</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<p>Let $f$ and $g$ be differentiable throughout their domains and satisfy (i) $f(x+y)=f(x)g(y)+g(x)f(y)$, (ii) $\\lim_{a\\to0}f(a)=0$, (iii) $\\lim_{h\\to0}\\frac{g(h)-1}{h}=0$, and (iv) $f'(0)=1$.</p>\n<p>(a) Use L'Hôpital's rule to show $\\lim_{a\\to0}\\frac{f(a)}a=1$.</p>\n<p>(b) Use the definition of the derivative to show $f'(x)=g(x)$.</p>\n<p>(c) Find $\\int\\frac{g(x)}{f(x)}\\,dx$.</p>"
+          }
+        ]
+      }
+    ]
+  },
+  "oak": {
+    "title": "Oak Hall 2024–2025 — AP Calculus AB Version 1",
+    "course": "AP Calculus AB",
+    "sourceFile": "AP-Calculus-BC.pdf",
+    "parts": [
+      {
+        "title": "Part A",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<p>$\\int\\sin(\\frac{x}{4})\\,dx$</p>\n<p>(A) $-\\cos(\\frac x4)+C$</p>\n<p>(B) $-4\\cos(\\frac x4)+C$</p>\n<p>(C) $4\\cos(\\frac x4)+C$</p>\n<p>(D) $-\\frac14\\cos(\\frac x4)+C$</p>\n<p>(E) $\\frac14\\cos(\\frac x4)+C$</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>$\\lim_{x\\to1}\\frac{x^2-3x+2}{x-1}$</p>\n<p>(A) $2$</p>\n<p>(B) $1$</p>\n<p>(C) $0$</p>\n<p>(D) $-1$</p>\n<p>(E) Does not exist</p>"
+          },
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>For which $k$ is $f(x)=\\begin{cases}k^2-x^2 &amp; x&lt;2\\\\2(x+k)&amp;x\\ge2\\end{cases}$ continuous on $(-\\infty,\\infty)$?</p>\n<p>(A) $-4,-2$</p>\n<p>(B) $2$</p>\n<p>(C) $4$</p>\n<p>(D) $-2,4$</p>\n<p>(E) Does not exist</p>"
+          },
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>If $f(x)=2x\\sqrt{8x-1}$, find $f'(x)$.</p>\n<p>(A) $x\\sqrt{8x-1}$</p>\n<p>(B) $\\frac{8x}{\\sqrt{8x-1}}$</p>\n<p>(C) $2\\sqrt{8x-1}+8x$</p>\n<p>(D) $2\\sqrt{8x-1}+\\frac{8x}{\\sqrt{8x-1}}$</p>\n<p>(E) $2+\\frac{8x}{\\sqrt{8x-1}}$</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>$\\int\\frac8{1+8x}\\,dx$</p>\n<p>(A) $8x+\\ln(8x)+C$</p>\n<p>(B) $\\ln\\lvert1+8x\\rvert+C$</p>\n<p>(C) $\\ln\\lvert8x\\rvert+C$</p>\n<p>(D) $\\frac18\\ln\\lvert1+8x\\rvert+C$</p>\n<p>(E) $-\\frac18\\ln\\lvert1+8x\\rvert+C$</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<p>A particle has velocity $v(t)=\\cos(4t)$ for $t\\ge0$. Its position at $t=\\frac\\pi8$ is $\\frac74$. Find its position at $t=0$.</p>\n<p>(A) $\\frac23$</p>\n<p>(B) $\\frac54$</p>\n<p>(C) $-\\frac12$</p>\n<p>(D) $0$</p>\n<p>(E) $\\frac32$</p>"
+          },
+          {
+            "number": 7,
+            "title": "Câu 7",
+            "content": "<table><thead><tr><th>$x$</th><th>0</th><th>3</th><th>6</th><th>9</th></tr></thead><tbody><tr><th>$f(x)$</th><td>8</td><td>15</td><td>$k$</td><td>12</td></tr></tbody></table>\n<p>The function $f$ is continuous on $[0,9]$ and has the values in the table. The trapezoidal approximation to $\\int_0^9 f(x)\\,dx$ using three equal subintervals is $90$. Find $k$.</p>\n<p>(A) $2$</p>\n<p>(B) $5$</p>\n<p>(C) $7$</p>\n<p>(D) $11$</p>\n<p>(E) $17$</p>"
+          },
+          {
+            "number": 8,
+            "title": "Câu 8",
+            "content": "<p>$\\frac d{dx}(\\sin^3(x^2))$</p>\n<p>(A) $6x\\cos^2(2x)$</p>\n<p>(B) $6x\\sin^2(x^2)\\cos(x^2)$</p>\n<p>(C) $2x\\sin^3(x^2)+3x^2\\sin^2(2x)$</p>\n<p>(D) $6x\\sin^2(x^2)$</p>\n<p>(E) $3\\cos^2(2x)$</p>"
+          },
+          {
+            "number": 9,
+            "title": "Câu 9",
+            "content": "<p>A bacterial colony starts at $500$ and grows at a rate proportional to its size. After $3$ hours it has $8000$ bacteria. When will it reach $25{,}000$?</p>\n<p>(A) $3.87267$ h</p>\n<p>(B) $4.01239$ h</p>\n<p>(C) $4.23289$ h</p>\n<p>(D) $4.98778$ h</p>\n<p>(E) $5.43927$ h</p>"
+          },
+          {
+            "number": 10,
+            "title": "Câu 10",
+            "content": "<p>For $f(x)=\\frac{x^4-27}{x^2}$, where is its graph concave down?</p>\n<p>(A) $-3&lt;x&lt;0$</p>\n<p>(B) $0&lt;x&lt;3$</p>\n<p>(C) $3&lt;x&lt;\\infty$</p>\n<p>(D) $-3&lt;x&lt;0$ and $0&lt;x&lt;3$</p>\n<p>(E) $-\\infty&lt;x&lt;-3$ and $3&lt;x&lt;\\infty$</p>"
+          },
+          {
+            "number": 11,
+            "title": "Câu 11",
+            "content": "<p>Where is $f(x)=\\lvert x-6\\rvert$ increasing?</p>\n<p>(A) $(-\\infty,-6)$</p>\n<p>(B) $(-\\infty,6)$</p>\n<p>(C) $[-6,0)$</p>\n<p>(D) $(0,6)$</p>\n<p>(E) $(6,\\infty)$</p>"
+          },
+          {
+            "number": 12,
+            "title": "Câu 12",
+            "content": "<p>Find the tangent line to $f(x)=\\sqrt{x-7}$ at $x=16$.</p>\n<p>(A) $y=6x-2$</p>\n<p>(B) $y=\\frac16x-\\frac13$</p>\n<p>(C) $y=\\frac16x+\\frac13$</p>\n<p>(D) $y=-6x-2$</p>\n<p>(E) $y=-\\frac16x+\\frac13$</p>"
+          },
+          {
+            "number": 13,
+            "title": "Câu 13",
+            "content": "<p>$\\frac d{dx}(\\sin x\\cos(2x))$</p>\n<p>(A) $\\cos x\\cos(2x)-2\\sin x\\sin(2x)$</p>\n<p>(B) $2\\cos x\\cos(2x)-\\sin x\\sin(2x)$</p>\n<p>(C) $\\cos x\\cos(2x)+2\\sin x\\sin(2x)$</p>\n<p>(D) $2\\cos x\\cos(2x)-2\\sin x\\sin(2x)$</p>\n<p>(E) $2\\cos x\\cos(2x)+2\\sin x\\sin(2x)$</p>"
+          },
+          {
+            "number": 14,
+            "title": "Câu 14",
+            "content": "<p>Find $y=f(x)$ if $\\frac{dy}{dx}=2x-1$ and $f(1)=3$.</p>\n<p>(A) $x^2-x+3$</p>\n<p>(B) $x^2-x+5$</p>\n<p>(C) $2x^2+x-3$</p>\n<p>(D) $\\frac12x^2-x+\\frac52$</p>\n<p>(E) $x^2-4x+6$</p>"
+          },
+          {
+            "number": 15,
+            "title": "Câu 15",
+            "content": "<p>$\\int_1^2 xe^{6x^2}\\,dx$</p>\n<p>(A) $\\frac{e^{12}-e^4}8$</p>\n<p>(B) $\\frac{e^{24}-e^6}{12}$</p>\n<p>(C) $\\frac{e^{24}-e^{12}}{12}$</p>\n<p>(D) $\\frac{e^{24}+e^6}{12}$</p>\n<p>(E) $\\frac{e^2-e^{12}}{12}$</p>"
+          },
+          {
+            "number": 16,
+            "title": "Câu 16",
+            "content": "<p>How many inflection points does $f(x)=3x(x+2)^3$ have?</p>\n<p>(A) $0$</p>\n<p>(B) $1$</p>\n<p>(C) $2$</p>\n<p>(D) $3$</p>\n<p>(E) $4$</p>"
+          },
+          {
+            "number": 17,
+            "title": "Câu 17",
+            "content": "<p>Find the area bounded by $f(x)=x^2$ and $g(x)=x^3$.</p>\n<p>(A) $\\frac16$</p>\n<p>(B) $\\frac12$</p>\n<p>(C) $\\frac18$</p>\n<p>(D) $\\frac1{12}$</p>\n<p>(E) $\\frac1{16}$</p>"
+          },
+          {
+            "number": 18,
+            "title": "Câu 18",
+            "content": "<p>If $F(x)=\\int_1^{x^3-10} f(u)\\,du$ and $f(-2)=5$, find $F'(2)$.</p>\n<p>(A) $60$</p>\n<p>(B) $30$</p>\n<p>(C) $10$</p>\n<p>(D) $-5$</p>\n<p>(E) $-10$</p>"
+          },
+          {
+            "number": 19,
+            "title": "Câu 19",
+            "content": "<p>Find the tangent to $y=x^3-2x^2$ at $(2,0)$.</p>\n<p>(A) $y=-4x-8$</p>\n<p>(B) $y=4x+8$</p>\n<p>(C) $y=4x-8$</p>\n<p>(D) $y=\\frac14x-8$</p>\n<p>(E) $y=-\\frac14x+8$</p>"
+          },
+          {
+            "number": 20,
+            "title": "Câu 20",
+            "content": "<p>A particle has velocity $v(t)=4t^3-4t$ for $t\\ge0$. Which could be its position?</p>\n<p>(A) $t^3-2t^2+4$</p>\n<p>(B) $t^3-2t^3$</p>\n<p>(C) $t^4-2t^2+4$</p>\n<p>(D) $t^4-2t-3$</p>\n<p>(E) $t^4-4t^2+4$</p>"
+          },
+          {
+            "number": 21,
+            "title": "Câu 21",
+            "content": "<p>Find the tangent slope to $x^2+xy+y^2=3$ at the point in the first quadrant where $y=1$.</p>\n<p>(A) $-2$</p>\n<p>(B) $-3$</p>\n<p>(C) $3$</p>\n<p>(D) $-1$</p>\n<p>(E) $1$</p>"
+          },
+          {
+            "number": 22,
+            "title": "Câu 22",
+            "content": "<p>If $f(x)=\\ln\\lvert2x\\rvert$, find the derivative of the inverse at $x=4$.</p>\n<p>(A) $\\frac12 e^2$</p>\n<p>(B) $\\frac14e^4$</p>\n<p>(C) $\\frac14e^2$</p>\n<p>(D) $\\frac12e^4$</p>\n<p>(E) Undefined</p>"
+          },
+          {
+            "number": 23,
+            "title": "Câu 23",
+            "content": "<p>Find the horizontal asymptote(s) of $f(x)=\\frac{3x^4-5x^3+79}{7x^4+9x^2+11}$.</p>\n<p>(A) $y=\\pm3$</p>\n<p>(B) $y=\\pm\\frac73$</p>\n<p>(C) $y=\\frac37$</p>\n<p>(D) $y=0$</p>\n<p>(E) $y=1$</p>"
+          },
+          {
+            "number": 24,
+            "title": "Câu 24",
+            "content": "<p>Find the derivative of $f(x)=\\frac{x-4}{(x^2+1)^2}$.</p>\n<p>(A) $\\frac{-3x^2+16x+1}{(x^2+1)^{-2}}$</p>\n<p>(B) $\\frac{-3x^2+16x+1}{(x^2+1)^2}$</p>\n<p>(C) $\\frac{3x^2-16x-1}{(x^2+1)^3}$</p>\n<p>(D) $\\frac{-3x^2+16x+1}{(x^2+1)^4}$</p>\n<p>(E) $\\frac{-3x^2+16x+1}{(x^2+1)^3}$</p>"
+          },
+          {
+            "number": 25,
+            "title": "Câu 25",
+            "content": "<p>Evaluate $\\frac d{dx}\\int_0^x(t^5-7t+9)\\,dt$ for $x\\ge0$.</p>\n<p>(A) $x^4-7$</p>\n<p>(B) $t^5-7t$</p>\n<p>(C) $5x^4-7x$</p>\n<p>(D) $t^5-7t+9$</p>\n<p>(E) $x^5-7x+9$</p>"
+          },
+          {
+            "number": 26,
+            "title": "Câu 26",
+            "content": "<p>$\\lim_{x\\to2}\\frac{x^3-8}{x-2}$</p>\n<p>(A) $8$</p>\n<p>(B) $12$</p>\n<p>(C) $16$</p>\n<p>(D) $4$</p>\n<p>(E) $\\infty$</p>"
+          },
+          {
+            "number": 27,
+            "title": "Câu 27",
+            "content": "<p>Which is true of $f(x)=-x^3-6x^2-9x-2$?</p>\n<p>(A) Decreasing on $(-3,-1)$.</p>\n<p>(B) Increasing on $(-3,-1)$.</p>\n<p>(C) Increasing on $(-\\infty,-3)$.</p>\n<p>(D) Increasing on $(-2,\\infty)$.</p>\n<p>(E) Decreasing for all real values.</p>"
+          },
+          {
+            "number": 28,
+            "title": "Câu 28",
+            "content": "<p>At which labeled points on the graph of $f$ is $f'(x)$ positive?</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/oak_1_28_figure.png\" alt=\"Graph of f with labeled points A through E\"></figure>\n<p>(A) A and E</p>\n<p>(B) A only</p>\n<p>(C) C only</p>\n<p>(D) C, D, and E</p>\n<p>(E) B only</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part B",
+        "exercises": [
+          {
+            "number": 29,
+            "title": "Câu 29",
+            "content": "<p>Find position $P(t)$ given acceleration $a(t)=8$, velocity $v(2)=9$, and $P(1)=0$.</p>\n<p>(A) $P(t)=4t^2-7t-3$</p>\n<p>(B) $P(t)=4t^2-7t+3$</p>\n<p>(C) $P(t)=t^2-7t+3$</p>\n<p>(D) $P(t)=4t^2+7t+3$</p>\n<p>(E) $P(t)=t^2+7t+3$</p>"
+          },
+          {
+            "number": 30,
+            "title": "Câu 30",
+            "content": "<p>Find a $c$ satisfying the Mean Value Theorem for $f(x)=-2x^2-x+2$ on $[1,3]$.</p>\n<p>(A) $\\frac94$</p>\n<p>(B) $\\frac32$</p>\n<p>(C) $\\frac12$</p>\n<p>(D) $2$</p>\n<p>(E) $\\frac54$</p>"
+          },
+          {
+            "number": 31,
+            "title": "Câu 31",
+            "content": "<p>The volume of a sphere is $V=\\frac43\\pi r^3$. When volume and radius are changing at the same numerical rate, what is the volume?</p>\n<p>(A) $4.18879$</p>\n<p>(B) $0.282095$</p>\n<p>(C) $0.094032$</p>\n<p>(D) $0.023508$</p>\n<p>(E) $0.376126$</p>"
+          },
+          {
+            "number": 32,
+            "title": "Câu 32",
+            "content": "<p>Given $f(x)=(1+5x)^{1/(3x)}$, find $\\lim_{x\\to0}f(x)$.</p>\n<p>(A) $1.66667$</p>\n<p>(B) $1.82212$</p>\n<p>(C) $5.29449$</p>\n<p>(D) $1.06894$</p>\n<p>(E) $0.000000305902$</p>"
+          },
+          {
+            "number": 33,
+            "title": "Câu 33",
+            "content": "<p>Find a $c$ satisfying the Mean Value Theorem for $f(x)=x-\\cos x$ on $[0,\\pi]$.</p>\n<p>(A) $1.6366$</p>\n<p>(B) $0.6901$</p>\n<p>(C) $0.6366$</p>\n<p>(D) $1.9471$</p>\n<p>(E) $3.1415$</p>"
+          },
+          {
+            "number": 34,
+            "title": "Câu 34",
+            "content": "<p>If $f'(x)=2x\\sin(2x)$ for $0&lt;x&lt;4$, at approximately what $x$ does $f$ have a local maximum?</p>\n<p>(A) $3.990$</p>\n<p>(B) $3.142$</p>\n<p>(C) $1.782$</p>\n<p>(D) $6.345$</p>\n<p>(E) $1.571$</p>"
+          },
+          {
+            "number": 35,
+            "title": "Câu 35",
+            "content": "<p>A rock is thrown vertically upward from ground level at $40$ ft/s. If its acceleration is $-10$ ft/s², how high does it go?</p>\n<p>(A) $20$ ft</p>\n<p>(B) $40$ ft</p>\n<p>(C) $80$ ft</p>\n<p>(D) $100$ ft</p>\n<p>(E) $120$ ft</p>"
+          },
+          {
+            "number": 36,
+            "title": "Câu 36",
+            "content": "<p>Find the average value of $f(x)=x^3+4x^2-5x+7$ on $[2,6]$.</p>\n<p>(A) $545.333$</p>\n<p>(B) $272.667$</p>\n<p>(C) $181.778$</p>\n<p>(D) $155.809$</p>\n<p>(E) $136.333$</p>"
+          },
+          {
+            "number": 37,
+            "title": "Câu 37",
+            "content": "<p>A particle has velocity $v(t)=4t^3-4t$ for $t\\ge0$. Find its displacement from $t=0$ to $t=2$.</p>\n<p>(A) $0$</p>\n<p>(B) $8$</p>\n<p>(C) $9$</p>\n<p>(D) $10$</p>\n<p>(E) $12$</p>"
+          },
+          {
+            "number": 38,
+            "title": "Câu 38",
+            "content": "<p>Approximate the area under $f(x)=\\cos x+1$ from $x=1$ to $x=4$ using three subintervals and right endpoints.</p>\n<p>(A) $1.402$</p>\n<p>(B) $2.942$</p>\n<p>(C) $1.030$</p>\n<p>(D) $0.940$</p>\n<p>(E) $2.596$</p>"
+          },
+          {
+            "number": 39,
+            "title": "Câu 39",
+            "content": "<p>The base of a solid lies between $y=\\sin x$ and $y=\\cos x$ for $0\\le x\\le\\frac\\pi4$. Cross sections perpendicular to the $x$-axis are squares. Find the volume.</p>\n<p>(A) $0.2854$</p>\n<p>(B) $0.3123$</p>\n<p>(C) $0.2758$</p>\n<p>(D) $0.3085$</p>\n<p>(E) $0.3171$</p>"
+          },
+          {
+            "number": 40,
+            "title": "Câu 40",
+            "content": "<p>If $f'(x)=4x^3-18x^2$, how many points of inflection does the graph of $f$ have?</p>\n<p>(A) One</p>\n<p>(B) Two</p>\n<p>(C) Three</p>\n<p>(D) Four</p>\n<p>(E) Zero</p>"
+          },
+          {
+            "number": 41,
+            "title": "Câu 41",
+            "content": "<p>Find the average value of $\\sin x$ on $[\\frac\\pi4,\\frac\\pi2]$.</p>\n<p>(A) $0.900316$</p>\n<p>(B) $0.707107$</p>\n<p>(C) $0.31831$</p>\n<p>(D) $0.450158$</p>\n<p>(E) $-0.777594$</p>"
+          },
+          {
+            "number": 42,
+            "title": "Câu 42",
+            "content": "<p>If $f(x)=x^2e^{-4x}$, which is the $y$-value of one of its horizontal tangents?</p>\n<p>(A) $0.5$</p>\n<p>(B) $7.38906$</p>\n<p>(C) $0.541341$</p>\n<p>(D) $0.033834$</p>\n<p>(E) $0.045112$</p>"
+          },
+          {
+            "number": 43,
+            "title": "Câu 43",
+            "content": "<p>Find the intervals on which $f(x)=-x^4+2x^2+3$ is concave up.</p>\n<p>(A) $(-\\frac{\\sqrt3}3,0)$</p>\n<p>(B) $(0,\\frac{\\sqrt3}3)$</p>\n<p>(C) $(-\\frac34,\\frac34)$</p>\n<p>(D) $(-\\frac{\\sqrt3}3,\\frac{\\sqrt3}3)$</p>\n<p>(E) $(-\\frac{\\sqrt3}4,\\frac{\\sqrt3}4)$</p>"
+          },
+          {
+            "number": 44,
+            "title": "Câu 44",
+            "content": "<p>A particle's velocity is $2t$ m/s. Find the distance traveled for $1\\le t\\le3$.</p>\n<p>(A) $9$</p>\n<p>(B) $5$</p>\n<p>(C) $6$</p>\n<p>(D) $4$</p>\n<p>(E) $8$</p>"
+          },
+          {
+            "number": 45,
+            "title": "Câu 45",
+            "content": "<p>If $F(x)=\\int_{x^2-1}^0 f(t)\\,dt$ and $f(8)=-4$, find $F'(3)$.</p>\n<p>(A) $24$</p>\n<p>(B) $-24$</p>\n<p>(C) $12$</p>\n<p>(D) $-12$</p>\n<p>(E) $32$</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part A",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<p>Let $S$ be the region bounded by $f(x)=e^{-x^2}$ and $g(x)=2x^2$.</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/oak_3_1_figure.png\" alt=\"Region S shaded between the two curves\"></figure>\n<p>(a) Find the area of $S$.</p>\n<p>(b) Find the volume generated by rotating $S$ about the $x$-axis.</p>\n<p>(c) The region $S$ is the base of a solid whose cross sections perpendicular to the $x$-axis are squares with a diagonal in the $xy$-plane (called a diameter in the source). Find the volume.</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>Let $F(x)=\\int_0^x\\sin^2(t)\\,dt$ on $[0,\\pi]$.</p>\n<p>(a) Approximate $F(\\pi)$ using the trapezoidal rule with $n=4$.</p>\n<p>(b) Find $F'(x)$.</p>\n<p>(c) Find the average value of $F'(x)$ on $[0,\\pi]$.</p>"
+          },
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>A particle on the $x$-axis has acceleration $a(t)=2t-4$ for $t\\ge0$, with $v(1)=-1$ and $x(1)=\\frac43$.</p>\n<p>(a) Write an expression for its velocity $v(t)$.</p>\n<p>(b) At what times does it change direction?</p>\n<p>(c) Write its position $x(t)$.</p>\n<p>(d) Find the total distance traveled from $t=1$ to $t=4$.</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part B",
+        "exercises": [
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>Consider $\\frac{dy}{dx}=\\frac y{x^2}$.</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/oak_4_4_figure.png\" alt=\"Grid showing the nine points for the slope field\"></figure>\n<p>(a) Draw the slope field at the nine marked points shown in the figure.</p>\n<p>(b) Find the particular solution $y=g(x)$ with $g(1)=-1$ and state its domain.</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>A twice-differentiable $g$ satisfies $g(0)=3$, $g'(0)=5$, and $g''(0)=-1$.</p>\n<p>(a) Let $f(x)=3^{kx}+g(x)$, where $k$ is constant. Find $f'(0)$ and $f''(0)$ in terms of $k$. Show your work.</p>\n<p>(b) Let $h(x)=\\sin(ax)g(x)$, where $a$ is constant. Find $h'(x)$ and the tangent line to $h$ at $x=0$.</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<table><thead><tr><th>$t$ (minutes)</th><th>0</th><th>10</th><th>20</th><th>30</th><th>40</th><th>50</th><th>60</th><th>70</th><th>80</th></tr></thead><tbody><tr><th>$v(t)$ (m/min)</th><td>0</td><td>180</td><td>172</td><td>160</td><td>158</td><td>164</td><td>166</td><td>152</td><td>170</td></tr></tbody></table>\n<p>Runner A starts at position $0$ and has nonnegative velocity. The table gives the runner's velocity at selected times.</p>\n<p>(a) Find the average acceleration of A from $t=0$ to $t=80$ with units.</p>\n<p>(b) Interpret $\\int_0^{80}v(t)\\,dt$ in context with units. Approximate it using a midpoint Riemann sum with four equal subintervals.</p>\n<p>(c) At $t=8$, runner B leaves the starting line at $160$ m/min and accelerates at $a(t)=\\frac1{\\sqrt{t+1}}$ m/min². Which runner is faster at $t=80$?</p>"
+          }
+        ]
+      }
+    ]
   }
 }
