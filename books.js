@@ -78,14 +78,49 @@
   const books=state.catalog.books.filter(b=>b.categoryId===state.categoryId);selectField(controls,'book',isAP()?'Môn học':'Sách',[{id:'',title:isAP()?'Chọn môn học…':'Chọn sách…'},...books.map(b=>({id:b.id,title:b.title}))],state.bookId).onchange=async e=>{state.bookId=e.target.value;state.sectionId='';editor.replaceChildren();await loadBook();};
   if(admin()){controls.append(button('＋ Thêm nhóm sách',()=>categoryEditor()),button('Đổi tên nhóm',()=>categoryEditor(category())),button('＋ Thêm sách',()=>bookEditor()));if(book())controls.append(button('✏️ Chỉnh sửa sách',()=>bookEditor(book())),button('＋ Thêm chương / mục',()=>sectionEditor()));const label=node('label'),check=node('input');check.type='checkbox';check.checked=state.showDeleted;check.onchange=async()=>{state.showDeleted=check.checked;await loadBook();};label.append(check,' Hiện mục đã xóa');controls.append(label);}
  }
+ function renderAPToc(children,ancestors){
+  for(const exam of children('')){
+   const details=node('details');
+   details.className='ap-toc-exam';
+   details.dataset.sectionId=exam.id;
+   details.open=ancestors.has(exam.id);
+   details.append(node('summary',exam.apNavTitle||exam.title));
+   details.addEventListener('toggle',()=>{
+    if(!details.open)return;
+    for(const sibling of toc.children)if(sibling!==details)sibling.open=false;
+   });
+   for(const section of children(exam.id)){
+    const row=node('div');
+    row.className='ap-toc-row';
+    const label=section.order===0?'I. Trắc nghiệm':'II. Tự luận';
+    row.append(node('span',label));
+    for(const part of children(section.id)){
+     const open=button(part.title.replace(/^Part\s+/i,''),()=>{
+      openSection(part.id).then(()=>toc.querySelector('[aria-current="page"]')?.focus({preventScroll:true}));
+     });
+     open.setAttribute('aria-label',`${label}, ${part.title}`);
+     open.setAttribute('aria-current',state.sectionId===part.id?'page':'false');
+     row.append(open);
+    }
+    details.append(row);
+   }
+   toc.append(details);
+  }
+ }
  function renderToc(){const expanded=new Map([...toc.querySelectorAll('details[data-section-id]')].map(item=>[item.dataset.sectionId,item.open]));toc.replaceChildren();const sections=state.detail?.sections||[];
   const ancestors=new Set();let parentId=sections.find(section=>section.id===state.sectionId)?.parentId;
   while(parentId&&!ancestors.has(parentId)){ancestors.add(parentId);parentId=sections.find(section=>section.id===parentId)?.parentId;}
   const children=parent=>sections.filter(s=>s.parentId===parent).sort((a,b)=>a.order-b.order);
-  function add(parent,target,depth=0){if(depth>6)return;for(const section of children(parent)){const item=node('div');item.style.marginLeft='8px';const open=button(`${section.status==='deleted'?'[Đã xóa] ':''}${section.title}`,()=>openSection(section.id));open.style.cssText='display:block;width:100%;text-align:left;white-space:normal;padding:8px';open.setAttribute('aria-current',state.sectionId===section.id?'page':'false');if(children(section.id).length){open.textContent='Đọc nội dung mục này';const details=node('details');details.dataset.sectionId=section.id;details.open=ancestors.has(section.id)||(expanded.get(section.id)??depth===0);const summary=node('summary',section.title);details.append(summary);if(!isAP())details.append(open);add(section.id,details,depth+1);item.append(details);}else item.append(open);target.append(item);}}
+  if(isAP()){renderAPToc(children,ancestors);return;}
+  function add(parent,target,depth=0){if(depth>6)return;for(const section of children(parent)){const item=node('div');item.style.marginLeft='8px';const open=button(`${section.status==='deleted'?'[Đã xóa] ':''}${section.title}`,()=>openSection(section.id));open.style.cssText='display:block;width:100%;text-align:left;white-space:normal;padding:8px';open.setAttribute('aria-current',state.sectionId===section.id?'page':'false');if(children(section.id).length){open.textContent='Đọc nội dung mục này';const details=node('details');details.dataset.sectionId=section.id;details.open=ancestors.has(section.id)||(expanded.get(section.id)??depth===0);const summary=node('summary',section.title);details.append(summary);details.append(open);add(section.id,details,depth+1);item.append(details);}else item.append(open);target.append(item);}}
   add('',toc);
  }
- async function openSection(id){const version=++state.version;state.sectionId=id;status.textContent='Đang tải nội dung…';try{const data=await request({bookId:state.bookId,sectionId:id,...(state.showDeleted?{includeDeleted:'1'}:{})});if(version!==state.version)return;renderToc();content.replaceChildren();const section=data.section;content.append(node('h2',data.book.title),node('h3',section.title));if(section.originalTitle)content.append(node('p',section.originalTitle));if(section.printedPage)content.append(node('p',`Trang in: ${section.printedPage}`));
+ async function openSection(id){const version=++state.version;state.sectionId=id;status.textContent='Đang tải nội dung…';try{const data=await request({bookId:state.bookId,sectionId:id,...(state.showDeleted?{includeDeleted:'1'}:{})});if(version!==state.version)return;renderToc();content.replaceChildren();const section=data.section;content.append(node('h2',data.book.title));
+    const parent=isAP()?state.detail?.sections.find(item=>item.id===section.parentId):null;
+    const exam=parent&&state.detail?.sections.find(item=>item.id===parent.parentId);
+    content.append(node('h3',exam?.apNavTitle||section.title));
+    if(exam)content.append(node('p',`${parent.title} · ${section.title}`));
+    else if(section.originalTitle)content.append(node('p',section.originalTitle));if(section.printedPage)content.append(node('p',`Trang in: ${section.printedPage}`));
     const body=node('div');body.style.cssText='white-space:pre-wrap;line-height:1.8';content.append(body);if(section.content)await window.renderBookContent(body,section,false);else body.textContent=section.answerChapter?'Đáp án chương này đang được bổ sung.':'Chưa có nội dung chi tiết. Admin có thể thêm lý thuyết, ví dụ và bài tập cho mục này.';if(version!==state.version)return;await renderExercises(body,data.exercises,data.exerciseHeading);if(window.MathJax?.typesetPromise)await window.MathJax.typesetPromise([body]);if(version!==state.version)return;content.append(body);
     if(admin()){if(section.status==='deleted')content.append(button('Khôi phục mục và các mục con',()=>changeStatus(section,true)));else content.append(button('✏️ Chỉnh sửa nội dung',()=>sectionEditor(section)),button('🗑️ Xóa mục',()=>changeStatus(section,false)));}
     status.textContent='';}catch(e){if(version===state.version)message(e);}}
@@ -97,6 +132,11 @@
    Object.assign(state,{level,catalog:null,categoryId:'',bookId:'',sectionId:'',detail:null,showDeleted:false,version:state.version+1});
    controls.replaceChildren();toc.replaceChildren();content.replaceChildren();editor.replaceChildren();status.textContent='Đang tải…';
   }
+  const ap=isAP();
+  toc.classList.toggle('ap-toc',ap);
+  toc.setAttribute('aria-label',ap?'Mục lục đề thi AP':'Mục lục sách');
+  const tocTitle=document.querySelector('#sidebar-books .sidebar-title');
+  if(tocTitle)tocTitle.textContent=ap?'Mục lục đề thi':'Sách học';
   const dashboard=root.querySelector('.book-dashboard');
   dashboard.querySelector('h2').textContent=isAP()?'Đề thi AP':'📖 Sách học';
   dashboard.querySelector('p').textContent=isAP()?'Chọn nhóm môn, môn học và đề thi.':'Chọn nhóm sách, chọn sách và mở mục lục để học từng phần.';
