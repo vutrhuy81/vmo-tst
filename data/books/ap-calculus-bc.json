@@ -1837,5 +1837,287 @@
         ]
       }
     ]
+  },
+  "dv1": {
+    "title": "AP Calculus BC — DV Practice AP Exam #1",
+    "course": "AP Calculus BC",
+    "sourceFile": "DV-PracticeAPCalcBCExam-1(1).pdf",
+    "parts": [
+      {
+        "title": "Part A",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<p>If $\\int_2^6g(x)\\,dx=7$ and $\\int_2^6h(x)\\,dx=-3$, which cannot be determined?</p>\n<p>(A) $\\int_2^6(5h(x)-2g(x))\\,dx$</p>\n<p>(B) $\\int_6^2h(x)\\,dx$</p>\n<p>(C) $\\int_2^6 8h(x)g(x)\\,dx$</p>\n<p>(D) $\\int_2^6 9g(x)\\,dx$</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>Which statement about $\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{n+2}$ is true?</p>\n<p>(A) It diverges by direct comparison with $\\sum_{n=1}^{\\infty}\\frac1n$.</p>\n<p>(B) It diverges by limit comparison with $\\sum_{n=1}^{\\infty}\\frac1n$.</p>\n<p>(C) It diverges by the $p$-series test.</p>\n<p>(D) It converges by the alternating series test.</p>"
+          },
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>Let $R$ be the shaded region in the second and third quadrants between the polar curves $r=f(\\theta)=2+2\\sin\\theta$ and $r=g(\\theta)=3+\\sin\\theta$. Which expression gives its area?</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_1_3_figure.png\" alt=\"Shaded area between the two polar curves\"></figure>\n<p>(A) $\\frac12\\int_{\\pi/2}^{3\\pi/2}[(g(\\theta))^2-(f(\\theta))^2]\\,d\\theta$</p>\n<p>(B) $\\frac12\\int_{\\pi/2}^{3\\pi/2}(g(\\theta)-f(\\theta))^2\\,d\\theta$</p>\n<p>(C) $\\int_{\\pi/2}^{3\\pi/2}(g(\\theta)-f(\\theta))\\,d\\theta$</p>\n<p>(D) $\\int_{-2}^{4}(g(\\theta)-f(\\theta))\\,d\\theta$</p>"
+          },
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>Which series converges?</p>\n<p>(A) $\\sum_{n=1}^{\\infty}\\frac3{n^{0.4}}$</p>\n<p>(B) $\\sum_{n=1}^{\\infty}(-1)^n\\frac{n-1}{n^2}$</p>\n<p>(C) $\\sum_{n=1}^{\\infty}3(\\frac\\pi e)^n$</p>\n<p>(D) $\\sum_{n=1}^{\\infty}(-1)^n\\frac{3+n^2}{n^2}$</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>If $\\frac{dy}{dx}=y+3$ and $y(4)=-2$, find $y$.</p>\n<p>(A) $e^x-3$</p>\n<p>(B) $e^{x-4}-3$</p>\n<p>(C) $e^{4-x}+3$</p>\n<p>(D) $e^{-x}+3$</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<p>Evaluate $\\int_2^\\infty\\frac{3}{(x-1)^{5/2}}\\,dx$.</p>\n<p>(A) $\\frac92$</p>\n<p>(B) $-\\frac92$</p>\n<p>(C) $2$</p>\n<p>(D) Divergent</p>"
+          },
+          {
+            "number": 7,
+            "title": "Câu 7",
+            "content": "<p>Find the slope of the tangent to $2\\sqrt y-3x^2=7$ at $(2,\\frac34)$.</p>\n<p>(A) $-\\frac{\\sqrt3}{18}$</p>\n<p>(B) $\\frac{\\sqrt3}{18}$</p>\n<p>(C) $-6\\sqrt3$</p>\n<p>(D) $6\\sqrt3$</p>"
+          },
+          {
+            "number": 8,
+            "title": "Câu 8",
+            "content": "<p>Let $y=f(x)$ solve $\\frac{dy}{dx}=3x-y$ with $f(4)=5$. Approximate $f(2)$ by Euler's method using two equal steps from $x=4$.</p>\n<p>(A) $-9$</p>\n<p>(B) $-13$</p>\n<p>(C) $9.3$</p>\n<p>(D) $-12.4$</p>"
+          },
+          {
+            "number": 9,
+            "title": "Câu 9",
+            "content": "<table><thead><tr><th>$x$</th><th>0</th><th>3</th><th>6</th><th>9</th><th>12</th></tr></thead><tbody><tr><td>$h(x)$</td><td>1</td><td>10</td><td>7</td><td>−2</td><td>−5</td></tr></tbody></table>\n<p>The table gives selected values of the differentiable function $h$. In which interval must there be a $c$ with $h'(c)=-3$?</p>\n<p>(A) $(6,9)$</p>\n<p>(B) $(0,3)$</p>\n<p>(C) $(9,12)$</p>\n<p>(D) $(0,12)$</p>"
+          },
+          {
+            "number": 10,
+            "title": "Câu 10",
+            "content": "<p>Evaluate $\\int_1^2\\frac{3+\\cos x}{\\sin x+3x}\\,dx$.</p>\n<p>(A) $\\ln2$</p>\n<p>(B) $\\ln2-\\ln6$</p>\n<p>(C) $\\ln\\frac{\\sin2+6}{\\sin1+3}$</p>\n<p>(D) $-\\ln\\lvert\\csc2-\\cot2\\rvert$</p>"
+          },
+          {
+            "number": 11,
+            "title": "Câu 11",
+            "content": "<p>The Maclaurin series $3+4x+5x^2+\\frac13x^3+\\cdots$ converges to $f(x)$ for all real $x$. If $g(x)=e^{f(x)}$, find the coefficient of $x^2$ in its Maclaurin series.</p>\n<p>(A) $26e^3$</p>\n<p>(B) $e^3$</p>\n<p>(C) $13e^3$</p>\n<p>(D) $\\frac12e^3$</p>"
+          },
+          {
+            "number": 12,
+            "title": "Câu 12",
+            "content": "<p>Which expression equals $\\lim_{n\\to\\infty}\\frac1n\\sum_{k=1}^n\\sin(4+\\frac{k}{n})$?</p>\n<p>(A) $\\int_0^1\\sin x\\,dx$</p>\n<p>(B) $\\int_4^5\\sin x\\,dx$</p>\n<p>(C) $\\int_0^4\\sin x\\,dx$</p>\n<p>(D) None of the above</p>"
+          },
+          {
+            "number": 13,
+            "title": "Câu 13",
+            "content": "<p>If $\\frac{dx}{dt}=4$ and $\\frac{dy}{dt}=\\ln(t^3)$, find $\\frac{d^2y}{dx^2}$.</p>\n<p>(A) $\\frac3{4t}$</p>\n<p>(B) $\\frac3{16t}$</p>\n<p>(C) $\\frac3t$</p>\n<p>(D) Undefined</p>"
+          },
+          {
+            "number": 14,
+            "title": "Câu 14",
+            "content": "<p>Let $R$ be the first-quadrant region bounded by $y=x^2+1$, $y=5$, and the $y$-axis. Which integral gives the volume when $R$ is revolved about the $x$-axis?</p>\n<p>(A) $\\pi\\int_0^2[25-(5-(x^2+1))^2]\\,dx$</p>\n<p>(B) $\\pi\\int_0^2(5-(x^2+1))^2\\,dx$</p>\n<p>(C) $\\pi\\int_1^5[4-(\\sqrt{y-1})^2]\\,dy$</p>\n<p>(D) $\\pi\\int_0^2[25-(x^2+1)^2]\\,dx$</p>"
+          },
+          {
+            "number": 15,
+            "title": "Câu 15",
+            "content": "<p>Which statement about $S=\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{n!}$ and $T=\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{n}$ is true?</p>\n<p>(A) $S$ diverges and $T$ converges conditionally.</p>\n<p>(B) Both converge conditionally.</p>\n<p>(C) $S$ converges conditionally and $T$ converges absolutely.</p>\n<p>(D) $S$ converges absolutely and $T$ converges conditionally.</p>"
+          },
+          {
+            "number": 16,
+            "title": "Câu 16",
+            "content": "<p>The function $h$ has a continuous derivative. If $h(0)=5$, $h(3)=6$, and $\\int_0^3h(x)\\,dx=10$, find $\\int_0^3 xh'(x)\\,dx$.</p>\n<p>(A) $5$</p>\n<p>(B) $1$</p>\n<p>(C) $8$</p>\n<p>(D) $16$</p>"
+          },
+          {
+            "number": 17,
+            "title": "Câu 17",
+            "content": "<p>The graph of $g$ consists of two line segments and a semicircle. Find $\\int_{-2}^4g'(x)\\,dx$.</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_1_17_figure.png\" alt=\"Graph of g, consisting of two line segments and a semicircle\"></figure>\n<p>(A) $4+\\frac\\pi2$</p>\n<p>(B) $\\frac23$</p>\n<p>(C) $4$</p>\n<p>(D) $1$</p>"
+          },
+          {
+            "number": 18,
+            "title": "Câu 18",
+            "content": "<p>Let $L$, $R$, and $T$ be the left, right and trapezoidal sums for $I=\\int_1^7\\frac{dx}{x}$, each using three equal subintervals. Which is true?</p>\n<p>(A) $R&lt;T&lt;I&lt;L$</p>\n<p>(B) $R&lt;I&lt;T&lt;L$</p>\n<p>(C) $L&lt;T&lt;I&lt;R$</p>\n<p>(D) $L&lt;I&lt;T&lt;R$</p>"
+          },
+          {
+            "number": 19,
+            "title": "Câu 19",
+            "content": "<p>Find the tangent slope of $r=2\\theta$ at $\\theta=\\frac{3\\pi}{2}$.</p>\n<p>(A) $-\\frac2{3\\pi}$</p>\n<p>(B) $-\\frac{3\\pi}2$</p>\n<p>(C) $2$</p>\n<p>(D) $0$</p>"
+          },
+          {
+            "number": 20,
+            "title": "Câu 20",
+            "content": "<p>Find the interval of convergence of $\\sum_{n=1}^\\infty\\frac{(x+3)^n}{n4^{n+1}}$.</p>\n<p>(A) $[-4,4)$</p>\n<p>(B) $[1,7)$</p>\n<p>(C) $(-\\infty,\\infty)$</p>\n<p>(D) $[-7,1)$</p>"
+          },
+          {
+            "number": 21,
+            "title": "Câu 21",
+            "content": "<p>If $g''(x)=x(x-2)^4(x-5)^3$, at which $x$ does $g$ have points of inflection?</p>\n<p>(A) $0,2,5$</p>\n<p>(B) $0,5$ only</p>\n<p>(C) $2$ only</p>\n<p>(D) $2,5$ only</p>"
+          },
+          {
+            "number": 22,
+            "title": "Câu 22",
+            "content": "<p>If $v$ is not differentiable at $t=3$, which must be true?</p>\n<p>(A) $\\lim_{t\\to3}v(t)$ does not exist.</p>\n<p>(B) $\\lim_{t\\to3}\\frac{v(t)-v(3)}{t-3}$ does not exist.</p>\n<p>(C) $\\int_0^3v(t)\\,dt$ does not exist.</p>\n<p>(D) $v$ is not continuous at $t=3$.</p>"
+          },
+          {
+            "number": 23,
+            "title": "Câu 23",
+            "content": "<p>Evaluate $\\lim_{x\\to\\infty}\\frac{\\ln x}{3x^2}$.</p>\n<p>(A) $0$</p>\n<p>(B) $\\frac16$</p>\n<p>(C) $6$</p>\n<p>(D) Nonexistent</p>"
+          },
+          {
+            "number": 24,
+            "title": "Câu 24",
+            "content": "<p>Which is the Maclaurin series for $x^2\\sin(x^3)$?</p>\n<p>(A) $x^3-\\frac{x^5}{3!}+\\frac{x^7}{5!}-\\frac{x^9}{7!}+\\cdots$</p>\n<p>(B) $x^5-\\frac{x^{11}}{11!}+\\frac{x^{17}}{17!}-\\frac{x^{23}}{23!}+\\cdots$</p>\n<p>(C) $x^3-\\frac{x^9}{3!}+\\frac{x^{15}}{5!}-\\frac{x^{21}}{7!}+\\cdots$</p>\n<p>(D) $x^5-\\frac{x^{11}}{3!}+\\frac{x^{17}}{5!}-\\frac{x^{23}}{7!}+\\cdots$</p>"
+          },
+          {
+            "number": 25,
+            "title": "Câu 25",
+            "content": "<table><thead><tr><th>$x$</th><th>$f(x)$</th><th>$f'(x)$</th><th>$f''(x)$</th><th>$g(x)$</th><th>$g'(x)$</th><th>$g''(x)$</th></tr></thead><tbody><tr><td>5</td><td>3</td><td>2</td><td>−1</td><td>−4</td><td>5</td><td>−2</td></tr></tbody></table>\n<p>The table gives values of the twice-differentiable functions $f$ and $g$ and their derivatives at $x=5$. If $h(x)=f(x)g'(x)$, find $h'(5)$.</p>\n<p>(A) $15$</p>\n<p>(B) $-20$</p>\n<p>(C) $4$</p>\n<p>(D) $-12$</p>"
+          },
+          {
+            "number": 26,
+            "title": "Câu 26",
+            "content": "<p>Evaluate $\\sum_{n=1}^\\infty\\frac{3^n}{\\pi^n}$.</p>\n<p>(A) $\\frac\\pi{\\pi-3}$</p>\n<p>(B) $\\frac3{\\pi-3}$</p>\n<p>(C) $\\frac{3/\\pi}{1+3/\\pi}$</p>\n<p>(D) Divergent</p>"
+          },
+          {
+            "number": 27,
+            "title": "Câu 27",
+            "content": "<p>A particle has $x(t)=e^{1-2t}$ and $y(t)=\\ln(t^3+1)$. Find its velocity at $t=2$.</p>\n<p>(A) $\\langle-2e^{-3},\\frac43\\rangle$</p>\n<p>(B) $\\langle e^{-3},\\ln9\\rangle$</p>\n<p>(C) $\\langle e^{-3},\\ln9\\rangle$</p>\n<p>(D) $\\langle6e^{-3},0\\rangle$</p>"
+          },
+          {
+            "number": 28,
+            "title": "Câu 28",
+            "content": "<p>Evaluate $\\frac{d}{dx}[3(\\tan x)^5]$.</p>\n<p>(A) $15\\cot(\\frac1{2x})$</p>\n<p>(B) $15\\tan^4x\\sec^2x$</p>\n<p>(C) $\\frac{15\\tan^4x}{x}$</p>\n<p>(D) $\\frac{15\\tan^4x\\sec^2x}{2x}$</p>"
+          },
+          {
+            "number": 29,
+            "title": "Câu 29",
+            "content": "<p>For $f(x)=\\frac43x^3+4x^2-32x+7$, at which $x$ does $f$ have a local maximum?</p>\n<p>(A) $-2$</p>\n<p>(B) $-4$</p>\n<p>(C) $2$</p>\n<p>(D) $4$</p>"
+          },
+          {
+            "number": 30,
+            "title": "Câu 30",
+            "content": "<p>Evaluate $\\int_1^3(3x^2-4x)\\,dx$.</p>\n<p>(A) $16$</p>\n<p>(B) $8$</p>\n<p>(C) $10$</p>\n<p>(D) $14$</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part B",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<p>A circle of radius $r$ is centered in a square of side $L$. The side increases at $4$ in/s and the radius decreases at $2$ in/s. Find the rate of change of the area inside the square and outside the circle when $L=3$ in and $r=1$ in, in square inches per second.</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_2_1_figure.png\" alt=\"Square of side L with a concentric circle of radius r\"></figure>\n<p>(A) $24-4\\pi$</p>\n<p>(B) $36+4\\pi$</p>\n<p>(C) $36-4\\pi$</p>\n<p>(D) $24+4\\pi$</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>A wolverine population $P$ grows at a rate jointly proportional to its size and the difference between its carrying capacity and its size. The carrying capacity is $320$. Which equation models the growth rate, with constant $k$?</p>\n<p>(A) $\\frac{dP}{dt}=k(320-P)$</p>\n<p>(B) $\\frac{dP}{dt}=320-kP$</p>\n<p>(C) $\\frac{dP}{dt}=kP(320-P)$</p>\n<p>(D) $\\frac{dP}{dt}=\\frac{k}{P}(320-P)$</p>"
+          },
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>Let $f(x)=\\frac23x^3-\\frac12x^2+\\frac53x+1$. For how many $x$ in $(0.4,1.8)$ does $f'(x)$ equal the average rate of change on $[0.4,1.8]$?</p>\n<p>(A) $0$</p>\n<p>(B) $1$</p>\n<p>(C) $2$</p>\n<p>(D) $3$</p>"
+          },
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>A particle has $x(t)=\\cos(3t+2)$ and $y(t)=\\ln(0.5t+2)$ for $t\\ge0$. Find its speed at $t=2.5$.</p>\n<p>(A) $0.273$</p>\n<p>(B) $1.544$</p>\n<p>(C) $0.616$</p>\n<p>(D) $0.007$</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>The graph of $f$ consists of four line segments. Let $g(x)=\\int_0^x f(t)\\,dt$. At what $x$ in $[-5,5]$ does $g$ attain its absolute minimum?</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_2_5_figure.png\" alt=\"Graph of f with four line segments\"></figure>\n<p>(A) $2$</p>\n<p>(B) $0$</p>\n<p>(C) $-1$</p>\n<p>(D) $-5$</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<p>A particle has velocity $v(t)=3\\ln(t+2)\\sin(t-4)$ in meters per second, with $t$ in seconds. Find the total distance in meters from $t=1$ to $t=5$.</p>\n<p>(A) $2.465$</p>\n<p>(B) $12.327$</p>\n<p>(C) $11.436$</p>\n<p>(D) $0.373$</p>"
+          },
+          {
+            "number": 7,
+            "title": "Câu 7",
+            "content": "<p>The figure shows the tangent to a differentiable function $g$ at $x=2$. Which must be true?</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_2_7_figure.png\" alt=\"Tangent line to the graph of g at x = 2\"></figure>\n<p>(A) $g'(2)&lt;g(2)$</p>\n<p>(B) $g'(2)&gt;g(2)$</p>\n<p>(C) $g'(2)=g(2)$</p>\n<p>(D) $g'(2)=-g(2)$</p>"
+          },
+          {
+            "number": 8,
+            "title": "Câu 8",
+            "content": "<p>Let $k&gt;0$ and $g(x)=\\begin{cases}k^2-x &amp; x&lt;2\\\\\\frac3{k+x} &amp; x\\ge2\\end{cases}$. For which $k$ is $g$ continuous?</p>\n<p>(A) $1.678$</p>\n<p>(B) $3.606$</p>\n<p>(C) $1.414$</p>\n<p>(D) There is no such value.</p>"
+          },
+          {
+            "number": 9,
+            "title": "Câu 9",
+            "content": "<p>Which of the four panels in the figure could be the slope field for $\\frac{dy}{dx}=\\frac15y$?</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_2_9_figure.png\" alt=\"Four slope fields labeled A through D\"></figure>\n<p>(A) Panel A</p>\n<p>(B) Panel B</p>\n<p>(C) Panel C</p>\n<p>(D) Panel D</p>"
+          },
+          {
+            "number": 10,
+            "title": "Câu 10",
+            "content": "<p>Let $g'(x)=e^{-x}+\\cos x$. Find the length of $y=g(x)$ from $x=0$ to $x=1.3$.</p>\n<p>(A) $2.412$</p>\n<p>(B) $1.963$</p>\n<p>(C) $2.161$</p>\n<p>(D) $1.691$</p>"
+          },
+          {
+            "number": 11,
+            "title": "Câu 11",
+            "content": "<p>The function $h$ has derivatives of all orders and $h(3)=5$, $h'(3)=-2$, $h''(3)=4$, and $h'''(3)=7$. Approximate $h(3.4)$ using the third-degree Taylor polynomial about $x=3$.</p>\n<p>(A) $4.595$</p>\n<p>(B) $4.669$</p>\n<p>(C) $67.175$</p>\n<p>(D) $4.200$</p>"
+          },
+          {
+            "number": 12,
+            "title": "Câu 12",
+            "content": "<p>Water temperature in a tea kettle is modeled by $T(t)=100e^{-0.064t}$ in degrees Celsius, with $t$ in minutes after removal from the stove. Find its average temperature from $t=5$ to $t=15$.</p>\n<p>(A) $536^\\circ\\mathrm C$</p>\n<p>(B) $53.634^\\circ\\mathrm C$</p>\n<p>(C) $-3.433^\\circ\\mathrm C$</p>\n<p>(D) $34.326^\\circ\\mathrm C$</p>"
+          },
+          {
+            "number": 13,
+            "title": "Câu 13",
+            "content": "<p>The source describes $g$ as continuous and positive with domain $x&gt;0$, and gives its asymptotes as $x=3$ and $y=-1$. Which statement must be true?</p>\n<p>(A) $\\lim_{x\\to3^+}g(x)=-1$</p>\n<p>(B) $\\lim_{x\\to\\infty}g(x)=\\infty$ and $\\lim_{x\\to-\\infty}g(x)=-\\infty$</p>\n<p>(C) $\\lim_{x\\to3^+}g(x)=-1$ and $\\lim_{x\\to\\infty}g(x)=\\pm\\infty$</p>\n<p>(D) $\\lim_{x\\to3^+}g(x)=\\pm\\infty$ and $\\lim_{x\\to\\infty}g(x)=-1$</p>"
+          },
+          {
+            "number": 14,
+            "title": "Câu 14",
+            "content": "<p>If $\\frac{dx}{dt}=6\\cos(0.125t+7)$, by how much does $x$ change from $t=1$ to $t=3$?</p>\n<p>(A) $-0.824$</p>\n<p>(B) $9.019$</p>\n<p>(C) $11.952$</p>\n<p>(D) $0.824$</p>"
+          },
+          {
+            "number": 15,
+            "title": "Câu 15",
+            "content": "<p>The function $f$ is continuous on $[-4,6]$. The figure shows $f'$. On which intervals is $f$ decreasing?</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_2_15_figure.png\" alt=\"Graph of f′ on the interval from −4 to 6\"></figure>\n<p>(A) $[-4,0]$ and $[4,6]$</p>\n<p>(B) $[0,4]$</p>\n<p>(C) $[-2,2]$</p>\n<p>(D) $[-4,-2]$ and $[2,6]$</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part A",
+        "exercises": [
+          {
+            "number": 1,
+            "title": "Câu 1",
+            "content": "<table><thead><tr><th>$t$ (hours)</th><th>0</th><th>8</th><th>24</th><th>30</th><th>50</th></tr></thead><tbody><tr><td>$P(t)$ (bacteria)</td><td>50</td><td>117</td><td>591</td><td>1018</td><td>3439</td></tr></tbody></table>\n<p>The increasing, differentiable function $P(t)$ models a bacterial population, with $t$ in hours and $P(t)$ in bacteria. The table gives its values for selected times on $[0,50]$.</p>\n<p>(a) Approximate $P'(16)$ using the average rate of change on $[8,24]$. Show work and include units.</p>\n<p>(b) Use a right Riemann sum with the indicated subintervals to approximate $\\int_8^{30}P(t)\\,dt$. Interpret $\\frac1{30-8}\\int_8^{30}P(t)\\,dt$ in context.</p>\n<p>(c) For $50\\le t\\le80$, $P'(t)=\\frac{495000e^{-0.1077t}}{(1+99e^{-0.1077t})^2}$ in bacteria per hour. Find $P(65)$ and show your setup.</p>\n<p>(d) For the model from part (c), $P''(t)=\\frac{-53311.5e^{-0.1077t}(1-99e^{-0.1077t})}{(1+99e^{-0.1077t})^3}$. At $t=70$ is the population changing at a decreasing or increasing rate? Justify.</p>"
+          },
+          {
+            "number": 2,
+            "title": "Câu 2",
+            "content": "<p>For $0\\le t\\le5$, a particle has position $(x(t),y(t))$, with $x(t)=4t^2-t^3$ and $\\frac{dy}{dt}=e^{2\\sin t}$. At $t=0$, the stated position is $(2,3)$.</p>\n<p>(a) Find the acceleration vector at $t=2$. Show the setup.</p>\n<p>(b) Find the first $t$ in $[0,5]$ when the speed is $3$. Show your work.</p>\n<p>(c) Find the tangent slope and the $y$-coordinate of the particle at $t=2$. Show your work.</p>\n<p>(d) Find the total distance traveled on $[0,5]$. Show the setup.</p>"
+          }
+        ]
+      },
+      {
+        "title": "Part B",
+        "exercises": [
+          {
+            "number": 3,
+            "title": "Câu 3",
+            "content": "<p>The population $W(t)$ of wolves after $t$ years obeys $\\frac{dW}{dt}=\\frac15(30-W)$ with $W(0)=10$ and $W(t)&lt;30$.</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_4_3_figure.png\" alt=\"Slope field with time in years and population in wolves\"></figure>\n<p>(a) Sketch the solution through $(0,10)$ on the slope field shown.</p>\n<p>(b) Use the tangent to $W$ at $t=0$ to approximate $W(5)$.</p>\n<p>(c) Find $\\frac{d^2W}{dt^2}$ and use it to decide whether the approximation is an underestimate or overestimate. Explain.</p>\n<p>(d) Use separation of variables to find the particular solution with $W(0)=10$.</p>"
+          },
+          {
+            "number": 4,
+            "title": "Câu 4",
+            "content": "<p>The continuous function $f$ on $[-5,5]$ has the four-segment graph shown. Let $G(x)=\\int_0^x f(t)\\,dt$.</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_4_4_figure.png\" alt=\"Graph of f with four line segments\"></figure>\n<p>(a) On which open intervals is $G$ concave down? Explain.</p>\n<p>(b) If $P(x)=G(x)f(x)$, find $P'(1)$.</p>\n<p>(c) Find $\\lim_{x\\to4}\\frac{G(x)}{4x-x^2}$.</p>\n<p>(d) Find the average rate of change of $G$ on $[0,5]$. Does the Mean Value Theorem guarantee a $c$ in this interval where $G'(c)$ equals that rate? Justify.</p>"
+          },
+          {
+            "number": 5,
+            "title": "Câu 5",
+            "content": "<p>The figure shows $f$ and $g$ for $0\\le x\\le4$. The source gives $g(x)=\\frac4{4-x}$ for $x\\ge0$. The twice-differentiable $f$ satisfies $f(3)=4$ and $\\int_0^3 f(x)\\,dx=12.5$.</p>\n<figure><img src=\"/api/data?resource=book_asset&amp;asset=ap-bc/dv1_4_5_figure.png\" alt=\"Region shaded between the graphs of f and g\"></figure>\n<p>(a) Find the area of the shaded region bounded by the graphs.</p>\n<p>(b) Evaluate $\\int_0^\\infty(g(x))^2\\,dx$, or show that it diverges.</p>\n<p>(c) Let $h(x)=x f'(x)$. Find $\\int_0^3 h(x)\\,dx$.</p>"
+          },
+          {
+            "number": 6,
+            "title": "Câu 6",
+            "content": "<p>The Maclaurin series $\\sum_{n=1}^\\infty\\frac{(n+1)x^{n+1}}{n^3 4^n}$ has radius $4$ and converges to $f(x)$ throughout its interval of convergence.</p>\n<p>(a) Determine whether the series converges at $x=4$. Explain.</p>\n<p>(b) At $x=-2$, $f(-2)=-2\\sum_{n=1}^\\infty\\frac{n+1}{n^3}(-\\frac12)^n$. The first two terms sum to $S_2=\\frac{29}{16}$. Show that $\\lvert f(-2)-S_2\\rvert&lt;\\frac1{25}$.</p>\n<p>(c) Find the general term and radius of convergence of the Maclaurin series for $f'$.</p>\n<p>(d) Use the ratio test to find the radius of convergence of $h(x)=\\sum_{n=1}^\\infty\\frac{(n+1)x^{2n}}{n^3 5^n}$.</p>"
+          }
+        ]
+      }
+    ]
   }
 }
