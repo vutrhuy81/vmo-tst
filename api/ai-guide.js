@@ -131,6 +131,13 @@ export default async function handler(req, res) {
     });
   } catch (error) {
     console.error('[AI GUIDE]', error);
+    if (error?.code === 'OPENAI_HTTP_401') return res.status(502).json({
+      success: false,
+      code: 'OPENAI_HTTP_401',
+      error: outputLanguage === 'English'
+        ? 'OpenAI authentication failed during verification. Contact the deployment administrator.'
+        : 'OpenAI từ chối xác thực ở bước kiểm định. Quản trị viên cần cập nhật khóa API của bản triển khai.'
+    });
     const openAiMissing = error?.code === 'OPENAI_NOT_CONFIGURED';
     const geminiMissing = error?.code === 'AI_NOT_CONFIGURED';
     const openAiTimeout = error?.code === 'OPENAI_TIMEOUT' || error?.code === 'GEOMETRY_TIMEOUT';
