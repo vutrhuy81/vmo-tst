@@ -95,7 +95,7 @@
     if (compactNavigation.matches && restoreFocus && focusWasInside) moduleToggle.focus();
   }
 
-  const levelNames={primary:['Tiểu học','Primary school'],lower_secondary:['Trung học cơ sở','Lower secondary'],upper_secondary:['Trung học phổ thông','Upper secondary'],university:['Đại học','University']};
+  const levelNames={primary:['Tiểu học','Primary school'],lower_secondary:['Trung học cơ sở','Lower secondary'],upper_secondary:['Trung học phổ thông','Upper secondary'],university:['Đại học','University'],ap:['AP','AP']};
   let navigationLevel='upper_secondary';
   const lastLevelModule=new Map();
   function syncLevelNavigation(){
@@ -138,9 +138,9 @@
       const selected = button === active;
       if (selected) button.setAttribute('aria-current', 'page');
       else button.removeAttribute('aria-current');
-      const paneId = button.id.replace('tab-btn-', 'tab-');
+      const paneId = button.id==='tab-btn-ap'?'tab-books':button.id.replace('tab-btn-', 'tab-');
       button.setAttribute('aria-controls', paneId);
-      document.getElementById(paneId)?.setAttribute('aria-labelledby', button.id);
+      if (selected || (button.id!=='tab-btn-ap' && paneId!=='tab-books')) document.getElementById(paneId)?.setAttribute('aria-labelledby', button.id);
     });
     const summary = qs('#activeModuleLabel');
     if (summary && active) summary.textContent = active.textContent.trim();
@@ -285,7 +285,7 @@
 
   async function ensureTabContent(tabId) {
     if (window.MathAppEducation && !window.MathAppEducation.moduleAllowed(window.VMOAuth?.getSession?.(), tabId.replace(/^tab-/, ''))) return null;
-    return qs('#' + tabId);
+    return qs('#' + (tabId==='tab-ap'?'tab-books':tabId));
   }
 
   // Cho các chế độ xem theo ngữ cảnh (ví dụ: luyện tập từ báo cáo xu hướng)
@@ -306,7 +306,8 @@
 
   // 1. Chuyển đổi Tab nội dung chính & đồng bộ Sidebar tương ứng
   window.switchTab = async function (tabId, btn) {
-    if (!qs('#' + tabId)) return;
+    const paneId=tabId==='tab-ap'?'tab-books':tabId;
+    if (!qs('#' + paneId)) return;
     if (window.MathAppEducation && !window.MathAppEducation.moduleAllowed(window.VMOAuth?.getSession?.(), tabId.replace(/^tab-/, ''))) return;
     const version = ++tabSwitchVersion;
     closeModuleNavigation(true);
@@ -315,7 +316,7 @@
     qsa('.tab-pane').forEach(x => x.classList.remove('active'));
     qsa('.tab-btn').forEach(x => x.classList.remove('active'));
 
-    let targetPane = qs('#' + tabId);
+    let targetPane = qs('#' + paneId);
     if (targetPane) targetPane.classList.add('active');
 
     const targetBtn = btn || (window.event && window.event.currentTarget) || qs(`.tab-btn[onclick*="${tabId}"]`);
@@ -329,7 +330,7 @@
     const isO = (tabId === 'tab-olympic');
     const isSupport = tabId === 'tab-support';
     if (qs('#sidebar-support')) qs('#sidebar-support').style.display = isSupport ? 'block' : 'none';
-    const isBooks = tabId === 'tab-books';
+    const isBooks = paneId === 'tab-books';
     if(qs('#sidebar-books'))qs('#sidebar-books').style.display=isBooks?'block':'none';
     const isUniversityMaterials = tabId === 'tab-university-materials';
     if (qs('#sidebar-university-materials')) qs('#sidebar-university-materials').style.display = isUniversityMaterials ? 'block' : 'none';
@@ -683,7 +684,8 @@
       button.hidden = !allowed;
       button.style.display = allowed ? '' : 'none';
       const pane = qs('#' + button.id.replace('tab-btn-', 'tab-'));
-      if (pane && !allowed) { pane.classList.remove('active');pane.hidden = true; }
+      const paneAllowed=allowed||(button.id==='tab-btn-books'&&policy.moduleAllowed(user,'ap'));
+      if (pane && !paneAllowed) { pane.classList.remove('active');pane.hidden = true; }
       else if (pane) pane.hidden = false;
       if (!allowed) button.classList.remove('active');
     });

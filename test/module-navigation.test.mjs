@@ -12,8 +12,8 @@ function harness(compact=true) {
   return{dom,window,doc,media,toggle:doc.getElementById('moduleNavigationToggle'),nav:doc.getElementById('moduleNavigation')};
 }
 const h=harness();
-assert.equal(h.nav.querySelectorAll('.tab-btn').length,14);assert.equal(h.nav.querySelectorAll('.navigation-group').length,4);
-assert.equal(new Set([...h.nav.querySelectorAll('.tab-btn')].map(x=>x.id)).size,14,'One real button per module, no duplicated IDs');
+assert.equal(h.nav.querySelectorAll('.tab-btn').length,15);assert.equal(h.nav.querySelectorAll('.navigation-group').length,5);
+assert.equal(new Set([...h.nav.querySelectorAll('.tab-btn')].map(x=>x.id)).size,15,'One real button per module, no duplicated IDs');
 assert.equal(h.nav.hidden,true);h.toggle.click();assert.equal(h.nav.hidden,false);assert.equal(h.toggle.getAttribute('aria-expanded'),'true');
 for(const key of ['danang','books','mock','support','admission','tst','vmo','history','olympic','olympic30','duyenhai']){
   if(h.nav.hidden)h.toggle.click();
@@ -57,6 +57,13 @@ assert.equal(h.doc.querySelector('[data-education-level=upper_secondary]').hidde
 await h.window.chooseEducationLevel('upper_secondary');assert.equal(h.doc.querySelector('.tab-pane.active').id,'tab-books','Unauthorized level cannot be opened');
 await h.window.chooseEducationLevel('lower_secondary');assert.equal(h.doc.querySelector('.tab-pane.active').id,'tab-admission');
 account={role:'student',educationLevels:[]};h.window.refreshEducationAccess();assert.equal(h.doc.getElementById('educationLevelSelect').disabled,true);assert.equal(h.doc.querySelector('.tab-pane.active').id,'tab-pending');
+account={role:'student',educationLevels:['ap']};
+h.window.refreshEducationAccess();
+await h.window.chooseEducationLevel('ap');
+assert.equal(h.doc.querySelector('.tab-pane.active').id,'tab-books','AP opens the shared catalog pane');
+assert.equal(h.doc.getElementById('tab-btn-ap').getAttribute('aria-current'),'page');
+assert.equal(h.doc.getElementById('tab-books').getAttribute('aria-labelledby'),'tab-btn-ap');
+assert.equal(h.doc.getElementById('tab-books').hidden,false,'AP-only accounts can use the shared pane');
 h.window.close();
 const desktop=harness(false);assert.equal(desktop.nav.hidden,false);desktop.toggle.click();assert.equal(desktop.nav.hidden,false,'Desktop navigation is always visible');desktop.window.close();
 const reading=harness();

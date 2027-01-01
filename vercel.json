@@ -14,10 +14,12 @@
       "maxDuration": 300
     },
     "api/ai-guide.js": {
-      "maxDuration": 300
+      "maxDuration": 300,
+      "includeFiles": "data/books/assets/ap-bc/**"
     },
     "api/ai-evaluate-solution.js": {
-      "maxDuration": 300
+      "maxDuration": 300,
+      "includeFiles": "data/books/assets/ap-bc/**"
     },
     "api/data.js": {
       "maxDuration": 120,
